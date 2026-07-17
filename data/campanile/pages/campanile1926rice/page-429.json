@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        292.43447232267033,
+        286.8,
+        1345.961704589708,
+        549.36
+      ],
+      "text": "Try the Houston Ice Cream Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        711.5041936022253,
+        708.72,
+        905.8214386648121,
+        780.0
+      ],
+      "text": "for the"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        437.1969179415855,
+        870.0,
+        1197.2973062586925,
+        933.84
+      ],
+      "text": "BEST ICE CREAM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.92529401947155,
+        1064.8799999999999,
+        1180.3238119610571,
+        1173.84
+      ],
+      "text": "Sullivan’s Purity"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        578.2525084840055,
+        1376.16,
+        1060.1436684283726,
+        1421.28
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        587.6171949930458,
+        1458.72,
+        1050.5838842837275,
+        1501.92
+      ],
+      "text": "Phones: Preston 787-3780"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        460.02334130737137,
+        1792.56,
+        1174.470882892907,
+        1831.9199999999998
+      ],
+      "text": "BLUMENTHAL BROTHERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.75670208623086,
+        1888.08,
+        1189.6884984700973,
+        1927.44
+      ],
+      "text": "Heating, Roofing and Sheet Metal Contractors"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        601.0789318497914,
+        1964.8799999999999,
+        1042.9750764951323,
+        2006.1599999999999
+      ],
+      "text": "1706-1708 Congress Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        671.509178303199,
+        2030.6399999999999,
+        959.2781908205841,
+        2064.48
+      ],
+      "text": "Phone Preston 1871"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        235.2708650904033,
+        2094.48,
+        631.5141630041725,
+        2130.0
+      ],
+      "text": "J. BLUMENTHAL, Prop."
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.1195>Try the Houston Ice Cream Co.<x_0.7578><y_0.2289><class_Caption>\n\n<x_0.4326><y_0.2953>for the<x_0.5322><y_0.325><class_Caption>\n\n<x_0.292><y_0.3625>BEST ICE CREAM<x_0.6816><y_0.3891><class_Title>\n\n<x_0.3057><y_0.4437>Sullivan’s Purity<x_0.6729><y_0.4891><class_Caption>\n\n<x_0.3643><y_0.5734>HOUSTON, TEXAS<x_0.6113><y_0.5922><class_Caption>\n\n<x_0.3691><y_0.6078>Phones: Preston 787-3780<x_0.6064><y_0.6258><class_Caption>\n\n<x_0.3037><y_0.7469>BLUMENTHAL BROTHERS<x_0.6699><y_0.7633><class_Caption>\n\n<x_0.2969><y_0.7867>Heating, Roofing and Sheet Metal Contractors<x_0.6777><y_0.8031><class_Caption>\n\n<x_0.376><y_0.8187>1706-1708 Congress Avenue<x_0.6025><y_0.8359><class_Caption>\n\n<x_0.4121><y_0.8461>Phone Preston 1871<x_0.5596><y_0.8602><class_Caption>\n\n<x_0.1885><y_0.8727>J. BLUMENTHAL, Prop.<x_0.3916><y_0.8875><class_Caption>",
+  "elapsed_sec": 1.6631738245487213,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 429,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

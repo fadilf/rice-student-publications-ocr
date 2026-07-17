@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.89827638483965,
+        344.88,
+        809.6556594752187,
+        2098.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1017.354878134111,
+        470.64,
+        1299.16273819242,
+        510.0
+      ],
+      "text": "**ALSON RANKIN KENNEDY** Sabinal, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        863.0918903790088,
+        551.28,
+        1114.4762029154517,
+        590.64
+      ],
+      "text": "ELVA MARGARET KALB Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1019.3051055393587,
+        766.8000000000001,
+        1285.9011918367346,
+        806.16
+      ],
+      "text": "RUBY EDITH LAUGHLIN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        859.191435568513,
+        849.36,
+        1125.7875218658892,
+        886.8
+      ],
+      "text": "MARTHA GESSNER LANE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1015.404650728863,
+        1064.8799999999999,
+        1268.7391906705539,
+        1102.56
+      ],
+      "text": "ROBERT WOODSON LEE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        857.2412081632654,
+        1145.52,
+        1078.2019731778425,
+        1183.2
+      ],
+      "text": "MARGUERITE LEE Kirbyville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1015.404650728863,
+        1361.2800000000002,
+        1259.1830763848395,
+        1398.72
+      ],
+      "text": "MARIDN LEE LINDSEY Simpson, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        857.2412081632654,
+        1443.8400000000001,
+        1095.3639743440233,
+        1481.28
+      ],
+      "text": "ANAH MARIE LELANO Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1005.8485364431488,
+        1796.1599999999999,
+        1327.8310810495627,
+        1835.52
+      ],
+      "text": "BARBARA MIRIAM MacDonald Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1437><x_0.5029><y_0.8742><class_Picture>\n\n<x_0.6094><y_0.1961>**ALSON RANKIN KENNEDY** Sabinal, Texas<x_0.7539><y_0.2125><class_Text>\n\n<x_0.5303><y_0.2297>ELVA MARGARET KALB Houston, Texas<x_0.6592><y_0.2461><class_Text>\n\n<x_0.6104><y_0.3195>RUBY EDITH LAUGHLIN Houston, Texas<x_0.7471><y_0.3359><class_Text>\n\n<x_0.5283><y_0.3539>MARTHA GESSNER LANE Houston, Texas<x_0.665><y_0.3695><class_Text>\n\n<x_0.6084><y_0.4437>ROBERT WOODSON LEE Houston, Texas<x_0.7383><y_0.4594><class_Text>\n\n<x_0.5273><y_0.4773>MARGUERITE LEE Kirbyville, Texas<x_0.6406><y_0.493><class_Text>\n\n<x_0.6084><y_0.5672>MARIDN LEE LINDSEY Simpson, Texas<x_0.7334><y_0.5828><class_Text>\n\n<x_0.5273><y_0.6016>ANAH MARIE LELANO Houston, Texas<x_0.6494><y_0.6172><class_Text>\n\n<x_0.6035><y_0.7484>BARBARA MIRIAM MacDonald Houston, Texas<x_0.7686><y_0.7648><class_Text>",
+  "elapsed_sec": 1.07179594039917,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 95,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

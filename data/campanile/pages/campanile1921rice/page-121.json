@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        645.6604535031846,
+        301.92,
+        1418.901115923567,
+        2085.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.53198471337583,
+        508.08,
+        598.0764127388535,
+        558.72
+      ],
+      "text": "LAIRD, EMMETT CARLYLE Mart, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.81471592356687,
+        671.28,
+        527.6754343949045,
+        723.8399999999999
+      ],
+      "text": "LAWRENCE, DANIEL C. Loleta, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        331.48877452229306,
+        778.0799999999999,
+        622.8435159235668,
+        828.72
+      ],
+      "text": "LEFKOWITZ. LEWIS B. Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        335.3891057324841,
+        924.48,
+        514.4143082802548,
+        974.88
+      ],
+      "text": "LEVIN, ABE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.81471592356687,
+        1050.0,
+        522.0199541401274,
+        1100.64
+      ],
+      "text": "LEVY, HARRY HEBERT Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        358.2060433121019,
+        1156.8,
+        624.7936815286625,
+        1205.52
+      ],
+      "text": "LEVY, JENNIE LIND Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.27085859872616,
+        1282.56,
+        611.5325554140127,
+        1333.2
+      ],
+      "text": "LEWIS, MARJORIE AUGUSTA Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.81471592356687,
+        1453.2,
+        582.8651210191083,
+        1503.8400000000001
+      ],
+      "text": "LIGHTHOUSE, TEDDY FRED Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.743276433121,
+        1560.0,
+        621.088366878981,
+        1610.64
+      ],
+      "text": "LIVINGSTON, LEE PRESTON Temple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.81471592356687,
+        1803.8400000000001,
+        464.88010191082805,
+        1854.48
+      ],
+      "text": "LOCKE, JIM C. Wharton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        346.7000662420382,
+        1910.64,
+        626.743847133758,
+        1961.2800000000002
+      ],
+      "text": "LOWMAN, CLIETT A. Staples, Texas"
+    }
+  ],
+  "raw_text": "<x_0.4062><y_0.1258><x_0.8027><y_0.8688><class_Picture>\n\n<x_0.2041><y_0.2117>LAIRD, EMMETT CARLYLE Mart, Texas<x_0.3818><y_0.2328><class_Text>\n\n<x_0.1904><y_0.2797>LAWRENCE, DANIEL C. Loleta, Texas<x_0.3457><y_0.3016><class_Text>\n\n<x_0.2451><y_0.3242>LEFKOWITZ. LEWIS B. Dallas, Texas<x_0.3945><y_0.3453><class_Text>\n\n<x_0.2471><y_0.3852>LEVIN, ABE Houston, Texas<x_0.3389><y_0.4062><class_Text>\n\n<x_0.1904><y_0.4375>LEVY, HARRY HEBERT Galveston, Texas<x_0.3428><y_0.4586><class_Text>\n\n<x_0.2588><y_0.482>LEVY, JENNIE LIND Houston, Texas<x_0.3955><y_0.5023><class_Text>\n\n<x_0.1973><y_0.5344>LEWIS, MARJORIE AUGUSTA Houston, Texas<x_0.3887><y_0.5555><class_Text>\n\n<x_0.1904><y_0.6055>LIGHTHOUSE, TEDDY FRED Houston, Texas<x_0.374><y_0.6266><class_Text>\n\n<x_0.2119><y_0.65>LIVINGSTON, LEE PRESTON Temple, Texas<x_0.3936><y_0.6711><class_Text>\n\n<x_0.1904><y_0.7516>LOCKE, JIM C. Wharton, Texas<x_0.3135><y_0.7727><class_Text>\n\n<x_0.2529><y_0.7961>LOWMAN, CLIETT A. Staples, Texas<x_0.3965><y_0.8172><class_Text>",
+  "elapsed_sec": 1.1153846085071564,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 121,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

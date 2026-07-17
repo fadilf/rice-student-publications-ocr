@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.1304858757062,
+        429.36,
+        1401.5651977401133,
+        1629.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        715.6869604519774,
+        1666.8,
+        885.2057853107344,
+        1693.2
+      ],
+      "text": "THE MEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.3954802259887,
+        1704.48,
+        1327.2422146892657,
+        1792.56
+      ],
+      "text": "Top row, left to right: Bailey, Bell, Assistant Coach Olney Chandler, Powell, Duffy. Center: Captain O. Heywood. Bottom row: Harlan, M. Heywood, Mathewson, Nash, Waltrip."
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1789><x_0.793><y_0.6789><class_Picture>\n\n<x_0.4414><y_0.6945>THE MEN<x_0.5283><y_0.7055><class_Section-header>\n\n<x_0.1875><y_0.7102>Top row, left to right: Bailey, Bell, Assistant Coach Olney Chandler, Powell, Duffy. Center: Captain O. Heywood. Bottom row: Harlan, M. Heywood, Mathewson, Nash, Waltrip.<x_0.7549><y_0.7469><class_Text>",
+  "elapsed_sec": 2.3423533141613007,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 159,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

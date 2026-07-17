@@ -1,0 +1,158 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.29051428571427,
+        258.72,
+        1470.7512000000002,
+        834.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.38662857142856,
+        871.9200000000001,
+        1308.8300571428572,
+        890.64
+      ],
+      "text": "WADEMAN AUTRY KALB"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        539.2169142857142,
+        1057.44,
+        1181.2440000000001,
+        1093.2
+      ],
+      "text": "ALUMNI ASSOCIATION"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        422.94582857142854,
+        1156.8,
+        1306.8792,
+        1185.1200000000001
+      ],
+      "text": "CLARENCE E. WADeman .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        424.89668571428564,
+        1216.8,
+        1306.8792,
+        1246.8
+      ],
+      "text": "Allie Mae Autry .....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        424.89668571428564,
+        1276.8000000000002,
+        1306.8792,
+        1310.64
+      ],
+      "text": "Ervin F. Kalb .....Secretary-Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        801.9973714285715,
+        1417.44,
+        920.2193142857144,
+        1443.8400000000001
+      ],
+      "text": "Directors"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        722.0122285714286,
+        1498.08,
+        983.0369142857144,
+        1528.0800000000002
+      ],
+      "text": "GayLord Johnson"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        723.9630857142856,
+        1556.1599999999999,
+        1011.7145142857142,
+        1588.08
+      ],
+      "text": "Mary Clark Jarvis"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        723.9630857142856,
+        1616.16,
+        943.0443428571429,
+        1642.56
+      ],
+      "text": "Leslie Colman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        722.0122285714286,
+        1676.16,
+        933.4851428571428,
+        1708.08
+      ],
+      "text": "J. I. Campbell"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        720.0613714285713,
+        1736.16,
+        927.8276571428571,
+        1762.5600000000002
+      ],
+      "text": "Harvey Smith"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        722.0122285714286,
+        1794.48,
+        895.4434285714285,
+        1820.64
+      ],
+      "text": "Sarah Lane"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1078><x_0.8164><y_0.3477><class_Picture>\n\n<x_0.2744><y_0.3633>WADEMAN AUTRY KALB<x_0.7334><y_0.3711><class_Caption>\n\n<x_0.3389><y_0.4406>ALUMNI ASSOCIATION<x_0.668><y_0.4555><class_Title>\n\n<x_0.2793><y_0.482>CLARENCE E. WADeman .....President<x_0.7324><y_0.4938><class_List-item>\n\n<x_0.2803><y_0.507>Allie Mae Autry .....Vice President<x_0.7324><y_0.5195><class_List-item>\n\n<x_0.2803><y_0.532>Ervin F. Kalb .....Secretary-Treasurer<x_0.7324><y_0.5461><class_List-item>\n\n<x_0.4736><y_0.5906>Directors<x_0.5342><y_0.6016><class_Section-header>\n\n<x_0.4326><y_0.6242>GayLord Johnson<x_0.5664><y_0.6367><class_List-item>\n\n<x_0.4336><y_0.6484>Mary Clark Jarvis<x_0.5811><y_0.6617><class_List-item>\n\n<x_0.4336><y_0.6734>Leslie Colman<x_0.5459><y_0.6844><class_List-item>\n\n<x_0.4326><y_0.6984>J. I. Campbell<x_0.541><y_0.7117><class_List-item>\n\n<x_0.4316><y_0.7234>Harvey Smith<x_0.5381><y_0.7344><class_List-item>\n\n<x_0.4326><y_0.7477>Sarah Lane<x_0.5215><y_0.7586><class_List-item>",
+  "elapsed_sec": 3.100785106420517,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 30,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

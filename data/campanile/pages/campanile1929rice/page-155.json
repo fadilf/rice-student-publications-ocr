@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 155,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1883,
+        2640
+      ],
+      "text": "\"King Roth,\" \"Pea-nut,\" and \"Pug\" take off a little time to pose for a picture. George Martin congratulated Danny for winning the cup given to the most valuable player, and everybody turned out to welcome Meagher to the Institute as football coach. Ashcraft shows the boys just the correct style for driving a half three hundred yards.\n"
+    }
+  ],
+  "raw_text": "\"King Roth,\" \"Pea-nut,\" and \"Pug\" take off a little time to pose for a picture. George Martin congratulated Danny for winning the cup given to the most valuable player, and everybody turned out to welcome Meagher to the Institute as football coach. Ashcraft shows the boys just the correct style for driving a half three hundred yards.\n",
+  "render_size": [
+    1883,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

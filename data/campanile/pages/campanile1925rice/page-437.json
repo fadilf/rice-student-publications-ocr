@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        95.70997583511016,
+        198.72,
+        863.114962331201,
+        926.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        903.0941293532339,
+        219.35999999999999,
+        1411.7071420042644,
+        455.52
+      ],
+      "text": "T HIS, The _Rice Man's_ own shoe store-cherishes with you fellows your fondest dreams of the success to come to you through the things you have learned at _Rice_."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        901.3389464108031,
+        465.12,
+        1409.756938734897,
+        701.2800000000001
+      ],
+      "text": "We hope that in the years to come you will realize to the fullest extent your innermost desire to reflect honor upon _Rice_ through the achievements that are to be yours."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        899.3887431414357,
+        708.72,
+        1413.6573452736318,
+        944.88
+      ],
+      "text": "We shall always seek to be known as \"the _Rice Man’s Shoe Store\"_--to carry on with you and the students who are to come--to shout with equal pride--\"Yea, _RICE_ Forever.\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        326.02898194740584,
+        1035.1200000000001,
+        1228.7780753375976,
+        1104.48
+      ],
+      "text": "After the Degree--then what?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.2116036958067,
+        1166.16,
+        1245.9398641080313,
+        1436.16
+      ],
+      "text": "I is a matter of pride that we mention the fact that many _Rice_ students of yesteryear still order their shoes from us by mail. They have not--and will not-- forget the service that is always obtainable at this store. For with BOSTONIANS and NETTLETONS and our expert fitting service they could not."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        175.6683098791756,
+        1582.56,
+        628.8955496801706,
+        1700.64
+      ],
+      "text": "# BOSTONIANS AND NETTLETONS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        268.88802615493955,
+        1738.08,
+        533.7256301350391,
+        1792.56
+      ],
+      "text": "Exclusively!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        697.5427047619047,
+        1500.0,
+        1415.4125282160626,
+        1878.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        421.393921819474,
+        1957.44,
+        1112.7409808102345,
+        2143.2
+      ],
+      "text": "TUFFLY&SCOGGINS 524 MAIN ST. SHOE CO. GROUND FLOOR RICE HOTEL"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1308.7364093816632,
+        2276.16,
+        1394.545353233831,
+        2310.0
+      ],
+      "text": "[ 101]"
+    }
+  ],
+  "raw_text": "<x_0.126><y_0.0828><x_0.5195><y_0.3859><class_Picture>\n\n<x_0.54><y_0.0914>T HIS, The _Rice Man's_ own shoe store-cherishes with you fellows your fondest dreams of the success to come to you through the things you have learned at _Rice_.<x_0.8008><y_0.1898><class_Text>\n\n<x_0.5391><y_0.1938>We hope that in the years to come you will realize to the fullest extent your innermost desire to reflect honor upon _Rice_ through the achievements that are to be yours.<x_0.7998><y_0.2922><class_Text>\n\n<x_0.5381><y_0.2953>We shall always seek to be known as \"the _Rice Man’s Shoe Store\"_--to carry on with you and the students who are to come--to shout with equal pride--\"Yea, _RICE_ Forever.\"<x_0.8018><y_0.3937><class_Text>\n\n<x_0.2441><y_0.4313>After the Degree--then what?<x_0.707><y_0.4602><class_Section-header>\n\n<x_0.2324><y_0.4859>I is a matter of pride that we mention the fact that many _Rice_ students of yesteryear still order their shoes from us by mail. They have not--and will not-- forget the service that is always obtainable at this store. For with BOSTONIANS and NETTLETONS and our expert fitting service they could not.<x_0.7158><y_0.5984><class_Text>\n\n<x_0.167><y_0.6594># BOSTONIANS AND NETTLETONS<x_0.3994><y_0.7086><class_Text>\n\n<x_0.2148><y_0.7242>Exclusively!<x_0.3506><y_0.7469><class_Text>\n\n<x_0.4346><y_0.625><x_0.8027><y_0.7828><class_Picture>\n\n<x_0.293><y_0.8156>TUFFLY&SCOGGINS 524 MAIN ST. SHOE CO. GROUND FLOOR RICE HOTEL<x_0.6475><y_0.893><class_Caption>\n\n<x_0.748><y_0.9484>[ 101]<x_0.792><y_0.9625><class_Page-footer>",
+  "elapsed_sec": 2.691318094730377,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 437,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

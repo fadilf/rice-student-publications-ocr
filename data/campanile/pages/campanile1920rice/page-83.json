@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.32182390670553,
+        382.55999999999995,
+        834.4235475218657,
+        2135.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1043.877970845481,
+        586.8,
+        1377.1718344023325,
+        633.84
+      ],
+      "text": "MORRIS ADAMS SCHELLHARDT \nSmithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7272116618076,
+        836.16,
+        1152.5056373177842,
+        883.1999999999999
+      ],
+      "text": "LOUIS HENRY SCHLOM \nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.890654227405,
+        1061.28,
+        1299.16273819242,
+        1106.1599999999999
+      ],
+      "text": "HELEN SOUTH \nSan Marcos, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7272116618076,
+        1303.2,
+        1112.525975510204,
+        1348.08
+      ],
+      "text": "LEONARD SMITH \nHouston, taxes"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1064.9404268221574,
+        1528.0800000000002,
+        1379.1220618075804,
+        1573.1999999999998
+      ],
+      "text": "CHARLES BERNARD SCHRAM \nHouston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2002><y_0.1594><x_0.5156><y_0.8898><class_Picture>\n\n<x_0.623><y_0.2445>MORRIS ADAMS SCHELLHARDT \nSmithville, Texas<x_0.7939><y_0.2641><class_Caption>\n\n<x_0.5537><y_0.3484>LOUIS HENRY SCHLOM \nHouston, Texas<x_0.6787><y_0.368><class_Caption>\n\n<x_0.6348><y_0.4422>HELEN SOUTH \nSan Marcos, Texas<x_0.7539><y_0.4609><class_Caption>\n\n<x_0.5537><y_0.543>LEONARD SMITH \nHouston, taxes<x_0.6582><y_0.5617><class_Caption>\n\n<x_0.6338><y_0.6367>CHARLES BERNARD SCHRAM \nHouston, Texas<x_0.7949><y_0.6555><class_Caption>",
+  "elapsed_sec": 1.0024262070655823,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 83,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

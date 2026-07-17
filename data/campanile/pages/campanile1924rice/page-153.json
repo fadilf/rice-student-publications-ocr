@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        718.3165103349965,
+        341.28,
+        925.9049579472559,
+        393.84
+      ],
+      "text": "Guests"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.05068567355667,
+        444.48,
+        1408.0018132573057,
+        1162.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        489.65705488239485,
+        1214.8799999999999,
+        1162.1733884533144,
+        1241.28
+      ],
+      "text": "# DOCTOR CHARLES WHITNEY GILKEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.05068567355667,
+        1273.1999999999998,
+        1417.5618075552388,
+        1387.4399999999998
+      ],
+      "text": "Although the Y. M. C. A. has brought many gifted speakers to address Rice students, it has never presented a more entertaining orator than Dr. Charles Whitney Gilkey who spoke in the Amphitheater on February 17 and 18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.05068567355667,
+        1393.2,
+        1415.6107883107627,
+        1604.8799999999999
+      ],
+      "text": "Dr. Gilkey, who is internationally known as an educator, orator and clergy- man, is Pastor of the Hyde Park Baptist Church of Chicago, and Trustee of the University of Chicago. As university preacher in several large colleges, Dr. Gilkey has quite a reputation among college students. While he makes an annual visit to different universities, this is his first visit to Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.05068567355667,
+        1612.5600000000002,
+        1415.6107883107627,
+        1726.8000000000002
+      ],
+      "text": "Besides the two morning talks, Dr. Gilkey addressed the dormitory men Thursday, and held an interview session on Friday. He was guest at the Rice- Texas basketball game Friday night."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.4977961511048,
+        1807.44,
+        1019.3587797576622,
+        1835.52
+      ],
+      "text": "CARL EMIL SEASHORE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.05068567355667,
+        1865.52,
+        1415.6107883107627,
+        2015.52
+      ],
+      "text": "In behalf of the National Research Council's investigation of the best method to advance the exceptional student, Dr. Carl Emil Seashore, Professor of Psychology at the University of Iowa, and Dean of the Graduate College, visited the Institute."
+    }
+  ],
+  "raw_text": "<x_0.4463><y_0.1422>Guests<x_0.5527><y_0.1641><class_Title>\n\n<x_0.1904><y_0.1852><x_0.7998><y_0.4844><class_Picture>\n\n<x_0.3291><y_0.5062># DOCTOR CHARLES WHITNEY GILKEY<x_0.6738><y_0.5172><class_Section-header>\n\n<x_0.1904><y_0.5305>Although the Y. M. C. A. has brought many gifted speakers to address Rice students, it has never presented a more entertaining orator than Dr. Charles Whitney Gilkey who spoke in the Amphitheater on February 17 and 18.<x_0.8047><y_0.5781><class_Text>\n\n<x_0.1904><y_0.5805>Dr. Gilkey, who is internationally known as an educator, orator and clergy- man, is Pastor of the Hyde Park Baptist Church of Chicago, and Trustee of the University of Chicago. As university preacher in several large colleges, Dr. Gilkey has quite a reputation among college students. While he makes an annual visit to different universities, this is his first visit to Rice.<x_0.8037><y_0.6687><class_Text>\n\n<x_0.1904><y_0.6719>Besides the two morning talks, Dr. Gilkey addressed the dormitory men Thursday, and held an interview session on Friday. He was guest at the Rice- Texas basketball game Friday night.<x_0.8037><y_0.7195><class_Text>\n\n<x_0.3936><y_0.7531>CARL EMIL SEASHORE<x_0.6006><y_0.7648><class_Section-header>\n\n<x_0.1904><y_0.7773>In behalf of the National Research Council's investigation of the best method to advance the exceptional student, Dr. Carl Emil Seashore, Professor of Psychology at the University of Iowa, and Dean of the Graduate College, visited the Institute.<x_0.8037><y_0.8398><class_Text>",
+  "elapsed_sec": 1.9984425902366638,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 153,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

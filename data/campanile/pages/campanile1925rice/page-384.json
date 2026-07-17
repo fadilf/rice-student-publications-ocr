@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        941.3181134328357,
+        230.64000000000001,
+        1419.3129347547974,
+        363.84000000000003
+      ],
+      "text": "TEXAS STAR\nLINE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        421.393921819474,
+        523.2,
+        548.9372156361052,
+        584.88
+      ],
+      "text": "THIS SPACE\nCLEANED"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        284.29463198294246,
+        660.0,
+        678.4307127221037,
+        721.9200000000001
+      ],
+      "text": "PANTITORIUM LAUNDRY\nKLASSY KLEANERS & DYERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        943.0732963752665,
+        521.28,
+        1426.9187275053305,
+        712.56
+      ],
+      "text": "Daniel Ripley\n& Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1093.6289887704336,
+        736.8,
+        1268.7572423596305,
+        753.84
+      ],
+      "text": "INCORPORATED"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        952.6292923951671,
+        856.8,
+        1409.756938734897,
+        888.72
+      ],
+      "text": "MANAGING AGENTS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1046.0440289978678,
+        1089.3600000000001,
+        1314.5870191897654,
+        1115.52
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        484.1904670931059,
+        1376.16,
+        1179.2429122956644,
+        1479.36
+      ],
+      "text": "ENGINEERING INSTRUMENTS\nDRAFTING SUPPLIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        543.2816261549397,
+        1612.5600000000002,
+        1116.4463670220327,
+        1770.0
+      ],
+      "text": "Southern Blue Print\n& Supply Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        556.5430083866382,
+        1779.36,
+        1101.2347815209666,
+        1850.64
+      ],
+      "text": "51012 Travis Street Preston 6004\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        406.182336318408,
+        1976.16,
+        1255.4958601279318,
+        2079.3599999999997
+      ],
+      "text": "PHOTO-PRINTS\nCOMPLETE BLUE PRINTING SERVICE"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        206.09148088130775,
+        2289.36,
+        270.83822942430703,
+        2321.2799999999997
+      ],
+      "text": "[48]"
+    }
+  ],
+  "raw_text": "<x_0.5596><y_0.0961>TEXAS STAR\nLINE<x_0.8047><y_0.1516><class_Title>\n\n<x_0.293><y_0.218>THIS SPACE\nCLEANED<x_0.3584><y_0.2437><class_Caption>\n\n<x_0.2227><y_0.275>PANTITORIUM LAUNDRY\nKLASSY KLEANERS & DYERS<x_0.4248><y_0.3008><class_Caption>\n\n<x_0.5605><y_0.2172>Daniel Ripley\n& Company<x_0.8086><y_0.2969><class_Caption>\n\n<x_0.6377><y_0.307>INCORPORATED<x_0.7275><y_0.3141><class_Caption>\n\n<x_0.5654><y_0.357>MANAGING AGENTS<x_0.7998><y_0.3703><class_Section-header>\n\n<x_0.6133><y_0.4539>HOUSTON, TEXAS<x_0.751><y_0.4648><class_Caption>\n\n<x_0.3252><y_0.5734>ENGINEERING INSTRUMENTS\nDRAFTING SUPPLIES<x_0.6816><y_0.6164><class_Text>\n\n<x_0.3555><y_0.6719>Southern Blue Print\n& Supply Company<x_0.6494><y_0.7375><class_Text>\n\n<x_0.3623><y_0.7414>51012 Travis Street Preston 6004\nHouston, Texas<x_0.6416><y_0.7711><class_Text>\n\n<x_0.2852><y_0.8234>PHOTO-PRINTS\nCOMPLETE BLUE PRINTING SERVICE<x_0.7207><y_0.8664><class_Text>\n\n<x_0.1826><y_0.9539>[48]<x_0.2158><y_0.9672><class_Page-footer>",
+  "elapsed_sec": 2.543513685464859,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 384,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

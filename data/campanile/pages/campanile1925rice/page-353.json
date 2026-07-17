@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        558.4932116560057,
+        320.64,
+        1046.0440289978678,
+        403.20000000000005
+      ],
+      "text": "SARGENT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        769.8952460554373,
+        425.52000000000004,
+        1015.6208579957357,
+        474.47999999999996
+      ],
+      "text": "HARDWARE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        828.9864051172708,
+        778.0799999999999,
+        1047.9942322672352,
+        1035.1200000000001
+      ],
+      "text": "The right Hardware for your new home"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        539.3812196162046,
+        1132.56,
+        697.5427047619047,
+        1274.88
+      ],
+      "text": "T"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        718.4098797441364,
+        1136.16,
+        1051.6996184790335,
+        1434.48
+      ],
+      "text": "HE right Hardware will beautify your dwelling, make it a better house to live in and add to its selling value."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        537.4310163468372,
+        1453.2,
+        1049.7494152096658,
+        1811.2800000000002
+      ],
+      "text": "SARGENT HARDWARE is right in every respect. Designs to harmonize with every style and period of architecture. Before you build, let us show you Sargent designs."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        259.5270504619758,
+        2013.84,
+        1333.5039909026298,
+        2068.08
+      ],
+      "text": "PEDEN IRON & STEEL CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        322.3235957356077,
+        2109.36,
+        493.74646311300637,
+        2137.44
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1019.3262442075338,
+        2107.44,
+        1272.6576488983653,
+        2135.52
+      ],
+      "text": "SAN ANTONIO"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1346.960393461265,
+        2304.48,
+        1419.3129347547974,
+        2334.48
+      ],
+      "text": "[ 19 ]"
+    }
+  ],
+  "raw_text": "<x_0.3633><y_0.1336>SARGENT<x_0.6133><y_0.168><class_Caption>\n\n<x_0.4717><y_0.1773>HARDWARE<x_0.5977><y_0.1977><class_Caption>\n\n<x_0.502><y_0.3242>The right Hardware for your new home<x_0.6143><y_0.4313><class_Caption>\n\n<x_0.3535><y_0.4719>T<x_0.4346><y_0.5312><class_Caption>\n\n<x_0.4453><y_0.4734>HE right Hardware will beautify your dwelling, make it a better house to live in and add to its selling value.<x_0.6162><y_0.5977><class_Text>\n\n<x_0.3525><y_0.6055>SARGENT HARDWARE is right in every respect. Designs to harmonize with every style and period of architecture. Before you build, let us show you Sargent designs.<x_0.6152><y_0.7547><class_Text>\n\n<x_0.21><y_0.8391>PEDEN IRON & STEEL CO.<x_0.7607><y_0.8617><class_Caption>\n\n<x_0.2422><y_0.8789>HOUSTON<x_0.3301><y_0.8906><class_Caption>\n\n<x_0.5996><y_0.8781>SAN ANTONIO<x_0.7295><y_0.8898><class_Caption>\n\n<x_0.7676><y_0.9602>[ 19 ]<x_0.8047><y_0.9727><class_Page-footer>",
+  "elapsed_sec": 2.8724244236946106,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 353,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        251.69559883381925,
+        382.55999999999995,
+        845.929889212828,
+        2126.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1084.0526553935858,
+        568.08,
+        1388.6781760932943,
+        613.2
+      ],
+      "text": "EDWARD VANDIVER BROWN Waco, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        927.8394402332362,
+        828.72,
+        1194.4355265306124,
+        873.8399999999999
+      ],
+      "text": "M.JUD TERRY CAMPBELL Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1084.0526553935858,
+        1072.56,
+        1350.6487416909622,
+        1117.44
+      ],
+      "text": "NORA LOUISE CABANISS Lockhart, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        925.8892128279883,
+        1295.52,
+        1228.7595288629739,
+        1340.6399999999999
+      ],
+      "text": "WILLIAM NATHANIEL BUSH Waxahachie, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1082.1024279883381,
+        1498.08,
+        1303.0631930029156,
+        1563.84
+      ],
+      "text": "HELENE DEMETRIOS CARANAGNOSTIS Galveston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1594><x_0.5215><y_0.8859><class_Picture>\n\n<x_0.6436><y_0.2367>EDWARD VANDIVER BROWN Waco, Texas<x_0.7998><y_0.2555><class_Text>\n\n<x_0.5635><y_0.3453>M.JUD TERRY CAMPBELL Galveston, Texas<x_0.7002><y_0.3641><class_Text>\n\n<x_0.6436><y_0.4469>NORA LOUISE CABANISS Lockhart, Texas<x_0.7803><y_0.4656><class_Text>\n\n<x_0.5625><y_0.5398>WILLIAM NATHANIEL BUSH Waxahachie, Texas<x_0.7178><y_0.5586><class_Text>\n\n<x_0.6426><y_0.6242>HELENE DEMETRIOS CARANAGNOSTIS Galveston, Texas<x_0.7559><y_0.6516><class_Text>",
+  "elapsed_sec": 0.9261249005794525,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 73,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

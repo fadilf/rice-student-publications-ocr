@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        426.4592980972516,
+        427.44,
+        1250.9735261451726,
+        1588.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        738.6748324171951,
+        1593.8400000000001,
+        1239.6627822410146,
+        1606.8
+      ],
+      "text": "REPRODUCTION FROM PAINTING BY FLORENCE ELAINE STOCKWELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        258.94328062015506,
+        1957.44,
+        1439.5509288231149,
+        2176.8
+      ],
+      "text": "Military"
+    }
+  ],
+  "raw_text": "<x_0.292><y_0.1781><x_0.7148><y_0.6617><class_Picture>\n\n<x_0.4521><y_0.6641>REPRODUCTION FROM PAINTING BY FLORENCE ELAINE STOCKWELL<x_0.709><y_0.6695><class_Caption>\n\n<x_0.2061><y_0.8156>Military<x_0.8115><y_0.907><class_Caption>",
+  "elapsed_sec": 9.11194583773613,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 165,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

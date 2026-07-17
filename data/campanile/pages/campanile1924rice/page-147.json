@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.34785459729156,
+        335.52000000000004,
+        1383.223868852459,
+        1126.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        522.0439743406986,
+        1246.8,
+        1063.0616108339273,
+        1299.36
+      ],
+      "text": "P. A. L. S. Country Fair"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.90784889522453,
+        1329.36,
+        1385.174888096935,
+        1621.9199999999998
+      ],
+      "text": "Raucous cries from flashy ballyhoo men resounded from the Rice Commons -scene of many noisy entertainments-on Wednesday, April 2. The cause for all the fuss was the very lively annual P. A. L. s. Country Fair which contained all the freaks and other acts common to the typical small village show. Vivid hand-bills announcing the list of startling and stupendous attractions had aroused the college to a pitch of interest which was more than satisfied when the doors were opened at 7:30."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.66376621525308,
+        1627.44,
+        1381.272849607983,
+        1783.2
+      ],
+      "text": "Very popular features included the cat and poultry show (terms to be used in a literal sense), a roulette wheel, and a Crazy House. The mysterious and spooky horrors in this exhibit vied in interest with the \"For Men Only\" specialty. Though a great drawing card, this feature proved to be a pair of trousers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        188.61478545972918,
+        1788.7199999999998,
+        1387.1259073414112,
+        1903.2
+      ],
+      "text": "Participants in the Fair were dressed in the correct circus costume, and during the evening the \"barkers,\" farm girls, and actresses mingled with the visitors in the popular jitney dance. The Rice Troubadours furnished the music."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.56580470420528,
+        1908.72,
+        1388.8818246614399,
+        2062.56
+      ],
+      "text": "To leave the audience in a serious frame of mind, a heart-rending melodrama, fresh from the facile pen of Sybil Denniston, was presented. Miss Ethel Mac- Kenzie, general chairman, and her committee staged a most happy entertainment, and think--only $00.10 to get in--but--think again--$4.00 to get out!"
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.1398><x_0.7871><y_0.4695><class_Picture>\n\n<x_0.3457><y_0.5195>P. A. L. S. Country Fair<x_0.623><y_0.5414><class_Section-header>\n\n<x_0.1729><y_0.5539>Raucous cries from flashy ballyhoo men resounded from the Rice Commons -scene of many noisy entertainments-on Wednesday, April 2. The cause for all the fuss was the very lively annual P. A. L. s. Country Fair which contained all the freaks and other acts common to the typical small village show. Vivid hand-bills announcing the list of startling and stupendous attractions had aroused the college to a pitch of interest which was more than satisfied when the doors were opened at 7:30.<x_0.7881><y_0.6758><class_Text>\n\n<x_0.1738><y_0.6781>Very popular features included the cat and poultry show (terms to be used in a literal sense), a roulette wheel, and a Crazy House. The mysterious and spooky horrors in this exhibit vied in interest with the \"For Men Only\" specialty. Though a great drawing card, this feature proved to be a pair of trousers.<x_0.7861><y_0.743><class_Text>\n\n<x_0.1748><y_0.7453>Participants in the Fair were dressed in the correct circus costume, and during the evening the \"barkers,\" farm girls, and actresses mingled with the visitors in the popular jitney dance. The Rice Troubadours furnished the music.<x_0.7891><y_0.793><class_Text>\n\n<x_0.1758><y_0.7953>To leave the audience in a serious frame of mind, a heart-rending melodrama, fresh from the facile pen of Sybil Denniston, was presented. Miss Ethel Mac- Kenzie, general chairman, and her committee staged a most happy entertainment, and think--only $00.10 to get in--but--think again--$4.00 to get out!<x_0.79><y_0.8594><class_Text>",
+  "elapsed_sec": 1.5841094553470612,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 147,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

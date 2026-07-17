@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        647.8847156094084,
+        281.28,
+        979.3628852459017,
+        339.36
+      ],
+      "text": "The May Fete"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.73477405559512,
+        376.8,
+        693.5385659301497,
+        789.36
+      ],
+      "text": "Postponed once because of in- clement weather, the May Fete of 1923 was finally staged in the late afternoon of May the eighth. The lawn adjacent to the Ad- ministration Building was the scene of the stately affair, which, with its color and beauty, proved to be one of the most successful festivals in the annals of Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.78375481111902,
+        817.44,
+        697.2455024946544,
+        1250.64
+      ],
+      "text": "A resounding flare of the trumpets announced the approach of His Majesty, Walter Leslie Cole- man, who ascended his throne, being followed by a retinue of lovely maids, the Princess, and the Dukes and Duchesses, rep-resentative of each class. Then Her Most Gracious Majesty, the Queen, Miss Geane King, was crowned."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.4906913756237,
+        1258.08,
+        1409.9528325017818,
+        1374.48
+      ],
+      "text": "Miss Maud Micheaux, of the College Women’s Club, presented Miss Tannie Lee Oliphint with a silver loving cup as the best all round girl. Dancing closed the program."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        735.4854796863863,
+        373.2,
+        1413.6597690662866,
+        1224.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.3927298645759,
+        1406.1599999999999,
+        1411.903851746258,
+        2120.6400000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4102><y_0.1172>The May Fete<x_0.5801><y_0.1414><class_Title>\n\n<x_0.1846><y_0.157>Postponed once because of in- clement weather, the May Fete of 1923 was finally staged in the late afternoon of May the eighth. The lawn adjacent to the Ad- ministration Building was the scene of the stately affair, which, with its color and beauty, proved to be one of the most successful festivals in the annals of Rice.<x_0.4336><y_0.3289><class_Text>\n\n<x_0.1836><y_0.3406>A resounding flare of the trumpets announced the approach of His Majesty, Walter Leslie Cole- man, who ascended his throne, being followed by a retinue of lovely maids, the Princess, and the Dukes and Duchesses, rep-resentative of each class. Then Her Most Gracious Majesty, the Queen, Miss Geane King, was crowned.<x_0.4355><y_0.5211><class_Text>\n\n<x_0.1855><y_0.5242>Miss Maud Micheaux, of the College Women’s Club, presented Miss Tannie Lee Oliphint with a silver loving cup as the best all round girl. Dancing closed the program.<x_0.8008><y_0.5727><class_Caption>\n\n<x_0.4551><y_0.1555><x_0.8027><y_0.5102><class_Picture>\n\n<x_0.1875><y_0.5859><x_0.8018><y_0.8836><class_Picture>",
+  "elapsed_sec": 1.8957126140594482,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 129,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

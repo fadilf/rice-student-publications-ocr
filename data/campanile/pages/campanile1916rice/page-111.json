@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        391.9402105263158,
+        598.08,
+        1292.68734877193,
+        1833.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        395.64538385964903,
+        1869.3600000000001,
+        1288.7871663157896,
+        1921.9199999999998
+      ],
+      "text": "PHILIP HECHMAN ARBUCKLE<br> Instructor in Physical Education and Director of Athletics; Coach of Football and Baseball."
+    }
+  ],
+  "raw_text": "<x_0.2725><y_0.2492><x_0.7344><y_0.7641><class_Picture>\n\n<x_0.2744><y_0.7789>PHILIP HECHMAN ARBUCKLE<br> Instructor in Physical Education and Director of Athletics; Coach of Football and Baseball.<x_0.7324><y_0.8008><class_Caption>",
+  "elapsed_sec": 1.7699195444583893,
+  "image_size": [
+    1670,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 111,
+  "render_size": [
+    1670,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

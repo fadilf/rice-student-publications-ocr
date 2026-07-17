@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        434.6553040511727,
+        133.2,
+        929.8119141435677,
+        183.84
+      ],
+      "text": "# CAPAHILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        70.94239431414354,
+        343.2,
+        1257.4460633972992,
+        1094.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        147.000321819474,
+        1128.72,
+        1181.1931155650318,
+        1156.8
+      ],
+      "text": "_Top Row:_ Lawrence, Henry, Herting, Nicholson (coach), Hyde, Appling, Watson."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        215.64747690120825,
+        1155.1200000000001,
+        1110.7907775408669,
+        1183.2
+      ],
+      "text": "_Middle Row:_ Reynolds, Harding, Wharton, McKinnon, Hart, Buccholtz."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        455.5224790334044,
+        1181.28,
+        874.621161620469,
+        1205.52
+      ],
+      "text": "Adams, Allen, DaCamera, Putney."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.6972736318408,
+        1207.44,
+        1105.1351880597015,
+        1233.84
+      ],
+      "text": "_Bottom Row:_ Kendrick, Ogg, Murray (captain), Cummings, Schroeder."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        590.8665859275053,
+        1434.48,
+        741.2272579957356,
+        1458.72
+      ],
+      "text": "RECORD"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        278.4440221748401,
+        1494.48,
+        1034.5378297086,
+        1526.16
+      ],
+      "text": "Terrill Preparatory School, Dallas, 7; Freshmen 23."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        276.68883923240935,
+        1533.84,
+        844.197990618337,
+        1565.52
+      ],
+      "text": "San Marcos Academy 0; Freshmen 47."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        278.4440221748401,
+        1573.1999999999998,
+        1074.5169967306326,
+        1604.8799999999999
+      ],
+      "text": "South Park Junior College, Beaumont, 6; Freshmen 7."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        280.3942254442075,
+        1612.5600000000002,
+        990.8532764747689,
+        1644.48
+      ],
+      "text": "West Texas Military Academy 0; Freshman 111."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        478.53487761194026,
+        1691.28,
+        804.2188235963041,
+        1715.52
+      ],
+      "text": "Total Freshmen 188"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        478.53487761194026,
+        1730.6399999999999,
+        802.2686203269368,
+        1762.5600000000002
+      ],
+      "text": "Total Opponents 13"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1346.960393461265,
+        138.72,
+        1527.9392568585645,
+        2266.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2998><y_0.0555># CAPAHILE<x_0.5537><y_0.0766><class_Title>\n\n<x_0.1133><y_0.143><x_0.7217><y_0.4562><class_Picture>\n\n<x_0.1523><y_0.4703>_Top Row:_ Lawrence, Henry, Herting, Nicholson (coach), Hyde, Appling, Watson.<x_0.6826><y_0.482><class_Caption>\n\n<x_0.1875><y_0.4813>_Middle Row:_ Reynolds, Harding, Wharton, McKinnon, Hart, Buccholtz.<x_0.6465><y_0.493><class_Caption>\n\n<x_0.3105><y_0.4922>Adams, Allen, DaCamera, Putney.<x_0.5254><y_0.5023><class_Caption>\n\n<x_0.1865><y_0.5031>_Bottom Row:_ Kendrick, Ogg, Murray (captain), Cummings, Schroeder.<x_0.6436><y_0.5141><class_Caption>\n\n<x_0.3799><y_0.5977>RECORD<x_0.457><y_0.6078><class_Section-header>\n\n<x_0.2197><y_0.6227>Terrill Preparatory School, Dallas, 7; Freshmen 23.<x_0.6074><y_0.6359><class_List-item>\n\n<x_0.2188><y_0.6391>San Marcos Academy 0; Freshmen 47.<x_0.5098><y_0.6523><class_List-item>\n\n<x_0.2197><y_0.6555>South Park Junior College, Beaumont, 6; Freshmen 7.<x_0.6279><y_0.6687><class_List-item>\n\n<x_0.2207><y_0.6719>West Texas Military Academy 0; Freshman 111.<x_0.585><y_0.6852><class_List-item>\n\n<x_0.3223><y_0.7047>Total Freshmen 188<x_0.4893><y_0.7148><class_Text>\n\n<x_0.3223><y_0.7211>Total Opponents 13<x_0.4883><y_0.7344><class_Text>\n\n<x_0.7676><y_0.0578><x_0.8604><y_0.9445><class_Picture>",
+  "elapsed_sec": 2.150104194879532,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 251,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

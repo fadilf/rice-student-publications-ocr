@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        335.4078896551724,
+        298.08,
+        1627.0964965517244,
+        1972.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.1636965517242,
+        2000.64,
+        1628.8523034482757,
+        2023.1999999999998
+      ],
+      "text": "Any football game. Everything here but Nigger Jack, Captain Jones, the Hibernian Terror, in a milder moment."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        331.5060965517241,
+        2062.56,
+        1630.8032,
+        2139.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1242><x_0.8809><y_0.8219><class_Picture>\n\n<x_0.2197><y_0.8336>Any football game. Everything here but Nigger Jack, Captain Jones, the Hibernian Terror, in a milder moment.<x_0.8818><y_0.843><class_Caption>\n\n<x_0.2168><y_0.8594><x_0.8828><y_0.8914><class_Picture>",
+  "elapsed_sec": 0.8583885431289673,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 142,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

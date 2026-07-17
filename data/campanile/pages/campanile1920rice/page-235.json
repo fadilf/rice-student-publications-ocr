@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.20959533527696,
+        436.8,
+        737.3022227405247,
+        1098.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        921.9887580174928,
+        414.47999999999996,
+        1365.860515451895,
+        1093.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        202.1598227405248,
+        1117.44,
+        712.5343346938776,
+        1183.2
+      ],
+      "text": "\"Miss Rice, I should like to hold you for a few moments after class.\" So would we, Edgar. So would we!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        870.6977772594753,
+        1119.36,
+        1383.0225166180758,
+        1185.1200000000001
+      ],
+      "text": "This poor boob went to classes bare- footed on a two dollar bet. His full name is Jack S. Meyer."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        358.37303790087464,
+        1216.8,
+        1226.8093014577262,
+        2051.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.182><x_0.4658><y_0.4578><class_Picture>\n\n<x_0.5605><y_0.1727><x_0.7881><y_0.4555><class_Picture>\n\n<x_0.1914><y_0.4656>\"Miss Rice, I should like to hold you for a few moments after class.\" So would we, Edgar. So would we!<x_0.4531><y_0.493><class_Caption>\n\n<x_0.5342><y_0.4664>This poor boob went to classes bare- footed on a two dollar bet. His full name is Jack S. Meyer.<x_0.7969><y_0.4938><class_Caption>\n\n<x_0.2715><y_0.507><x_0.7168><y_0.8547><class_Picture>",
+  "elapsed_sec": 6.297663062810898,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 235,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

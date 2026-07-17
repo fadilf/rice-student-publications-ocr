@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        495.7640752532561,
+        399.35999999999996,
+        1084.2493545586108,
+        448.08
+      ],
+      "text": "THE HIKING CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.79198842257597,
+        508.08,
+        1360.4492735166425,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        419.49700723589007,
+        1194.48,
+        1128.1370535455862,
+        1250.64
+      ],
+      "text": "TOP ROW: HODGES, MACMASTER, TURNBULL<br> MIDDLE ROW: WAGGAMAN, GOMPERTS, HIRSCH, FOOTE, SNODDY, MILNES<br> BOTTOM ROW: BAYER, SULLIVAN, REDIELD, JOHN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        651.8092272069464,
+        1432.56,
+        912.7947438494934,
+        1471.9199999999998
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.44862518089724,
+        1516.8,
+        564.2288856729378,
+        1548.72
+      ],
+      "text": "_Captain, Ruth Sullivan_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        916.6958726483357,
+        1518.72,
+        1366.3009667149058,
+        1550.64
+      ],
+      "text": "_Secretary, Helen MacMaster_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        655.7103560057888,
+        1719.3600000000001,
+        918.6464370477569,
+        1756.8
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.39918958031836,
+        1803.8400000000001,
+        598.5588191027496,
+        2066.16
+      ],
+      "text": "Robbie Elizabeth Bayer<br> Frances Foote<br> Anna Raymond Gomperts<br> Frances Barbara Gross<br> Tillie Pauline Hirsch<br> Carrie Hodges<br> Isabel Mary John"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1049.9194211287988,
+        1805.52,
+        1347.1854356005788,
+        2064.48
+      ],
+      "text": "Helen MacMaster<br> Jean Milnes<br> Helen Redfield<br> Elizabeth Snobby<br> Ruth Sullivan<br> Pender Turnbull<br> Adele Waggaman"
+    }
+  ],
+  "raw_text": "<x_0.3389><y_0.1664>THE HIKING CLUB<x_0.6406><y_0.1867><class_Title>\n\n<x_0.1846><y_0.2117><x_0.7822><y_0.4789><class_Picture>\n\n<x_0.2998><y_0.4977>TOP ROW: HODGES, MACMASTER, TURNBULL<br> MIDDLE ROW: WAGGAMAN, GOMPERTS, HIRSCH, FOOTE, SNODDY, MILNES<br> BOTTOM ROW: BAYER, SULLIVAN, REDIELD, JOHN<x_0.6631><y_0.5211><class_Caption>\n\n<x_0.4189><y_0.5969>OFFICERS<x_0.5527><y_0.6133><class_Section-header>\n\n<x_0.1875><y_0.632>_Captain, Ruth Sullivan_<x_0.374><y_0.6453><class_Text>\n\n<x_0.5547><y_0.6328>_Secretary, Helen MacMaster_<x_0.7852><y_0.6461><class_Text>\n\n<x_0.4209><y_0.7164>MEMBERS<x_0.5557><y_0.732><class_Section-header>\n\n<x_0.1885><y_0.7516>Robbie Elizabeth Bayer<br> Frances Foote<br> Anna Raymond Gomperts<br> Frances Barbara Gross<br> Tillie Pauline Hirsch<br> Carrie Hodges<br> Isabel Mary John<x_0.3916><y_0.8609><class_Text>\n\n<x_0.623><y_0.7523>Helen MacMaster<br> Jean Milnes<br> Helen Redfield<br> Elizabeth Snobby<br> Ruth Sullivan<br> Pender Turnbull<br> Adele Waggaman<x_0.7754><y_0.8602><class_Text>",
+  "elapsed_sec": 2.176657348871231,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 101,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

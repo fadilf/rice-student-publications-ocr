@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        393.2528995215311,
+        2056.8,
+        1265.7661244019137,
+        2154.48
+      ],
+      "text": "# Solohonores"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.47961722488043,
+        0.0,
+        1448.5394066985648,
+        2236.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2617><y_0.857># Solohonores<x_0.709><y_0.8977><class_Caption>\n\n<x_0.168><y_0.0><x_0.8027><y_0.932><class_Picture>",
+  "elapsed_sec": 1.542087882757187,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 107,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.74801062416995,
+        99.36,
+        1615.7649136786188,
+        438.71999999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        817.7542682602921,
+        538.08,
+        1088.243213811421,
+        590.64
+      ],
+      "text": "_What is a_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        901.6116918990705,
+        676.8,
+        1509.090470119522,
+        729.36
+      ],
+      "text": "Well Dressed Man?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        813.8539229747676,
+        845.52,
+        1518.646316069057,
+        1035.1200000000001
+      ],
+      "text": "To be well dressed a man doesn’t need the profile of a Barrymore, the bearing of a West Pointer, the income of a bank director."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        815.8040956175298,
+        1102.56,
+        1522.3516440903054,
+        1404.48
+      ],
+      "text": "Good looks are not necessary as long as a man has good taste, and as far as income goes ... well, many of our best dressed patrons are young men whose salaries must go a long ways."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        821.6546135458167,
+        1460.64,
+        1529.9573173970782,
+        1816.8
+      ],
+      "text": "Foley Bros. clothes, though very moderately priced, possess the same elements to be found in custom tailored garments ... style that is clean cut, fabrics having true worth and pleasing pattern ... tailoring that is perfect in every particular."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        353.0281274900398,
+        1783.2,
+        690.2129774236387,
+        1863.84
+      ],
+      "text": "TWO PANTS SUMMER SUITS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.68362815405044,
+        1910.64,
+        768.2198831341302,
+        1963.1999999999998
+      ],
+      "text": "$2475 and $3375"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        341.7171261620186,
+        2085.12,
+        1581.4418751660028,
+        2118.7200000000003
+      ],
+      "text": "IF YOU WEAR FOLEY BROS. CLOTHES YOU ARE A WELL DRESSED MAN"
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.0414><x_0.876><y_0.1828><class_Picture>\n\n<x_0.4668><y_0.2242>_What is a_<x_0.6055><y_0.2461><class_Title>\n\n<x_0.5098><y_0.282>Well Dressed Man?<x_0.8213><y_0.3039><class_Section-header>\n\n<x_0.4648><y_0.3523>To be well dressed a man doesn’t need the profile of a Barrymore, the bearing of a West Pointer, the income of a bank director.<x_0.8262><y_0.4313><class_Text>\n\n<x_0.4658><y_0.4594>Good looks are not necessary as long as a man has good taste, and as far as income goes ... well, many of our best dressed patrons are young men whose salaries must go a long ways.<x_0.8281><y_0.5852><class_Text>\n\n<x_0.4688><y_0.6086>Foley Bros. clothes, though very moderately priced, possess the same elements to be found in custom tailored garments ... style that is clean cut, fabrics having true worth and pleasing pattern ... tailoring that is perfect in every particular.<x_0.832><y_0.757><class_Text>\n\n<x_0.2285><y_0.743>TWO PANTS SUMMER SUITS<x_0.4014><y_0.7766><class_Caption>\n\n<x_0.2314><y_0.7961>$2475 and $3375<x_0.4414><y_0.818><class_Caption>\n\n<x_0.2227><y_0.8688>IF YOU WEAR FOLEY BROS. CLOTHES YOU ARE A WELL DRESSED MAN<x_0.8584><y_0.8828><class_Caption>",
+  "elapsed_sec": 1.347260981798172,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 370,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

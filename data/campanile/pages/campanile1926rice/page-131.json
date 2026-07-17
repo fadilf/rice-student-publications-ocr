@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        226.98399999999998,
+        86.16,
+        1333.5797573033708,
+        157.44000000000003
+      ],
+      "text": "620 Rice Bushtube 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.31470561797755,
+        200.64,
+        1367.7098696629214,
+        674.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        565.9447730337079,
+        710.64,
+        990.7183999999999,
+        746.16
+      ],
+      "text": "THE MAY FETE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.55944269662922,
+        764.88,
+        764.0944539325842,
+        1038.72
+      ],
+      "text": "Spring, 1925, marked the return to the established custom of having male attendants in the May Court. On the banks of the bayou, surrounded by dukes and duchesses, Her Majesty, Allie May Autry, was crowned Queen of the May."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.55944269662922,
+        1042.56,
+        762.1441617977528,
+        1387.4399999999998
+      ],
+      "text": "The retinue that awaited Her Highness as she entered the flower arbor at the entrance to the court was most impressive with its background of moss and trees and its appearance of regal pomp. The Court had entered singly and in pairs at the summons of the herald, Mr. Travis Calvin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        802.1251505617977,
+        766.8000000000001,
+        1373.5607460674157,
+        1111.92
+      ],
+      "text": "His Majesty, the King, Mr. Jack Glenn, entered alone and ascended the throne to greet his retinue. The Duke and Duchess of the House of Freshmen, Mr. George Murray and Miss Jane Dickson, followed His Highness, the King. These two were followed by the Freshmen Maids of Honor."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        804.0754426966291,
+        1119.36,
+        1375.316008988764,
+        1308.72
+      ],
+      "text": "The herald proclaimed next the Duke and Duchess ofthe House of Sophomore, Mr. William McVey and Miss Celeste Jones. Maids of Honor attended these two."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        806.0257348314607,
+        1318.0800000000002,
+        1371.6104539325843,
+        1385.52
+      ],
+      "text": "There followed then in order the Duke and Duchesss of the House of"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.60915056179775,
+        1438.08,
+        1379.216593258427,
+        2011.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1885><y_0.0359>620 Rice Bushtube 20<x_0.7559><y_0.0656><class_Title>\n\n<x_0.1738><y_0.0836><x_0.7734><y_0.2812><class_Picture>\n\n<x_0.3623><y_0.2961>THE MAY FETE<x_0.5801><y_0.3109><class_Section-header>\n\n<x_0.1729><y_0.3187>Spring, 1925, marked the return to the established custom of having male attendants in the May Court. On the banks of the bayou, surrounded by dukes and duchesses, Her Majesty, Allie May Autry, was crowned Queen of the May.<x_0.4639><y_0.4328><class_Text>\n\n<x_0.1729><y_0.4344>The retinue that awaited Her Highness as she entered the flower arbor at the entrance to the court was most impressive with its background of moss and trees and its appearance of regal pomp. The Court had entered singly and in pairs at the summons of the herald, Mr. Travis Calvin.<x_0.4629><y_0.5781><class_Text>\n\n<x_0.4834><y_0.3195>His Majesty, the King, Mr. Jack Glenn, entered alone and ascended the throne to greet his retinue. The Duke and Duchess of the House of Freshmen, Mr. George Murray and Miss Jane Dickson, followed His Highness, the King. These two were followed by the Freshmen Maids of Honor.<x_0.7764><y_0.4633><class_Text>\n\n<x_0.4844><y_0.4664>The herald proclaimed next the Duke and Duchess ofthe House of Sophomore, Mr. William McVey and Miss Celeste Jones. Maids of Honor attended these two.<x_0.7773><y_0.5453><class_Text>\n\n<x_0.4854><y_0.5492>There followed then in order the Duke and Duchesss of the House of<x_0.7754><y_0.5773><class_Text>\n\n<x_0.1719><y_0.5992><x_0.7793><y_0.8383><class_Picture>",
+  "elapsed_sec": 2.0521001517772675,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 131,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

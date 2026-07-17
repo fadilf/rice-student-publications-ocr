@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 153,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "The stands always expected to see the megaphones of the cheer leader hoisted into use after every spectacular play and were seldom disappointed. For the girls a football game is a very pleasant way to spend an afternoon, but for the bench of coaches it is several hours of anxious watching.\n"
+    }
+  ],
+  "raw_text": "The stands always expected to see the megaphones of the cheer leader hoisted into use after every spectacular play and were seldom disappointed. For the girls a football game is a very pleasant way to spend an afternoon, but for the bench of coaches it is several hours of anxious watching.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

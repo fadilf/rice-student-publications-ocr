@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        612.0194923857869,
+        812.8779999999999,
+        1155.6636171138507,
+        848.936
+      ],
+      "text": "1922 FOOTBALL SCHEDULE"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        492.82689485134154,
+        928.312,
+        1030.7670833937636,
+        964.1279999999999
+      ],
+      "text": "Oct. 7-Daniel Baker, at Houston."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        491.05670775924585,
+        1002.1220000000001,
+        1094.100443799855,
+        1039.874
+      ],
+      "text": "Oct. 14-Baylor University, at Houston."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        489.0898332124729,
+        1075.69,
+        1144.0590572878898,
+        1113.684
+      ],
+      "text": "Oct. 21-Oklahoma A. & M., at Stillwater."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        489.0898332124729,
+        1149.5,
+        1203.6553560551124,
+        1189.188
+      ],
+      "text": "Oct. 28-Southwestern University, at Houston."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        491.05670775924585,
+        1225.004,
+        1147.7961189267585,
+        1262.998
+      ],
+      "text": "Nov. 4-University of Texas, at Houston."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        489.0898332124729,
+        1296.8780000000002,
+        1176.709174764322,
+        1336.566
+      ],
+      "text": "Nov. 11-University of Arkansas, at Houston."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        487.1229586656999,
+        1370.688,
+        1151.7298680203046,
+        1410.376
+      ],
+      "text": "Nov. 18-Texas A. & M, at College Station."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        487.1229586656999,
+        1444.498,
+        1149.7629934735317,
+        1484.186
+      ],
+      "text": "Nov. 30-University of Arizona, at Houston."
+    }
+  ],
+  "raw_text": "<x_0.3965><y_0.3359>1922 FOOTBALL SCHEDULE<x_0.6729><y_0.3508><class_Title>\n\n<x_0.3359><y_0.3836>Oct. 7-Daniel Baker, at Houston.<x_0.6094><y_0.3984><class_List-item>\n\n<x_0.335><y_0.4141>Oct. 14-Baylor University, at Houston.<x_0.6416><y_0.4297><class_List-item>\n\n<x_0.334><y_0.4445>Oct. 21-Oklahoma A. & M., at Stillwater.<x_0.667><y_0.4602><class_List-item>\n\n<x_0.334><y_0.475>Oct. 28-Southwestern University, at Houston.<x_0.6973><y_0.4914><class_List-item>\n\n<x_0.335><y_0.5062>Nov. 4-University of Texas, at Houston.<x_0.6689><y_0.5219><class_List-item>\n\n<x_0.334><y_0.5359>Nov. 11-University of Arkansas, at Houston.<x_0.6836><y_0.5523><class_List-item>\n\n<x_0.333><y_0.5664>Nov. 18-Texas A. & M, at College Station.<x_0.6709><y_0.5828><class_List-item>\n\n<x_0.333><y_0.5969>Nov. 30-University of Arizona, at Houston.<x_0.6699><y_0.6133><class_List-item>",
+  "elapsed_sec": 2.4877207279205322,
+  "image_size": [
+    1630,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.61",
+  "page": 200,
+  "render_size": [
+    1630,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.61",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

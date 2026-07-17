@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        326.79858031228787,
+        247.44,
+        704.1095071283096,
+        660.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1069.909914460285,
+        245.52,
+        1450.927618737271,
+        658.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        477.41080135777327,
+        656.16,
+        543.9377021045485,
+        674.88
+      ],
+      "text": "**CRAIN**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1222.277977460964,
+        658.08,
+        1317.4836301425662,
+        673.2
+      ],
+      "text": "**HERTING**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        803.2170308214528,
+        780.0,
+        1027.9648010862186,
+        813.84
+      ],
+      "text": "_Texas University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.09180285132385,
+        838.08,
+        1500.4813805838426,
+        914.88
+      ],
+      "text": "The defeat sustained at the hands of the Texas University Longhorns October 22, came as an unpleasant surprise to the Owls and to the entire student body."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.09180285132385,
+        916.8000000000001,
+        1502.2372225390359,
+        1111.92
+      ],
+      "text": "A week of feverish enthusiasm on the campus and too much back-slapping had nourished the belief in the minds of the Rice players that they were unbeatable. However, Rufus King and his furiously charging teammates on the Texas eleven were not long in demonstrating their superiority over the Blue and Gray defense. Texas scored three touchdowns in the first half which proved an ample majority for victory."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        324.84764480651734,
+        1113.84,
+        1500.4813805838426,
+        1183.2
+      ],
+      "text": "Good football was impossible in the second half after a driving rainstorm had made the field treacherous."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        323.09180285132385,
+        1436.16,
+        1494.6285740665312,
+        2026.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        717.3758685675493,
+        2053.2000000000003,
+        1115.561805295316,
+        2070.0
+      ],
+      "text": "HERTING GAINS AROUND TEXAS END"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1031><x_0.418><y_0.275><class_Picture>\n\n<x_0.6055><y_0.1023><x_0.8008><y_0.2742><class_Picture>\n\n<x_0.3018><y_0.2734>**CRAIN**<x_0.3359><y_0.2812><class_Caption>\n\n<x_0.6836><y_0.2742>**HERTING**<x_0.7324><y_0.2805><class_Caption>\n\n<x_0.4688><y_0.325>_Texas University_<x_0.584><y_0.3391><class_Section-header>\n\n<x_0.2227><y_0.3492>The defeat sustained at the hands of the Texas University Longhorns October 22, came as an unpleasant surprise to the Owls and to the entire student body.<x_0.8262><y_0.3812><class_Text>\n\n<x_0.2227><y_0.382>A week of feverish enthusiasm on the campus and too much back-slapping had nourished the belief in the minds of the Rice players that they were unbeatable. However, Rufus King and his furiously charging teammates on the Texas eleven were not long in demonstrating their superiority over the Blue and Gray defense. Texas scored three touchdowns in the first half which proved an ample majority for victory.<x_0.8271><y_0.4633><class_Text>\n\n<x_0.2236><y_0.4641>Good football was impossible in the second half after a driving rainstorm had made the field treacherous.<x_0.8262><y_0.493><class_Text>\n\n<x_0.2227><y_0.5984><x_0.8232><y_0.8445><class_Picture>\n\n<x_0.4248><y_0.8555>HERTING GAINS AROUND TEXAS END<x_0.6289><y_0.8625><class_Page-footer>",
+  "elapsed_sec": 1.3314719498157501,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 236,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

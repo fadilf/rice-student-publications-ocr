@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        233.5622453038674,
+        286.8,
+        1498.7805082872928,
+        365.52
+      ],
+      "text": "HUBBELL-SLACK & CO."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        464.00992707182326,
+        613.2,
+        1273.9915756906078,
+        686.16
+      ],
+      "text": "# COTTON EXPORTERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        349.66416795580113,
+        961.92,
+        585.9657281767957,
+        1008.72
+      ],
+      "text": "Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1222.4774453038674,
+        960.0,
+        1388.3373348066298,
+        1010.64
+      ],
+      "text": "Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        976.6145502762431,
+        1218.72,
+        1420.7287955801107,
+        1246.8
+      ],
+      "text": "WELCOME RICE STUDENTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        967.0532154696133,
+        1348.08,
+        1428.3388375690608,
+        1410.0
+      ],
+      "text": "Wolfman-Rauch"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1098.5703513812157,
+        1460.64,
+        1298.7729944751384,
+        1509.3600000000001
+      ],
+      "text": "_SHOES_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        887.0502099447514,
+        1599.36,
+        1186.3785281767955,
+        1631.28
+      ],
+      "text": "Phone Prston 5316"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1266.3815337016574,
+        1601.28,
+        1504.4392574585634,
+        1633.2
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        254.44107845303867,
+        1291.92,
+        805.0959116022099,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        307.9065016574586,
+        2038.08,
+        770.9482872928178,
+        2105.52
+      ],
+      "text": "IS HE A PEN PUSHER OR AN ENGINEER?--A CROSS BREED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        908.1241723756907,
+        1800.0,
+        1193.9885701657456,
+        1845.1200000000001
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        950.0769679558009,
+        1910.64,
+        1325.31057679558,
+        1972.56
+      ],
+      "text": "Electric"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        950.0769679558009,
+        1995.1200000000001,
+        1443.5589215469613,
+        2056.8
+      ],
+      "text": "Blue Print Co."
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1195>HUBBELL-SLACK & CO.<x_0.833><y_0.1523><class_Title>\n\n<x_0.3027><y_0.2555># COTTON EXPORTERS<x_0.7178><y_0.2859><class_Section-header>\n\n<x_0.2441><y_0.4008>Houston<x_0.3652><y_0.4203><class_Caption>\n\n<x_0.6914><y_0.4>Texas<x_0.7764><y_0.4211><class_Caption>\n\n<x_0.5654><y_0.5078>WELCOME RICE STUDENTS<x_0.793><y_0.5195><class_Text>\n\n<x_0.5605><y_0.5617>Wolfman-Rauch<x_0.7969><y_0.5875><class_Text>\n\n<x_0.6279><y_0.6086>_SHOES_<x_0.7305><y_0.6289><class_Text>\n\n<x_0.5195><y_0.6664>Phone Prston 5316<x_0.6729><y_0.6797><class_Caption>\n\n<x_0.7139><y_0.6672>Houston, Texas<x_0.8359><y_0.6805><class_Caption>\n\n<x_0.1953><y_0.5383><x_0.4775><y_0.8305><class_Picture>\n\n<x_0.2227><y_0.8492>IS HE A PEN PUSHER OR AN ENGINEER?--A CROSS BREED<x_0.46><y_0.8773><class_Caption>\n\n<x_0.5303><y_0.75>Compliments of<x_0.6768><y_0.7688><class_Text>\n\n<x_0.5518><y_0.7961>Electric<x_0.7441><y_0.8219><class_Text>\n\n<x_0.5518><y_0.8313>Blue Print Co.<x_0.8047><y_0.857><class_Text>",
+  "elapsed_sec": 1.2495824694633484,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 260,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.17477975766215,
+        335.52000000000004,
+        1388.8818246614399,
+        1230.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        428.78525445473986,
+        1325.52,
+        1148.906457590877,
+        1374.48
+      ],
+      "text": "Let’s Have a Little Music, Sousa"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        1410.0,
+        1394.7348823948682,
+        1659.3600000000001
+      ],
+      "text": "With the stimulus of a fund which the office had established, the Rice band organized for the season on September 23 with the election of officers. Band practices were announced which were held regularly throughout the year. New uniforms were purchased, and a great deal of new music, including _Running Wild_, was obtained. The organization received additional impetus in the promise of sweaters to those who \"made\" the aggregation of harmony makers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        1666.8,
+        1398.4418189593728,
+        1940.6399999999999
+      ],
+      "text": "Under the efficient leadership of Lee Chatham and Hans Ander, the band played at all pep parades and games. It did not disband at the end of the first term but remained organized through Commencement week. Its presence contributed a great deal to the interest in the basketball and track season. With Slime Tony Martino doing the traditional Owl strut, the band took part in the Armistice day parade, as pictured above, and in the damp \"Millionth Bale\" parade of April 3."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1946.1599999999999,
+        1400.392838203849,
+        2060.64
+      ],
+      "text": "If nothing else had been done during the year, Rice could be proud of just this--that the band which had struggled for so long, had finally found itself, and, like so many under takings, all it needed was a little financial aid."
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.1398><x_0.79><y_0.5125><class_Picture>\n\n<x_0.2979><y_0.5523>Let’s Have a Little Music, Sousa<x_0.667><y_0.5727><class_Section-header>\n\n<x_0.1768><y_0.5875>With the stimulus of a fund which the office had established, the Rice band organized for the season on September 23 with the election of officers. Band practices were announced which were held regularly throughout the year. New uniforms were purchased, and a great deal of new music, including _Running Wild_, was obtained. The organization received additional impetus in the promise of sweaters to those who \"made\" the aggregation of harmony makers.<x_0.793><y_0.6914><class_Text>\n\n<x_0.1787><y_0.6945>Under the efficient leadership of Lee Chatham and Hans Ander, the band played at all pep parades and games. It did not disband at the end of the first term but remained organized through Commencement week. Its presence contributed a great deal to the interest in the basketball and track season. With Slime Tony Martino doing the traditional Owl strut, the band took part in the Armistice day parade, as pictured above, and in the damp \"Millionth Bale\" parade of April 3.<x_0.7949><y_0.8086><class_Text>\n\n<x_0.1797><y_0.8109>If nothing else had been done during the year, Rice could be proud of just this--that the band which had struggled for so long, had finally found itself, and, like so many under takings, all it needed was a little financial aid.<x_0.7959><y_0.8586><class_Text>",
+  "elapsed_sec": 1.8957126140594482,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 135,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

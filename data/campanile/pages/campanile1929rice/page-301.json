@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        0.9587028531663173,
+        292.56,
+        1525.2174418928323,
+        1882.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        450.50966736256095,
+        1951.92,
+        1067.8617731384827,
+        1996.8
+      ],
+      "text": "# OTHER SPORTS"
+    }
+  ],
+  "raw_text": "<x_0.0684><y_0.1219><x_0.8496><y_0.7844><class_Picture>\n\n<x_0.2988><y_0.8133># OTHER SPORTS<x_0.6152><y_0.832><class_Section-header>",
+  "elapsed_sec": 1.826651692390442,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 301,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

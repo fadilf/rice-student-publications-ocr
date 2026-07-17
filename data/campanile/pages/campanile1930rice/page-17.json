@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        93.83501056856184,
+        254.88,
+        1400.3699670903009,
+        1951.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        101.44021404682275,
+        2049.36,
+        1390.8147114381272,
+        2126.16
+      ],
+      "text": "CSAMI PAYNILLE HOLDED"
+    }
+  ],
+  "raw_text": "<x_0.0986><y_0.1062><x_0.7686><y_0.8133><class_Picture>\n\n<x_0.1025><y_0.8539>CSAMI PAYNILLE HOLDED<x_0.7637><y_0.8859><class_Caption>",
+  "elapsed_sec": 0.8854258954524994,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 17,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

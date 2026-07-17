@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        308.67183694267516,
+        292.56,
+        1394.1340127388535,
+        429.36
+      ],
+      "text": "J/ A LLYPOR T'/ MATRIMONIAL BUREAV"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.9545681528663,
+        453.84,
+        1373.2672407643313,
+        2011.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.1219>J/ A LLYPOR T'/ MATRIMONIAL BUREAV<x_0.79><y_0.1789><class_Title>\n\n<x_0.2197><y_0.1891><x_0.7793><y_0.8383><class_Picture>",
+  "elapsed_sec": 7.0351725816726685,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 306,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

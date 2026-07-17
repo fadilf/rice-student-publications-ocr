@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        736.1722488038278,
+        211.92000000000002,
+        814.1971291866028,
+        254.88
+      ],
+      "text": "'29"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        195.26476555023928,
+        309.35999999999996,
+        1370.5145263157895,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        193.3141435406699,
+        914.88,
+        1300.0970717703349,
+        1396.8
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**JULIAN L. RIVERS** & **IRENE SCHUPPAN** & **MARY SHAW** & **DAN C. SMITH** & \\\\\nElgin & Houston & Galveston & Houston & \\\\\nJohn A. Roos & IRMA SCHUPPAN & ALLEN SHERRILL & JOHN H. SMITH & \\\\\nHouston & Houston & Houston & Lyons, Indiana & \\\\\nERnest O. Ross & CHERRY SCHWARTZ & Joe SHIMEK & IDA SOUTH & \\\\\nHauston & Houston Weimar & Houston & Hauston & \\\\\nBernice Schaefer & MARGARET SCOTT & SAMUEL SIXES & John M. SPRAGUE & \\\\\nHeuston & Houston  Houston & Houston  Houston\n & Houston\n & \\\\\nWilliam Schneck Beaumont & Carmen L. SELLers & WILLIAM SKELTON & Lena Stanford & \\\\\nBeaumont & Houston & Denison & Kickapoo & \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.97094736842104,
+        1516.8,
+        1372.465148325359,
+        1993.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4375><y_0.0883>'29<x_0.4775><y_0.1062><class_Caption>\n\n<x_0.1602><y_0.1289><x_0.7627><y_0.3242><class_Picture>\n\n<x_0.1592><y_0.3812>\\begin{tabular}{ccccc}\n**JULIAN L. RIVERS** & **IRENE SCHUPPAN** & **MARY SHAW** & **DAN C. SMITH** & \\\\\nElgin & Houston & Galveston & Houston & \\\\\nJohn A. Roos & IRMA SCHUPPAN & ALLEN SHERRILL & JOHN H. SMITH & \\\\\nHouston & Houston & Houston & Lyons, Indiana & \\\\\nERnest O. Ross & CHERRY SCHWARTZ & Joe SHIMEK & IDA SOUTH & \\\\\nHauston & Houston Weimar & Houston & Hauston & \\\\\nBernice Schaefer & MARGARET SCOTT & SAMUEL SIXES & John M. SPRAGUE & \\\\\nHeuston & Houston  Houston & Houston  Houston\n & Houston\n & \\\\\nWilliam Schneck Beaumont & Carmen L. SELLers & WILLIAM SKELTON & Lena Stanford & \\\\\nBeaumont & Houston & Denison & Kickapoo & \\\\\n\\end{tabular}<x_0.7266><y_0.582><class_Table>\n\n<x_0.1621><y_0.632><x_0.7637><y_0.8305><class_Picture>",
+  "elapsed_sec": 1.0866867899894714,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 115,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

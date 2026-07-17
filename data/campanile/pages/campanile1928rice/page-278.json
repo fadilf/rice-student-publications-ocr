@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        813.2276571428571,
+        715.7040000000001,
+        1140.3216,
+        829.2239999999999
+      ],
+      "text": "ESTABLISHED 1866"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        899.0790857142856,
+        866.184,
+        1058.5481142857143,
+        930.072
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        727.3762285714286,
+        969.408,
+        1217.8025142857146,
+        1408.704
+      ],
+      "text": "To continue the tradi- tions rooted deep in six- ty-two years of steadfast service; to so progress as to be full-worthy of a part in the brilliant destiny in store for Houston is the abiding purpose of ...."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        723.0836571428572,
+        1458.0720000000001,
+        1221.880457142857,
+        1709.928
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4414><y_0.2711>ESTABLISHED 1866<x_0.5938><y_0.3141><class_Section-header>\n\n<x_0.4814><y_0.3281><x_0.5557><y_0.3523><class_Picture>\n\n<x_0.4014><y_0.3672>To continue the tradi- tions rooted deep in six- ty-two years of steadfast service; to so progress as to be full-worthy of a part in the brilliant destiny in store for Houston is the abiding purpose of ....<x_0.6299><y_0.5336><class_Text>\n\n<x_0.3994><y_0.5523><x_0.6318><y_0.6477><class_Picture>",
+  "elapsed_sec": 3.361774444580078,
+  "image_size": [
+    1878,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.65",
+  "page": 278,
+  "render_size": [
+    1878,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.65",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

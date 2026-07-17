@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        1012.6434906054279,
+        290.64,
+        1572.8261377870565,
+        1110.0
+      ],
+      "text": "Rice has never produced a more capable leader than it has in Gus Cranz. His remarkable capacity for leadership first appeared in his freshman year when he was chosen to be cheer leader for his class. The following year Gus organized the entire student body into one of the outstanding rooting sections in the Southwestern Conference and won for himself and the Institute an enviable reputation for school spirit that has been equalled only by the splendid display of the '28 season. Gus has had infinite energy and patience in the arduous task of building up a spirit that has already become one of the most cherished traditions at Rice. His unfailing enthusiasm and encouragement have never waned even in the face of defeat. He has skillfully managed all the af-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1155.664695894224,
+        1113.84,
+        1570.8749617258175,
+        1464.48
+      ],
+      "text": "fairs pertaining to pep meetings and pep parades, and has assembled ferent crowds of supporters for out of town games. On the field Gus has drawn the utmost of enthusiasm from the rooting section by his forceful appeals and stirring fight talks."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        970.6932052887961,
+        176.16000000000003,
+        1010.6923145441892,
+        240.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        374.4138009742519,
+        301.92,
+        1085.0321224773834,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.5869><y_0.1211>Rice has never produced a more capable leader than it has in Gus Cranz. His remarkable capacity for leadership first appeared in his freshman year when he was chosen to be cheer leader for his class. The following year Gus organized the entire student body into one of the outstanding rooting sections in the Southwestern Conference and won for himself and the Institute an enviable reputation for school spirit that has been equalled only by the splendid display of the '28 season. Gus has had infinite energy and patience in the arduous task of building up a spirit that has already become one of the most cherished traditions at Rice. His unfailing enthusiasm and encouragement have never waned even in the face of defeat. He has skillfully managed all the af-<x_0.874><y_0.4625><class_Text>\n\n<x_0.6602><y_0.4641>fairs pertaining to pep meetings and pep parades, and has assembled ferent crowds of supporters for out of town games. On the field Gus has drawn the utmost of enthusiasm from the rooting section by his forceful appeals and stirring fight talks.<x_0.873><y_0.6102><class_Text>\n\n<x_0.5654><y_0.0734><x_0.5859><y_0.1><class_Picture>\n\n<x_0.2598><y_0.1258><x_0.624><y_0.8648><class_Picture>",
+  "elapsed_sec": 1.539575457572937,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

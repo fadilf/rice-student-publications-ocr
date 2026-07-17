@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.73477405559512,
+        309.35999999999996,
+        1413.6597690662866,
+        1286.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        413.37220242337844,
+        1483.2,
+        1211.729277263008,
+        1516.8
+      ],
+      "text": "Jim C. Locke.....Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        413.37220242337844,
+        1543.2,
+        1213.6802965074842,
+        1576.8000000000002
+      ],
+      "text": "H. O. Nicholas .....Faculty Member"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        651.5916521739131,
+        1685.52,
+        929.8069964362081,
+        1710.0
+      ],
+      "text": "Roy E. Chambers"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        651.5916521739131,
+        1745.52,
+        906.9800712758375,
+        1771.9199999999998
+      ],
+      "text": "Harry L. Klotz"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.5426714183892,
+        1805.52,
+        937.415971489665,
+        1831.9199999999998
+      ],
+      "text": "Dan C. Lawrence"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.5426714183892,
+        1865.52,
+        969.8028909479688,
+        1891.92
+      ],
+      "text": "Charles R. DuBose"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.5426714183892,
+        1925.52,
+        897.4200769779045,
+        1951.92
+      ],
+      "text": "Ralph E. Eiser"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1289><x_0.8027><y_0.5359><class_Picture>\n\n<x_0.29><y_0.618>Jim C. Locke.....Chairman<x_0.6992><y_0.632><class_List-item>\n\n<x_0.29><y_0.643>H. O. Nicholas .....Faculty Member<x_0.7002><y_0.657><class_List-item>\n\n<x_0.4121><y_0.7023>Roy E. Chambers<x_0.5547><y_0.7125><class_Text>\n\n<x_0.4121><y_0.7273>Harry L. Klotz<x_0.543><y_0.7383><class_Text>\n\n<x_0.4131><y_0.7523>Dan C. Lawrence<x_0.5586><y_0.7633><class_Text>\n\n<x_0.4131><y_0.7773>Charles R. DuBose<x_0.5752><y_0.7883><class_Text>\n\n<x_0.4131><y_0.8023>Ralph E. Eiser<x_0.5381><y_0.8133><class_Text>",
+  "elapsed_sec": 1.3993821144104004,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 181,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

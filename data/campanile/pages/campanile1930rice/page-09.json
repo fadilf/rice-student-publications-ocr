@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        432.9490836120402,
+        277.44,
+        1337.3832818729095,
+        373.2
+      ],
+      "text": "# EDICATION"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        434.7041305685618,
+        420.0,
+        1335.628234916388,
+        480.0
+      ],
+      "text": "To Dr. Harry Boyer Weiser"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        97.73511491638794,
+        273.84,
+        381.4677062207358,
+        517.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.55281230769225,
+        581.28,
+        1354.5437410033444,
+        1961.2800000000002
+      ],
+      "text": "in humble recognition of his devo- tion to the advancement and devel- opment of Rice Institute, manifest- ed by his own tireless efforts and profound accomplishments, to the end that it shall be acknowledged a great focus of natural philosophy and scientific achievement. wedded- icate this volume of the Campanile."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        122.50077752508359,
+        2040.0,
+        1428.8407288294313,
+        2124.48
+      ],
+      "text": "CAMPANILE 1930"
+    }
+  ],
+  "raw_text": "<x_0.2725><y_0.1156># EDICATION<x_0.7363><y_0.1555><class_Title>\n\n<x_0.2734><y_0.175>To Dr. Harry Boyer Weiser<x_0.7354><y_0.2><class_Caption>\n\n<x_0.1006><y_0.1141><x_0.2461><y_0.2156><class_Picture>\n\n<x_0.1523><y_0.2422>in humble recognition of his devo- tion to the advancement and devel- opment of Rice Institute, manifest- ed by his own tireless efforts and profound accomplishments, to the end that it shall be acknowledged a great focus of natural philosophy and scientific achievement. wedded- icate this volume of the Campanile.<x_0.7451><y_0.8172><class_Text>\n\n<x_0.1133><y_0.85>CAMPANILE 1930<x_0.7832><y_0.8852><class_Page-footer>",
+  "elapsed_sec": 1.1252408623695374,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 9,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

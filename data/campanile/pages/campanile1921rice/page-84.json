@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.13684222873903,
+        369.36,
+        1321.503631671554,
+        978.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        586.0949278592375,
+        1151.28,
+        890.9871835777127,
+        1196.16
+      ],
+      "text": "LEE, ROBERT WOODSON<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.56754721407628,
+        1263.84,
+        420.4816680351907,
+        1308.72
+      ],
+      "text": "LANE, GESSNER<br> Houston, T esas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        991.8376609970675,
+        1261.92,
+        1285.2208680351905,
+        1306.8
+      ],
+      "text": "LELAND, ANAH MARIE<br> Houston, Tesas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.56754721407628,
+        1368.72,
+        498.5091167155426,
+        1415.52
+      ],
+      "text": "LINDSEY, MARION LEE<br> Beaumont, T esas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        837.5383812316716,
+        1366.8,
+        1287.1715542521995,
+        1413.84
+      ],
+      "text": "McCORQUODALE, MALCOLM SCOTT<br> BeaumONT, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.13684222873903,
+        1603.2,
+        1323.454317888563,
+        2073.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1539><x_0.7676><y_0.4078><class_Picture>\n\n<x_0.3906><y_0.4797>LEE, ROBERT WOODSON<br> Houston, Texas<x_0.5469><y_0.4984><class_Text>\n\n<x_0.1904><y_0.5266>LANE, GESSNER<br> Houston, T esas<x_0.3057><y_0.5453><class_Text>\n\n<x_0.5986><y_0.5258>LELAND, ANAH MARIE<br> Houston, Tesas<x_0.749><y_0.5445><class_Text>\n\n<x_0.1904><y_0.5703>LINDSEY, MARION LEE<br> Beaumont, T esas<x_0.3457><y_0.5898><class_Text>\n\n<x_0.5195><y_0.5695>McCORQUODALE, MALCOLM SCOTT<br> BeaumONT, Texas<x_0.75><y_0.5891><class_Text>\n\n<x_0.1748><y_0.668><x_0.7686><y_0.8641><class_Picture>",
+  "elapsed_sec": 0.9686844050884247,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 84,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

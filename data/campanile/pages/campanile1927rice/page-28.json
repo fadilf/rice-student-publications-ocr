@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.99220149761746,
+        254.88,
+        1488.308774948945,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        774.0048882232811,
+        2017.44,
+        945.46122804629,
+        2051.28
+      ],
+      "text": "_East Hall_"
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.1062><x_0.8213><y_0.8156><class_Picture>\n\n<x_0.4551><y_0.8406>_East Hall_<x_0.543><y_0.8547><class_Caption>",
+  "elapsed_sec": 0.7460809648036957,
+  "image_size": [
+    1722,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 28,
+  "render_size": [
+    1722,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        108.77986242038213,
+        180.0,
+        1510.3638828025478,
+        434.88
+      ],
+      "text": "# RICE BOSTERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        502.9083312101912,
+        480.0,
+        701.045156687898,
+        566.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        561.998349044586,
+        614.88,
+        1316.1273885350317,
+        813.84
+      ],
+      "text": "DALLAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.38550828025477,
+        870.0,
+        1477.9911337579617,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.65325859872613,
+        2094.48,
+        1323.7330343949045,
+        2227.44
+      ],
+      "text": "AND OVER TEXAS."
+    }
+  ],
+  "raw_text": "<x_0.1309><y_0.075># RICE BOSTERS<x_0.8496><y_0.1812><class_Title>\n\n<x_0.333><y_0.2><x_0.4346><y_0.2359><class_Picture>\n\n<x_0.3633><y_0.2562>DALLAS<x_0.75><y_0.3391><class_Caption>\n\n<x_0.1348><y_0.3625><x_0.833><y_0.8484><class_Picture>\n\n<x_0.1816><y_0.8727>AND OVER TEXAS.<x_0.7539><y_0.9281><class_Text>",
+  "elapsed_sec": 1.3696274757385254,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 373,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.13684222873903,
+        363.84000000000003,
+        1332.8176117302053,
+        948.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        205.12590967741934,
+        1025.52,
+        477.63677419354843,
+        1046.16
+      ],
+      "text": "IDAWYNNE HOWARD"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        252.72265337243405,
+        1066.8,
+        428.0893442815249,
+        1085.52
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.18615601173025,
+        1106.1599999999999,
+        513.7244692082111,
+        1205.52
+      ],
+      "text": "Candidate for B. A degree: Tennis Club '19-'21; Y.W.C.A. '19-’20; Les Hiboux '19-‘21; P.A.L.S. '18-'21,Vice Presi- dent '21"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        572.8302615835777,
+        1160.6399999999999,
+        923.3685747800587,
+        1179.36
+      ],
+      "text": "OLAN ROBERTS HYNDMAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        662.3667589442815,
+        1201.92,
+        839.4890674486803,
+        1220.64
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        574.7809478005865,
+        1243.2,
+        927.0748785923754,
+        1363.1999999999998
+      ],
+      "text": "Candidate for B. S. degree: Engineering Society '17-'21; Pre-medical Society '21 Y.M. C.A. '21; Assistant in Engi- neering '19; Assistant in Chemistry '21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1010.9543859237538,
+        1276.8000000000002,
+        1309.9945829912024,
+        1295.52
+      ],
+      "text": "SUE ROSELLE HURLEY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1073.766482111437,
+        1318.0800000000002,
+        1249.1331730205281,
+        1336.8000000000002
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        986.1806709677421,
+        1357.44,
+        1336.7189841642228,
+        1479.36
+      ],
+      "text": "Candidate for B. a degree: P. A. L. S.; Secretary '20, President '21; E. R. L. S. '17- '19; Y. W. C. A. '19 '21; Ten- nis Club '17-’20; Woman's Council '19-\"21, President '2l"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        167.0875284457478,
+        1582.56,
+        1334.768297947214,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1516><x_0.7734><y_0.3953><class_Picture>\n\n<x_0.1953><y_0.4273>IDAWYNNE HOWARD<x_0.335><y_0.4359><class_Section-header>\n\n<x_0.2197><y_0.4445>Houston, Texas<x_0.3096><y_0.4523><class_Section-header>\n\n<x_0.1738><y_0.4609>Candidate for B. A degree: Tennis Club '19-'21; Y.W.C.A. '19-’20; Les Hiboux '19-‘21; P.A.L.S. '18-'21,Vice Presi- dent '21<x_0.3535><y_0.5023><class_Text>\n\n<x_0.3838><y_0.4836>OLAN ROBERTS HYNDMAN<x_0.5635><y_0.4914><class_Section-header>\n\n<x_0.4297><y_0.5008>Houston, Texas<x_0.5205><y_0.5086><class_Section-header>\n\n<x_0.3848><y_0.518>Candidate for B. S. degree: Engineering Society '17-'21; Pre-medical Society '21 Y.M. C.A. '21; Assistant in Engi- neering '19; Assistant in Chemistry '21.<x_0.5654><y_0.568><class_Text>\n\n<x_0.6084><y_0.532>SUE ROSELLE HURLEY<x_0.7617><y_0.5398><class_Section-header>\n\n<x_0.6406><y_0.5492>Houston, Texas<x_0.7305><y_0.557><class_Section-header>\n\n<x_0.5957><y_0.5656>Candidate for B. a degree: P. A. L. S.; Secretary '20, President '21; E. R. L. S. '17- '19; Y. W. C. A. '19 '21; Ten- nis Club '17-’20; Woman's Council '19-\"21, President '2l<x_0.7754><y_0.6164><class_Text>\n\n<x_0.1758><y_0.6594><x_0.7744><y_0.8484><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 58,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        318.3192888888889,
+        185.51999999999998,
+        1508.7569066666667,
+        721.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        525.8607644444444,
+        806.16,
+        767.7324088888888,
+        866.16
+      ],
+      "text": "Joel Leroy Rosen<br> Fort Worth, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1028.7197155555555,
+        804.48,
+        1306.8721066666665,
+        868.08
+      ],
+      "text": "Harry Allen Sander Bellville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        512.5968355555556,
+        931.92,
+        783.1419733333333,
+        993.84
+      ],
+      "text": "CELESTE Marie Ross Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1019.1618844444445,
+        930.0,
+        1314.47936,
+        991.92
+      ],
+      "text": "Homer Leroy Sanders Palmer, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        518.2535111111112,
+        1057.44,
+        773.5841422222221,
+        1117.44
+      ],
+      "text": "Samuel Peter Ross Ennis, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        992.6340266666667,
+        1055.52,
+        1341.2022755555556,
+        1119.36
+      ],
+      "text": "Stella Vivian Scharnberg Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        497.3823288888889,
+        1183.2,
+        823.1288177777777,
+        1243.2
+      ],
+      "text": "Reba Josephine Rushing Calvert, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1034.5714488888889,
+        1181.28,
+        1299.2648533333333,
+        1245.1200000000001
+      ],
+      "text": "Edward M. Schober Pine Bluff, Arkansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        465.00273777777784,
+        1306.8,
+        828.7854933333334,
+        1368.72
+      ],
+      "text": "Tillman Malone Rylander Goliad, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1065.000462222222,
+        1308.72,
+        1270.7864177777778,
+        1366.8
+      ],
+      "text": "Mose Schwartz Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.82449777777776,
+        1432.56,
+        805.9637333333334,
+        1492.56
+      ],
+      "text": "Madeline Hazel Salter Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1002.1918577777776,
+        1434.48,
+        1331.6444444444444,
+        1494.48
+      ],
+      "text": "William Max Schwedler Dallas, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        310.71203555555553,
+        1554.48,
+        1497.4435555555558,
+        2092.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.0773><x_0.8408><y_0.3008><class_Picture>\n\n<x_0.3369><y_0.3359>Joel Leroy Rosen<br> Fort Worth, Texas<x_0.4609><y_0.3609><class_Caption>\n\n<x_0.5947><y_0.3352>Harry Allen Sander Bellville, Texas<x_0.7373><y_0.3617><class_Caption>\n\n<x_0.3301><y_0.3883>CELESTE Marie Ross Houston, Texas<x_0.4688><y_0.4141><class_Caption>\n\n<x_0.5898><y_0.3875>Homer Leroy Sanders Palmer, Texas<x_0.7412><y_0.4133><class_Caption>\n\n<x_0.333><y_0.4406>Samuel Peter Ross Ennis, Texas<x_0.4639><y_0.4656><class_Caption>\n\n<x_0.5762><y_0.4398>Stella Vivian Scharnberg Houston, Texas<x_0.7549><y_0.4664><class_Caption>\n\n<x_0.3223><y_0.493>Reba Josephine Rushing Calvert, Texas<x_0.4893><y_0.518><class_Caption>\n\n<x_0.5977><y_0.4922>Edward M. Schober Pine Bluff, Arkansas<x_0.7334><y_0.5188><class_Caption>\n\n<x_0.3057><y_0.5445>Tillman Malone Rylander Goliad, Texas<x_0.4922><y_0.5703><class_Caption>\n\n<x_0.6133><y_0.5453>Mose Schwartz Houston, Texas<x_0.7188><y_0.5695><class_Caption>\n\n<x_0.3174><y_0.5969>Madeline Hazel Salter Houston, Texas<x_0.4805><y_0.6219><class_Caption>\n\n<x_0.5811><y_0.5977>William Max Schwedler Dallas, Texas<x_0.75><y_0.6227><class_Caption>\n\n<x_0.2266><y_0.6477><x_0.835><y_0.8719><class_Picture>",
+  "elapsed_sec": 1.078770250082016,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 108,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

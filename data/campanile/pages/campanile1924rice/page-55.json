@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.73477405559512,
+        286.8,
+        868.7400940841054,
+        491.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        956.5359600855311,
+        271.92,
+        1402.343857448325,
+        881.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.3927298645759,
+        864.48,
+        670.711640769779,
+        1477.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        946.975965787598,
+        1460.64,
+        1400.392838203849,
+        2066.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        363.81631361368494,
+        532.56,
+        683.9785716322167,
+        596.16
+      ],
+      "text": "JAMES IRA CAMPBELL Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.78375481111902,
+        616.8000000000001,
+        842.2062323592303,
+        753.84
+      ],
+      "text": "Candidate for B.A. degree; Football '21-'23; Basketball '23; Class Secretary '23-'24; R Association; Honor Council '22-'24; Chairman '23-\"24; Dramatic Club; Y. W. Play '23,\"24; Band '20-'21; Orchestra '20-\"24; Editor Campanile '23-''24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        897.4200769779045,
+        1125.12,
+        1276.503116179615,
+        1190.6399999999999
+      ],
+      "text": "MORGAN STEELE CARSON Texarkana, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.87239914469,
+        1211.2800000000002,
+        1097.3995495367071,
+        1239.36
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.38041339985745,
+        1702.5600000000002,
+        722.023446899501,
+        1768.0800000000002
+      ],
+      "text": "EDWIN MARION CHAPMAN New Orleans, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.4906913756237,
+        1788.7199999999998,
+        790.6993243050606,
+        1816.8
+      ],
+      "text": "Candidate for B. .A. degree; Louisiana Society."
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1195><x_0.5234><y_0.2047><class_Picture>\n\n<x_0.5684><y_0.1133><x_0.7969><y_0.3672><class_Picture>\n\n<x_0.1875><y_0.3602><x_0.4219><y_0.6156><class_Picture>\n\n<x_0.5635><y_0.6086><x_0.7959><y_0.8609><class_Picture>\n\n<x_0.2646><y_0.2219>JAMES IRA CAMPBELL Houston, Texas<x_0.4287><y_0.2484><class_Caption>\n\n<x_0.1836><y_0.257>Candidate for B.A. degree; Football '21-'23; Basketball '23; Class Secretary '23-'24; R Association; Honor Council '22-'24; Chairman '23-\"24; Dramatic Club; Y. W. Play '23,\"24; Band '20-'21; Orchestra '20-\"24; Editor Campanile '23-''24.<x_0.5098><y_0.3141><class_Caption>\n\n<x_0.5381><y_0.4688>MORGAN STEELE CARSON Texarkana, Texas<x_0.7324><y_0.4961><class_Caption>\n\n<x_0.4717><y_0.5047>Candidate for B. A. degree.<x_0.6406><y_0.5164><class_Caption>\n\n<x_0.249><y_0.7094>EDWIN MARION CHAPMAN New Orleans, Louisiana<x_0.4482><y_0.7367><class_Caption>\n\n<x_0.1855><y_0.7453>Candidate for B. .A. degree; Louisiana Society.<x_0.4834><y_0.757><class_Caption>",
+  "elapsed_sec": 1.340429961681366,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 55,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

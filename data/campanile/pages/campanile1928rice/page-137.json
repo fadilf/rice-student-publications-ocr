@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.24880000000002,
+        247.44,
+        1365.9901714285716,
+        1483.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        430.55417142857146,
+        1574.88,
+        1188.852342857143,
+        1627.44
+      ],
+      "text": "# Autry House and Commons Dances"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        209.52205714285714,
+        1657.44,
+        1404.0318857142856,
+        1970.64
+      ],
+      "text": "The dances given regularly at the Autry House and the Commons vary little from year to year except that the crowd changes. Students with their dates drop in from ten o'clock on, and Lee's Owls furnish the music. It may be said here that this orchestra has played better this year than ever before, and it has been a great asset to the enjoyment of most of the Rice dances. Mrs. Blake and Mr. McCallum have been the chaperons and have been able so far to please all parties. This year a system requiring a card of admit- tance has been tried with only a slight degree of success. Rice dances are still decidedly intermediate. Only a few, who lacked the curiosity to investigate, were barred."
+    }
+  ],
+  "raw_text": "<x_0.1836><y_0.1031><x_0.7627><y_0.618><class_Picture>\n\n<x_0.2832><y_0.6562># Autry House and Commons Dances<x_0.6719><y_0.6781><class_Section-header>\n\n<x_0.1699><y_0.6906>The dances given regularly at the Autry House and the Commons vary little from year to year except that the crowd changes. Students with their dates drop in from ten o'clock on, and Lee's Owls furnish the music. It may be said here that this orchestra has played better this year than ever before, and it has been a great asset to the enjoyment of most of the Rice dances. Mrs. Blake and Mr. McCallum have been the chaperons and have been able so far to please all parties. This year a system requiring a card of admit- tance has been tried with only a slight degree of success. Rice dances are still decidedly intermediate. Only a few, who lacked the curiosity to investigate, were barred.<x_0.7822><y_0.8211><class_Text>",
+  "elapsed_sec": 2.508245497941971,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 137,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

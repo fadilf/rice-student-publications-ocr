@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.32022857142859,
+        144.48,
+        1609.8473142857144,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        725.9139428571428,
+        2107.44,
+        998.2536,
+        2150.64
+      ],
+      "text": "_Kathryn Logue_"
+    }
+  ],
+  "raw_text": "<x_0.1211><y_0.0602><x_0.8877><y_0.8594><class_Picture>\n\n<x_0.4346><y_0.8781>_Kathryn Logue_<x_0.5742><y_0.8961><class_Caption>",
+  "elapsed_sec": 1.9492443203926086,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 178,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

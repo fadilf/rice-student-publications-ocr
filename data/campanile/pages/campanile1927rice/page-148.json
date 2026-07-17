@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        275.2938829599457,
+        275.52,
+        1445.2699057705363,
+        830.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        269.6361699932111,
+        879.36,
+        814.5324567549219,
+        1372.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1031.6715785471827,
+        1064.8799999999999,
+        1349.8691595383573,
+        1224.48
+      ],
+      "text": "Rice parades before leaving Houston and after arriving at College Station."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.58710549898166,
+        1440.0,
+        1443.3189702647658,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1148><x_0.7979><y_0.3461><class_Picture>\n\n<x_0.1953><y_0.3664><x_0.4746><y_0.5719><class_Picture>\n\n<x_0.5859><y_0.4437>Rice parades before leaving Houston and after arriving at College Station.<x_0.749><y_0.5102><class_Text>\n\n<x_0.1963><y_0.6><x_0.7969><y_0.8484><class_Picture>",
+  "elapsed_sec": 0.788967102766037,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 148,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

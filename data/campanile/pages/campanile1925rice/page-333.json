@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        390.7757304904051,
+        352.56,
+        1185.0935221037669,
+        1072.56
+      ],
+      "text": "DOOK not too hastily through these ads, my friends, they make this book possible. To these men herein we owe a debt of thanks. They appreciate us. They recognize the worth of our University. They know that the development of college spirit, the attainment of the greatest good of college life is aided by this publication."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        394.6761370291401,
+        1096.8,
+        1177.4877293532338,
+        1432.56
+      ],
+      "text": "Therefore, turn each page ten-derly, with a feeling of gratitude, of appreciation; and when into the world you go, and our book is placed aside, remember that to these men we are indebted."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        455.5224790334044,
+        1470.0,
+        931.7621174129354,
+        1524.48
+      ],
+      "text": "They are our friends."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        434.6553040511727,
+        1590.0,
+        1135.5583590618337,
+        1940.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.1469>DOOK not too hastily through these ads, my friends, they make this book possible. To these men herein we owe a debt of thanks. They appreciate us. They recognize the worth of our University. They know that the development of college spirit, the attainment of the greatest good of college life is aided by this publication.<x_0.6846><y_0.4469><class_Text>\n\n<x_0.2793><y_0.457>Therefore, turn each page ten-derly, with a feeling of gratitude, of appreciation; and when into the world you go, and our book is placed aside, remember that to these men we are indebted.<x_0.6807><y_0.5969><class_Text>\n\n<x_0.3105><y_0.6125>They are our friends.<x_0.5547><y_0.6352><class_Text>\n\n<x_0.2998><y_0.6625><x_0.6592><y_0.8086><class_Picture>",
+  "elapsed_sec": 16.32382506132126,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 333,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

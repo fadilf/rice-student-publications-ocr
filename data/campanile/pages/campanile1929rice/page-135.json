@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.12923244717112,
+        253.2,
+        1405.4934860259034,
+        1743.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        523.262691206544,
+        1773.84,
+        1092.9473265167007,
+        1803.8400000000001
+      ],
+      "text": "PRINCESS TO THE DALLAS FAIR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        490.8765098841173,
+        1813.1999999999998,
+        1136.844259032038,
+        1848.72
+      ],
+      "text": "_She mores a goddess and looks a queen-Pope_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.47140558963875,
+        1869.3600000000001,
+        1401.5915364689845,
+        2124.48
+      ],
+      "text": "Connoisseurs of feminine loveliness can find no fault with Rice’s selection of Miss Katrina Smith to represent the Institute at the College Night festivities of the Dallas Fair this year. Miss Smith, comely, personable, and with an enviable amount of reserve, no doubt left an indelible impression upon those in attendance at the college ceremonies. It is a high honor and compliment to be chosen Princess from Rice on this occasion, since Rice has established a reputation for the beauty and charm of her representatives at All-College day."
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1055><x_0.7793><y_0.7266><class_Picture>\n\n<x_0.3271><y_0.7391>PRINCESS TO THE DALLAS FAIR<x_0.6191><y_0.7516><class_Section-header>\n\n<x_0.3105><y_0.7555>_She mores a goddess and looks a queen-Pope_<x_0.6416><y_0.7703><class_Text>\n\n<x_0.1719><y_0.7789>Connoisseurs of feminine loveliness can find no fault with Rice’s selection of Miss Katrina Smith to represent the Institute at the College Night festivities of the Dallas Fair this year. Miss Smith, comely, personable, and with an enviable amount of reserve, no doubt left an indelible impression upon those in attendance at the college ceremonies. It is a high honor and compliment to be chosen Princess from Rice on this occasion, since Rice has established a reputation for the beauty and charm of her representatives at All-College day.<x_0.7773><y_0.8852><class_Text>",
+  "elapsed_sec": 1.8469062745571136,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 135,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.76570962099123,
+        286.8,
+        1522.0737306122448,
+        1980.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        226.92771078717203,
+        2004.48,
+        423.1205877551021,
+        2023.1999999999998
+      ],
+      "text": "THE LIBRARY"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1195><x_0.8682><y_0.825><class_Picture>\n\n<x_0.2041><y_0.8352>THE LIBRARY<x_0.3047><y_0.843><class_Caption>",
+  "elapsed_sec": 1.942261278629303,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 26,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

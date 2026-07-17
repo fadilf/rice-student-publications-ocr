@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        299.8524667617689,
+        333.84000000000003,
+        545.7066864479315,
+        723.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1199.366714978602,
+        337.44,
+        1468.0502550641938,
+        609.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        330.29156062767476,
+        744.4799999999999,
+        494.19437375178313,
+        806.16
+      ],
+      "text": "_President_\nE. O. LOVETT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        606.5848741797432,
+        768.7199999999999,
+        858.2927657631953,
+        1179.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        627.6580930099857,
+        1201.92,
+        831.5609974322396,
+        1265.52
+      ],
+      "text": "_Dean_\nR. G. CALDWELL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        923.0734014265335,
+        1168.0800000000002,
+        1176.3422721825962,
+        1576.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        961.122268758916,
+        1601.28,
+        1143.9519543509273,
+        1664.8799999999999
+      ],
+      "text": "_Registrar_\nS. G. MCCANN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        368.5355503566334,
+        1454.8799999999999,
+        785.7072342368045,
+        1503.8400000000001
+      ],
+      "text": "# OFFICERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        518.9749181169757,
+        1614.48,
+        616.1458716119829,
+        1687.4399999999998
+      ],
+      "text": "OF THE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1222.1960353780314,
+        1620.0,
+        1471.757580599144,
+        2011.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1252.6351292439372,
+        2030.6399999999999,
+        1446.9770362339516,
+        2100.0
+      ],
+      "text": "_Bursar_\nJ. T. MCCANTS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        292.24269329529244,
+        1794.48,
+        983.9515891583452,
+        1856.1599999999999
+      ],
+      "text": "ADMINISTRATION"
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1391><x_0.3584><y_0.3016><class_Picture>\n\n<x_0.6934><y_0.1406><x_0.8311><y_0.2539><class_Picture>\n\n<x_0.248><y_0.3102>_President_\nE. O. LOVETT<x_0.332><y_0.3359><class_Caption>\n\n<x_0.3896><y_0.3203><x_0.5186><y_0.4914><class_Picture>\n\n<x_0.4004><y_0.5008>_Dean_\nR. G. CALDWELL<x_0.5049><y_0.5273><class_Caption>\n\n<x_0.5518><y_0.4867><x_0.6816><y_0.657><class_Picture>\n\n<x_0.5713><y_0.6672>_Registrar_\nS. G. MCCANN<x_0.665><y_0.6937><class_Caption>\n\n<x_0.2676><y_0.6062># OFFICERS<x_0.4814><y_0.6266><class_Caption>\n\n<x_0.3447><y_0.6727>OF THE<x_0.3945><y_0.7031><class_Caption>\n\n<x_0.7051><y_0.675><x_0.833><y_0.8383><class_Picture>\n\n<x_0.7207><y_0.8461>_Bursar_\nJ. T. MCCANTS<x_0.8203><y_0.875><class_Caption>\n\n<x_0.2285><y_0.7477>ADMINISTRATION<x_0.583><y_0.7734><class_Title>",
+  "elapsed_sec": 0.9063661694526672,
+  "image_size": [
+    1644,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 32,
+  "render_size": [
+    1644,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

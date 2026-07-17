@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        180.4054237288136,
+        468.72,
+        944.3130395480226,
+        885.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.9822372881356,
+        907.4399999999999,
+        710.0298305084746,
+        926.1600000000001
+      ],
+      "text": "KINGSLAND MAKES 5-11"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        993.8616949152541,
+        466.8,
+        1350.0658079096045,
+        1093.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.2045649717513,
+        1110.0,
+        1372.8894011299437,
+        1128.72
+      ],
+      "text": "HARLAN FINISHES THE HALF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.2870056497175,
+        1297.4399999999998,
+        852.823593220339,
+        1327.44
+      ],
+      "text": "**TRACK LETTERS AWARDED**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.98345762711864,
+        1363.1999999999998,
+        810.882802259887,
+        1449.36
+      ],
+      "text": "CLFO LOFLY DOWELL RUDOLPH KEENER HARLAN LAWRENCE MYRICK KINGSLAND"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        995.812429378531,
+        1160.6399999999999,
+        1353.9672768361581,
+        1781.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1039.5088813559323,
+        1798.08,
+        1352.0165423728813,
+        1814.8799999999999
+      ],
+      "text": "THE SPEEDY DOWELL"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        214.73835028248584,
+        2268.7200000000003,
+        275.60126553672313,
+        2287.44
+      ],
+      "text": "C-10"
+    }
+  ],
+  "raw_text": "<x_0.167><y_0.1953><x_0.5586><y_0.3688><class_Picture>\n\n<x_0.2852><y_0.3781>KINGSLAND MAKES 5-11<x_0.4385><y_0.3859><class_Caption>\n\n<x_0.584><y_0.1945><x_0.7666><y_0.4555><class_Picture>\n\n<x_0.5811><y_0.4625>HARLAN FINISHES THE HALF<x_0.7783><y_0.4703><class_Caption>\n\n<x_0.21><y_0.5406>**TRACK LETTERS AWARDED**<x_0.5117><y_0.5531><class_Text>\n\n<x_0.2324><y_0.568>CLFO LOFLY DOWELL RUDOLPH KEENER HARLAN LAWRENCE MYRICK KINGSLAND<x_0.4902><y_0.6039><class_Text>\n\n<x_0.585><y_0.4836><x_0.7686><y_0.7422><class_Picture>\n\n<x_0.6074><y_0.7492>THE SPEEDY DOWELL<x_0.7676><y_0.7562><class_Caption>\n\n<x_0.1846><y_0.9453>C-10<x_0.2158><y_0.9531><class_Page-footer>",
+  "elapsed_sec": 1.8504147827625275,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 161,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        651.6730311111111,
+        911.28,
+        1525.921991111111,
+        1136.16
+      ],
+      "text": "Where Do We Go\nfrom here?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        817.2770844444445,
+        1149.36,
+        1523.9714133333334,
+        1263.84
+      ],
+      "text": "ISTEN to the Old Grad (1914) dispensing pearls of wisdom to the crop of ’23 about to leave the sheltering halls of alma mater."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        657.3297066666667,
+        1280.6399999999999,
+        1546.9882311111112,
+        1393.2
+      ],
+      "text": "\"All through my last year,\" he says, \"I worried about what would happen when I left college to enter the cruel, cruel, world.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.428551111111,
+        1413.84,
+        1523.9714133333334,
+        1723.1999999999998
+      ],
+      "text": "\"The realization has been a surprise. My boss doesn’t wear horns and he lays down no sterner rules than I had followed in electrical lab or football practice--an honest day’s work, and, when occasion demanded, an honest night’s work, too. Nothing but the same old world as at college, only more of it. The basic principles were the same.\" And, \"1923,\" the basic principles are the same in our business, too."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        655.3791288888889,
+        1741.92,
+        1522.215893333333,
+        1895.52
+      ],
+      "text": "This year we will need many men of your class in our business of furnishing this indispensable service of communications to the people of our territory--Missouri, Kansas, Arkansas, Oklahoma and Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.428551111111,
+        1912.5600000000002,
+        1523.9714133333334,
+        2028.72
+      ],
+      "text": "If you believe that you might be interested in having a part in such a work, write us at once stating your qualifications."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        323.9759644444444,
+        2086.8,
+        1468.7700622222221,
+        2128.08
+      ],
+      "text": "SOUTHWESTERN BELL TELEPHONE CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        436.32924444444444,
+        2148.72,
+        1350.7601066666666,
+        2188.08
+      ],
+      "text": "Address, B. D. HULL, Boatsmen’s Bank Bldg., St. Louis, Mo."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        245.95285333333328,
+        176.16000000000003,
+        1554.5954844444443,
+        851.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        659.2802844444445,
+        1151.28,
+        813.5709866666667,
+        1306.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4014><y_0.3797>Where Do We Go\nfrom here?<x_0.8496><y_0.4734><class_Title>\n\n<x_0.4863><y_0.4789>ISTEN to the Old Grad (1914) dispensing pearls of wisdom to the crop of ’23 about to leave the sheltering halls of alma mater.<x_0.8486><y_0.5266><class_Text>\n\n<x_0.4043><y_0.5336>\"All through my last year,\" he says, \"I worried about what would happen when I left college to enter the cruel, cruel, world.\"<x_0.8604><y_0.5805><class_Text>\n\n<x_0.4023><y_0.5891>\"The realization has been a surprise. My boss doesn’t wear horns and he lays down no sterner rules than I had followed in electrical lab or football practice--an honest day’s work, and, when occasion demanded, an honest night’s work, too. Nothing but the same old world as at college, only more of it. The basic principles were the same.\" And, \"1923,\" the basic principles are the same in our business, too.<x_0.8486><y_0.718><class_Text>\n\n<x_0.4033><y_0.7258>This year we will need many men of your class in our business of furnishing this indispensable service of communications to the people of our territory--Missouri, Kansas, Arkansas, Oklahoma and Texas.<x_0.8477><y_0.7898><class_Text>\n\n<x_0.4023><y_0.7969>If you believe that you might be interested in having a part in such a work, write us at once stating your qualifications.<x_0.8486><y_0.8453><class_Text>\n\n<x_0.2334><y_0.8695>SOUTHWESTERN BELL TELEPHONE CO.<x_0.8203><y_0.8867><class_Caption>\n\n<x_0.291><y_0.8953>Address, B. D. HULL, Boatsmen’s Bank Bldg., St. Louis, Mo.<x_0.7598><y_0.9117><class_Caption>\n\n<x_0.1934><y_0.0734><x_0.8643><y_0.3547><class_Picture>\n\n<x_0.4053><y_0.4797><x_0.4844><y_0.5445><class_Picture>",
+  "elapsed_sec": 1.4397392868995667,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 376,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

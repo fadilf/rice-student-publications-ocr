@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        98.48100707841776,
+        101.28,
+        1570.8220413601664,
+        354.48
+      ],
+      "text": "**Everything To Wear For Mother and The Girls**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        372.7042809160305,
+        429.36,
+        460.2762936849411,
+        547.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        466.1274303955587,
+        427.44,
+        1372.663544760583,
+        545.52
+      ],
+      "text": "HERE is a certainty of satisfaction at Levy’s which marks this store as distinctive among the mercantile institutions of this country."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        559.3555419847328,
+        577.44,
+        1269.8785765440666,
+        701.2800000000001
+      ],
+      "text": "ABSOLUTE RELIABILITY OF SERVICE UNFAILING COURTESY OF ATTENDANTS STERLING QUALITY OF MERCHANDISE RECOGNIZED FAIRNESS OF PRICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        368.99856099930605,
+        738.72,
+        1374.6139236641218,
+        892.5600000000001
+      ],
+      "text": "These, together with the disposition to correct every error, and adjust every reasonable complaint, have given this store the enviable reputation which it enjoys with the discriminating public."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        184.10264094378903,
+        950.64,
+        1566.9212835530882,
+        1027.44
+      ],
+      "text": "LEVY BROS. DRY GOODS CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        744.0564241498959,
+        1063.2,
+        997.4106437196391,
+        1098.72
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        182.34729993060378,
+        2143.2,
+        534.5857299097848,
+        2250.0
+      ],
+      "text": "_Every Can Guaranteed_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        591.7318317834837,
+        1306.8,
+        1163.192850520472,
+        2255.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1201.2252391394863,
+        2161.92,
+        1582.1342390006942,
+        2259.36
+      ],
+      "text": "Houston Packing Company"
+    }
+  ],
+  "raw_text": "<x_0.1172><y_0.0422>**Everything To Wear For Mother and The Girls**<x_0.8721><y_0.1477><class_Title>\n\n<x_0.2578><y_0.1789><x_0.3027><y_0.2281><class_Picture>\n\n<x_0.3057><y_0.1781>HERE is a certainty of satisfaction at Levy’s which marks this store as distinctive among the mercantile institutions of this country.<x_0.7705><y_0.2273><class_Text>\n\n<x_0.3535><y_0.2406>ABSOLUTE RELIABILITY OF SERVICE UNFAILING COURTESY OF ATTENDANTS STERLING QUALITY OF MERCHANDISE RECOGNIZED FAIRNESS OF PRICE<x_0.7178><y_0.2922><class_Section-header>\n\n<x_0.2559><y_0.3078>These, together with the disposition to correct every error, and adjust every reasonable complaint, have given this store the enviable reputation which it enjoys with the discriminating public.<x_0.7715><y_0.3719><class_Text>\n\n<x_0.1611><y_0.3961>LEVY BROS. DRY GOODS CO.<x_0.8701><y_0.4281><class_Caption>\n\n<x_0.4482><y_0.443>HOUSTON<x_0.5781><y_0.4578><class_Caption>\n\n<x_0.1602><y_0.893>_Every Can Guaranteed_<x_0.3408><y_0.9375><class_Caption>\n\n<x_0.3701><y_0.5445><x_0.6631><y_0.9398><class_Picture>\n\n<x_0.6826><y_0.9008>Houston Packing Company<x_0.8779><y_0.9414><class_Caption>",
+  "elapsed_sec": 6.572395503520966,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 176,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

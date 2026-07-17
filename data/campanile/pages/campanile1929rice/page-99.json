@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        772.9874628493524,
+        258.72,
+        1321.6015705521472,
+        2004.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        121.36188684389911,
+        315.12,
+        399.57089025221535,
+        382.55999999999995
+      ],
+      "text": "JOHNNIE FRERICHS\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.2877764144513,
+        433.2,
+        572.8174505794137,
+        500.64000000000004
+      ],
+      "text": "DAVID GARRISON\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        123.31286162235855,
+        598.08,
+        353.7229829584185,
+        663.84
+      ],
+      "text": "NORMAN CARST\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.33680163599183,
+        716.16,
+        576.7194001363325,
+        781.92
+      ],
+      "text": "DIANA Gonzales\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        123.31286162235855,
+        879.36,
+        410.8865439672802,
+        944.88
+      ],
+      "text": "MARY Louise GOSS\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.33680163599183,
+        997.44,
+        612.8124335378324,
+        1064.8799999999999
+      ],
+      "text": "MARGARET GREADY\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        123.31286162235855,
+        1160.6399999999999,
+        374.7935105657805,
+        1228.0800000000002
+      ],
+      "text": "WALTER GRIFFIN\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.33680163599183,
+        1280.6399999999999,
+        611.0565562372188,
+        1351.92
+      ],
+      "text": "KATHERINE RIGGS\nOrange"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        123.31286162235855,
+        1443.8400000000001,
+        418.4953456032719,
+        1509.3600000000001
+      ],
+      "text": "HOMOISELLE HADEN\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.33680163599183,
+        1561.92,
+        574.7684253578732,
+        1627.44
+      ],
+      "text": "AUDREY HANNON\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        123.31286162235855,
+        1725.12,
+        370.89156100886163,
+        1790.6399999999999
+      ],
+      "text": "MILDRED HEYNE\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.2877764144513,
+        1843.2,
+        675.8289188820723,
+        1908.72
+      ],
+      "text": "NEWTON ALONZO HICKS\nFollett"
+    }
+  ],
+  "raw_text": "<x_0.4551><y_0.1078><x_0.7363><y_0.8352><class_Picture>\n\n<x_0.1211><y_0.1313>JOHNNIE FRERICHS\nHouston<x_0.2637><y_0.1594><class_Text>\n\n<x_0.2246><y_0.1805>DAVID GARRISON\nHouston<x_0.3525><y_0.2086><class_Text>\n\n<x_0.1221><y_0.2492>NORMAN CARST\nHouston<x_0.2402><y_0.2766><class_Text>\n\n<x_0.2236><y_0.2984>DIANA Gonzales\nHouston<x_0.3545><y_0.3258><class_Text>\n\n<x_0.1221><y_0.3664>MARY Louise GOSS\nHouston<x_0.2695><y_0.3937><class_Text>\n\n<x_0.2236><y_0.4156>MARGARET GREADY\nHouston<x_0.373><y_0.4437><class_Text>\n\n<x_0.1221><y_0.4836>WALTER GRIFFIN\nHouston<x_0.251><y_0.5117><class_Text>\n\n<x_0.2236><y_0.5336>KATHERINE RIGGS\nOrange<x_0.3721><y_0.5633><class_Text>\n\n<x_0.1221><y_0.6016>HOMOISELLE HADEN\nHouston<x_0.2734><y_0.6289><class_Text>\n\n<x_0.2236><y_0.6508>AUDREY HANNON\nHouston<x_0.3535><y_0.6781><class_Text>\n\n<x_0.1221><y_0.7188>MILDRED HEYNE\nHouston<x_0.249><y_0.7461><class_Text>\n\n<x_0.2246><y_0.768>NEWTON ALONZO HICKS\nFollett<x_0.4053><y_0.7953><class_Text>",
+  "elapsed_sec": 1.4887397587299347,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 99,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        519.3960970350404,
+        101.28,
+        1586.4260053908354,
+        142.56
+      ],
+      "text": "_THE SATURDAY EVENING BOAST_\n1257"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1161.487051212938,
+        253.2,
+        1567.305703504043,
+        720.0
+      ],
+      "text": "SOUP and the pretiest girl in the office"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1188.2164528301887,
+        796.8000000000001,
+        1584.4749541778976,
+        1076.16
+      ],
+      "text": "The boss was late again. As he entered the business-like of- fice, the prettiest girl smiled at him. He had had Camel’s Soup for breakfast, delicious, wholesome, invigorating, health- giving, life-preserving, joy-restoring, beauty-cultivating soup."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1190.1675040431267,
+        1094.8799999999999,
+        1582.5239029649597,
+        1256.1599999999999
+      ],
+      "text": "How many mothers think enough of their children’s health to give them this great, omniscient, omnipotent, all-purpo sive food for breakfast?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1186.2654016172507,
+        1278.72,
+        1580.7679568733151,
+        1410.0
+      ],
+      "text": "Malt and raisins form the basis of this newly discovered food. Its value is unlimited; its possibilities unthought of."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1188.2164528301887,
+        1428.72,
+        1588.3770566037738,
+        1721.28
+      ],
+      "text": "If served each morning in the messhall, it would reduce materially the number of meals. It would improve the brains of those who withstand. It would give to this country the great stabilizer unthought since the first publication of the American Mercury."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1199.5325498652292,
+        1779.36,
+        1569.2567547169813,
+        1921.9199999999998
+      ],
+      "text": "THE CAMEL SOUP AND HARNESS CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1209.0927008086253,
+        1957.44,
+        1561.647654986523,
+        1991.28
+      ],
+      "text": "PROVIDENCE, BY GOLLY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1201.483601078167,
+        2086.8,
+        1571.2078059299192,
+        2156.16
+      ],
+      "text": "I’D WALK A MILE FOR A CAMEL’S SOUP"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        113.5774447439353,
+        1869.3600000000001,
+        528.9562479784366,
+        2160.0
+      ],
+      "text": "The meal that nature panned!"
+    }
+  ],
+  "raw_text": "<x_0.3203><y_0.0422>_THE SATURDAY EVENING BOAST_\n1257<x_0.8672><y_0.0594><class_Page-header>\n\n<x_0.6494><y_0.1055>SOUP and the pretiest girl in the office<x_0.8574><y_0.3><class_Caption>\n\n<x_0.6631><y_0.332>The boss was late again. As he entered the business-like of- fice, the prettiest girl smiled at him. He had had Camel’s Soup for breakfast, delicious, wholesome, invigorating, health- giving, life-preserving, joy-restoring, beauty-cultivating soup.<x_0.8662><y_0.4484><class_Text>\n\n<x_0.6641><y_0.4562>How many mothers think enough of their children’s health to give them this great, omniscient, omnipotent, all-purpo sive food for breakfast?<x_0.8652><y_0.5234><class_Text>\n\n<x_0.6621><y_0.5328>Malt and raisins form the basis of this newly discovered food. Its value is unlimited; its possibilities unthought of.<x_0.8643><y_0.5875><class_Text>\n\n<x_0.6631><y_0.5953>If served each morning in the messhall, it would reduce materially the number of meals. It would improve the brains of those who withstand. It would give to this country the great stabilizer unthought since the first publication of the American Mercury.<x_0.8682><y_0.7172><class_Text>\n\n<x_0.6689><y_0.7414>THE CAMEL SOUP AND HARNESS CO.<x_0.8584><y_0.8008><class_Text>\n\n<x_0.6738><y_0.8156>PROVIDENCE, BY GOLLY<x_0.8545><y_0.8297><class_Text>\n\n<x_0.6699><y_0.8695>I’D WALK A MILE FOR A CAMEL’S SOUP<x_0.8594><y_0.8984><class_Text>\n\n<x_0.1123><y_0.7789>The meal that nature panned!<x_0.3252><y_0.9><class_Caption>",
+  "elapsed_sec": 3.17676118016243,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 301,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

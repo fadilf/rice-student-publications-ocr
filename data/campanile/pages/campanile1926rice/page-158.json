@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        725.8687280898877,
+        127.44,
+        904.9055460674158,
+        157.44000000000003
+      ],
+      "text": "# CLASSES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        150.7275775280899,
+        187.44,
+        1480.2417258426967,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        240.24598651685392,
+        772.5600000000001,
+        1386.8227325842695,
+        798.7199999999999
+      ],
+      "text": "The best known thing in a Freshman’s life-Bugs 100 in the Physics Amphitheater"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.3834247191011,
+        963.84,
+        689.7883235955056,
+        1456.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.92084494382019,
+        1483.2,
+        638.300611235955,
+        1558.08
+      ],
+      "text": "The toilers in the Bugs lab learn the use of the microscope --also"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1000.274831460674,
+        954.48,
+        1499.159559550562,
+        1663.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1051.5675146067415,
+        1696.8,
+        1443.9662921348315,
+        1747.4399999999998
+      ],
+      "text": "The downstairs library gets its daily rush for books"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.9398561797753,
+        1655.52,
+        693.4938786516855,
+        2143.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.8711370786517,
+        2169.36,
+        642.2011955056179,
+        2244.48
+      ],
+      "text": "A few students take Pullman courses; others take all Pullman courses"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        916.4122696629215,
+        1843.2,
+        1495.4540044943822,
+        2141.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        946.8368269662922,
+        2158.08,
+        1457.2282786516853,
+        2212.56
+      ],
+      "text": "The hairy-eared engineers hold out- door classes--surveying"
+    }
+  ],
+  "raw_text": "<x_0.4443><y_0.0531># CLASSES<x_0.5361><y_0.0656><class_Title>\n\n<x_0.1494><y_0.0781><x_0.8311><y_0.3133><class_Picture>\n\n<x_0.1953><y_0.3219>The best known thing in a Freshman’s life-Bugs 100 in the Physics Amphitheater<x_0.7832><y_0.3328><class_Caption>\n\n<x_0.1523><y_0.4016><x_0.4258><y_0.607><class_Picture>\n\n<x_0.1777><y_0.618>The toilers in the Bugs lab learn the use of the microscope --also<x_0.3994><y_0.6492><class_Caption>\n\n<x_0.585><y_0.3977><x_0.8408><y_0.693><class_Picture>\n\n<x_0.6113><y_0.707>The downstairs library gets its daily rush for books<x_0.8125><y_0.7281><class_Caption>\n\n<x_0.1572><y_0.6898><x_0.4277><y_0.893><class_Picture>\n\n<x_0.1787><y_0.9039>A few students take Pullman courses; others take all Pullman courses<x_0.4014><y_0.9352><class_Caption>\n\n<x_0.542><y_0.768><x_0.8389><y_0.8922><class_Picture>\n\n<x_0.5576><y_0.8992>The hairy-eared engineers hold out- door classes--surveying<x_0.8193><y_0.9219><class_Caption>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 158,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

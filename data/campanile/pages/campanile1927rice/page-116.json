@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        854.526634623218,
+        238.07999999999998,
+        934.51499035981,
+        283.2
+      ],
+      "text": "'29"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        315.4831543788187,
+        335.52000000000004,
+        1490.921796605567,
+        808.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        307.67941235573653,
+        941.28,
+        1460.4872027155466,
+        1436.16
+      ],
+      "text": "\\begin{tabular}{ccccc}\nCHARLOTTE STEPHENS & JAMES SWANSON & FRANCIS VESEY & CECIL WILLIAMS & Thrall\\\\\nHouston & Navasota & Waco & & \\\\\nJUANITA STEVENS & ROBERT TALLEY & J. T. WAGONER & CHARLOTTE WILLIAMS \\\\\nHouston  Houston & & Arlington & Houston & \\\\\nMARY STRIBLING & HENRY TOWNSEND & CORA WALKER & WILBUR WRIGHT & \\\\\nRockdale & Houston & Port Arthur & Waco \\\\\nHenry Studney & Eleanor Trottler & MARY E. Walker & John Yancy & Sicily Island, La.\\\\\nHouston \\multicolumn{3}{c}{Houston} & & \\multirow{2}{*}{}\\\\\nOLA LEE STULTING & RoSAIE Underwood & HENRY WILKENS & WILBURI YATES & \\\\\nHouston\\multicolumnumn{3}{d}{Galveston} & Houston &\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        313.5322188730482,
+        1567.44,
+        1494.6285740665312,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4951><y_0.0992>'29<x_0.5361><y_0.118><class_Caption>\n\n<x_0.2188><y_0.1398><x_0.8213><y_0.3367><class_Picture>\n\n<x_0.2148><y_0.3922>\\begin{tabular}{ccccc}\nCHARLOTTE STEPHENS & JAMES SWANSON & FRANCIS VESEY & CECIL WILLIAMS & Thrall\\\\\nHouston & Navasota & Waco & & \\\\\nJUANITA STEVENS & ROBERT TALLEY & J. T. WAGONER & CHARLOTTE WILLIAMS \\\\\nHouston  Houston & & Arlington & Houston & \\\\\nMARY STRIBLING & HENRY TOWNSEND & CORA WALKER & WILBUR WRIGHT & \\\\\nRockdale & Houston & Port Arthur & Waco \\\\\nHenry Studney & Eleanor Trottler & MARY E. Walker & John Yancy & Sicily Island, La.\\\\\nHouston \\multicolumn{3}{c}{Houston} & & \\multirow{2}{*}{}\\\\\nOLA LEE STULTING & RoSAIE Underwood & HENRY WILKENS & WILBURI YATES & \\\\\nHouston\\multicolumnumn{3}{d}{Galveston} & Houston &\\\\\n\\end{tabular}<x_0.8057><y_0.5984><class_Table>\n\n<x_0.2178><y_0.6531><x_0.8232><y_0.843><class_Picture>",
+  "elapsed_sec": 1.0866867899894714,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 116,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

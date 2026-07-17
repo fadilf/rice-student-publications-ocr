@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        616.7918162085975,
+        348.72,
+        1035.8743791402396,
+        384.48
+      ],
+      "text": "\"Write for Free Style Booklet\""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        420.80392614517274,
+        1261.92,
+        1228.1570255109232,
+        1535.52
+      ],
+      "text": "A Store for College Men"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        454.9311706835799,
+        1558.08,
+        1188.179396194503,
+        1790.6399999999999
+      ],
+      "text": "A store where quality and style in college men’s apparel attain their highest expression—where thoroughness is the watchword—where skilled specialists and competent salespeople render effective service—where the customer can enjoy the pleasure of choosing from the best that can be produced."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        603.5309440451022,
+        1828.0800000000002,
+        1039.579622832981,
+        1850.64
+      ],
+      "text": "MAIL ORDERS PROMPTLY FILLED"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        414.95354136716,
+        1893.8400000000001,
+        1234.007410288936,
+        2019.3600000000001
+      ],
+      "text": "Sakowitz Bros."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        550.2924425651868,
+        2011.92,
+        892.9299777307964,
+        2040.0
+      ],
+      "text": "Corner Main and Preston, Houston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        493.1536845665961,
+        393.84,
+        1157.7573953488372,
+        1224.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3896><y_0.1453>\"Write for Free Style Booklet\"<x_0.6045><y_0.1602><class_Caption>\n\n<x_0.2891><y_0.5258>A Store for College Men<x_0.7031><y_0.6398><class_Title>\n\n<x_0.3066><y_0.6492>A store where quality and style in college men’s apparel attain their highest expression—where thoroughness is the watchword—where skilled specialists and competent salespeople render effective service—where the customer can enjoy the pleasure of choosing from the best that can be produced.<x_0.6826><y_0.7461><class_Text>\n\n<x_0.3828><y_0.7617>MAIL ORDERS PROMPTLY FILLED<x_0.6064><y_0.7711><class_Text>\n\n<x_0.2861><y_0.7891>Sakowitz Bros.<x_0.7061><y_0.8414><class_Caption>\n\n<x_0.3555><y_0.8383>Corner Main and Preston, Houston<x_0.5312><y_0.85><class_Caption>\n\n<x_0.3262><y_0.1641><x_0.667><y_0.5102><class_Picture>",
+  "elapsed_sec": 2.542252093553543,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 267,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

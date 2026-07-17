@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.89963791874555,
+        270.0,
+        1449.9487270135423,
+        618.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        733.5344604419101,
+        650.64,
+        983.0698218104062,
+        678.72
+      ],
+      "text": "CO-ED SPIRIT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        640.0806386315039,
+        746.16,
+        1076.5236436208127,
+        798.7199999999999
+      ],
+      "text": "Pep-Ginger-Snap!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        262.9486186742694,
+        828.72,
+        1459.5087213114755,
+        1141.92
+      ],
+      "text": "Oh, boy-girl, too! Talk about that good old live gang-just say, Glenn, did you ever bump into anything with more real, honest-to-goodness pep than what we had this year? Real, good old-time spirit, gang. Those parades-they burned the town up. Scared half the inhabitants. Noise, yelling, music, marching, snake dancing, chaotic and indescribable hullabaloo. It was fine stuff, men and women of Rice, even if the old team didn't have the best luck in the world. They can't say we didn't do our part-all the loyal sons and daughters of the Gray and Blue. That team got support, you bet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.655555238774,
+        1149.36,
+        1461.2646386315039,
+        1419.3600000000001
+      ],
+      "text": "The first big mass-rally was held the second week of the school with our live-wire yell leader in charge-the roof of the Amph. is still slightly above its normal position. The strenuous dose of vocal exercise in the mess hall made the Slimes wake up to what they were here for, too, all right. You know it did-and they did; they yelled like \"Hell\" just as they were told to do. None of the public could complain that he didn't know a game was coming off-unless he was deaf, dumb, and blind!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.655555238774,
+        1428.72,
+        1463.21565787598,
+        1678.0800000000002
+      ],
+      "text": "When that announcement in the _Thresher_ said \"Lamar and Main,\" everyone knew what it meant. And they were there-the Co-eds, the eds, and the band- backing up those fighting gridsters, our scrappy Owls. The gang knew we were back of them! All parades and rallies were announced by heavy-voiced Slimes during the morning. And did the pep come out to back up those old Warriors? We'll say it DID!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        680.271635067712,
+        1698.72,
+        1049.7946799714896,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1125><x_0.8213><y_0.2578><class_Picture>\n\n<x_0.4541><y_0.2711>CO-ED SPIRIT<x_0.582><y_0.2828><class_Caption>\n\n<x_0.4062><y_0.3109>Pep-Ginger-Snap!<x_0.6299><y_0.3328><class_Section-header>\n\n<x_0.2129><y_0.3453>Oh, boy-girl, too! Talk about that good old live gang-just say, Glenn, did you ever bump into anything with more real, honest-to-goodness pep than what we had this year? Real, good old-time spirit, gang. Those parades-they burned the town up. Scared half the inhabitants. Noise, yelling, music, marching, snake dancing, chaotic and indescribable hullabaloo. It was fine stuff, men and women of Rice, even if the old team didn't have the best luck in the world. They can't say we didn't do our part-all the loyal sons and daughters of the Gray and Blue. That team got support, you bet.<x_0.8262><y_0.4758><class_Text>\n\n<x_0.2148><y_0.4789>The first big mass-rally was held the second week of the school with our live-wire yell leader in charge-the roof of the Amph. is still slightly above its normal position. The strenuous dose of vocal exercise in the mess hall made the Slimes wake up to what they were here for, too, all right. You know it did-and they did; they yelled like \"Hell\" just as they were told to do. None of the public could complain that he didn't know a game was coming off-unless he was deaf, dumb, and blind!<x_0.8271><y_0.5914><class_Text>\n\n<x_0.2148><y_0.5953>When that announcement in the _Thresher_ said \"Lamar and Main,\" everyone knew what it meant. And they were there-the Co-eds, the eds, and the band- backing up those fighting gridsters, our scrappy Owls. The gang knew we were back of them! All parades and rallies were announced by heavy-voiced Slimes during the morning. And did the pep come out to back up those old Warriors? We'll say it DID!<x_0.8281><y_0.6992><class_Text>\n\n<x_0.4268><y_0.7078><x_0.6162><y_0.8594><class_Picture>",
+  "elapsed_sec": 1.8957126140594482,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 136,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

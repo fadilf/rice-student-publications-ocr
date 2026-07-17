@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        432.49219101924444,
+        270.0,
+        1158.4664518888096,
+        337.44
+      ],
+      "text": "Some College Classroom Types"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        201.88171632216682,
+        358.08,
+        645.9336963649323,
+        903.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        1006.8,
+        927.8559771917319,
+        1438.08
+      ],
+      "text": "_First cousin to this pest and perhaps even more odious, is the college moron, the type of infant that doesn't know it is out of public school, the dawn-child that eternally seeks to display its little knowledge; it is the hand-waving, finger- snapping, tongue-clicking insect that wants to answer every question asked by the professor, although it well knows it will never be called upon, for its mentality is limited to the answering \"Yes\" or \"No\" to any question, and then never correctly. It is the type that shames every conscientious student and every professor, especially when visitors are present, and is a disgrace to college. It is generally a woman, although such species are found occasionally among men, too._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.17477975766215,
+        1522.56,
+        647.8847156094084,
+        2066.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        674.4185773342838,
+        416.15999999999997,
+        1402.343857448325,
+        853.1999999999999
+      ],
+      "text": "Of all the disagreeable pests in the world none surpass the type of student that is continually asking questions. You all know him: the fellow who sleeps through half the lecture, and while in the midst of his slumbers suddenly catches a word or two and then bursts out to the surprise of everyone, and without considering whether the question is sensible or the time appropriate, \"Why is a cow?\" or some such inane question. He is the greasy type, the fellow that thinks he is fooling the profl by making it appear that he is drinking in every word of the lecture. He has another motive: to give the impression of great mental depth. He thinks he amply proves this by asking some silly question that would discredit the mind of an infant."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        946.975965787598,
+        935.52,
+        1387.1259073414112,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        670.711640769779,
+        1599.36,
+        1398.4418189593728,
+        1998.72
+      ],
+      "text": "Then there is the class room hero, who is also of the grade school order: the fellow that draws the board-eartoons and writes all the clever quips and puns; it is the humanoid, missing-link type that hasn't forgotten its ape ancestry, that makes faces behind the teacher's back, comes into the room with hat on and immediately begins to throw chalk; who sprawls in his seat all through the lecture, sneers and snickers at every other word, pinches and slaps his neighbor; who bursts into asinine laughter at the most uncalled-for moment; who has failed once, been on probation every term of his college life and finally quits to take up a clerical position or a roughneck's job in the oil fields."
+    }
+  ],
+  "raw_text": "<x_0.2998><y_0.1125>Some College Classroom Types<x_0.6719><y_0.1406><class_Title>\n\n<x_0.1816><y_0.1492><x_0.4092><y_0.3766><class_Picture>\n\n<x_0.1807><y_0.4195>_First cousin to this pest and perhaps even more odious, is the college moron, the type of infant that doesn't know it is out of public school, the dawn-child that eternally seeks to display its little knowledge; it is the hand-waving, finger- snapping, tongue-clicking insect that wants to answer every question asked by the professor, although it well knows it will never be called upon, for its mentality is limited to the answering \"Yes\" or \"No\" to any question, and then never correctly. It is the type that shames every conscientious student and every professor, especially when visitors are present, and is a disgrace to college. It is generally a woman, although such species are found occasionally among men, too._<x_0.5537><y_0.5992><class_Text>\n\n<x_0.1797><y_0.6344><x_0.4102><y_0.8609><class_Picture>\n\n<x_0.4238><y_0.1734>Of all the disagreeable pests in the world none surpass the type of student that is continually asking questions. You all know him: the fellow who sleeps through half the lecture, and while in the midst of his slumbers suddenly catches a word or two and then bursts out to the surprise of everyone, and without considering whether the question is sensible or the time appropriate, \"Why is a cow?\" or some such inane question. He is the greasy type, the fellow that thinks he is fooling the profl by making it appear that he is drinking in every word of the lecture. He has another motive: to give the impression of great mental depth. He thinks he amply proves this by asking some silly question that would discredit the mind of an infant.<x_0.7969><y_0.3555><class_Text>\n\n<x_0.5635><y_0.3898><x_0.7891><y_0.6219><class_Picture>\n\n<x_0.4219><y_0.6664>Then there is the class room hero, who is also of the grade school order: the fellow that draws the board-eartoons and writes all the clever quips and puns; it is the humanoid, missing-link type that hasn't forgotten its ape ancestry, that makes faces behind the teacher's back, comes into the room with hat on and immediately begins to throw chalk; who sprawls in his seat all through the lecture, sneers and snickers at every other word, pinches and slaps his neighbor; who bursts into asinine laughter at the most uncalled-for moment; who has failed once, been on probation every term of his college life and finally quits to take up a clerical position or a roughneck's job in the oil fields.<x_0.7949><y_0.8328><class_Text>",
+  "elapsed_sec": 2.538493275642395,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 290,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

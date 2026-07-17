@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        583.1108766928011,
+        264.48,
+        1084.1326186742695,
+        315.12
+      ],
+      "text": "1924 Basketball Squad"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.12169351389872,
+        348.72,
+        1440.3887327156096,
+        1141.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        255.33964362081255,
+        1170.0,
+        1421.2687441197434,
+        1224.48
+      ],
+      "text": "_Standing:_ Coach Ashcraft, Calvin, Morris, McKean, Metzler, Campbell, Manager Sewell. _Sitting:_ Swartz, Hopkins, Willis (C), Fitch, Ray, Pollard, Jack Harris (Mascot)."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        678.3206158232359,
+        1269.3600000000001,
+        983.0698218104062,
+        1293.8400000000001
+      ],
+      "text": "SEASON RECORD"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        615.4977961511048,
+        1308.72,
+        1019.3587797576622,
+        2100.0
+      ],
+      "text": "\\begin{tabular}{cc}\nRice 13; T. C. U. & 18\\\\\nRice 9; T. C.U. & 16\\\\\nRice 14; Baylor & 17\\\\\nRice 8; Baylor & I2\\\\\nRice |4; Texas U. & 33\\\\\nRice 22; Texas U. - & 40\\\\\nRice 33; A. \\& M. & 23\\\\\nRice14; A. \\$ M. & 17 \\\\\nRice 52; Baylor & — 26\\\\\nRice10; Texas U. . & 39\\\\\nRice 7; Texas U. ... & 32\\\\\nRice26; A. \\# M. & 31\\\\\nRice28; A. \\\\& M. - & — 25\\\\\nRice22; Ark. & 29\\\\\nRice30; Ark. & I9\\\\\nRice20; T. C. u. & 3!\\\\\nRice34; T. C.u. & 35\\\\\nRice16; Okla. A. \\&M. & 32 \\\\\nRice25; Okla. A . \\& M . & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.377><y_0.1102>1924 Basketball Squad<x_0.6338><y_0.1313><class_Title>\n\n<x_0.2012><y_0.1453><x_0.8164><y_0.4758><class_Picture>\n\n<x_0.209><y_0.4875>_Standing:_ Coach Ashcraft, Calvin, Morris, McKean, Metzler, Campbell, Manager Sewell. _Sitting:_ Swartz, Hopkins, Willis (C), Fitch, Ray, Pollard, Jack Harris (Mascot).<x_0.8066><y_0.5102><class_Text>\n\n<x_0.4258><y_0.5289>SEASON RECORD<x_0.582><y_0.5391><class_Section-header>\n\n<x_0.3936><y_0.5453>\\begin{tabular}{cc}\nRice 13; T. C. U. & 18\\\\\nRice 9; T. C.U. & 16\\\\\nRice 14; Baylor & 17\\\\\nRice 8; Baylor & I2\\\\\nRice |4; Texas U. & 33\\\\\nRice 22; Texas U. - & 40\\\\\nRice 33; A. \\& M. & 23\\\\\nRice14; A. \\$ M. & 17 \\\\\nRice 52; Baylor & — 26\\\\\nRice10; Texas U. . & 39\\\\\nRice 7; Texas U. ... & 32\\\\\nRice26; A. \\# M. & 31\\\\\nRice28; A. \\\\& M. - & — 25\\\\\nRice22; Ark. & 29\\\\\nRice30; Ark. & I9\\\\\nRice20; T. C. u. & 3!\\\\\nRice34; T. C.u. & 35\\\\\nRice16; Okla. A. \\&M. & 32 \\\\\nRice25; Okla. A . \\& M . & \\\\\n\\end{tabular}<x_0.6006><y_0.875><class_Table>",
+  "elapsed_sec": 1.715425193309784,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 248,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

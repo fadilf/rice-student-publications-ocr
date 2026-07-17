@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        299.06639999999993,
+        260.64,
+        1493.5762285714286,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        693.5297142857144,
+        787.44,
+        1097.357142857143,
+        815.52
+      ],
+      "text": "_The Unbeatable Doubles Pair_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.96811428571425,
+        881.2800000000001,
+        1485.967885714286,
+        1378.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        796.3398857142857,
+        1408.08,
+        1000.2044571428572,
+        1436.16
+      ],
+      "text": "_Barr in Action_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        304.9189714285714,
+        1518.72,
+        1489.8696,
+        1841.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        727.6697142857143,
+        2028.72,
+        1068.8746285714287,
+        2062.56
+      ],
+      "text": "_Butler Poses for Camera_"
+    }
+  ],
+  "raw_text": "<x_0.2158><y_0.1086><x_0.8281><y_0.3156><class_Picture>\n\n<x_0.418><y_0.3281>_The Unbeatable Doubles Pair_<x_0.625><y_0.3398><class_Caption>\n\n<x_0.2178><y_0.3672><x_0.8242><y_0.5742><class_Picture>\n\n<x_0.4707><y_0.5867>_Barr in Action_<x_0.5752><y_0.5984><class_Caption>\n\n<x_0.2188><y_0.6328><x_0.8262><y_0.7672><class_Picture>\n\n<x_0.4355><y_0.8453>_Butler Poses for Camera_<x_0.6104><y_0.8594><class_Caption>",
+  "elapsed_sec": 1.6808814108371735,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 230,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

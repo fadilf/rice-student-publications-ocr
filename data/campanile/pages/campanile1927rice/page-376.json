@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        421.6742045152722,
+        262.56,
+        1109.1100610889775,
+        341.28
+      ],
+      "text": "WALK-OVER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        471.2085896414343,
+        391.92,
+        1053.9201752988047,
+        444.48
+      ],
+      "text": "The College Man's Favorite"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        653.9397662682602,
+        470.64,
+        878.5996547144755,
+        530.64
+      ],
+      "text": "SHOE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        448.19655245683924,
+        883.1999999999999,
+        1465.2115856573705,
+        937.44
+      ],
+      "text": "WALK-OVERY SHOE STORE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        718.685498007968,
+        969.3599999999999,
+        1198.6229853917662,
+        1005.12
+      ],
+      "text": "618 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1250.1075431606905,
+        1050.0,
+        1549.069009296149,
+        1080.0
+      ],
+      "text": "Accounts Solicited"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.7454926958832,
+        1363.1999999999998,
+        1545.1686640106245,
+        1441.92
+      ],
+      "text": "W. T. CARTER & BROS."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        806.2482496679947,
+        1574.88,
+        1122.371235059761,
+        1618.0800000000002
+      ],
+      "text": "Manufacturers of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        768.2198831341302,
+        1661.2800000000002,
+        1154.744100929615,
+        1698.72
+      ],
+      "text": "YELLOW PINE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        933.9845577689242,
+        1734.48,
+        991.1246162018592,
+        1764.48
+      ],
+      "text": "and"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        669.1511128818061,
+        1800.0,
+        1253.812871181939,
+        1835.52
+      ],
+      "text": "HARDWOOD LUMBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        813.8539229747676,
+        1991.28,
+        1111.0602337317398,
+        2023.1999999999998
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2637><y_0.1094>WALK-OVER<x_0.6162><y_0.1422><class_Caption>\n\n<x_0.2891><y_0.1633>The College Man's Favorite<x_0.5879><y_0.1852><class_Caption>\n\n<x_0.3828><y_0.1961>SHOE<x_0.498><y_0.2211><class_Caption>\n\n<x_0.2773><y_0.368>WALK-OVERY SHOE STORE<x_0.7988><y_0.3906><class_Caption>\n\n<x_0.416><y_0.4039>618 MAIN STREET<x_0.6621><y_0.4188><class_Caption>\n\n<x_0.6885><y_0.4375>Accounts Solicited<x_0.8418><y_0.45><class_Caption>\n\n<x_0.2422><y_0.568>W. T. CARTER & BROS.<x_0.8398><y_0.6008><class_Caption>\n\n<x_0.4609><y_0.6562>Manufacturers of<x_0.623><y_0.6742><class_Caption>\n\n<x_0.4414><y_0.6922>YELLOW PINE<x_0.6396><y_0.7078><class_Caption>\n\n<x_0.5264><y_0.7227>and<x_0.5557><y_0.7352><class_Caption>\n\n<x_0.3906><y_0.75>HARDWOOD LUMBER<x_0.6904><y_0.7648><class_Caption>\n\n<x_0.4648><y_0.8297>HOUSTON, TEXAS<x_0.6172><y_0.843><class_Caption>",
+  "elapsed_sec": 1.347260981798172,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 376,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

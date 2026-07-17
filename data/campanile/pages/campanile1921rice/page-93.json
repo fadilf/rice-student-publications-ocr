@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        191.8612434017595,
+        476.15999999999997,
+        898.5948598240468,
+        605.5200000000001
+      ],
+      "text": "Sophomores"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        115.58941231671557,
+        1205.52,
+        1525.3503413489736,
+        2120.6400000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1885><y_0.1984>Sophomores<x_0.5508><y_0.2523><class_Caption>\n\n<x_0.1494><y_0.5023><x_0.8721><y_0.8836><class_Picture>",
+  "elapsed_sec": 1.1203775703907013,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 93,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

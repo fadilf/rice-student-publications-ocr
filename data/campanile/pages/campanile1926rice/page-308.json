@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        303.045393258427,
+        90.0,
+        1415.492026966292,
+        161.28
+      ],
+      "text": "The 1926 Campanile"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        472.72080898876396,
+        202.56,
+        1234.5049168539324,
+        258.72
+      ],
+      "text": "ADMINISTRATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        505.09565842696634,
+        298.08,
+        1209.7362067415731,
+        1078.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        265.01469662921346,
+        1110.0,
+        1443.9662921348315,
+        1198.08
+      ],
+      "text": "This remarkable photographic portrait of Dr. Edgar Odell Lovett is here reproduced for the first time in the Campanile. It is a rare bird's-eye view of the great man and was procured at great risk of life and limb."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        499.24478202247184,
+        1243.2,
+        1205.8356224719103,
+        1271.28
+      ],
+      "text": "TO RICE NINETEEN TWENTY SIX"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        263.06440449438196,
+        1301.28,
+        834.5,
+        2010.0
+      ],
+      "text": "For Rice, I am proud of your wealth and your vocabulary and your inebriateness. I rejoice in your vigor and your curiosity and your idiosyncrasies. However greatly I may regret the occasion, I welcome the opportunity of writing a few words of greeting and admonition to you as you pass on to the great workshop of the world, where each shall take his chamber in the silent halls of endeavor. I trust that before entering that workshop each of you shall be prepared for the practice of a profession, without which Jesse James could never have made his mark in the world. When you enter that workshop be not like the boy"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        870.7754337078651,
+        1299.36,
+        1442.016,
+        1929.36
+      ],
+      "text": "from El Crampo; for there, as here, you will find people with intelligence; there, as here, You will be called upon to tip waiters in restaurants; there, as here; you will have to give your seat to a lady on the street car; there, as here competition will be relieved by wine, women, and wine, and song will fill the air; there, as here. the Volstead myth will be relegated to the realm of Santa Claus; there, as here , you will rejoice in the taste and the looks and the smell, and be proud of the weight and the shape and the price, of Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1011.5865258426966,
+        1931.28,
+        1398.3294561797752,
+        2000.64
+      ],
+      "text": "Faithfully your own, EDDIE."
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.0375>The 1926 Campanile<x_0.7979><y_0.0672><class_Page-header>\n\n<x_0.3145><y_0.0844>ADMINISTRATION<x_0.7051><y_0.1078><class_Title>\n\n<x_0.3311><y_0.1242><x_0.6924><y_0.4492><class_Picture>\n\n<x_0.208><y_0.4625>This remarkable photographic portrait of Dr. Edgar Odell Lovett is here reproduced for the first time in the Campanile. It is a rare bird's-eye view of the great man and was procured at great risk of life and limb.<x_0.8125><y_0.4992><class_Caption>\n\n<x_0.3281><y_0.518>TO RICE NINETEEN TWENTY SIX<x_0.6904><y_0.5297><class_Section-header>\n\n<x_0.207><y_0.5422>For Rice, I am proud of your wealth and your vocabulary and your inebriateness. I rejoice in your vigor and your curiosity and your idiosyncrasies. However greatly I may regret the occasion, I welcome the opportunity of writing a few words of greeting and admonition to you as you pass on to the great workshop of the world, where each shall take his chamber in the silent halls of endeavor. I trust that before entering that workshop each of you shall be prepared for the practice of a profession, without which Jesse James could never have made his mark in the world. When you enter that workshop be not like the boy<x_0.5><y_0.8375><class_Text>\n\n<x_0.5186><y_0.5414>from El Crampo; for there, as here, you will find people with intelligence; there, as here, You will be called upon to tip waiters in restaurants; there, as here; you will have to give your seat to a lady on the street car; there, as here competition will be relieved by wine, women, and wine, and song will fill the air; there, as here. the Volstead myth will be relegated to the realm of Santa Claus; there, as here , you will rejoice in the taste and the looks and the smell, and be proud of the weight and the shape and the price, of Rice.<x_0.8115><y_0.8039><class_Text>\n\n<x_0.5908><y_0.8047>Faithfully your own, EDDIE.<x_0.7891><y_0.8336><class_Text>",
+  "elapsed_sec": 3.40281480550766,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 308,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

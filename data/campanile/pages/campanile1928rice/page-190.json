@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        527.7068571428572,
+        418.08,
+        1209.726514285714,
+        470.64
+      ],
+      "text": "Wearers of the \"R\" 1927-1928"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        428.60331428571436,
+        517.44,
+        1173.635657142857,
+        1203.8400000000001
+      ],
+      "text": "\\begin{tabular}{ccc}\n_Baseball'27_ & Tennis '27 & Track '27\\\\\nABLES, P. & Appell & Boone\\\\\nABLES, R. & Barr & Brunson\\\\\nAllNOCH & Beckenbach & Cabaniss\\\\\nBARNES & Sloan & Chitwood\\\\\nBloxSOM & Golf '27 (G) & Frazee\\\\\nBobBITt & Byrnes & GREER\\\\\nDaCamara & & Hamilton\\\\\nGrant & & Luckie\\\\\nKnippel & & Madden\\\\\nToile & & McKamey\\\\\nUnderwood & & Myers\\\\\nYell Leader '27-'28 & & Reynolds\\\\\nCranz . & & Smiley\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        520.0985142857143,
+        1252.5600000000002,
+        1144.9580571428571,
+        1957.44
+      ],
+      "text": "\\begin{tabular{cc}\nFootball'27 & Basketball'28\\\\\nAllNOCH Berger Blackstone Braden Comstock Davis Hyde Jones Koenig Knippel Loughridge Murray Ogg Payne Power Schoenfield & BillUPS Furman Grant Kendrick Koenig Longcope Morgan Thomas Zuber Cross-Country'27 Brunson Chitwood Greer Yarborugh\\\\\n\\end{array}"
+    }
+  ],
+  "raw_text": "<x_0.333><y_0.1742>Wearers of the \"R\" 1927-1928<x_0.6826><y_0.1961><class_Caption>\n\n<x_0.2822><y_0.2156>\\begin{tabular}{ccc}\n_Baseball'27_ & Tennis '27 & Track '27\\\\\nABLES, P. & Appell & Boone\\\\\nABLES, R. & Barr & Brunson\\\\\nAllNOCH & Beckenbach & Cabaniss\\\\\nBARNES & Sloan & Chitwood\\\\\nBloxSOM & Golf '27 (G) & Frazee\\\\\nBobBITt & Byrnes & GREER\\\\\nDaCamara & & Hamilton\\\\\nGrant & & Luckie\\\\\nKnippel & & Madden\\\\\nToile & & McKamey\\\\\nUnderwood & & Myers\\\\\nYell Leader '27-'28 & & Reynolds\\\\\nCranz . & & Smiley\\\\\n\\end{tabular}<x_0.6641><y_0.5016><class_Table>\n\n<x_0.3291><y_0.5219>\\begin{tabular{cc}\nFootball'27 & Basketball'28\\\\\nAllNOCH Berger Blackstone Braden Comstock Davis Hyde Jones Koenig Knippel Loughridge Murray Ogg Payne Power Schoenfield & BillUPS Furman Grant Kendrick Koenig Longcope Morgan Thomas Zuber Cross-Country'27 Brunson Chitwood Greer Yarborugh\\\\\n\\end{array}<x_0.6494><y_0.8156><class_Table>",
+  "elapsed_sec": 1.6034555733203888,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 190,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

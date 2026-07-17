@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        383.96099063136455,
+        290.64,
+        566.9587410726409,
+        667.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        403.0801585879157,
+        686.16,
+        547.8395731160896,
+        727.4399999999999
+      ],
+      "text": "**BECKENBACH** _Captain_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1172.7242156143925,
+        303.84,
+        1357.4778080108622,
+        665.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1247.0548583842497,
+        688.08,
+        1302.266333197556,
+        701.2800000000001
+      ],
+      "text": "**BARR**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        286.8044024439919,
+        826.8,
+        1464.1939801765104,
+        903.84
+      ],
+      "text": "The Rice Tennis Team met with fair success in the season of 1926, winning one, tying one, and losing three dual meets with Conference teams."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        286.8044024439919,
+        907.4399999999999,
+        1466.144915682281,
+        1059.3600000000001
+      ],
+      "text": "An easy victory was scored by the strong and seasoned Baylor netters over the younger Rice players in the first match of the year. The next meet found the Texas University team opposing the Owls on the courts of the Houston Country Club. Rice was defeated, though not severely."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.7553379497624,
+        1063.2,
+        1466.144915682281,
+        1138.08
+      ],
+      "text": "The Rice Tennis team suffered its worst deteat at the hands of the S. M. U. team, the visitors from Dallas winning all six of the matches played."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        286.8044024439919,
+        1141.92,
+        1468.0958511880513,
+        1218.72
+      ],
+      "text": "Showing marked improvement in singles play, the Owls came home from T. C. U. with a tie score. The Frogs proved superior in the doubles matches."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        290.70627345553294,
+        1500.0,
+        1462.24304467074,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        656.5066807875086,
+        2079.3599999999997,
+        1094.6867953835708,
+        2094.48
+      ],
+      "text": "**BECKENBCH AND BREWER IN DOUBLES**"
+    }
+  ],
+  "raw_text": "<x_0.2539><y_0.1211><x_0.3477><y_0.2781><class_Picture>\n\n<x_0.2637><y_0.2859>**BECKENBACH** _Captain_<x_0.3379><y_0.3031><class_Caption>\n\n<x_0.6582><y_0.1266><x_0.7529><y_0.2773><class_Picture>\n\n<x_0.6963><y_0.2867>**BARR**<x_0.7246><y_0.2922><class_Caption>\n\n<x_0.2041><y_0.3445>The Rice Tennis Team met with fair success in the season of 1926, winning one, tying one, and losing three dual meets with Conference teams.<x_0.8076><y_0.3766><class_Text>\n\n<x_0.2041><y_0.3781>An easy victory was scored by the strong and seasoned Baylor netters over the younger Rice players in the first match of the year. The next meet found the Texas University team opposing the Owls on the courts of the Houston Country Club. Rice was defeated, though not severely.<x_0.8086><y_0.4414><class_Text>\n\n<x_0.2051><y_0.443>The Rice Tennis team suffered its worst deteat at the hands of the S. M. U. team, the visitors from Dallas winning all six of the matches played.<x_0.8086><y_0.4742><class_Text>\n\n<x_0.2041><y_0.4758>Showing marked improvement in singles play, the Owls came home from T. C. U. with a tie score. The Frogs proved superior in the doubles matches.<x_0.8096><y_0.5078><class_Text>\n\n<x_0.2061><y_0.625><x_0.8066><y_0.8562><class_Picture>\n\n<x_0.3936><y_0.8664>**BECKENBCH AND BREWER IN DOUBLES**<x_0.6182><y_0.8727><class_Page-footer>",
+  "elapsed_sec": 1.289975643157959,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 274,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

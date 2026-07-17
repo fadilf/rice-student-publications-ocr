@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        699.2978877043355,
+        129.36,
+        1190.7491115849325,
+        174.48
+      ],
+      "text": "# CAPTAI FRED STANCLIFF"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        707.0987007818053,
+        384.48,
+        1181.1931155650318,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        783.1566282871357,
+        1198.08,
+        1086.0231960199005,
+        1220.64
+      ],
+      "text": "CAPTAI FRED STANDLIFF"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        701.2480909737029,
+        1286.16,
+        1179.2429122956644,
+        1323.84
+      ],
+      "text": "## REVIEW OF THE SEASON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        350.79656346837237,
+        1364.8799999999999,
+        1527.9392568585645,
+        1516.8
+      ],
+      "text": "The one bright spot in the ugly collection of decisive defeats suffered by the Rice Institute track and field aggregation during the 1924 season was the sterling and consistently fine performance of Captain Fred Stancliff, perhaps the foremost field performer of the Southwestern conference."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.04138052594175,
+        1522.56,
+        1525.9890535891968,
+        1783.2
+      ],
+      "text": "The Rice captain placed first in most of the meets, taking second place only in the meet against Texas. The only other men who amassed enough points to win a letter were Lonnie Thomas, the veteran javelin thrower, and Sam Fitch, dash man. The smallest number of letters to be awarded in a major sport were given. Other members of the squad who made second places in the Baylor meet and placed in the Southwestern meet were Webb, 440 dash man, and Calvin, who runs the mile."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        347.0911772565743,
+        1794.48,
+        1525.9890535891968,
+        1981.9199999999998
+      ],
+      "text": "Although Stancliff added many valuable points to Rice's meager total dur- ing the season, one-man track teams, glorious as they may be, are far from efficient. Three dual meets, and the Southwestern conference gathering in May, were just so many packages of misery for Coach Franklyn D. Ashcraft's first year team."
+    }
+  ],
+  "raw_text": "<x_0.4355><y_0.0539># CAPTAI FRED STANCLIFF<x_0.6875><y_0.0727><class_Page-header>\n\n<x_0.4395><y_0.1602><x_0.6826><y_0.4789><class_Picture>\n\n<x_0.4785><y_0.4992>CAPTAI FRED STANDLIFF<x_0.6338><y_0.5086><class_Caption>\n\n<x_0.4365><y_0.5359>## REVIEW OF THE SEASON<x_0.6816><y_0.5516><class_Section-header>\n\n<x_0.2568><y_0.5687>The one bright spot in the ugly collection of decisive defeats suffered by the Rice Institute track and field aggregation during the 1924 season was the sterling and consistently fine performance of Captain Fred Stancliff, perhaps the foremost field performer of the Southwestern conference.<x_0.8604><y_0.632><class_Text>\n\n<x_0.2559><y_0.6344>The Rice captain placed first in most of the meets, taking second place only in the meet against Texas. The only other men who amassed enough points to win a letter were Lonnie Thomas, the veteran javelin thrower, and Sam Fitch, dash man. The smallest number of letters to be awarded in a major sport were given. Other members of the squad who made second places in the Baylor meet and placed in the Southwestern meet were Webb, 440 dash man, and Calvin, who runs the mile.<x_0.8594><y_0.743><class_Text>\n\n<x_0.2549><y_0.7477>Although Stancliff added many valuable points to Rice's meager total dur- ing the season, one-man track teams, glorious as they may be, are far from efficient. Three dual meets, and the Southwestern conference gathering in May, were just so many packages of misery for Coach Franklyn D. Ashcraft's first year team.<x_0.8594><y_0.8258><class_Text>",
+  "elapsed_sec": 2.3069494366645813,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 274,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

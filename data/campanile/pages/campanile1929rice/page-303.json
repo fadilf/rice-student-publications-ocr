@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        92.2737425191371,
+        283.2,
+        1271.7596715379261,
+        840.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        94.22491858037577,
+        868.08,
+        1262.1989088378568,
+        939.36
+      ],
+      "text": "PATOUT. RENN. DAVIDSON, CUMIINGS, ASHCRAFT (coach), HENDERSON. BROWN COLEMAN. WALL."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        473.33842727905363,
+        973.2,
+        873.5246374391091,
+        1001.2800000000001
+      ],
+      "text": "THE TUMBLING TEAM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        90.51768406402226,
+        1020.0,
+        1264.1500848990954,
+        1376.16
+      ],
+      "text": "Led by Captain Rivers Patout, the tumbling team of 1929 made a name for themselves that will long be remembered. During the football season they enter- tained the crowds at the games between halves with their daring and finished acrobatic performances. They also appeared at a number of the basketball games and other events, where their talents were much in demand. Late in the spring their work was rewarded by coveted theatrical recognition, and they were booked for a week’s engagement at the Palace Theater in Houston. Members of the squad, who received letters were Captain Rivers Patout, Davidson. Henderson, Wall, Renn, Cummings, Coleman, and Brown."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        88.56650800278355,
+        1404.48,
+        1270.0036130828114,
+        2070.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        481.1431315240083,
+        2090.64,
+        875.475813500348,
+        2120.6400000000003
+      ],
+      "text": "_Patout and Brown in action_"
+    }
+  ],
+  "raw_text": "<x_0.1152><y_0.118><x_0.7197><y_0.35><class_Picture>\n\n<x_0.1162><y_0.3617>PATOUT. RENN. DAVIDSON, CUMIINGS, ASHCRAFT (coach), HENDERSON. BROWN COLEMAN. WALL.<x_0.7148><y_0.3914><class_Caption>\n\n<x_0.3105><y_0.4055>THE TUMBLING TEAM<x_0.5156><y_0.4172><class_Section-header>\n\n<x_0.1143><y_0.425>Led by Captain Rivers Patout, the tumbling team of 1929 made a name for themselves that will long be remembered. During the football season they enter- tained the crowds at the games between halves with their daring and finished acrobatic performances. They also appeared at a number of the basketball games and other events, where their talents were much in demand. Late in the spring their work was rewarded by coveted theatrical recognition, and they were booked for a week’s engagement at the Palace Theater in Houston. Members of the squad, who received letters were Captain Rivers Patout, Davidson. Henderson, Wall, Renn, Cummings, Coleman, and Brown.<x_0.7158><y_0.5734><class_Text>\n\n<x_0.1133><y_0.5852><x_0.7188><y_0.8625><class_Picture>\n\n<x_0.3145><y_0.8711>_Patout and Brown in action_<x_0.5166><y_0.8836><class_Caption>",
+  "elapsed_sec": 1.826651692390442,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 303,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

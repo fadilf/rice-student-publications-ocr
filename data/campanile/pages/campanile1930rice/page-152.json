@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        365.84187586206895,
+        311.28000000000003,
+        1661.2371862068965,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        361.9400827586207,
+        2013.84,
+        1659.481379310345,
+        2038.08
+      ],
+      "text": "Billy holds a King-high; Mr. Jesse Jones; too sweet for words; Bohemian: Marshall at it; takes a long, tall, etc.; H."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        377.15707586206895,
+        2083.2,
+        1663.1880827586208,
+        2158.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.1297><x_0.8984><y_0.8289><class_Picture>\n\n<x_0.2324><y_0.8391>Billy holds a King-high; Mr. Jesse Jones; too sweet for words; Bohemian: Marshall at it; takes a long, tall, etc.; H.<x_0.8975><y_0.8492><class_Caption>\n\n<x_0.2402><y_0.868><x_0.8994><y_0.8992><class_Picture>",
+  "elapsed_sec": 0.8399570882320404,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 152,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

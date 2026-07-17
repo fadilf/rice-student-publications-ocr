@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.376307911618,
+        247.44,
+        1261.2851660727013,
+        1449.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        262.9486186742694,
+        1545.1200000000001,
+        1364.1038802565931,
+        1764.48
+      ],
+      "text": "BE RIGHT ABOUT STYLE and QUALITY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        529.6529493941555,
+        1830.0,
+        1089.7905744832503,
+        1901.28
+      ],
+      "text": "Buy Your Clothes at"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        1966.8,
+        1385.174888096935,
+        2176.8
+      ],
+      "text": "Sakowitz Bros."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1387.1259073414112,
+        2340.0,
+        1444.2907712045617,
+        2371.92
+      ],
+      "text": "[3]"
+    }
+  ],
+  "raw_text": "<x_0.2695><y_0.1031><x_0.7246><y_0.6039><class_Picture>\n\n<x_0.2129><y_0.6438>BE RIGHT ABOUT STYLE and QUALITY<x_0.7773><y_0.7352><class_Text>\n\n<x_0.3496><y_0.7625>Buy Your Clothes at<x_0.6367><y_0.7922><class_Text>\n\n<x_0.1953><y_0.8195>Sakowitz Bros.<x_0.7881><y_0.907><class_Text>\n\n<x_0.7891><y_0.975>[3]<x_0.8184><y_0.9883><class_Page-footer>",
+  "elapsed_sec": 8.878013163805008,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 319,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

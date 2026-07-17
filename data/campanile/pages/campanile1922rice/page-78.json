@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        298.4710234522942,
+        230.64000000000001,
+        807.0359621267297,
+        2077.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        964.9874959941733,
+        481.92,
+        1321.0609538237436,
+        538.08
+      ],
+      "text": "SCHWARTZ, FRANCES LOUISE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        951.7273672250548,
+        575.52,
+        1334.5160844865256,
+        631.92
+      ],
+      "text": "SHACKLETT, MARY LE GRANDE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.0477005098326,
+        669.3599999999999,
+        1300.195751201748,
+        727.4399999999999
+      ],
+      "text": "SHERRY, FRANK BERTROM Jonesboro, Arkansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        987.9977194464676,
+        1040.6399999999999,
+        1298.245732265113,
+        1098.72
+      ],
+      "text": "SHULT, ERNEST LEONARD El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.0976815731973,
+        1136.16,
+        1302.1457701383833,
+        1190.6399999999999
+      ],
+      "text": "SMITH, BESSIE WOODMAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        957.3824221412963,
+        1230.0,
+        1324.960991697014,
+        1286.16
+      ],
+      "text": "STOCKARD, MAUDE ERNESTINE Santa Anna, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        966.9375149308083,
+        1569.3600000000001,
+        1319.305936780772,
+        1625.52
+      ],
+      "text": "STOCKARD, MILDRED ESTELLE Santa Anna, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1012.56795804807,
+        1663.1999999999998,
+        1275.4305107064822,
+        1719.3600000000001
+      ],
+      "text": "STREUSAND, BERNARD Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        989.7527364894391,
+        1756.8,
+        1300.195751201748,
+        1813.1999999999998
+      ],
+      "text": "SUPPLE, CHARLES M., JR. Waxahachie, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.0961><x_0.501><y_0.8656><class_Picture>\n\n<x_0.582><y_0.2008>SCHWARTZ, FRANCES LOUISE Houston, Texas<x_0.7646><y_0.2242><class_Caption>\n\n<x_0.5752><y_0.2398>SHACKLETT, MARY LE GRANDE Houston, Texas<x_0.7715><y_0.2633><class_Caption>\n\n<x_0.5928><y_0.2789>SHERRY, FRANK BERTROM Jonesboro, Arkansas<x_0.7539><y_0.3031><class_Caption>\n\n<x_0.5938><y_0.4336>SHULT, ERNEST LEONARD El Campo, Texas<x_0.7529><y_0.4578><class_Caption>\n\n<x_0.5918><y_0.4734>SMITH, BESSIE WOODMAN Houston, Texas<x_0.7549><y_0.4961><class_Caption>\n\n<x_0.5781><y_0.5125>STOCKARD, MAUDE ERNESTINE Santa Anna, Texas<x_0.7666><y_0.5359><class_Caption>\n\n<x_0.583><y_0.6539>STOCKARD, MILDRED ESTELLE Santa Anna, Texas<x_0.7637><y_0.6773><class_Caption>\n\n<x_0.6064><y_0.693>STREUSAND, BERNARD Houston, Texas<x_0.7412><y_0.7164><class_Caption>\n\n<x_0.5947><y_0.732>SUPPLE, CHARLES M., JR. Waxahachie, Texas<x_0.7539><y_0.7555><class_Caption>",
+  "elapsed_sec": 1.071872740983963,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 78,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

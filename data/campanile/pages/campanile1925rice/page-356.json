@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        394.6761370291401,
+        236.16,
+        1285.919031130064,
+        286.8
+      ],
+      "text": "W. C. MUNN COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.78812906894103,
+        307.44,
+        1263.1016528784648,
+        374.88
+      ],
+      "text": "HOUSTON’S LARGEST AND MOST PROGRESSIVE DEPARTMENT STORE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        318.4231891968728,
+        1895.52,
+        1276.3630351101635,
+        1951.92
+      ],
+      "text": "_\"One Million Dollar Increase\"_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        689.9369120113718,
+        1974.48,
+        979.347077185501,
+        2008.08
+      ],
+      "text": "Our Slogan for 1925"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        286.04981492537314,
+        2026.8000000000002,
+        1310.6866126510306,
+        2182.56
+      ],
+      "text": "Every day of the year we are proving that _\"Merchandise Never Costs More—and Some Times Less at MUNN’S\"_"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        137.6393461265103,
+        2276.16,
+        206.09148088130775,
+        2308.08
+      ],
+      "text": "[ 22 ]"
+    }
+  ],
+  "raw_text": "<x_0.2793><y_0.0984>W. C. MUNN COMPANY<x_0.7363><y_0.1195><class_Caption>\n\n<x_0.2891><y_0.1281>HOUSTON’S LARGEST AND MOST PROGRESSIVE DEPARTMENT STORE<x_0.7246><y_0.1562><class_Caption>\n\n<x_0.2402><y_0.7898>_\"One Million Dollar Increase\"_<x_0.7314><y_0.8133><class_Caption>\n\n<x_0.4307><y_0.8227>Our Slogan for 1925<x_0.5791><y_0.8367><class_Caption>\n\n<x_0.2236><y_0.8445>Every day of the year we are proving that _\"Merchandise Never Costs More—and Some Times Less at MUNN’S\"_<x_0.749><y_0.9094><class_Caption>\n\n<x_0.1475><y_0.9484>[ 22 ]<x_0.1826><y_0.9617><class_Page-footer>",
+  "elapsed_sec": 2.8724244236946106,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 356,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

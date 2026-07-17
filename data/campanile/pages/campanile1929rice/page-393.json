@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.90542519137094,
+        174.48,
+        1378.4890020876826,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        658.3099178844816,
+        794.88,
+        926.9868615170495,
+        813.84
+      ],
+      "text": "PALMER CHAPEL"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        187.6862519137091,
+        834.48,
+        1393.7081753653442,
+        933.84
+      ],
+      "text": "TRINITY helps build RICE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        130.51679331941543,
+        967.44,
+        869.817402922756,
+        1601.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.8566012526096,
+        1633.2,
+        793.526418928323,
+        1745.52
+      ],
+      "text": "_It is said that the foundation under this well- known Rice landmark is the largest piece of concrete in the State of Texas._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        905.9141600556715,
+        965.52,
+        1454.7799860821156,
+        1153.2
+      ],
+      "text": "Trinity Cement is bred in the bone and sinew of Rice traditions. You who are about to bid adieu to Alma Mater will, as the years pass, appreciate more and more these traditions."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        907.8653361169103,
+        1160.6399999999999,
+        1454.7799860821156,
+        1306.8
+      ],
+      "text": "Today the simple events of yesterday are simply commonplace events--tomorrow they will become your most treasured memories."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        907.8653361169103,
+        1320.0,
+        1456.7311621433541,
+        1738.08
+      ],
+      "text": "Rice means much to you now--it will mean more and more as the years roll on. The friendships formed he:e will grow warmer and dearer as time tempers them--and mellows their charming influence. When in later years, you have building needs of your own--will you not kindly remember this worthy cement which is bound up with these dear memories? Class of '29, here's wishing you all the luck in the world!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        416.16896868476,
+        1786.8000000000002,
+        1178.4934558107168,
+        2064.48
+      ],
+      "text": "TRINITY THE DEPENDABLE BRAND OF PORTLAND C E N T"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        204.8566012526096,
+        2122.56,
+        1376.537826026444,
+        2150.64
+      ],
+      "text": "THE PLANTS IN TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.0727><x_0.7744><y_0.3195><class_Picture>\n\n<x_0.4053><y_0.3312>PALMER CHAPEL<x_0.543><y_0.3391><class_Caption>\n\n<x_0.1641><y_0.3477>TRINITY helps build RICE<x_0.7822><y_0.3891><class_Title>\n\n<x_0.1348><y_0.4031><x_0.5137><y_0.6672><class_Picture>\n\n<x_0.1729><y_0.6805>_It is said that the foundation under this well- known Rice landmark is the largest piece of concrete in the State of Texas._<x_0.4746><y_0.7273><class_Caption>\n\n<x_0.5322><y_0.4023>Trinity Cement is bred in the bone and sinew of Rice traditions. You who are about to bid adieu to Alma Mater will, as the years pass, appreciate more and more these traditions.<x_0.8135><y_0.4805><class_Text>\n\n<x_0.5332><y_0.4836>Today the simple events of yesterday are simply commonplace events--tomorrow they will become your most treasured memories.<x_0.8135><y_0.5445><class_Text>\n\n<x_0.5332><y_0.55>Rice means much to you now--it will mean more and more as the years roll on. The friendships formed he:e will grow warmer and dearer as time tempers them--and mellows their charming influence. When in later years, you have building needs of your own--will you not kindly remember this worthy cement which is bound up with these dear memories? Class of '29, here's wishing you all the luck in the world!<x_0.8145><y_0.7242><class_Text>\n\n<x_0.2812><y_0.7445>TRINITY THE DEPENDABLE BRAND OF PORTLAND C E N T<x_0.6719><y_0.8602><class_Caption>\n\n<x_0.1729><y_0.8844>THE PLANTS IN TEXAS<x_0.7734><y_0.8961><class_Page-footer>",
+  "elapsed_sec": 1.882792443037033,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 393,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

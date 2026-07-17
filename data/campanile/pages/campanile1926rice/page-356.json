@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        787.787369123783,
+        277.44,
+        1014.490821696801,
+        313.2
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        452.4145335187761,
+        369.36,
+        1340.3038731571628,
+        455.52
+      ],
+      "text": "Alexander-Sprunt & Son"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        799.1030319888733,
+        487.44,
+        985.8114692628653,
+        521.28
+      ],
+      "text": "Incorporated"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        540.0133719054242,
+        763.2,
+        1233.585466481224,
+        798.7199999999999
+      ],
+      "text": "ANDREWS, STREETMAN, LOGUE & MOBLEY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        751.4992089012517,
+        826.8,
+        1027.7574609179414,
+        845.52
+      ],
+      "text": "ATTORNEYS AT LAW"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        456.3164862308762,
+        877.4399999999999,
+        661.9493941585534,
+        1025.52
+      ],
+      "text": "FRANK ANDREWS SAM STREETMAN JNO. G. LOGUE JNO. A. MOBLEY W. L. COOK ROBERT H. KELLY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        745.8413774687065,
+        879.36,
+        972.5448300417246,
+        1029.36
+      ],
+      "text": "M. E. KURTH R. F. CAMPBELL J. R. STONE E. J. FOUNTAIN, JR. J. L. LOCKETT, JR. S. J. THOMAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1138.3778203059803,
+        877.4399999999999,
+        1355.5214887343534,
+        1027.44
+      ],
+      "text": "PALMER BRADLEY J. R. ANDREWS HOWARD P. GREEN W. M. STREETMAN RICHARD F. BURNS JAS. E. KILDAY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        690.6287465924896,
+        1080.0,
+        1086.8720445062586,
+        1096.8
+      ],
+      "text": "UNION NATIONAL BANK BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        770.6187771905423,
+        1128.72,
+        1006.8820139082057,
+        1153.2
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        772.5697535465924,
+        1387.4399999999998,
+        1002.9800611961057,
+        1423.1999999999998
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        450.4635571627261,
+        1561.92,
+        1323.135281223922,
+        1777.44
+      ],
+      "text": "SPENCER-SAUER LUMBER CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        618.247523783032,
+        1893.8400000000001,
+        1166.8620751043118,
+        1944.48
+      ],
+      "text": "2320 McKinney Avenue"
+    }
+  ],
+  "raw_text": "<x_0.4717><y_0.1156>Compliments of<x_0.5879><y_0.1305><class_Caption>\n\n<x_0.2998><y_0.1539>Alexander-Sprunt & Son<x_0.7549><y_0.1898><class_Caption>\n\n<x_0.4775><y_0.2031>Incorporated<x_0.5732><y_0.2172><class_Caption>\n\n<x_0.3447><y_0.318>ANDREWS, STREETMAN, LOGUE & MOBLEY<x_0.7002><y_0.3328><class_Caption>\n\n<x_0.4531><y_0.3445>ATTORNEYS AT LAW<x_0.5947><y_0.3523><class_Caption>\n\n<x_0.3018><y_0.3656>FRANK ANDREWS SAM STREETMAN JNO. G. LOGUE JNO. A. MOBLEY W. L. COOK ROBERT H. KELLY<x_0.4072><y_0.4273><class_Caption>\n\n<x_0.4502><y_0.3664>M. E. KURTH R. F. CAMPBELL J. R. STONE E. J. FOUNTAIN, JR. J. L. LOCKETT, JR. S. J. THOMAS<x_0.5664><y_0.4289><class_Caption>\n\n<x_0.6514><y_0.3656>PALMER BRADLEY J. R. ANDREWS HOWARD P. GREEN W. M. STREETMAN RICHARD F. BURNS JAS. E. KILDAY<x_0.7627><y_0.4281><class_Caption>\n\n<x_0.4219><y_0.45>UNION NATIONAL BANK BUILDING<x_0.625><y_0.457><class_Caption>\n\n<x_0.4629><y_0.4703>HOUSTON, TEXAS<x_0.584><y_0.4805><class_Caption>\n\n<x_0.4639><y_0.5781>Compliments of<x_0.582><y_0.593><class_Caption>\n\n<x_0.2988><y_0.6508>SPENCER-SAUER LUMBER CO.<x_0.7461><y_0.7406><class_Caption>\n\n<x_0.3848><y_0.7891>2320 McKinney Avenue<x_0.666><y_0.8102><class_Caption>",
+  "elapsed_sec": 1.559097796678543,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 356,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

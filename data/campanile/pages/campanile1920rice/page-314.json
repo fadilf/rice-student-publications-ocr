@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        575.4333481049563,
+        221.28,
+        1076.2517457725946,
+        268.08
+      ],
+      "text": "_Tailors for College Men_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        331.6549224489795,
+        307.44,
+        1318.2749667638486,
+        371.28000000000003
+      ],
+      "text": "BARINGER-NORTON CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        539.3541411078717,
+        405.12,
+        1110.5757481049563,
+        451.92
+      ],
+      "text": "**Tailors and Shirt-Makers**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.6374670553936,
+        502.56,
+        990.6367626822158,
+        532.56
+      ],
+      "text": "410 MAIN STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.56303206997086,
+        581.28,
+        1375.4166297376094,
+        650.64
+      ],
+      "text": "We cover the tailoring field thoroughly--from the cheapest that's good to the finest that's made"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        550.6654600583091,
+        811.92,
+        1097.314201749271,
+        849.36
+      ],
+      "text": "Houston’s Hardware House"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        230.82816559766766,
+        905.5200000000001,
+        1411.4958367346937,
+        1020.0
+      ],
+      "text": "Bering-Cortes Hardware Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        529.7980268221575,
+        1059.3600000000001,
+        1116.4264303206996,
+        1094.8799999999999
+      ],
+      "text": "PRAIRIE, COR. MILAM STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.6843568513119,
+        1539.36,
+        1268.7391906705539,
+        1601.28
+      ],
+      "text": "HUBBELL-SLACK & CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        632.5750110787172,
+        1653.8400000000001,
+        1021.0603102040815,
+        1711.92
+      ],
+      "text": "_Cotton Exporters_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        771.6262250728863,
+        1753.2,
+        876.353436734694,
+        1908.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        583.0392349854227,
+        1946.1599999999999,
+        1062.9901994169097,
+        1981.9199999999998
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.3828><y_0.0922>_Tailors for College Men_<x_0.6396><y_0.1117><class_Caption>\n\n<x_0.2578><y_0.1281>BARINGER-NORTON CO.<x_0.7637><y_0.1547><class_Section-header>\n\n<x_0.3643><y_0.1688>**Tailors and Shirt-Makers**<x_0.6572><y_0.1883><class_Text>\n\n<x_0.4229><y_0.2094>410 MAIN STREET<x_0.5957><y_0.2219><class_Text>\n\n<x_0.2275><y_0.2422>We cover the tailoring field thoroughly--from the cheapest that's good to the finest that's made<x_0.793><y_0.2711><class_Text>\n\n<x_0.3701><y_0.3383>Houston’s Hardware House<x_0.6504><y_0.3539><class_Caption>\n\n<x_0.2061><y_0.3773>Bering-Cortes Hardware Co.<x_0.8115><y_0.425><class_Section-header>\n\n<x_0.3594><y_0.4414>PRAIRIE, COR. MILAM STREET<x_0.6602><y_0.4562><class_Text>\n\n<x_0.2773><y_0.6414>HUBBELL-SLACK & CO.<x_0.7383><y_0.6672><class_Text>\n\n<x_0.4121><y_0.6891>_Cotton Exporters_<x_0.6113><y_0.7133><class_Text>\n\n<x_0.4834><y_0.7305><x_0.5371><y_0.7953><class_Picture>\n\n<x_0.3867><y_0.8109>HOUSTON, TEXAS<x_0.6328><y_0.8258><class_Text>",
+  "elapsed_sec": 1.3649353086948395,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 314,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

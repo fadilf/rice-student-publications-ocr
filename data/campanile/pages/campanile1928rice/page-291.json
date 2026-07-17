@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        605.7411428571429,
+        699.36,
+        1030.6378285714284,
+        772.5600000000001
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.12822857142856,
+        881.2800000000001,
+        1270.7883428571429,
+        960.0
+      ],
+      "text": "W.T. Carter & Bros."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        763.9556571428571,
+        1078.08,
+        866.7658285714286,
+        1134.48
+      ],
+      "text": "and"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        352.5198857142857,
+        1261.92,
+        1278.3966857142857,
+        1488.7199999999998
+      ],
+      "text": "W.T. Carter Lumber\n& Building Co."
+    }
+  ],
+  "raw_text": "<x_0.373><y_0.2914>Compliments of<x_0.5908><y_0.3219><class_Caption>\n\n<x_0.2471><y_0.3672>W.T. Carter & Bros.<x_0.7139><y_0.4><class_Caption>\n\n<x_0.4541><y_0.4492>and<x_0.5068><y_0.4727><class_Caption>\n\n<x_0.2432><y_0.5258>W.T. Carter Lumber\n& Building Co.<x_0.7178><y_0.6203><class_Caption>",
+  "elapsed_sec": 2.1042270958423615,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.62",
+  "page": 291,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

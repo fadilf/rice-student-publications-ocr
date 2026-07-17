@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        639.8033296687807,
+        279.36,
+        1144.4965231853416,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        715.8583317829457,
+        898.0799999999999,
+        1075.8520084566596,
+        944.88
+      ],
+      "text": "PHILIP HECHMAN ARBUCKLE Director of Athletics"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.52641014799156,
+        1055.52,
+        706.3027033121917,
+        1501.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.298169415081,
+        1531.9199999999998,
+        613.0865725158562,
+        1576.8000000000002
+      ],
+      "text": "\"JACK\" COOMBS Assistant Coach"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1085.407636927414,
+        1076.16,
+        1489.084186610289,
+        1507.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1132.9907664552502,
+        1530.0,
+        1429.9953003523608,
+        1578.72
+      ],
+      "text": "WILBUR EARLE TISDALE Coach Basketball"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        725.4139602536998,
+        1685.52,
+        1064.346251726568,
+        2081.2799999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        736.9197169837913,
+        2118.7200000000003,
+        1056.7407515151515,
+        2167.44
+      ],
+      "text": "JAMES PHILIP MARKHAM Student Manager of Athletics"
+    }
+  ],
+  "raw_text": "<x_0.4014><y_0.1164><x_0.6602><y_0.3617><class_Picture>\n\n<x_0.4404><y_0.3742>PHILIP HECHMAN ARBUCKLE Director of Athletics<x_0.625><y_0.3937><class_Caption>\n\n<x_0.2305><y_0.4398><x_0.4355><y_0.6258><class_Picture>\n\n<x_0.2832><y_0.6383>\"JACK\" COOMBS Assistant Coach<x_0.3877><y_0.657><class_Caption>\n\n<x_0.6299><y_0.4484><x_0.8369><y_0.6281><class_Picture>\n\n<x_0.6543><y_0.6375>WILBUR EARLE TISDALE Coach Basketball<x_0.8066><y_0.6578><class_Caption>\n\n<x_0.4453><y_0.7023><x_0.6191><y_0.8672><class_Picture>\n\n<x_0.4512><y_0.8828>JAMES PHILIP MARKHAM Student Manager of Athletics<x_0.6152><y_0.9031><class_Caption>",
+  "elapsed_sec": 1.7974955141544342,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 176,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        663.227184191955,
+        569.184,
+        999.38278052223,
+        816.75
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        478.92186309103744,
+        969.9359999999999,
+        1055.244798870854,
+        1077.626
+      ],
+      "text": "The Writing Club"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        367.3945236414961,
+        1107.876,
+        778.4917713479181,
+        1745.062
+      ],
+      "text": "\\begin{tabular}{cc}\n**Month Thorg New** & \\\\\nSylious's Demiator & \\\\\nRichard T. Albanke & \\\\\nCarboz Sumis Stein & \\\\\nWattu N. Bana & \\\\\nMargaret Großen & \\\\\nJ. L. Slow & \\\\\nNewySoll & \\\\\nDeborah May Nickey & \\\\\nAddi Aceetta McLean & \\\\\nRuth May Hickey & \\\\\\\\\nAllam H. Stevenson & \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        838.091037402964,
+        1105.94,
+        1268.4646153846154,
+        1763.9379999999999
+      ],
+      "text": "\\begin{tabular{cc}\n**Martha Frances Whie** & \\\\**Sharith Montoel** & \\\\ **Blank D. Jessie** & **Mary Elj eletti Bullbrook**\\\\\njan Acheson Froude & \\\\\nHelme Jorg & \\\\\nP.D. Breed. & \\\\\nB Carmen Dave & \\\\\nGeorge William & \\\\\nDon't Help Howers & \\\\\nOren Arnold & \\\\\nCarrier Oannon & \\\\\nAllot A. Woodoch, Jr. & \\\\ \\end{tabular>"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        701.7798447424136,
+        1756.436,
+        876.4470007057163,
+        1883.002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4111><y_0.2352><x_0.582><y_0.3375><class_Picture>\n\n<x_0.3174><y_0.4008>The Writing Club<x_0.6104><y_0.4453><class_Title>\n\n<x_0.2607><y_0.4578>\\begin{tabular}{cc}\n**Month Thorg New** & \\\\\nSylious's Demiator & \\\\\nRichard T. Albanke & \\\\\nCarboz Sumis Stein & \\\\\nWattu N. Bana & \\\\\nMargaret Großen & \\\\\nJ. L. Slow & \\\\\nNewySoll & \\\\\nDeborah May Nickey & \\\\\nAddi Aceetta McLean & \\\\\nRuth May Hickey & \\\\\\\\\nAllam H. Stevenson & \\\\\n\\end{tabular}<x_0.4697><y_0.7211><class_Table>\n\n<x_0.5><y_0.457>\\begin{tabular{cc}\n**Martha Frances Whie** & \\\\**Sharith Montoel** & \\\\ **Blank D. Jessie** & **Mary Elj eletti Bullbrook**\\\\\njan Acheson Froude & \\\\\nHelme Jorg & \\\\\nP.D. Breed. & \\\\\nB Carmen Dave & \\\\\nGeorge William & \\\\\nDon't Help Howers & \\\\\nOren Arnold & \\\\\nCarrier Oannon & \\\\\nAllot A. Woodoch, Jr. & \\\\ \\end{tabular><x_0.7188><y_0.7289><class_Table>\n\n<x_0.4307><y_0.7258><x_0.5195><y_0.7781><class_Picture>",
+  "elapsed_sec": 6.986548662185669,
+  "image_size": [
+    1675,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 199,
+  "render_size": [
+    1675,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.73",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        225.03370786516854,
+        82.56,
+        1362.05402247191,
+        166.8
+      ],
+      "text": "# Rice Housing 2019"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        236.5404314606741,
+        191.27999999999997,
+        432.544791011236,
+        243.84
+      ],
+      "text": "William McVey Cleveland, Ohio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1122.1680898876405,
+        208.07999999999998,
+        1350.5472988764045,
+        260.64
+      ],
+      "text": "William G. Smiley Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.26499775280902,
+        210.0,
+        1367.7098696629214,
+        738.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        687.8380314606742,
+        748.0799999999999,
+        891.6435595505617,
+        778.0799999999999
+      ],
+      "text": "_Southwestern_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.31470561797755,
+        808.08,
+        764.0944539325842,
+        1080.0
+      ],
+      "text": "With George Murray proving a superb battering ram, and with Ho- chuli at safety, handling the slippery ball with ease and precision, Rice skidded to a 19-0 victory over South- western on the slush-covered Rice Field, October 31st."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.31470561797755,
+        1081.9199999999998,
+        765.8497168539325,
+        1426.8000000000002
+      ],
+      "text": "Southwestern, ranked as the lead- ing team of the T. I. A. A., was un able to get going, and made but one first down, and that on a penalty, against the machine-like play of the Owls, who, despite a rather weak kicking game, made ten first downs on straight, technically perfect foot- ball."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        809.7312898876404,
+        810.0,
+        1379.216593258427,
+        1158.72
+      ],
+      "text": "The hard, low driving of the Rice line swept the Pirates back, and op- ened the way for Murray’s brilliant line plunging. On defense, it was again the furious charging of the Rice forwards, led by Underwood, Heyck, Loughridge, and Joseph, that broke up the Southwestern plays, almost before they had formed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        811.6815820224718,
+        1162.56,
+        1379.216593258427,
+        1436.16
+      ],
+      "text": "Rice scored once in the first quar ter, and twice in the fourth, mainly through excellent and accurate pass ing in spite of a wet and muddy ball. Not one play that was attempted failed to go, and not once did Rice spirit and fight lag."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.52698426966296,
+        1511.2800000000002,
+        1377.2663011235957,
+        2006.1599999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0344># Rice Housing 2019<x_0.7705><y_0.0695><class_Title>\n\n<x_0.1934><y_0.0797>William McVey Cleveland, Ohio<x_0.2939><y_0.1016><class_Caption>\n\n<x_0.6475><y_0.0867>William G. Smiley Houston, Texas<x_0.7646><y_0.1086><class_Caption>\n\n<x_0.1748><y_0.0875><x_0.7734><y_0.3078><class_Picture>\n\n<x_0.4248><y_0.3117>_Southwestern_<x_0.5293><y_0.3242><class_Section-header>\n\n<x_0.1738><y_0.3367>With George Murray proving a superb battering ram, and with Ho- chuli at safety, handling the slippery ball with ease and precision, Rice skidded to a 19-0 victory over South- western on the slush-covered Rice Field, October 31st.<x_0.4639><y_0.45><class_Text>\n\n<x_0.1738><y_0.4508>Southwestern, ranked as the lead- ing team of the T. I. A. A., was un able to get going, and made but one first down, and that on a penalty, against the machine-like play of the Owls, who, despite a rather weak kicking game, made ten first downs on straight, technically perfect foot- ball.<x_0.4648><y_0.5945><class_Text>\n\n<x_0.4873><y_0.3375>The hard, low driving of the Rice line swept the Pirates back, and op- ened the way for Murray’s brilliant line plunging. On defense, it was again the furious charging of the Rice forwards, led by Underwood, Heyck, Loughridge, and Joseph, that broke up the Southwestern plays, almost before they had formed.<x_0.7793><y_0.4828><class_Text>\n\n<x_0.4883><y_0.4844>Rice scored once in the first quar ter, and twice in the fourth, mainly through excellent and accurate pass ing in spite of a wet and muddy ball. Not one play that was attempted failed to go, and not once did Rice spirit and fight lag.<x_0.7793><y_0.5984><class_Text>\n\n<x_0.1816><y_0.6297><x_0.7783><y_0.8359><class_Picture>",
+  "elapsed_sec": 1.7346858978271484,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 257,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

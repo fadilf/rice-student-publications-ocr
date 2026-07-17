@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.12169351389872,
+        230.64000000000001,
+        693.5385659301497,
+        840.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        773.5303549536707,
+        228.72,
+        1432.7797576621526,
+        431.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7359885958662,
+        594.48,
+        1316.4990106913758,
+        620.64
+      ],
+      "text": "ALLEN KETON DUNKERLEY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        996.5318545972914,
+        626.1600000000001,
+        1228.8982466143975,
+        658.08
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        796.3572801140413,
+        678.72,
+        1343.2279743406984,
+        706.8
+      ],
+      "text": "Candidate for B.A. degree; Baseball '22-'24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.22936564504636,
+        1051.92,
+        735.4854796863863,
+        1076.16
+      ],
+      "text": "ANNA MARIE DUPERIER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        430.54117177476843,
+        1085.52,
+        687.880610121169,
+        1113.84
+      ],
+      "text": "Beaumont, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        241.8776108339273,
+        1136.16,
+        878.3000883820384,
+        1269.3600000000001
+      ],
+      "text": "Candidate for B. A. degree; E.B.L.S. '22-\"24; Presi- dent '23-'24; Woman's Council '22-''24; President '23-''24; Les Hiboux '21-'24; Secretary '22-'''23; President '22-\"\"24; Tennis Club '22- '23; Y.W.C.A. '23-\"24; May Fete '23; Sharpe Scholar '23- '24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        979.3628852459017,
+        855.12,
+        1428.8777191732001,
+        1460.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        243.8286300784034,
+        1441.92,
+        695.4895851746259,
+        2047.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        882.2021268709908,
+        1650.0,
+        1345.1789935851746,
+        1680.0
+      ],
+      "text": "CHARLES EMMETT ELLIOTT, JR."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        998.28777191732,
+        1683.84,
+        1230.8492658588737,
+        1715.52
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        798.3082993585175,
+        1734.48,
+        1430.8287384176763,
+        1843.2
+      ],
+      "text": "Candidate for B.a. degree; Writing Club '21-''24; Vice President '23~'24; Y.W. Play '21-\"24; Editor Senior Thresher; Cranmer Club '21~\"24; Dramatic Club '21 '24; Manager '21- '22."
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.0961><x_0.4336><y_0.35><class_Picture>\n\n<x_0.4746><y_0.0953><x_0.8125><y_0.1797><class_Picture>\n\n<x_0.5439><y_0.2477>ALLEN KETON DUNKERLEY<x_0.7529><y_0.2586><class_Caption>\n\n<x_0.5889><y_0.2609>Houston, Texas<x_0.708><y_0.2742><class_Caption>\n\n<x_0.4863><y_0.2828>Candidate for B.A. degree; Baseball '22-'24.<x_0.7666><y_0.2945><class_Caption>\n\n<x_0.2725><y_0.4383>ANNA MARIE DUPERIER<x_0.4551><y_0.4484><class_Caption>\n\n<x_0.2988><y_0.4523>Beaumont, Texas<x_0.4307><y_0.4641><class_Caption>\n\n<x_0.2021><y_0.4734>Candidate for B. A. degree; E.B.L.S. '22-\"24; Presi- dent '23-'24; Woman's Council '22-''24; President '23-''24; Les Hiboux '21-'24; Secretary '22-'''23; President '22-\"\"24; Tennis Club '22- '23; Y.W.C.A. '23-\"24; May Fete '23; Sharpe Scholar '23- '24.<x_0.5283><y_0.5289><class_Caption>\n\n<x_0.5801><y_0.3563><x_0.8105><y_0.6086><class_Picture>\n\n<x_0.2031><y_0.6008><x_0.4346><y_0.8531><class_Picture>\n\n<x_0.5303><y_0.6875>CHARLES EMMETT ELLIOTT, JR.<x_0.7676><y_0.7><class_Caption>\n\n<x_0.5898><y_0.7016>Houston, Texas<x_0.709><y_0.7148><class_Caption>\n\n<x_0.4873><y_0.7227>Candidate for B.a. degree; Writing Club '21-''24; Vice President '23~'24; Y.W. Play '21-\"24; Editor Senior Thresher; Cranmer Club '21~\"24; Dramatic Club '21 '24; Manager '21- '22.<x_0.8115><y_0.768><class_Caption>",
+  "elapsed_sec": 1.633929193019867,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 60,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

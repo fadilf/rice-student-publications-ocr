@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.4929212827988,
+        380.64,
+        857.2412081632654,
+        2071.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.7693294460641,
+        551.28,
+        1122.0820897959184,
+        586.8
+      ],
+      "text": "W. G. DAVIS<br> Burket, Ind."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1230.7097562682216,
+        553.2,
+        1384.9727440233237,
+        588.72
+      ],
+      "text": "O. DIXON<br> Denver, Colo."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1129.687976676385,
+        669.3599999999999,
+        1276.3450775510205,
+        705.12
+      ],
+      "text": "C. E. OUTTON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.8191020408163,
+        845.52,
+        1156.4060921282799,
+        881.2800000000001
+      ],
+      "text": "A. M. EARTHMAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1222.9088466472303,
+        847.44,
+        1417.3465189504373,
+        883.1999999999999
+      ],
+      "text": "L. H. EAST Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1127.7377492711373,
+        963.84,
+        1278.2953049562682,
+        999.36
+      ],
+      "text": "P. EBERSOLE La Porte, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.7693294460641,
+        1121.28,
+        1150.5554099125366,
+        1158.72
+      ],
+      "text": "I. R. EDWARDS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1228.7595288629739,
+        1119.36,
+        1419.1017236151606,
+        1156.8
+      ],
+      "text": "C. E. ELLIOTT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1129.687976676385,
+        1245.1200000000001,
+        1276.3450775510205,
+        1282.56
+      ],
+      "text": "J. E. ELLIott Eddy, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.7693294460641,
+        1402.5600000000002,
+        1144.8997504373176,
+        1440.0
+      ],
+      "text": "R. O. EUBANK Richmond, Va."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        965.8688746355684,
+        1871.28,
+        1135.3436361516035,
+        1910.64
+      ],
+      "text": "J. E. EVERETT Taylor, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1240.070847813411,
+        1869.3600000000001,
+        1415.3962915451896,
+        1908.72
+      ],
+      "text": "E. T. FARRAR Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.249><y_0.1586><x_0.5273><y_0.8633><class_Picture>\n\n<x_0.585><y_0.2297>W. G. DAVIS<br> Burket, Ind.<x_0.6631><y_0.2445><class_Caption>\n\n<x_0.7188><y_0.2305>O. DIXON<br> Denver, Colo.<x_0.7979><y_0.2453><class_Caption>\n\n<x_0.667><y_0.2789>C. E. OUTTON Houston, Texas<x_0.7422><y_0.2938><class_Caption>\n\n<x_0.584><y_0.3523>A. M. EARTHMAN Houston, Texas<x_0.6807><y_0.3672><class_Caption>\n\n<x_0.7148><y_0.3531>L. H. EAST Houston, Texas<x_0.8145><y_0.368><class_Caption>\n\n<x_0.666><y_0.4016>P. EBERSOLE La Porte, Texas<x_0.7432><y_0.4164><class_Caption>\n\n<x_0.585><y_0.4672>I. R. EDWARDS Houston, Texas<x_0.6777><y_0.4828><class_Caption>\n\n<x_0.7178><y_0.4664>C. E. ELLIOTT Houston, Texas<x_0.8154><y_0.482><class_Caption>\n\n<x_0.667><y_0.5188>J. E. ELLIott Eddy, Texas<x_0.7422><y_0.5344><class_Caption>\n\n<x_0.585><y_0.5844>R. O. EUBANK Richmond, Va.<x_0.6748><y_0.6><class_Caption>\n\n<x_0.583><y_0.7797>J. E. EVERETT Taylor, Texas<x_0.6699><y_0.7961><class_Caption>\n\n<x_0.7236><y_0.7789>E. T. FARRAR Houston, Texas<x_0.8135><y_0.7953><class_Caption>",
+  "elapsed_sec": 1.0493001341819763,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 106,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

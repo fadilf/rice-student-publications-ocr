@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.90720668058452,
+        311.28000000000003,
+        1296.5396075156575,
+        885.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        488.75271816283936,
+        924.48,
+        926.9868615170495,
+        943.2
+      ],
+      "text": "TOWN BASKETBALL CHAMPIONS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        456.363195546277,
+        971.28,
+        947.8644453723033,
+        995.52
+      ],
+      "text": "INTRAMURAL BASKETBALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        124.66326513569938,
+        1008.72,
+        1294.588431454419,
+        1237.4399999999998
+      ],
+      "text": "Intramural basketball was started about the middle of November. The league at first was composed of twelve teams, each entrance in the dormitories having a team, as well as the different sections of town. This schedule was followed out until the beginning of the regular varsity season, when many of the men playing on the teams went out for freshman or varsity teams, making it necessary to cut the league membership down to four teams."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        572.4581711899792,
+        1258.08,
+        833.5255281837161,
+        1282.56
+      ],
+      "text": "VARSITY GOLF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        126.61444119693806,
+        1295.52,
+        1292.8323729993042,
+        1408.08
+      ],
+      "text": "During the season of '28 the varsity golf team engaged in several dual meets with other college teams, and met with nominal success. In the Conference meet Dan Smith was runner-up, and was awarded a letter in golf for his splendid work."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.90720668058452,
+        1436.16,
+        1298.4907835768963,
+        2021.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.8566012526096,
+        2051.28,
+        1216.5413890048715,
+        2081.2799999999997
+      ],
+      "text": "STURGES, ANDREWS, GREENWOOD, BAKER, SMITH, ILLIG, and GAMMAGE."
+    }
+  ],
+  "raw_text": "<x_0.1309><y_0.1297><x_0.7324><y_0.3688><class_Picture>\n\n<x_0.3184><y_0.3852>TOWN BASKETBALL CHAMPIONS<x_0.543><y_0.393><class_Caption>\n\n<x_0.3018><y_0.4047>INTRAMURAL BASKETBALL<x_0.5537><y_0.4148><class_Section-header>\n\n<x_0.1318><y_0.4203>Intramural basketball was started about the middle of November. The league at first was composed of twelve teams, each entrance in the dormitories having a team, as well as the different sections of town. This schedule was followed out until the beginning of the regular varsity season, when many of the men playing on the teams went out for freshman or varsity teams, making it necessary to cut the league membership down to four teams.<x_0.7314><y_0.5156><class_Text>\n\n<x_0.3613><y_0.5242>VARSITY GOLF<x_0.4951><y_0.5344><class_Section-header>\n\n<x_0.1328><y_0.5398>During the season of '28 the varsity golf team engaged in several dual meets with other college teams, and met with nominal success. In the Conference meet Dan Smith was runner-up, and was awarded a letter in golf for his splendid work.<x_0.7305><y_0.5867><class_Text>\n\n<x_0.1309><y_0.5984><x_0.7334><y_0.8422><class_Picture>\n\n<x_0.1729><y_0.8547>STURGES, ANDREWS, GREENWOOD, BAKER, SMITH, ILLIG, and GAMMAGE.<x_0.6914><y_0.8672><class_Caption>",
+  "elapsed_sec": 1.7072079479694366,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 307,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

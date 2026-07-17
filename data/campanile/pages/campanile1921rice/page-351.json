@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        257.1874649681528,
+        339.36,
+        1396.0841783439494,
+        403.20000000000005
+      ],
+      "text": "Houston's Welcome to the World"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        584.8152866242038,
+        455.52,
+        1070.4065222929937,
+        555.12
+      ],
+      "text": "A house that combines pleasing service with genuine hospitality"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.50375541401274,
+        830.6400000000001,
+        369.51700382165603,
+        1595.52
+      ],
+      "text": "Complete In All Respects Including Unexcelled Cafe, Quick Lunch Room, Turkish Baths and Swimming Pool, Billiard Hall, Barber Shop, Etc."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        411.4455643312102,
+        620.64,
+        1239.8759133757962,
+        1790.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1281.8044738853503,
+        811.92,
+        1441.9130700636942,
+        1588.08
+      ],
+      "text": "During the Summer Months Meals Served on Rice Roof Garden, Eighteen Stories Up Above the Heat and Dust and Noise of the Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        535.2810802547772,
+        1912.5600000000002,
+        1125.5962089171976,
+        2034.48
+      ],
+      "text": "The RICE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        261.087796178344,
+        2101.92,
+        661.0667617834396,
+        2137.44
+      ],
+      "text": "B. B. MORTON, Manager"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1089.51814522293,
+        2100.0,
+        1403.6898242038217,
+        2133.84
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.1414>Houston's Welcome to the World<x_0.791><y_0.168><class_Title>\n\n<x_0.375><y_0.1898>A house that combines pleasing service with genuine hospitality<x_0.624><y_0.2313><class_Text>\n\n<x_0.1846><y_0.3461>Complete In All Respects Including Unexcelled Cafe, Quick Lunch Room, Turkish Baths and Swimming Pool, Billiard Hall, Barber Shop, Etc.<x_0.2646><y_0.6648><class_Caption>\n\n<x_0.2861><y_0.2586><x_0.7109><y_0.7461><class_Picture>\n\n<x_0.7324><y_0.3383>During the Summer Months Meals Served on Rice Roof Garden, Eighteen Stories Up Above the Heat and Dust and Noise of the Street<x_0.8145><y_0.6617><class_Caption>\n\n<x_0.3496><y_0.7969>The RICE<x_0.6523><y_0.8477><class_Caption>\n\n<x_0.209><y_0.8758>B. B. MORTON, Manager<x_0.4141><y_0.8906><class_Caption>\n\n<x_0.6338><y_0.875>HOUSTON, TEXAS<x_0.7949><y_0.8891><class_Caption>",
+  "elapsed_sec": 1.9562398791313171,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 351,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

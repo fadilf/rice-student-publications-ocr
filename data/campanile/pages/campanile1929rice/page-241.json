@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        477.240779401531,
+        309.35999999999996,
+        1216.5413890048715,
+        1254.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        719.1866109951287,
+        1299.36,
+        966.9859707724427,
+        1318.0800000000002
+      ],
+      "text": "CLAUDE ROTHGEB"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        709.625848295059,
+        1370.64,
+        963.0836186499652,
+        1396.8
+      ],
+      "text": "THE COACHES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.07488378566455,
+        1413.84,
+        1431.9512261656228,
+        1604.8799999999999
+      ],
+      "text": "Coach Claude Rothgeb, head of the staff for the year 1928-29. came to Rice from A. and M. He served one year as line coach under Heisman, and last year assumed the duties of head football mentor. His contract expired, and, due to differences, Jack Meagher, Notre Dame product who has established an enviable record at Saint Edward's University, was appointed in his stead."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.8309422407794,
+        1610.64,
+        1430.0000501043842,
+        1760.64
+      ],
+      "text": "Russel \"Pug\" Daugherity, Illinois man, had little luck in his duties with the basketball team, but his work was exceptionally satisfactory. He is also a competent football instructor. \"Peanut\" Schultz, another Illinois man, served as an assistant coach of varsity football, and as head freshman coach."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.8309422407794,
+        1766.16,
+        1430.0000501043842,
+        1839.36
+      ],
+      "text": "\"Genial\" Gene Bailey, baseball coach, has been with the Institute a short time, but his likable personality and the results he is obtaining have cinched his place."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.8309422407794,
+        1845.1200000000001,
+        1431.9512261656228,
+        1957.44
+      ],
+      "text": "\"Ernie\" Hjertberg is back with us after a year's absence, and is trying to nurse a wonderful track, but woefully weak field team into the Conference championship. If anyone can do it, Coach Hjertberg is the man."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        263.7821183020181,
+        1963.1999999999998,
+        1433.7072846207377,
+        2073.84
+      ],
+      "text": "F. D. Ashcraft, head of the intramural athletics, has put through a program that has given every student a chance to participate in his favorite sport. He has been eminently successful."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.73329436325685,
+        2079.3599999999997,
+        1435.6584606819765,
+        2152.56
+      ],
+      "text": "H. O. Nicholas has served as freshman football coach for the past year, and \"Nick\" is a great developer of men."
+    }
+  ],
+  "raw_text": "<x_0.3125><y_0.1289><x_0.6914><y_0.5227><class_Picture>\n\n<x_0.4365><y_0.5414>CLAUDE ROTHGEB<x_0.5635><y_0.5492><class_Caption>\n\n<x_0.4316><y_0.5711>THE COACHES<x_0.5615><y_0.582><class_Section-header>\n\n<x_0.2012><y_0.5891>Coach Claude Rothgeb, head of the staff for the year 1928-29. came to Rice from A. and M. He served one year as line coach under Heisman, and last year assumed the duties of head football mentor. His contract expired, and, due to differences, Jack Meagher, Notre Dame product who has established an enviable record at Saint Edward's University, was appointed in his stead.<x_0.8018><y_0.6687><class_Text>\n\n<x_0.2021><y_0.6711>Russel \"Pug\" Daugherity, Illinois man, had little luck in his duties with the basketball team, but his work was exceptionally satisfactory. He is also a competent football instructor. \"Peanut\" Schultz, another Illinois man, served as an assistant coach of varsity football, and as head freshman coach.<x_0.8008><y_0.7336><class_Text>\n\n<x_0.2021><y_0.7359>\"Genial\" Gene Bailey, baseball coach, has been with the Institute a short time, but his likable personality and the results he is obtaining have cinched his place.<x_0.8008><y_0.7664><class_Text>\n\n<x_0.2021><y_0.7688>\"Ernie\" Hjertberg is back with us after a year's absence, and is trying to nurse a wonderful track, but woefully weak field team into the Conference championship. If anyone can do it, Coach Hjertberg is the man.<x_0.8018><y_0.8156><class_Text>\n\n<x_0.2031><y_0.818>F. D. Ashcraft, head of the intramural athletics, has put through a program that has given every student a chance to participate in his favorite sport. He has been eminently successful.<x_0.8027><y_0.8641><class_Text>\n\n<x_0.2041><y_0.8664>H. O. Nicholas has served as freshman football coach for the past year, and \"Nick\" is a great developer of men.<x_0.8037><y_0.8969><class_Text>",
+  "elapsed_sec": 2.1167193949222565,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 241,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

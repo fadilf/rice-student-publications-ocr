@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        457.7523984063745,
+        247.44,
+        1400.4658539176626,
+        1021.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        728.2413439575034,
+        1040.6399999999999,
+        1128.2217529880477,
+        1070.64
+      ],
+      "text": "_THE DINING ROOM_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        414.06853120849934,
+        1113.84,
+        1434.7888924302788,
+        1436.16
+      ],
+      "text": "ANY were the happy moments spent within the walls of _The Warwick... when alum- ni, class and school societies, graduation parties, etc., gathered here to dine, dance, renew old acquaintances, and while away the hours."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        412.11835856573697,
+        1453.2,
+        1442.3945657370518,
+        1779.36
+      ],
+      "text": "Perfect appointments, wonderful cuisine, unex- celled service... convenient location, plenty of parking space, all aid in making this the perfect place to hold those gatherings which mean so much in school life."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        631.1227463479416,
+        1912.5600000000002,
+        1211.8841593625498,
+        1987.4399999999998
+      ],
+      "text": "**The Warwick**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        615.9113997343958,
+        2000.64,
+        1232.9460239043824,
+        2047.4399999999998
+      ],
+      "text": "_The South’s Finest Apartment Hotel_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        733.896844621514,
+        2058.72,
+        1109.1100610889775,
+        2090.64
+      ],
+      "text": "WALLACE C. O'LEARY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        758.664037184595,
+        2100.0,
+        1086.2930411686586,
+        2137.44
+      ],
+      "text": "_President and Manager_"
+    }
+  ],
+  "raw_text": "<x_0.2822><y_0.1031><x_0.7656><y_0.4258><class_Picture>\n\n<x_0.4209><y_0.4336>_THE DINING ROOM_<x_0.626><y_0.4461><class_Caption>\n\n<x_0.2598><y_0.4641>ANY were the happy moments spent within the walls of _The Warwick... when alum- ni, class and school societies, graduation parties, etc., gathered here to dine, dance, renew old acquaintances, and while away the hours.<x_0.7832><y_0.5984><class_Text>\n\n<x_0.2588><y_0.6055>Perfect appointments, wonderful cuisine, unex- celled service... convenient location, plenty of parking space, all aid in making this the perfect place to hold those gatherings which mean so much in school life.<x_0.7871><y_0.7414><class_Text>\n\n<x_0.3711><y_0.7969>**The Warwick**<x_0.6689><y_0.8281><class_Section-header>\n\n<x_0.3633><y_0.8336>_The South’s Finest Apartment Hotel_<x_0.6797><y_0.8531><class_Text>\n\n<x_0.4238><y_0.8578>WALLACE C. O'LEARY<x_0.6162><y_0.8711><class_Text>\n\n<x_0.4365><y_0.875>_President and Manager_<x_0.6045><y_0.8906><class_Text>",
+  "elapsed_sec": 1.376419186592102,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 324,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

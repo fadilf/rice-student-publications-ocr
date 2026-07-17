@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        582.2961576811593,
+        300.0,
+        881.3813472463768,
+        335.52000000000004
+      ],
+      "text": "ALPHA RHO"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        140.20415536231886,
+        382.55999999999995,
+        1323.4733495652174,
+        1364.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        227.80314434782608,
+        1395.1200000000001,
+        1241.5322017391304,
+        1503.8400000000001
+      ],
+      "text": "_Top Row_--Robertson, Duggan, Dain, Underwood<br> _Second Row_--Blayney, Jr., Dyer, Hinkley, Barrett, Shelburne, McGee, Batjer<br> _Third Row_--Weldon, Riddick, Cashion, Springall, Campbell, Boettcher, Supple<br> _Bottom Row_--Fedderman, Winnsobrough, Lindsey, Randlett, Gresham"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.1354713043478,
+        1531.9199999999998,
+        631.8510423188407,
+        1927.44
+      ],
+      "text": "W. F. SPRINGALL<br> R. M. WINSBOROUGH<br> M. L. LindSEY<br> B. E. Hinckley, Jr.<br> E. H. DYER<br> H. C. GRESHAM<br> E. R. DUGGAN<br> M. R. RANDLETT<br> J. A. UNDERWOOD, Jr.<br C. M. SUPPLE<br> G. A. McGEe<br> E. L. BLAYNEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        816.6088208695653,
+        1533.84,
+        1087.2097066666665,
+        1925.52
+      ],
+      "text": "J. W. DAIN<br> C. W. RIDDICK<br> F. C. BOETTHER<br> E. E. S. WeldON<br> R. L. Federman<br> W. W. HAIR, Jr.<br� M. H. L. CASHION<br> J. I. CAMPBELL<br> C. A. BARRETT<br> S. A. SHELBURNE<br> A. D. BATJER<br> E. M. ROBERTSON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        650.7755455072463,
+        1974.48,
+        814.6578411594204,
+        2000.64
+      ],
+      "text": "PLEDGES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.0864510144928,
+        2026.8000000000002,
+        500.35500985507235,
+        2118.7200000000003
+      ],
+      "text": "H. W. SMITH<br> B. D. TOD<br> B. O. Dixon"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        814.6578411594204,
+        2025.12,
+        1056.7744231884058,
+        2120.6400000000003
+      ],
+      "text": "W. C. HEFLIN<br> E.M. CAMPBELL R. E. COLLEY"
+    }
+  ],
+  "raw_text": "<x_0.3838><y_0.125>ALPHA RHO<x_0.5371><y_0.1398><class_Caption>\n\n<x_0.1572><y_0.1594><x_0.7637><y_0.5687><class_Picture>\n\n<x_0.2021><y_0.5813>_Top Row_--Robertson, Duggan, Dain, Underwood<br> _Second Row_--Blayney, Jr., Dyer, Hinkley, Barrett, Shelburne, McGee, Batjer<br> _Third Row_--Weldon, Riddick, Cashion, Springall, Campbell, Boettcher, Supple<br> _Bottom Row_--Fedderman, Winnsobrough, Lindsey, Randlett, Gresham<x_0.7217><y_0.6266><class_Caption>\n\n<x_0.2402><y_0.6383>W. F. SPRINGALL<br> R. M. WINSBOROUGH<br> M. L. LindSEY<br> B. E. Hinckley, Jr.<br> E. H. DYER<br> H. C. GRESHAM<br> E. R. DUGGAN<br> M. R. RANDLETT<br> J. A. UNDERWOOD, Jr.<br C. M. SUPPLE<br> G. A. McGEe<br> E. L. BLAYNEY<x_0.4092><y_0.8031><class_Text>\n\n<x_0.5039><y_0.6391>J. W. DAIN<br> C. W. RIDDICK<br> F. C. BOETTHER<br> E. E. S. WeldON<br> R. L. Federman<br> W. W. HAIR, Jr.<br� M. H. L. CASHION<br> J. I. CAMPBELL<br> C. A. BARRETT<br> S. A. SHELBURNE<br> A. D. BATJER<br> E. M. ROBERTSON<x_0.6426><y_0.8023><class_Text>\n\n<x_0.4189><y_0.8227>PLEDGES<x_0.5029><y_0.8336><class_Section-header>\n\n<x_0.2412><y_0.8445>H. W. SMITH<br> B. D. TOD<br> B. O. Dixon<x_0.3418><y_0.8828><class_Text>\n\n<x_0.5029><y_0.8438>W. C. HEFLIN<br> E.M. CAMPBELL R. E. COLLEY<x_0.627><y_0.8836><class_Text>",
+  "elapsed_sec": 1.379858136177063,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 181,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

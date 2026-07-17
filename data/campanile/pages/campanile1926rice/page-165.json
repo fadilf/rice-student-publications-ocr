@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        585.0576359550562,
+        136.8,
+        975.5061213483147,
+        170.64
+      ],
+      "text": "# TRANSPORTATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.40243595505619,
+        326.15999999999997,
+        1438.3104449438201,
+        783.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        150.7275775280899,
+        813.84,
+        1403.9853033707866,
+        868.08
+      ],
+      "text": "\"Town, please\" greets the ears of all motorists who venture to pass the \"Boulevard Service Station\" at any time of day"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.0907415730337,
+        963.84,
+        617.4324853932584,
+        1445.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        148.77728539325844,
+        1471.9199999999998,
+        583.1073438202247,
+        1548.72
+      ],
+      "text": "Some impatient students take a chance on riding the Toonerville—"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        927.9189932584271,
+        984.48,
+        1442.016,
+        1436.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        973.5558292134833,
+        1479.36,
+        1407.6908584269663,
+        1558.08
+      ],
+      "text": "--while others furnish their own transportation--and leave their cars in front of the A. B."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        108.7962966292135,
+        1618.0800000000002,
+        1436.3601528089887,
+        2158.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        141.17114606741572,
+        2173.2,
+        1392.4785797752809,
+        2236.8
+      ],
+      "text": "The universality of modern transportation is well illustrated by a few of the more efficient deluxe models"
+    }
+  ],
+  "raw_text": "<x_0.3721><y_0.057># TRANSPORTATION<x_0.5723><y_0.0711><class_Page-header>\n\n<x_0.1318><y_0.1359><x_0.8096><y_0.3266><class_Picture>\n\n<x_0.1494><y_0.3391>\"Town, please\" greets the ears of all motorists who venture to pass the \"Boulevard Service Station\" at any time of day<x_0.792><y_0.3617><class_Caption>\n\n<x_0.126><y_0.4016><x_0.3887><y_0.6023><class_Picture>\n\n<x_0.1484><y_0.6133>Some impatient students take a chance on riding the Toonerville—<x_0.3711><y_0.6453><class_Caption>\n\n<x_0.5479><y_0.4102><x_0.8115><y_0.5984><class_Picture>\n\n<x_0.5713><y_0.6164>--while others furnish their own transportation--and leave their cars in front of the A. B.<x_0.7939><y_0.6492><class_Caption>\n\n<x_0.1279><y_0.6742><x_0.8086><y_0.8992><class_Picture>\n\n<x_0.1445><y_0.9055>The universality of modern transportation is well illustrated by a few of the more efficient deluxe models<x_0.7861><y_0.932><class_Caption>",
+  "elapsed_sec": 1.2617522776126862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 165,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

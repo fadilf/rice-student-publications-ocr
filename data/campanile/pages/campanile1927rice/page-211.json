@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        635.130028708134,
+        298.08,
+        1010.4297033492821,
+        390.0
+      ],
+      "text": "# First Presbyterian Rice Class"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.9586985645933,
+        254.88,
+        589.4854736842105,
+        406.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1061.926124401914,
+        260.64,
+        1410.5022775119617,
+        408.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        711.3993492822966,
+        470.64,
+        938.0616267942585,
+        498.72
+      ],
+      "text": "# TEACHER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        667.5103540669855,
+        530.64,
+        972.3925741626794,
+        558.72
+      ],
+      "text": "Mr. H. W. Carother"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        698.1351196172249,
+        764.88,
+        936.111004784689,
+        793.2
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        435.19127272727275,
+        823.2,
+        1212.3190813397127,
+        853.1999999999999
+      ],
+      "text": "Robert Clinton Wallis .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        437.1418947368422,
+        883.1999999999999,
+        1210.5635215311006,
+        913.2
+      ],
+      "text": "Nancy Forbes .....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        437.1418947368422,
+        943.2,
+        1208.612899521531,
+        978.72
+      ],
+      "text": "Fay Etta Hutton .....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        437.1418947368422,
+        1001.2800000000001,
+        1210.5635215311006,
+        1031.28
+      ],
+      "text": "William Berleth .....Treasurer"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        437.1418947368422,
+        1061.28,
+        1210.5635215311006,
+        1093.2
+      ],
+      "text": "Baker W. Armstrong, Jr. ...Assistant Treasurer"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.25251674641146,
+        1454.8799999999999,
+        1404.8454736842107,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3857><y_0.1242># First Presbyterian Rice Class<x_0.5781><y_0.1625><class_Caption>\n\n<x_0.1826><y_0.1062><x_0.3623><y_0.1695><class_Picture>\n\n<x_0.6045><y_0.1086><x_0.7832><y_0.1703><class_Picture>\n\n<x_0.4248><y_0.1961># TEACHER<x_0.541><y_0.2078><class_Section-header>\n\n<x_0.4023><y_0.2211>Mr. H. W. Carother<x_0.5586><y_0.2328><class_Text>\n\n<x_0.418><y_0.3187>OFFICERS<x_0.54><y_0.3305><class_Section-header>\n\n<x_0.2832><y_0.343>Robert Clinton Wallis .....President<x_0.6816><y_0.3555><class_List-item>\n\n<x_0.2842><y_0.368>Nancy Forbes .....Vice President<x_0.6807><y_0.3805><class_List-item>\n\n<x_0.2842><y_0.393>Fay Etta Hutton .....Secretary<x_0.6797><y_0.4078><class_List-item>\n\n<x_0.2842><y_0.4172>William Berleth .....Treasurer<x_0.6807><y_0.4297><class_List-item>\n\n<x_0.2842><y_0.4422>Baker W. Armstrong, Jr. ...Assistant Treasurer<x_0.6807><y_0.4555><class_List-item>\n\n<x_0.1807><y_0.6062><x_0.7803><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.183247983455658,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 211,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

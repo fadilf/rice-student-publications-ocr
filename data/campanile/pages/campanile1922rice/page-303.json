@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        191.06227106227107,
+        318.72,
+        1372.0756043956046,
+        489.36
+      ],
+      "text": "This, gentle readers, is Doctor Lovett’s Little Boy, the White Mouse of the Institute. If you are not well acquainted with him, you are unaware of his close relationship to our Prexy. The Doc asks Shorty, then the trustees. Ask Shorty, he knows."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        817.7502710622712,
+        491.28,
+        1370.1251282051285,
+        761.28
+      ],
+      "text": "Unfortunately, our photographer was unable to catch the celebrity in repose and was forced to snap him hurriedly as he emerged from a well- known downtown hotel. The mosquitoes were so bad this year that living in the residential halls was almost impossible."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        819.7007472527473,
+        764.88,
+        1368.1746520146523,
+        1269.3600000000001
+      ],
+      "text": "Our hero began his checkered career at a very alcoholic revel in 1916, bursting into prominence from which he has consistently refused to retire. His fence-riding feat put on for the Alpha Rhos and Idlers two years ago won much favorable comment; and his recent usurpation of Punk's place as charioteer is regarded as a decided exploit. Performing creditably as a yell leader, he has appointed himself the athletic oracle, and taken advantage of the Thresher columns to issue some amusing proclamations. \"Shortty Thanks the Football Boys Who Did Not Make a Letter For Their Efforts,\" reads one head-line."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        252.11217582417578,
+        446.16,
+        751.0439853479854,
+        1136.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        461.5933186813186,
+        1331.28,
+        1036.7887472527473,
+        2070.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1328>This, gentle readers, is Doctor Lovett’s Little Boy, the White Mouse of the Institute. If you are not well acquainted with him, you are unaware of his close relationship to our Prexy. The Doc asks Shorty, then the trustees. Ask Shorty, he knows.<x_0.793><y_0.2039><class_Text>\n\n<x_0.5088><y_0.2047>Unfortunately, our photographer was unable to catch the celebrity in repose and was forced to snap him hurriedly as he emerged from a well- known downtown hotel. The mosquitoes were so bad this year that living in the residential halls was almost impossible.<x_0.792><y_0.3172><class_Text>\n\n<x_0.5098><y_0.3187>Our hero began his checkered career at a very alcoholic revel in 1916, bursting into prominence from which he has consistently refused to retire. His fence-riding feat put on for the Alpha Rhos and Idlers two years ago won much favorable comment; and his recent usurpation of Punk's place as charioteer is regarded as a decided exploit. Performing creditably as a yell leader, he has appointed himself the athletic oracle, and taken advantage of the Thresher columns to issue some amusing proclamations. \"Shortty Thanks the Football Boys Who Did Not Make a Letter For Their Efforts,\" reads one head-line.<x_0.791><y_0.5289><class_Text>\n\n<x_0.2188><y_0.1859><x_0.4746><y_0.4734><class_Picture>\n\n<x_0.3262><y_0.5547><x_0.6211><y_0.8625><class_Picture>",
+  "elapsed_sec": 2.3916600048542023,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 303,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

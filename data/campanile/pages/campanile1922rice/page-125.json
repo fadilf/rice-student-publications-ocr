@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        94.69404457392568,
+        264.48,
+        825.9511458120903,
+        881.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        919.3570528769118,
+        320.64,
+        1248.715251274581,
+        380.64
+      ],
+      "text": "# CO-ED SPIRIT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        896.5418313182812,
+        408.72,
+        1294.540696285506,
+        845.52
+      ],
+      "text": "That the Rice Co-eds are determined to make their influence felt in school affairs was shown by their exhibition of school spirit and loyalty throughout the past year The Co-eds have been in evidence at athletic concepts in larger numbers than in any previous years."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        536.5683356154407,
+        926.1600000000001,
+        867.876552949745,
+        965.52
+      ],
+      "text": "# PEP PARADES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        108.14917523670795,
+        990.0,
+        1290.640658412236,
+        1158.72
+      ],
+      "text": "Never before in the history of Rice has such spirit been shown at pep parades. The most notable parade of the year was of the student body after the defeat at the hands of Baylor. The entire dorm group turned out to cheer the returning team when it arrived at the station. The parade before the Tulane game, pictured below, was typical of the pre-game parades."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        96.6440635105608,
+        1179.36,
+        1284.9856034959942,
+        2092.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1357><y_0.1102><x_0.5107><y_0.3672><class_Picture>\n\n<x_0.5586><y_0.1336># CO-ED SPIRIT<x_0.7275><y_0.1586><class_Section-header>\n\n<x_0.5469><y_0.1703>That the Rice Co-eds are determined to make their influence felt in school affairs was shown by their exhibition of school spirit and loyalty throughout the past year The Co-eds have been in evidence at athletic concepts in larger numbers than in any previous years.<x_0.751><y_0.3523><class_Text>\n\n<x_0.3623><y_0.3859># PEP PARADES<x_0.5322><y_0.4023><class_Section-header>\n\n<x_0.1426><y_0.4125>Never before in the history of Rice has such spirit been shown at pep parades. The most notable parade of the year was of the student body after the defeat at the hands of Baylor. The entire dorm group turned out to cheer the returning team when it arrived at the station. The parade before the Tulane game, pictured below, was typical of the pre-game parades.<x_0.749><y_0.4828><class_Text>\n\n<x_0.1367><y_0.4914><x_0.7461><y_0.8719><class_Picture>",
+  "elapsed_sec": 1.2991756200790405,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 125,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

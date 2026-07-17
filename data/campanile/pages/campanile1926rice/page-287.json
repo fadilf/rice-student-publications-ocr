@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        240.24598651685392,
+        86.16,
+        1342.941159550562,
+        157.44000000000003
+      ],
+      "text": "60 Rice Housing"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.1655820224719,
+        210.0,
+        1379.216593258427,
+        568.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        672.6257528089886,
+        592.5600000000001,
+        910.75642247191,
+        607.4399999999999
+      ],
+      "text": "SAMUEL ASHE FITCH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.82142921348316,
+        680.6400000000001,
+        1375.316008988764,
+        1036.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        634.5950561797754,
+        1066.8,
+        952.4926741573033,
+        1081.9199999999998
+      ],
+      "text": "CLARENCE HERBERT SLOAN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.7717213483146,
+        1149.36,
+        1377.2663011235957,
+        1501.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        642.2011955056179,
+        1531.9199999999998,
+        922.0681168539327,
+        1546.8
+      ],
+      "text": "PAUL EVAN DAUGHERTY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.52698426966296,
+        1638.7199999999998,
+        1381.1668853932586,
+        1983.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        691.7386157303371,
+        2008.08,
+        893.5938516853934,
+        2023.1999999999998
+      ],
+      "text": "ALFRED T. WHITE"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.0359>60 Rice Housing<x_0.7607><y_0.0656><class_Title>\n\n<x_0.1768><y_0.0875><x_0.7793><y_0.2367><class_Picture>\n\n<x_0.417><y_0.2469>SAMUEL ASHE FITCH<x_0.5391><y_0.2531><class_Caption>\n\n<x_0.1797><y_0.2836><x_0.7773><y_0.432><class_Picture>\n\n<x_0.3975><y_0.4445>CLARENCE HERBERT SLOAN<x_0.5605><y_0.4508><class_Caption>\n\n<x_0.1807><y_0.4789><x_0.7783><y_0.6258><class_Picture>\n\n<x_0.4014><y_0.6383>PAUL EVAN DAUGHERTY<x_0.5449><y_0.6445><class_Caption>\n\n<x_0.1816><y_0.6828><x_0.7803><y_0.8266><class_Picture>\n\n<x_0.4268><y_0.8367>ALFRED T. WHITE<x_0.5303><y_0.843><class_Caption>",
+  "elapsed_sec": 1.9563479125499725,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 287,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 175,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1883,
+        2640
+      ],
+      "text": "When spring rolls around most of us like to gather in groups about the campus for a friendly chat during an off period, or to go for a ride in the park, or even take a nap in the sun with our books for a pillow. But the Woman's Council can't afford to spend an idle moment with the May fete so near at hand and none of the work done yet.\n"
+    }
+  ],
+  "raw_text": "When spring rolls around most of us like to gather in groups about the campus for a friendly chat during an off period, or to go for a ride in the park, or even take a nap in the sun with our books for a pillow. But the Woman's Council can't afford to spend an idle moment with the May fete so near at hand and none of the work done yet.\n",
+  "render_size": [
+    1883,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

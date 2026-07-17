@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        346.7124002818886,
+        91.92,
+        1438.46526286117,
+        165.12
+      ],
+      "text": "The 1925 Campaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        318.0282768146582,
+        204.48,
+        1482.3695334742774,
+        1835.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        523.8905234672304,
+        1897.4399999999998,
+        1244.1156916138125,
+        1929.36
+      ],
+      "text": "EDGAR ODELL LOVETT, Ph. D., LL. D."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        693.4585730796335,
+        1950.0,
+        1103.2317654686399,
+        1983.84
+      ],
+      "text": "President of the Rice Institute"
+    }
+  ],
+  "raw_text": "<x_0.251><y_0.0383>The 1925 Campaile<x_0.8105><y_0.0688><class_Title>\n\n<x_0.2363><y_0.0852><x_0.833><y_0.7648><class_Picture>\n\n<x_0.3418><y_0.7906>EDGAR ODELL LOVETT, Ph. D., LL. D.<x_0.7109><y_0.8039><class_Caption>\n\n<x_0.4287><y_0.8125>President of the Rice Institute<x_0.6387><y_0.8266><class_Caption>",
+  "elapsed_sec": 1.910459041595459,
+  "image_size": [
+    1664,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 30,
+  "render_size": [
+    1664,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

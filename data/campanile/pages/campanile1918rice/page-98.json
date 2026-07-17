@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        297.4202243148278,
+        511.91999999999996,
+        689.8594810962754,
+        586.8
+      ],
+      "text": "**THOS. WORSHAM RANDOLPH, Jr.**\nAcademic\n**Huntsville, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1055.5769793394236,
+        515.52,
+        1268.960948981026,
+        588.72
+      ],
+      "text": "# HELEN REDFIELD\nAcademic\n**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        384.99737456078714,
+        958.08,
+        760.2722900913562,
+        1031.28
+      ],
+      "text": "**MAYNARD WILLIAM ROBINSON**\nAcademic\nTemple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        889.7850468025298,
+        960.0,
+        1253.5520517217146,
+        1033.2
+      ],
+      "text": "**WILBURN THOMAS ROBINSON**<br> Academic\n**Huntsville**, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        295.4697309908644,
+        1402.5600000000002,
+        611.6446988053408,
+        1501.92
+      ],
+      "text": "MORRIS A. SCHELLIARDT\nEngineering\nSmithville, Texas\n(Treasurer, Third Term)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        632.7100267041462,
+        1400.64,
+        981.2631836964161,
+        1500.0
+      ],
+      "text": "ANNA GILLILAND SCHIRMER\nAcademic\n**Ilouston, Texas**\n(Secretary, Second Term)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1007.9849422347154,
+        1404.48,
+        1306.9955687983133,
+        1475.52
+      ],
+      "text": "LOUISE HENRY SCHLOOM\nEngineering\n**Ilouston**, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.3212109627547,
+        1852.5600000000002,
+        634.6605200281097,
+        1925.52
+      ],
+      "text": "JOSEPHI ROBERT SHANNON\nEngineering\nLa Porte, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        998.4275249472945,
+        1850.64,
+        1324.1599100491917,
+        1923.84
+      ],
+      "text": "CLIFTON RAYMOND SHAW\nEngineering\nWeatherford, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.2133>**THOS. WORSHAM RANDOLPH, Jr.**\nAcademic\n**Huntsville, Texas**<x_0.4258><y_0.2445><class_Text>\n\n<x_0.6133><y_0.2148># HELEN REDFIELD\nAcademic\n**Houston, Texas**<x_0.7227><y_0.2453><class_Text>\n\n<x_0.2695><y_0.3992>**MAYNARD WILLIAM ROBINSON**\nAcademic\nTemple, Texas<x_0.4619><y_0.4297><class_Text>\n\n<x_0.5283><y_0.4>**WILBURN THOMAS ROBINSON**<br> Academic\n**Huntsville**, Texas<x_0.7148><y_0.4305><class_Text>\n\n<x_0.2236><y_0.5844>MORRIS A. SCHELLIARDT\nEngineering\nSmithville, Texas\n(Treasurer, Third Term)<x_0.3857><y_0.6258><class_Text>\n\n<x_0.3965><y_0.5836>ANNA GILLILAND SCHIRMER\nAcademic\n**Ilouston, Texas**\n(Secretary, Second Term)<x_0.5752><y_0.625><class_Text>\n\n<x_0.5889><y_0.5852>LOUISE HENRY SCHLOOM\nEngineering\n**Ilouston**, Texas<x_0.7422><y_0.6148><class_Text>\n\n<x_0.2266><y_0.7719>JOSEPHI ROBERT SHANNON\nEngineering\nLa Porte, Texas<x_0.3975><y_0.8023><class_Text>\n\n<x_0.584><y_0.7711>CLIFTON RAYMOND SHAW\nEngineering\nWeatherford, Texas<x_0.751><y_0.8016><class_Text>",
+  "elapsed_sec": 1.4088033139705658,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 98,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

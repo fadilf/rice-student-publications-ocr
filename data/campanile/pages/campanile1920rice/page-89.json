@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.76570962099123,
+        361.91999999999996,
+        823.1122285714287,
+        2111.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1043.877970845481,
+        481.92,
+        1255.2826215743441,
+        521.28
+      ],
+      "text": "VIRGINIA ATTWELL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        887.8597784256559,
+        562.56,
+        1230.7097562682216,
+        600.0
+      ],
+      "text": "MILLER HUTCHINS ALEXANDER Decatur, Georgia"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1042.1227661807577,
+        780.0,
+        1310.6690798833818,
+        817.44
+      ],
+      "text": "MARGARET BLACKWELL La Porte, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        889.614983090379,
+        858.72,
+        1192.4852991253645,
+        898.0799999999999
+      ],
+      "text": "FRANK FERDELINE BATSCH Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1047.7784256559767,
+        1076.16,
+        1312.424284548105,
+        1113.84
+      ],
+      "text": "AUGUSTA UGLLOW BREED Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        889.614983090379,
+        1156.8,
+        1247.6767346938775,
+        1194.48
+      ],
+      "text": "DOROTHY STUTZMAN BRADSHAW Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1049.7286530612246,
+        1374.48,
+        1266.788963265306,
+        1410.0
+      ],
+      "text": "ILA CLOYCE BROWN Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        891.565210495627,
+        1432.56,
+        1188.7798670553934,
+        1470.0
+      ],
+      "text": "FRANTZ PHILIP BROGNIEZ Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1051.6788804664723,
+        1824.48,
+        1306.7686250728864,
+        1861.92
+      ],
+      "text": "AUSTIN Y. BRYAN, JR. Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1508><x_0.5098><y_0.8797><class_Picture>\n\n<x_0.623><y_0.2008>VIRGINIA ATTWELL Houston, Texas<x_0.7314><y_0.2172><class_Text>\n\n<x_0.543><y_0.2344>MILLER HUTCHINS ALEXANDER Decatur, Georgia<x_0.7188><y_0.25><class_Text>\n\n<x_0.6221><y_0.325>MARGARET BLACKWELL La Porte, Texas<x_0.7598><y_0.3406><class_Text>\n\n<x_0.5439><y_0.3578>FRANK FERDELINE BATSCH Houston, Texas<x_0.6992><y_0.3742><class_Text>\n\n<x_0.625><y_0.4484>AUGUSTA UGLLOW BREED Houston, Texas<x_0.7607><y_0.4641><class_Text>\n\n<x_0.5439><y_0.482>DOROTHY STUTZMAN BRADSHAW Houston, Texas<x_0.7275><y_0.4977><class_Text>\n\n<x_0.626><y_0.5727>ILA CLOYCE BROWN Galveston, Texas<x_0.7373><y_0.5875><class_Text>\n\n<x_0.5449><y_0.5969>FRANTZ PHILIP BROGNIEZ Houston, Texas<x_0.6973><y_0.6125><class_Text>\n\n<x_0.627><y_0.7602>AUSTIN Y. BRYAN, JR. Houston, Texas<x_0.7578><y_0.7758><class_Text>",
+  "elapsed_sec": 1.07179594039917,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 89,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

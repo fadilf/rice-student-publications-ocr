@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.4906913756237,
+        358.08,
+        598.3288267997149,
+        1164.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        960.2428966500356,
+        506.16,
+        1181.2933770491802,
+        540.0
+      ],
+      "text": "KLOTZ, \"_Hap_\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        965.9008524590165,
+        545.52,
+        1164.1244076977903,
+        577.44
+      ],
+      "text": "Mexia, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        710.7075352815395,
+        605.5200000000001,
+        1428.8777191732001,
+        1038.72
+      ],
+      "text": "A guard on a first-class college eleven weighing only 160 pounds! Can you imagine it? And not only playing against opposing 230 pound men, but dealing them misery on every hand. Fight characterized his play, fight, pure and simple. This same fight won for him the title of \"the season's best player,\" an honor not misplaced. \"Hap\" played consistently throughout the sea- son, he never had an off-day, but played his same driving game in every one of the scheduled contests. \"Hap\"\" also graduates."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        449.6611603706344,
+        1366.8,
+        735.4854796863863,
+        1400.64
+      ],
+      "text": "CHAMBERS, \"_Roy_\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        449.6611603706344,
+        1408.08,
+        733.5344604419101,
+        1436.16
+      ],
+      "text": "Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1466.16,
+        954.5849408410548,
+        1818.72
+      ],
+      "text": "Roy had the difficult and thankless job of piloting the team, and upheld his duty admir-ably. He was a demon on the defense, and a clever, cool-headed general on the offense. A smashing tackler and an accurate blocker, he was a great asset to his team, and since he has played his last for Rice, will be greatly missed on next year's eleven. Roy was another consistent footballer, always dependable, never erratic."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1112.6174996436207,
+        1185.1200000000001,
+        1423.2197633642193,
+        1961.2800000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1492><x_0.3848><y_0.4852><class_Picture>\n\n<x_0.5703><y_0.2109>KLOTZ, \"_Hap_\"<x_0.6836><y_0.225><class_Section-header>\n\n<x_0.5732><y_0.2273>Mexia, Texas<x_0.6748><y_0.2406><class_Section-header>\n\n<x_0.4424><y_0.2523>A guard on a first-class college eleven weighing only 160 pounds! Can you imagine it? And not only playing against opposing 230 pound men, but dealing them misery on every hand. Fight characterized his play, fight, pure and simple. This same fight won for him the title of \"the season's best player,\" an honor not misplaced. \"Hap\" played consistently throughout the sea- son, he never had an off-day, but played his same driving game in every one of the scheduled contests. \"Hap\"\" also graduates.<x_0.8105><y_0.4328><class_Text>\n\n<x_0.3086><y_0.5695>CHAMBERS, \"_Roy_\"<x_0.4551><y_0.5836><class_Section-header>\n\n<x_0.3086><y_0.5867>Port Arthur, Texas<x_0.4541><y_0.5984><class_Section-header>\n\n<x_0.1973><y_0.6109>Roy had the difficult and thankless job of piloting the team, and upheld his duty admir-ably. He was a demon on the defense, and a clever, cool-headed general on the offense. A smashing tackler and an accurate blocker, he was a great asset to his team, and since he has played his last for Rice, will be greatly missed on next year's eleven. Roy was another consistent footballer, always dependable, never erratic.<x_0.5674><y_0.7578><class_Text>\n\n<x_0.6484><y_0.4938><x_0.8076><y_0.8172><class_Picture>",
+  "elapsed_sec": 2.646448701620102,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 224,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

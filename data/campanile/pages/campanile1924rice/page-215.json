@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        379.22936564504636,
+        300.0,
+        550.7239572344976,
+        339.36
+      ],
+      "text": "# Trainer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.2947683535281,
+        382.55999999999995,
+        699.1965217391304,
+        875.52
+      ],
+      "text": "Dr. Jack Shelton, physician, surgeon, rubber, trainer, tailor, Lord High Keeper of the Track, Baseball diamond, and Gridiron. An athletic season would be a \"flivver\" in reality, were our beloved \"nigger\" to leave us. We all love Jack and wouldn't know what to do if he were not there to tell us. He takes our abuses, and returns them with smiles and willingness."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        758.312404846757,
+        358.08,
+        1411.903851746258,
+        965.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.4417106200998,
+        1094.8799999999999,
+        1408.0018132573057,
+        2023.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        664.8585830363506,
+        2060.64,
+        948.9269850320742,
+        2086.8
+      ],
+      "text": "THE OWL BAND"
+    }
+  ],
+  "raw_text": "<x_0.2725><y_0.125># Trainer<x_0.3604><y_0.1414><class_Title>\n\n<x_0.1895><y_0.1594>Dr. Jack Shelton, physician, surgeon, rubber, trainer, tailor, Lord High Keeper of the Track, Baseball diamond, and Gridiron. An athletic season would be a \"flivver\" in reality, were our beloved \"nigger\" to leave us. We all love Jack and wouldn't know what to do if he were not there to tell us. He takes our abuses, and returns them with smiles and willingness.<x_0.4365><y_0.3648><class_Text>\n\n<x_0.4668><y_0.1492><x_0.8018><y_0.4023><class_Picture>\n\n<x_0.1865><y_0.4562><x_0.7998><y_0.843><class_Picture>\n\n<x_0.4189><y_0.8586>THE OWL BAND<x_0.5645><y_0.8695><class_Caption>",
+  "elapsed_sec": 2.594492793083191,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 215,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

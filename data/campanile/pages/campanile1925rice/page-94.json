@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        710.8040869936034,
+        123.84,
+        1209.8611036247335,
+        178.08
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1013.6706547263683,
+        316.8,
+        1472.5534840085286,
+        371.28000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        356.64717327647475,
+        264.48,
+        891.7829503909028,
+        2079.3599999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1046.0440289978678,
+        423.84000000000003,
+        1444.080516275764,
+        494.88
+      ],
+      "text": "ILFREY, MARJORIE EVELYN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1053.6498217484009,
+        541.92,
+        1436.474723525231,
+        614.88
+      ],
+      "text": "INGRAM, MERCER THOMAS Mart, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1103.184984790334,
+        776.1600000000001,
+        1386.9395604832978,
+        847.44
+      ],
+      "text": "JANTZEN, KATHRYN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1055.6000250177683,
+        894.4799999999999,
+        1434.5245202558635,
+        965.52
+      ],
+      "text": "JOHNSON, THOMAS JOSEPH Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1044.0938257285002,
+        1130.64,
+        1451.686309026297,
+        1201.92
+      ],
+      "text": "KALB, THEODORE WILLIAMS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1064.9610007107322,
+        1248.72,
+        1432.5743169864961,
+        1321.9199999999998
+      ],
+      "text": "KELLY, EDWARD ARTHUR League City, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1078.4174032693675,
+        1490.6399999999999,
+        1419.3129347547974,
+        1563.84
+      ],
+      "text": "KIRSCHKE, JOHN ALVIN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1040.3884395167024,
+        1608.72,
+        1455.3916952380953,
+        1681.9199999999998
+      ],
+      "text": "KRAUSE, CLARENCE GRAEBE San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1072.7618137882018,
+        1848.72,
+        1424.968524235963,
+        1921.9199999999998
+      ],
+      "text": "KREAMER, KARL K.<br> Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1064.9610007107322,
+        1966.8,
+        1434.5245202558635,
+        2040.0
+      ],
+      "text": "LANE, CHARLES WILLIAM Shreveport, Louisiana"
+    }
+  ],
+  "raw_text": "<x_0.4414><y_0.0516># Campanie<x_0.6973><y_0.0742><class_Title>\n\n<x_0.5967><y_0.132><x_0.832><y_0.1547><class_Picture>\n\n<x_0.2598><y_0.1102><x_0.5342><y_0.8664><class_Picture>\n\n<x_0.6133><y_0.1766>ILFREY, MARJORIE EVELYN Houston, Texas<x_0.8174><y_0.2062><class_Text>\n\n<x_0.6172><y_0.2258>INGRAM, MERCER THOMAS Mart, Texas<x_0.8135><y_0.2562><class_Text>\n\n<x_0.6426><y_0.3234>JANTZEN, KATHRYN Houston, Texas<x_0.7881><y_0.3531><class_Text>\n\n<x_0.6182><y_0.3727>JOHNSON, THOMAS JOSEPH Dallas, Texas<x_0.8125><y_0.4023><class_Text>\n\n<x_0.6123><y_0.4711>KALB, THEODORE WILLIAMS Houston, Texas<x_0.8213><y_0.5008><class_Text>\n\n<x_0.623><y_0.5203>KELLY, EDWARD ARTHUR League City, Texas<x_0.8115><y_0.5508><class_Text>\n\n<x_0.6299><y_0.6211>KIRSCHKE, JOHN ALVIN Houston, Texas<x_0.8047><y_0.6516><class_Text>\n\n<x_0.6104><y_0.6703>KRAUSE, CLARENCE GRAEBE San Antonio, Texas<x_0.8232><y_0.7008><class_Text>\n\n<x_0.627><y_0.7703>KREAMER, KARL K.<br> Lake Charles, Louisiana<x_0.8076><y_0.8008><class_Text>\n\n<x_0.623><y_0.8195>LANE, CHARLES WILLIAM Shreveport, Louisiana<x_0.8125><y_0.85><class_Text>",
+  "elapsed_sec": 1.6597495377063751,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 94,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

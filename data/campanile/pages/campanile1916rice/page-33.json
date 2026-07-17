@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        29.236583601962163,
+        82.56,
+        1519.1055719691662,
+        253.2
+      ],
+      "text": "# THE CAMPANLEER!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        23.579100210231246,
+        442.56,
+        1515.3989449194114,
+        1651.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        570.4041328661528,
+        1678.0800000000002,
+        970.5247686054661,
+        1696.8
+      ],
+      "text": "THE MECHANICAL LABORATORY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        21.62824386825509,
+        1846.8,
+        1517.1547156271902,
+        2289.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0859><y_0.0344># THE CAMPANLEER!<x_0.8496><y_0.1055><class_Title>\n\n<x_0.083><y_0.1844><x_0.8477><y_0.6883><class_Picture>\n\n<x_0.3633><y_0.6992>THE MECHANICAL LABORATORY<x_0.5684><y_0.707><class_Caption>\n\n<x_0.082><y_0.7695><x_0.8486><y_0.9539><class_Picture>",
+  "elapsed_sec": 1.6383259892463684,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 33,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

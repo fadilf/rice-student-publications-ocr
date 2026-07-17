@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.7362752186589,
+        523.2,
+        569.7776886297376,
+        879.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        653.6374670553936,
+        388.08000000000004,
+        1306.7686250728864,
+        1016.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        809.6556594752187,
+        1042.56,
+        1196.3857539358603,
+        1061.28
+      ],
+      "text": "AN ESSAY ON CHAPERONAGE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        365.97892478134105,
+        1113.84,
+        1141.194318367347,
+        1995.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        223.02725597667637,
+        2011.92,
+        1091.6585422740525,
+        2070.0
+      ],
+      "text": "First Art Student: \"Let's quit. It's too cold to work in here.\" Second Art Student: \"Well, if it's not one thing, it's a norther.\""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.218><x_0.3799><y_0.3664><class_Picture>\n\n<x_0.4229><y_0.1617><x_0.7578><y_0.4234><class_Picture>\n\n<x_0.5029><y_0.4344>AN ESSAY ON CHAPERONAGE<x_0.7012><y_0.4422><class_Caption>\n\n<x_0.2754><y_0.4641><x_0.6729><y_0.8313><class_Picture>\n\n<x_0.2021><y_0.8383>First Art Student: \"Let's quit. It's too cold to work in here.\" Second Art Student: \"Well, if it's not one thing, it's a norther.\"<x_0.6475><y_0.8625><class_Caption>",
+  "elapsed_sec": 31.2326680123806,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 247,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

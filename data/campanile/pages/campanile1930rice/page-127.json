@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        127.63740689655172,
+        273.84,
+        754.4604689655173,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        821.1811310344829,
+        275.52,
+        1358.4580413793103,
+        735.12
+      ],
+      "text": "Mae Margaret Tuttle Houston Herschel McCarver Vaughan Abilene Vivian Alene Vieweger San Antonio Virginia Vinson Libby Walsman San Saba Louise Laing Walker Houston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        823.1320275862068,
+        763.2,
+        1440.3956965517239,
+        1972.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.29500689655174,
+        2054.88,
+        1436.493903448276,
+        2133.84
+      ],
+      "text": "CVAILING HARDER"
+    }
+  ],
+  "raw_text": "<x_0.1123><y_0.1141><x_0.4336><y_0.3211><class_Picture>\n\n<x_0.4678><y_0.1148>Mae Margaret Tuttle Houston Herschel McCarver Vaughan Abilene Vivian Alene Vieweger San Antonio Virginia Vinson Libby Walsman San Saba Louise Laing Walker Houston<x_0.7432><y_0.3063><class_Caption>\n\n<x_0.4688><y_0.318><x_0.7852><y_0.8219><class_Picture>\n\n<x_0.1152><y_0.8562>CVAILING HARDER<x_0.7832><y_0.8891><class_Caption>",
+  "elapsed_sec": 86.64275941252708,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 127,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

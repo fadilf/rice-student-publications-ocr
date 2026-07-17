@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 95,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1720,
+        2400
+      ],
+      "text": "MARIANN ADKINS\nHouston\n\nDANIEL J. ALLNOCH\nHouston\n\nBRYAN BAILEY ARNOLD\nHenderson\n\nELLA BECKER\nHouston\n\nISABEL LOUISE BECKER\nBrenham\n\nMALCOLM BENNETT\nHouston\n\nMARY HALLIE BERRY\nHouston\n\nJOSEPHINE BERRYMAN\nHouston\n\nDOROTHY BETHANY\nHouston\n\nLILLIE BLAKE\nFloresville\n"
+    }
+  ],
+  "raw_text": "MARIANN ADKINS\nHouston\n\nDANIEL J. ALLNOCH\nHouston\n\nBRYAN BAILEY ARNOLD\nHenderson\n\nELLA BECKER\nHouston\n\nISABEL LOUISE BECKER\nBrenham\n\nMALCOLM BENNETT\nHouston\n\nMARY HALLIE BERRY\nHouston\n\nJOSEPHINE BERRYMAN\nHouston\n\nDOROTHY BETHANY\nHouston\n\nLILLIE BLAKE\nFloresville\n",
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.80",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

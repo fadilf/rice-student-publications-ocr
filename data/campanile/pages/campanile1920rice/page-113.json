@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.64582623906705,
+        386.15999999999997,
+        790.738453644315,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7272116618076,
+        551.28,
+        1091.6585422740525,
+        588.72
+      ],
+      "text": "V. I MORRISON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1167.717411078717,
+        553.2,
+        1377.1718344023325,
+        590.64
+      ],
+      "text": "A. D. MUCKLEROY Nacogdoches, Tex."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1068.6458588921284,
+        690.0,
+        1215.3029597667637,
+        727.4399999999999
+      ],
+      "text": "C. P. NELSON Vinton, La."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7272116618076,
+        845.52,
+        1133.3934087463558,
+        883.1999999999999
+      ],
+      "text": "S. S. NYE San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1171.617865889213,
+        847.44,
+        1360.2048559766763,
+        885.12
+      ],
+      "text": "M. D. OOEN Longview, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1062.9901994169097,
+        984.48,
+        1222.9088466472303,
+        1021.9200000000001
+      ],
+      "text": "F. A. ORR Livingston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7272116618076,
+        1141.92,
+        1108.6255206997084,
+        1179.36
+      ],
+      "text": "H. P. ORR Livingston, taxes"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1175.323297959184,
+        1143.8400000000001,
+        1375.4166297376094,
+        1181.28
+      ],
+      "text": "B. PRATT Herrington, Kansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1047.7784256559767,
+        1280.6399999999999,
+        1236.36541574344,
+        1318.0800000000002
+      ],
+      "text": "E. M. PATTERSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        906.7769842565597,
+        1438.08,
+        1101.019633819242,
+        1475.52
+      ],
+      "text": "W. G. RALSTON Arlington, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.0217795918365,
+        1874.88,
+        1089.7083148688046,
+        1912.5600000000002
+      ],
+      "text": "C. E. RHOOES Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1160.1115241982507,
+        1873.1999999999998,
+        1356.3044011661807,
+        1910.64
+      ],
+      "text": "V. C. RICKER Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.1609><x_0.4932><y_0.8695><class_Picture>\n\n<x_0.5537><y_0.2297>V. I MORRISON Houston, Texas<x_0.6475><y_0.2453><class_Caption>\n\n<x_0.6865><y_0.2305>A. D. MUCKLEROY Nacogdoches, Tex.<x_0.7939><y_0.2461><class_Caption>\n\n<x_0.6357><y_0.2875>C. P. NELSON Vinton, La.<x_0.7109><y_0.3031><class_Caption>\n\n<x_0.5537><y_0.3523>S. S. NYE San Antonio, Texas<x_0.6689><y_0.368><class_Caption>\n\n<x_0.6885><y_0.3531>M. D. OOEN Longview, Texas<x_0.7852><y_0.3688><class_Caption>\n\n<x_0.6328><y_0.4102>F. A. ORR Livingston, Texas<x_0.7148><y_0.4258><class_Caption>\n\n<x_0.5537><y_0.4758>H. P. ORR Livingston, taxes<x_0.6562><y_0.4914><class_Caption>\n\n<x_0.6904><y_0.4766>B. PRATT Herrington, Kansas<x_0.793><y_0.4922><class_Caption>\n\n<x_0.625><y_0.5336>E. M. PATTERSON Houston, Texas<x_0.7217><y_0.5492><class_Caption>\n\n<x_0.5527><y_0.5992>W. G. RALSTON Arlington, Texas<x_0.6523><y_0.6148><class_Caption>\n\n<x_0.5518><y_0.7812>C. E. RHOOES Houston, Texas<x_0.6465><y_0.7969><class_Caption>\n\n<x_0.6826><y_0.7805>V. C. RICKER Houston, Texas<x_0.7832><y_0.7961><class_Caption>",
+  "elapsed_sec": 1.0171292126178741,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 113,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

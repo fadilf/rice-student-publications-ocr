@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        636.3695999999999,
+        120.0,
+        1541.1771428571428,
+        138.72
+      ],
+      "text": "JUDGIN' LIFE 5"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        32.384228571428565,
+        348.72,
+        1539.4213714285713,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        529.6577142857144,
+        2077.44,
+        1036.4904000000001,
+        2109.36
+      ],
+      "text": "\"And Great Was The Fall Thereof\""
+    }
+  ],
+  "raw_text": "<x_0.3887><y_0.05>JUDGIN' LIFE 5<x_0.8525><y_0.0578><class_Page-header>\n\n<x_0.0791><y_0.1453><x_0.8516><y_0.8539><class_Picture>\n\n<x_0.334><y_0.8656>\"And Great Was The Fall Thereof\"<x_0.5938><y_0.8789><class_Caption>",
+  "elapsed_sec": 5.674541682004929,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 249,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

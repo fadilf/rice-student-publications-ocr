@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        386.71646896551727,
+        371.28000000000003,
+        842.055724137931,
+        744.4799999999999
+      ],
+      "text": "VANITY FOR FAIR Being the latest news of the earliest date from the queerest angles; Puttin' On; Dirty Mary and her Dirty Look: An Angle With West Hall Appeal; Illig's Entry; Ione's Entry:(by request--request also lone's); Miss English 330; Example of the effect wrought by that Sally- port Wind."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.11459310344827,
+        320.64,
+        1646.0201931034483,
+        2011.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        348.67398620689653,
+        2085.12,
+        1640.3625931034485,
+        2165.52
+      ],
+      "text": "THE INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2451><y_0.1547>VANITY FOR FAIR Being the latest news of the earliest date from the queerest angles; Puttin' On; Dirty Mary and her Dirty Look: An Angle With West Hall Appeal; Illig's Entry; Ione's Entry:(by request--request also lone's); Miss English 330; Example of the effect wrought by that Sally- port Wind.<x_0.4785><y_0.3102><class_Caption>\n\n<x_0.2207><y_0.1336><x_0.8906><y_0.8383><class_Picture>\n\n<x_0.2256><y_0.8688>THE INSTITUTE<x_0.8877><y_0.9023><class_Caption>",
+  "elapsed_sec": 2.601970374584198,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 290,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

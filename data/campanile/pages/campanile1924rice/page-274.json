@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.17067426942262,
+        335.52000000000004,
+        1425.1707826086954,
+        705.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        678.3206158232359,
+        858.72,
+        983.0698218104062,
+        896.16
+      ],
+      "text": "Texas Victors"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        941.28,
+        1428.8777191732001,
+        1014.48
+      ],
+      "text": "The Texas Longhorns literally swamped the Owls when they ran away with the long end of 101 to 16 score in the annual Rice-Texas Conference meet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.56169921596575,
+        1020.0,
+        1430.8287384176763,
+        1288.08
+      ],
+      "text": "Fred Stancliff was the only Rice man to get a first place, the husky weight thrower grabbing first place in both the shot put and the discus. Even Coleman, Rice's great half-miler suffered defeat. Reese of Texas running his first conference race beat Leslie and incidently knocked off 3 and one-fifth seconds off the Con- ference record for the 880 run. Coleman tried hard to keep up with Reese, but the strain was too great for him and he collapsed at the finish. However, he, too, finished under Conference record time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1299.36,
+        1428.8777191732001,
+        1413.84
+      ],
+      "text": "The meet throughout, was one of upsets, as the Rice cinder men had defeated both Baylor and Southwestern and it was thought that the Owls would give the Texas U boys a stiff fight for the meet."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        1561.92,
+        1427.1218018531717,
+        2015.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2002><y_0.1398><x_0.8086><y_0.2938><class_Picture>\n\n<x_0.4258><y_0.3578>Texas Victors<x_0.582><y_0.3734><class_Section-header>\n\n<x_0.1973><y_0.3922>The Texas Longhorns literally swamped the Owls when they ran away with the long end of 101 to 16 score in the annual Rice-Texas Conference meet.<x_0.8105><y_0.4227><class_Text>\n\n<x_0.1963><y_0.425>Fred Stancliff was the only Rice man to get a first place, the husky weight thrower grabbing first place in both the shot put and the discus. Even Coleman, Rice's great half-miler suffered defeat. Reese of Texas running his first conference race beat Leslie and incidently knocked off 3 and one-fifth seconds off the Con- ference record for the 880 run. Coleman tried hard to keep up with Reese, but the strain was too great for him and he collapsed at the finish. However, he, too, finished under Conference record time.<x_0.8115><y_0.5367><class_Text>\n\n<x_0.1982><y_0.5414>The meet throughout, was one of upsets, as the Rice cinder men had defeated both Baylor and Southwestern and it was thought that the Owls would give the Texas U boys a stiff fight for the meet.<x_0.8105><y_0.5891><class_Text>\n\n<x_0.1992><y_0.6508><x_0.8096><y_0.8398><class_Picture>",
+  "elapsed_sec": 1.8897568583488464,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 274,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

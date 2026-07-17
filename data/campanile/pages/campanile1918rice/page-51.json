@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        356.2558777070063,
+        575.52,
+        626.743847133758,
+        596.16
+      ],
+      "text": "**WILBUR MILO ABBEY**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        472.4857477707006,
+        605.5200000000001,
+        508.5638114649681,
+        620.64
+      ],
+      "text": "B.S."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        386.6784611464968,
+        641.28,
+        594.3710980891719,
+        661.92
+      ],
+      "text": "Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        297.16585987261146,
+        678.72,
+        640.0049732484076,
+        725.52
+      ],
+      "text": "Engineering Society; Cadet First Lieutenant."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        295.41071082802546,
+        785.52,
+        687.589014012739,
+        885.12
+      ],
+      "text": "A mysterious child: occasionally discovered at night somewhere near Eagle Street, being escorted here and there by several females of the species."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        375.36750063694274,
+        903.84,
+        609.5823898089172,
+        922.5600000000001
+      ],
+      "text": "(Absent in war service.)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.7906547770702,
+        326.15999999999997,
+        1344.599806369427,
+        1136.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        303.0163566878981,
+        1273.1999999999998,
+        881.8255082802547,
+        2073.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        975.2384407643314,
+        1477.44,
+        1329.3885146496816,
+        1500.0
+      ],
+      "text": "CHARLES FLINN ARROWOOD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1135.1520203821656,
+        1509.3600000000001,
+        1171.4251006369425,
+        1524.48
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1091.4683108280253,
+        1545.1200000000001,
+        1260.9377019108279,
+        1565.52
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        960.0271490445859,
+        1582.56,
+        1298.9659312101912,
+        1606.8
+      ],
+      "text": "Honor Council, Spring Term '18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        961.9773146496817,
+        1661.2800000000002,
+        1350.4503031847134,
+        1867.44
+      ],
+      "text": "The most stunning \"cadet benedict\" of the age: his grey hairs are a cause of reverence, and his overflowing silence rings constantly in our ears. Some say he makes a practice of pronouncing at least one word a day, but if perchance this is overheard, he runs away--even unto a far place."
+    }
+  ],
+  "raw_text": "<x_0.2578><y_0.2398>**WILBUR MILO ABBEY**<x_0.3965><y_0.2484><class_Section-header>\n\n<x_0.3174><y_0.2523>B.S.<x_0.3359><y_0.2586><class_Text>\n\n<x_0.2734><y_0.2672>Port Arthur, Texas<x_0.3799><y_0.2758><class_Text>\n\n<x_0.2275><y_0.2828>Engineering Society; Cadet First Lieutenant.<x_0.4033><y_0.3023><class_Text>\n\n<x_0.2266><y_0.3273>A mysterious child: occasionally discovered at night somewhere near Eagle Street, being escorted here and there by several females of the species.<x_0.4277><y_0.3688><class_Text>\n\n<x_0.2676><y_0.3766>(Absent in war service.)<x_0.3877><y_0.3844><class_Text>\n\n<x_0.4678><y_0.1359><x_0.7646><y_0.4734><class_Picture>\n\n<x_0.2305><y_0.5305><x_0.5273><y_0.8641><class_Picture>\n\n<x_0.5752><y_0.6156>CHARLES FLINN ARROWOOD<x_0.7568><y_0.625><class_Section-header>\n\n<x_0.6572><y_0.6289>B.A.<x_0.6758><y_0.6352><class_Text>\n\n<x_0.6348><y_0.6438>Houston, Texas<x_0.7217><y_0.6523><class_Text>\n\n<x_0.5674><y_0.6594>Honor Council, Spring Term '18.<x_0.7412><y_0.6695><class_Text>\n\n<x_0.5684><y_0.6922>The most stunning \"cadet benedict\" of the age: his grey hairs are a cause of reverence, and his overflowing silence rings constantly in our ears. Some say he makes a practice of pronouncing at least one word a day, but if perchance this is overheard, he runs away--even unto a far place.<x_0.7676><y_0.7781><class_Text>",
+  "elapsed_sec": 1.5356305837631226,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 51,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

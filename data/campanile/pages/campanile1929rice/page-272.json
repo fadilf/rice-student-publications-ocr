@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        399.1937369519834,
+        249.36,
+        1574.777313848295,
+        748.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        591.5796965901183,
+        776.1600000000001,
+        1368.928239387613,
+        819.3599999999999
+      ],
+      "text": "_Willis and Brunson Lead in Cross Country with Texas_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        400.94979540709807,
+        849.36,
+        1580.4357244258877,
+        1331.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        702.0162616562283,
+        1357.44,
+        1294.588431454419,
+        1398.72
+      ],
+      "text": "_Brunson Wins Cross Country With Texas_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        402.9009714683367,
+        1430.6399999999999,
+        1586.2892526096034,
+        1959.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        568.7509366736256,
+        1983.84,
+        1428.0488740431454,
+        2026.8000000000002
+      ],
+      "text": "_Hamilton Passing Baton to Reynolds in Relay against Texas_"
+    }
+  ],
+  "raw_text": "<x_0.2725><y_0.1039><x_0.875><y_0.3117><class_Picture>\n\n<x_0.3711><y_0.3234>_Willis and Brunson Lead in Cross Country with Texas_<x_0.7695><y_0.3414><class_Caption>\n\n<x_0.2734><y_0.3539><x_0.8779><y_0.5547><class_Picture>\n\n<x_0.4277><y_0.5656>_Brunson Wins Cross Country With Texas_<x_0.7314><y_0.5828><class_Caption>\n\n<x_0.2744><y_0.5961><x_0.8809><y_0.8164><class_Picture>\n\n<x_0.3594><y_0.8266>_Hamilton Passing Baton to Reynolds in Relay against Texas_<x_0.7998><y_0.8445><class_Caption>",
+  "elapsed_sec": 2.3303838670253754,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 272,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

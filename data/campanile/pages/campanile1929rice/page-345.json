@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        21.83628670842032,
+        5.52,
+        1628.0444203201114,
+        44.88
+      ],
+      "text": "South Texas Commercial National Bank, Where Banking and Business Go Forward Together"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        0.9587028531663173,
+        86.16,
+        1681.5066443980515,
+        2349.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0791><y_0.0023>South Texas Commercial National Bank, Where Banking and Business Go Forward Together<x_0.9023><y_0.0187><class_Page-header>\n\n<x_0.0684><y_0.0359><x_0.9297><y_0.9789><class_Picture>",
+  "elapsed_sec": 2.355528801679611,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 345,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

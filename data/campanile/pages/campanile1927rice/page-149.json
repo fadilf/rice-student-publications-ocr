@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.30189473684212,
+        277.44,
+        1406.6010334928228,
+        845.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        854.1848803827751,
+        916.8000000000001,
+        1410.5022775119617,
+        1381.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        242.85994258373202,
+        1464.48,
+        1412.452899521531,
+        2053.2000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        336.0996746411483,
+        1059.3600000000001,
+        650.5399425837321,
+        1246.8
+      ],
+      "text": "Thank giving crowds collect! The band drill entertains almost as much as does a touchdown."
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.1156><x_0.7812><y_0.3523><class_Picture>\n\n<x_0.498><y_0.382><x_0.7832><y_0.5758><class_Picture>\n\n<x_0.1846><y_0.6102><x_0.7842><y_0.8555><class_Picture>\n\n<x_0.2324><y_0.4414>Thank giving crowds collect! The band drill entertains almost as much as does a touchdown.<x_0.3936><y_0.5195><class_Text>",
+  "elapsed_sec": 0.788967102766037,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 149,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

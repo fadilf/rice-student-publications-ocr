@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        122.89462698191929,
+        170.64,
+        330.4785112656468,
+        196.8
+      ],
+      "text": "_Made in America_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        115.28581919332406,
+        399.35999999999996,
+        328.5275349095967,
+        457.44
+      ],
+      "text": "_For American Athletes_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        913.4302464534076,
+        727.4399999999999,
+        1467.8977268428373,
+        868.08
+      ],
+      "text": "# Touchdowns Next Fall-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        949.7184066759388,
+        901.9200000000001,
+        1422.2448801112657,
+        1428.72
+      ],
+      "text": "For Rice Institute will be made by your favorite stars equipped with the nationally famous Rawlings football equipment developed with the personal assistance of your versatile coach"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        987.7624456189153,
+        1447.4399999999998,
+        1372.6900806675937,
+        1500.0
+      ],
+      "text": "John W. Heisman"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        949.7184066759388,
+        1530.0,
+        1416.3919510431156,
+        1603.2
+      ],
+      "text": "_Sold by_<br> **Texas Sporting Goods Co.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        947.7674303198886,
+        1627.44,
+        1418.3429273991655,
+        1695.1200000000001
+      ],
+      "text": "_Made by_<br> Rawlings Mfg. Co.,St.Louis,Mo."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        614.3455710709319,
+        1788.7199999999998,
+        968.8379749652295,
+        2081.2799999999997
+      ],
+      "text": "The cover for this annual was created by The DAVID J. MOLLOY CO. 2857 N. Western Avenue Chicago, Illinois"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        825.8314080667594,
+        2083.2,
+        964.9360222531293,
+        2173.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1309><y_0.0711>_Made in America_<x_0.2373><y_0.082><class_Caption>\n\n<x_0.127><y_0.1664>_For American Athletes_<x_0.2363><y_0.1906><class_Caption>\n\n<x_0.5361><y_0.3031># Touchdowns Next Fall-<x_0.8203><y_0.3617><class_Section-header>\n\n<x_0.5547><y_0.3758>For Rice Institute will be made by your favorite stars equipped with the nationally famous Rawlings football equipment developed with the personal assistance of your versatile coach<x_0.7969><y_0.5953><class_Text>\n\n<x_0.5742><y_0.6031>John W. Heisman<x_0.7715><y_0.625><class_Text>\n\n<x_0.5547><y_0.6375>_Sold by_<br> **Texas Sporting Goods Co.**<x_0.7939><y_0.668><class_Text>\n\n<x_0.5537><y_0.6781>_Made by_<br> Rawlings Mfg. Co.,St.Louis,Mo.<x_0.7949><y_0.7063><class_Text>\n\n<x_0.3828><y_0.7453>The cover for this annual was created by The DAVID J. MOLLOY CO. 2857 N. Western Avenue Chicago, Illinois<x_0.5645><y_0.8672><class_Caption>\n\n<x_0.4912><y_0.868><x_0.5625><y_0.9055><class_Picture>",
+  "elapsed_sec": 1.9303958714008331,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 435,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.55393586005832,
+        391.92,
+        1388.6781760932943,
+        1046.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.4543906705539,
+        1190.6399999999999,
+        788.7882262390671,
+        2011.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        946.7566460641401,
+        1080.0,
+        1392.5786309037899,
+        2008.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        320.3436034985422,
+        2021.28,
+        657.3428991253645,
+        2073.84
+      ],
+      "text": "_All the alcohol that's bought <br> Doesn't go to test tube and retort._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        945.001441399417,
+        2017.44,
+        1377.1718344023325,
+        2068.08
+      ],
+      "text": "\"Oh! If I only had picked five other courses!\""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1633><x_0.7998><y_0.4359><class_Picture>\n\n<x_0.1895><y_0.4961><x_0.4922><y_0.8383><class_Picture>\n\n<x_0.5732><y_0.45><x_0.8018><y_0.8367><class_Picture>\n\n<x_0.252><y_0.8422>_All the alcohol that's bought <br> Doesn't go to test tube and retort._<x_0.4248><y_0.8641><class_Caption>\n\n<x_0.5723><y_0.8406>\"Oh! If I only had picked five other courses!\"<x_0.7939><y_0.8617><class_Caption>",
+  "elapsed_sec": 1.0130691230297089,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 231,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        248.51674641148324,
+        253.2,
+        599.0435215311005,
+        403.20000000000005
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        717.0561531100478,
+        273.84,
+        949.5702966507179,
+        390.0
+      ],
+      "text": "# Valentine Dance"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1073.4347942583734,
+        256.8,
+        1420.0603253588517,
+        405.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        246.5661244019139,
+        465.12,
+        1422.010947368421,
+        579.36
+      ],
+      "text": "The Cranmer Club offered a change in the usual Saturday night dances when its members gave a Valentine dance at the Autry House on February the nineteenth, the proceeds of which were to be used to give a breakfast in honor of the seniors."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        246.5661244019139,
+        584.88,
+        1423.7665071770334,
+        736.8
+      ],
+      "text": "It was the first dance at the Autry House in several weeks, and that it met with general approval was shown by the evident enjoyment and enthusiasm of those who were present. Many visitors served to swell the number of the crowd which was of the usual Saturday night variety."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        248.51674641148324,
+        740.64,
+        1423.7665071770334,
+        849.36
+      ],
+      "text": "Park’s orchestra played, and the saxophonist’s vocal rendition of \"Down Where the Watermelons Grow\" proved just as popular as ever, even to the point of stopping the dance."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        246.5661244019139,
+        858.72,
+        1425.7171291866032,
+        1051.92
+      ],
+      "text": "The Valentine decorations lent variety to a familiar scene and served to make everyone feel in a more festive frame of mind than usual. A huge transparent heart was placed across the front of the stage and the orchestra thus played in partial concealment. Red balloons in groups of six were floating gaily from each one of the lights, and hanging from the chandeliers were many red streamers from which dangled small hearts."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        248.51674641148324,
+        1055.52,
+        1423.7665071770334,
+        1168.0800000000002
+      ],
+      "text": "Mr. Walter G. Boone had charge of the general arrangements for the dance, and assisting him with the decorations were Miss Virginia Lou Kinard, Miss Sherman Netherby, and Mr. William J. Grace."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        258.07479425837323,
+        1456.8,
+        1423.7665071770334,
+        2047.4399999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1055><x_0.3672><y_0.168><class_Picture>\n\n<x_0.4277><y_0.1141># Valentine Dance<x_0.5469><y_0.1625><class_Section-header>\n\n<x_0.6104><y_0.107><x_0.7881><y_0.1688><class_Picture>\n\n<x_0.1865><y_0.1938>The Cranmer Club offered a change in the usual Saturday night dances when its members gave a Valentine dance at the Autry House on February the nineteenth, the proceeds of which were to be used to give a breakfast in honor of the seniors.<x_0.7891><y_0.2414><class_Text>\n\n<x_0.1865><y_0.2437>It was the first dance at the Autry House in several weeks, and that it met with general approval was shown by the evident enjoyment and enthusiasm of those who were present. Many visitors served to swell the number of the crowd which was of the usual Saturday night variety.<x_0.79><y_0.307><class_Text>\n\n<x_0.1875><y_0.3086>Park’s orchestra played, and the saxophonist’s vocal rendition of \"Down Where the Watermelons Grow\" proved just as popular as ever, even to the point of stopping the dance.<x_0.79><y_0.3539><class_Text>\n\n<x_0.1865><y_0.3578>The Valentine decorations lent variety to a familiar scene and served to make everyone feel in a more festive frame of mind than usual. A huge transparent heart was placed across the front of the stage and the orchestra thus played in partial concealment. Red balloons in groups of six were floating gaily from each one of the lights, and hanging from the chandeliers were many red streamers from which dangled small hearts.<x_0.791><y_0.4383><class_Text>\n\n<x_0.1875><y_0.4398>Mr. Walter G. Boone had charge of the general arrangements for the dance, and assisting him with the decorations were Miss Virginia Lou Kinard, Miss Sherman Netherby, and Mr. William J. Grace.<x_0.79><y_0.4867><class_Text>\n\n<x_0.1924><y_0.607><x_0.79><y_0.8531><class_Picture>",
+  "elapsed_sec": 1.385368674993515,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 161,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

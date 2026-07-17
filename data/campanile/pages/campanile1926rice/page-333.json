@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        233.31988873435327,
+        82.56,
+        1351.6195360222532,
+        157.44000000000003
+      ],
+      "text": "620 Rice Insbibube 220"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        218.10227315716273,
+        226.8,
+        1382.2498648122391,
+        1972.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0344>620 Rice Insbibube 220<x_0.7607><y_0.0656><class_Title>\n\n<x_0.1797><y_0.0945><x_0.7764><y_0.8219><class_Picture>",
+  "elapsed_sec": 2.5692299902439117,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 333,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

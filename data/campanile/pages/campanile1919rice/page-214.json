@@ -1,0 +1,148 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        342.0541259668508,
+        292.56,
+        768.9969944751382,
+        1141.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        980.5171359116022,
+        296.15999999999997,
+        1232.0387801104973,
+        318.72
+      ],
+      "text": "IN ACCUSATION."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1083.3502674033148,
+        341.28,
+        1100.521644198895,
+        363.84000000000003
+      ],
+      "text": "1."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        805.0959116022099,
+        388.08000000000004,
+        1380.7272928176797,
+        513.84
+      ],
+      "text": "In endless ecstasy they while away The time apportioned for another day. The mellow moon pours out its flood of light And plays around the common loving sight."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1081.3989745856352,
+        541.92,
+        1098.5703513812157,
+        566.16
+      ],
+      "text": "2."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        805.0959116022099,
+        588.72,
+        1378.7759999999998,
+        712.56
+      ],
+      "text": "With softest words and lingering caresses His burning rapture he ardently professes. She droops her head upon his manly breast; Endearments flow-each faster than the rest."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1083.3502674033148,
+        742.5600000000001,
+        1102.4729370165746,
+        763.2
+      ],
+      "text": "3."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.0472044198895,
+        787.44,
+        1380.7272928176797,
+        913.2
+      ],
+      "text": "But when, alas, she lifts her dainty head, She leaves a blotch of powder in its stead. The awful sight of which so mortifies The darling thing that she gives up and cries."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1083.3502674033148,
+        939.36,
+        1104.4242298342542,
+        961.92
+      ],
+      "text": "4."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.0472044198895,
+        986.16,
+        1382.4834563535912,
+        1140.0
+      ],
+      "text": "\"Don't mind!\" he says the little doll to cheer, \"With very slight brushing 'twill disappear.\" She drops another tear in deeper woe And questions full of hurt, \"How do you know?\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        607.0396906077348,
+        1586.16,
+        1094.8628950276243,
+        1635.1200000000001
+      ],
+      "text": "FOR MEN ONLY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        780.3144928176795,
+        1874.88,
+        925.2955491712707,
+        1901.28
+      ],
+      "text": "LIFT UP"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.1219><x_0.459><y_0.4758><class_Picture>\n\n<x_0.5674><y_0.1234>IN ACCUSATION.<x_0.6963><y_0.1328><class_Section-header>\n\n<x_0.6201><y_0.1422>1.<x_0.6289><y_0.1516><class_Section-header>\n\n<x_0.4775><y_0.1617>In endless ecstasy they while away The time apportioned for another day. The mellow moon pours out its flood of light And plays around the common loving sight.<x_0.7725><y_0.2141><class_Text>\n\n<x_0.6191><y_0.2258>2.<x_0.6279><y_0.2359><class_Section-header>\n\n<x_0.4775><y_0.2453>With softest words and lingering caresses His burning rapture he ardently professes. She droops her head upon his manly breast; Endearments flow-each faster than the rest.<x_0.7715><y_0.2969><class_Text>\n\n<x_0.6201><y_0.3094>3.<x_0.6299><y_0.318><class_Section-header>\n\n<x_0.4785><y_0.3281>But when, alas, she lifts her dainty head, She leaves a blotch of powder in its stead. The awful sight of which so mortifies The darling thing that she gives up and cries.<x_0.7725><y_0.3805><class_Text>\n\n<x_0.6201><y_0.3914>4.<x_0.6309><y_0.4008><class_Section-header>\n\n<x_0.4785><y_0.4109>\"Don't mind!\" he says the little doll to cheer, \"With very slight brushing 'twill disappear.\" She drops another tear in deeper woe And questions full of hurt, \"How do you know?\"<x_0.7734><y_0.475><class_Text>\n\n<x_0.376><y_0.6609>FOR MEN ONLY<x_0.626><y_0.6813><class_Section-header>\n\n<x_0.4648><y_0.7812>LIFT UP<x_0.5391><y_0.7922><class_Section-header>",
+  "elapsed_sec": 3.1275335252285004,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 214,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

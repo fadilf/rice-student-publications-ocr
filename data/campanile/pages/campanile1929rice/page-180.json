@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        413.85559671232875,
+        283.2,
+        1582.045597808219,
+        862.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        779.7076515068493,
+        935.52,
+        1206.6326093150685,
+        963.84
+      ],
+      "text": "CRANMER CLUB DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        412.09950684931516,
+        995.52,
+        1580.094386849315,
+        1179.36
+      ],
+      "text": "One of the most enjoyable Rice traditional dances was held the night of February fourteenth at Autry House. This was the Cranmer Club Valentine dance. The decorations were unusually attractive, red-paper hearts and cupids fairly covering the ballroom. The orchestra, Lee's Owls, was hidden behind a screen of red streamers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        789.2685852054793,
+        1211.2800000000002,
+        1200.9740975342465,
+        1237.4399999999998
+      ],
+      "text": "FRESHMAN BOAT RIDE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        410.14829589041096,
+        1269.3600000000001,
+        1578.143175890411,
+        1458.72
+      ],
+      "text": "The Freshmen had their day April twentieth, on their boat ride down the channel to Sylvan Beach on the pleasure boat \"Nicholas.\"After a delightful ride down, the children swam, danced to Ralph Britt's orchestra, and just before starting home, parttook of a healthy picnic supper. The return home was featured by \"lights ont.\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        827.51232,
+        1470.0,
+        1162.730362739726,
+        1492.56
+      ],
+      "text": "LEE'S OWLS ORCHESTRA"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        412.09950684931516,
+        1528.0800000000002,
+        1572.4846641095892,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2734><y_0.118><x_0.8721><y_0.3594><class_Picture>\n\n<x_0.4609><y_0.3898>CRANMER CLUB DANCE<x_0.6797><y_0.4016><class_Section-header>\n\n<x_0.2725><y_0.4148>One of the most enjoyable Rice traditional dances was held the night of February fourteenth at Autry House. This was the Cranmer Club Valentine dance. The decorations were unusually attractive, red-paper hearts and cupids fairly covering the ballroom. The orchestra, Lee's Owls, was hidden behind a screen of red streamers.<x_0.8711><y_0.4914><class_Text>\n\n<x_0.4658><y_0.5047>FRESHMAN BOAT RIDE<x_0.6768><y_0.5156><class_Section-header>\n\n<x_0.2715><y_0.5289>The Freshmen had their day April twentieth, on their boat ride down the channel to Sylvan Beach on the pleasure boat \"Nicholas.\"After a delightful ride down, the children swam, danced to Ralph Britt's orchestra, and just before starting home, parttook of a healthy picnic supper. The return home was featured by \"lights ont.\"<x_0.8701><y_0.6078><class_Text>\n\n<x_0.4854><y_0.6125>LEE'S OWLS ORCHESTRA<x_0.6572><y_0.6219><class_Caption>\n\n<x_0.2725><y_0.6367><x_0.8672><y_0.8594><class_Picture>",
+  "elapsed_sec": 2.1256279945373535,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 180,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

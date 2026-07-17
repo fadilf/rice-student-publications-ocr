@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        156.7338901098901,
+        386.15999999999997,
+        1333.846271062271,
+        581.28
+      ],
+      "text": "To our affectionate friend, Bloody Meyer, the Boy Sword Swallower with the Hog Calling Voice, we devote this space. It is to be regretted, Bloody, that we must give you space in place of food; but had you left any on the table, one time in four years, we should feel more inclined to feed you, and less anxious to im- mortalize your feats."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        154.7834139194139,
+        603.84,
+        1332.0908424908425,
+        873.8399999999999
+      ],
+      "text": "A half a cow, with a loaf of bread, three times a day, on the business end of a table knife, to the tune of deep sea profanity--this is the vision which even now disturbs our dreams. Fellow grub-hounds starve while the deafened waiters stand about, unable to comprehend their orders: ear drums split from the guf- faws which the Meyer humor produces from the Meyer diaphragm; mess hall meals are a continuous lecture course with the Vocal Wonder firmly fixed in the chair."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        154.7834139194139,
+        900.0,
+        1330.140366300366,
+        974.88
+      ],
+      "text": "May you be stricken dumb, Bloody, your knives smelted, your body fettered to a pillar in the Garden of Eden, there to waste away in the midst of plenty."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        153.02798534798538,
+        1085.52,
+        1299.7129377289377,
+        2026.8000000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1609>To our affectionate friend, Bloody Meyer, the Boy Sword Swallower with the Hog Calling Voice, we devote this space. It is to be regretted, Bloody, that we must give you space in place of food; but had you left any on the table, one time in four years, we should feel more inclined to feed you, and less anxious to im- mortalize your feats.<x_0.7734><y_0.2422><class_Text>\n\n<x_0.1689><y_0.2516>A half a cow, with a loaf of bread, three times a day, on the business end of a table knife, to the tune of deep sea profanity--this is the vision which even now disturbs our dreams. Fellow grub-hounds starve while the deafened waiters stand about, unable to comprehend their orders: ear drums split from the guf- faws which the Meyer humor produces from the Meyer diaphragm; mess hall meals are a continuous lecture course with the Vocal Wonder firmly fixed in the chair.<x_0.7725><y_0.3641><class_Text>\n\n<x_0.1689><y_0.375>May you be stricken dumb, Bloody, your knives smelted, your body fettered to a pillar in the Garden of Eden, there to waste away in the midst of plenty.<x_0.7715><y_0.4062><class_Text>\n\n<x_0.168><y_0.4523><x_0.7559><y_0.8445><class_Picture>",
+  "elapsed_sec": 2.3916600048542023,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 299,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

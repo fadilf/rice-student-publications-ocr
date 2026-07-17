@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        309.6347557411273,
+        270.0,
+        1220.4437411273489,
+        420.0
+      ],
+      "text": "EDGETT-BURNHAM COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        185.73507585247037,
+        481.92,
+        1342.392244954767,
+        616.8000000000001
+      ],
+      "text": "PACKERS OF _High Grade Canned Fruits and Vegetables_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        519.1910647181629,
+        624.48,
+        1012.6434906054279,
+        658.08
+      ],
+      "text": "IN TIN AND GLASS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        591.5796965901183,
+        750.0,
+        945.9132693110646,
+        785.52
+      ],
+      "text": "NEWARK, NEW YORK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        446.8024328462074,
+        1021.9200000000001,
+        1086.9832985386222,
+        1057.44
+      ],
+      "text": "USED BY RICE INSTITUTE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        437.2416701461377,
+        1304.8799999999999,
+        1094.5928851774531,
+        1348.08
+      ],
+      "text": "Distributed in Houston Territory by"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.72973138482956,
+        1391.28,
+        1113.7144105775924,
+        1445.52
+      ],
+      "text": "THEO. KELLER CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        576.3605233124565,
+        1486.8000000000002,
+        965.0347947112039,
+        1528.0800000000002
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        359.1946276965901,
+        1743.8400000000001,
+        521.1422407794016,
+        1777.44
+      ],
+      "text": "_Compliments_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.4661878914405,
+        1822.56,
+        662.017152400835,
+        1865.52
+      ],
+      "text": "W. H. Curtin & Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        149.44320111343075,
+        1912.5600000000002,
+        732.6497258176759,
+        1998.72
+      ],
+      "text": "Heavy Hardware and Mill Supplies Laboratory Apparatus and Reagents"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        300.0739930410578,
+        2043.8400000000001,
+        583.9701099512874,
+        2075.52
+      ],
+      "text": "HOUSTON, TXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        911.7676882393877,
+        1835.52,
+        1376.537826026444,
+        1940.6399999999999
+      ],
+      "text": "The Public National Bank and Trust Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        976.5467334725123,
+        1951.92,
+        1311.7587807933194,
+        1983.84
+      ],
+      "text": "HOUSTON TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1125>EDGETT-BURNHAM COMPANY<x_0.6934><y_0.175><class_Section-header>\n\n<x_0.1631><y_0.2008>PACKERS OF _High Grade Canned Fruits and Vegetables_<x_0.7559><y_0.257><class_Text>\n\n<x_0.334><y_0.2602>IN TIN AND GLASS<x_0.5869><y_0.2742><class_Text>\n\n<x_0.3711><y_0.3125>NEWARK, NEW YORK<x_0.5527><y_0.3273><class_Text>\n\n<x_0.2969><y_0.4258>USED BY RICE INSTITUTE<x_0.625><y_0.4406><class_Text>\n\n<x_0.292><y_0.5437>Distributed in Houston Territory by<x_0.6289><y_0.5617><class_Text>\n\n<x_0.2861><y_0.5797>THEO. KELLER CO.<x_0.6387><y_0.6023><class_Text>\n\n<x_0.3633><y_0.6195>HOUSTON, TEXAS<x_0.5625><y_0.6367><class_Text>\n\n<x_0.252><y_0.7266>_Compliments_<x_0.335><y_0.7406><class_Caption>\n\n<x_0.1768><y_0.7594>W. H. Curtin & Co.<x_0.4072><y_0.7773><class_Caption>\n\n<x_0.1445><y_0.7969>Heavy Hardware and Mill Supplies Laboratory Apparatus and Reagents<x_0.4434><y_0.8328><class_Caption>\n\n<x_0.2217><y_0.8516>HOUSTON, TXAS<x_0.3672><y_0.8648><class_Caption>\n\n<x_0.5352><y_0.7648>The Public National Bank and Trust Co.<x_0.7734><y_0.8086><class_Caption>\n\n<x_0.5684><y_0.8133>HOUSTON TEXAS<x_0.7402><y_0.8266><class_Caption>",
+  "elapsed_sec": 1.882792443037033,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 395,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

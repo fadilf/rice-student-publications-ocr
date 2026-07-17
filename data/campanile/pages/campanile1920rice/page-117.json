@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.82816559766766,
+        391.92,
+        805.9502274052478,
+        2139.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.0217795918365,
+        577.44,
+        1085.807860058309,
+        614.88
+      ],
+      "text": "B. P. WHATLEY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1162.0617516034984,
+        579.36,
+        1323.9306262390671,
+        616.8000000000001
+      ],
+      "text": "E. G. WHITE Waco, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.890654227405,
+        716.16,
+        1215.3029597667637,
+        753.84
+      ],
+      "text": "W. H. WILLIS Marshall, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        906.7769842565597,
+        873.8399999999999,
+        1087.7580874635566,
+        909.36
+      ],
+      "text": "F. R. WILSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1207.6970728862973,
+        875.52,
+        1354.354173760933,
+        911.28
+      ],
+      "text": "M. E. WILSON Houston. Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.890654227405,
+        1012.56,
+        1211.597527696793,
+        1048.08
+      ],
+      "text": "R. T. WILSON Houston , Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.0217795918365,
+        1170.0,
+        1076.2517457725946,
+        1205.52
+      ],
+      "text": "W. H. WINN Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1167.717411078717,
+        1171.92,
+        1344.7980594752187,
+        1209.3600000000001
+      ],
+      "text": "F. L. WIT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1064.9404268221574,
+        1310.64,
+        1209.647300291545,
+        1346.1599999999999
+      ],
+      "text": "G. W. WOODS Appleby, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.0217795918365,
+        1466.16,
+        1089.7083148688046,
+        1503.8400000000001
+      ],
+      "text": "J. ZINOLER Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1633><x_0.501><y_0.8914><class_Picture>\n\n<x_0.5518><y_0.2406>B. P. WHATLEY Houston, Texas<x_0.6445><y_0.2562><class_Caption>\n\n<x_0.6836><y_0.2414>E. G. WHITE Waco, Texas<x_0.7666><y_0.257><class_Caption>\n\n<x_0.6348><y_0.2984>W. H. WILLIS Marshall, Texas<x_0.7109><y_0.3141><class_Caption>\n\n<x_0.5527><y_0.3641>F. R. WILSON Houston, Texas<x_0.6455><y_0.3789><class_Caption>\n\n<x_0.707><y_0.3648>M. E. WILSON Houston. Texas<x_0.7822><y_0.3797><class_Caption>\n\n<x_0.6348><y_0.4219>R. T. WILSON Houston , Texas<x_0.709><y_0.4367><class_Caption>\n\n<x_0.5518><y_0.4875>W. H. WINN Temple, Texas<x_0.6396><y_0.5023><class_Caption>\n\n<x_0.6865><y_0.4883>F. L. WIT Houston, Texas<x_0.7773><y_0.5039><class_Caption>\n\n<x_0.6338><y_0.5461>G. W. WOODS Appleby, Texas<x_0.708><y_0.5609><class_Caption>\n\n<x_0.5518><y_0.6109>J. ZINOLER Houston, Texas<x_0.6465><y_0.6266><class_Caption>",
+  "elapsed_sec": 1.0171292126178741,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 117,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

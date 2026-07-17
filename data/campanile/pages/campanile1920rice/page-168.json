@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.80782740524774,
+        440.64000000000004,
+        746.8583370262392,
+        870.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.6353212827988,
+        442.56,
+        1360.2048559766763,
+        864.48
+      ],
+      "text": "**HARLAN-Stepping off the half in less than two minutes was his specialty, and he was a specialist at that. He shows a stride that eats the distance in a de-ceptive manner, the long legs stepping over the ground in short time. Nepos has two more seasons before him, and if he displays the same form in the next two that he has in the last he will be the best half miler in the state. He looks good for the season of '20 at this time, and he will be a valuable man in the conference meet.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        242.13948454810497,
+        1141.92,
+        1101.019633819242,
+        1303.2
+      ],
+      "text": "**HARGIS-From Dallas, learned to step the two miles faster than any one in the state last year, and he plans to continue doing it in that time. He learned his first lesson from the coach in '18, and from the start has been a real two-miler. He won his event several times, and he looks good for three more years to come.**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.56303206997086,
+        1413.84,
+        470.70613644314864,
+        2111.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1169.667638483965,
+        914.88,
+        1365.860515451895,
+        1608.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        514.5862530612245,
+        1666.8,
+        1371.516174927114,
+        1856.1599999999999
+      ],
+      "text": "**ALEXANDER-The versatile blond giant cut up on the track and in the field last year in great style. Entering in the shot put, discus throw, javelin throw, and high jump, he placed in all four events in some of the meets, and pulled down the points for the Owls. He is in better shape than ever, and bids fair to be a track star of broad fame.**"
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1836><x_0.4707><y_0.3625><class_Picture>\n\n<x_0.5234><y_0.1844>**HARLAN-Stepping off the half in less than two minutes was his specialty, and he was a specialist at that. He shows a stride that eats the distance in a de-ceptive manner, the long legs stepping over the ground in short time. Nepos has two more seasons before him, and if he displays the same form in the next two that he has in the last he will be the best half miler in the state. He looks good for the season of '20 at this time, and he will be a valuable man in the conference meet.**<x_0.7852><y_0.3602><class_Text>\n\n<x_0.2119><y_0.4758>**HARGIS-From Dallas, learned to step the two miles faster than any one in the state last year, and he plans to continue doing it in that time. He learned his first lesson from the coach in '18, and from the start has been a real two-miler. He won his event several times, and he looks good for three more years to come.**<x_0.6523><y_0.543><class_Text>\n\n<x_0.2275><y_0.5891><x_0.3291><y_0.8797><class_Picture>\n\n<x_0.6875><y_0.3812><x_0.7881><y_0.6703><class_Picture>\n\n<x_0.3516><y_0.6945>**ALEXANDER-The versatile blond giant cut up on the track and in the field last year in great style. Entering in the shot put, discus throw, javelin throw, and high jump, he placed in all four events in some of the meets, and pulled down the points for the Owls. He is in better shape than ever, and bids fair to be a track star of broad fame.**<x_0.791><y_0.7734><class_Text>",
+  "elapsed_sec": 1.7867241501808167,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 168,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

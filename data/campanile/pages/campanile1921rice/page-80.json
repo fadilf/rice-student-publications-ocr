@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        178.40150850439886,
+        350.64000000000004,
+        1338.6696703812315,
+        965.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        649.1020926686217,
+        1149.36,
+        869.9197724340177,
+        1196.16
+      ],
+      "text": "FILSON, MARTHA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        218.39057595307915,
+        1261.92,
+        515.6751554252198,
+        1308.72
+      ],
+      "text": "ETCHISON, ROY PARDO Waco, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        235.55661466275663,
+        1372.56,
+        570.8795753665689,
+        1419.3600000000001
+      ],
+      "text": "GEMMER CAROLINE LYDIA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.229984750733,
+        1260.0,
+        1308.0438967741936,
+        1306.8
+      ],
+      "text": "FRANKLIN, JOHN LESLIE Bastrop, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        864.2627824046922,
+        1370.64,
+        1309.9945829912024,
+        1421.28
+      ],
+      "text": "GIEZENDANNER, STUART SAWYER Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        167.0875284457478,
+        1586.16,
+        1329.1113079178883,
+        2060.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1816><y_0.1461><x_0.7764><y_0.4023><class_Picture>\n\n<x_0.4229><y_0.4789>FILSON, MARTHA Houston, Texas<x_0.5361><y_0.4984><class_Caption>\n\n<x_0.2021><y_0.5258>ETCHISON, ROY PARDO Waco, Texas<x_0.3545><y_0.5453><class_Caption>\n\n<x_0.2109><y_0.5719>GEMMER CAROLINE LYDIA Houston, Texas<x_0.3828><y_0.5914><class_Caption>\n\n<x_0.5947><y_0.525>FRANKLIN, JOHN LESLIE Bastrop, Louisiana<x_0.7607><y_0.5445><class_Caption>\n\n<x_0.5332><y_0.5711>GIEZENDANNER, STUART SAWYER Houston, Texas<x_0.7617><y_0.5922><class_Caption>\n\n<x_0.1758><y_0.6609><x_0.7715><y_0.8586><class_Picture>",
+  "elapsed_sec": 0.9570624828338623,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 80,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

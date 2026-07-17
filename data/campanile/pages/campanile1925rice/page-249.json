@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        430.94991783937456,
+        140.64,
+        926.1065279317696,
+        189.35999999999999
+      ],
+      "text": "# APPARLE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        68.99219104477612,
+        260.64,
+        1257.4460633972992,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.88772253020613,
+        830.6400000000001,
+        924.1563246624022,
+        868.08
+      ],
+      "text": "_Eleven Owls get free--L. S. U. game_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        70.94239431414354,
+        900.0,
+        1253.5456568585644,
+        1496.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        417.49351528073913,
+        1535.52,
+        895.4883366027009,
+        1571.28
+      ],
+      "text": "_Wilford gains over Longhorn ends_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        67.04198777540864,
+        1608.72,
+        1245.9398641080313,
+        2128.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        259.5270504619758,
+        2165.52,
+        1047.9942322672352,
+        2203.2000000000003
+      ],
+      "text": "_Bridges’ strategy--Pittman, Baylor, scores Rice a safety_"
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.0586># APPARLE<x_0.5518><y_0.0789><class_Title>\n\n<x_0.1123><y_0.1086><x_0.7217><y_0.332><class_Picture>\n\n<x_0.2871><y_0.3461>_Eleven Owls get free--L. S. U. game_<x_0.5508><y_0.3617><class_Caption>\n\n<x_0.1133><y_0.375><x_0.7197><y_0.6234><class_Picture>\n\n<x_0.291><y_0.6398>_Wilford gains over Longhorn ends_<x_0.5361><y_0.6547><class_Caption>\n\n<x_0.1113><y_0.6703><x_0.7158><y_0.8867><class_Picture>\n\n<x_0.21><y_0.9023>_Bridges’ strategy--Pittman, Baylor, scores Rice a safety_<x_0.6143><y_0.918><class_Caption>",
+  "elapsed_sec": 2.150104194879532,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 249,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.1818892435809,
+        260.64,
+        862.249385704372,
+        693.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        892.6752965995836,
+        264.48,
+        1466.0866942401112,
+        695.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.23151034004167,
+        787.44,
+        860.2990068008328,
+        1224.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        888.969576682859,
+        804.48,
+        1467.8420352532962,
+        1218.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        279.47616932685634,
+        1314.48,
+        858.3486278972936,
+        1655.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        885.0688188757806,
+        1312.5600000000002,
+        1464.136315336572,
+        1653.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        557.4051630811936,
+        1749.36,
+        1199.274860235947,
+        2173.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        298.3948446911867,
+        721.9200000000001,
+        865.9551056210965,
+        757.4399999999999
+      ],
+      "text": "STAYTING TELW YO WEST THATI"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        927.0019653018738,
+        723.8399999999999,
+        1345.9433537820958,
+        759.36
+      ],
+      "text": "CAE THAT DIDN T.WORK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        414.63742734212354,
+        1256.1599999999999,
+        662.1405102012491,
+        1290.0
+      ],
+      "text": "SIMPLY P.H."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        978.4919683553089,
+        1258.08,
+        1309.8613440666202,
+        1288.08
+      ],
+      "text": "DO GAIN TRAINTY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        367.0481820957669,
+        1685.52,
+        747.9571819569743,
+        1723.1999999999998
+      ],
+      "text": "THAT TEXAS TRIP"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1050.8510256766135,
+        1687.4399999999998,
+        1267.9281976405275,
+        1719.3600000000001
+      ],
+      "text": "THE SULOAD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        589.7814528799444,
+        2178.7200000000003,
+        1155.586372796669,
+        2214.48
+      ],
+      "text": "DICO & IT ALL IS THE"
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1086><x_0.5088><y_0.2891><class_Picture>\n\n<x_0.5244><y_0.1102><x_0.8184><y_0.2898><class_Picture>\n\n<x_0.2109><y_0.3281><x_0.5078><y_0.5102><class_Picture>\n\n<x_0.5225><y_0.3352><x_0.8193><y_0.5078><class_Picture>\n\n<x_0.21><y_0.5477><x_0.5068><y_0.6898><class_Picture>\n\n<x_0.5205><y_0.5469><x_0.8174><y_0.6891><class_Picture>\n\n<x_0.3525><y_0.7289><x_0.6816><y_0.9055><class_Picture>\n\n<x_0.2197><y_0.3008>STAYTING TELW YO WEST THATI<x_0.5107><y_0.3156><class_Caption>\n\n<x_0.542><y_0.3016>CAE THAT DIDN T.WORK<x_0.7568><y_0.3164><class_Caption>\n\n<x_0.2793><y_0.5234>SIMPLY P.H.<x_0.4062><y_0.5375><class_Caption>\n\n<x_0.5684><y_0.5242>DO GAIN TRAINTY<x_0.7383><y_0.5367><class_Caption>\n\n<x_0.2549><y_0.7023>THAT TEXAS TRIP<x_0.4502><y_0.718><class_Caption>\n\n<x_0.6055><y_0.7031>THE SULOAD<x_0.7168><y_0.7164><class_Caption>\n\n<x_0.3691><y_0.9078>DICO & IT ALL IS THE<x_0.6592><y_0.9227><class_Caption>",
+  "elapsed_sec": 2.848389893770218,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 130,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

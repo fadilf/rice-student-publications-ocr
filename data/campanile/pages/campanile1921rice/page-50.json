@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.13684222873903,
+        386.15999999999997,
+        1338.6696703812315,
+        969.3599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        163.18615601173025,
+        1040.6399999999999,
+        513.7244692082111,
+        1061.28
+      ],
+      "text": "## CHESTER EAVES BRADLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        239.45798709677422,
+        1081.9199999999998,
+        437.647706744868,
+        1102.56
+      ],
+      "text": "**Baileyville, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.18615601173025,
+        1123.2,
+        515.6751554252198,
+        1160.6399999999999
+      ],
+      "text": "Candidate for B. A. degree: Business Club."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        551.7628504398828,
+        1126.8,
+        921.4178885630498,
+        1145.52
+      ],
+      "text": "# EDWARD VANDIVER BROWN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        671.9251214076246,
+        1166.16,
+        818.6167249266863,
+        1188.72
+      ],
+      "text": "**Waco, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        568.9288891495601,
+        1207.44,
+        919.4672023460411,
+        1432.56
+      ],
+      "text": "Candidate for B.A. degree: Basketball '18-'21, Captain '19; Football '18-’20; \"R\" Association; Student Council '18-‘21; Secretary Students' Association '19-'21; Athletic Editor Camp- anile '21; President of Class Spring Term '19; Board of Control Co-operative Store '19-’21; Congressional Club, Clerk, '19-‘20; Idlers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        976.6223085043988,
+        1342.56,
+        1329.1113079178883,
+        1363.1999999999998
+      ],
+      "text": "# WILLIAM NATHANIEL BUSH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1026.1697384164222,
+        1381.9199999999998,
+        1237.624124340176,
+        1404.48
+      ],
+      "text": "**Waxahachie, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        974.67162228739,
+        1423.1999999999998,
+        1325.2099354838708,
+        1528.0800000000002
+      ],
+      "text": "Candidate for B. S. degree: Engineering Society '18-21; Secretary '21; Pand '18-121; Y. M C.A. '18- '19; Assistant in Surveying '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        159.4798521994135,
+        1604.8799999999999,
+        1323.454317888563,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1609><x_0.7764><y_0.4039><class_Picture>\n\n<x_0.1738><y_0.4336>## CHESTER EAVES BRADLEY<x_0.3535><y_0.4422><class_Section-header>\n\n<x_0.2129><y_0.4508>**Baileyville, Texas**<x_0.3145><y_0.4594><class_Text>\n\n<x_0.1738><y_0.468>Candidate for B. A. degree: Business Club.<x_0.3545><y_0.4836><class_Text>\n\n<x_0.373><y_0.4695># EDWARD VANDIVER BROWN<x_0.5625><y_0.4773><class_Section-header>\n\n<x_0.4346><y_0.4859>**Waco, Texas**<x_0.5098><y_0.4953><class_Text>\n\n<x_0.3818><y_0.5031>Candidate for B.A. degree: Basketball '18-'21, Captain '19; Football '18-’20; \"R\" Association; Student Council '18-‘21; Secretary Students' Association '19-'21; Athletic Editor Camp- anile '21; President of Class Spring Term '19; Board of Control Co-operative Store '19-’21; Congressional Club, Clerk, '19-‘20; Idlers.<x_0.5615><y_0.5969><class_Text>\n\n<x_0.5908><y_0.5594># WILLIAM NATHANIEL BUSH<x_0.7715><y_0.568><class_Section-header>\n\n<x_0.6162><y_0.5758>**Waxahachie, Texas**<x_0.7246><y_0.5852><class_Text>\n\n<x_0.5898><y_0.593>Candidate for B. S. degree: Engineering Society '18-21; Secretary '21; Pand '18-121; Y. M C.A. '18- '19; Assistant in Surveying '20.<x_0.7695><y_0.6367><class_Text>\n\n<x_0.1719><y_0.6687><x_0.7686><y_0.8594><class_Picture>",
+  "elapsed_sec": 1.1912886798381805,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 50,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

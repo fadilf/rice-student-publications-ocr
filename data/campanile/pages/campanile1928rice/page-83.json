@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.81542857142858,
+        258.72,
+        1413.5910857142858,
+        1614.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        234.29794285714289,
+        1691.28,
+        1348.8226285714286,
+        1953.8400000000001
+      ],
+      "text": "\\begin{tabular}{ccccc}\nADKINS & Bethany & Bretschneider & Carroll, J. & Compton \\\\\nAustin & Blake & Brooks & Clark & Coon \\\\\nBecker, I. & Bollfrass & Brown, F. & Clugston & Cooper \\\\\nBerry & Brandt & Calvert & Cohn & Coughlin \\\\\nBERRYMAN & Carroll, F. & & & Cranz \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.1078><x_0.7871><y_0.6727><class_Picture>\n\n<x_0.1826><y_0.7047>\\begin{tabular}{ccccc}\nADKINS & Bethany & Bretschneider & Carroll, J. & Compton \\\\\nAustin & Blake & Brooks & Clark & Coon \\\\\nBecker, I. & Bollfrass & Brown, F. & Clugston & Cooper \\\\\nBerry & Brandt & Calvert & Cohn & Coughlin \\\\\nBERRYMAN & Carroll, F. & & & Cranz \\\\\n\\end{tabular}<x_0.7539><y_0.8141><class_Table>",
+  "elapsed_sec": 1.2672508358955383,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 83,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        417.49351528073913,
+        129.36,
+        927.8617108742003,
+        296.15999999999997
+      ],
+      "text": "# CAPAHIE\nSENIORS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        82.25357327647477,
+        378.71999999999997,
+        562.1985978678039,
+        971.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        785.1068315565032,
+        376.8,
+        1257.4460633972992,
+        967.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        80.49839033404406,
+        1306.8,
+        556.5430083866382,
+        1899.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        787.0570348258708,
+        1310.64,
+        1259.3962666666666,
+        1901.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1354.5661862117981,
+        136.8,
+        1522.088647050462,
+        2266.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        78.54818706467663,
+        1005.12,
+        528.0700406538735,
+        1102.56
+      ],
+      "text": "THOMAS COOK EDWARDS, JR.\nAlvin, Texas\nCandidate for B.S in Ch.E."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        790.7624210376688,
+        1008.72,
+        1274.607852167733,
+        1134.48
+      ],
+      "text": "HOWARD WILLIAM EISER\nSan Antonio, Texas\nCandidatefor B.A. degree;AssistantYell Leader '24-'25."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        202.3860946695096,
+        1940.6399999999999,
+        430.94991783937456,
+        2004.48
+      ],
+      "text": "SAM S. EMIISON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        811.8246163468373,
+        1942.56,
+        1255.4958601279318,
+        2006.1599999999999
+      ],
+      "text": "ANDREE CLOTILDE FALLIGANT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        80.49839033404406,
+        2011.92,
+        554.5928051172708,
+        2171.2799999999997
+      ],
+      "text": "Candidate for B. S. in Ch.E.; Chemical Society '24-’25; Vice President '25; Engineering Society '23-'25; Assistantin Chemistry '24-\"25; Class Secretary '21; Y.M.C.A. Cabinet '24; A.C.S. '24- '25."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        792.7126243070363,
+        2013.84,
+        1265.0518561478323,
+        2118.7200000000003
+      ],
+      "text": "Candidate for B.A. degree: Les Hiboux '22-'25; President '24-25; Tennis Club '23-24; E.B.L.S. ' 22-'26; May Fete 24; Senior Invitation Committee"
+    }
+  ],
+  "raw_text": "<x_0.291><y_0.0539># CAPAHIE\nSENIORS<x_0.5527><y_0.1234><class_Title>\n\n<x_0.1191><y_0.1578><x_0.3652><y_0.4047><class_Picture>\n\n<x_0.4795><y_0.157><x_0.7217><y_0.4031><class_Picture>\n\n<x_0.1182><y_0.5445><x_0.3623><y_0.7914><class_Picture>\n\n<x_0.4805><y_0.5461><x_0.7227><y_0.7922><class_Picture>\n\n<x_0.7715><y_0.057><x_0.8574><y_0.9445><class_Picture>\n\n<x_0.1172><y_0.4188>THOMAS COOK EDWARDS, JR.\nAlvin, Texas\nCandidate for B.S in Ch.E.<x_0.3477><y_0.4594><class_Caption>\n\n<x_0.4824><y_0.4203>HOWARD WILLIAM EISER\nSan Antonio, Texas\nCandidatefor B.A. degree;AssistantYell Leader '24-'25.<x_0.7305><y_0.4727><class_Caption>\n\n<x_0.1807><y_0.8086>SAM S. EMIISON Houston, Texas<x_0.2979><y_0.8352><class_Caption>\n\n<x_0.4932><y_0.8094>ANDREE CLOTILDE FALLIGANT Houston, Texas<x_0.7207><y_0.8359><class_Caption>\n\n<x_0.1182><y_0.8383>Candidate for B. S. in Ch.E.; Chemical Society '24-’25; Vice President '25; Engineering Society '23-'25; Assistantin Chemistry '24-\"25; Class Secretary '21; Y.M.C.A. Cabinet '24; A.C.S. '24- '25.<x_0.3613><y_0.9047><class_Caption>\n\n<x_0.4834><y_0.8391>Candidate for B.A. degree: Les Hiboux '22-'25; President '24-25; Tennis Club '23-24; E.B.L.S. ' 22-'26; May Fete 24; Senior Invitation Committee<x_0.7256><y_0.8828><class_Caption>",
+  "elapsed_sec": 3.429808884859085,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 59,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

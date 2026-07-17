@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        558.3329322879545,
+        238.07999999999998,
+        1032.6257106200999,
+        277.44
+      ],
+      "text": "_Back to the Old Stand_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        342.9404076977904,
+        498.72,
+        1249.96925445474,
+        596.16
+      ],
+      "text": "PENNSYLVANIA AND ARKANSAS\nHARD COALS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        293.3845188880969,
+        821.28,
+        1306.9390163934427,
+        856.8
+      ],
+      "text": "BEST GRADE ALABAMA LUMP COAL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.8204191019245,
+        1080.0,
+        1274.5520969351392,
+        1192.56
+      ],
+      "text": "CORD WOOD\nSawed and Split Stove and Heater Wood"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.6693713471133,
+        1402.5600000000002,
+        1234.5562024233784,
+        1464.48
+      ],
+      "text": "SAMPSON & GREEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.88171632216682,
+        1526.16,
+        645.9336963649323,
+        1567.44
+      ],
+      "text": "Phones: Preston 883-2136"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.576729864576,
+        1528.0800000000002,
+        1398.4418189593728,
+        1565.52
+      ],
+      "text": "2301 Leeland Avenue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        1604.8799999999999,
+        1400.392838203849,
+        1640.6399999999999
+      ],
+      "text": "FOR COAL AND WOOD, THE BEST KNOWN NUMBERS IN THE CITY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        363.81631361368494,
+        1788.7199999999998,
+        1242.1651774768354,
+        1852.5600000000002
+      ],
+      "text": "WE PAY RETURN CHARGES ON ALL PARCEL POST PACKAGES AMOUNTING TO ONE DOLLAR AND OVER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        445.75912188168206,
+        1882.56,
+        1156.5154326443335,
+        1942.56
+      ],
+      "text": "\"We Treat Your Clothes White\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.8955324305061,
+        1978.0800000000002,
+        1310.841054882395,
+        2148.72
+      ],
+      "text": "BURKHART'S LAUNDRY & DYE WORKS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        643.9826771204563,
+        2191.92,
+        956.5359600855311,
+        2225.52
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1369.9569379900215,
+        2326.8,
+        1440.3887327156096,
+        2360.64
+      ],
+      "text": "[ 59]"
+    }
+  ],
+  "raw_text": "<x_0.3643><y_0.0992>_Back to the Old Stand_<x_0.6074><y_0.1156><class_Text>\n\n<x_0.2539><y_0.2078>PENNSYLVANIA AND ARKANSAS\nHARD COALS<x_0.7188><y_0.2484><class_Text>\n\n<x_0.2285><y_0.3422>BEST GRADE ALABAMA LUMP COAL<x_0.748><y_0.357><class_Text>\n\n<x_0.2441><y_0.45>CORD WOOD\nSawed and Split Stove and Heater Wood<x_0.7314><y_0.4969><class_Text>\n\n<x_0.2676><y_0.5844>SAMPSON & GREEN<x_0.7109><y_0.6102><class_Text>\n\n<x_0.1816><y_0.6359>Phones: Preston 883-2136<x_0.4092><y_0.6531><class_Text>\n\n<x_0.6084><y_0.6367>2301 Leeland Avenue<x_0.7949><y_0.6523><class_Text>\n\n<x_0.1807><y_0.6687>FOR COAL AND WOOD, THE BEST KNOWN NUMBERS IN THE CITY<x_0.7959><y_0.6836><class_Text>\n\n<x_0.2646><y_0.7453>WE PAY RETURN CHARGES ON ALL PARCEL POST PACKAGES AMOUNTING TO ONE DOLLAR AND OVER<x_0.7148><y_0.7719><class_Text>\n\n<x_0.3066><y_0.7844>\"We Treat Your Clothes White\"<x_0.6709><y_0.8094><class_Text>\n\n<x_0.2344><y_0.8242>BURKHART'S LAUNDRY & DYE WORKS<x_0.75><y_0.8953><class_Text>\n\n<x_0.4082><y_0.9133>HOUSTON, TEXAS<x_0.5684><y_0.9273><class_Text>\n\n<x_0.7803><y_0.9695>[ 59]<x_0.8164><y_0.9836><class_Page-footer>",
+  "elapsed_sec": 1.876419723033905,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 377,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

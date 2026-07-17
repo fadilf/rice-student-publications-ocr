@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        429.21541391941395,
+        256.8,
+        1211.941509157509,
+        350.64000000000004
+      ],
+      "text": "Parke Engraving Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        545.2687472527472,
+        373.2,
+        1099.5940805860807,
+        420.0
+      ],
+      "text": "Artists - Designers - Engravers"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        747.3380805860807,
+        457.44,
+        899.670271062271,
+        481.92
+      ],
+      "text": "Preston 2399"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        503.52855677655685,
+        525.12,
+        1135.8729377289378,
+        560.64
+      ],
+      "text": "507<sup>1</sup> Travis Street Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.8142710622711,
+        714.48,
+        1497.686271062271,
+        1524.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        322.52436630036635,
+        1558.08,
+        1312.976175824176,
+        1614.48
+      ],
+      "text": "Ready-Cut and Sectional Houses"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.5738901098901,
+        1629.36,
+        1311.0256996336998,
+        1668.72
+      ],
+      "text": "CRAIN-READY-CUT HOUSE CO., Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        412.0512234432235,
+        1800.0,
+        1229.1056996336997,
+        1833.84
+      ],
+      "text": "TEXAS HOTEL SUPPLY COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        499.6276043956044,
+        1888.08,
+        1137.823413919414,
+        1921.9199999999998
+      ],
+      "text": "\"WE SERVE AND SATISFY\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        669.1239853479854,
+        1951.92,
+        964.4260805860805,
+        1974.48
+      ],
+      "text": "1111 Franklin Avenue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        659.566652014652,
+        1998.72,
+        977.6893186813186,
+        2030.6399999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.99750915750917,
+        2051.28,
+        1406.2089377289376,
+        2122.56
+      ],
+      "text": "The Texas Hotel Supply Company is the Largest Organization of Its Kind in the Entire Southwest"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.09655677655678,
+        2143.2,
+        1402.5030329670328,
+        2220.0
+      ],
+      "text": "We carry in stock for immediate delivery everything that a restaurant requires--but the food--from a teaspoon to a COMPLETE EQUIPMENT."
+    }
+  ],
+  "raw_text": "<x_0.3096><y_0.107>Parke Engraving Co.<x_0.7109><y_0.1461><class_Title>\n\n<x_0.3691><y_0.1555>Artists - Designers - Engravers<x_0.6533><y_0.175><class_Text>\n\n<x_0.4727><y_0.1906>Preston 2399<x_0.5508><y_0.2008><class_Text>\n\n<x_0.3477><y_0.2188>507<sup>1</sup> Travis Street Houston, Texas<x_0.6719><y_0.2336><class_Text>\n\n<x_0.1602><y_0.2977><x_0.8574><y_0.6352><class_Picture>\n\n<x_0.2549><y_0.6492>Ready-Cut and Sectional Houses<x_0.7627><y_0.6727><class_Section-header>\n\n<x_0.2539><y_0.6789>CRAIN-READY-CUT HOUSE CO., Houston, Texas<x_0.7617><y_0.6953><class_Text>\n\n<x_0.3008><y_0.75>TEXAS HOTEL SUPPLY COMPANY<x_0.7197><y_0.7641><class_Text>\n\n<x_0.3457><y_0.7867>\"WE SERVE AND SATISFY\"<x_0.6729><y_0.8008><class_Text>\n\n<x_0.4326><y_0.8133>1111 Franklin Avenue<x_0.584><y_0.8227><class_Text>\n\n<x_0.4277><y_0.8328>HOUSTON, TEXAS<x_0.5908><y_0.8461><class_Text>\n\n<x_0.209><y_0.8547>The Texas Hotel Supply Company is the Largest Organization of Its Kind in the Entire Southwest<x_0.8105><y_0.8844><class_Text>\n\n<x_0.207><y_0.893>We carry in stock for immediate delivery everything that a restaurant requires--but the food--from a teaspoon to a COMPLETE EQUIPMENT.<x_0.8086><y_0.925><class_Text>",
+  "elapsed_sec": 1.4213359355926514,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 370,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

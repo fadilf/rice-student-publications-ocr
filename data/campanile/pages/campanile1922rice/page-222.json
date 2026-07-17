@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.5891282051282,
+        298.08,
+        1463.3578901098901,
+        764.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        673.0249377289377,
+        901.9200000000001,
+        1063.5102710622712,
+        937.44
+      ],
+      "text": "OWLS 7, AGGIES 7"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.638652014652,
+        973.2,
+        1459.6519853479854,
+        1207.44
+      ],
+      "text": "Armistice Day dawned with Rice chances for a victory estimated at nil. The backfield was so torn up that Swartz went in at quarter, Chambers at half and McKean, a fullback of ten days' experience, working with Kennedy. A. & M., fresh from a victory over Baylor, was confident of success, while the Owl team in their hearts were determined to win or die trying. And win they did—a moral victory, at least."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.53960439560444,
+        1222.56,
+        1461.6024615384615,
+        1434.48
+      ],
+      "text": "Rice completely outplayed the Farmers, making eight first downs to their two and scoring a touchdown after a march down the field from our own 30-yard line in the third quarter. Chambers carried it over. The Owls bested A. & M, in the aerial sphere, completing four out of eight passes, while nearly all the Aggie attempts were spoiled."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.53960439560444,
+        1590.0,
+        1465.3083663003665,
+        2058.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.1242><x_0.8398><y_0.3187><class_Picture>\n\n<x_0.4346><y_0.3758>OWLS 7, AGGIES 7<x_0.6348><y_0.3906><class_Section-header>\n\n<x_0.2324><y_0.4055>Armistice Day dawned with Rice chances for a victory estimated at nil. The backfield was so torn up that Swartz went in at quarter, Chambers at half and McKean, a fullback of ten days' experience, working with Kennedy. A. & M., fresh from a victory over Baylor, was confident of success, while the Owl team in their hearts were determined to win or die trying. And win they did—a moral victory, at least.<x_0.8379><y_0.5031><class_Text>\n\n<x_0.2344><y_0.5094>Rice completely outplayed the Farmers, making eight first downs to their two and scoring a touchdown after a march down the field from our own 30-yard line in the third quarter. Chambers carried it over. The Owls bested A. & M, in the aerial sphere, completing four out of eight passes, while nearly all the Aggie attempts were spoiled.<x_0.8389><y_0.5977><class_Text>\n\n<x_0.2344><y_0.6625><x_0.8408><y_0.8578><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 222,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

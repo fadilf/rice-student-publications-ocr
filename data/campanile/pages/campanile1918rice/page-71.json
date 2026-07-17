@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.743276433121,
+        343.2,
+        1318.0775541401274,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.52895796178336,
+        836.16,
+        607.6322242038217,
+        901.9200000000001
+      ],
+      "text": "**JAY ALEXANDER**<br> Chemical Engineering<br> Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        921.998919745223,
+        838.08,
+        1247.4815592356688,
+        903.84
+      ],
+      "text": "**JOHN SHERWOOD ANSLEY** Mechanical Engineering<br> La Porte, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.64360764331207,
+        944.88,
+        1327.6333656050956,
+        1413.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        382.9731464968153,
+        1443.8400000000001,
+        636.2996585987261,
+        1509.3600000000001
+      ],
+      "text": "**HERBERT A. BAILEY** Academic Pittsburg, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        961.9773146496817,
+        1445.52,
+        1209.4533299363059,
+        1511.2800000000002
+      ],
+      "text": "**JOSEPH RUSS BATY** Architecture Palestine, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        268.6934420382166,
+        1563.84,
+        1321.782868789809,
+        2013.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        335.3891057324841,
+        2041.92,
+        672.3777222929937,
+        2107.44
+      ],
+      "text": "**ROBBIE ELIZABETH BAYER** Academic Huntington, Tennessee"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.0769834394904,
+        2043.8400000000001,
+        1213.3536611464967,
+        2109.36
+      ],
+      "text": "**HUGH LE ROY BELL** Civil Engineering Edmond, Oklahoma"
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.143><x_0.751><y_0.3383><class_Picture>\n\n<x_0.2764><y_0.3484>**JAY ALEXANDER**<br> Chemical Engineering<br> Dallas, Texas<x_0.3867><y_0.3758><class_Caption>\n\n<x_0.5479><y_0.3492>**JOHN SHERWOOD ANSLEY** Mechanical Engineering<br> La Porte, Texas<x_0.7148><y_0.3766><class_Caption>\n\n<x_0.2139><y_0.3937><x_0.7559><y_0.5891><class_Picture>\n\n<x_0.2715><y_0.6016>**HERBERT A. BAILEY** Academic Pittsburg, Texas<x_0.4014><y_0.6289><class_Caption>\n\n<x_0.5684><y_0.6023>**JOSEPH RUSS BATY** Architecture Palestine, Texas<x_0.6953><y_0.6297><class_Caption>\n\n<x_0.2129><y_0.6516><x_0.7529><y_0.8391><class_Picture>\n\n<x_0.2471><y_0.8508>**ROBBIE ELIZABETH BAYER** Academic Huntington, Tennessee<x_0.4199><y_0.8781><class_Caption>\n\n<x_0.5664><y_0.8516>**HUGH LE ROY BELL** Civil Engineering Edmond, Oklahoma<x_0.6973><y_0.8789><class_Caption>",
+  "elapsed_sec": 1.6843598783016205,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 71,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

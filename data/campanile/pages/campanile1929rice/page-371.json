@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        214.2222463465553,
+        523.2,
+        528.7518274182323,
+        718.08
+      ],
+      "text": "_Hughes Tools used in the rotary fields throughout the world._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        995.4731412665274,
+        525.12,
+        1296.5396075156575,
+        716.16
+      ],
+      "text": "_Hughes Tools Used in the rotary fields throughouttheworld._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        604.8476938065414,
+        1672.56,
+        928.7429199721643,
+        1730.6399999999999
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        282.9036437021573,
+        1798.08,
+        1258.491674321503,
+        1856.1599999999999
+      ],
+      "text": "# HUGHES TOOL COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        562.8974084899095,
+        1901.28,
+        984.1563201113432,
+        1927.44
+      ],
+      "text": "MAIN OFFICE AND PLANT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        578.3116993736952,
+        1974.48,
+        968.9371468336813,
+        2013.84
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.218>_Hughes Tools used in the rotary fields throughout the world._<x_0.3389><y_0.2992><class_Caption>\n\n<x_0.5781><y_0.2188>_Hughes Tools Used in the rotary fields throughouttheworld._<x_0.7324><y_0.2984><class_Caption>\n\n<x_0.3779><y_0.6969>_Compliments of_<x_0.5439><y_0.7211><class_Caption>\n\n<x_0.2129><y_0.7492># HUGHES TOOL COMPANY<x_0.7129><y_0.7734><class_Title>\n\n<x_0.3564><y_0.7922>MAIN OFFICE AND PLANT<x_0.5723><y_0.8031><class_Text>\n\n<x_0.3643><y_0.8227>HOUSTON, TEXAS<x_0.5645><y_0.8391><class_Text>",
+  "elapsed_sec": 2.1937828063964844,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 371,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

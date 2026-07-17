@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        737.8683755789473,
+        773.8290000000001,
+        1058.975535157895,
+        968.8000000000001
+      ],
+      "text": "COPYRIGHTED BY HILL GRESHAM THE EDITOR FRED HARGIS THE MANAGER"
+    }
+  ],
+  "raw_text": "<x_0.4463><y_0.3195>COPYRIGHTED BY HILL GRESHAM THE EDITOR FRED HARGIS THE MANAGER<x_0.6094><y_0.4><class_Text>",
+  "elapsed_sec": 1.0130202770233154,
+  "image_size": [
+    1686,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.40",
+  "page": 10,
+  "render_size": [
+    1686,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.40",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

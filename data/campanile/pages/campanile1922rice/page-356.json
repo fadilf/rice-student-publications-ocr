@@ -1,0 +1,69 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        173.89808058608062,
+        480.0,
+        648.2538901098901,
+        676.8
+      ],
+      "text": "EVERY GOOD STORE sells good clothes. But there are few stores that give the personal attention to your needs and likes that we do."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        171.94760439560437,
+        1001.2800000000001,
+        659.566652014652,
+        1087.44
+      ],
+      "text": "Jones-Hoffman Co. A CORPORATION"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        267.3258901098901,
+        1125.12,
+        562.4329377289376,
+        1158.72
+      ],
+      "text": "CLOTHIERS 414 MAIN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.79865201465202,
+        148.07999999999998,
+        1526.358271062271,
+        2293.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.2>EVERY GOOD STORE sells good clothes. But there are few stores that give the personal attention to your needs and likes that we do.<x_0.4219><y_0.282><class_Text>\n\n<x_0.1777><y_0.4172>Jones-Hoffman Co. A CORPORATION<x_0.4277><y_0.4531><class_Caption>\n\n<x_0.2266><y_0.4688>CLOTHIERS 414 MAIN<x_0.3779><y_0.4828><class_Caption>\n\n<x_0.1484><y_0.0617><x_0.8721><y_0.9555><class_Picture>",
+  "elapsed_sec": 1.6855003833770752,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 356,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.49",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

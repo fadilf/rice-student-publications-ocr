@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        1036.083607643312,
+        354.48,
+        1291.3602853503182,
+        395.52
+      ],
+      "text": "AINTITELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        266.743276433121,
+        330.0,
+        870.5145477707006,
+        538.08
+      ],
+      "text": "O Boy! An' that aint all, her ole man's strong for me too etc. etc. (for an houror)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        348.65023184713374,
+        1374.48,
+        1398.0343439490448,
+        1413.84
+      ],
+      "text": "\"Receiving\" one of the \"Bull Merchants\" when you have an exam at 8:30 the next day."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        321.9329630573248,
+        1430.6399999999999,
+        1331.338680254777,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.6064><y_0.1477>AINTITELL<x_0.7373><y_0.1648><class_Title>\n\n<x_0.2119><y_0.1375>O Boy! An' that aint all, her ole man's strong for me too etc. etc. (for an houror)<x_0.5215><y_0.2242><class_Caption>\n\n<x_0.2539><y_0.5727>\"Receiving\" one of the \"Bull Merchants\" when you have an exam at 8:30 the next day.<x_0.792><y_0.5891><class_Text>\n\n<x_0.2402><y_0.5961><x_0.7578><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.8499397933483124,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 287,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

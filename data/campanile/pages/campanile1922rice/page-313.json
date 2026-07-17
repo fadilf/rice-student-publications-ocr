@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.91331868131869,
+        305.52,
+        1333.846271062271,
+        918.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        611.9750329670329,
+        978.72,
+        853.8340805860806,
+        1010.64
+      ],
+      "text": "hORroRsCoPe"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        145.42112820512816,
+        1057.44,
+        1318.6325567765568,
+        1297.4399999999998
+      ],
+      "text": "Vanity, in line with her name, wishes to congratulate herself on the spiritual improvement, during the past year, of several of her subjects who seemed to have solved the secret of perpetual mention. James Dutton has practically con- quered his kleptomaniac tendencies; Cashion has revealed symptoms of puberty if not maturity; Springall has acquired a Ford and many, many friends. It is something to have worked for."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        143.470652014652,
+        1304.8799999999999,
+        1316.6820805860807,
+        1458.72
+      ],
+      "text": "Ever has Vanity been tormented by the question of relative prominence among candidates for her honors. On this occasion, however, the most eminent of the kickee crop so unquestionably surpasses all others that first place may be un- hesitatingly awarded to Robert M. Perry, of Dallas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        141.52017582417582,
+        1466.16,
+        1316.6820805860807,
+        1783.2
+      ],
+      "text": "Mr. Perry was in full bloom during the first semester. A prominent club man, a valuable athlete, and--though rather crude and unshaped on the surface--an undeniably forceful character, sir!--he won the highest esteem not only of his many satellites, but of himself. His sole handicap was the queer nickname of \"Dog Face,\" bestowed quite freely by all who knew him. That this virile intellect should have deemed it necessary to retire from the football squad before the end of the season, and to resign from his club before pledge week, is indeed regrettable."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        139.56969963369966,
+        1790.6399999999999,
+        1314.926652014652,
+        2101.92
+      ],
+      "text": "Having mentioned satellites, allow Vanity to introduce the Chief Planet of that uncertain and flickering constellation, Slime James Randall, also of the City. Arrayed in his border hat, he follows faithfully at his master's heels, displaying with pride the superb muscular development of his legs, arms, and head. Jimmy is not without an admirer himself in \"Big Brother\" Elliot, self-admitted shotgun of the seminar and mainstay of the chemistry department, who cannot understand why the other boys do not reverence, as he, the younger scion of the Randall house."
+    }
+  ],
+  "raw_text": "<x_0.1582><y_0.1273><x_0.7734><y_0.3828><class_Picture>\n\n<x_0.4033><y_0.4078>hORroRsCoPe<x_0.5273><y_0.4211><class_Section-header>\n\n<x_0.1641><y_0.4406>Vanity, in line with her name, wishes to congratulate herself on the spiritual improvement, during the past year, of several of her subjects who seemed to have solved the secret of perpetual mention. James Dutton has practically con- quered his kleptomaniac tendencies; Cashion has revealed symptoms of puberty if not maturity; Springall has acquired a Ford and many, many friends. It is something to have worked for.<x_0.7656><y_0.5406><class_Text>\n\n<x_0.1631><y_0.5437>Ever has Vanity been tormented by the question of relative prominence among candidates for her honors. On this occasion, however, the most eminent of the kickee crop so unquestionably surpasses all others that first place may be un- hesitatingly awarded to Robert M. Perry, of Dallas.<x_0.7646><y_0.6078><class_Text>\n\n<x_0.1621><y_0.6109>Mr. Perry was in full bloom during the first semester. A prominent club man, a valuable athlete, and--though rather crude and unshaped on the surface--an undeniably forceful character, sir!--he won the highest esteem not only of his many satellites, but of himself. His sole handicap was the queer nickname of \"Dog Face,\" bestowed quite freely by all who knew him. That this virile intellect should have deemed it necessary to retire from the football squad before the end of the season, and to resign from his club before pledge week, is indeed regrettable.<x_0.7646><y_0.743><class_Text>\n\n<x_0.1611><y_0.7461>Having mentioned satellites, allow Vanity to introduce the Chief Planet of that uncertain and flickering constellation, Slime James Randall, also of the City. Arrayed in his border hat, he follows faithfully at his master's heels, displaying with pride the superb muscular development of his legs, arms, and head. Jimmy is not without an admirer himself in \"Big Brother\" Elliot, self-admitted shotgun of the seminar and mainstay of the chemistry department, who cannot understand why the other boys do not reverence, as he, the younger scion of the Randall house.<x_0.7637><y_0.8758><class_Text>",
+  "elapsed_sec": 1.9810472130775452,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 313,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

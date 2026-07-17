@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.73685734168404,
+        264.48,
+        1286.978844815588,
+        948.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        311.39081419624216,
+        980.6400000000001,
+        1083.0809464161448,
+        1018.08
+      ],
+      "text": "**_Dr. Lovett and Other Figureheads Hunting Easter Eggs_**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        115.29762004175365,
+        1031.28,
+        1281.3204342379959,
+        1113.84
+      ],
+      "text": "(This disproves the accusation that Dr. Lovett does not mingle with common people)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        107.4929157967989,
+        1143.8400000000001,
+        591.5796965901183,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        183.7838997912317,
+        2032.56,
+        503.97189144050094,
+        2105.52
+      ],
+      "text": "**_Picture of the Thresher getting a 'boid\"_**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        774.4048935281837,
+        1218.72,
+        1275.6620236604035,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        907.8653361169103,
+        1995.1200000000001,
+        1144.152757132916,
+        2062.56
+      ],
+      "text": "**_Rear View of the McCants tribe_**"
+    }
+  ],
+  "raw_text": "<x_0.1221><y_0.1102><x_0.7275><y_0.3953><class_Picture>\n\n<x_0.2275><y_0.4086>**_Dr. Lovett and Other Figureheads Hunting Easter Eggs_**<x_0.623><y_0.4242><class_Caption>\n\n<x_0.127><y_0.4297>(This disproves the accusation that Dr. Lovett does not mingle with common people)<x_0.7246><y_0.4641><class_Text>\n\n<x_0.123><y_0.4766><x_0.3711><y_0.832><class_Picture>\n\n<x_0.1621><y_0.8469>**_Picture of the Thresher getting a 'boid\"_**<x_0.3262><y_0.8773><class_Caption>\n\n<x_0.4648><y_0.5078><x_0.7217><y_0.8172><class_Picture>\n\n<x_0.5332><y_0.8313>**_Rear View of the McCants tribe_**<x_0.6543><y_0.8594><class_Caption>",
+  "elapsed_sec": 2.744105726480484,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 329,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

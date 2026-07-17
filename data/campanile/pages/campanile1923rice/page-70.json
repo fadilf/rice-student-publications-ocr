@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.1275595505618,
+        245.52,
+        1455.473015730337,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.00180674157303,
+        920.64,
+        775.4061483146066,
+        982.56
+      ],
+      "text": "Anna Gertruoe McKean Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        927.9189932584271,
+        922.5600000000001,
+        1295.3540314606742,
+        980.6400000000001
+      ],
+      "text": "Daniel Clarence Lawrence Lolita, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        449.70736179775287,
+        1044.48,
+        771.700593258427,
+        1104.48
+      ],
+      "text": "James Percival McKean Houston,Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.8999820224719,
+        1046.16,
+        1282.0920449438204,
+        1102.56
+      ],
+      "text": "Teddy Fred Lighthouse Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        464.91964044943825,
+        1168.0800000000002,
+        756.4883146067416,
+        1228.0800000000002
+      ],
+      "text": "Ruby Pearl McNulty Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1028.7490966292137,
+        1166.16,
+        1222.9981932584271,
+        1226.16
+      ],
+      "text": "Jim C. Locke Wharton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        514.4570606741572,
+        1291.92,
+        705.000602247191,
+        1351.92
+      ],
+      "text": "Alva Madsen Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        937.2803955056179,
+        1290.0,
+        1287.7478921348315,
+        1350.0
+      ],
+      "text": "William Henry McCarthy Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        668.7251685393258,
+        1428.72,
+        1074.3859325842695,
+        1488.7199999999998
+      ],
+      "text": "Beulah Gertruoe McKaughan Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.0778516853932,
+        1599.36,
+        1453.5227235955058,
+        2111.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.1023><x_0.8184><y_0.3242><class_Picture>\n\n<x_0.3008><y_0.3836>Anna Gertruoe McKean Houston, Texas<x_0.4697><y_0.4094><class_Caption>\n\n<x_0.5479><y_0.3844>Daniel Clarence Lawrence Lolita, Texas<x_0.7363><y_0.4086><class_Caption>\n\n<x_0.3027><y_0.4352>James Percival McKean Houston,Texas<x_0.4678><y_0.4602><class_Caption>\n\n<x_0.5684><y_0.4359>Teddy Fred Lighthouse Houston, Texas<x_0.7295><y_0.4594><class_Caption>\n\n<x_0.3105><y_0.4867>Ruby Pearl McNulty Houston, Texas<x_0.46><y_0.5117><class_Caption>\n\n<x_0.5996><y_0.4859>Jim C. Locke Wharton, Texas<x_0.6992><y_0.5109><class_Caption>\n\n<x_0.3359><y_0.5383>Alva Madsen Houston, Texas<x_0.4336><y_0.5633><class_Caption>\n\n<x_0.5527><y_0.5375>William Henry McCarthy Houston, Texas<x_0.7324><y_0.5625><class_Caption>\n\n<x_0.415><y_0.5953>Beulah Gertruoe McKaughan Houston, Texas<x_0.623><y_0.6203><class_Caption>\n\n<x_0.2188><y_0.6664><x_0.8174><y_0.8797><class_Picture>",
+  "elapsed_sec": 1.0801096856594086,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 70,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

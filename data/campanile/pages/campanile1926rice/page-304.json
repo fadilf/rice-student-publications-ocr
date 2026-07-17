@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        297.3895460674157,
+        82.56,
+        1411.5914426966292,
+        157.44000000000003
+      ],
+      "text": "The 1926 Campeonile"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        337.3705348314607,
+        300.0,
+        1344.8914516853933,
+        474.47999999999996
+      ],
+      "text": "**doorfools**"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        583.1073438202247,
+        682.56,
+        981.1619685393259,
+        751.9200000000001
+      ],
+      "text": "I. University"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        560.2889258426967,
+        800.64,
+        927.9189932584271,
+        873.8399999999999
+      ],
+      "text": "II. Crampus"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        535.5202157303371,
+        914.88,
+        1125.8736449438202,
+        990.0
+      ],
+      "text": "III. Vanity for Fair"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        537.4705078651685,
+        1038.72,
+        849.7122786516854,
+        1111.92
+      ],
+      "text": "IV. Sports"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        558.3386337078653,
+        1153.2,
+        952.4926741573033,
+        1213.1999999999998
+      ],
+      "text": "V. Hat Rack"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        343.0263820224719,
+        1288.08,
+        1373.5607460674157,
+        1779.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.0344>The 1926 Campeonile<x_0.7959><y_0.0656><class_Page-header>\n\n<x_0.2451><y_0.125>**doorfools**<x_0.7617><y_0.1977><class_Title>\n\n<x_0.3711><y_0.2844>I. University<x_0.5752><y_0.3133><class_List-item>\n\n<x_0.3594><y_0.3336>II. Crampus<x_0.5479><y_0.3641><class_List-item>\n\n<x_0.3467><y_0.3812>III. Vanity for Fair<x_0.6494><y_0.4125><class_List-item>\n\n<x_0.3477><y_0.4328>IV. Sports<x_0.5078><y_0.4633><class_List-item>\n\n<x_0.3584><y_0.4805>V. Hat Rack<x_0.5605><y_0.5055><class_List-item>\n\n<x_0.248><y_0.5367><x_0.7764><y_0.7414><class_Picture>",
+  "elapsed_sec": 2.27692911028862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.74",
+  "page": 304,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

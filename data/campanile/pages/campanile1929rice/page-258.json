@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        408.559382045929,
+        275.52,
+        1574.777313848295,
+        693.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        671.5779151009046,
+        828.72,
+        1321.319543493389,
+        866.16
+      ],
+      "text": "_The conclusion of Beckenbach’s forehand drive_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        418.12014474599863,
+        907.4399999999999,
+        1578.6796659707725,
+        1430.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        627.6764537230341,
+        1456.8,
+        1351.7578900487129,
+        1496.1599999999999
+      ],
+      "text": "_Appell and Beckenbach work their way to mid-court_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.9736729297147,
+        1537.4399999999998,
+        1589.996487125957,
+        2056.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        732.6497258176759,
+        2077.44,
+        1281.3204342379959,
+        2113.2
+      ],
+      "text": "_Passing congratulations after the match_"
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.1148><x_0.875><y_0.2891><class_Picture>\n\n<x_0.4121><y_0.3453>_The conclusion of Beckenbach’s forehand drive_<x_0.7451><y_0.3609><class_Caption>\n\n<x_0.2822><y_0.3781><x_0.877><y_0.5961><class_Picture>\n\n<x_0.3896><y_0.607>_Appell and Beckenbach work their way to mid-court_<x_0.7607><y_0.6234><class_Caption>\n\n<x_0.2852><y_0.6406><x_0.8828><y_0.857><class_Picture>\n\n<x_0.4434><y_0.8656>_Passing congratulations after the match_<x_0.7246><y_0.8805><class_Caption>",
+  "elapsed_sec": 2.289494812488556,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

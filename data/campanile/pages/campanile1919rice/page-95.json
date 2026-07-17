@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        197.57188700564973,
+        223.2,
+        1491.1039096045197,
+        466.8
+      ],
+      "text": "# Erasione"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        146.07249717514125,
+        1211.2800000000002,
+        1563.4761581920902,
+        2242.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.093># Erasione<x_0.8389><y_0.1945><class_Title>\n\n<x_0.1494><y_0.5047><x_0.876><y_0.9344><class_Picture>",
+  "elapsed_sec": 1.6341483294963837,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 95,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

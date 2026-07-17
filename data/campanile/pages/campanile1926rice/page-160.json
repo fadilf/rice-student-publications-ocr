@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        767.8000089887639,
+        114.48,
+        1011.5865258426966,
+        146.16
+      ],
+      "text": "# DORM LIFE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.4772764044944,
+        176.16000000000003,
+        1552.5975640449437,
+        764.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        524.0134921348315,
+        785.52,
+        1255.3730426966292,
+        811.92
+      ],
+      "text": "The King of Indoor Sports--poker at a penny a round"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.42756853932585,
+        952.56,
+        727.8190202247191,
+        1423.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        265.01469662921346,
+        1449.36,
+        697.3944629213483,
+        1501.92
+      ],
+      "text": "This lad had his name called at an eight-thirty class, but--."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1032.6496808988763,
+        950.64,
+        1554.352826966292,
+        1417.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1070.6803775280898,
+        1445.52,
+        1503.0601438202245,
+        1498.08
+      ],
+      "text": "These spent the hour in pursuit of knowledge"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.37786067415732,
+        1623.84,
+        1544.991424719101,
+        2154.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        261.3091415730337,
+        2184.48,
+        1521.97797752809,
+        2240.64
+      ],
+      "text": "Adjoining the showers are the long lines of wash basins that serve many purposes--shaving, toothbrushing, shoe shining, etc."
+    }
+  ],
+  "raw_text": "<x_0.4658><y_0.0477># DORM LIFE<x_0.5908><y_0.0609><class_Title>\n\n<x_0.1826><y_0.0734><x_0.8682><y_0.3187><class_Picture>\n\n<x_0.3408><y_0.3273>The King of Indoor Sports--poker at a penny a round<x_0.7158><y_0.3383><class_Caption>\n\n<x_0.1836><y_0.3969><x_0.4453><y_0.593><class_Picture>\n\n<x_0.208><y_0.6039>This lad had his name called at an eight-thirty class, but--.<x_0.4297><y_0.6258><class_Caption>\n\n<x_0.6016><y_0.3961><x_0.8691><y_0.5906><class_Picture>\n\n<x_0.6211><y_0.6023>These spent the hour in pursuit of knowledge<x_0.8428><y_0.6242><class_Caption>\n\n<x_0.1846><y_0.6766><x_0.8643><y_0.8977><class_Picture>\n\n<x_0.2061><y_0.9102>Adjoining the showers are the long lines of wash basins that serve many purposes--shaving, toothbrushing, shoe shining, etc.<x_0.8525><y_0.9336><class_Caption>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 160,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

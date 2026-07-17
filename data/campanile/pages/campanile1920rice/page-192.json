@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        525.8975720116619,
+        705.12,
+        1177.2735253644316,
+        761.28
+      ],
+      "text": "MENORAH SOCIETY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        592.5953492711369,
+        804.48,
+        1093.4137469387754,
+        832.56
+      ],
+      "text": "For the advancement of Jewish culture and ideals"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        520.241912536443,
+        877.4399999999999,
+        1156.4060921282799,
+        1042.56
+      ],
+      "text": "\\begin{tabular}{cc}\nABRAM LEWIS GELLER & President\\\\\nLouis RICHARD KEILIN & Vice-Pres.\\\\\nEVA ELLA COOPERMAN & Secretary\\\\\nMorris RADOFF & Treasurer\\\\\nSADIE BLOCK & Reporter\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        607.8071230320699,
+        1098.72,
+        1078.2019731778425,
+        1132.56
+      ],
+      "text": "EXECUTIVE COMMITTEE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        455.4943626822157,
+        1177.44,
+        678.2103323615161,
+        1301.28
+      ],
+      "text": "Eva Cooperman Rowena CRAGer ZILLAH WILLNEW Louis Keilin"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        962.1634425655976,
+        1179.36,
+        1215.3029597667637,
+        1303.2
+      ],
+      "text": "Morris Bell Esther Streusand Adam Geller Morris RADoff"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        748.808564431487,
+        1364.8799999999999,
+        937.3955545189506,
+        1398.72
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        455.4943626822157,
+        1445.52,
+        754.4642239067056,
+        1785.1200000000001
+      ],
+      "text": "Morris Bell Harry Battlestein Sadie Block Eva Cooperman Rowena Crager Genevieve Friedenthal Abram Geller Raphael Harris David Jacobs Louis Keilin"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        973.474761516035,
+        1447.4399999999998,
+        1228.7595288629739,
+        1753.2
+      ],
+      "text": "Bernard Streusand Esther Streusand Louis Maas Morris Radoff RUEDEN Werling Louis Wolfe ZILLAH WILNER Jerome Zindler Abe Levin"
+    }
+  ],
+  "raw_text": "<x_0.3574><y_0.2938>MENORAH SOCIETY<x_0.6914><y_0.3172><class_Title>\n\n<x_0.3916><y_0.3352>For the advancement of Jewish culture and ideals<x_0.6484><y_0.3469><class_Text>\n\n<x_0.3545><y_0.3656>\\begin{tabular}{cc}\nABRAM LEWIS GELLER & President\\\\\nLouis RICHARD KEILIN & Vice-Pres.\\\\\nEVA ELLA COOPERMAN & Secretary\\\\\nMorris RADOFF & Treasurer\\\\\nSADIE BLOCK & Reporter\\\\\n\\end{tabular}<x_0.6807><y_0.4344><class_Table>\n\n<x_0.3994><y_0.4578>EXECUTIVE COMMITTEE<x_0.6406><y_0.4719><class_Section-header>\n\n<x_0.3213><y_0.4906>Eva Cooperman Rowena CRAGer ZILLAH WILLNEW Louis Keilin<x_0.4355><y_0.5422><class_Text>\n\n<x_0.5811><y_0.4914>Morris Bell Esther Streusand Adam Geller Morris RADoff<x_0.7109><y_0.543><class_Text>\n\n<x_0.4717><y_0.5687>MEMBERS<x_0.5684><y_0.5828><class_Section-header>\n\n<x_0.3213><y_0.6023>Morris Bell Harry Battlestein Sadie Block Eva Cooperman Rowena Crager Genevieve Friedenthal Abram Geller Raphael Harris David Jacobs Louis Keilin<x_0.4746><y_0.7438><class_Text>\n\n<x_0.5869><y_0.6031>Bernard Streusand Esther Streusand Louis Maas Morris Radoff RUEDEN Werling Louis Wolfe ZILLAH WILNER Jerome Zindler Abe Levin<x_0.7178><y_0.7305><class_Text>",
+  "elapsed_sec": 1.341391146183014,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.74",
+  "page": 192,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

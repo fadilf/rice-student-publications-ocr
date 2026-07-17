@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.1430857142857,
+        260.64,
+        1468.800342857143,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        504.8818285714285,
+        894.4799999999999,
+        1160.1747428571427,
+        991.92
+      ],
+      "text": "_Top Row:_ Shanahan, Allen; R. Darnell. _Middle Row:_ Brown, Davidson, Patout. _Bottom Row:_ E. Darnell, Liljestrand (Captain), Warrick."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        569.6502857142856,
+        1093.2,
+        1173.635657142857,
+        1130.64
+      ],
+      "text": "THE RICE TUMBLERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.1430857142857,
+        1173.84,
+        1474.6529142857146,
+        1402.5600000000002
+      ],
+      "text": "The Rice tumbling team was a little smaller than usual this year, being composed es- sentially of just six men; Milton Liljestrand, captain, and Hal Warrick, Herbert Allen and Billy Davidson, and Fletcher Brown and Rivers Patout. Others deserving men- tion and participating in some of the exhibitions are Francis Vesey, Ralph and Elmer Darnell, Young Shanahan, and Tom Gunter, who was Rivers Patout's partner while he was in school the first term."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.89885714285714,
+        1413.84,
+        1472.702057142857,
+        1768.0800000000002
+      ],
+      "text": "Performances were given at the Southwestern and A & M football games, at two basketball games, and at the South End High School in support of a program given by the South End pep squad. Other performances scheduled were at the football field for Ashcraft's Stunt Night, at the May Fete, at the Texas State C. of C. Convention at Greenville, and for a short time at one of Houston's leading theaters. These boys filled in programs nicely by coming in between halves of athletic contests and cheering the audience. The tumblers pleased their audiences particularly on two occasions by giving specialty stunts in which each team and individual presented a little something novel that he had put more time on in practice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.84971428571424,
+        1771.9199999999998,
+        1472.702057142857,
+        1927.44
+      ],
+      "text": "The team looks good for next year and it is hoped that there will be some competitive matches with the A & M bunch, though arrangements have not yet been completed. Captain Liljestrand will be the only one lost by graduation, and his consistency and nice development of basic stunts will be missed."
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1086><x_0.8154><y_0.3617><class_Picture>\n\n<x_0.3213><y_0.3727>_Top Row:_ Shanahan, Allen; R. Darnell. _Middle Row:_ Brown, Davidson, Patout. _Bottom Row:_ E. Darnell, Liljestrand (Captain), Warrick.<x_0.6572><y_0.4133><class_Caption>\n\n<x_0.3545><y_0.4555>THE RICE TUMBLERS<x_0.6641><y_0.4711><class_Title>\n\n<x_0.2061><y_0.4891>The Rice tumbling team was a little smaller than usual this year, being composed es- sentially of just six men; Milton Liljestrand, captain, and Hal Warrick, Herbert Allen and Billy Davidson, and Fletcher Brown and Rivers Patout. Others deserving men- tion and participating in some of the exhibitions are Francis Vesey, Ralph and Elmer Darnell, Young Shanahan, and Tom Gunter, who was Rivers Patout's partner while he was in school the first term.<x_0.8184><y_0.5844><class_Text>\n\n<x_0.207><y_0.5891>Performances were given at the Southwestern and A & M football games, at two basketball games, and at the South End High School in support of a program given by the South End pep squad. Other performances scheduled were at the football field for Ashcraft's Stunt Night, at the May Fete, at the Texas State C. of C. Convention at Greenville, and for a short time at one of Houston's leading theaters. These boys filled in programs nicely by coming in between halves of athletic contests and cheering the audience. The tumblers pleased their audiences particularly on two occasions by giving specialty stunts in which each team and individual presented a little something novel that he had put more time on in practice.<x_0.8174><y_0.7367><class_Text>\n\n<x_0.208><y_0.7383>The team looks good for next year and it is hoped that there will be some competitive matches with the A & M bunch, though arrangements have not yet been completed. Captain Liljestrand will be the only one lost by graduation, and his consistency and nice development of basic stunts will be missed.<x_0.8174><y_0.8031><class_Text>",
+  "elapsed_sec": 2.263075739145279,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 234,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

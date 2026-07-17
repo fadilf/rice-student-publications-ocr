@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 337,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1853,
+        2640
+      ],
+      "text": "Compliments of\n\nSouth Texas Cotton Oil\nCompany\n\nManufacturers of\n\nPLATO\n\nPLATO\nSALAD\nOIL\n\nSALAD OIL\n\nand\n\nPANCRUST\n\nPANCRUST\nSHORTENING\n\nSHORTENING\n"
+    }
+  ],
+  "raw_text": "Compliments of\n\nSouth Texas Cotton Oil\nCompany\n\nManufacturers of\n\nPLATO\n\nPLATO\nSALAD\nOIL\n\nSALAD OIL\n\nand\n\nPANCRUST\n\nPANCRUST\nSHORTENING\n\nSHORTENING\n",
+  "render_size": [
+    1853,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.80",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

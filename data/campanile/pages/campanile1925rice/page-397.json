@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        339.4853845060412,
+        230.64000000000001,
+        1285.919031130064,
+        300.0
+      ],
+      "text": "Hogan-Allnoch Dry Goods Co."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        661.2689239516702,
+        358.08,
+        948.9239061833689,
+        390.0
+      ],
+      "text": "WHOLESALE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.7675997157072,
+        434.88,
+        1303.0808199004975,
+        541.92
+      ],
+      "text": "Dry Goods, Notions, Men’s Furnishing Goods and Ladies’ Ready to Wear"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.6972736318408,
+        566.16,
+        649.9577449893391,
+        594.48
+      ],
+      "text": "Texas Avenue and Austin St."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1078.4174032693675,
+        568.08,
+        1390.644946695096,
+        600.0
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.54788343994312,
+        1083.84,
+        1392.5951499644634,
+        1190.6399999999999
+      ],
+      "text": "MORNING GLORY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        573.7047971570718,
+        1258.08,
+        1036.4880329779674,
+        1297.4399999999998
+      ],
+      "text": "BUTTER & EGGS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        480.290060554371,
+        1571.28,
+        1126.0023630419332,
+        1603.2
+      ],
+      "text": "\"ARISTOCRATS OF THE DINING TABLE\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.59768017057567,
+        1865.52,
+        411.8379257995736,
+        1981.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        575.6550004264392,
+        1860.0,
+        1038.438236247335,
+        1998.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1200.305107604833,
+        1863.84,
+        1320.242608670931,
+        1980.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        745.1276645344706,
+        2040.0,
+        863.114962331201,
+        2100.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.1201410092395,
+        2139.36,
+        1225.0726891257996,
+        2203.2000000000003
+      ],
+      "text": "\"The Best Shop For Style--After All\""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1364.1221822316986,
+        2295.12,
+        1428.868930774698,
+        2326.8
+      ],
+      "text": "[61]"
+    }
+  ],
+  "raw_text": "<x_0.251><y_0.0961>Hogan-Allnoch Dry Goods Co.<x_0.7363><y_0.125><class_Title>\n\n<x_0.416><y_0.1492>WHOLESALE<x_0.5635><y_0.1625><class_Section-header>\n\n<x_0.2373><y_0.1812>Dry Goods, Notions, Men’s Furnishing Goods and Ladies’ Ready to Wear<x_0.7451><y_0.2258><class_Caption>\n\n<x_0.1865><y_0.2359>Texas Avenue and Austin St.<x_0.4102><y_0.2477><class_Caption>\n\n<x_0.6299><y_0.2367>HOUSTON, TEXAS<x_0.79><y_0.25><class_Caption>\n\n<x_0.1895><y_0.4516>MORNING GLORY<x_0.791><y_0.4961><class_Caption>\n\n<x_0.3711><y_0.5242>BUTTER & EGGS<x_0.6084><y_0.5406><class_Caption>\n\n<x_0.3232><y_0.6547>\"ARISTOCRATS OF THE DINING TABLE\"<x_0.6543><y_0.668><class_Caption>\n\n<x_0.1885><y_0.7773><x_0.2881><y_0.8258><class_Picture>\n\n<x_0.3721><y_0.775><x_0.6094><y_0.8328><class_Picture>\n\n<x_0.6924><y_0.7766><x_0.7539><y_0.825><class_Picture>\n\n<x_0.459><y_0.85><x_0.5195><y_0.875><class_Picture>\n\n<x_0.2744><y_0.8914>\"The Best Shop For Style--After All\"<x_0.7051><y_0.918><class_Caption>\n\n<x_0.7764><y_0.9563>[61]<x_0.8096><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 2.231602430343628,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 397,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

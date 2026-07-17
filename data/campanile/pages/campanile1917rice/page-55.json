@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.3723299565847,
+        390.0,
+        1240.489562952243,
+        1001.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        320.40833574529665,
+        1312.5600000000002,
+        550.9650477568741,
+        1333.2
+      ],
+      "text": "ISAAC C. SANDERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        417.5464428364689,
+        1346.1599999999999,
+        453.82694066570184,
+        1359.3600000000001
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        354.7382691751086,
+        1368.72,
+        499.47014761215627,
+        1387.4399999999998
+      ],
+      "text": "TYLER, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        240.43519536903034,
+        1406.1599999999999,
+        630.9381881331404,
+        1479.36
+      ],
+      "text": "Riceonian Literary Society, Secretary '14-'15; Young Men's Christian Association, Secretary '12-'13."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        407.9886772793053,
+        1604.8799999999999,
+        535.7506454413893,
+        1623.84
+      ],
+      "text": "RUTH SULLIVAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        415.7909348769899,
+        1636.8000000000002,
+        455.7775050651231,
+        1650.0
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.6888335745297,
+        1659.3600000000001,
+        516.6351143270623,
+        1678.0800000000002
+      ],
+      "text": "TEMPLE, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        242.38575976845152,
+        1696.8,
+        632.8887525325615,
+        1925.52
+      ],
+      "text": "Honor's Course in Mathematics; Hon- or Council '15-'16; Elizabeth Baldwin Literary Society, Treasurer '13-'14, President '14-’15; Choral Club; Young Women's Christian Association, Cabinet Member '16-'17; Hiking Club; Cap- tain '16-’17; Student Assistant in Mathematics '16-/17; Manager Class Night; Assistant Editor-in-Chief Campanile."
+    }
+  ],
+  "raw_text": "<x_0.2295><y_0.1625><x_0.7207><y_0.4172><class_Picture>\n\n<x_0.249><y_0.5469>ISAAC C. SANDERS<x_0.3672><y_0.5555><class_Section-header>\n\n<x_0.2988><y_0.5609>B.A.<x_0.3174><y_0.5664><class_Text>\n\n<x_0.2666><y_0.5703>TYLER, TEXAS<x_0.3408><y_0.5781><class_Text>\n\n<x_0.208><y_0.5859>Riceonian Literary Society, Secretary '14-'15; Young Men's Christian Association, Secretary '12-'13.<x_0.4082><y_0.6164><class_Text>\n\n<x_0.2939><y_0.6687>RUTH SULLIVAN<x_0.3594><y_0.6766><class_Section-header>\n\n<x_0.2979><y_0.682>B.A.<x_0.3184><y_0.6875><class_Text>\n\n<x_0.2676><y_0.6914>TEMPLE, TEXAS<x_0.3496><y_0.6992><class_Text>\n\n<x_0.209><y_0.707>Honor's Course in Mathematics; Hon- or Council '15-'16; Elizabeth Baldwin Literary Society, Treasurer '13-'14, President '14-’15; Choral Club; Young Women's Christian Association, Cabinet Member '16-'17; Hiking Club; Cap- tain '16-’17; Student Assistant in Mathematics '16-/17; Manager Class Night; Assistant Editor-in-Chief Campanile.<x_0.4092><y_0.8023><class_Text>",
+  "elapsed_sec": 1.4302878081798553,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 55,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

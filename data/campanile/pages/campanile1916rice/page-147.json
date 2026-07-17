@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        273.75906241331484,
+        221.28,
+        1472.4636970873787,
+        901.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        254.83112011095704,
+        988.08,
+        1483.7814357836337,
+        1231.9199999999998
+      ],
+      "text": "JOURNEAY: George played shortstop in the majority of the games, but could be called upon to catch or pitch in times of necessity and do both with equal ability. George enjoyed the reputation of being one of the heavy hitters of the team and lived up to it in noble fashion by batting approximately .275."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        855.0615378640775,
+        1278.72,
+        887.4536865464632,
+        1306.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        258.5386552011096,
+        1395.1200000000001,
+        1485.7327700416088,
+        1740.0
+      ],
+      "text": "CABANISS: \"Cab\" played the initial sack and although sometimes dubbed \"Lazy\" by his team mates, managed to move about quite actively when the occasion demanded. This laziness could be attributed to the fact that \"Cab\" had acquired the ability of sleeping with ease and com- placency while in a vertical position. His home run won the only game that the team captured while on their six-day trip and that in itself insures him a place in the Rice Hall of Fame."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        857.0128721220528,
+        1828.0800000000002,
+        889.4050208044381,
+        1858.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.48998945908454,
+        1948.08,
+        1485.7327700416088,
+        2240.64
+      ],
+      "text": "GARNETT: \"Agate\" was the \"rabbit\" in the outfield and it was his official duty to run down and bring back all balls hit over the outfield. He performed his task well and many seeming home runs were cut down to two-baggers by his fleet feet. \"Agate\" swung at the pitchers' offerings from the left side of the plate and although not a consistent hitter, could be depended on to reach first often on account of his speed."
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.0922><x_0.8213><y_0.3758><class_Picture>\n\n<x_0.1973><y_0.4117>JOURNEAY: George played shortstop in the majority of the games, but could be called upon to catch or pitch in times of necessity and do both with equal ability. George enjoyed the reputation of being one of the heavy hitters of the team and lived up to it in noble fashion by batting approximately .275.<x_0.8271><y_0.5133><class_Text>\n\n<x_0.5049><y_0.5328><x_0.5215><y_0.5445><class_Picture>\n\n<x_0.1992><y_0.5813>CABANISS: \"Cab\" played the initial sack and although sometimes dubbed \"Lazy\" by his team mates, managed to move about quite actively when the occasion demanded. This laziness could be attributed to the fact that \"Cab\" had acquired the ability of sleeping with ease and com- placency while in a vertical position. His home run won the only game that the team captured while on their six-day trip and that in itself insures him a place in the Rice Hall of Fame.<x_0.8281><y_0.725><class_Text>\n\n<x_0.5059><y_0.7617><x_0.5225><y_0.7742><class_Picture>\n\n<x_0.2002><y_0.8117>GARNETT: \"Agate\" was the \"rabbit\" in the outfield and it was his official duty to run down and bring back all balls hit over the outfield. He performed his task well and many seeming home runs were cut down to two-baggers by his fleet feet. \"Agate\" swung at the pitchers' offerings from the left side of the plate and although not a consistent hitter, could be depended on to reach first often on account of his speed.<x_0.8281><y_0.9336><class_Text>",
+  "elapsed_sec": 2.0901368856430054,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 147,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

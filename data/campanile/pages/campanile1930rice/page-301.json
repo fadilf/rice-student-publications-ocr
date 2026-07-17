@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        140.90350344827584,
+        292.56,
+        1453.6617931034484,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        139.14769655172412,
+        2066.16,
+        1444.1024,
+        2146.7999999999997
+      ],
+      "text": "CANT PANMILE HOLD"
+    }
+  ],
+  "raw_text": "<x_0.1191><y_0.1219><x_0.792><y_0.832><class_Picture>\n\n<x_0.1182><y_0.8609>CANT PANMILE HOLD<x_0.7871><y_0.8945><class_Caption>",
+  "elapsed_sec": 1.7143014073371887,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 301,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

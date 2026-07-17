@@ -1,0 +1,99 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        310.4169546316557,
+        410.52,
+        1381.1930654996354,
+        1082.928
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        333.5920688548505,
+        1449.8880000000001,
+        608.0455048869438,
+        1474.704
+      ],
+      "text": "ELEANOR BENNETT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        385.95066024799416,
+        1487.112,
+        557.8327574033552,
+        1532.52
+      ],
+      "text": "B.A. DUBLIN, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        253.9812598103574,
+        1553.112,
+        687.656313931437,
+        1664.5199999999998
+      ],
+      "text": "Honor Council '14-'15; Class Vice-Presi-dent '13-'14; Goethe-Verein; Young Women's Christian Association, Vice-President '14-’15, Secretary '16-'17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        285.3105808898614,
+        1810.7759999999998,
+        658.2582523705324,
+        1835.592
+      ],
+      "text": "VERNER LORAINE BENTON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        377.58186900072934,
+        1845.8880000000001,
+        568.1328081692195,
+        1893.408
+      ],
+      "text": "B.A. HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        258.058363238512,
+        1911.888,
+        689.802157840992,
+        2107.776
+      ],
+      "text": "Class Vice-President \"16-'15; Goethe- Verein, President '14-\"15, Secretary- Treasurer '15-'16; Elizabeth Baldwin Literary Society, Treasurer ' 16-'18; Young Women's Christian Association, Vice-Presient '16-\"17, Cabinet Mem-ber '16-17."
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1555><x_0.7314><y_0.4102><class_Picture>\n\n<x_0.2432><y_0.5492>ELEANOR BENNETT<x_0.3711><y_0.5586><class_Section-header>\n\n<x_0.2676><y_0.5633>B.A. DUBLIN, TEXAS<x_0.3477><y_0.5805><class_Section-header>\n\n<x_0.2061><y_0.5883>Honor Council '14-'15; Class Vice-Presi-dent '13-'14; Goethe-Verein; Young Women's Christian Association, Vice-President '14-’15, Secretary '16-'17.<x_0.4082><y_0.6305><class_Text>\n\n<x_0.2207><y_0.6859>VERNER LORAINE BENTON<x_0.3945><y_0.6953><class_Section-header>\n\n<x_0.2637><y_0.6992>B.A. HOUSTON, TEXAS<x_0.3525><y_0.7172><class_Section-header>\n\n<x_0.208><y_0.7242>Class Vice-President \"16-'15; Goethe- Verein, President '14-\"15, Secretary- Treasurer '15-'16; Elizabeth Baldwin Literary Society, Treasurer ' 16-'18; Young Women's Christian Association, Vice-Presient '16-\"17, Cabinet Mem-ber '16-17.<x_0.4092><y_0.7984><class_Text>",
+  "elapsed_sec": 4.343480348587036,
+  "image_size": [
+    1768,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 41,
+  "render_size": [
+    1768,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

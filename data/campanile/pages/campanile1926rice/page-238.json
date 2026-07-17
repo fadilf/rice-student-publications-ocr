@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        377.35152359550557,
+        391.92,
+        1327.7288808988765,
+        1779.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        583.1073438202247,
+        1908.72,
+        1114.5619505617976,
+        2015.52
+      ],
+      "text": "# Ehedra Fraley"
+    }
+  ],
+  "raw_text": "<x_0.2656><y_0.1633><x_0.7529><y_0.7414><class_Picture>\n\n<x_0.3711><y_0.7953># Ehedra Fraley<x_0.6436><y_0.8398><class_Caption>",
+  "elapsed_sec": 0.8142364621162415,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 238,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

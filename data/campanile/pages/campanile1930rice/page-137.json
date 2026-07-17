@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        457.1438344827586,
+        283.2,
+        1402.158124137931,
+        1357.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        453.4371310344828,
+        1453.2,
+        1406.0599172413795,
+        1513.1999999999998
+      ],
+      "text": "SALLYPORT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        106.76281379310343,
+        1809.3600000000001,
+        247.61754482758624,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        97.20342068965515,
+        2068.08,
+        1408.0108137931034,
+        2143.2
+      ],
+      "text": "CENTANIE 1930"
+    }
+  ],
+  "raw_text": "<x_0.2812><y_0.118><x_0.7656><y_0.5656><class_Picture>\n\n<x_0.2793><y_0.6055>SALLYPORT<x_0.7676><y_0.6305><class_Caption>\n\n<x_0.1016><y_0.7539><x_0.1738><y_0.8289><class_Picture>\n\n<x_0.0967><y_0.8617>CENTANIE 1930<x_0.7686><y_0.893><class_Caption>",
+  "elapsed_sec": 0.8583885431289673,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 137,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.6063288888888,
+        264.48,
+        1362.0734577777778,
+        382.55999999999995
+      ],
+      "text": "AS YOU WERE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        291.59637333333336,
+        410.64,
+        1409.6675555555555,
+        2139.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.1102>AS YOU WERE<x_0.7656><y_0.1594><class_Caption>\n\n<x_0.2168><y_0.1711><x_0.79><y_0.8914><class_Picture>",
+  "elapsed_sec": 1.6210336685180664,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        257.5768471926084,
+        344.88,
+        1358.2715724235964,
+        425.52000000000004
+      ],
+      "text": "CLOTHES ECONOMY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        425.09930803127213,
+        481.92,
+        1190.7491115849325,
+        577.44
+      ],
+      "text": "THAT PUTS A MAN IN THE WELL DRESSED CLASS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        331.87959175550816,
+        755.5200000000001,
+        1274.607852167733,
+        1046.16
+      ],
+      "text": "It has always been an easy matter to buy low-priced clothes, but until Victory- Wilson came along with its cash-selling, economy policy it was next to impossible to find quality clothes at saving prices."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        329.92938848614074,
+        1091.28,
+        1272.6576488983653,
+        1498.08
+      ],
+      "text": "Now, because we sell for cash, operate our stores in an upstairs location, use inexpensive fixtures, operate no delivery system and buy in big quantities we can guarantee a man a saving of $5 to $15 on Guaranteed Clothes. We invite comparison and inspection."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        400.33172651030566,
+        1621.9199999999998,
+        1205.9606970859986,
+        1835.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.6347746979389,
+        1873.1999999999998,
+        1267.0020594171997,
+        1903.2
+      ],
+      "text": "4191⁄2 Main Street-Over J. J. Sweeney Jewelry Company-Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.88772253020613,
+        1942.56,
+        1194.6495181236673,
+        1974.48
+      ],
+      "text": "_Frank L. Holton, Manager Jas. K. Wilson, President_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        345.1409739872068,
+        2053.2000000000003,
+        1257.4460633972992,
+        2086.8
+      ],
+      "text": "Also Dallas, Ft. Worth, San Antonio, Memphis and Beaumont"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1354.5661862117981,
+        2287.44,
+        1423.0183209665956,
+        2319.36
+      ],
+      "text": "[ 47 ]"
+    }
+  ],
+  "raw_text": "<x_0.209><y_0.1437>CLOTHES ECONOMY<x_0.7734><y_0.1773><class_Title>\n\n<x_0.2949><y_0.2008>THAT PUTS A MAN IN THE WELL DRESSED CLASS<x_0.6875><y_0.2406><class_Section-header>\n\n<x_0.2471><y_0.3148>It has always been an easy matter to buy low-priced clothes, but until Victory- Wilson came along with its cash-selling, economy policy it was next to impossible to find quality clothes at saving prices.<x_0.7305><y_0.4359><class_Text>\n\n<x_0.2461><y_0.4547>Now, because we sell for cash, operate our stores in an upstairs location, use inexpensive fixtures, operate no delivery system and buy in big quantities we can guarantee a man a saving of $5 to $15 on Guaranteed Clothes. We invite comparison and inspection.<x_0.7295><y_0.6242><class_Text>\n\n<x_0.2822><y_0.6758><x_0.6953><y_0.7648><class_Picture>\n\n<x_0.248><y_0.7805>4191⁄2 Main Street-Over J. J. Sweeney Jewelry Company-Houston, Texas<x_0.7266><y_0.793><class_Caption>\n\n<x_0.2871><y_0.8094>_Frank L. Holton, Manager Jas. K. Wilson, President_<x_0.6895><y_0.8227><class_Caption>\n\n<x_0.2539><y_0.8555>Also Dallas, Ft. Worth, San Antonio, Memphis and Beaumont<x_0.7217><y_0.8695><class_Caption>\n\n<x_0.7715><y_0.9531>[ 47 ]<x_0.8066><y_0.9664><class_Page-footer>",
+  "elapsed_sec": 2.543513685464859,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 383,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

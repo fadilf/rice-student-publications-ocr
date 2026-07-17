@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        390.6857244444444,
+        485.52000000000004,
+        1318.3805155555556,
+        1886.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        651.6730311111111,
+        1933.2,
+        1055.4426311111113,
+        1974.48
+      ],
+      "text": "_Capt. Fred C. Boettcher_"
+    }
+  ],
+  "raw_text": "<x_0.2676><y_0.2023><x_0.7432><y_0.7859><class_Picture>\n\n<x_0.4014><y_0.8055>_Capt. Fred C. Boettcher_<x_0.6084><y_0.8227><class_Caption>",
+  "elapsed_sec": 2.002658784389496,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 226,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

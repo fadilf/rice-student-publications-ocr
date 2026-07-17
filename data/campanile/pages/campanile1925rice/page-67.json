@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        449.8668895522387,
+        148.07999999999998,
+        946.9737029140014,
+        196.8
+      ],
+      "text": "# CAPAQUIE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        444.2113000710733,
+        292.56,
+        952.6292923951671,
+        328.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.57715081734186,
+        405.12,
+        585.2109964463397,
+        993.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        817.4802058280029,
+        406.8,
+        1285.919031130064,
+        995.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        114.62694754797437,
+        1042.56,
+        541.3314228855721,
+        1104.48
+      ],
+      "text": "## THEODORE FELIX KELLER\nPalestine, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        112.8717646055437,
+        1113.84,
+        453.7672960909737,
+        1140.0
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        819.4304090973702,
+        1040.6399999999999,
+        1245.9398641080313,
+        1102.56
+      ],
+      "text": "THEODORE FELIXKELLER\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        821.185592039801,
+        1111.92,
+        1146.8695380241647,
+        1138.08
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.47755735607676,
+        1342.56,
+        590.8665859275053,
+        1931.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        815.5300025586355,
+        1340.6399999999999,
+        1287.8692343994314,
+        1933.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        200.43589140014214,
+        1976.16,
+        505.0576420753376,
+        2040.0
+      ],
+      "text": "JOE HARLAN KINSER\nDallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        116.57715081734186,
+        2047.4399999999998,
+        586.9661793887705,
+        2126.16
+      ],
+      "text": "Candidate for B.S. in E.E.; Engineer-\ning Society '23-'25; Student A.I.E.E.\n1925."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        903.0941293532339,
+        1974.48,
+        1211.6162865671643,
+        2038.08
+      ],
+      "text": "JULIA MARTHA KIRK\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        823.1357953091684,
+        2045.52,
+        1295.4750271499645,
+        2124.48
+      ],
+      "text": "Candidate for B.a. degree; E.B.L.S.\n'21-'22; Y.W.C.A. '23-’25; Cramner\nClub '21-'35."
+    }
+  ],
+  "raw_text": "<x_0.3076><y_0.0617># CAPAQUIE<x_0.5625><y_0.082><class_Title>\n\n<x_0.3047><y_0.1219><x_0.5654><y_0.1367><class_Picture>\n\n<x_0.1367><y_0.1688><x_0.377><y_0.4141><class_Picture>\n\n<x_0.4961><y_0.1695><x_0.7363><y_0.4148><class_Picture>\n\n<x_0.1357><y_0.4344>## THEODORE FELIX KELLER\nPalestine, Texas<x_0.3545><y_0.4602><class_Caption>\n\n<x_0.1348><y_0.4641>Candidate for B.A. degree.<x_0.3096><y_0.475><class_Caption>\n\n<x_0.4971><y_0.4336>THEODORE FELIXKELLER\nHouston, Texas<x_0.7158><y_0.4594><class_Caption>\n\n<x_0.498><y_0.4633>Candidate for B. A. degree.<x_0.665><y_0.4742><class_Caption>\n\n<x_0.1387><y_0.5594><x_0.3799><y_0.8047><class_Picture>\n\n<x_0.4951><y_0.5586><x_0.7373><y_0.8055><class_Picture>\n\n<x_0.1797><y_0.8234>JOE HARLAN KINSER\nDallas, Texas<x_0.3359><y_0.85><class_Caption>\n\n<x_0.1367><y_0.8531>Candidate for B.S. in E.E.; Engineer-\ning Society '23-'25; Student A.I.E.E.\n1925.<x_0.3779><y_0.8859><class_Caption>\n\n<x_0.54><y_0.8227>JULIA MARTHA KIRK\nHouston, Texas<x_0.6982><y_0.8492><class_Caption>\n\n<x_0.499><y_0.8523>Candidate for B.a. degree; E.B.L.S.\n'21-'22; Y.W.C.A. '23-’25; Cramner\nClub '21-'35.<x_0.7412><y_0.8852><class_Caption>",
+  "elapsed_sec": 2.1371202170848846,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 67,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

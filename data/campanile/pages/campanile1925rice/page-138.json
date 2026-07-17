@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        722.3102862828713,
+        138.72,
+        1215.516693105899,
+        187.44
+      ],
+      "text": "# GARDEN PARTY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.51434825870655,
+        318.72,
+        1552.5118180525942,
+        553.2
+      ],
+      "text": "LL.D., of Houston, formerly President of the University of Cincinnati, gave the Commencement address. In a scholarly and interesting talk, Dr. Dabney traced the course of the two trends of thought in the world, the Eastern and the Western, and their respective contributions to mankind. Of particular interest in this message on _The University and Progress_ was his analysis of the part that science plays in the world."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        375.56414498933907,
+        556.8000000000001,
+        1550.7566351101634,
+        789.36
+      ],
+      "text": "The conferring of degrees was of greatest moment to the graduates and their friends. One hundred and six received degrees; one hundred and six Rice men and women broke the physical bounds that united them with each other and with Rice, but they carried with them a spiritual bond with Rice that can never be broken; a knowledge and a spirit, which, if properly used, may carry them to greater service in the world on the broader horizon."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        756.4388434968016,
+        911.28,
+        1179.2429122956644,
+        948.7199999999999
+      ],
+      "text": "THE GARDEN PARTY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        373.80896204690833,
+        990.0,
+        1548.8064318407958,
+        1102.56
+      ],
+      "text": "Doctor and Mrs. Lovett entertained the Graduates with a reception on the lawn of the Administration Building Quadrangle the afternoon of Commence- ment day."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        373.80896204690833,
+        1108.08,
+        1554.4620213219619,
+        1340.6399999999999
+      ],
+      "text": "Along the memorable cloisters of Rice, the newly made Bachelors of Arts and Science greeted a large throng of friends anxious to congratulate the members of the class of '24. At the head of the receiving line was Doctor and Mrs. Lovett, Doctor and Mrs. Dabney, Doctor and Mrs. Jacobs. During the course of the afternoon, delicious punch was served and an orchestra made the joyous affair even more perfect."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        379.46455152807397,
+        1376.16,
+        1546.8562285714286,
+        2073.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4473><y_0.0578># GARDEN PARTY<x_0.7002><y_0.0781><class_Title>\n\n<x_0.2705><y_0.1328>LL.D., of Houston, formerly President of the University of Cincinnati, gave the Commencement address. In a scholarly and interesting talk, Dr. Dabney traced the course of the two trends of thought in the world, the Eastern and the Western, and their respective contributions to mankind. Of particular interest in this message on _The University and Progress_ was his analysis of the part that science plays in the world.<x_0.873><y_0.2305><class_Text>\n\n<x_0.2695><y_0.232>The conferring of degrees was of greatest moment to the graduates and their friends. One hundred and six received degrees; one hundred and six Rice men and women broke the physical bounds that united them with each other and with Rice, but they carried with them a spiritual bond with Rice that can never be broken; a knowledge and a spirit, which, if properly used, may carry them to greater service in the world on the broader horizon.<x_0.8721><y_0.3289><class_Text>\n\n<x_0.4648><y_0.3797>THE GARDEN PARTY<x_0.6816><y_0.3953><class_Section-header>\n\n<x_0.2686><y_0.4125>Doctor and Mrs. Lovett entertained the Graduates with a reception on the lawn of the Administration Building Quadrangle the afternoon of Commence- ment day.<x_0.8711><y_0.4594><class_Text>\n\n<x_0.2686><y_0.4617>Along the memorable cloisters of Rice, the newly made Bachelors of Arts and Science greeted a large throng of friends anxious to congratulate the members of the class of '24. At the head of the receiving line was Doctor and Mrs. Lovett, Doctor and Mrs. Dabney, Doctor and Mrs. Jacobs. During the course of the afternoon, delicious punch was served and an orchestra made the joyous affair even more perfect.<x_0.874><y_0.5586><class_Text>\n\n<x_0.2715><y_0.5734><x_0.8701><y_0.8641><class_Picture>",
+  "elapsed_sec": 3.6551201939582825,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 138,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

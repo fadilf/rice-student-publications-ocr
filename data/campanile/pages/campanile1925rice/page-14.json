@@ -1,0 +1,98 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        434.0494580553584,
+        502.56,
+        1272.3847040454225,
+        601.9200000000001
+      ],
+      "text": "# ORDER OF BOOKS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        798.1019525904896,
+        751.9200000000001,
+        898.9675151171044,
+        768.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        597.9316099361249,
+        914.88,
+        1106.7466719659333,
+        965.52
+      ],
+      "text": "I. UNIVERSITY"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        575.1051673527325,
+        1031.28,
+        965.6909626685593,
+        1081.9199999999998
+      ],
+      "text": "II. CAMPUS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        550.3277467707594,
+        1145.52,
+        1139.1329067423703,
+        1196.16
+      ],
+      "text": "III. VANITY FAIR"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        542.7189325762952,
+        1261.92,
+        923.7449356990772,
+        1312.5600000000002
+      ],
+      "text": "IV. SPORTS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        563.5943971611072,
+        1378.0800000000002,
+        1041.974202413059,
+        1428.72
+      ],
+      "text": "V. THE RACK"
+    }
+  ],
+  "raw_text": "<x_0.2988><y_0.2094># ORDER OF BOOKS<x_0.7285><y_0.2508><class_Title>\n\n<x_0.4854><y_0.3133><x_0.5371><y_0.3203><class_Picture>\n\n<x_0.3828><y_0.3812>I. UNIVERSITY<x_0.6436><y_0.4023><class_List-item>\n\n<x_0.3711><y_0.4297>II. CAMPUS<x_0.5713><y_0.4508><class_List-item>\n\n<x_0.3584><y_0.4773>III. VANITY FAIR<x_0.6602><y_0.4984><class_List-item>\n\n<x_0.3545><y_0.5258>IV. SPORTS<x_0.5498><y_0.5469><class_List-item>\n\n<x_0.3652><y_0.5742>V. THE RACK<x_0.6104><y_0.5953><class_List-item>",
+  "elapsed_sec": 1.3824396133422852,
+  "image_size": [
+    1652,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.60",
+  "page": 14,
+  "render_size": [
+    1652,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

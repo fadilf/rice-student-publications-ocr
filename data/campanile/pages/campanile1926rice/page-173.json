@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        211.7717213483146,
+        67.44,
+        1318.1724494382022,
+        140.64
+      ],
+      "text": "# Rice Institute 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.49628764044942,
+        191.27999999999997,
+        1339.235604494382,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        348.87725842696625,
+        787.44,
+        1162.1490786516856,
+        819.3599999999999
+      ],
+      "text": "## ENGINEERING SOCIETY DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        167.89014831460673,
+        838.08,
+        735.4251595505618,
+        954.48
+      ],
+      "text": "The night of November tenth was marked by the annual Engineer’s Ball held at the new University Club."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.92084494382019,
+        956.16,
+        737.3754516853933,
+        995.52
+      ],
+      "text": "Blanchard’s and the Virginian’s"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        775.4061483146066,
+        840.0,
+        1344.8914516853933,
+        993.84
+      ],
+      "text": "shared the responsibility for the music. Mr. Malcolm Harless, president, with Miss Oquilla Smith, led the grand march."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        503.1453662921348,
+        1055.52,
+        1009.636233707865,
+        1089.3600000000001
+      ],
+      "text": "RALLY CLUB DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        167.89014831460673,
+        1108.08,
+        739.3257438202246,
+        1421.28
+      ],
+      "text": "There have been many complaints that the non-athletic students had no part in the feverish activity of the football season. In answer to these, the Rally Club was organized, having as its purpose the crystallization of the spirit of the school, in a body of men who have ideals, coupled"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        775.4061483146066,
+        1110.0,
+        1342.941159550562,
+        1183.2
+      ],
+      "text": "with the energy and personality to defend and establish them."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        775.4061483146066,
+        1186.8,
+        1342.941159550562,
+        1381.9199999999998
+      ],
+      "text": "The Rally Club, this new organization at Rice, established a tradition by celebrating the close of the football season with a dance on Thanksgiving night."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        811.6815820224718,
+        1383.84,
+        1341.1858966292136,
+        1419.3600000000001
+      ],
+      "text": "From nine to three, Lee and his"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.79073258426968,
+        1456.8,
+        1337.2853123595505,
+        1993.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.0281># Rice Institute 20<x_0.748><y_0.0586><class_Title>\n\n<x_0.1621><y_0.0797><x_0.7588><y_0.3133><class_Picture>\n\n<x_0.251><y_0.3281>## ENGINEERING SOCIETY DANCE<x_0.668><y_0.3414><class_Section-header>\n\n<x_0.1582><y_0.3492>The night of November tenth was marked by the annual Engineer’s Ball held at the new University Club.<x_0.4492><y_0.3977><class_Text>\n\n<x_0.1777><y_0.3984>Blanchard’s and the Virginian’s<x_0.4502><y_0.4148><class_Text>\n\n<x_0.4697><y_0.35>shared the responsibility for the music. Mr. Malcolm Harless, president, with Miss Oquilla Smith, led the grand march.<x_0.7617><y_0.4141><class_Text>\n\n<x_0.3301><y_0.4398>RALLY CLUB DANCE<x_0.5898><y_0.4539><class_Section-header>\n\n<x_0.1582><y_0.4617>There have been many complaints that the non-athletic students had no part in the feverish activity of the football season. In answer to these, the Rally Club was organized, having as its purpose the crystallization of the spirit of the school, in a body of men who have ideals, coupled<x_0.4512><y_0.5922><class_Text>\n\n<x_0.4697><y_0.4625>with the energy and personality to defend and establish them.<x_0.7607><y_0.493><class_Text>\n\n<x_0.4697><y_0.4945>The Rally Club, this new organization at Rice, established a tradition by celebrating the close of the football season with a dance on Thanksgiving night.<x_0.7607><y_0.5758><class_Text>\n\n<x_0.4883><y_0.5766>From nine to three, Lee and his<x_0.7598><y_0.5914><class_Text>\n\n<x_0.1602><y_0.607><x_0.7578><y_0.8305><class_Picture>",
+  "elapsed_sec": 2.156390428543091,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 173,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

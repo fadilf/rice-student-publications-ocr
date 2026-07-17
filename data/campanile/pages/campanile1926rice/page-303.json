@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        240.24598651685392,
+        86.16,
+        1341.1858966292136,
+        142.56
+      ],
+      "text": "# Rice Music"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        326.0588404494382,
+        170.64,
+        1255.3730426966292,
+        1486.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        906.8558382022472,
+        1492.56,
+        1224.9484853932584,
+        1514.8799999999999
+      ],
+      "text": "_Reproduced from an Oil Painting_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        666.9699056179776,
+        1535.52,
+        918.3625617977527,
+        1582.56
+      ],
+      "text": "## Dedication"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        518.3576449438201,
+        1604.8799999999999,
+        1078.2865168539327,
+        1636.8000000000002
+      ],
+      "text": "TO DR. THEO BALD BLINKUS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.1655820224719,
+        1655.52,
+        1382.9221483146066,
+        2002.5600000000002
+      ],
+      "text": "Who has flooded the campus with wisdom from his chem tower and furnished Rice with platitudes, Blinkograms, and professorial dignity, this Eleventh Volume of the Calomel is dedicated. For his superb line of unadulterated and unmitigated balderdash, we envy him; for the efficient way in which he has controlled the destinies of our institution, we sym- pathise with him; and out of sheer pity for his mental deficiency and intellectual inferiority we offer this here dedication as the lousiest and most left handed compliment we could possibly deal the old gent. Allah be merciful!"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.0359># Rice Music<x_0.7598><y_0.0594><class_Title>\n\n<x_0.2393><y_0.0711><x_0.7158><y_0.6195><class_Picture>\n\n<x_0.5371><y_0.6219>_Reproduced from an Oil Painting_<x_0.7002><y_0.6312><class_Caption>\n\n<x_0.4141><y_0.6398>## Dedication<x_0.543><y_0.6594><class_Section-header>\n\n<x_0.3379><y_0.6687>TO DR. THEO BALD BLINKUS<x_0.625><y_0.682><class_Text>\n\n<x_0.1768><y_0.6898>Who has flooded the campus with wisdom from his chem tower and furnished Rice with platitudes, Blinkograms, and professorial dignity, this Eleventh Volume of the Calomel is dedicated. For his superb line of unadulterated and unmitigated balderdash, we envy him; for the efficient way in which he has controlled the destinies of our institution, we sym- pathise with him; and out of sheer pity for his mental deficiency and intellectual inferiority we offer this here dedication as the lousiest and most left handed compliment we could possibly deal the old gent. Allah be merciful!<x_0.7812><y_0.8344><class_Text>",
+  "elapsed_sec": 2.27692911028862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 303,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

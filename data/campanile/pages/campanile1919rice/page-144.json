@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.9065016574586,
+        405.12,
+        1241.600114917127,
+        1798.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1266.3815337016574,
+        984.48,
+        1291.1629524861878,
+        1186.8
+      ],
+      "text": "THE SQUAD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1289.2116596685084,
+        397.44,
+        1348.3358320441992,
+        1779.36
+      ],
+      "text": "Top row: Coach Anderson, Vilbig, Bonner, D. Gully, Dutton, Timmons, Duggan, Alexander, Underwood, F. Gully, Trainer Jack."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1344.4332464088398,
+        399.35999999999996,
+        1397.7035403314917,
+        1781.28
+      ],
+      "text": "Middle row: Assistant Coach Coombs, Bryan, Brown, McFarland, Dyer, Captain Bell, Boettcher, Harlan, Heath."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1399.6548331491713,
+        862.56,
+        1426.3875447513813,
+        1777.44
+      ],
+      "text": "Bottom row: Rose, McFaddin, Lollard, De Prato, Cunningham, Powell."
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.1688><x_0.7012><y_0.7492><class_Picture>\n\n<x_0.7139><y_0.4102>THE SQUAD<x_0.7266><y_0.4945><class_Section-header>\n\n<x_0.7256><y_0.1656>Top row: Coach Anderson, Vilbig, Bonner, D. Gully, Dutton, Timmons, Duggan, Alexander, Underwood, F. Gully, Trainer Jack.<x_0.7559><y_0.7414><class_Text>\n\n<x_0.7539><y_0.1664>Middle row: Assistant Coach Coombs, Bryan, Brown, McFarland, Dyer, Captain Bell, Boettcher, Harlan, Heath.<x_0.7812><y_0.7422><class_Text>\n\n<x_0.7822><y_0.3594>Bottom row: Rose, McFaddin, Lollard, De Prato, Cunningham, Powell.<x_0.7959><y_0.7406><class_Text>",
+  "elapsed_sec": 2.1252505779266357,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 144,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

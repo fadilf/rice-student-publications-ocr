@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.23137492711373,
+        390.0,
+        895.4656653061227,
+        2111.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        983.0308758017492,
+        568.08,
+        1190.5350717201168,
+        605.5200000000001
+      ],
+      "text": "G. McGONIGLE, Jr.<br> Brownsville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1238.315643148688,
+        566.16,
+        1447.7700664723031,
+        603.84
+      ],
+      "text": "O. R. McKEE<br> Saranae Lake, N. Y."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1120.1318623906707,
+        705.12,
+        1312.424284548105,
+        742.5600000000001
+      ],
+      "text": "M. L. MACKENZIE<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        981.0806483965014,
+        862.56,
+        1165.7671836734694,
+        898.0799999999999
+      ],
+      "text": "A. W. McKINNEY<br> Houston,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1238.315643148688,
+        860.64,
+        1430.6080653061224,
+        900.0
+      ],
+      "text": "D. L. MATTHEWS<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1144.8997504373176,
+        1006.8,
+        1287.6563965014577,
+        1042.56
+      ],
+      "text": "J. E. MILLER<br> Houston,Taxas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        983.0308758017492,
+        1164.48,
+        1181.1739801749272,
+        1200.0
+      ],
+      "text": "J. V. MILLS<br> Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1242.021075218659,
+        1162.56,
+        1432.55829271137,
+        1201.92
+      ],
+      "text": "H. P. MELTON<br> Houston, TXas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.7377492711373,
+        1301.28,
+        1306.7686250728864,
+        1338.7199999999998
+      ],
+      "text": "W. M. MINCEY<br> Waxahachie, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        983.0308758017492,
+        1458.72,
+        1177.2735253644316,
+        1496.1599999999999
+      ],
+      "text": "M. R. MOOD Channing, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        984.9811032069971,
+        1891.92,
+        1164.011979008746,
+        1929.36
+      ],
+      "text": "M. E. MOORE<br> Houston, Taxas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1236.36541574344,
+        1893.8400000000001,
+        1434.3134973760934,
+        1931.28
+      ],
+      "text": "W. MOORE<br{ Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1625><x_0.5469><y_0.8797><class_Picture>\n\n<x_0.5918><y_0.2367>G. McGONIGLE, Jr.<br> Brownsville, Texas<x_0.6982><y_0.2523><class_Text>\n\n<x_0.7227><y_0.2359>O. R. McKEE<br> Saranae Lake, N. Y.<x_0.8301><y_0.2516><class_Text>\n\n<x_0.6621><y_0.2938>M. L. MACKENZIE<br> Houston, Texas<x_0.7607><y_0.3094><class_Text>\n\n<x_0.5908><y_0.3594>A. W. McKINNEY<br> Houston,Texas<x_0.6855><y_0.3742><class_Text>\n\n<x_0.7227><y_0.3586>D. L. MATTHEWS<br> Houston, Texas<x_0.8213><y_0.375><class_Text>\n\n<x_0.6748><y_0.4195>J. E. MILLER<br> Houston,Taxas<x_0.748><y_0.4344><class_Text>\n\n<x_0.5918><y_0.4852>J. V. MILLS<br> Beaumont, Texas<x_0.6934><y_0.5><class_Text>\n\n<x_0.7246><y_0.4844>H. P. MELTON<br> Houston, TXas<x_0.8223><y_0.5008><class_Text>\n\n<x_0.666><y_0.5422>W. M. MINCEY<br> Waxahachie, Texas<x_0.7578><y_0.5578><class_Text>\n\n<x_0.5918><y_0.6078>M. R. MOOD Channing, Texas<x_0.6914><y_0.6234><class_Text>\n\n<x_0.5928><y_0.7883>M. E. MOORE<br> Houston, Taxas<x_0.6846><y_0.8039><class_Text>\n\n<x_0.7217><y_0.7891>W. MOORE<br{ Houston, Texas<x_0.8232><y_0.8047><class_Text>",
+  "elapsed_sec": 1.0493001341819763,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 112,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

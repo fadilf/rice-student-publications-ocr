@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        274.3191362931642,
+        108.72,
+        1366.0719988724454,
+        180.0
+      ],
+      "text": "The 1925 Composite"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        367.5913200845666,
+        249.36,
+        1265.1897415081041,
+        284.88
+      ],
+      "text": "OFFICERS OF THE ADMINSTRATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.92754108527134,
+        326.15999999999997,
+        1390.8535205073997,
+        716.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        560.1847205073996,
+        841.92,
+        1072.5963410852714,
+        866.16
+      ],
+      "text": "EDGAR ODELL LOVETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        754.534291754757,
+        881.2800000000001,
+        878.246769837914,
+        905.5200000000001
+      ],
+      "text": "President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        451.4972594785061,
+        997.44,
+        1179.3325011980269,
+        1021.9200000000001
+      ],
+      "text": "ROBERT GRANVILLE CALDWELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        784.9745860465117,
+        1036.8,
+        853.46524820296,
+        1063.2
+      ],
+      "text": "Dean"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        539.1106706131079,
+        1153.2,
+        1095.6216918957011,
+        1179.36
+      ],
+      "text": "SAMUEL GLENN MECANN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        752.5829908386189,
+        1194.48,
+        874.5392980972516,
+        1226.16
+      ],
+      "text": "Registrar"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        541.061971529246,
+        1310.64,
+        1084.1090164904863,
+        1338.7199999999998
+      ],
+      "text": "JOHN THOMAS McCANTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        769.7544389006342,
+        1350.0,
+        861.0753217758984,
+        1376.16
+      ],
+      "text": "Bursar"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        661.0669778717407,
+        1488.7199999999998,
+        964.1040101479914,
+        1942.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.0453>The 1925 Composite<x_0.7734><y_0.075><class_Title>\n\n<x_0.2617><y_0.1039>OFFICERS OF THE ADMINSTRATION<x_0.7217><y_0.1187><class_Caption>\n\n<x_0.1973><y_0.1359><x_0.7861><y_0.2984><class_Picture>\n\n<x_0.3604><y_0.3508>EDGAR ODELL LOVETT<x_0.623><y_0.3609><class_Text>\n\n<x_0.46><y_0.3672>President<x_0.5234><y_0.3773><class_Text>\n\n<x_0.3047><y_0.4156>ROBERT GRANVILLE CALDWELL<x_0.6777><y_0.4258><class_Text>\n\n<x_0.4756><y_0.432>Dean<x_0.5107><y_0.443><class_Text>\n\n<x_0.3496><y_0.4805>SAMUEL GLENN MECANN<x_0.6348><y_0.4914><class_Text>\n\n<x_0.459><y_0.4977>Registrar<x_0.5215><y_0.5109><class_Text>\n\n<x_0.3506><y_0.5461>JOHN THOMAS McCANTS<x_0.6289><y_0.5578><class_Text>\n\n<x_0.4678><y_0.5625>Bursar<x_0.5146><y_0.5734><class_Text>\n\n<x_0.4121><y_0.6203><x_0.5674><y_0.8094><class_Picture>",
+  "elapsed_sec": 1.910459041595459,
+  "image_size": [
+    1664,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 32,
+  "render_size": [
+    1664,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

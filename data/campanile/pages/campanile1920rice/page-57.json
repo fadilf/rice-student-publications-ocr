@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.22993352769677,
+        376.8,
+        1436.2637247813411,
+        952.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        259.3014857142857,
+        1061.28,
+        478.3120233236153,
+        1085.52
+      ],
+      "text": "# MAURINE MILLS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        278.4137142857143,
+        1102.56,
+        470.70613644314864,
+        1126.8
+      ],
+      "text": "**Beaumont, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.7362752186589,
+        1141.92,
+        567.8274612244898,
+        1393.2
+      ],
+      "text": "Candidate for B.A. degree; Vice- President Junior Class '18-'19; Students’ Council '18-20, Secretary '18- '19; Vice President Students’ Association '19-20; Y. W. C. A. '16-20; Cabinet '19-'20; Play '19-30; E. B. L.S. '16'20; Council '17-18; President '18-19: Debate '16-19; Les Hiboux '18-30; Thresher Staff '18-\"19; Graham Baker Student '18-49; Sharp Scholar in Philanthropy '19- '20; English Assistant '17-'18; '19-120."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        714.4845620991254,
+        1218.72,
+        887.8597784256559,
+        1241.28
+      ],
+      "text": "## HELEN MIMS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        712.5343346938776,
+        1260.0,
+        895.4656653061227,
+        1282.56
+      ],
+      "text": "**Thurber, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        604.1016909620993,
+        1299.36,
+        1002.1431043731778,
+        1404.48
+      ],
+      "text": "Candidate for B. A. degree; Transfer from John Tarleton Agricultural College; P.A.L.S. ' 18-20; Treasurer '19-50; Y.W.C.A. '18-50; Tennis Club '18-70."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1076.2517457725946,
+        1434.48,
+        1401.9397224489794,
+        1458.72
+      ],
+      "text": "# RENEE MARIE MOECHEL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1146.8499778425655,
+        1475.52,
+        1327.8310810495627,
+        1500.0
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1040.17253877551,
+        1514.8799999999999,
+        1438.213952186589,
+        1580.6399999999999
+      ],
+      "text": "Candidate for B. a. degree; French Club '18 '20; President '19-70; Y. W, C.A. ' 16-20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        154.5742740524782,
+        1908.72,
+        1449.720293877551,
+        2261.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.157><x_0.8242><y_0.3969><class_Picture>\n\n<x_0.2207><y_0.4422># MAURINE MILLS<x_0.333><y_0.4523><class_Section-header>\n\n<x_0.2305><y_0.4594>**Beaumont, Texas**<x_0.3291><y_0.4695><class_Section-header>\n\n<x_0.1758><y_0.4758>Candidate for B.A. degree; Vice- President Junior Class '18-'19; Students’ Council '18-20, Secretary '18- '19; Vice President Students’ Association '19-20; Y. W. C. A. '16-20; Cabinet '19-'20; Play '19-30; E. B. L.S. '16'20; Council '17-18; President '18-19: Debate '16-19; Les Hiboux '18-30; Thresher Staff '18-\"19; Graham Baker Student '18-49; Sharp Scholar in Philanthropy '19- '20; English Assistant '17-'18; '19-120.<x_0.3789><y_0.5805><class_Text>\n\n<x_0.4541><y_0.5078>## HELEN MIMS<x_0.543><y_0.5172><class_Section-header>\n\n<x_0.4531><y_0.525>**Thurber, Texas.**<x_0.5469><y_0.5344><class_Section-header>\n\n<x_0.3975><y_0.5414>Candidate for B. A. degree; Transfer from John Tarleton Agricultural College; P.A.L.S. ' 18-20; Treasurer '19-50; Y.W.C.A. '18-50; Tennis Club '18-70.<x_0.6016><y_0.5852><class_Text>\n\n<x_0.6396><y_0.5977># RENEE MARIE MOECHEL<x_0.8066><y_0.6078><class_Section-header>\n\n<x_0.6758><y_0.6148>Houston, Texas.<x_0.7686><y_0.625><class_Section-header>\n\n<x_0.6211><y_0.6312>Candidate for B. a. degree; French Club '18 '20; President '19-70; Y. W, C.A. ' 16-20.<x_0.8252><y_0.6586><class_Text>\n\n<x_0.167><y_0.7953><x_0.8311><y_0.9422><class_Picture>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 57,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

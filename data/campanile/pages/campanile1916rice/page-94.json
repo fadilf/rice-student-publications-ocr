@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        113.6939625260236,
+        121.92,
+        1612.7551877862595,
+        292.56
+      ],
+      "text": "THE CAMPANLEY"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        654.5340324774462,
+        494.88,
+        1066.0639811242193,
+        541.92
+      ],
+      "text": "LES HIBOUX"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        111.7435836224844,
+        614.88,
+        1614.5105287994447,
+        1807.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        92.82490825815405,
+        1835.52,
+        1631.67386315059,
+        1910.64
+      ],
+      "text": "TOP: McALLISTER, MARTIN, HALL, BANKHEAD, ROLFE, WHITE, MORGENSTERN, MACMASTER, WILNER, ROWE, DR. GUERARD MIDDLE; DR. WARD, KALB, WALL, DUNSETH, BERAUD, WOODRUFF, NATHAN, SEWALL, GRIMES, MRS. GUERARD BOTTOM; KENNEDY, LINDEY, LONGLEY, SUDANO, CAIN, LASAY, GAINES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        109.79320471894518,
+        2130.0,
+        1603.1983311589174,
+        2334.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.125><y_0.0508>THE CAMPANLEY<x_0.8936><y_0.1219><class_Caption>\n\n<x_0.4023><y_0.2062>LES HIBOUX<x_0.6133><y_0.2258><class_Title>\n\n<x_0.124><y_0.2562><x_0.8945><y_0.7531><class_Picture>\n\n<x_0.1143><y_0.7648>TOP: McALLISTER, MARTIN, HALL, BANKHEAD, ROLFE, WHITE, MORGENSTERN, MACMASTER, WILNER, ROWE, DR. GUERARD MIDDLE; DR. WARD, KALB, WALL, DUNSETH, BERAUD, WOODRUFF, NATHAN, SEWALL, GRIMES, MRS. GUERARD BOTTOM; KENNEDY, LINDEY, LONGLEY, SUDANO, CAIN, LASAY, GAINES<x_0.9033><y_0.7961><class_Text>\n\n<x_0.123><y_0.8875><x_0.8887><y_0.9727><class_Picture>",
+  "elapsed_sec": 2.003023624420166,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 94,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

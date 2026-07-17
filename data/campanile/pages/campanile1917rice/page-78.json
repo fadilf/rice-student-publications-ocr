@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        147.19821707670047,
+        879.36,
+        211.95695513748186,
+        1576.8000000000002
+      ],
+      "text": "FRESHMAN ENGINEERS"
+    }
+  ],
+  "raw_text": "<x_0.1602><y_0.3664>FRESHMAN ENGINEERS<x_0.1934><y_0.657><class_Title>",
+  "elapsed_sec": 0.9243879318237305,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.66",
+  "page": 78,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.65",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

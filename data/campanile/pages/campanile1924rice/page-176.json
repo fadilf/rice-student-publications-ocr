@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        247.73066856735568,
+        260.64,
+        1444.2907712045617,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        586.8178132573057,
+        815.52,
+        1091.7415937277265,
+        868.08
+      ],
+      "text": "The French Club Play"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.8286300784034,
+        886.8,
+        1440.3887327156096,
+        1200.0
+      ],
+      "text": "French plays presented by the students of Rice usually belong to that species of drama at which student members of the audience are seen to laugh, not because they understand or even see the joke, but because they hear someone laugh (someone who really grasped the joke). _Les Deux Sourds_, a clever comedy presented by the members of _Les Hiboux_ during the Spring term, was an exception to the rule; for the simple, direct French in which the play was written, and the splendid acting of the cast made it almost wholly intelligible to the majority of the audience."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.8776108339273,
+        1205.52,
+        1442.3397519600858,
+        1438.08
+      ],
+      "text": "The cast, which included Mercedes Romero, Paul Creekmore, Morgan Carson, Donald Henderson, and Fred Shelton, was well chosen and the various parts were admirably taken. Paul Creekmore, as the father, did a splendid bit of characterization, while Miss Romero made a charming, yet defiant heroine. They were ably assisted by Donald Henderson, as the hero, and Morgan Carson, the cynical, but well meaning servant."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.8286300784034,
+        1445.52,
+        1438.4377134711335,
+        1558.08
+      ],
+      "text": "To Fred Shelton and Adele Roensch, who are members of both the Dramatic Club and _Les Hibaux_, much credit should be given; for the success of the play, to a large extent, may be traced to their excellent direction."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.8776108339273,
+        1597.4399999999998,
+        1444.2907712045617,
+        2070.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1086><x_0.8184><y_0.3133><class_Picture>\n\n<x_0.3789><y_0.3398>The French Club Play<x_0.6377><y_0.3617><class_Title>\n\n<x_0.2031><y_0.3695>French plays presented by the students of Rice usually belong to that species of drama at which student members of the audience are seen to laugh, not because they understand or even see the joke, but because they hear someone laugh (someone who really grasped the joke). _Les Deux Sourds_, a clever comedy presented by the members of _Les Hiboux_ during the Spring term, was an exception to the rule; for the simple, direct French in which the play was written, and the splendid acting of the cast made it almost wholly intelligible to the majority of the audience.<x_0.8164><y_0.5><class_Text>\n\n<x_0.2021><y_0.5023>The cast, which included Mercedes Romero, Paul Creekmore, Morgan Carson, Donald Henderson, and Fred Shelton, was well chosen and the various parts were admirably taken. Paul Creekmore, as the father, did a splendid bit of characterization, while Miss Romero made a charming, yet defiant heroine. They were ably assisted by Donald Henderson, as the hero, and Morgan Carson, the cynical, but well meaning servant.<x_0.8174><y_0.5992><class_Text>\n\n<x_0.2031><y_0.6023>To Fred Shelton and Adele Roensch, who are members of both the Dramatic Club and _Les Hibaux_, much credit should be given; for the success of the play, to a large extent, may be traced to their excellent direction.<x_0.8154><y_0.6492><class_Text>\n\n<x_0.2021><y_0.6656><x_0.8184><y_0.8625><class_Picture>",
+  "elapsed_sec": 1.7916687428951263,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 176,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

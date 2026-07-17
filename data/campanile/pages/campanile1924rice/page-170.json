@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        783.0903492516036,
+        211.92000000000002,
+        1341.2769550962223,
+        320.64
+      ],
+      "text": "Winter Term Production\n1924"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.4906913756237,
+        213.84,
+        695.4895851746259,
+        864.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        727.8765046329294,
+        344.88,
+        1406.0507940128296,
+        832.56
+      ],
+      "text": "The Dramatic Club’s plans for a three-act play as the second term offering seemed doomed from the start. Philip Barry’s \"You and I,\" first considered, not being released for production, Sir James Barrie’s delightful play, \"Dear Brutus\" was chosen. An unusually good cast was selected and rehearsals were well on the way under the direction of Jean Sproule, when the Club received the very disappointing information that the production of none of Barrie’s plays could be authorized at the time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        729.6324219529579,
+        841.92,
+        1404.2948766928012,
+        930.0
+      ],
+      "text": "The dates already set for March third and fourth were retained and three one act"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.4417106200998,
+        939.36,
+        931.7580156806843,
+        974.88
+      ],
+      "text": "plays were prepared in the short time remaining."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.4417106200998,
+        980.6400000000001,
+        1408.0018132573057,
+        1171.92
+      ],
+      "text": "The play, \"Ile,\" by Eugene O'Neill, is the gripping story of a whaling captain who insists on \"getting the Ile,\" although his vessel has been ice-bound for nearly two years and madness is threatening his wife as a result. The \"Thresher\" gives a very thorough review of each of the three plays given. The following is said of \"Ile\":"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        213.3927298645759,
+        1179.36,
+        1409.9528325017818,
+        1256.1599999999999
+      ],
+      "text": "\"The superb acting of Fred Shelton as Captain Keeney, supported by Miss Jean Sproule in one of the best portrayals she has made since her connection"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.343749109052,
+        1288.08,
+        1415.6107883107627,
+        2105.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4795><y_0.0883>Winter Term Production\n1924<x_0.7656><y_0.1336><class_Title>\n\n<x_0.1855><y_0.0891><x_0.4346><y_0.3602><class_Picture>\n\n<x_0.4512><y_0.1437>The Dramatic Club’s plans for a three-act play as the second term offering seemed doomed from the start. Philip Barry’s \"You and I,\" first considered, not being released for production, Sir James Barrie’s delightful play, \"Dear Brutus\" was chosen. An unusually good cast was selected and rehearsals were well on the way under the direction of Jean Sproule, when the Club received the very disappointing information that the production of none of Barrie’s plays could be authorized at the time.<x_0.7988><y_0.3469><class_Text>\n\n<x_0.4521><y_0.3508>The dates already set for March third and fourth were retained and three one act<x_0.7979><y_0.3875><class_Text>\n\n<x_0.1865><y_0.3914>plays were prepared in the short time remaining.<x_0.5557><y_0.4062><class_Text>\n\n<x_0.1865><y_0.4086>The play, \"Ile,\" by Eugene O'Neill, is the gripping story of a whaling captain who insists on \"getting the Ile,\" although his vessel has been ice-bound for nearly two years and madness is threatening his wife as a result. The \"Thresher\" gives a very thorough review of each of the three plays given. The following is said of \"Ile\":<x_0.7998><y_0.4883><class_Text>\n\n<x_0.1875><y_0.4914>\"The superb acting of Fred Shelton as Captain Keeney, supported by Miss Jean Sproule in one of the best portrayals she has made since her connection<x_0.8008><y_0.5234><class_Text>\n\n<x_0.1885><y_0.5367><x_0.8037><y_0.8773><class_Picture>",
+  "elapsed_sec": 1.7916687428951263,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 170,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

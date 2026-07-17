@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        760.9451483253588,
+        198.72,
+        840.9206507177033,
+        241.92000000000002
+      ],
+      "text": "'29"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        290.64,
+        1393.336803827751,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        225.69446889952155,
+        898.0799999999999,
+        1368.5639043062201,
+        1395.1200000000001
+      ],
+      "text": "\\begin{tabular}{ccccc}\nPHILIP A. ABLES & WILLIAM S. BAILEY & AARON BERGER & PAUL A. BREYMAN \\\\\nTexarkana & Houston & New York, N. Y. & Schulenburg & \\\\\nCharles J. ALEO & Terry A. Baker & CHARLES BERTRANO & James L. BRITTON & Houston \\\\\nHouston & McAllen & San Antonio & Houston & \\\\\nPATTI J. ALSUP & MARIA A. BARREDA & DOROTHY BOETCHER & ESTHER L. Brown & Houston \\\\ Galveston & Laredo & Houston & Houston & W. MORRIS APPELL \\\\\nWaco & Henry M. BEISSNER & Mary E. Boone & Florence M. Brown & Derry, New Hamp. \\\\\nSARA ARRANTS & Malcolm Bennett & Eleanor Branch & Mary M. Brown & Dallas \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        229.40065071770331,
+        1511.2800000000002,
+        1398.9936076555025,
+        1983.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4502><y_0.0828>'29<x_0.4912><y_0.1008><class_Page-header>\n\n<x_0.1748><y_0.1211><x_0.7744><y_0.3195><class_Picture>\n\n<x_0.1758><y_0.3742>\\begin{tabular}{ccccc}\nPHILIP A. ABLES & WILLIAM S. BAILEY & AARON BERGER & PAUL A. BREYMAN \\\\\nTexarkana & Houston & New York, N. Y. & Schulenburg & \\\\\nCharles J. ALEO & Terry A. Baker & CHARLES BERTRANO & James L. BRITTON & Houston \\\\\nHouston & McAllen & San Antonio & Houston & \\\\\nPATTI J. ALSUP & MARIA A. BARREDA & DOROTHY BOETCHER & ESTHER L. Brown & Houston \\\\ Galveston & Laredo & Houston & Houston & W. MORRIS APPELL \\\\\nWaco & Henry M. BEISSNER & Mary E. Boone & Florence M. Brown & Derry, New Hamp. \\\\\nSARA ARRANTS & Malcolm Bennett & Eleanor Branch & Mary M. Brown & Dallas \\\\\n\\end{tabular}<x_0.7617><y_0.5813><class_Table>\n\n<x_0.1777><y_0.6297><x_0.7773><y_0.8266><class_Picture>",
+  "elapsed_sec": 1.542087882757187,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 109,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

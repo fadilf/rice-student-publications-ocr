@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.80506496815286,
+        369.36,
+        632.399327388535,
+        1048.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        285.85489936305737,
+        1068.72,
+        836.1916331210191,
+        1338.7199999999998
+      ],
+      "text": "BICKFORD-It's a far cry from the Boston Back Bay to Houston, but that's how far \"Bawston Reggie\" comes to show the Tex- ans how to play football. He was a much better player than might be thought if we judge by the number of games he par- ticipated in, and if given sufficient oppor- tunity in the coming two years will make a glorious name for himself-if he doesn't get his tongue bitten off before that."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        289.56021401273887,
+        1364.8799999999999,
+        777.1016152866243,
+        2060.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        710.6009681528662,
+        480.0,
+        1378.9227210191082,
+        693.84
+      ],
+      "text": "CARSON-\"Noisy\" let his actions speak for him, and they spoke most eloquently. He arrived in the very nick of time, just after Punk's injury in the Tulane affray, and he came to stay. He was no new- comer, having won his reserve letter on the redoubt- able 17 machine, and he demonstrated in 1920 the same stuff, and more of it, that he had evinced earlier."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        897.2318165605096,
+        840.0,
+        1380.8728866242036,
+        1470.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.2414675159237,
+        1627.44,
+        1382.8230522292993,
+        1845.1200000000001
+      ],
+      "text": "CUNNINGHAM-\"Red\" was just like his nickname, only more so. A hery little half- back, quick as a flash, and the devil to stop. His specialty was to get loose on a cross- buck and to pick his hole where he found it. Red graduates this year, and in him the Blue and Grey lose 150 pounds of concen- trated speed and scrap."
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.1539><x_0.3994><y_0.4367><class_Picture>\n\n<x_0.2217><y_0.4453>BICKFORD-It's a far cry from the Boston Back Bay to Houston, but that's how far \"Bawston Reggie\" comes to show the Tex- ans how to play football. He was a much better player than might be thought if we judge by the number of games he par- ticipated in, and if given sufficient oppor- tunity in the coming two years will make a glorious name for himself-if he doesn't get his tongue bitten off before that.<x_0.5039><y_0.5578><class_Caption>\n\n<x_0.2236><y_0.5687><x_0.4736><y_0.8586><class_Picture>\n\n<x_0.4395><y_0.2>CARSON-\"Noisy\" let his actions speak for him, and they spoke most eloquently. He arrived in the very nick of time, just after Punk's injury in the Tulane affray, and he came to stay. He was no new- comer, having won his reserve letter on the redoubt- able 17 machine, and he demonstrated in 1920 the same stuff, and more of it, that he had evinced earlier.<x_0.7822><y_0.2891><class_Text>\n\n<x_0.5352><y_0.35><x_0.7832><y_0.6125><class_Picture>\n\n<x_0.5029><y_0.6781>CUNNINGHAM-\"Red\" was just like his nickname, only more so. A hery little half- back, quick as a flash, and the devil to stop. His specialty was to get loose on a cross- buck and to pick his hole where he found it. Red graduates this year, and in him the Blue and Grey lose 150 pounds of concen- trated speed and scrap.<x_0.7842><y_0.7688><class_Text>",
+  "elapsed_sec": 1.4039899706840515,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 232,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

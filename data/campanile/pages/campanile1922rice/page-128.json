@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        715.5800739985433,
+        335.52000000000004,
+        1086.8636795338673,
+        380.64
+      ],
+      "text": "# DRAMATICS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        862.2214980335033,
+        444.48,
+        1494.4176372906047,
+        800.64
+      ],
+      "text": "As Rice grows older, year by year the school takes on the characteristics of a true university. An evidence of our advancement along the cultural side of college life was the work of the Rice Dramatic Club during this year. Incidentally the club's work was a factor in obtaining the good will and support of the appreciative people of Houston."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        864.1715169701384,
+        813.84,
+        1496.3676562272396,
+        1331.28
+      ],
+      "text": "On November 3rd, members of the faculty and interested students met at the Autry House, and preliminary plans for the organization of a Rice Dramatic Club were outlined. A committee consisting of C. E. Elliot, chairman, Stayton Nunn and R. N. Lawrence was selected to submit a list of plays for approval of the membership at the next meeting, and to make arrangements for the first production. The Dramatic Club was fortunate in securing the services and advice of J. W. Slaughter, John C. Tidden, and R. N. Lawrence."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        300.4210423889294,
+        446.16,
+        772.7156288419519,
+        1168.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        376.666782811362,
+        1207.44,
+        732.7402406409321,
+        1239.36
+      ],
+      "text": "_\"The Very Naked Boy\"_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.0760973051712,
+        1462.5600000000002,
+        1498.317675163875,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        696.4698884195193,
+        2023.1999999999998,
+        1096.4187723233795,
+        2056.8
+      ],
+      "text": "_\"The Rising of the Moon\"_"
+    }
+  ],
+  "raw_text": "<x_0.4541><y_0.1398># DRAMATICS<x_0.6445><y_0.1586><class_Title>\n\n<x_0.5293><y_0.1852>As Rice grows older, year by year the school takes on the characteristics of a true university. An evidence of our advancement along the cultural side of college life was the work of the Rice Dramatic Club during this year. Incidentally the club's work was a factor in obtaining the good will and support of the appreciative people of Houston.<x_0.8535><y_0.3336><class_Text>\n\n<x_0.5303><y_0.3391>On November 3rd, members of the faculty and interested students met at the Autry House, and preliminary plans for the organization of a Rice Dramatic Club were outlined. A committee consisting of C. E. Elliot, chairman, Stayton Nunn and R. N. Lawrence was selected to submit a list of plays for approval of the membership at the next meeting, and to make arrangements for the first production. The Dramatic Club was fortunate in securing the services and advice of J. W. Slaughter, John C. Tidden, and R. N. Lawrence.<x_0.8545><y_0.5547><class_Text>\n\n<x_0.2412><y_0.1859><x_0.4834><y_0.4867><class_Picture>\n\n<x_0.2803><y_0.5031>_\"The Very Naked Boy\"_<x_0.4629><y_0.5164><class_Caption>\n\n<x_0.2441><y_0.6094><x_0.8555><y_0.8305><class_Picture>\n\n<x_0.4443><y_0.843>_\"The Rising of the Moon\"_<x_0.6494><y_0.857><class_Caption>",
+  "elapsed_sec": 1.2991756200790405,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 128,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        640.1379310344828,
+        391.92,
+        1023.098924137931,
+        901.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.0024275862069,
+        1080.0,
+        1384.9902344827585,
+        1173.84
+      ],
+      "text": "Reed Rotary Drilling Tools are designed and manufactured by highly trained engineers and skilled craftsmen."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.2466206896552,
+        1226.16,
+        1386.9411310344829,
+        1374.48
+      ],
+      "text": "The increasingly rapid development of the oil industry and the particularly exacting requirements in its production demand the services of highly trained engineers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.2466206896552,
+        1426.8000000000002,
+        1384.9902344827585,
+        1631.28
+      ],
+      "text": "We hope that from among the students in the engineering school at Rice Institute will come many of the future leaders in the petroleum industry and its related activities, and that we might incorporate some of them into our organization."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.0024275862069,
+        1683.84,
+        1383.234427586207,
+        1830.0
+      ],
+      "text": "To Rice students desiring to make a permanent connection with us we will gladly give a personal interview, and we hope that many lasting contacts will result."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        432.5625379310345,
+        1910.64,
+        1234.5761103448276,
+        1951.92
+      ],
+      "text": "# REED ROLLER BIT COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.17103448275867,
+        1996.8,
+        1226.9676137931033,
+        2034.48
+      ],
+      "text": "Houston<br> Los Angeles"
+    }
+  ],
+  "raw_text": "<x_0.375><y_0.1633><x_0.5713><y_0.3758><class_Picture>\n\n<x_0.1904><y_0.45>Reed Rotary Drilling Tools are designed and manufactured by highly trained engineers and skilled craftsmen.<x_0.7568><y_0.4891><class_Text>\n\n<x_0.1895><y_0.5109>The increasingly rapid development of the oil industry and the particularly exacting requirements in its production demand the services of highly trained engineers.<x_0.7578><y_0.5727><class_Text>\n\n<x_0.1895><y_0.5945>We hope that from among the students in the engineering school at Rice Institute will come many of the future leaders in the petroleum industry and its related activities, and that we might incorporate some of them into our organization.<x_0.7568><y_0.6797><class_Text>\n\n<x_0.1904><y_0.7016>To Rice students desiring to make a permanent connection with us we will gladly give a personal interview, and we hope that many lasting contacts will result.<x_0.7559><y_0.7625><class_Text>\n\n<x_0.2686><y_0.7961># REED ROLLER BIT COMPANY<x_0.6797><y_0.8133><class_Caption>\n\n<x_0.2725><y_0.832>Houston<br> Los Angeles<x_0.6758><y_0.8477><class_Caption>",
+  "elapsed_sec": 1.475827932357788,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 315,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

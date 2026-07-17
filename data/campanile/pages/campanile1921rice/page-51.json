@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        216.6349583577712,
+        361.91999999999996,
+        1395.8247765395895,
+        954.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        245.1149771260997,
+        1016.16,
+        550.0072328445748,
+        1036.8
+      ],
+      "text": "NORA LOUISE CABANISS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        307.927073313783,
+        1057.44,
+        490.9014404692082,
+        1078.08
+      ],
+      "text": "Lockhart, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        222.2919483870968,
+        1098.72,
+        574.7809478005865,
+        1158.72
+      ],
+      "text": "Candidate for B. A. degree; Y.W.C.A. '20-'21; Tennis Club '20-’21."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        633.6916715542521,
+        1123.2,
+        984.229984750733,
+        1143.8400000000001
+      ],
+      "text": "MAUDE TERRY CAMPBELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        708.0128164222873,
+        1164.48,
+        909.9088398826977,
+        1186.8
+      ],
+      "text": "Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        633.6916715542521,
+        1205.52,
+        986.1806709677421,
+        1331.28
+      ],
+      "text": "Candidate for B.A. degree; E.B.L. S. '17-'21; Les Huboux '18-'21, President '21; Writing Club; Tennis Club; Y.W. C.A. Cabinet '19-'21; Assistant in French."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        889.036497360704,
+        1391.28,
+        1393.8740903225805,
+        1410.0
+      ],
+      "text": "HELENE DEMETRIOS CARANAGNOSTIS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1047.2371495601174,
+        1430.6399999999999,
+        1249.1331730205281,
+        1451.28
+      ],
+      "text": "Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        972.9160046920821,
+        1471.9199999999998,
+        1325.2099354838708,
+        1530.0
+      ],
+      "text": "Candidate for B. a. degree; Y. W. C. A. '18-\"21; Kappa Phi '20-\"21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        220.341262170088,
+        1601.28,
+        1391.9234041055718,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1508><x_0.8057><y_0.3977><class_Picture>\n\n<x_0.2158><y_0.4234>NORA LOUISE CABANISS<x_0.3721><y_0.432><class_Caption>\n\n<x_0.248><y_0.4406>Lockhart, Texas<x_0.3418><y_0.4492><class_Caption>\n\n<x_0.2041><y_0.4578>Candidate for B. A. degree; Y.W.C.A. '20-'21; Tennis Club '20-’21.<x_0.3848><y_0.4828><class_Caption>\n\n<x_0.415><y_0.468>MAUDE TERRY CAMPBELL<x_0.5947><y_0.4766><class_Caption>\n\n<x_0.4531><y_0.4852>Galveston, Texas<x_0.5566><y_0.4945><class_Caption>\n\n<x_0.415><y_0.5023>Candidate for B.A. degree; E.B.L. S. '17-'21; Les Huboux '18-'21, President '21; Writing Club; Tennis Club; Y.W. C.A. Cabinet '19-'21; Assistant in French.<x_0.5957><y_0.5547><class_Caption>\n\n<x_0.5459><y_0.5797>HELENE DEMETRIOS CARANAGNOSTIS<x_0.8047><y_0.5875><class_Caption>\n\n<x_0.627><y_0.5961>Galveston, Texas<x_0.7305><y_0.6047><class_Caption>\n\n<x_0.5889><y_0.6133>Candidate for B. a. degree; Y. W. C. A. '18-\"21; Kappa Phi '20-\"21.<x_0.7695><y_0.6375><class_Caption>\n\n<x_0.2031><y_0.6672><x_0.8037><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.1912886798381805,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 51,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

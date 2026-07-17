@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        563.9928000000001,
+        268.08,
+        1226.8940571428573,
+        331.92
+      ],
+      "text": "THE GABLES, Inc."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        539.2169142857142,
+        423.84000000000003,
+        1255.571657142857,
+        618.7199999999999
+      ],
+      "text": "A DRUG STORE WITH THE ATMOSPHERE OF HOME CORDIALITY FEATURING MERCHANDISE OF THE BEST QUALITY"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        562.0419428571429,
+        720.0,
+        1230.7957714285715,
+        785.52
+      ],
+      "text": "THE GABLES, Inc"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        727.6697142857143,
+        877.4399999999999,
+        1057.3645714285715,
+        922.5600000000001
+      ],
+      "text": "Drugs - Confections"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        299.06639999999993,
+        1005.12,
+        542.9235428571428,
+        1036.8
+      ],
+      "text": "3100 Main Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1133.6430857142857,
+        1003.1999999999999,
+        1493.5762285714286,
+        1038.72
+      ],
+      "text": "Phones Hadley 2100-2500"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        803.9482285714287,
+        1304.8799999999999,
+        910.6601142857143,
+        1406.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        899.1500571428571,
+        1364.8799999999999,
+        1331.6550857142856,
+        1419.3600000000001
+      ],
+      "text": "ur plant is thoroughly"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        459.23177142857145,
+        1430.6399999999999,
+        1341.2142857142858,
+        1670.64
+      ],
+      "text": "equipped for the complete printing of newspapers, publications and circulars. Our stereotyping foundry is the largest in the South."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        685.9213714285715,
+        1756.8,
+        1108.8672000000001,
+        1811.2800000000002
+      ],
+      "text": "Composition Service"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        424.89668571428564,
+        1899.36,
+        1369.6968,
+        1951.92
+      ],
+      "text": "WESTERN NEWSPAPER UNION"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        722.0122285714286,
+        1995.1200000000001,
+        1070.6304,
+        2030.6399999999999
+      ],
+      "text": "F. A. HANNAH, Manager"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        302.96811428571425,
+        2109.36,
+        590.5244571428572,
+        2143.2
+      ],
+      "text": "1312 Walker Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1373.5985142857144,
+        2107.44,
+        1491.6253714285715,
+        2133.84
+      ],
+      "text": "Houston"
+    }
+  ],
+  "raw_text": "<x_0.3516><y_0.1117>THE GABLES, Inc.<x_0.6914><y_0.1383><class_Title>\n\n<x_0.3389><y_0.1766>A DRUG STORE WITH THE ATMOSPHERE OF HOME CORDIALITY FEATURING MERCHANDISE OF THE BEST QUALITY<x_0.7061><y_0.2578><class_Caption>\n\n<x_0.3506><y_0.3>THE GABLES, Inc<x_0.6934><y_0.3273><class_Title>\n\n<x_0.4355><y_0.3656>Drugs - Confections<x_0.6045><y_0.3844><class_Caption>\n\n<x_0.2158><y_0.4188>3100 Main Street<x_0.3408><y_0.432><class_Caption>\n\n<x_0.6436><y_0.418>Phones Hadley 2100-2500<x_0.8281><y_0.4328><class_Caption>\n\n<x_0.4746><y_0.5437><x_0.5293><y_0.5859><class_Picture>\n\n<x_0.5234><y_0.5687>ur plant is thoroughly<x_0.7451><y_0.5914><class_Text>\n\n<x_0.2979><y_0.5961>equipped for the complete printing of newspapers, publications and circulars. Our stereotyping foundry is the largest in the South.<x_0.75><y_0.6961><class_Text>\n\n<x_0.4141><y_0.732>Composition Service<x_0.6309><y_0.7547><class_Section-header>\n\n<x_0.2803><y_0.7914>WESTERN NEWSPAPER UNION<x_0.7646><y_0.8133><class_Text>\n\n<x_0.4326><y_0.8313>F. A. HANNAH, Manager<x_0.6113><y_0.8461><class_Caption>\n\n<x_0.2178><y_0.8789>1312 Walker Avenue<x_0.3652><y_0.893><class_Caption>\n\n<x_0.7666><y_0.8781>Houston<x_0.8271><y_0.8891><class_Caption>",
+  "elapsed_sec": 2.0138054192066193,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 310,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

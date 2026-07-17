@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.0879644444445,
+        371.28000000000003,
+        1465.0639644444445,
+        1083.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        687.75872,
+        1151.28,
+        1072.6077155555556,
+        1228.0800000000002
+      ],
+      "text": "The Rice Owl"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        661.0358044444445,
+        1254.48,
+        1074.5582933333333,
+        1288.08
+      ],
+      "text": "\"Thundering down the ages\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        685.8081422222222,
+        1333.2,
+        1083.9210666666668,
+        1361.2800000000002
+      ],
+      "text": "BOARD OF MANAGERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.98912,
+        1393.2,
+        1466.8194844444445,
+        1505.52
+      ],
+      "text": "Robb M. Winsborough, '23, Editor in Chief\nJ. Hearne Hughes, '23. Business Mgr. Theodore A. Flaxman, '23 Art Editor\nArt Contributor, John C. Tidden, Faculty"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        360.2567111111111,
+        1530.0,
+        1383.1396977777777,
+        1604.8799999999999
+      ],
+      "text": "Art Fledglings\nJack Glenn, '25 Joel Rosen, '26 Joe Heyck, '26 Ruth Young, '24"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.03854222222225,
+        1629.36,
+        1463.1133866666667,
+        1741.92
+      ],
+      "text": "Literary Fledglings\nJoe Kelsey, '24 W. M. Darling, '24 F. W. Vaughn, '25 J. Muench, '26\nW. N. Barnes, '26 Hazel Cannan, '25 Robert Morris, '25 Ben Mitchell, '24"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        543.025848888889,
+        1768.0800000000002,
+        1200.1755022222221,
+        1841.28
+      ],
+      "text": "Advertising Assistants\nArthur Fields Heard, '24 H. W. Pye, '26"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        720.1383111111112,
+        1867.44,
+        1019.1618844444445,
+        1933.2
+      ],
+      "text": "Alumnus Contributor\nL. Ehrenfeld"
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.1547><x_0.8184><y_0.4516><class_Picture>\n\n<x_0.4199><y_0.4797>The Rice Owl<x_0.6172><y_0.5117><class_Title>\n\n<x_0.4062><y_0.5227>\"Thundering down the ages\"<x_0.6182><y_0.5367><class_Text>\n\n<x_0.4189><y_0.5555>BOARD OF MANAGERS<x_0.623><y_0.5672><class_Section-header>\n\n<x_0.2129><y_0.5805>Robb M. Winsborough, '23, Editor in Chief\nJ. Hearne Hughes, '23. Business Mgr. Theodore A. Flaxman, '23 Art Editor\nArt Contributor, John C. Tidden, Faculty<x_0.8193><y_0.6273><class_Text>\n\n<x_0.252><y_0.6375>Art Fledglings\nJack Glenn, '25 Joel Rosen, '26 Joe Heyck, '26 Ruth Young, '24<x_0.7764><y_0.6687><class_Text>\n\n<x_0.2119><y_0.6789>Literary Fledglings\nJoe Kelsey, '24 W. M. Darling, '24 F. W. Vaughn, '25 J. Muench, '26\nW. N. Barnes, '26 Hazel Cannan, '25 Robert Morris, '25 Ben Mitchell, '24<x_0.8174><y_0.7258><class_Text>\n\n<x_0.3457><y_0.7367>Advertising Assistants\nArthur Fields Heard, '24 H. W. Pye, '26<x_0.6826><y_0.7672><class_Text>\n\n<x_0.4365><y_0.7781>Alumnus Contributor\nL. Ehrenfeld<x_0.5898><y_0.8055><class_Text>",
+  "elapsed_sec": 1.9660909175872803,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 188,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

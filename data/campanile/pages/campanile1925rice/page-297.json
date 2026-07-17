@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        434.6553040511727,
+        133.2,
+        931.7621174129354,
+        181.92000000000002
+      ],
+      "text": "# dapare"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        82.25357327647477,
+        466.8,
+        1259.3962666666666,
+        886.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        545.0368090973702,
+        935.52,
+        798.368213788202,
+        973.2
+      ],
+      "text": "## DEDICATION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        84.2037765458422,
+        1016.16,
+        1263.1016528784648,
+        1871.28
+      ],
+      "text": "Vanity with her thumb to her nose condescendingly dedicates this to the insignificant ones who are not of sufficient importance to find petty personalities herein mentioned; to the pessimistic ones who view the world through a crystal of a certain substance; to the busy ones who fume and fret over their own petty conceits; to the malicious ones who vomit on their neighbor's doorsteps and laugh at their wrath; to the intellectual ones who mutilate themselves and throw their viscera at mankind; to the unsophisticated ones who stand in need of blotters to dry the back of their ears; to the mathematical ones who put two and two together to get the square root of seven; to the athletic ones who find themselves the reason for the creation and the operation of the universe; to the dogmatic ones who inhale their own foul breath and call it sweet; to the important ones who gesture before the mirror of their own self-satisfaction; to the evil-minded ones who live in a world of unspeakables, unmentionables, and indiscretions; to the pure minded ones who firmly believe that the stork is responsible for the crowded condition of the subways; to the easy going ones who ask for no more than milk-sop and get no more than pap; to the dictatorial ones who would organize the orgasms and hyper-phenations of their fellows according to their own schedules; to the knowing ones who flounder smugly about in the depth of their own ignorance; to the sensual ones who ballyhoo their beauties in the Sallyport; to the critical ones who wash their ears in dirt and hawk at others for using filthy towels; and, in conclusion, to those obtuse ones who cannot see that they are herein classified."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1350.665779673063,
+        135.12,
+        1529.694439800995,
+        2257.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2998><y_0.0555># dapare<x_0.5547><y_0.0758><class_Page-header>\n\n<x_0.1191><y_0.1945><x_0.7227><y_0.3695><class_Picture>\n\n<x_0.3564><y_0.3898>## DEDICATION<x_0.4863><y_0.4055><class_Section-header>\n\n<x_0.1201><y_0.4234>Vanity with her thumb to her nose condescendingly dedicates this to the insignificant ones who are not of sufficient importance to find petty personalities herein mentioned; to the pessimistic ones who view the world through a crystal of a certain substance; to the busy ones who fume and fret over their own petty conceits; to the malicious ones who vomit on their neighbor's doorsteps and laugh at their wrath; to the intellectual ones who mutilate themselves and throw their viscera at mankind; to the unsophisticated ones who stand in need of blotters to dry the back of their ears; to the mathematical ones who put two and two together to get the square root of seven; to the athletic ones who find themselves the reason for the creation and the operation of the universe; to the dogmatic ones who inhale their own foul breath and call it sweet; to the important ones who gesture before the mirror of their own self-satisfaction; to the evil-minded ones who live in a world of unspeakables, unmentionables, and indiscretions; to the pure minded ones who firmly believe that the stork is responsible for the crowded condition of the subways; to the easy going ones who ask for no more than milk-sop and get no more than pap; to the dictatorial ones who would organize the orgasms and hyper-phenations of their fellows according to their own schedules; to the knowing ones who flounder smugly about in the depth of their own ignorance; to the sensual ones who ballyhoo their beauties in the Sallyport; to the critical ones who wash their ears in dirt and hawk at others for using filthy towels; and, in conclusion, to those obtuse ones who cannot see that they are herein classified.<x_0.7246><y_0.7797><class_Text>\n\n<x_0.7695><y_0.0563><x_0.8613><y_0.9406><class_Picture>",
+  "elapsed_sec": 4.21553447842598,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 297,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

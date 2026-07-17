@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        483.8888546863989,
+        346.79999999999995,
+        1046.058648625793,
+        405.12
+      ],
+      "text": "The Rice Institute"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        367.5913200845666,
+        491.28,
+        1168.0149558844257,
+        521.28
+      ],
+      "text": "EDGAR ODELL LOYETT.....President"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        630.626683579986,
+        622.5600000000001,
+        893.4669169837913,
+        886.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        472.3761792811839,
+        1020.0,
+        1032.5946723044399,
+        1048.08
+      ],
+      "text": "THE BOARD OF TRUSTEES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        365.64001916842847,
+        1078.08,
+        1164.1123540521494,
+        1110.0
+      ],
+      "text": "James Addison Baker.....Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        365.64001916842847,
+        1136.16,
+        1162.1610531360113,
+        1171.92
+      ],
+      "text": "William Marsh Rice, Jr.....Vice Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        365.64001916842847,
+        1194.48,
+        1164.1123540521494,
+        1228.0800000000002
+      ],
+      "text": "John Thaddeus Scott.....Vice Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        365.64001916842847,
+        1252.5600000000002,
+        1166.0636549682877,
+        1290.0
+      ],
+      "text": "Benjamin Botts Rice.....Secretary-Treasurer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        533.4518979563072,
+        1312.5600000000002,
+        834.53762931642,
+        1338.7199999999998
+      ],
+      "text": "Edgar Odell Lovett"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        533.4518979563072,
+        1370.64,
+        986.9342308668075,
+        1396.8
+      ],
+      "text": "Alexander Sessums Cleveland"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        535.4031988724455,
+        1428.72,
+        872.5879971811135,
+        1454.8799999999999
+      ],
+      "text": "Edward Andrew Peden"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        586.7224129668781,
+        1627.44,
+        939.3224885130373,
+        1980.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3213><y_0.1445>The Rice Institute<x_0.6094><y_0.1688><class_Title>\n\n<x_0.2617><y_0.2047>EDGAR ODELL LOYETT.....President<x_0.6719><y_0.2172><class_Text>\n\n<x_0.3965><y_0.2594><x_0.5312><y_0.3695><class_Picture>\n\n<x_0.3154><y_0.425>THE BOARD OF TRUSTEES<x_0.6025><y_0.4367><class_Section-header>\n\n<x_0.2607><y_0.4492>James Addison Baker.....Chairman<x_0.6699><y_0.4625><class_List-item>\n\n<x_0.2607><y_0.4734>William Marsh Rice, Jr.....Vice Chairman<x_0.6689><y_0.4883><class_List-item>\n\n<x_0.2607><y_0.4977>John Thaddeus Scott.....Vice Chairman<x_0.6699><y_0.5117><class_List-item>\n\n<x_0.2607><y_0.5219>Benjamin Botts Rice.....Secretary-Treasurer<x_0.6709><y_0.5375><class_List-item>\n\n<x_0.3467><y_0.5469>Edgar Odell Lovett<x_0.501><y_0.5578><class_Text>\n\n<x_0.3467><y_0.5711>Alexander Sessums Cleveland<x_0.5791><y_0.582><class_Text>\n\n<x_0.3477><y_0.5953>Edward Andrew Peden<x_0.5205><y_0.6062><class_Text>\n\n<x_0.374><y_0.6781><x_0.5547><y_0.825><class_Picture>",
+  "elapsed_sec": 2.5657752752304077,
+  "image_size": [
+    1664,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 33,
+  "render_size": [
+    1664,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

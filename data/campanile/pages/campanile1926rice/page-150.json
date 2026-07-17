@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        684.1324764044944,
+        138.72,
+        973.5558292134833,
+        170.64
+      ],
+      "text": "# PEP PARADES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.9398561797753,
+        208.07999999999998,
+        1495.4540044943822,
+        785.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.21528988764047,
+        819.3599999999999,
+        1457.2282786516853,
+        870.0
+      ],
+      "text": "On the eve of a game, hundreds jam the Rice Hotel corner for a monster demonstration of enthusiasm"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        163.98956404494385,
+        982.56,
+        672.6257528089886,
+        1447.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        198.31470561797755,
+        1485.1200000000001,
+        632.6447640449438,
+        1565.52
+      ],
+      "text": "From the Rice Hotel balcony, Glenn shrieks a message of foot- ball fight—"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        988.7681078651685,
+        988.08,
+        1493.5037123595507,
+        1453.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1025.0435415730337,
+        1488.7199999999998,
+        1463.0791550561798,
+        1546.8
+      ],
+      "text": "--leading the gang in a series of yells"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.79073258426968,
+        1638.7199999999998,
+        1491.553420224719,
+        2165.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        343.0263820224719,
+        2182.56,
+        1316.4171865168537,
+        2214.48
+      ],
+      "text": "\"Main and Lamar, 7:30\"--the long line assembles for a pep parade"
+    }
+  ],
+  "raw_text": "<x_0.4229><y_0.0578># PEP PARADES<x_0.5713><y_0.0711><class_Title>\n\n<x_0.1572><y_0.0867><x_0.8389><y_0.3273><class_Picture>\n\n<x_0.1758><y_0.3414>On the eve of a game, hundreds jam the Rice Hotel corner for a monster demonstration of enthusiasm<x_0.8193><y_0.3625><class_Text>\n\n<x_0.1562><y_0.4094><x_0.417><y_0.6031><class_Picture>\n\n<x_0.1738><y_0.6188>From the Rice Hotel balcony, Glenn shrieks a message of foot- ball fight—<x_0.3965><y_0.6523><class_Caption>\n\n<x_0.5791><y_0.4117><x_0.8379><y_0.6055><class_Picture>\n\n<x_0.5977><y_0.6203>--leading the gang in a series of yells<x_0.8223><y_0.6445><class_Caption>\n\n<x_0.1602><y_0.6828><x_0.8369><y_0.9023><class_Picture>\n\n<x_0.248><y_0.9094>\"Main and Lamar, 7:30\"--the long line assembles for a pep parade<x_0.7471><y_0.9227><class_Caption>",
+  "elapsed_sec": 1.2685482800006866,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 150,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

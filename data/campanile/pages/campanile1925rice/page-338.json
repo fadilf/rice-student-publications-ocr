@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        899.3887431414357,
+        541.92,
+        1398.250739445629,
+        896.16
+      ],
+      "text": "# Rice Students Demand Stylish Clothes!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        943.0732963752665,
+        1089.3600000000001,
+        1333.5039909026298,
+        1130.64
+      ],
+      "text": "\"_All College Men Do_\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        691.6920949538023,
+        1344.48,
+        1392.5951499644634,
+        1513.1999999999998
+      ],
+      "text": "You'll always find the new styles as worn by smart dressers among college men at Sakowitz Bros."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        783.1566282871357,
+        1591.92,
+        1295.4750271499645,
+        1702.5600000000002
+      ],
+      "text": "Clothes, Hats, Shoes and Furnishings"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        419.44371855010655,
+        1901.28,
+        1190.7491115849325,
+        2026.8000000000002
+      ],
+      "text": "Sakowitz Bros."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        613.6839641791045,
+        2053.2000000000003,
+        998.459069225302,
+        2079.3599999999997
+      ],
+      "text": "On Main Street at Preston"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        187.1745091684435,
+        2289.36,
+        238.4648551528074,
+        2319.36
+      ],
+      "text": "[4]"
+    }
+  ],
+  "raw_text": "<x_0.5381><y_0.2258># Rice Students Demand Stylish Clothes!<x_0.7939><y_0.3734><class_Title>\n\n<x_0.5605><y_0.4539>\"_All College Men Do_\"<x_0.7607><y_0.4711><class_Caption>\n\n<x_0.4316><y_0.5602>You'll always find the new styles as worn by smart dressers among college men at Sakowitz Bros.<x_0.791><y_0.6305><class_Text>\n\n<x_0.4785><y_0.6633>Clothes, Hats, Shoes and Furnishings<x_0.7412><y_0.7094><class_Caption>\n\n<x_0.292><y_0.7922>Sakowitz Bros.<x_0.6875><y_0.8445><class_Caption>\n\n<x_0.3916><y_0.8555>On Main Street at Preston<x_0.5889><y_0.8664><class_Caption>\n\n<x_0.1729><y_0.9539>[4]<x_0.1992><y_0.9664><class_Page-footer>",
+  "elapsed_sec": 1.8870267271995544,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 338,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

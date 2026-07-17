@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        191.8612434017595,
+        395.52,
+        1363.4433853372434,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        199.46891964809384,
+        1050.0,
+        490.9014404692082,
+        1068.72
+      ],
+      "text": "**OTTO JOHN LOTTMAN**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.3303296187683,
+        1091.28,
+        433.74633431085044,
+        1110.0
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        170.7938322580645,
+        1130.64,
+        521.3321454545455,
+        1151.28
+      ],
+      "text": "Candidate for B. A. degree;"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        588.0456140762464,
+        1226.16,
+        938.5839272727274,
+        1243.2
+      ],
+      "text": "LOLA TAYLOR KENNERLY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        677.5821114369502,
+        1265.52,
+        850.9981161290323,
+        1286.16
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        586.0949278592375,
+        1306.8,
+        936.6332410557185,
+        1385.52
+      ],
+      "text": "Candidate for B. **A** degree; E.B. L.S. '20-'21; Tennis Club, Secretary '20-\"21; Y. W. C.A.; Les Hiboux '21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1010.9543859237538,
+        1327.44,
+        1361.4926991202346,
+        1346.1599999999999
+      ],
+      "text": "HENRY MALCOLM LOVETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1100.4908832844576,
+        1366.8,
+        1273.9068879765396,
+        1387.4399999999998
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1010.9543859237538,
+        1406.1599999999999,
+        1359.542012903226,
+        1571.28
+      ],
+      "text": "Candidate for B. a. degree; Les Hibonx '17-'19; Y. M.C. A. '17-\"21; Class Secretary '19; Honor Council '20-''21; Junior Prom Committee '20; Final Ball Committee '20-21; Basketball '19, '20, '21, Captain '21; Idlers, President '21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        197.51823343108506,
+        1621.9199999999998,
+        1355.835709090909,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1885><y_0.1648><x_0.7891><y_0.4086><class_Picture>\n\n<x_0.1924><y_0.4375>**OTTO JOHN LOTTMAN**<x_0.3418><y_0.4453><class_Section-header>\n\n<x_0.2236><y_0.4547>Houston, Texas<x_0.3125><y_0.4625><class_Text>\n\n<x_0.1777><y_0.4711>Candidate for B. A. degree;<x_0.3574><y_0.4797><class_Text>\n\n<x_0.3916><y_0.5109>LOLA TAYLOR KENNERLY<x_0.5713><y_0.518><class_Section-header>\n\n<x_0.4375><y_0.5273>Houston, Texas<x_0.5264><y_0.5359><class_Text>\n\n<x_0.3906><y_0.5445>Candidate for B. **A** degree; E.B. L.S. '20-'21; Tennis Club, Secretary '20-\"21; Y. W. C.A.; Les Hiboux '21.<x_0.5703><y_0.5773><class_Text>\n\n<x_0.6084><y_0.5531>HENRY MALCOLM LOVETT<x_0.7881><y_0.5609><class_Section-header>\n\n<x_0.6543><y_0.5695>Houston, Texas<x_0.7432><y_0.5781><class_Text>\n\n<x_0.6084><y_0.5859>Candidate for B. a. degree; Les Hibonx '17-'19; Y. M.C. A. '17-\"21; Class Secretary '19; Honor Council '20-''21; Junior Prom Committee '20; Final Ball Committee '20-21; Basketball '19, '20, '21, Captain '21; Idlers, President '21.<x_0.7871><y_0.6547><class_Text>\n\n<x_0.1914><y_0.6758><x_0.7852><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 60,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

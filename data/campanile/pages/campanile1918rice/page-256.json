@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        302.62615362931643,
+        358.08,
+        1372.8565423537702,
+        436.8
+      ],
+      "text": "HUBBELL-SLACK & CO."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        436.0149265680056,
+        631.92,
+        1241.6129105003524,
+        703.1999999999999
+      ],
+      "text": "COTTON EXPORTERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        300.6760253699789,
+        913.2,
+        1374.806670613108,
+        976.8
+      ],
+      "text": "Houston - - - -- Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.59865257223396,
+        1170.0,
+        1416.7344281888652,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        298.920909936575,
+        1995.1200000000001,
+        915.9414911909796,
+        2056.8
+      ],
+      "text": "L. LECHENGER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        300.6760253699789,
+        2068.08,
+        615.0367007751937,
+        2096.16
+      ],
+      "text": "415 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        991.9964933051444,
+        1991.28,
+        1374.806670613108,
+        2100.0
+      ],
+      "text": "The South's Most Wonderful Jewelry Store HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        77.9713781536293,
+        76.8,
+        1599.6564589147285,
+        2311.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2285><y_0.1492>HUBBELL-SLACK & CO.<x_0.7773><y_0.182><class_Title>\n\n<x_0.2969><y_0.2633>COTTON EXPORTERS<x_0.71><y_0.293><class_Section-header>\n\n<x_0.2275><y_0.3805>Houston - - - -- Texas<x_0.7783><y_0.407><class_Caption>\n\n<x_0.209><y_0.4875><x_0.7998><y_0.8211><class_Picture>\n\n<x_0.2266><y_0.8313>L. LECHENGER<x_0.543><y_0.857><class_Caption>\n\n<x_0.2275><y_0.8617>415 MAIN STREET<x_0.3887><y_0.8734><class_Caption>\n\n<x_0.582><y_0.8297>The South's Most Wonderful Jewelry Store HOUSTON, TEXAS<x_0.7783><y_0.875><class_Caption>\n\n<x_0.1133><y_0.032><x_0.8936><y_0.9633><class_Picture>",
+  "elapsed_sec": 9.022309422492981,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

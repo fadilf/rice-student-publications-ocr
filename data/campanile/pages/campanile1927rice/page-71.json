@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        764.6513301435407,
+        223.2,
+        842.8712727272728,
+        270.0
+      ],
+      "text": "'27"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        322.56,
+        1398.9936076555025,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        376.08742583732055,
+        890.64,
+        619.9151770334928,
+        954.48
+      ],
+      "text": "BRIAN HOLDEN<br> _Mexico City, Mex._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.79322488038284,
+        960.0,
+        772.4538181818182,
+        1040.6399999999999
+      ],
+      "text": "Candidate for B.S. in Ch.E.; Engineering Society '24-'27; Rally Club '27; Student Council '26-'27; Hall Committee '27."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        959.1283444976075,
+        888.72,
+        1288.5884019138755,
+        948.7199999999999
+      ],
+      "text": "CLAUDE EDGAR HOOTON<br> _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        848.528076555024,
+        961.92,
+        1400.9442296650718,
+        1119.36
+      ],
+      "text": "Candidate for B. S. in Arch.; Track '26; R Association; Band '24-’26; Art Editor of Owl '26; Les Hiboux; Dramatic Club, Publicity Manager '25; Architectural Society, Vice President '27; Junior Prom Committee '26; Final Ball Committee '27; R and Quill."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        370.4306220095694,
+        1306.8,
+        621.8657990430622,
+        1368.72
+      ],
+      "text": "JAMES H. Hunter<br> _Waxahachie_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.03766507177033,
+        1378.0800000000002,
+        770.5031961722487,
+        1458.72
+      ],
+      "text": "Candidate for B. s. in E. E.; Bachelor of Arts (T.C.U.) '25; A.I.E.E.; Engineering society '27, Treasurer '27; Band '26-’27."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1021.9383732057415,
+        1308.72,
+        1225.7783732057417,
+        1366.8
+      ],
+      "text": "EMILY HUTSON<br> **_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        852.4293205741626,
+        1376.16,
+        1397.23804784689,
+        1456.8
+      ],
+      "text": "Candidate for B. A. Degree; Writing Club '24- '27; Dramatic Club '26-\"27; Assistant in English '25-\"27."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        1543.2,
+        1395.2874258373206,
+        2017.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4521><y_0.093>'27<x_0.4922><y_0.1125><class_Page-header>\n\n<x_0.1748><y_0.1344><x_0.7773><y_0.3352><class_Picture>\n\n<x_0.2529><y_0.3711>BRIAN HOLDEN<br> _Mexico City, Mex._<x_0.3779><y_0.3977><class_Section-header>\n\n<x_0.1738><y_0.4>Candidate for B.S. in Ch.E.; Engineering Society '24-'27; Rally Club '27; Student Council '26-'27; Hall Committee '27.<x_0.4561><y_0.4336><class_Text>\n\n<x_0.5518><y_0.3703>CLAUDE EDGAR HOOTON<br> _Houston_<x_0.7207><y_0.3953><class_Section-header>\n\n<x_0.4951><y_0.4008>Candidate for B. S. in Arch.; Track '26; R Association; Band '24-’26; Art Editor of Owl '26; Les Hiboux; Dramatic Club, Publicity Manager '25; Architectural Society, Vice President '27; Junior Prom Committee '26; Final Ball Committee '27; R and Quill.<x_0.7783><y_0.4664><class_Text>\n\n<x_0.25><y_0.5445>JAMES H. Hunter<br> _Waxahachie_<x_0.3789><y_0.5703><class_Section-header>\n\n<x_0.1729><y_0.5742>Candidate for B. s. in E. E.; Bachelor of Arts (T.C.U.) '25; A.I.E.E.; Engineering society '27, Treasurer '27; Band '26-’27.<x_0.4551><y_0.6078><class_Text>\n\n<x_0.584><y_0.5453>EMILY HUTSON<br> **_Houston_<x_0.6885><y_0.5695><class_Section-header>\n\n<x_0.4971><y_0.5734>Candidate for B. A. Degree; Writing Club '24- '27; Dramatic Club '26-\"27; Assistant in English '25-\"27.<x_0.7764><y_0.607><class_Text>\n\n<x_0.1748><y_0.643><x_0.7754><y_0.8406><class_Picture>",
+  "elapsed_sec": 1.2853939235210419,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 71,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

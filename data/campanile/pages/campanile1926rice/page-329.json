@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        233.31988873435327,
+        86.16,
+        1332.6950653685674,
+        157.44000000000003
+      ],
+      "text": "69 Rice Insbibile 20"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        191.37389707927676,
+        204.48,
+        1334.6460417246174,
+        307.44
+      ],
+      "text": "IT IS INTERESTING TO OBSERVE that-"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        227.66205730180803,
+        309.35999999999996,
+        703.8953858136301,
+        870.0
+      ],
+      "text": "<x_0.7715><class_Picture>\n\n<x_0.1865><y_0.3227>ED HERTZBERG IS LOSING HIS APPETITE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.8214386648121,
+        740.64,
+        1328.7931126564674,
+        871.9200000000001
+      ],
+      "text": "\"MORBID MAX\" COSTOCK HATES SCANDAL TRIALS..."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.49346536856746,
+        909.36,
+        648.682754937413,
+        1511.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        679.117986091794,
+        907.4399999999999,
+        1342.254849513213,
+        1507.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.88465757997218,
+        1509.3600000000001,
+        1365.0812728789986,
+        2017.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0359>69 Rice Insbibile 20<x_0.751><y_0.0656><class_Title>\n\n<x_0.166><y_0.0852>IT IS INTERESTING TO OBSERVE that-<x_0.752><y_0.1281><class_Text>\n\n<x_0.1846><y_0.1289><x_0.7715><class_Picture>\n\n<x_0.1865><y_0.3227>ED HERTZBERG IS LOSING HIS APPETITE<x_0.4287><y_0.3625><class_Caption>\n\n<x_0.5322><y_0.3086>\"MORBID MAX\" COSTOCK HATES SCANDAL TRIALS...<x_0.749><y_0.3633><class_Caption>\n\n<x_0.1758><y_0.3789><x_0.4004><y_0.6297><class_Picture>\n\n<x_0.416><y_0.3781><x_0.7559><y_0.6281><class_Picture>\n\n<x_0.1719><y_0.6289><x_0.7676><y_0.8406><class_Picture>",
+  "elapsed_sec": 2.5692299902439117,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 329,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

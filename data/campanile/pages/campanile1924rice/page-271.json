@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        196.22376051318605,
+        305.52,
+        1388.8818246614399,
+        658.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        504.8750049893086,
+        810.0,
+        1080.2305801853172,
+        858.72
+      ],
+      "text": "Rice 70, Southwestern 39"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        913.2,
+        1390.832843905916,
+        986.16
+      ],
+      "text": "The Rice track team in an exceedingly slow meet trimmed the Southwestern Pirates by the overwhelming score of 70 to 39."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.56580470420528,
+        993.84,
+        1392.783863150392,
+        1106.1599999999999
+      ],
+      "text": "With practically no opposition the Owls made the poorest showing of the year, with Goss and Coleman on the sick list the OWL cinder flyers seemed to lack the accustomed punch."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        1113.84,
+        1392.783863150392,
+        1265.52
+      ],
+      "text": "In the 100 and 220-yard dashes \"Sammie\" F tch took two firsts. Stancliff, as usual, took his two firsts in the shot put and discus throw. \"Maggie\" McGee pulled a sensational stunt in the high hurdles by winning his event after his leg went back on him, by skipping and hopping to the finish."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        1273.1999999999998,
+        1394.7348823948682,
+        1428.72
+      ],
+      "text": "\"Cap\" Goodwin also pulled a surprise when he won first place in the pole vault, while Charlie Swartz and Stancliff tied for second honors. Watt running his accustomed steady pace won the 440 race in pretty style. Fitch and Stancliff were high point men in this meet."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.27274126870986,
+        1593.8400000000001,
+        1388.8818246614399,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.1273><x_0.79><y_0.2742><class_Picture>\n\n<x_0.3369><y_0.3375>Rice 70, Southwestern 39<x_0.6318><y_0.3578><class_Title>\n\n<x_0.1768><y_0.3805>The Rice track team in an exceedingly slow meet trimmed the Southwestern Pirates by the overwhelming score of 70 to 39.<x_0.791><y_0.4109><class_Text>\n\n<x_0.1758><y_0.4141>With practically no opposition the Owls made the poorest showing of the year, with Goss and Coleman on the sick list the OWL cinder flyers seemed to lack the accustomed punch.<x_0.792><y_0.4609><class_Text>\n\n<x_0.1768><y_0.4641>In the 100 and 220-yard dashes \"Sammie\" F tch took two firsts. Stancliff, as usual, took his two firsts in the shot put and discus throw. \"Maggie\" McGee pulled a sensational stunt in the high hurdles by winning his event after his leg went back on him, by skipping and hopping to the finish.<x_0.792><y_0.5273><class_Text>\n\n<x_0.1768><y_0.5305>\"Cap\" Goodwin also pulled a surprise when he won first place in the pole vault, while Charlie Swartz and Stancliff tied for second honors. Watt running his accustomed steady pace won the 440 race in pretty style. Fitch and Stancliff were high point men in this meet.<x_0.793><y_0.5953><class_Text>\n\n<x_0.1777><y_0.6641><x_0.79><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.6866967976093292,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 271,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

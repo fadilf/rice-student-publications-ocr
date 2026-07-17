@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 347,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1685,
+        2400
+      ],
+      "text": "Great Southern Life Insurance\nCompany\nHOUSTON, TEXAS\n\nASSETS - - - - - - - - - - - - $ 25,585,901.09\nInsurance in Force - - - - - - - - - 190,073,751.00\nSurplus Protection to Policy Holders - - - - - 3,766,153.31\n"
+    }
+  ],
+  "raw_text": "Great Southern Life Insurance\nCompany\nHOUSTON, TEXAS\n\nASSETS - - - - - - - - - - - - $ 25,585,901.09\nInsurance in Force - - - - - - - - - 190,073,751.00\nSurplus Protection to Policy Holders - - - - - 3,766,153.31\n",
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

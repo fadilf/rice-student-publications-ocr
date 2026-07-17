@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        201.96656551724138,
+        354.48,
+        1448.0041931034482,
+        562.56
+      ],
+      "text": "# Electricity"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        354.33158620689653,
+        607.4399999999999,
+        1343.241048275862,
+        663.84
+      ],
+      "text": "WHEN AND WHERE YOU WANT IT!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.4503724137931,
+        714.48,
+        1240.2337103448274,
+        1396.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.4071724137931,
+        1451.28,
+        1444.1024,
+        1657.44
+      ],
+      "text": "Is your home so arranged that you are getting the best service from this wonderful servant of man kind?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        400.1776551724138,
+        1721.28,
+        1230.6743172413794,
+        1781.28
+      ],
+      "text": "Let our experts advise with you."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.74295172413792,
+        1854.48,
+        1413.6684137931034,
+        2023.1999999999998
+      ],
+      "text": "HOUSTON LIGHTING & POWER COMPANY."
+    }
+  ],
+  "raw_text": "<x_0.1504><y_0.1477># Electricity<x_0.7891><y_0.2344><class_Title>\n\n<x_0.2285><y_0.2531>WHEN AND WHERE YOU WANT IT!<x_0.7354><y_0.2766><class_Section-header>\n\n<x_0.2383><y_0.2977><x_0.6826><y_0.582><class_Picture>\n\n<x_0.1455><y_0.6047>Is your home so arranged that you are getting the best service from this wonderful servant of man kind?<x_0.7871><y_0.6906><class_Text>\n\n<x_0.252><y_0.7172>Let our experts advise with you.<x_0.6777><y_0.7422><class_Text>\n\n<x_0.1631><y_0.7727>HOUSTON LIGHTING & POWER COMPANY.<x_0.7715><y_0.843><class_Text>",
+  "elapsed_sec": 1.505646973848343,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 337,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

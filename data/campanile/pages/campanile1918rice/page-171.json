@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        306.52641014799156,
+        1042.56,
+        336.9484109936575,
+        1329.36
+      ],
+      "text": "\"B\" COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        382.5814122621565,
+        1297.4399999999998,
+        399.74254094432695,
+        1438.08
+      ],
+      "text": "G. C. Wheeler"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        384.53154052149404,
+        931.92,
+        403.6427974630021,
+        1010.64
+      ],
+      "text": "_Cash_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        411.24829767441867,
+        1620.0,
+        432.11467004933047,
+        1929.36
+      ],
+      "text": "T. S. Simons, _First Lieutenant_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        447.32567047216355,
+        845.52,
+        468.3870556730091,
+        1419.3600000000001
+      ],
+      "text": "_Sergeants:_ A. L. Thomas, C. H. Atkinson, J. L. Mears,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        477.9426841437633,
+        555.12,
+        502.70931303735034,
+        1642.56
+      ],
+      "text": "_Corporals:_ E. H. McFarland, W. A. Neyland, J. A. Trigg, M. S. Hewood, I. C. Lawler, H. E. Brevard"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        414.95354136716,
+        457.44,
+        437.96505482734324,
+        823.2
+      ],
+      "text": "W. M. Siratford, _Second Lieutenant_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        514.0200569415081,
+        330.0,
+        1214.8961533474278,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1230.1071537702608,
+        369.36,
+        1332.8789130373502,
+        2025.12
+      ],
+      "text": "**LEFT TO RIGHT--STANDING: SIMONS, HULSEY, BENSON, HENLEY, HARPHAM, FATYM, CHAMBERLAIN, DENNIS, CUNNINGHAM, HIGGINSON, TUCKER, JOHNSON, ANDERSON, TRIGG,<br> WHELEER, SHADER, DELBERTO, HENRY, WHITEDHOUSE, LIPSIZ, REEVES, RUTERSDORF, HUMASON, STILL, MADOREY, DENNY, HYNDMAN, DAMIANI.<br> KNEELING: ATKINSON, HARLAN, WARD, MCFARLAND, DEAHNA, THOMAS, MEARS, HEWOOD, NEYLAND, M-KINNEY, BARNETI, CASON, HUGUSTON, LOVELADY, HILLYER, BOLTON, TAYLOR, HARDIN, EVANS, ROCKA-FELOW, LAWLER, WAJTRIP, THTON, BROUGHET, BREVARD, LEVERTON"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        34.093492318534196,
+        65.52000000000001,
+        1601.4115743481323,
+        2325.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.4344>\"B\" COMPANY<x_0.2461><y_0.5539><class_Title>\n\n<x_0.2695><y_0.5406>G. C. Wheeler<x_0.2783><y_0.5992><class_Text>\n\n<x_0.2705><y_0.3883>_Cash_<x_0.2803><y_0.4211><class_Caption>\n\n<x_0.2842><y_0.675>T. S. Simons, _First Lieutenant_<x_0.2949><y_0.8039><class_Text>\n\n<x_0.3027><y_0.3523>_Sergeants:_ A. L. Thomas, C. H. Atkinson, J. L. Mears,<x_0.3135><y_0.5914><class_Text>\n\n<x_0.3184><y_0.2313>_Corporals:_ E. H. McFarland, W. A. Neyland, J. A. Trigg, M. S. Hewood, I. C. Lawler, H. E. Brevard<x_0.3311><y_0.6844><class_Text>\n\n<x_0.2861><y_0.1906>W. M. Siratford, _Second Lieutenant_<x_0.2979><y_0.343><class_Text>\n\n<x_0.3369><y_0.1375><x_0.6963><y_0.8539><class_Picture>\n\n<x_0.7041><y_0.1539>**LEFT TO RIGHT--STANDING: SIMONS, HULSEY, BENSON, HENLEY, HARPHAM, FATYM, CHAMBERLAIN, DENNIS, CUNNINGHAM, HIGGINSON, TUCKER, JOHNSON, ANDERSON, TRIGG,<br> WHELEER, SHADER, DELBERTO, HENRY, WHITEDHOUSE, LIPSIZ, REEVES, RUTERSDORF, HUMASON, STILL, MADOREY, DENNY, HYNDMAN, DAMIANI.<br> KNEELING: ATKINSON, HARLAN, WARD, MCFARLAND, DEAHNA, THOMAS, MEARS, HEWOOD, NEYLAND, M-KINNEY, BARNETI, CASON, HUGUSTON, LOVELADY, HILLYER, BOLTON, TAYLOR, HARDIN, EVANS, ROCKA-FELOW, LAWLER, WAJTRIP, THTON, BROUGHET, BREVARD, LEVERTON<x_0.7568><y_0.8438><class_Caption>\n\n<x_0.0908><y_0.0273><x_0.8945><y_0.9688><class_Picture>",
+  "elapsed_sec": 1.7974955141544342,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 171,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

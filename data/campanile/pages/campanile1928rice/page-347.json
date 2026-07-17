@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        184.74617142857144,
+        217.44,
+        1394.472685714286,
+        1633.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        504.8818285714285,
+        1753.2,
+        1087.7979428571427,
+        1801.92
+      ],
+      "text": "_EIDSON STUDIO_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        514.4410285714285,
+        1852.5600000000002,
+        1074.5321142857142,
+        1895.52
+      ],
+      "text": "Photographers for the Campanile"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        217.13040000000004,
+        1978.0800000000002,
+        1367.9410285714287,
+        2019.3600000000001
+      ],
+      "text": "Quick Commercial Service - Aerial, Architectural and Industrial"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        487.7142857142857,
+        2103.84,
+        1101.258857142857,
+        2141.28
+      ],
+      "text": "1014 Capitol Avenue Fairfax 3500"
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.0906><x_0.7773><y_0.6805><class_Picture>\n\n<x_0.3213><y_0.7305>_EIDSON STUDIO_<x_0.6201><y_0.7508><class_Caption>\n\n<x_0.3262><y_0.7719>Photographers for the Campanile<x_0.6133><y_0.7898><class_Caption>\n\n<x_0.1738><y_0.8242>Quick Commercial Service - Aerial, Architectural and Industrial<x_0.7637><y_0.8414><class_Caption>\n\n<x_0.3125><y_0.8766>1014 Capitol Avenue Fairfax 3500<x_0.627><y_0.8922><class_Page-footer>",
+  "elapsed_sec": 1.5551307499408722,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 347,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

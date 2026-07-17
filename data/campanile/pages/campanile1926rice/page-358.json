@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        442.85474937413073,
+        281.28,
+        1328.7931126564674,
+        1048.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        538.2574931849791,
+        1110.0,
+        1218.3678509040335,
+        1192.56
+      ],
+      "text": "SINE CERA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.0923037552156,
+        1235.52,
+        854.5107605006955,
+        1509.3600000000001
+      ],
+      "text": "W H E N Rome was in the height of her glory and the populace had its greatest appreciation for art, there were hundreds of sculptors engaged in creating beautiful statues for the civic temples of that great capital."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.0432801112657,
+        1511.2800000000002,
+        846.9019527121001,
+        1588.08
+      ],
+      "text": "So large was the demand for marble that blocks of perfect stone were"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.9942564673157,
+        1591.92,
+        713.4551699582754,
+        1783.2
+      ],
+      "text": "at a premium. Shrewd craftsmen learned to carve their works of art from less costly but flawed marble, filling the cracks and"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        928.6478620305982,
+        1237.4399999999998,
+        1477.4575109874825,
+        1346.1599999999999
+      ],
+      "text": "crevices with beeswax. Thus they obtained the price of perfect work."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        926.891983310153,
+        1357.44,
+        1475.5065346314327,
+        1548.72
+      ],
+      "text": "Honest sculptors, to guarantee purchasers of genuine value, labeled their statues _sine cera_, which is Latin for \"without wax\" & from that we have our modern word \"sincere.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        964.9360222531293,
+        1550.64,
+        1473.5555582753825,
+        1777.44
+      ],
+      "text": "So, too, does SWEENEY’s mark bear \"_Sine Cera_\" to assure all who come here to purchase that the articles they select are true to name and sound in value."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        745.8413774687065,
+        1631.28,
+        1026.0015821974966,
+        1966.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        378.08233435326844,
+        2025.12,
+        1389.8586726008346,
+        2073.84
+      ],
+      "text": "J J SWEENEY JE WELRY CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        380.03331070931847,
+        2100.0,
+        1387.9076962447846,
+        2126.16
+      ],
+      "text": "419 MAIN STREET CORNER PRAIRIE AVENUE"
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.1172><x_0.749><y_0.4367><class_Picture>\n\n<x_0.3438><y_0.4625>SINE CERA<x_0.6924><y_0.4969><class_Title>\n\n<x_0.2207><y_0.5148>W H E N Rome was in the height of her glory and the populace had its greatest appreciation for art, there were hundreds of sculptors engaged in creating beautiful statues for the civic temples of that great capital.<x_0.5059><y_0.6289><class_Text>\n\n<x_0.2217><y_0.6297>So large was the demand for marble that blocks of perfect stone were<x_0.502><y_0.6617><class_Text>\n\n<x_0.2227><y_0.6633>at a premium. Shrewd craftsmen learned to carve their works of art from less costly but flawed marble, filling the cracks and<x_0.4336><y_0.743><class_Text>\n\n<x_0.5439><y_0.5156>crevices with beeswax. Thus they obtained the price of perfect work.<x_0.8252><y_0.5609><class_Text>\n\n<x_0.543><y_0.5656>Honest sculptors, to guarantee purchasers of genuine value, labeled their statues _sine cera_, which is Latin for \"without wax\" & from that we have our modern word \"sincere.\"<x_0.8242><y_0.6453><class_Text>\n\n<x_0.5625><y_0.6461>So, too, does SWEENEY’s mark bear \"_Sine Cera_\" to assure all who come here to purchase that the articles they select are true to name and sound in value.<x_0.8232><y_0.7406><class_Text>\n\n<x_0.4502><y_0.6797><x_0.5938><y_0.8195><class_Picture>\n\n<x_0.2617><y_0.8438>J J SWEENEY JE WELRY CO.<x_0.7803><y_0.8641><class_Caption>\n\n<x_0.2627><y_0.875>419 MAIN STREET CORNER PRAIRIE AVENUE<x_0.7793><y_0.8859><class_Caption>",
+  "elapsed_sec": 1.559097796678543,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 358,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        836.3981241379312,
+        517.44,
+        1080.2601931034485,
+        555.12
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        582.9766620689657,
+        613.2,
+        1335.4374620689655,
+        660.0
+      ],
+      "text": "# HOUSTON LABOR JOURNAL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        735.3416827586208,
+        712.56,
+        1179.3657379310343,
+        755.5200000000001
+      ],
+      "text": "_Printers of the Thresher_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        684.0331034482759,
+        858.72,
+        838.3490206896552,
+        886.8
+      ],
+      "text": "1927-1928"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1074.6025931034483,
+        860.64,
+        1232.6252137931035,
+        888.72
+      ],
+      "text": "1929-1930"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        571.466372413793,
+        1256.1599999999999,
+        1346.9477517241378,
+        1312.5600000000002
+      ],
+      "text": "**York Ice Machinery Corporation**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        887.9017931034482,
+        1336.8000000000002,
+        1025.0498206896552,
+        1363.1999999999998
+      ],
+      "text": "York, Pa."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        781.1877517241378,
+        1393.2,
+        1133.5196689655174,
+        1419.3600000000001
+      ],
+      "text": "WESTERN DIVISION"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        621.0191448275862,
+        1453.2,
+        1291.7373793103445,
+        1479.36
+      ],
+      "text": "2201-2211 Texas Avenue Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        562.1020689655172,
+        1513.1999999999998,
+        1350.849544827586,
+        1582.56
+      ],
+      "text": "Factory () Dallas<br> New Orleans<br> Houston<br> Branches () El Paso Shreveport Abilene"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.37406896551727,
+        1610.64,
+        1520.382455172414,
+        1683.84
+      ],
+      "text": "Visit our plant where we do our pipe bending and welding of coils and headers Everything for the Ice Plant or Refrigeration"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        588.6342620689655,
+        1845.1200000000001,
+        1312.611972413793,
+        1933.2
+      ],
+      "text": "# Be Old College Am"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        607.753048275862,
+        1978.0800000000002,
+        1297.3949793103448,
+        2114.88
+      ],
+      "text": "It is more than an eating place It is part of your college days"
+    }
+  ],
+  "raw_text": "<x_0.4756><y_0.2156>_Compliments of_<x_0.6006><y_0.2313><class_Caption>\n\n<x_0.3457><y_0.2555># HOUSTON LABOR JOURNAL<x_0.7314><y_0.275><class_Caption>\n\n<x_0.4238><y_0.2969>_Printers of the Thresher_<x_0.6514><y_0.3148><class_Caption>\n\n<x_0.3975><y_0.3578>1927-1928<x_0.4766><y_0.3695><class_Caption>\n\n<x_0.5977><y_0.3586>1929-1930<x_0.6787><y_0.3703><class_Caption>\n\n<x_0.3398><y_0.5234>**York Ice Machinery Corporation**<x_0.7373><y_0.5469><class_Caption>\n\n<x_0.502><y_0.557>York, Pa.<x_0.5723><y_0.568><class_Caption>\n\n<x_0.4473><y_0.5805>WESTERN DIVISION<x_0.6279><y_0.5914><class_Caption>\n\n<x_0.3652><y_0.6055>2201-2211 Texas Avenue Houston, Texas<x_0.709><y_0.6164><class_Caption>\n\n<x_0.335><y_0.6305>Factory () Dallas<br> New Orleans<br> Houston<br> Branches () El Paso Shreveport Abilene<x_0.7393><y_0.6594><class_Caption>\n\n<x_0.248><y_0.6711>Visit our plant where we do our pipe bending and welding of coils and headers Everything for the Ice Plant or Refrigeration<x_0.8262><y_0.7016><class_Caption>\n\n<x_0.3486><y_0.7688># Be Old College Am<x_0.7197><y_0.8055><class_Caption>\n\n<x_0.3584><y_0.8242>It is more than an eating place It is part of your college days<x_0.7119><y_0.8812><class_Caption>",
+  "elapsed_sec": 2.2983416616916656,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 324,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

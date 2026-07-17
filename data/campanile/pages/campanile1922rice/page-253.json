@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.8142710622711,
+        311.28000000000003,
+        1330.140366300366,
+        1507.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        139.56969963369966,
+        1680.0,
+        1324.4839853479853,
+        2079.3599999999997
+      ],
+      "text": "HE, FLOWER of the Owl flock. His record for the 1921 season included the rolling up of 79 points in seven meets; the taking of fourteen first places; the tying (unofficial) of the world's record in the 100-yard dash; Southern championship in the shot-put; successful participation in the 220, the 440 and the discus throw. He was high-point man of the Texas meet and the T. I. A. A. meet, and came within a fraction of a point of the same honor in the conference gathering. Despite injured knees and \"jerked\" tendons \"Preacher\" has contrived to keep up with the swiftest of the Texas cinder stars and is a man to be dreaded in any event he enters. He led the track men last year and will be at hand again in 1922."
+    }
+  ],
+  "raw_text": "<x_0.1602><y_0.1297><x_0.7715><y_0.6281><class_Picture>\n\n<x_0.1611><y_0.7>HE, FLOWER of the Owl flock. His record for the 1921 season included the rolling up of 79 points in seven meets; the taking of fourteen first places; the tying (unofficial) of the world's record in the 100-yard dash; Southern championship in the shot-put; successful participation in the 220, the 440 and the discus throw. He was high-point man of the Texas meet and the T. I. A. A. meet, and came within a fraction of a point of the same honor in the conference gathering. Despite injured knees and \"jerked\" tendons \"Preacher\" has contrived to keep up with the swiftest of the Texas cinder stars and is a man to be dreaded in any event he enters. He led the track men last year and will be at hand again in 1922.<x_0.7686><y_0.8664><class_Text>",
+  "elapsed_sec": 1.405182272195816,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 253,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

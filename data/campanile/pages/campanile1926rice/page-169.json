@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        651.562597752809,
+        144.48,
+        904.9055460674158,
+        178.08
+      ],
+      "text": "# NEIGHBORS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        118.35272808988763,
+        268.08,
+        1436.3601528089887,
+        783.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        148.77728539325844,
+        810.0,
+        1400.0847191011235,
+        862.56
+      ],
+      "text": "Just across the Boulevard at the entrance to Hermann Park, the Autry House makes plain the fact that it is a part of Rice"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.64717303370783,
+        993.84,
+        594.6140674157302,
+        1674.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        160.28400898876404,
+        1711.92,
+        550.7324943820223,
+        1788.7199999999998
+      ],
+      "text": "**General Sam Houston is a near neighbor of the Institute**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        107.04103370786517,
+        1878.72,
+        689.7883235955056,
+        2174.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        147.0220224719101,
+        2197.44,
+        655.463182022472,
+        2272.56
+      ],
+      "text": "Where Rice men find amusement on late spring afternoons--Miller Memorial Theater"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        914.46197752809,
+        990.0,
+        1440.0657078651684,
+        1488.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.2938426966292,
+        1522.56,
+        1394.4288719101125,
+        1597.4399999999998
+      ],
+      "text": "Contributing its share to the cultured vicinity is the Art Museum"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        918.3625617977527,
+        1678.0800000000002,
+        1434.409860674157,
+        2167.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        973.5558292134833,
+        2199.36,
+        1405.935595505618,
+        2270.6400000000003
+      ],
+      "text": "Ye Olde College Inn stands across from the Athletic Field and serves Rice"
+    }
+  ],
+  "raw_text": "<x_0.4062><y_0.0602># NEIGHBORS<x_0.5361><y_0.0742><class_Section-header>\n\n<x_0.1328><y_0.1117><x_0.8086><y_0.3266><class_Picture>\n\n<x_0.1484><y_0.3375>Just across the Boulevard at the entrance to Hermann Park, the Autry House makes plain the fact that it is a part of Rice<x_0.79><y_0.3594><class_Text>\n\n<x_0.1309><y_0.4141><x_0.377><y_0.6977><class_Picture>\n\n<x_0.1543><y_0.7133>**General Sam Houston is a near neighbor of the Institute**<x_0.3545><y_0.7453><class_Caption>\n\n<x_0.127><y_0.7828><x_0.4258><y_0.9062><class_Picture>\n\n<x_0.1475><y_0.9156>Where Rice men find amusement on late spring afternoons--Miller Memorial Theater<x_0.4082><y_0.9469><class_Caption>\n\n<x_0.541><y_0.4125><x_0.8105><y_0.6203><class_Picture>\n\n<x_0.5645><y_0.6344>Contributing its share to the cultured vicinity is the Art Museum<x_0.7871><y_0.6656><class_Caption>\n\n<x_0.543><y_0.6992><x_0.8076><y_0.9031><class_Picture>\n\n<x_0.5713><y_0.9164>Ye Olde College Inn stands across from the Athletic Field and serves Rice<x_0.793><y_0.9461><class_Caption>",
+  "elapsed_sec": 2.156390428543091,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 169,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        300.0432801112657,
+        283.2,
+        1465.946750486787,
+        510.0
+      ],
+      "text": "Bring It By Nine\nGet It By Six"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        633.4651393602225,
+        618.7199999999999,
+        1138.3778203059803,
+        770.64
+      ],
+      "text": "CLEANING AND\nPRESSING THAT\nWILL PLEASE YOU"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        345.6961268428373,
+        901.9200000000001,
+        1429.8536878998607,
+        986.16
+      ],
+      "text": "Eureka Laundry & Dye Works"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        301.9942564673157,
+        1038.72,
+        507.62716439499303,
+        1081.9199999999998
+      ],
+      "text": "Preston 565"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        789.7383454798331,
+        1040.6399999999999,
+        989.7134219749654,
+        1072.56
+      ],
+      "text": "610 Travis"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1260.3138425591098,
+        1042.56,
+        1469.8487031988875,
+        1074.48
+      ],
+      "text": "Preston 882"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        574.3505557719054,
+        1297.4399999999998,
+        1212.710019471488,
+        1372.56
+      ],
+      "text": "EMPSON'S"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        547.6221796940196,
+        1432.56,
+        1231.634490125174,
+        1464.48
+      ],
+      "text": "COLORADO CANNED VEGETABLES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.3405863699583,
+        1520.64,
+        1136.4268439499303,
+        1563.84
+      ],
+      "text": "Peas \\* Pumpkins \\* Kvaut"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        715.4061463143254,
+        1586.16,
+        1064.0456211404728,
+        1627.44
+      ],
+      "text": "Cut Stringless Beans"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        692.5797229485396,
+        1651.92,
+        1086.8720445062586,
+        1693.2
+      ],
+      "text": "Hominy \\* Tomatoes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        406.7616867872043,
+        1760.64,
+        1370.7391043115435,
+        1790.6399999999999
+      ],
+      "text": "ARE USED LARGELY IN THE RICE INSTITUTE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        477.19193324061195,
+        1931.28,
+        1300.3088578581362,
+        1991.28
+      ],
+      "text": "THEO. KELLER CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        759.108016689847,
+        2026.8000000000002,
+        1022.0996294853963,
+        2053.2000000000003
+      ],
+      "text": "DISTRIBUTORS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        721.0639777468707,
+        2088.72,
+        1065.9965974965228,
+        2128.08
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.118>Bring It By Nine\nGet It By Six<x_0.8193><y_0.2125><class_Title>\n\n<x_0.3926><y_0.2578>CLEANING AND\nPRESSING THAT\nWILL PLEASE YOU<x_0.6514><y_0.3211><class_Text>\n\n<x_0.2451><y_0.3758>Eureka Laundry & Dye Works<x_0.8008><y_0.4109><class_Text>\n\n<x_0.2227><y_0.4328>Preston 565<x_0.3281><y_0.4508><class_Caption>\n\n<x_0.4727><y_0.4336>610 Travis<x_0.5752><y_0.4469><class_Caption>\n\n<x_0.7139><y_0.4344>Preston 882<x_0.8213><y_0.4477><class_Caption>\n\n<x_0.3623><y_0.5406>EMPSON'S<x_0.6895><y_0.5719><class_Text>\n\n<x_0.3486><y_0.5969>COLORADO CANNED VEGETABLES<x_0.6992><y_0.6102><class_Text>\n\n<x_0.4033><y_0.6336>Peas \\* Pumpkins \\* Kvaut<x_0.6504><y_0.6516><class_Caption>\n\n<x_0.4346><y_0.6609>Cut Stringless Beans<x_0.6133><y_0.6781><class_Caption>\n\n<x_0.4229><y_0.6883>Hominy \\* Tomatoes<x_0.625><y_0.7055><class_Caption>\n\n<x_0.2764><y_0.7336>ARE USED LARGELY IN THE RICE INSTITUTE<x_0.7705><y_0.7461><class_Text>\n\n<x_0.3125><y_0.8047>THEO. KELLER CO.<x_0.7344><y_0.8297><class_Text>\n\n<x_0.457><y_0.8445>DISTRIBUTORS<x_0.5918><y_0.8555><class_Text>\n\n<x_0.4375><y_0.8703>HOUSTON, TEXAS<x_0.6143><y_0.8867><class_Text>",
+  "elapsed_sec": 1.573165774345398,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 402,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

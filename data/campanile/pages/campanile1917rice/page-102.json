@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        269.108492040521,
+        776.1600000000001,
+        324.3094645441389,
+        1704.48
+      ],
+      "text": "ENGINEERING ASSOCIATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        379.51043704775685,
+        410.64,
+        1091.856555716353,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1122.4804167872646,
+        500.64000000000004,
+        1248.0967641099855,
+        1966.8
+      ],
+      "text": "beginning at top and reading from left to right: Payne, Jarrett, Mitchell, Morgan, Rooke, Byrcn, Butler, Keithler, Dannenbaum, sweeney, abbey, hinkley, dowles, tillett, middleton (w.), Harris, landram, cinmalava, della valle, thomas, taylor, garbrecht, mur- phy, talbot, moore, Munz, McFarland (e. h.), Baker (d. r.), vanston, Brown (h.), alexander, kingsland, dawson, nuossbaum, cason, gee, doughitie, coleman (s. p.), greeman, coston, stone, maaker, atkinson, helland, davis (g. l.), ansley, Rosenthal, whitfield, niland, patillo, killouqli, coleman (j. p.), Fulwiler, millier, galloay, pcund, mefarland (j. w.), waters, bright, king. almeras, krauss, saunders, billuirs, sutcliffe, hays, bos, carson (c. l.), mcilienny."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1297.6410998552822,
+        1102.56,
+        1339.5782344428362,
+        1363.1999999999998
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1364.3504023154846,
+        1364.8799999999999,
+        1398.6803357452966,
+        1946.1599999999999
+      ],
+      "text": "_President, Voelian Winton Whitfield_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1406.287536903039,
+        1355.52,
+        1442.3729782923301,
+        1948.08
+      ],
+      "text": "_Vice-President, Joseph Evans Killouqi_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1360.4492735166425,
+        489.36,
+        1396.7297713458754,
+        1134.48
+      ],
+      "text": "Secretary, Joseph Pickens Coleman"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1402.3864081041968,
+        491.28,
+        1432.8152127351664,
+        1132.56
+      ],
+      "text": "Treasurer, Thomas Bremington Patillo"
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.3234>ENGINEERING ASSOCIATION<x_0.251><y_0.7102><class_Title>\n\n<x_0.2793><y_0.1711><x_0.6445><y_0.8578><class_Picture>\n\n<x_0.6602><y_0.2086>beginning at top and reading from left to right: Payne, Jarrett, Mitchell, Morgan, Rooke, Byrcn, Butler, Keithler, Dannenbaum, sweeney, abbey, hinkley, dowles, tillett, middleton (w.), Harris, landram, cinmalava, della valle, thomas, taylor, garbrecht, mur- phy, talbot, moore, Munz, McFarland (e. h.), Baker (d. r.), vanston, Brown (h.), alexander, kingsland, dawson, nuossbaum, cason, gee, doughitie, coleman (s. p.), greeman, coston, stone, maaker, atkinson, helland, davis (g. l.), ansley, Rosenthal, whitfield, niland, patillo, killouqli, coleman (j. p.), Fulwiler, millier, galloay, pcund, mefarland (j. w.), waters, bright, king. almeras, krauss, saunders, billuirs, sutcliffe, hays, bos, carson (c. l.), mcilienny.<x_0.7246><y_0.8195><class_Text>\n\n<x_0.75><y_0.4594>OFFICERS<x_0.7715><y_0.568><class_Section-header>\n\n<x_0.7842><y_0.5687>_President, Voelian Winton Whitfield_<x_0.8018><y_0.8109><class_Text>\n\n<x_0.8057><y_0.5648>_Vice-President, Joseph Evans Killouqi_<x_0.8242><y_0.8117><class_Text>\n\n<x_0.7822><y_0.2039>Secretary, Joseph Pickens Coleman<x_0.8008><y_0.4727><class_Text>\n\n<x_0.8037><y_0.2047>Treasurer, Thomas Bremington Patillo<x_0.8193><y_0.4719><class_Text>",
+  "elapsed_sec": 2.176657348871231,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 102,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

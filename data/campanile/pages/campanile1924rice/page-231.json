@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        179.05479116179615,
+        281.28,
+        1373.663874554526,
+        607.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        522.0439743406986,
+        646.8000000000001,
+        1034.576729864576,
+        691.92
+      ],
+      "text": "Rice 10, S. H. N. I. 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.10377191732002,
+        714.48,
+        1377.565913043478,
+        1087.44
+      ],
+      "text": "The fighting Normalites presented unlooked for opposition for the Rice gridsters in the opening game of the season. The same team had gone before the Texas Aggies only the week previous and been overwhelmed by a score of over half a hundred points. The whole affair, looked upon before the game as a contest which would give the Owls some good practice without forcing them to disclose much, assumed a very serious aspect from the start, and we realized that we had a fight on our hands, and would have to play football to win from an aggregation which, though representing only a Normal school, was a creditable football machine, and outweighed us considerably."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        175.34785459729156,
+        1094.8799999999999,
+        1379.5169322879542,
+        1408.08
+      ],
+      "text": "Quite appropriately, \"Cholly\" Swartz, our diminutive captain and side- stepping halfback, scored the first tally of the season when he kicked a beautiful dropkick from the 42-yard line, it soared from his toe, high over the cross-bar, directly between the goal posts, a perfectly directed kick. It was-well, beautiful is the only adjective we know to describe it adequately. The first touchdown of the season was made by Sullivan, when he drove it over on an off-tackle play after a march down the field from the 6o-yard line, during which nothing but straight football was used."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.10377191732002,
+        1415.52,
+        1379.5169322879542,
+        1608.72
+      ],
+      "text": "The game was not without its usual number of casualties, it seems that Rice cannot play a game of football without sustaining an appalling list of injuries, appalling because of the smallness of our squads. \"Dutchy\" Wilford was forced to retire from the game with a sprained arch and Smith came out with an injured leg, Sullivan substituting for him."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.00581040627225,
+        1644.48,
+        1375.6148937990022,
+        2111.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1172><x_0.7822><y_0.2531><class_Picture>\n\n<x_0.3457><y_0.2695>Rice 10, S. H. N. I. 0<x_0.6084><y_0.2883><class_Title>\n\n<x_0.1689><y_0.2977>The fighting Normalites presented unlooked for opposition for the Rice gridsters in the opening game of the season. The same team had gone before the Texas Aggies only the week previous and been overwhelmed by a score of over half a hundred points. The whole affair, looked upon before the game as a contest which would give the Owls some good practice without forcing them to disclose much, assumed a very serious aspect from the start, and we realized that we had a fight on our hands, and would have to play football to win from an aggregation which, though representing only a Normal school, was a creditable football machine, and outweighed us considerably.<x_0.7842><y_0.4531><class_Text>\n\n<x_0.168><y_0.4562>Quite appropriately, \"Cholly\" Swartz, our diminutive captain and side- stepping halfback, scored the first tally of the season when he kicked a beautiful dropkick from the 42-yard line, it soared from his toe, high over the cross-bar, directly between the goal posts, a perfectly directed kick. It was-well, beautiful is the only adjective we know to describe it adequately. The first touchdown of the season was made by Sullivan, when he drove it over on an off-tackle play after a march down the field from the 6o-yard line, during which nothing but straight football was used.<x_0.7852><y_0.5867><class_Text>\n\n<x_0.1689><y_0.5898>The game was not without its usual number of casualties, it seems that Rice cannot play a game of football without sustaining an appalling list of injuries, appalling because of the smallness of our squads. \"Dutchy\" Wilford was forced to retire from the game with a sprained arch and Smith came out with an injured leg, Sullivan substituting for him.<x_0.7852><y_0.6703><class_Text>\n\n<x_0.1709><y_0.6852><x_0.7832><y_0.8797><class_Picture>",
+  "elapsed_sec": 2.2783001363277435,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 231,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

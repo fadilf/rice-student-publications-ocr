@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        125.68651034482755,
+        277.44,
+        1430.8363034482759,
+        1964.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        129.58830344827584,
+        1993.2,
+        430.61164137931036,
+        2011.92
+      ],
+      "text": "VIRGINIA REED"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        127.63740689655172,
+        2060.64,
+        1424.9836137931036,
+        2135.52
+      ],
+      "text": "CANTI PANMILE IS GREID"
+    }
+  ],
+  "raw_text": "<x_0.1113><y_0.1156><x_0.7803><y_0.8187><class_Picture>\n\n<x_0.1133><y_0.8305>VIRGINIA REED<x_0.2676><y_0.8383><class_Caption>\n\n<x_0.1123><y_0.8586>CANTI PANMILE IS GREID<x_0.7773><y_0.8898><class_Caption>",
+  "elapsed_sec": 0.8007934391498566,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 207,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        770.8927457627119,
+        427.44,
+        852.823593220339,
+        466.8
+      ],
+      "text": "The"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        269.9441355932203,
+        571.9200000000001,
+        1355.7229378531072,
+        772.5600000000001
+      ],
+      "text": "TUFFLY & SCOGGINS\nSHOE COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        616.5896497175141,
+        864.48,
+        1005.1759548022599,
+        900.0
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        210.83688135593223,
+        1320.0,
+        1409.1730621468928,
+        1548.72
+      ],
+      "text": "TEXAS BLUE PRINT &\nSUPPLY COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        332.7577853107345,
+        1713.84,
+        1281.39995480226,
+        1835.52
+      ],
+      "text": "_ARCHITECTS' and DRAFTSMEN'S MATERIALS and SUPPLIES_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.8240451977401,
+        2011.92,
+        961.4795028248587,
+        2038.08
+      ],
+      "text": "Phone Preston 4907"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        208.8861468926554,
+        2083.2,
+        1407.222327683616,
+        2118.7200000000003
+      ],
+      "text": "514 Fannin Street Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.4697><y_0.1781>The<x_0.5117><y_0.1945><class_Caption>\n\n<x_0.2129><y_0.2383>TUFFLY & SCOGGINS\nSHOE COMPANY<x_0.7695><y_0.3219><class_Caption>\n\n<x_0.3906><y_0.3602>HOUSTON, TEXAS<x_0.5898><y_0.375><class_Caption>\n\n<x_0.1826><y_0.55>TEXAS BLUE PRINT &\nSUPPLY COMPANY<x_0.7969><y_0.6453><class_Caption>\n\n<x_0.2451><y_0.7141>_ARCHITECTS' and DRAFTSMEN'S MATERIALS and SUPPLIES_<x_0.7314><y_0.7648><class_Caption>\n\n<x_0.4102><y_0.8383>Phone Preston 4907<x_0.5674><y_0.8492><class_Caption>\n\n<x_0.1816><y_0.868>514 Fannin Street Houston, Texas<x_0.7959><y_0.8828><class_Page-footer>",
+  "elapsed_sec": 1.2495824694633484,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 259,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

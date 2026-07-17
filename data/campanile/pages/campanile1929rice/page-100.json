@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        368.94058623040223,
+        264.48,
+        877.7548084526246,
+        2011.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        980.5711792774368,
+        318.72,
+        1180.7411915473756,
+        386.15999999999997
+      ],
+      "text": "ALTHEA HILL Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1182.497068847989,
+        436.8,
+        1479.825625085208,
+        506.16
+      ],
+      "text": "KINCH HILLYER, Jr. Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.5221540558964,
+        600.0,
+        1315.9437436946148,
+        669.3599999999999
+      ],
+      "text": "GLENN REID HODGSON Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1184.4480436264487,
+        720.0,
+        1445.4884689843216,
+        787.44
+      ],
+      "text": "LILLIAN HORLOCK Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.5221540558964,
+        885.12,
+        1211.176398091343,
+        952.56
+      ],
+      "text": "CARL ILLLIG, Jr. Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1186.3990184049082,
+        1003.1999999999999,
+        1460.706072256305,
+        1070.64
+      ],
+      "text": "BEATRICE JANTZEN Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.5221540558964,
+        1168.0800000000002,
+        1226.3940013633264,
+        1235.52
+      ],
+      "text": "ELIZABETH JOHN Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1184.4480436264487,
+        1286.16,
+        1380.7161063394683,
+        1359.3600000000001
+      ],
+      "text": "LEE JOHNSON Harlingen"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.4731288343559,
+        1451.28,
+        1268.3399591002044,
+        1518.72
+      ],
+      "text": "LOUIS KESTENBERG Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1184.4480436264487,
+        1569.3600000000001,
+        1428.319890933879,
+        1636.8000000000002
+      ],
+      "text": "ETHEL KOEHLER Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.5221540558964,
+        1730.6399999999999,
+        1195.9587948193594,
+        1801.92
+      ],
+      "text": "EVELYN-KUHN Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1182.497068847989,
+        1850.64,
+        1415.0532624403545,
+        1918.0800000000002
+      ],
+      "text": "STUART LAMKIN Fort Worth"
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.1102><x_0.5088><y_0.8383><class_Picture>\n\n<x_0.5615><y_0.1328>ALTHEA HILL Houston<x_0.6641><y_0.1609><class_Caption>\n\n<x_0.665><y_0.182>KINCH HILLYER, Jr. Houston<x_0.8174><y_0.2109><class_Caption>\n\n<x_0.5625><y_0.25>GLENN REID HODGSON Houston<x_0.7334><y_0.2789><class_Caption>\n\n<x_0.666><y_0.3>LILLIAN HORLOCK Houston<x_0.7998><y_0.3281><class_Caption>\n\n<x_0.5625><y_0.3688>CARL ILLLIG, Jr. Houston<x_0.6797><y_0.3969><class_Caption>\n\n<x_0.667><y_0.418>BEATRICE JANTZEN Houston<x_0.8076><y_0.4461><class_Caption>\n\n<x_0.5625><y_0.4867>ELIZABETH JOHN Houston<x_0.6875><y_0.5148><class_Caption>\n\n<x_0.666><y_0.5359>LEE JOHNSON Harlingen<x_0.7666><y_0.5664><class_Caption>\n\n<x_0.5635><y_0.6047>LOUIS KESTENBERG Houston<x_0.709><y_0.6328><class_Caption>\n\n<x_0.666><y_0.6539>ETHEL KOEHLER Houston<x_0.791><y_0.682><class_Caption>\n\n<x_0.5625><y_0.7211>EVELYN-KUHN Houston<x_0.6719><y_0.7508><class_Caption>\n\n<x_0.665><y_0.7711>STUART LAMKIN Fort Worth<x_0.7842><y_0.7992><class_Caption>",
+  "elapsed_sec": 1.4887397587299347,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 100,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

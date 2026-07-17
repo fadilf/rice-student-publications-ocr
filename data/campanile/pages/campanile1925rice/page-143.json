@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        430.94991783937456,
+        104.88000000000001,
+        927.8617108742003,
+        157.44000000000003
+      ],
+      "text": "# COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        80.49839033404406,
+        343.2,
+        1255.4958601279318,
+        727.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        491.79625984363895,
+        823.2,
+        842.2477873489696,
+        858.72
+      ],
+      "text": "THE RICE BAND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        78.54818706467663,
+        901.9200000000001,
+        1257.4460633972992,
+        1053.84
+      ],
+      "text": "This year the band was the largest ever at Rice and performed better than any Rice band of the past. Just another link in the establishment of those true Rice traditions. Its appearance on the field during the games was very excellent and compared favorably with the other college bands of the State."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        415.54331201137165,
+        1164.48,
+        916.5505319118694,
+        1200.0
+      ],
+      "text": "RICE ROOTING SECTION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        78.54818706467663,
+        1243.2,
+        1257.4460633972992,
+        1473.84
+      ],
+      "text": "Rice, under its new coaching staff, has started out in the right way to establish traditions. During the year, the Rice teams always got the support of the entire student body no matter whether the team won or lost. After the A. and M. and the Baylor games, the roots gathered around the dressing room and cheered (beg pardon, Aggies, yelled) in a manner to leave no doubt that the efforts of the team was appreciated, even though the score went against us."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        126.13314683724236,
+        1479.36,
+        1257.4460633972992,
+        1514.8799999999999
+      ],
+      "text": "Jack Glenn and his assistants, Hussa and Eiser, built a real rooting section."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        74.64778052594173,
+        1717.44,
+        1257.4460633972992,
+        2100.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.0437># COMPANY<x_0.5527><y_0.0656><class_Title>\n\n<x_0.1182><y_0.143><x_0.7207><y_0.3031><class_Picture>\n\n<x_0.3291><y_0.343>THE RICE BAND<x_0.5088><y_0.3578><class_Section-header>\n\n<x_0.1172><y_0.3758>This year the band was the largest ever at Rice and performed better than any Rice band of the past. Just another link in the establishment of those true Rice traditions. Its appearance on the field during the games was very excellent and compared favorably with the other college bands of the State.<x_0.7217><y_0.4391><class_Text>\n\n<x_0.29><y_0.4852>RICE ROOTING SECTION<x_0.5469><y_0.5><class_Section-header>\n\n<x_0.1172><y_0.518>Rice, under its new coaching staff, has started out in the right way to establish traditions. During the year, the Rice teams always got the support of the entire student body no matter whether the team won or lost. After the A. and M. and the Baylor games, the roots gathered around the dressing room and cheered (beg pardon, Aggies, yelled) in a manner to leave no doubt that the efforts of the team was appreciated, even though the score went against us.<x_0.7217><y_0.6141><class_Text>\n\n<x_0.1416><y_0.6164>Jack Glenn and his assistants, Hussa and Eiser, built a real rooting section.<x_0.7217><y_0.6312><class_Text>\n\n<x_0.1152><y_0.7156><x_0.7217><y_0.875><class_Picture>",
+  "elapsed_sec": 3.6551201939582825,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

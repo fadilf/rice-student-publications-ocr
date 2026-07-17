@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.12590967741934,
+        339.36,
+        957.7006521994134,
+        2092.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        995.7390334310851,
+        478.08,
+        1363.4433853372434,
+        526.8
+      ],
+      "text": "CUMMINGS, JOHN WILLIAM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        984.229984750733,
+        695.52,
+        1287.1715542521995,
+        742.5600000000001
+      ],
+      "text": "DANNENBAUM, LUCILE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1035.7281008797654,
+        800.64,
+        1374.7573653958946,
+        849.36
+      ],
+      "text": "DAWSON, DOROTHY DIXIE Logansport, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        982.4743671554253,
+        1035.1200000000001,
+        1325.2099354838708,
+        1081.9199999999998
+      ],
+      "text": "DURHAN, HARRY EUGENE Texarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1071.8157958944282,
+        1147.44,
+        1372.8066791788856,
+        1194.48
+      ],
+      "text": "DUTTON, CATHERINE E. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        982.4743671554253,
+        1387.4399999999998,
+        1298.6806029325514,
+        1436.16
+      ],
+      "text": "EARTHMAN, ADDIE MAY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        982.4743671554253,
+        1492.56,
+        1376.7080516129033,
+        1543.2
+      ],
+      "text": "ELLIOT, CHARLES EMMETT, JR. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        982.4743671554253,
+        1830.0,
+        1296.7299167155427,
+        1878.72
+      ],
+      "text": "EBERSOLE, PAUL BLAIR La Porte, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1088.9818346041054,
+        1942.56,
+        1371.0510615835778,
+        1989.36
+      ],
+      "text": "ELLIS, ATHNA BRYAN Palestine, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1414><x_0.5811><y_0.8719><class_Picture>\n\n<x_0.6006><y_0.1992>CUMMINGS, JOHN WILLIAM Houston, Texas<x_0.7891><y_0.2195><class_Text>\n\n<x_0.5947><y_0.2898>DANNENBAUM, LUCILE Houston, Texas<x_0.75><y_0.3094><class_Text>\n\n<x_0.6211><y_0.3336>DAWSON, DOROTHY DIXIE Logansport, Louisiana<x_0.7949><y_0.3539><class_Text>\n\n<x_0.5938><y_0.4313>DURHAN, HARRY EUGENE Texarkana, Texas<x_0.7695><y_0.4508><class_Text>\n\n<x_0.6396><y_0.4781>DUTTON, CATHERINE E. Houston, Texas<x_0.7939><y_0.4977><class_Text>\n\n<x_0.5938><y_0.5781>EARTHMAN, ADDIE MAY Houston, Texas<x_0.7559><y_0.5984><class_Text>\n\n<x_0.5938><y_0.6219>ELLIOT, CHARLES EMMETT, JR. Houston, Texas<x_0.7959><y_0.643><class_Text>\n\n<x_0.5938><y_0.7625>EBERSOLE, PAUL BLAIR La Porte, Texas<x_0.7549><y_0.7828><class_Text>\n\n<x_0.6484><y_0.8094>ELLIS, ATHNA BRYAN Palestine, Texas<x_0.793><y_0.8289><class_Text>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 98,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        218.087043062201,
+        286.8,
+        667.5103540669855,
+        714.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.90970334928227,
+        712.56,
+        494.2951196172249,
+        727.4399999999999
+      ],
+      "text": "HOCHULI"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        934.3554449760766,
+        303.84,
+        1313.3613014354066,
+        716.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1122.7855311004787,
+        729.36,
+        1179.9387559808613,
+        746.16
+      ],
+      "text": "HYDE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        715.3005933014355,
+        834.48,
+        882.8590239234451,
+        860.64
+      ],
+      "text": "_Southwestern_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.03766507177033,
+        892.5600000000001,
+        1393.336803827751,
+        1044.48
+      ],
+      "text": "One point after touchdown was the margin by which the Owls defeated the South- western Pirates on Rice field October 15. Splendid work by the Pirate ends and a brilliant passing attack launched by the visitors were responsible for the small margin of victory."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.03766507177033,
+        1048.08,
+        1391.3861818181817,
+        1162.56
+      ],
+      "text": "Southwestern made nine first downs to the Owls’ seven, this shows how hard Rice had to battle to win. Rice’s touchdown was made by Comstock who played a superb game at full. Roberts and Joseph, Owl ends, also played a consistently good game."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.03766507177033,
+        1166.16,
+        1395.2874258373206,
+        1280.6399999999999
+      ],
+      "text": "The Pirates scored when Brannon caught a pass from Young. This pair formed an effective passing combination throughout the game, and it was only because of the missed try for point that the visitors failed to secure a tie score."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.79322488038284,
+        1462.5600000000002,
+        1389.6306220095694,
+        2053.2000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        639.0312727272727,
+        2086.8,
+        995.2148516746412,
+        2101.92
+      ],
+      "text": "A FAKE RUN MAKES FIRST DOWN"
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1195><x_0.4023><y_0.2977><class_Picture>\n\n<x_0.2646><y_0.2969>HOCHULI<x_0.3135><y_0.3031><class_Caption>\n\n<x_0.5391><y_0.1266><x_0.7334><y_0.2984><class_Picture>\n\n<x_0.6357><y_0.3039>HYDE<x_0.665><y_0.3109><class_Caption>\n\n<x_0.4268><y_0.3477>_Southwestern_<x_0.5127><y_0.3586><class_Section-header>\n\n<x_0.1729><y_0.3719>One point after touchdown was the margin by which the Owls defeated the South- western Pirates on Rice field October 15. Splendid work by the Pirate ends and a brilliant passing attack launched by the visitors were responsible for the small margin of victory.<x_0.7744><y_0.4352><class_Text>\n\n<x_0.1729><y_0.4367>Southwestern made nine first downs to the Owls’ seven, this shows how hard Rice had to battle to win. Rice’s touchdown was made by Comstock who played a superb game at full. Roberts and Joseph, Owl ends, also played a consistently good game.<x_0.7734><y_0.4844><class_Text>\n\n<x_0.1729><y_0.4859>The Pirates scored when Brannon caught a pass from Young. This pair formed an effective passing combination throughout the game, and it was only because of the missed try for point that the visitors failed to secure a tie score.<x_0.7754><y_0.5336><class_Text>\n\n<x_0.1738><y_0.6094><x_0.7725><y_0.8555><class_Picture>\n\n<x_0.3877><y_0.8695>A FAKE RUN MAKES FIRST DOWN<x_0.5703><y_0.8758><class_Page-footer>",
+  "elapsed_sec": 1.3314719498157501,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 237,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

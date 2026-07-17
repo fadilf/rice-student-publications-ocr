@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 142,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1720,
+        2400
+      ],
+      "text": "[illegible]\n"
+    }
+  ],
+  "raw_text": "[illegible]\n",
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.60",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

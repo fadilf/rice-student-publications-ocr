@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        119.00485455810713,
+        277.44,
+        1296.5396075156575,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        475.2896033402923,
+        828.72,
+        934.5964481558804,
+        868.08
+      ],
+      "text": "_A Saint Edward’s end run gains_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        117.0536784968685,
+        886.8,
+        1283.2716102992345,
+        1395.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        442.90008072372996,
+        1419.3600000000001,
+        965.0347947112039,
+        1458.72
+      ],
+      "text": "_Young of Southwestern starts end run_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.73685734168404,
+        1473.84,
+        1281.3204342379959,
+        2143.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        473.33842727905363,
+        2161.92,
+        892.6461628392483,
+        2203.2000000000003
+      ],
+      "text": "_Tense moments for the coaches_"
+    }
+  ],
+  "raw_text": "<x_0.1289><y_0.1156><x_0.7324><y_0.3352><class_Picture>\n\n<x_0.3115><y_0.3453>_A Saint Edward’s end run gains_<x_0.5469><y_0.3617><class_Caption>\n\n<x_0.1279><y_0.3695><x_0.7256><y_0.5813><class_Picture>\n\n<x_0.2949><y_0.5914>_Young of Southwestern starts end run_<x_0.5625><y_0.6078><class_Caption>\n\n<x_0.1221><y_0.6141><x_0.7246><y_0.893><class_Picture>\n\n<x_0.3105><y_0.9008>_Tense moments for the coaches_<x_0.5254><y_0.918><class_Caption>",
+  "elapsed_sec": 2.041997402906418,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 291,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

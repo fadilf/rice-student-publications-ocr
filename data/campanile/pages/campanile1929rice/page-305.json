@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.83361447459987,
+        260.64,
+        1315.6611329157968,
+        1046.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        178.12548921363958,
+        1076.16,
+        1281.3204342379959,
+        1149.36
+      ],
+      "text": "_Back row:_ BAYERS, CARLISLE, F. HART, MURPHY, TURNER, SCHULTZ, coach. _Front row:_ POLK, NORMAN, WOLFE, R. HART."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        505.7279498956159,
+        1254.48,
+        953.5228559498955,
+        1284.48
+      ],
+      "text": "## FRESHMAN BASKETBALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        143.78479053583857,
+        1340.6399999999999,
+        1313.7099568545582,
+        1526.16
+      ],
+      "text": "The freshmen cagers, strengthened this year by the addition of a regular coach under coach \"Peanuts\" Schultz, enjoyed a most successful season. The slimes were defeated only twice and these two setbacks were by very strong teams. It took the frosh to administer the only defeat of the season to the powerful Casey Athletic Club of Houston."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        143.78479053583857,
+        1535.52,
+        1311.7587807933194,
+        1648.08
+      ],
+      "text": "Notable performers on the basketball team of the class of 1932 were Ray Hart, chief offensive ace and high-point man. Harry Norman, elongated center, and Fred Hart, a guard par excellence."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        452.46084342379964,
+        1751.28,
+        993.5219652052887,
+        1779.36
+      ],
+      "text": "## THE FRESHMAN TRACK TEAM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        143.78479053583857,
+        1835.52,
+        1317.6123089770356,
+        2026.8000000000002
+      ],
+      "text": "The freshmen track men, though never appearing in meets, are due quite a bit of credit. It is the slimes that pace the varsity in some of their trying workouts. Next year the varsity squad will be strengthened a great deal by the addition of such slime track men as Turkey Reed, hurdler, Ray Harbour, quarter-miler, Dick Baldry, field man, Hopkins, pole-vaulter, and Rogers, dash man."
+    }
+  ],
+  "raw_text": "<x_0.1406><y_0.1086><x_0.7422><y_0.4359><class_Picture>\n\n<x_0.1592><y_0.4484>_Back row:_ BAYERS, CARLISLE, F. HART, MURPHY, TURNER, SCHULTZ, coach. _Front row:_ POLK, NORMAN, WOLFE, R. HART.<x_0.7246><y_0.4789><class_Caption>\n\n<x_0.3271><y_0.5227>## FRESHMAN BASKETBALL<x_0.5566><y_0.5352><class_Section-header>\n\n<x_0.1416><y_0.5586>The freshmen cagers, strengthened this year by the addition of a regular coach under coach \"Peanuts\" Schultz, enjoyed a most successful season. The slimes were defeated only twice and these two setbacks were by very strong teams. It took the frosh to administer the only defeat of the season to the powerful Casey Athletic Club of Houston.<x_0.7412><y_0.6359><class_Text>\n\n<x_0.1416><y_0.6398>Notable performers on the basketball team of the class of 1932 were Ray Hart, chief offensive ace and high-point man. Harry Norman, elongated center, and Fred Hart, a guard par excellence.<x_0.7402><y_0.6867><class_Text>\n\n<x_0.2998><y_0.7297>## THE FRESHMAN TRACK TEAM<x_0.5771><y_0.7414><class_Section-header>\n\n<x_0.1416><y_0.7648>The freshmen track men, though never appearing in meets, are due quite a bit of credit. It is the slimes that pace the varsity in some of their trying workouts. Next year the varsity squad will be strengthened a great deal by the addition of such slime track men as Turkey Reed, hurdler, Ray Harbour, quarter-miler, Dick Baldry, field man, Hopkins, pole-vaulter, and Rogers, dash man.<x_0.7432><y_0.8445><class_Text>",
+  "elapsed_sec": 1.7072079479694366,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 305,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

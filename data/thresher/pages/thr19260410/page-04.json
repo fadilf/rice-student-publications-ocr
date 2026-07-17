@@ -1,0 +1,157 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        265.99146740638,
+        742.5600000000001,
+        1446.8256421636615,
+        840.0
+      ],
+      "text": "DANCING EVERY NIGHT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        643.1563384188628,
+        905.5200000000001,
+        1065.9554285714285,
+        995.52
+      ],
+      "text": "# The Warwick"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        793.5152399445216,
+        1016.16,
+        907.7958058252426,
+        1040.6399999999999
+      ],
+      "text": "9 TO 12"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.9416477115118,
+        1080.0,
+        1444.8754618585297,
+        1134.48
+      ],
+      "text": "Dancing Every Night, Except Sunday, in the Warwick"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        658.3677447988904,
+        1140.0,
+        1041.1881386962552,
+        1190.6399999999999
+      ],
+      "text": "Ballroom, 9 to 12"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        429.806613037448,
+        1291.92,
+        1279.3051539528433,
+        1370.64
+      ],
+      "text": "\"YEA! RICE NIGHT\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        692.6909181692095,
+        1391.28,
+        989.7033786407768,
+        1415.52
+      ],
+      "text": "EVERY WEDNESDAY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.3359445214979,
+        1453.2,
+        1442.925281553398,
+        1569.3600000000001
+      ],
+      "text": "Get your extra collar cleaned and come over Wednesday. If you haven't got an extra one, phone Barrow at the Warwick, he will loan you his. Don't for get Wednesday night--\"Yea! Rice\"-9 to 12--and Maybe Longer!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        768.7479500693481,
+        1591.92,
+        934.5132760055479,
+        1636.8000000000002
+      ],
+      "text": "Music by"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        345.9488599167823,
+        1663.1999999999998,
+        1361.017708737864,
+        1818.72
+      ],
+      "text": "Harold Oxley’s Famous Broadway Dance Orchestra"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        262.28612482662965,
+        1841.28,
+        1441.1701192787793,
+        1891.92
+      ],
+      "text": "Recently from the Cinderella Gardens, New York. You'll like it!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        406.98950346740634,
+        1964.8799999999999,
+        1275.4047933425795,
+        2015.52
+      ],
+      "text": "ADMISSION: GENTLEMEN $1.00"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        340.29333703190014,
+        2034.48,
+        1366.8682496532592,
+        2096.16
+      ],
+      "text": "NO COVER CHARGE- NO CAARGE FOR LADIES"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.3094>DANCING EVERY NIGHT<x_0.8086><y_0.35><class_Title>\n\n<x_0.3965><y_0.3773># The Warwick<x_0.6133><y_0.4148><class_Section-header>\n\n<x_0.4736><y_0.4234>9 TO 12<x_0.5322><y_0.4336><class_Text>\n\n<x_0.2041><y_0.45>Dancing Every Night, Except Sunday, in the Warwick<x_0.8076><y_0.4727><class_Text>\n\n<x_0.4043><y_0.475>Ballroom, 9 to 12<x_0.6006><y_0.4961><class_Text>\n\n<x_0.2871><y_0.5383>\"YEA! RICE NIGHT\"<x_0.7227><y_0.5711><class_Section-header>\n\n<x_0.4219><y_0.5797>EVERY WEDNESDAY<x_0.5742><y_0.5898><class_Text>\n\n<x_0.2002><y_0.6055>Get your extra collar cleaned and come over Wednesday. If you haven't got an extra one, phone Barrow at the Warwick, he will loan you his. Don't for get Wednesday night--\"Yea! Rice\"-9 to 12--and Maybe Longer!<x_0.8066><y_0.6539><class_Text>\n\n<x_0.4609><y_0.6633>Music by<x_0.5459><y_0.682><class_Text>\n\n<x_0.2441><y_0.693>Harold Oxley’s Famous Broadway Dance Orchestra<x_0.7646><y_0.7578><class_Section-header>\n\n<x_0.2012><y_0.7672>Recently from the Cinderella Gardens, New York. You'll like it!<x_0.8057><y_0.7883><class_Text>\n\n<x_0.2754><y_0.8187>ADMISSION: GENTLEMEN $1.00<x_0.7207><y_0.8398><class_Text>\n\n<x_0.2412><y_0.8477>NO COVER CHARGE- NO CAARGE FOR LADIES<x_0.7676><y_0.8734><class_Text>",
+  "elapsed_sec": 51.84090340137482,
+  "image_size": [
+    1690,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 4,
+  "render_size": [
+    1690,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "gemini-flash-v1",
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

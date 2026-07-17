@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        430.54117177476843,
+        315.12,
+        1156.5154326443335,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        520.0929550962223,
+        901.9200000000001,
+        1051.7456992159657,
+        954.48
+      ],
+      "text": "Everybody on the Line!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        984.48,
+        1400.392838203849,
+        1338.7199999999998
+      ],
+      "text": "_For Rice's Honor_ is a good song and a better motto, but YOU--what are you doing to increase the honor of which you sing? Attend all the games? Well and good! Keep it up. But football pep is not the only thing Rice students with real school spirit must have; they've got that--everyone gets the football spirit. But what are you doing in other school activities? In those vital movements which must go on and which require work--long, steady, grinding, without any fanfare of trumpets. There must be none on the sidelines in anything Rice does--every man and woman must be \"on the line\" from registration in September until Commencement in June."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.88171632216682,
+        1346.1599999999999,
+        1402.343857448325,
+        1535.52
+      ],
+      "text": "To be specific, the _Campanile-your book_, not the editor's--asks for class pictures. The live Rice booster gets them immediately. What, then, are those who never get them, or that large percent who put it off-off-off, and complain when the annual is delayed? What of the man who talks of clever pictures for the _Rack_ and doesn't heed the editor's call for aid?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.88171632216682,
+        1545.1200000000001,
+        1400.392838203849,
+        1700.64
+      ],
+      "text": "Take an active part in at least one phase of student activities; cooperate to the measure of your ability in them all. Report for the _Thresher_, aid the various clubs, coach the athletes, draw that cartoon. Don't hide your light under a bushel until just before graduation and then reveal your gems of talent."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.83273556664292,
+        1706.1599999999999,
+        1404.2948766928012,
+        1897.4399999999998
+      ],
+      "text": "Some 22 members of the '25 class elected the officers of their Junior year, the other hundred were--that's the point! They were hurrying to catch that 12:30 ride or to beat the others to the mess hall. Hitherto, small groups of students have put over nearly every class affair without the aid, advice, or even the intelligent interest of their class."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.78375481111902,
+        1904.8799999999999,
+        1406.0507940128296,
+        2058.72
+      ],
+      "text": "Finally--Rice has no place for those who bemoan lack of school spirit. Such talk is a reflection of the individual's dormant spirit. Eliminate them! The race of Rice must be _real_ folks who do real work in class, in athletics, in the clubs, in everything that builds Rice!"
+    }
+  ],
+  "raw_text": "<x_0.2988><y_0.1313><x_0.6709><y_0.3133><class_Picture>\n\n<x_0.3447><y_0.3758>Everybody on the Line!<x_0.6172><y_0.3977><class_Section-header>\n\n<x_0.1807><y_0.4102>_For Rice's Honor_ is a good song and a better motto, but YOU--what are you doing to increase the honor of which you sing? Attend all the games? Well and good! Keep it up. But football pep is not the only thing Rice students with real school spirit must have; they've got that--everyone gets the football spirit. But what are you doing in other school activities? In those vital movements which must go on and which require work--long, steady, grinding, without any fanfare of trumpets. There must be none on the sidelines in anything Rice does--every man and woman must be \"on the line\" from registration in September until Commencement in June.<x_0.7959><y_0.5578><class_Text>\n\n<x_0.1816><y_0.5609>To be specific, the _Campanile-your book_, not the editor's--asks for class pictures. The live Rice booster gets them immediately. What, then, are those who never get them, or that large percent who put it off-off-off, and complain when the annual is delayed? What of the man who talks of clever pictures for the _Rack_ and doesn't heed the editor's call for aid?<x_0.7969><y_0.6398><class_Text>\n\n<x_0.1816><y_0.6438>Take an active part in at least one phase of student activities; cooperate to the measure of your ability in them all. Report for the _Thresher_, aid the various clubs, coach the athletes, draw that cartoon. Don't hide your light under a bushel until just before graduation and then reveal your gems of talent.<x_0.7959><y_0.7086><class_Text>\n\n<x_0.1826><y_0.7109>Some 22 members of the '25 class elected the officers of their Junior year, the other hundred were--that's the point! They were hurrying to catch that 12:30 ride or to beat the others to the mess hall. Hitherto, small groups of students have put over nearly every class affair without the aid, advice, or even the intelligent interest of their class.<x_0.7979><y_0.7906><class_Text>\n\n<x_0.1836><y_0.7937>Finally--Rice has no place for those who bemoan lack of school spirit. Such talk is a reflection of the individual's dormant spirit. Eliminate them! The race of Rice must be _real_ folks who do real work in class, in athletics, in the clubs, in everything that builds Rice!<x_0.7988><y_0.8578><class_Text>",
+  "elapsed_sec": 11.993634432554245,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 141,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

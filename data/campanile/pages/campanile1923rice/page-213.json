@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        86.56392818371607,
+        148.07999999999998,
+        1465.2267201113432,
+        1153.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        96.11901684064023,
+        1198.08,
+        233.205288796103,
+        1477.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        244.71039554627694,
+        1211.2800000000002,
+        1309.2252726513568,
+        1460.64
+      ],
+      "text": "SPORTS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1316.8303432150315,
+        1194.48,
+        1446.3115446068196,
+        1470.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        275.1306778009743,
+        1651.92,
+        1282.5100247738344,
+        2043.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1123><y_0.0617><x_0.8193><y_0.4805><class_Picture>\n\n<x_0.1172><y_0.4992><x_0.1875><y_0.6156><class_Picture>\n\n<x_0.1934><y_0.5047>SPORTS<x_0.7393><y_0.6086><class_Title>\n\n<x_0.7432><y_0.4977><x_0.8096><y_0.6125><class_Picture>\n\n<x_0.209><y_0.6883><x_0.7256><y_0.8516><class_Picture>",
+  "elapsed_sec": 1.6830286085605621,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 213,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

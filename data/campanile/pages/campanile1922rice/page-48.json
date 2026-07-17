@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.85255805991443,
+        270.0,
+        593.3165512125536,
+        376.8
+      ],
+      "text": "CLASS 22"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        863.9513152639087,
+        532.56,
+        1229.8058088445077,
+        560.64
+      ],
+      "text": "WILMA LENA CHRISMAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        943.9514978601998,
+        577.44,
+        1155.46417574893,
+        611.28
+      ],
+      "text": "Trinity, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        682.8777312410842,
+        631.92,
+        1048.7322248216833,
+        660.0
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        881.1220861626249,
+        935.52,
+        1214.586261911555,
+        965.52
+      ],
+      "text": "EVA ELLA COOPERMAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        932.4392764621967,
+        982.56,
+        1165.0251731811697,
+        1014.48
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        656.1459629101283,
+        1035.1200000000001,
+        1439.3672627674753,
+        1117.44
+      ],
+      "text": "Candidate for B.A. degree; Les Hiboux, '18-'22, Presi- dent, '21: Menorah Society, '18'22, Secretary, '18\"20, Vice President, '21; Tennis Club, '18.'19."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        810.4877786019971,
+        1393.2,
+        1281.3181215406562,
+        1421.28
+      ],
+      "text": "WALTER MONTGOMERY CROFTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        930.6831748930099,
+        1440.0,
+        1163.0739492154064,
+        1470.0
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        680.926507275321,
+        1494.48,
+        1319.3669888730387,
+        1522.56
+      ],
+      "text": "Candidate for B. **A. degree; Rice Forum, '20-'21.**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        871.5610887303851,
+        1777.44,
+        1216.3423634807418,
+        1803.8400000000001
+      ],
+      "text": "GEORGE GRADY CUNYUS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        921.1221774607703,
+        1824.48,
+        1172.6349466476463,
+        1856.1599999999999
+      ],
+      "text": "Longview, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.3898613409415,
+        1876.8000000000002,
+        1437.416038801712,
+        1931.28
+      ],
+      "text": "Candidate for B.**A. degree; Band, '18''22; Temple So- ciety, '21-'22."
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1125>CLASS 22<x_0.3828><y_0.157><class_Caption>\n\n<x_0.5215><y_0.2219>WILMA LENA CHRISMAN<x_0.709><y_0.2336><class_Caption>\n\n<x_0.5625><y_0.2406>Trinity, Texas<x_0.6709><y_0.2547><class_Caption>\n\n<x_0.4287><y_0.2633>Candidate for B. A. degree.<x_0.6162><y_0.275><class_Caption>\n\n<x_0.5303><y_0.3898>EVA ELLA COOPERMAN<x_0.7012><y_0.4023><class_Caption>\n\n<x_0.5566><y_0.4094>Houston, Texas<x_0.6758><y_0.4227><class_Caption>\n\n<x_0.415><y_0.4313>Candidate for B.A. degree; Les Hiboux, '18-'22, Presi- dent, '21: Menorah Society, '18'22, Secretary, '18\"20, Vice President, '21; Tennis Club, '18.'19.<x_0.8164><y_0.4656><class_Caption>\n\n<x_0.4941><y_0.5805>WALTER MONTGOMERY CROFTON<x_0.7354><y_0.5922><class_Caption>\n\n<x_0.5557><y_0.6>Houston, Texas<x_0.6748><y_0.6125><class_Caption>\n\n<x_0.4277><y_0.6227>Candidate for B. **A. degree; Rice Forum, '20-'21.**<x_0.7549><y_0.6344><class_Caption>\n\n<x_0.5254><y_0.7406>GEORGE GRADY CUNYUS<x_0.7021><y_0.7516><class_Caption>\n\n<x_0.5508><y_0.7602>Longview, Texas<x_0.6797><y_0.7734><class_Caption>\n\n<x_0.4141><y_0.782>Candidate for B.**A. degree; Band, '18''22; Temple So- ciety, '21-'22.<x_0.8154><y_0.8047><class_Caption>",
+  "elapsed_sec": 1.4139283895492554,
+  "image_size": [
+    1644,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 48,
+  "render_size": [
+    1644,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

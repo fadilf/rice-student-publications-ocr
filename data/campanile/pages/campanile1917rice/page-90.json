@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        367.9244699140401,
+        765.688,
+        1380.020286532951,
+        820.6220000000001
+      ],
+      "text": "YOUNG WOMEN'S CHRISTIAN ASSOCIATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.6500859598854,
+        862.246,
+        1451.2170773638968,
+        1584.3739999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.0351862464183,
+        1610.752,
+        1395.3610315186247,
+        1699.566
+      ],
+      "text": "FIRST ROW: PATTERSON, DAVIDSON, WIER, LOVETT, LOCKETT, PUTNAM, LEE. HIRSCH, LUBBOCK, MCALLISTER SECOND ROW: SANDERS, HIGGINS, JOHN (R. A.), BAYER, HANNA, SOUTH (H.), PENMAN, PEARSON, WARD THIRD ROW: TURNBULL, WAGGAMAN, SOUTH {R.}, LANE, JOHN {I. M.}, BENTON, ROWE, SPEER, MCCARTY FOURTH ROW: SOROKER, DAUGHERTY, SNODDY, DUKES, REDFIELD, FOOTE, SHRINER"
+    }
+  ],
+  "raw_text": "<x_0.2676><y_0.3164>YOUNG WOMEN'S CHRISTIAN ASSOCIATION<x_0.7822><y_0.3391><class_Title>\n\n<x_0.2217><y_0.3563><x_0.8184><y_0.6547><class_Picture>\n\n<x_0.2402><y_0.6656>FIRST ROW: PATTERSON, DAVIDSON, WIER, LOVETT, LOCKETT, PUTNAM, LEE. HIRSCH, LUBBOCK, MCALLISTER SECOND ROW: SANDERS, HIGGINS, JOHN (R. A.), BAYER, HANNA, SOUTH (H.), PENMAN, PEARSON, WARD THIRD ROW: TURNBULL, WAGGAMAN, SOUTH {R.}, LANE, JOHN {I. M.}, BENTON, ROWE, SPEER, MCCARTY FOURTH ROW: SOROKER, DAUGHERTY, SNODDY, DUKES, REDFIELD, FOOTE, SHRINER<x_0.79><y_0.7023><class_Text>",
+  "elapsed_sec": 3.6577200889587402,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 90,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.70",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

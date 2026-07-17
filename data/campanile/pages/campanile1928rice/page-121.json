@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        310.5764571428572,
+        504.48,
+        453.3792,
+        540.0
+      ],
+      "text": "_Surveying_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1255.571657142857,
+        1685.52,
+        1364.0393142857142,
+        1758.72
+      ],
+      "text": "_Just Loafing_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        426.65245714285714,
+        2051.28,
+        1082.1404571428573,
+        2086.8
+      ],
+      "text": "_Sure Signs of Spring--Surveyors and Loafers_"
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.2102>_Surveying_<x_0.2949><y_0.225><class_Caption>\n\n<x_0.7061><y_0.7023>_Just Loafing_<x_0.7617><y_0.7328><class_Caption>\n\n<x_0.2812><y_0.8547>_Sure Signs of Spring--Surveyors and Loafers_<x_0.6172><y_0.8695><class_Caption>",
+  "elapsed_sec": 1.9107607901096344,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 121,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

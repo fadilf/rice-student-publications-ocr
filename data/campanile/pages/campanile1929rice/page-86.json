@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.18470892978866,
+        262.56,
+        753.8679100204498,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        843.4176523517382,
+        301.92,
+        1125.3335078391276,
+        330.0
+      ],
+      "text": "OLA LEE STULTING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        912.0919645535104,
+        341.28,
+        1028.1749638718472,
+        369.36
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        845.3686271301978,
+        420.0,
+        1552.2067893660535,
+        489.36
+      ],
+      "text": "Candidate for B.A. Degree; Y.W.C.A. '25-'26; Tennis Club '25-’26-'27."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        847.3196019086571,
+        718.08,
+        1228.344976141786,
+        746.16
+      ],
+      "text": "Robert William Talley"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        913.847841854124,
+        757.4399999999999,
+        1026.4190865712337,
+        783.84
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        847.3196019086571,
+        836.16,
+        1555.9136414451261,
+        1023.8399999999999
+      ],
+      "text": "Candidate for B. A. Degree; Band '25-\"29, VicePresident '27-'28, President '28-'29; CrossCountry '26-'21; Architectural Society '26-\"29, Secretary '28-\"29; Archi-Arts Dance Committee '28-’29; Junior Prom Committee."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        847.3196019086571,
+        1166.16,
+        1094.89830129516,
+        1192.56
+      ],
+      "text": "IVONIAN TAYLOR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        913.847841854124,
+        1205.52,
+        1030.1259386503066,
+        1233.84
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        847.3196019086571,
+        1284.48,
+        1247.2694314928428,
+        1318.0800000000002
+      ],
+      "text": "Candidate for B.a. Degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        847.3196019086571,
+        1595.52,
+        1211.176398091343,
+        1629.36
+      ],
+      "text": "William Josiah Taylor"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        912.0919645535104,
+        1640.6399999999999,
+        1028.1749638718472,
+        1666.8
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        845.3686271301978,
+        1719.3600000000001,
+        1554.1577641445128,
+        1788.7199999999998
+      ],
+      "text": "Candidate for B. a. Degree with Honors in Physics; Glee Club '27; Cranmer Club."
+    }
+  ],
+  "raw_text": "<x_0.2471><y_0.1094><x_0.4453><y_0.8539><class_Picture>\n\n<x_0.4912><y_0.1258>OLA LEE STULTING<x_0.6357><y_0.1375><class_Caption>\n\n<x_0.5264><y_0.1422>_Houston_<x_0.5859><y_0.1539><class_Caption>\n\n<x_0.4922><y_0.175>Candidate for B.A. Degree; Y.W.C.A. '25-'26; Tennis Club '25-’26-'27.<x_0.8545><y_0.2039><class_Text>\n\n<x_0.4932><y_0.2992>Robert William Talley<x_0.6885><y_0.3109><class_Caption>\n\n<x_0.5273><y_0.3156>_Houston_<x_0.585><y_0.3266><class_Caption>\n\n<x_0.4932><y_0.3484>Candidate for B. A. Degree; Band '25-\"29, VicePresident '27-'28, President '28-'29; CrossCountry '26-'21; Architectural Society '26-\"29, Secretary '28-\"29; Archi-Arts Dance Committee '28-’29; Junior Prom Committee.<x_0.8564><y_0.4266><class_Text>\n\n<x_0.4932><y_0.4859>IVONIAN TAYLOR<x_0.6201><y_0.4969><class_Caption>\n\n<x_0.5273><y_0.5023>_Houston_<x_0.5869><y_0.5141><class_Caption>\n\n<x_0.4932><y_0.5352>Candidate for B.a. Degree.<x_0.6982><y_0.5492><class_Text>\n\n<x_0.4932><y_0.6648>William Josiah Taylor<x_0.6797><y_0.6789><class_Caption>\n\n<x_0.5264><y_0.6836>_Houston_<x_0.5859><y_0.6945><class_Caption>\n\n<x_0.4922><y_0.7164>Candidate for B. a. Degree with Honors in Physics; Glee Club '27; Cranmer Club.<x_0.8555><y_0.7453><class_Text>",
+  "elapsed_sec": 1.989017516374588,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 86,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

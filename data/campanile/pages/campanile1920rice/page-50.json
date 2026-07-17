@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        164.13038833819243,
+        324.47999999999996,
+        1430.6080653061224,
+        896.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        215.4213690962099,
+        1001.2800000000001,
+        520.241912536443,
+        1023.8399999999999
+      ],
+      "text": "**ABRAM LEWIS GELLER**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.4137142857143,
+        1042.56,
+        461.15002215743436,
+        1063.2
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.7362752186589,
+        1081.9199999999998,
+        562.1718017492711,
+        1143.8400000000001
+      ],
+      "text": "Candidate for B.A. degree; Me- norah Society, Treasurer '16-'17, President '17-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        630.6247836734694,
+        1196.16,
+        967.8191020408163,
+        1216.8
+      ],
+      "text": "EDMOND HAILE HEBERT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        706.8786752186588,
+        1237.4399999999998,
+        887.8597784256559,
+        1260.0
+      ],
+      "text": "Timpson, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        600.2012361516036,
+        1276.8000000000002,
+        992.5869900874636,
+        1320.0
+      ],
+      "text": "Candidate for B. A. degree; Chair- man Prom. Committee '20; Idlers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1059.284767346939,
+        1391.28,
+        1401.9397224489794,
+        1411.92
+      ],
+      "text": "MILTON SCOTT HEYWOOD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1120.1318623906707,
+        1432.56,
+        1343.0428548104956,
+        1453.2
+      ],
+      "text": "Mt. Vernon, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1032.5666518950438,
+        1471.9199999999998,
+        1424.952405830904,
+        1514.8799999999999
+      ],
+      "text": "Candidate for B.S. in E.E.; Engi- neering Society; Baseball '18-'20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.22993352769677,
+        1852.5600000000002,
+        1449.720293877551,
+        2208.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1352><x_0.8213><y_0.3734><class_Picture>\n\n<x_0.1982><y_0.4172>**ABRAM LEWIS GELLER**<x_0.3545><y_0.4266><class_Section-header>\n\n<x_0.2305><y_0.4344>Houston, Texas.<x_0.3242><y_0.443><class_Text>\n\n<x_0.1758><y_0.4508>Candidate for B.A. degree; Me- norah Society, Treasurer '16-'17, President '17-'20.<x_0.376><y_0.4766><class_Text>\n\n<x_0.4111><y_0.4984>EDMOND HAILE HEBERT<x_0.584><y_0.507><class_Section-header>\n\n<x_0.4502><y_0.5156>Timpson, Texas.<x_0.543><y_0.525><class_Text>\n\n<x_0.3955><y_0.532>Candidate for B. A. degree; Chair- man Prom. Committee '20; Idlers.<x_0.5967><y_0.55><class_Text>\n\n<x_0.6309><y_0.5797>MILTON SCOTT HEYWOOD<x_0.8066><y_0.5883><class_Section-header>\n\n<x_0.6621><y_0.5969>Mt. Vernon, Texas.<x_0.7764><y_0.6055><class_Text>\n\n<x_0.6172><y_0.6133>Candidate for B.S. in E.E.; Engi- neering Society; Baseball '18-'20.<x_0.8184><y_0.6312><class_Text>\n\n<x_0.1699><y_0.7719><x_0.8311><y_0.9203><class_Picture>",
+  "elapsed_sec": 1.2494435906410217,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 50,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

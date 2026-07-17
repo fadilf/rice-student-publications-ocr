@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        367.01899730458223,
+        284.88,
+        1273.867601078167,
+        498.72
+      ],
+      "text": "Southern States Line\nTexas Star Line"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.5181455525607,
+        575.52,
+        1403.4174016172506,
+        757.4399999999999
+      ],
+      "text": "Regular Liner Service from Houston, Galveston and\nother Texas ports to French, German, Holland, Belgium,\nBaltic and Scandinavian ports."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        412.6735956873315,
+        886.8,
+        1231.92,
+        1113.84
+      ],
+      "text": "Lykes Line\nto West Indies"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        351.8007978436658,
+        1175.52,
+        1292.9879029649596,
+        1286.16
+      ],
+      "text": "From Houston, Beaumont, Lake Charles, and\nGalveston to Porto Rico, and Haiti"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        401.35749865229104,
+        1396.8,
+        1243.4312021563344,
+        1436.16
+      ],
+      "text": "_Agents for American Pioneer Line and Gulf-West_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        488.95969811320765,
+        1449.36,
+        1151.9269002695416,
+        1488.7199999999998
+      ],
+      "text": "Mediterranean Line—Service to Spain,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        582.2199460916441,
+        1500.0,
+        1058.6666522911053,
+        1543.2
+      ],
+      "text": "North Africa and Far East"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        325.07139622641506,
+        1627.44,
+        1315.8152021563344,
+        1695.1200000000001
+      ],
+      "text": "Lykes Bros.-Ripley S.S. Co., Inc."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        433.7449487870619,
+        1725.12,
+        1201.483601078167,
+        1792.56
+      ],
+      "text": "Daniel Ripley & Co., Inc."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        431.7938975741239,
+        1824.48,
+        1203.434652291105,
+        1890.0
+      ],
+      "text": "Lykes Bros. S.S. Co.. Inc."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        660.4570997304581,
+        1961.2800000000002,
+        971.0644528301885,
+        1998.72
+      ],
+      "text": "Phone Preston 2091"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.5670943396227,
+        2043.8400000000001,
+        658.5060485175202,
+        2085.12
+      ],
+      "text": "Cotton Exchange Building"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1153.8779514824796,
+        2045.52,
+        1405.3684528301887,
+        2083.2
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1187>Southern States Line\nTexas Star Line<x_0.707><y_0.2078><class_Title>\n\n<x_0.1748><y_0.2398>Regular Liner Service from Houston, Galveston and\nother Texas ports to French, German, Holland, Belgium,\nBaltic and Scandinavian ports.<x_0.7734><y_0.3156><class_Text>\n\n<x_0.2656><y_0.3695>Lykes Line\nto West Indies<x_0.6855><y_0.4641><class_Section-header>\n\n<x_0.2344><y_0.4898>From Houston, Beaumont, Lake Charles, and\nGalveston to Porto Rico, and Haiti<x_0.7168><y_0.5359><class_Text>\n\n<x_0.2598><y_0.582>_Agents for American Pioneer Line and Gulf-West_<x_0.6914><y_0.5984><class_Text>\n\n<x_0.3047><y_0.6039>Mediterranean Line—Service to Spain,<x_0.6445><y_0.6203><class_Text>\n\n<x_0.3525><y_0.625>North Africa and Far East<x_0.5967><y_0.643><class_Text>\n\n<x_0.2207><y_0.6781>Lykes Bros.-Ripley S.S. Co., Inc.<x_0.7285><y_0.7063><class_Text>\n\n<x_0.2764><y_0.7188>Daniel Ripley & Co., Inc.<x_0.6699><y_0.7469><class_Text>\n\n<x_0.2754><y_0.7602>Lykes Bros. S.S. Co.. Inc.<x_0.6709><y_0.7875><class_Text>\n\n<x_0.3926><y_0.8172>Phone Preston 2091<x_0.5518><y_0.8328><class_Text>\n\n<x_0.1738><y_0.8516>Cotton Exchange Building<x_0.3916><y_0.8688><class_Text>\n\n<x_0.6455><y_0.8523>Houston, Texas<x_0.7744><y_0.868><class_Text>",
+  "elapsed_sec": 1.2044738233089447,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 387,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

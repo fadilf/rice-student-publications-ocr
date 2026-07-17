@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        656.2915627260082,
+        254.88,
+        934.5007910987484,
+        1201.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.9677507649513,
+        1246.8,
+        1260.3138425591098,
+        1417.44
+      ],
+      "text": "E ENGINEERING skill of the very highest type is required in the designing and manufactur- ing of all Reed Rotary Drilling Tools."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.9187271210014,
+        1445.52,
+        1258.3628662030596,
+        1670.64
+      ],
+      "text": "Year by year the requirements grow more exact- ing in the production of oil and more depend- ent becomes the industry on the trained mind of engineers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.8697034770514,
+        1696.8,
+        1262.069721279555,
+        1923.84
+      ],
+      "text": "It is the high hope and ambition of The Reed Roller Bit Company that from Rice Institute may come many leaders in petroleum produc- tion and the necessary tools therefore."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        402.85973407510426,
+        1970.64,
+        1180.3238119610571,
+        2041.92
+      ],
+      "text": "# Reed Roller Bit Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        210.49346536856746,
+        2068.08,
+        528.6977090403337,
+        2113.2
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.0015821974966,
+        2064.48,
+        1374.641057023644,
+        2118.7200000000003
+      ],
+      "text": "Los Angeles, Cal."
+    }
+  ],
+  "raw_text": "<x_0.4043><y_0.1062><x_0.5469><y_0.5008><class_Picture>\n\n<x_0.2314><y_0.5195>E ENGINEERING skill of the very highest type is required in the designing and manufactur- ing of all Reed Rotary Drilling Tools.<x_0.7139><y_0.5906><class_Text>\n\n<x_0.2324><y_0.6023>Year by year the requirements grow more exact- ing in the production of oil and more depend- ent becomes the industry on the trained mind of engineers.<x_0.7129><y_0.6961><class_Text>\n\n<x_0.2334><y_0.707>It is the high hope and ambition of The Reed Roller Bit Company that from Rice Institute may come many leaders in petroleum produc- tion and the necessary tools therefore.<x_0.7148><y_0.8016><class_Text>\n\n<x_0.2744><y_0.8211># Reed Roller Bit Company<x_0.6729><y_0.8508><class_Section-header>\n\n<x_0.1758><y_0.8617>Houston, Texas<x_0.3389><y_0.8805><class_Caption>\n\n<x_0.5938><y_0.8602>Los Angeles, Cal.<x_0.7725><y_0.8828><class_Caption>",
+  "elapsed_sec": 1.7030484974384308,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 351,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.8409525885558,
+        261.0916,
+        1524.1488719346048,
+        896.8666000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        453.25571444141696,
+        893.2336,
+        535.9501667574932,
+        910.1876000000001
+      ],
+      "text": "POWER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        735.7950931880109,
+        894.929,
+        828.1372316076292,
+        913.8206
+      ],
+      "text": "LUDEAU"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1028.1790495912805,
+        900.7418,
+        1099.2569002724797,
+        921.571
+      ],
+      "text": "JONES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1299.2987182561308,
+        904.3748,
+        1376.0864239782015,
+        923.2664
+      ],
+      "text": "BOONE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        595.4114158038147,
+        1176.8498,
+        1235.7027465940055,
+        1212.9376
+      ],
+      "text": "OFFICERS OF THE SOPHOMORE CLASS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        470.5821711171662,
+        1275.4252,
+        1353.0501122615804,
+        1315.1460000000002
+      ],
+      "text": "FRANK POWER .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        468.61325558583104,
+        1354.8668,
+        1351.081196730245,
+        1396.5252
+      ],
+      "text": "BERNICE LUDEAU .....I’ice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        468.61325558583104,
+        1434.3084,
+        1349.1122811989098,
+        1481.5374000000002
+      ],
+      "text": "BUSH JONES .....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        466.6443400544959,
+        1513.75,
+        1349.1122811989098,
+        1553.4707999999998
+      ],
+      "text": "GRAHAM BOONE .....Treasurer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        974.2307640326975,
+        1560.9789999999998,
+        1347.3402572207083,
+        1599.0044
+      ],
+      "text": "General Chairman of Dance"
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1078><x_0.833><y_0.3703><class_Picture>\n\n<x_0.2891><y_0.3688>POWER<x_0.3311><y_0.3758><class_Caption>\n\n<x_0.4326><y_0.3695>LUDEAU<x_0.4795><y_0.3773><class_Caption>\n\n<x_0.5811><y_0.3719>JONES<x_0.6172><y_0.3805><class_Caption>\n\n<x_0.7188><y_0.3734>BOONE<x_0.7578><y_0.3812><class_Caption>\n\n<x_0.3613><y_0.4859>OFFICERS OF THE SOPHOMORE CLASS<x_0.6865><y_0.5008><class_Section-header>\n\n<x_0.2979><y_0.5266>FRANK POWER .....President<x_0.7461><y_0.543><class_List-item>\n\n<x_0.2969><y_0.5594>BERNICE LUDEAU .....I’ice President<x_0.7451><y_0.5766><class_List-item>\n\n<x_0.2969><y_0.5922>BUSH JONES .....Secretary<x_0.7441><y_0.6117><class_List-item>\n\n<x_0.2959><y_0.625>GRAHAM BOONE .....Treasurer<x_0.7441><y_0.6414><class_List-item>\n\n<x_0.5537><y_0.6445>General Chairman of Dance<x_0.7432><y_0.6602><class_Text>",
+  "elapsed_sec": 3.9635720252990723,
+  "image_size": [
+    1737,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.66",
+  "page": 82,
+  "render_size": [
+    1737,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.66",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

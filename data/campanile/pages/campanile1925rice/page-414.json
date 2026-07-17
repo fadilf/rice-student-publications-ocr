@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        331.87959175550816,
+        210.0,
+        1424.968524235963,
+        600.0
+      ],
+      "text": "The Q and S Florists QUALITY SERVICE MEMBERS FLORISTS' TELEGRAPH DELIVERY \"Say it with Flowers\" PHONE PRESTON 5194 HOUSTON, TEXAS IIII TRAVIS STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.9212577114428,
+        746.16,
+        994.5586626865671,
+        1117.44
+      ],
+      "text": "PIANOS RADIO BAND INSTRUMENTS PHONOGRAPHS MUSIC Easy Payments THOS. GOGGAN & BROS. 706 Main Est. 1866 Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        701.2480909737029,
+        1304.8799999999999,
+        960.2350851457,
+        1355.52
+      ],
+      "text": "_Compliments_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        390.7757304904051,
+        1483.2,
+        1285.919031130064,
+        1533.84
+      ],
+      "text": "SPENCER-SAUER LUMBER CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        659.3187206823027,
+        1576.8000000000002,
+        1019.3262442075338,
+        1614.48
+      ],
+      "text": "2320 McKinney Ave."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        703.1982942430703,
+        1876.8000000000002,
+        962.1852884150675,
+        1929.36
+      ],
+      "text": "_Compliments_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        569.8043906183368,
+        2032.56,
+        1105.1351880597015,
+        2103.84
+      ],
+      "text": "_Foley & Foley, Inc._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1044.0938257285002,
+        751.9200000000001,
+        1402.151145984364,
+        1093.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        219.54788343994312,
+        2291.28,
+        291.90042473347546,
+        2323.2
+      ],
+      "text": "[78]"
+    }
+  ],
+  "raw_text": "<x_0.2471><y_0.0875>The Q and S Florists QUALITY SERVICE MEMBERS FLORISTS' TELEGRAPH DELIVERY \"Say it with Flowers\" PHONE PRESTON 5194 HOUSTON, TEXAS IIII TRAVIS STREET<x_0.8076><y_0.25><class_Page-header>\n\n<x_0.2061><y_0.3109>PIANOS RADIO BAND INSTRUMENTS PHONOGRAPHS MUSIC Easy Payments THOS. GOGGAN & BROS. 706 Main Est. 1866 Houston<x_0.5869><y_0.4656><class_Text>\n\n<x_0.4365><y_0.5437>_Compliments_<x_0.5693><y_0.5648><class_Caption>\n\n<x_0.2773><y_0.618>SPENCER-SAUER LUMBER CO.<x_0.7363><y_0.6391><class_Caption>\n\n<x_0.415><y_0.657>2320 McKinney Ave.<x_0.5996><y_0.6727><class_Caption>\n\n<x_0.4375><y_0.782>_Compliments_<x_0.5703><y_0.8039><class_Caption>\n\n<x_0.3691><y_0.8469>_Foley & Foley, Inc._<x_0.6436><y_0.8766><class_Caption>\n\n<x_0.6123><y_0.3133><x_0.7959><y_0.4555><class_Picture>\n\n<x_0.1895><y_0.9547>[78]<x_0.2266><y_0.968><class_Page-footer>",
+  "elapsed_sec": 3.3163082003593445,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 414,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

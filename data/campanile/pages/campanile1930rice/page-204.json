@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        363.8909793103448,
+        286.8,
+        1661.2371862068965,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1333.681655172414,
+        1993.2,
+        1657.5304827586206,
+        2011.92
+      ],
+      "text": "CHRISTINE POPE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.15707586206895,
+        2060.64,
+        1655.5795862068965,
+        2139.36
+      ],
+      "text": "HETHER INSTRUCTIONS"
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.1195><x_0.8984><y_0.8211><class_Picture>\n\n<x_0.7305><y_0.8305>CHRISTINE POPE<x_0.8965><y_0.8383><class_Caption>\n\n<x_0.2402><y_0.8586>HETHER INSTRUCTIONS<x_0.8955><y_0.8914><class_Caption>",
+  "elapsed_sec": 0.8007934391498566,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 204,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        316.66800625444205,
+        236.16,
+        1274.607852167733,
+        343.2
+      ],
+      "text": "Seiberling All-Treads"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        331.87959175550816,
+        358.08,
+        1263.1016528784648,
+        1312.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        276.68883923240935,
+        1340.6399999999999,
+        1316.5372224591329,
+        1447.4399999999998
+      ],
+      "text": "\"Monarchs of the Road\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        406.182336318408,
+        1501.92,
+        1179.2429122956644,
+        1571.28
+      ],
+      "text": "The Seiberling All-Trad"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        206.09148088130775,
+        1597.4399999999998,
+        1384.9893572139304,
+        1775.52
+      ],
+      "text": "Represents the materialization of the highest ideals of its man-\nufacturers. It has given to the motorists of the world a tire as\nnearly perfect as the highest type of skill could develop in the\nmaking of scores of millions of superior tires."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        206.09148088130775,
+        1779.36,
+        1383.039153944563,
+        1959.3600000000001
+      ],
+      "text": "The remarkable records established by Seiberling All- Treads\nduring the two years of their existence are a glowing inducement\nto the motorist seeking tires that will give him absolutely satisfac-\ntory service in every respect."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        430.94991783937456,
+        2028.72,
+        1198.3549043354656,
+        2090.64
+      ],
+      "text": "**Geo. L. Glass & Sons**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        459.4228855721393,
+        2122.56,
+        1127.9525663113006,
+        2201.28
+      ],
+      "text": "1000 Travis--HOUSTON--Phone Pr. 4145 SYLVAN BEACH"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1345.0101901918977,
+        2291.28,
+        1417.36273148543,
+        2325.12
+      ],
+      "text": "[31]"
+    }
+  ],
+  "raw_text": "<x_0.2393><y_0.0984>Seiberling All-Treads<x_0.7305><y_0.143><class_Title>\n\n<x_0.2471><y_0.1492><x_0.7246><y_0.5469><class_Picture>\n\n<x_0.2188><y_0.5586>\"Monarchs of the Road\"<x_0.752><y_0.6031><class_Caption>\n\n<x_0.2852><y_0.6258>The Seiberling All-Trad<x_0.6816><y_0.6547><class_Section-header>\n\n<x_0.1826><y_0.6656>Represents the materialization of the highest ideals of its man-\nufacturers. It has given to the motorists of the world a tire as\nnearly perfect as the highest type of skill could develop in the\nmaking of scores of millions of superior tires.<x_0.7871><y_0.7398><class_Text>\n\n<x_0.1826><y_0.7414>The remarkable records established by Seiberling All- Treads\nduring the two years of their existence are a glowing inducement\nto the motorist seeking tires that will give him absolutely satisfac-\ntory service in every respect.<x_0.7861><y_0.8164><class_Text>\n\n<x_0.2979><y_0.8453>**Geo. L. Glass & Sons**<x_0.6914><y_0.8711><class_Caption>\n\n<x_0.3125><y_0.8844>1000 Travis--HOUSTON--Phone Pr. 4145 SYLVAN BEACH<x_0.6553><y_0.9172><class_Caption>\n\n<x_0.7666><y_0.9547>[31]<x_0.8037><y_0.9688><class_Page-footer>",
+  "elapsed_sec": 2.085130453109741,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 365,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

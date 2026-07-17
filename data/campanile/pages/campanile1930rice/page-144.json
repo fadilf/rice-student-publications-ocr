@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        337.1636965517242,
+        290.64,
+        1627.0964965517244,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.45699310344827,
+        1993.2,
+        1625.1456000000003,
+        2017.44
+      ],
+      "text": "The Autry House: Esplanade roses and ‘‘Town, please?’’ Club room, male room, the Hostess, Campanile pictures."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        348.67398620689653,
+        2060.64,
+        1640.3625931034485,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1211><x_0.8809><y_0.8211><class_Picture>\n\n<x_0.2178><y_0.8305>The Autry House: Esplanade roses and ‘‘Town, please?’’ Club room, male room, the Hostess, Campanile pictures.<x_0.8799><y_0.8406><class_Caption>\n\n<x_0.2256><y_0.8586><x_0.8877><y_0.8891><class_Picture>",
+  "elapsed_sec": 0.8583885431289673,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 144,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

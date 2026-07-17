@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        455.33005714285713,
+        474.47999999999996,
+        1236.4532571428572,
+        551.28
+      ],
+      "text": "THE BUILDERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.18479999999994,
+        568.08,
+        1335.5567999999998,
+        930.0
+      ],
+      "text": "An old man, going a lone highway, Came at the evening, cold and gray. To a chasm vast, deep and wide, Through which was flowing a sullen tide. The old man crossed in the twilight dim. The sullen stream had no fear for him; But he turned when safe on the other side And built a bridge to span the tide."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.9189714285714,
+        973.2,
+        1329.7042285714285,
+        1261.92
+      ],
+      "text": "\"Old man,\" said a fellow pilgrim near, \"You are wasting your strength with building here; Your journey will end with the ending day, You never again will pass this way; Youve crossed the chasm deep and wide, Why build you this bridge at even tide?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.67474285714286,
+        1306.8,
+        1343.1651428571429,
+        1695.1200000000001
+      ],
+      "text": "The builder lifted his old gray head, \"Good friend, in the path I've come\" he said, \"There followeth after me today,\" A youth whose feet must pass this way. This chasm that has been as naught to me. To that fair-haired youth may a pitfall be. He too, must cross in the twilight dim-- Good friend I'm building this bridge for him. - T. Sherman"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        325.79314285714287,
+        1719.3600000000001,
+        1333.6059428571427,
+        1835.52
+      ],
+      "text": "Texas Power & Light Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        582.9161142857143,
+        1820.64,
+        1074.5321142857142,
+        1895.52
+      ],
+      "text": "_Providing for the Texas of Today Planning for the Texas of Tomorrow_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        447.72171428571426,
+        1921.9199999999998,
+        1207.7756571428572,
+        2116.8
+      ],
+      "text": "_The Texas Power & Light Company supplies electric service to more than 230 Texas cities and towns through an electric power transmission system which receives electric energy from large centrally located power plants. Every city this company serves has available an abundance of power for present and future commercial and industrial development. Small single plant towns are often hampered by limited power._"
+    }
+  ],
+  "raw_text": "<x_0.2959><y_0.1977>THE BUILDERS<x_0.6963><y_0.2297><class_Title>\n\n<x_0.2256><y_0.2367>An old man, going a lone highway, Came at the evening, cold and gray. To a chasm vast, deep and wide, Through which was flowing a sullen tide. The old man crossed in the twilight dim. The sullen stream had no fear for him; But he turned when safe on the other side And built a bridge to span the tide.<x_0.7471><y_0.3875><class_Text>\n\n<x_0.2188><y_0.4055>\"Old man,\" said a fellow pilgrim near, \"You are wasting your strength with building here; Your journey will end with the ending day, You never again will pass this way; Youve crossed the chasm deep and wide, Why build you this bridge at even tide?<x_0.7441><y_0.5258><class_Text>\n\n<x_0.2197><y_0.5445>The builder lifted his old gray head, \"Good friend, in the path I've come\" he said, \"There followeth after me today,\" A youth whose feet must pass this way. This chasm that has been as naught to me. To that fair-haired youth may a pitfall be. He too, must cross in the twilight dim-- Good friend I'm building this bridge for him. - T. Sherman<x_0.751><y_0.7063><class_Text>\n\n<x_0.2295><y_0.7164>Texas Power & Light Company<x_0.7461><y_0.7648><class_Caption>\n\n<x_0.3613><y_0.7586>_Providing for the Texas of Today Planning for the Texas of Tomorrow_<x_0.6133><y_0.7898><class_Caption>\n\n<x_0.292><y_0.8008>_The Texas Power & Light Company supplies electric service to more than 230 Texas cities and towns through an electric power transmission system which receives electric energy from large centrally located power plants. Every city this company serves has available an abundance of power for present and future commercial and industrial development. Small single plant towns are often hampered by limited power._<x_0.6816><y_0.882><class_Caption>",
+  "elapsed_sec": 1.9819980561733246,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 301,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

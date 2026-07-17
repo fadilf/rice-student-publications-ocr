@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        297.330920116618,
+        1614.48,
+        362.07846997084545,
+        1708.08
+      ],
+      "text": "F"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        453.5441352769679,
+        1582.56,
+        800.0995451895045,
+        1636.8000000000002
+      ],
+      "text": "# OREWORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        417.46492827988334,
+        1664.8799999999999,
+        1383.0225166180758,
+        1942.56
+      ],
+      "text": "This is the Campanile '20. Facing unpre- cedented shortages and crazy cost advances, the editors have done the best they could, within their modest means, to make of it a pleasant, faithful record of the past year’s life at Rice."
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.6727>F<x_0.2734><y_0.7117><class_Caption>\n\n<x_0.3203><y_0.6594># OREWORD<x_0.498><y_0.682><class_Section-header>\n\n<x_0.3018><y_0.6937>This is the Campanile '20. Facing unpre- cedented shortages and crazy cost advances, the editors have done the best they could, within their modest means, to make of it a pleasant, faithful record of the past year’s life at Rice.<x_0.7969><y_0.8094><class_Text>",
+  "elapsed_sec": 0.836749792098999,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 11,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

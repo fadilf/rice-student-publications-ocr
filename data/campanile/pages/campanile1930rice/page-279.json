@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        525.8153931034483,
+        307.44,
+        1486.0466758620687,
+        1380.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        537.3256827586207,
+        1445.52,
+        603.8512551724137,
+        1505.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        828.789627586207,
+        1443.8400000000001,
+        899.2169931034483,
+        1507.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1118.3026758620688,
+        1447.4399999999998,
+        1175.4639448275861,
+        1507.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1413.6684137931034,
+        1449.36,
+        1484.0957793103446,
+        1509.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        196.30896551724138,
+        1845.1200000000001,
+        381.05886896551726,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        179.14107586206896,
+        2083.2,
+        1482.1448827586205,
+        2156.16
+      ],
+      "text": "CALL PAYNULO 1950"
+    }
+  ],
+  "raw_text": "<x_0.3164><y_0.1281><x_0.8086><y_0.575><class_Picture>\n\n<x_0.3223><y_0.6023><x_0.3564><y_0.6273><class_Picture>\n\n<x_0.4717><y_0.6016><x_0.5078><y_0.6281><class_Picture>\n\n<x_0.6201><y_0.6031><x_0.6494><y_0.6281><class_Picture>\n\n<x_0.7715><y_0.6039><x_0.8076><y_0.6289><class_Picture>\n\n<x_0.1475><y_0.7688><x_0.2422><y_0.8305><class_Picture>\n\n<x_0.1387><y_0.868>CALL PAYNULO 1950<x_0.8066><y_0.8984><class_Caption>",
+  "elapsed_sec": 2.1109559237957,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 279,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

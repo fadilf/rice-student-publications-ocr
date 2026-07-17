@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        564.2288856729378,
+        545.52,
+        977.553481910275,
+        592.5600000000001
+      ],
+      "text": "LES HIBOUX"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        187.18478726483357,
+        663.84,
+        1354.7926367583214,
+        1256.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        257.6001620839363,
+        1293.8400000000001,
+        1288.0833342981186,
+        1348.08
+      ],
+      "text": "TOP ROW: WOODRUFF, GORDON, LAMAR, WHITAKER, KING, BROGNIEZ, MADERO MIDDLE ROW: GILLESPIE, HAIL, MCALLISTER, SPEER, KENNEDY, LANE, COMFORT, COTRILL, ERKEL, ROWE BOTUM ROW: WARD, BERAUD, CAIN, GAINES, GUERARD, STRATFORD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        756.7495918958033,
+        1496.1599999999999,
+        789.1289609261938,
+        1526.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        644.202026049204,
+        1666.8,
+        905.187542691751,
+        1706.1599999999999
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        192.84142402315484,
+        1751.28,
+        571.8360868306802,
+        1783.2
+      ],
+      "text": "President, Otta Lee Cain"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        387.1176382054993,
+        1798.08,
+        941.468040520984,
+        1828.0800000000002
+      ],
+      "text": "Vice-President, Lewis Jay Woodruff"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        585.294981186686,
+        1843.2,
+        1091.856555716353,
+        1871.28
+      ],
+      "text": "Secretary-Treasurer, Ethel Gaines"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        686.1391606367583,
+        1888.08,
+        1352.8420723589002,
+        1920.0
+      ],
+      "text": "Program Committee Chairman, Louise Beraud"
+    }
+  ],
+  "raw_text": "<x_0.374><y_0.2273>LES HIBOUX<x_0.5859><y_0.2469><class_Title>\n\n<x_0.1807><y_0.2766><x_0.7793><y_0.5234><class_Picture>\n\n<x_0.2168><y_0.5391>TOP ROW: WOODRUFF, GORDON, LAMAR, WHITAKER, KING, BROGNIEZ, MADERO MIDDLE ROW: GILLESPIE, HAIL, MCALLISTER, SPEER, KENNEDY, LANE, COMFORT, COTRILL, ERKEL, ROWE BOTUM ROW: WARD, BERAUD, CAIN, GAINES, GUERARD, STRATFORD<x_0.7451><y_0.5617><class_Caption>\n\n<x_0.4727><y_0.6234><x_0.4893><y_0.6359><class_Picture>\n\n<x_0.415><y_0.6945>OFFICERS<x_0.5488><y_0.7109><class_Caption>\n\n<x_0.1836><y_0.7297>President, Otta Lee Cain<x_0.3779><y_0.743><class_Caption>\n\n<x_0.2832><y_0.7492>Vice-President, Lewis Jay Woodruff<x_0.5674><y_0.7617><class_Caption>\n\n<x_0.3848><y_0.768>Secretary-Treasurer, Ethel Gaines<x_0.6445><y_0.7797><class_Caption>\n\n<x_0.4365><y_0.7867>Program Committee Chairman, Louise Beraud<x_0.7783><y_0.8><class_Caption>",
+  "elapsed_sec": 2.2950545847415924,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 95,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

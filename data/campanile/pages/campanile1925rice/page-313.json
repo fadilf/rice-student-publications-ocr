@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        451.81709282160625,
+        123.84,
+        950.8741094527363,
+        174.48
+      ],
+      "text": "# Campaile"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        785.1068315565032,
+        946.8000000000001,
+        1164.0313267945983,
+        1104.48
+      ],
+      "text": "FIRST SNOW IN YEARS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        17.506824733475487,
+        292.56,
+        1550.7566351101634,
+        2255.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3086><y_0.0516># Campaile<x_0.5645><y_0.0727><class_Title>\n\n<x_0.4795><y_0.3945>FIRST SNOW IN YEARS<x_0.6738><y_0.4602><class_Text>\n\n<x_0.0859><y_0.1219><x_0.8721><y_0.9398><class_Picture>",
+  "elapsed_sec": 3.221132129430771,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 313,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

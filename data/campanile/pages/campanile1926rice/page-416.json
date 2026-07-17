@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        747.7923538247566,
+        271.92,
+        1685.04139527121,
+        361.91999999999996
+      ],
+      "text": "# Kewaunee Laboratory"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1313.5754970792768,
+        423.84000000000003,
+        1551.7897101529902,
+        511.91999999999996
+      ],
+      "text": "_Twenty_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        827.7823844228095,
+        631.92,
+        1334.6460417246174,
+        663.84
+      ],
+      "text": "THE RICE INSTITUTE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        932.5498147426982,
+        678.72,
+        1229.683513769124,
+        701.2800000000001
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1149.693483171071,
+        729.36,
+        1427.9027115438107,
+        763.2
+      ],
+      "text": "April 29, 1926."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        616.2965474269819,
+        960.0,
+        1201.1992589707927,
+        995.52
+      ],
+      "text": "Kewaunee Manufacturing Company,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        671.509178303199,
+        1001.2800000000001,
+        839.0980472878999,
+        1029.36
+      ],
+      "text": "Kewaunee,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        726.7218091794159,
+        1036.8,
+        915.3812228094577,
+        1064.8799999999999
+      ],
+      "text": "Wisconsin,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        612.3945947148818,
+        1111.92,
+        803.0049847009734,
+        1138.08
+      ],
+      "text": "Dear Sirs:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        606.7367632823366,
+        1186.8,
+        1525.0613340751045,
+        1753.2
+      ],
+      "text": "The laboratory furniture installed in the Rice Laboratory of Chemistry has been in use for more than a year. It is a pleasure for me to report that the equipment has proven entirely satisfactory in every respect. You are to be congratulated on the method of construction and the workmanship which turn out such a substantial and servicable product."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1026.0015821974966,
+        1800.0,
+        1325.086257579972,
+        1833.84
+      ],
+      "text": "Sincerely yours,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        603.0299082058414,
+        2060.64,
+        734.3306169680111,
+        2100.0
+      ],
+      "text": "HB'!/JLF"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        959.2781908205841,
+        1835.52,
+        1595.4915805285118,
+        1942.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1064.0456211404728,
+        1951.92,
+        1498.3329579972183,
+        2023.1999999999998
+      ],
+      "text": "Harry B. Weiser, Professor of Chemistry."
+    }
+  ],
+  "raw_text": "<x_0.4512><y_0.1133># Kewaunee Laboratory<x_0.9316><y_0.1508><class_Title>\n\n<x_0.7412><y_0.1766>_Twenty_<x_0.8633><y_0.2133><class_Caption>\n\n<x_0.4922><y_0.2633>THE RICE INSTITUTE<x_0.752><y_0.2766><class_Caption>\n\n<x_0.5459><y_0.2828>HOUSTON, TEXAS<x_0.6982><y_0.2922><class_Caption>\n\n<x_0.6572><y_0.3039>April 29, 1926.<x_0.7998><y_0.318><class_Caption>\n\n<x_0.3838><y_0.4>Kewaunee Manufacturing Company,<x_0.6836><y_0.4148><class_Caption>\n\n<x_0.4121><y_0.4172>Kewaunee,<x_0.498><y_0.4289><class_Caption>\n\n<x_0.4404><y_0.432>Wisconsin,<x_0.5371><y_0.4437><class_Caption>\n\n<x_0.3818><y_0.4633>Dear Sirs:<x_0.4795><y_0.4742><class_Text>\n\n<x_0.3789><y_0.4945>The laboratory furniture installed in the Rice Laboratory of Chemistry has been in use for more than a year. It is a pleasure for me to report that the equipment has proven entirely satisfactory in every respect. You are to be congratulated on the method of construction and the workmanship which turn out such a substantial and servicable product.<x_0.8496><y_0.7305><class_Text>\n\n<x_0.5938><y_0.75>Sincerely yours,<x_0.7471><y_0.7641><class_Text>\n\n<x_0.377><y_0.8586>HB'!/JLF<x_0.4443><y_0.875><class_Caption>\n\n<x_0.5596><y_0.7648><x_0.8857><y_0.8094><class_Picture>\n\n<x_0.6133><y_0.8133>Harry B. Weiser, Professor of Chemistry.<x_0.8359><y_0.843><class_Caption>",
+  "elapsed_sec": 2.05116468667984,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 416,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

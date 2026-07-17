@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        467.02867832267236,
+        138.72,
+        960.2350851457,
+        187.44
+      ],
+      "text": "# Campane"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        225.20347292110873,
+        399.35999999999996,
+        1169.8819366027008,
+        436.8
+      ],
+      "text": "MEMBERS OF THE RICE ENGINEERING SOCIETY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.83822942430703,
+        480.0,
+        588.9163826581379,
+        2083.2
+      ],
+      "text": "J. B. Alexander<br> Ben H. Allen<br> Ed. H. Austin Eugene Banta<br> J. M. Barron Dupey Bateman, Jr. Ralph Bell<br> W. G. Bell<br> Ben Bellows Bill Black<br> F. J. Brogniez<br> George Carter, Jr. T. C. Castle L. Castellanos E. M. Chapman W. G. Copeland W. B. Rawson S. E. Dunnam Egerton Robb S. S. Emison W. R. Feathers F. Flunkinger C. T. Fuqua, Jr. R. M. Garrison E. B. Godley J. W. Godsey W. J. Grace R. S. Grant R. E. Hanrick W. W. Harding C. M. Harless E. Harris P. B. Hart J. M. Hartsfield Robert Haynes M. J. Heard C. E. Helmle Don Henderson C. M. Hickey Brian Holden F. G. Hollins"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        781.2064250177683,
+        478.08,
+        1080.367606538735,
+        2043.8400000000001
+      ],
+      "text": "L. B. Jackson William Jenkins T. J. Johnson J. T. Judd M. Liljestrand S. Madero Fred Mahaffey B. S. Melton M. Miron H. E. Mortimer A. A. Murdock M. W. Neuhaus F. H. Payne Paul G. Perry R. W. Phillips Jack Pollard L. B. Quinby F. A. Reynolds Malcolm Riess J. S. Robertson Miller Robertson F. T. Robidoux M. M. Roensch J. L. Russell W. M. Rust J. R. Saint E. O. Sarratt, Jr. G. C. Schwedler W. M. Schwedler M. Seward Clifford Shives C. H. Sloan J. E. Suttles J. Taboney J. Tierney R. E. Turrentine Logan Waterman Roy L. Webb M. Westheimer W. D. Withington"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1384.9893572139304,
+        140.64,
+        1569.6736068230277,
+        2264.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3164><y_0.0578># Campane<x_0.5693><y_0.0781><class_Title>\n\n<x_0.1924><y_0.1664>MEMBERS OF THE RICE ENGINEERING SOCIETY<x_0.6768><y_0.182><class_Section-header>\n\n<x_0.2158><y_0.2>J. B. Alexander<br> Ben H. Allen<br> Ed. H. Austin Eugene Banta<br> J. M. Barron Dupey Bateman, Jr. Ralph Bell<br> W. G. Bell<br> Ben Bellows Bill Black<br> F. J. Brogniez<br> George Carter, Jr. T. C. Castle L. Castellanos E. M. Chapman W. G. Copeland W. B. Rawson S. E. Dunnam Egerton Robb S. S. Emison W. R. Feathers F. Flunkinger C. T. Fuqua, Jr. R. M. Garrison E. B. Godley J. W. Godsey W. J. Grace R. S. Grant R. E. Hanrick W. W. Harding C. M. Harless E. Harris P. B. Hart J. M. Hartsfield Robert Haynes M. J. Heard C. E. Helmle Don Henderson C. M. Hickey Brian Holden F. G. Hollins<x_0.3789><y_0.868><class_Text>\n\n<x_0.4775><y_0.1992>L. B. Jackson William Jenkins T. J. Johnson J. T. Judd M. Liljestrand S. Madero Fred Mahaffey B. S. Melton M. Miron H. E. Mortimer A. A. Murdock M. W. Neuhaus F. H. Payne Paul G. Perry R. W. Phillips Jack Pollard L. B. Quinby F. A. Reynolds Malcolm Riess J. S. Robertson Miller Robertson F. T. Robidoux M. M. Roensch J. L. Russell W. M. Rust J. R. Saint E. O. Sarratt, Jr. G. C. Schwedler W. M. Schwedler M. Seward Clifford Shives C. H. Sloan J. E. Suttles J. Taboney J. Tierney R. E. Turrentine Logan Waterman Roy L. Webb M. Westheimer W. D. Withington<x_0.6309><y_0.8516><class_Text>\n\n<x_0.7871><y_0.0586><x_0.8818><y_0.9437><class_Picture>",
+  "elapsed_sec": 3.096618503332138,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 171,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

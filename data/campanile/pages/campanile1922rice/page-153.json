@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        435.5573546977422,
+        465.12,
+        1037.3331985433356,
+        635.52
+      ],
+      "text": "THE ARCHITECTURAL SOCIETY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        606.9640192279679,
+        896.16,
+        772.7156288419519,
+        930.0
+      ],
+      "text": "ACTIVE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        527.0132428259286,
+        961.92,
+        850.7163863073562,
+        1417.44
+      ],
+      "text": "A.S. NUNN PRES KATE WOODRUFF VICE PRESTA.FLAXMAN SECY-TDFAS. R.K.MADDREY W.A ME ELROY ILAC C. BROWN B.B ME ELROY DA SANDERS RUTH G. YOUNG M.L JANTZEN WINFRED WEDNER FL SHUIT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        608.914038164603,
+        1447.4399999999998,
+        825.9511458120903,
+        1477.44
+      ],
+      "text": "HONORARY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        648.8894263656227,
+        1501.92,
+        957.3824221412963,
+        1608.72
+      ],
+      "text": "WMW WATKIN JOHN C TIDDEN CHARLES L BROWNE"
+    }
+  ],
+  "raw_text": "<x_0.3105><y_0.1938>THE ARCHITECTURAL SOCIETY<x_0.6191><y_0.2648><class_Caption>\n\n<x_0.3984><y_0.3734>ACTIVE<x_0.4834><y_0.3875><class_Section-header>\n\n<x_0.3574><y_0.4008>A.S. NUNN PRES KATE WOODRUFF VICE PRESTA.FLAXMAN SECY-TDFAS. R.K.MADDREY W.A ME ELROY ILAC C. BROWN B.B ME ELROY DA SANDERS RUTH G. YOUNG M.L JANTZEN WINFRED WEDNER FL SHUIT<x_0.5234><y_0.5906><class_Text>\n\n<x_0.3994><y_0.6031>HONORARY<x_0.5107><y_0.6156><class_Section-header>\n\n<x_0.4199><y_0.6258>WMW WATKIN JOHN C TIDDEN CHARLES L BROWNE<x_0.5781><y_0.6703><class_Text>",
+  "elapsed_sec": 2.409889340400696,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.67",
+  "page": 153,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        530.5078858733472,
+        2088.72,
+        982.2051440501044,
+        2116.8
+      ],
+      "text": "MARY LOUISE MOORE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        80.95692136395266,
+        191.27999999999997,
+        1428.0488740431454,
+        1980.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3398><y_0.8703>MARY LOUISE MOORE<x_0.5713><y_0.882><class_Caption>\n\n<x_0.1094><y_0.0797><x_0.7998><y_0.825><class_Picture>",
+  "elapsed_sec": 0.9440220296382904,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 235,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

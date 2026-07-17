@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        807.1764067796611,
+        350.64000000000004,
+        1397.6637288135596,
+        1320.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        443.3644293785311,
+        1901.28,
+        1106.224,
+        1989.36
+      ],
+      "text": "THE SERVICE"
+    }
+  ],
+  "raw_text": "<x_0.4883><y_0.1461><x_0.791><y_0.55><class_Picture>\n\n<x_0.3018><y_0.7922>THE SERVICE<x_0.6416><y_0.8289><class_Title>",
+  "elapsed_sec": 1.5585278570652008,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 123,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

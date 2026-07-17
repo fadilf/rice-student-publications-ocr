@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        278.1665687811832,
+        243.84,
+        1312.792074126871,
+        318.72
+      ],
+      "text": "\"_Its Flavor Tells the Whole Story_\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.1134825374198,
+        450.0,
+        1282.3561739130434,
+        931.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        234.26863578047042,
+        1005.12,
+        1364.1038802565931,
+        1059.3600000000001
+      ],
+      "text": "WM. D. CLEVELAND & SONS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        594.4267883107626,
+        1091.28,
+        1011.7498047042053,
+        1130.64
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        203.83273556664292,
+        1320.0,
+        1394.7348823948682,
+        1381.9199999999998
+      ],
+      "text": "GULF COAST PACKING CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        457.2701354240912,
+        1425.12,
+        1139.3464632929438,
+        1451.28
+      ],
+      "text": "ON HOUSTON BELT & TERMINAL R. R."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        739.1924162508909,
+        1509.3600000000001,
+        859.37520171062,
+        1571.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        457.2701354240912,
+        1633.2,
+        1141.29748253742,
+        1805.52
+      ],
+      "text": "Public Killing Plant Packing House Products"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        739.1924162508909,
+        1869.3600000000001,
+        861.1311190306486,
+        1931.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.6080741268709,
+        1989.36,
+        1101.3015880256594,
+        2146.7999999999997
+      ],
+      "text": "PHONES: PRESTON 4942 AND CAPITOL 2869"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        617.2537134711332,
+        2135.52,
+        979.3628852459017,
+        2173.2
+      ],
+      "text": "HOUSTON,TEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1366.0548995010693,
+        2330.64,
+        1440.3887327156096,
+        2362.56
+      ],
+      "text": "[63]"
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.1016>\"_Its Flavor Tells the Whole Story_\"<x_0.751><y_0.1328><class_Caption>\n\n<x_0.2422><y_0.1875><x_0.7354><y_0.3883><class_Picture>\n\n<x_0.1982><y_0.4188>WM. D. CLEVELAND & SONS<x_0.7773><y_0.4414><class_Caption>\n\n<x_0.3828><y_0.4547>HOUSTON, TEXAS<x_0.5967><y_0.4711><class_Caption>\n\n<x_0.1826><y_0.55>GULF COAST PACKING CO.<x_0.793><y_0.5758><class_Title>\n\n<x_0.3125><y_0.5938>ON HOUSTON BELT & TERMINAL R. R.<x_0.6621><y_0.6047><class_Text>\n\n<x_0.457><y_0.6289><x_0.5186><y_0.6547><class_Picture>\n\n<x_0.3125><y_0.6805>Public Killing Plant Packing House Products<x_0.6631><y_0.7523><class_Text>\n\n<x_0.457><y_0.7789><x_0.5195><y_0.8047><class_Picture>\n\n<x_0.3301><y_0.8289>PHONES: PRESTON 4942 AND CAPITOL 2869<x_0.6426><y_0.8945><class_Text>\n\n<x_0.3945><y_0.8898>HOUSTON,TEXAS<x_0.5801><y_0.9055><class_Text>\n\n<x_0.7783><y_0.9711>[63]<x_0.8164><y_0.9844><class_Page-footer>",
+  "elapsed_sec": 1.876419723033905,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 383,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

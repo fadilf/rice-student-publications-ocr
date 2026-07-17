@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        316.66800625444205,
+        393.84,
+        1247.8900673773987,
+        466.8
+      ],
+      "text": "Long and Short Leaf Yellow Pine"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        507.007845344705,
+        534.48,
+        1072.7618137882018,
+        584.88
+      ],
+      "text": "Southern Hardwoods"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        366.00814896943854,
+        885.12,
+        1219.2220793176973,
+        937.44
+      ],
+      "text": "LUMBER TIMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        731.6712619758351,
+        1023.8399999999999,
+        910.6999221037669,
+        1076.16
+      ],
+      "text": "TIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.51465188343994,
+        1591.92,
+        1337.4043974413646,
+        1696.8
+      ],
+      "text": "Kirby Lumber Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        579.3603866382374,
+        1732.56,
+        956.5296989339018,
+        1770.0
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.64717327647475,
+        1966.8,
+        1217.4668963752665,
+        2010.0
+      ],
+      "text": "Ask your retail dealer for \" KIRBY'S STOCK\""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1325.8981981520967,
+        2291.28,
+        1396.4955565031985,
+        2325.12
+      ],
+      "text": "[65]"
+    }
+  ],
+  "raw_text": "<x_0.2393><y_0.1641>Long and Short Leaf Yellow Pine<x_0.7168><y_0.1945><class_Text>\n\n<x_0.3369><y_0.2227>Southern Hardwoods<x_0.627><y_0.2437><class_Text>\n\n<x_0.2646><y_0.3688>LUMBER TIMBERS<x_0.7021><y_0.3906><class_Text>\n\n<x_0.4521><y_0.4266>TIES<x_0.5439><y_0.4484><class_Text>\n\n<x_0.1982><y_0.6633>Kirby Lumber Company<x_0.7627><y_0.707><class_Text>\n\n<x_0.374><y_0.7219>HOUSTON, TEXAS<x_0.5674><y_0.7375><class_Text>\n\n<x_0.2598><y_0.8195>Ask your retail dealer for \" KIRBY'S STOCK\"<x_0.7012><y_0.8375><class_Text>\n\n<x_0.7568><y_0.9547>[65]<x_0.793><y_0.9688><class_Page-footer>",
+  "elapsed_sec": 2.310500204563141,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 401,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

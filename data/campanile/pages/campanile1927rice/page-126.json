@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        818.434327766463,
+        223.2,
+        896.4717479972844,
+        270.0
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        273.53804100475224,
+        320.64,
+        1458.536267209776,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        275.2938829599457,
+        920.64,
+        1408.9825053632044,
+        1404.48
+      ],
+      "text": "\\begin{tabular}{cccc}\nEVELYN MARRS Houston & CATHERINE MITCHELL Houston & NORMAN MUNDY Vincennes, Indiana & ANNA ORDING Orange\\\\\nJOHN MATISE Port Arthur & EULA MONTGOMERY Welsh, La. & AZILE NEELY Houston & FRANCES PALMER Houston\\\\\nPAULINE MEADOWS Houston & ETHEL MORGAN Houston & CHARLES O'BRIEN Houston & AILEEN PECKHAM Port Arthur\\\\\nFRANK MENDELL Houston & JOHNNIE MORTIMER Smithville & FELIDE O'BRIEN & ABEL B. PIERCE. Jr., Elessing\\\\\nESTELLE Meyers Cold Springs & THAIS MOTT Houston & MILDRED OGG Houston & FRANK POWER Edna\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        1535.52,
+        1464.1939801765104,
+        2011.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4766><y_0.093>'30<x_0.5166><y_0.1125><class_Page-header>\n\n<x_0.1973><y_0.1336><x_0.8047><y_0.332><class_Picture>\n\n<x_0.1982><y_0.3836>\\begin{tabular}{cccc}\nEVELYN MARRS Houston & CATHERINE MITCHELL Houston & NORMAN MUNDY Vincennes, Indiana & ANNA ORDING Orange\\\\\nJOHN MATISE Port Arthur & EULA MONTGOMERY Welsh, La. & AZILE NEELY Houston & FRANCES PALMER Houston\\\\\nPAULINE MEADOWS Houston & ETHEL MORGAN Houston & CHARLES O'BRIEN Houston & AILEEN PECKHAM Port Arthur\\\\\nFRANK MENDELL Houston & JOHNNIE MORTIMER Smithville & FELIDE O'BRIEN & ABEL B. PIERCE. Jr., Elessing\\\\\nESTELLE Meyers Cold Springs & THAIS MOTT Houston & MILDRED OGG Houston & FRANK POWER Edna\\\\\n\\end{tabular}<x_0.7793><y_0.5852><class_Table>\n\n<x_0.1992><y_0.6398><x_0.8076><y_0.8383><class_Picture>",
+  "elapsed_sec": 1.270679235458374,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 126,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

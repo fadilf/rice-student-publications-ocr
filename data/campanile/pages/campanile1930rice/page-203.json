@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        100.910124137931,
+        292.56,
+        1402.158124137931,
+        1981.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        102.86102068965515,
+        2008.08,
+        365.84187586206895,
+        2026.8000000000002
+      ],
+      "text": "LILLIE BLAKE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        99.15431724137932,
+        2071.92,
+        1398.4514206896554,
+        2146.7999999999997
+      ],
+      "text": "CAMI DANUIC IHDO"
+    }
+  ],
+  "raw_text": "<x_0.0986><y_0.1219><x_0.7656><y_0.8258><class_Picture>\n\n<x_0.0996><y_0.8367>LILLIE BLAKE<x_0.2344><y_0.8445><class_Caption>\n\n<x_0.0977><y_0.8633>CAMI DANUIC IHDO<x_0.7637><y_0.8945><class_Caption>",
+  "elapsed_sec": 0.8007934391498566,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 203,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

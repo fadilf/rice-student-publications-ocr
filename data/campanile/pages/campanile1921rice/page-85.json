@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.5073008797654,
+        352.56,
+        1405.1880703812317,
+        967.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        666.0730627565982,
+        1145.52,
+        990.0820434017595,
+        1194.48
+      ],
+      "text": "McKEAN, HUGH RALEIGH<br> Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        281.39774076246334,
+        1258.08,
+        704.3065126099707,
+        1304.8799999999999
+      ],
+      "text": "McELROY, BERTHOLDE BRACKEN<br> Belton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        974.67162228739,
+        1256.1599999999999,
+        1376.7080516129033,
+        1306.8
+      ],
+      "text": "MacDONALD, BARBARA MIRIAM<br> Houston, TXas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        279.44705454545453,
+        1368.72,
+        673.6807390029326,
+        1417.44
+      ],
+      "text": "MARSHALL, WILLIAM BEATTY<br> Houston,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1018.5620621700879,
+        1366.8,
+        1374.7573653958946,
+        1419.3600000000001
+      ],
+      "text": "MAYER, BENJAMIN FOSTER Bartlesville, Oklahoma"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.55661466275663,
+        1593.8400000000001,
+        1403.4324527859237,
+        2066.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1469><x_0.8105><y_0.4031><class_Picture>\n\n<x_0.4316><y_0.4773>McKEAN, HUGH RALEIGH<br> Houston, Texas<x_0.5977><y_0.4977><class_Caption>\n\n<x_0.2344><y_0.5242>McELROY, BERTHOLDE BRACKEN<br> Belton, Texas<x_0.4512><y_0.5437><class_Caption>\n\n<x_0.5898><y_0.5234>MacDONALD, BARBARA MIRIAM<br> Houston, TXas<x_0.7959><y_0.5445><class_Caption>\n\n<x_0.2334><y_0.5703>MARSHALL, WILLIAM BEATTY<br> Houston,<x_0.4355><y_0.5906><class_Caption>\n\n<x_0.6123><y_0.5695>MAYER, BENJAMIN FOSTER Bartlesville, Oklahoma<x_0.7949><y_0.5914><class_Caption>\n\n<x_0.2109><y_0.6641><x_0.8096><y_0.8609><class_Picture>",
+  "elapsed_sec": 0.9686844050884247,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 85,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

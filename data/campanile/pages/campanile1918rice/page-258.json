@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        908.3359909795631,
+        343.2,
+        1384.362299083862,
+        403.20000000000005
+      ],
+      "text": "The Gray Studio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        649.1639453136011,
+        826.8,
+        1070.1966365045805,
+        920.64
+      ],
+      "text": "PORTRAITS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        647.4088298801973,
+        944.88,
+        917.6966066243833,
+        1066.8
+      ],
+      "text": "NOT MERE PHOTO- GRAPHS, BUT LIKENESSES of PERSONALITY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        647.4088298801973,
+        1115.52,
+        921.5968631430586,
+        1500.0
+      ],
+      "text": "C OUR equipment for turning out portraits is most modern. With unfailing courtesy and attention, with our guarantee of absolute permanence, and, withal, our remarkably low prices, we feel certain of satisfying your fullest de sires in portraiture."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        973.0802491895702,
+        1368.72,
+        1051.0853795630724,
+        1498.08
+      ],
+      "text": "_We Do Framing_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        649.1639453136011,
+        1554.48,
+        1068.246508245243,
+        1614.48
+      ],
+      "text": "THE _Gray_ STUDIO"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        738.6748324171951,
+        1620.0,
+        980.6857494009868,
+        1648.08
+      ],
+      "text": "5021⁄2 Main Street"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        93.1823785764623,
+        76.8,
+        1622.4729595489782,
+        2313.8399999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.5391><y_0.143>The Gray Studio<x_0.7832><y_0.168><class_Title>\n\n<x_0.4062><y_0.3445>PORTRAITS<x_0.6221><y_0.3836><class_Caption>\n\n<x_0.4053><y_0.3937>NOT MERE PHOTO- GRAPHS, BUT LIKENESSES of PERSONALITY<x_0.5439><y_0.4445><class_Caption>\n\n<x_0.4053><y_0.4648>C OUR equipment for turning out portraits is most modern. With unfailing courtesy and attention, with our guarantee of absolute permanence, and, withal, our remarkably low prices, we feel certain of satisfying your fullest de sires in portraiture.<x_0.5459><y_0.625><class_Caption>\n\n<x_0.5723><y_0.5703>_We Do Framing_<x_0.6123><y_0.6242><class_Caption>\n\n<x_0.4062><y_0.6477>THE _Gray_ STUDIO<x_0.6211><y_0.6727><class_Caption>\n\n<x_0.4521><y_0.675>5021⁄2 Main Street<x_0.5762><y_0.6867><class_Caption>\n\n<x_0.1211><y_0.032><x_0.9053><y_0.9641><class_Picture>",
+  "elapsed_sec": 6.532073378562927,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        472.5559172413794,
+        258.72,
+        1438.4447999999998,
+        845.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        805.9641379310345,
+        890.64,
+        1122.2044689655172,
+        1132.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        369.54857931034485,
+        1359.3600000000001,
+        844.0066206896552,
+        1481.28
+      ],
+      "text": "SPALDING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.7927724137931,
+        1500.0,
+        845.9575172413793,
+        2032.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.77291034482755,
+        2075.52,
+        735.3416827586208,
+        2109.36
+      ],
+      "text": "1014 Capitol Ave"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1196.5336275862066,
+        1312.5600000000002,
+        1440.3956965517239,
+        1351.92
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1043.9735172413793,
+        1402.5600000000002,
+        1588.858924137931,
+        1447.4399999999998
+      ],
+      "text": "TEXAS OPTICAL CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1023.098924137931,
+        1488.7199999999998,
+        1611.6844137931034,
+        1522.56
+      ],
+      "text": "COMPLETE OPTICAL SERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1021.1480275862069,
+        1601.28,
+        1183.0724413793105,
+        1627.44
+      ],
+      "text": "706 Fannin"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1434.5430068965518,
+        1597.4399999999998,
+        1609.9286068965516,
+        1623.84
+      ],
+      "text": "Fairfax 1022"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1205.8979310344826,
+        1764.48,
+        1508.8721655172415,
+        1788.7199999999998
+      ],
+      "text": "\"_Houston's Busiest Store\"_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1150.6875586206897,
+        1850.64,
+        1562.3267310344827,
+        1981.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1114.595972413793,
+        2017.44,
+        1615.5862068965516,
+        2107.44
+      ],
+      "text": "Always First<br> with every new Vogue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1226.9676137931033,
+        2130.0,
+        1495.6060689655174,
+        2203.2000000000003
+      ],
+      "text": "FIRST IN QUALITY BEST IN VALUE LOWEST IN PRICE"
+    }
+  ],
+  "raw_text": "<x_0.2891><y_0.1078><x_0.7842><y_0.3523><class_Picture>\n\n<x_0.46><y_0.3711><x_0.6221><y_0.4719><class_Picture>\n\n<x_0.2363><y_0.5664>SPALDING<x_0.4795><y_0.6172><class_Caption>\n\n<x_0.2354><y_0.625><x_0.4805><y_0.8469><class_Picture>\n\n<x_0.2969><y_0.8648>1014 Capitol Ave<x_0.4238><y_0.8789><class_Caption>\n\n<x_0.6602><y_0.5469>_Compliments of_<x_0.7852><y_0.5633><class_Text>\n\n<x_0.582><y_0.5844>TEXAS OPTICAL CO.<x_0.8613><y_0.6031><class_Text>\n\n<x_0.5713><y_0.6203>COMPLETE OPTICAL SERVICE<x_0.873><y_0.6344><class_Text>\n\n<x_0.5703><y_0.6672>706 Fannin<x_0.6533><y_0.6781><class_Text>\n\n<x_0.7822><y_0.6656>Fairfax 1022<x_0.8721><y_0.6766><class_Text>\n\n<x_0.665><y_0.7352>\"_Houston's Busiest Store\"_<x_0.8203><y_0.7453><class_Text>\n\n<x_0.6367><y_0.7711><x_0.8477><y_0.8258><class_Picture>\n\n<x_0.6182><y_0.8406>Always First<br> with every new Vogue<x_0.875><y_0.8781><class_Text>\n\n<x_0.6758><y_0.8875>FIRST IN QUALITY BEST IN VALUE LOWEST IN PRICE<x_0.8135><y_0.918><class_Text>",
+  "elapsed_sec": 1.475827932357788,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 316,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

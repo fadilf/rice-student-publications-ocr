@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.74912820512823,
+        324.47999999999996,
+        1295.8119853479855,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        520.4976996336995,
+        933.84,
+        901.6207472527472,
+        969.3599999999999
+      ],
+      "text": "RICE 7, S. M. U. 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        120.65008058608062,
+        997.44,
+        1293.8615091575093,
+        1183.2
+      ],
+      "text": "As crippled as the Owls and probably no more elated over their season record,\nthe Mustangs invaded Houston, threatened the Rice goal twice and held the\nGrey and Blue scoreless for three periods. Finally Rice advanced the ball to\nwithin striking distance of the S. M. U goal and hammered it across by sheer\nforce."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        118.69960439560441,
+        1205.52,
+        1293.8615091575093,
+        1438.08
+      ],
+      "text": "The game as a whole was featureless and uninteresting. Kitts, fast halfback,\ntore off a couple of long runs at the start of the game, and for a time it seemed\nthat the Mustangs would score. The tide turned, however, and Rice commenced\nto gain steadily, making fourteen first downs to S. M. U's four. Kennedy\ndived through for the Owl touchdown. There were many penalties, particu-\nlarly against the Grey-Blue."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.74912820512823,
+        1567.44,
+        1297.7624615384618,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1494><y_0.1352><x_0.7539><y_0.332><class_Picture>\n\n<x_0.3564><y_0.3891>RICE 7, S. M. U. 0<x_0.5518><y_0.4039><class_Title>\n\n<x_0.1514><y_0.4156>As crippled as the Owls and probably no more elated over their season record,\nthe Mustangs invaded Houston, threatened the Rice goal twice and held the\nGrey and Blue scoreless for three periods. Finally Rice advanced the ball to\nwithin striking distance of the S. M. U goal and hammered it across by sheer\nforce.<x_0.7529><y_0.493><class_Text>\n\n<x_0.1504><y_0.5023>The game as a whole was featureless and uninteresting. Kitts, fast halfback,\ntore off a couple of long runs at the start of the game, and for a time it seemed\nthat the Mustangs would score. The tide turned, however, and Rice commenced\nto gain steadily, making fourteen first downs to S. M. U's four. Kennedy\ndived through for the Owl touchdown. There were many penalties, particu-\nlarly against the Grey-Blue.<x_0.7529><y_0.5992><class_Text>\n\n<x_0.1494><y_0.6531><x_0.7549><y_0.8594><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 221,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

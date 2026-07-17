@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        197.03172851182197,
+        300.0,
+        332.4294876216968,
+        328.08
+      ],
+      "text": "Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        198.98270486787203,
+        343.2,
+        300.0432801112657,
+        373.2
+      ],
+      "text": "Dallas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        198.98270486787203,
+        388.08000000000004,
+        397.2019026425591,
+        420.0
+      ],
+      "text": "San Antonio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1102.0896600834492,
+        296.15999999999997,
+        1286.8471210013909,
+        324.47999999999996
+      ],
+      "text": "Fort Worth"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1102.0896600834492,
+        341.28,
+        1265.971673991655,
+        371.28000000000003
+      ],
+      "text": "Beaumont"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1102.0896600834492,
+        386.15999999999997,
+        1365.0812728789986,
+        427.44
+      ],
+      "text": "Memphis, Tenn."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        496.31150152990256,
+        808.08,
+        1050.5838842837275,
+        879.36
+      ],
+      "text": "# Victor'son"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        513.4800934631434,
+        920.64,
+        987.7624456189153,
+        963.84
+      ],
+      "text": "INCORPORATED"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        515.2359721835883,
+        980.6400000000001,
+        1048.8280055632824,
+        1036.8
+      ],
+      "text": "GUARANTEEDCLOTHES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        494.3605251738525,
+        1074.48,
+        1224.0256823365785,
+        1428.72
+      ],
+      "text": "*You Just Know they wear-Victory Wilson Clothes. Smart dressers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        530.4535877607789,
+        1430.6399999999999,
+        991.6643983310154,
+        1796.1599999999999
+      ],
+      "text": "everywhere insist on the above label. Its a quality mark."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        454.36550987482616,
+        1807.44,
+        970.5938536856746,
+        1861.92
+      ],
+      "text": "\\*Apologies to M<sup>o</sup>Callum,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        549.5731560500697,
+        1935.1200000000001,
+        1014.490821696801,
+        1970.64
+      ],
+      "text": "FRANK L. HOLTON, Mgr."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        589.568171349096,
+        2011.92,
+        972.5448300417246,
+        2077.44
+      ],
+      "text": "4191⁄2 Main Street"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        324.82067983310156,
+        508.08,
+        1243.1452506258693,
+        1867.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1689><y_0.125>Houston<x_0.2383><y_0.1367><class_Caption>\n\n<x_0.1699><y_0.143>Dallas<x_0.2217><y_0.1555><class_Caption>\n\n<x_0.1699><y_0.1617>San Antonio<x_0.2715><y_0.175><class_Caption>\n\n<x_0.6328><y_0.1234>Fort Worth<x_0.7275><y_0.1352><class_Caption>\n\n<x_0.6328><y_0.1422>Beaumont<x_0.7168><y_0.1547><class_Caption>\n\n<x_0.6328><y_0.1609>Memphis, Tenn.<x_0.7676><y_0.1781><class_Caption>\n\n<x_0.3223><y_0.3367># Victor'son<x_0.6064><y_0.3664><class_Caption>\n\n<x_0.3311><y_0.3836>INCORPORATED<x_0.5742><y_0.4016><class_Caption>\n\n<x_0.332><y_0.4086>GUARANTEEDCLOTHES<x_0.6055><y_0.432><class_Caption>\n\n<x_0.3213><y_0.4477>*You Just Know they wear-Victory Wilson Clothes. Smart dressers<x_0.6953><y_0.5953><class_Caption>\n\n<x_0.3398><y_0.5961>everywhere insist on the above label. Its a quality mark.<x_0.5762><y_0.7484><class_Caption>\n\n<x_0.3008><y_0.7531>\\*Apologies to M<sup>o</sup>Callum,<x_0.5654><y_0.7758><class_Caption>\n\n<x_0.3496><y_0.8063>FRANK L. HOLTON, Mgr.<x_0.5879><y_0.8211><class_Caption>\n\n<x_0.3701><y_0.8383>4191⁄2 Main Street<x_0.5664><y_0.8656><class_Caption>\n\n<x_0.2344><y_0.2117><x_0.7051><y_0.7781><class_Picture>",
+  "elapsed_sec": 1.8936786353588104,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 363,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

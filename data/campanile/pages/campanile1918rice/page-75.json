@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.9545681528663,
+        352.56,
+        1336.9941605095544,
+        806.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        318.22764840764336,
+        828.72,
+        702.8003057324842,
+        894.4799999999999
+      ],
+      "text": "**ROBERT BATES LANDRAM, JR.**<br> Mechanical Engineering<br> Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.5829605095543,
+        826.8,
+        1226.6147872611464,
+        892.5600000000001
+      ],
+      "text": "**SARAH LOUISE LANE** Academic<br> Houston, TX"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        285.85489936305737,
+        948.7199999999999,
+        1340.8944917197455,
+        1408.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        346.7000662420382,
+        1436.16,
+        699.0949910828025,
+        1503.8400000000001
+      ],
+      "text": "**CELSTE PARELLADA LASAY** Architecture<br> Montblanch, Spain"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        961.9773146496817,
+        1438.08,
+        1236.1705987261143,
+        1501.92
+      ],
+      "text": "**ROY EMBRY LILLARD** Academic<br> Bowie, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.9047337579618,
+        1560.0,
+        1338.9443261146498,
+        2034.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        329.53860891719745,
+        2060.64,
+        697.1448254777071,
+        2126.16
+      ],
+      "text": "**MARY DENOAILLES MCCARTY**<br> Academic<br> Houston. Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        952.4215031847134,
+        2062.56,
+        1245.7264101910828,
+        2128.08
+      ],
+      "text": "**JACK WALLACE MOORE** Academic<br> Comanche, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1469><x_0.7607><y_0.3359><class_Picture>\n\n<x_0.2383><y_0.3453>**ROBERT BATES LANDRAM, JR.**<br> Mechanical Engineering<br> Houston, Texas<x_0.4355><y_0.3727><class_Caption>\n\n<x_0.5723><y_0.3445>**SARAH LOUISE LANE** Academic<br> Houston, TX<x_0.7041><y_0.3719><class_Caption>\n\n<x_0.2217><y_0.3953><x_0.7627><y_0.5867><class_Picture>\n\n<x_0.2529><y_0.5984>**CELSTE PARELLADA LASAY** Architecture<br> Montblanch, Spain<x_0.4336><y_0.6266><class_Caption>\n\n<x_0.5684><y_0.5992>**ROY EMBRY LILLARD** Academic<br> Bowie, Texas<x_0.709><y_0.6258><class_Caption>\n\n<x_0.2207><y_0.65><x_0.7617><y_0.8477><class_Picture>\n\n<x_0.2441><y_0.8586>**MARY DENOAILLES MCCARTY**<br> Academic<br> Houston. Texas<x_0.4326><y_0.8859><class_Caption>\n\n<x_0.5635><y_0.8594>**JACK WALLACE MOORE** Academic<br> Comanche, Texas<x_0.7139><y_0.8867><class_Caption>",
+  "elapsed_sec": 1.4220420718193054,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 75,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

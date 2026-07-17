@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        177.23067515923566,
+        446.16,
+        1411.2954700636942,
+        1228.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.87650445859867,
+        1280.6399999999999,
+        1348.5001375796178,
+        1410.0
+      ],
+      "text": "This is a cut from the new illustrated catalog of the Institute. It illustrates <u>Descriptive Geometry. If there are any Co-eds who do not understand the figure,</u> a detailed explanation may be had from the Registrar. Now will the young lady kindly step forward who said that \"figures\" wont lie."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        436.2126675159236,
+        1475.52,
+        1156.2138089171976,
+        1507.44
+      ],
+      "text": "FIFTEEN EXTRA RAWS FOR EDGAR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.87650445859867,
+        1552.5600000000002,
+        1346.5499719745221,
+        1616.16
+      ],
+      "text": "Prof. Altenburg:-O Waitah, bring me two dozen oysters, one dozen fresh, and the others spoiled."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.11602547770696,
+        1627.44,
+        992.3998980891719,
+        1655.52
+      ],
+      "text": "Waiter:-Pardon, sir! But why the spoiled creatures."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.06619108280256,
+        1666.8,
+        1306.5715770700635,
+        1696.8
+      ],
+      "text": "P. A.:-Ah-er-the fresh ones are for myself, the others for the tapeworms."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        510.5139770700637,
+        1773.84,
+        1108.6297681528663,
+        1826.16
+      ],
+      "text": "Co-ed:--Goulash? Shum? What a strange menu! But what's in it?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        508.5638114649681,
+        1839.36,
+        908.5427770700638,
+        1865.52
+      ],
+      "text": "Mere \"He\":-It's a dead secret."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.92633885350315,
+        1946.1599999999999,
+        1346.5499719745221,
+        2008.08
+      ],
+      "text": "Blond Kween:-(Buying a pencil.) Yes, I've heard of Venus, but I didn't know her initials were \"H-B.\""
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.1859><x_0.7988><y_0.5117><class_Picture>\n\n<x_0.2012><y_0.5336>This is a cut from the new illustrated catalog of the Institute. It illustrates <u>Descriptive Geometry. If there are any Co-eds who do not understand the figure,</u> a detailed explanation may be had from the Registrar. Now will the young lady kindly step forward who said that \"figures\" wont lie.<x_0.7666><y_0.5875><class_Text>\n\n<x_0.2988><y_0.6148>FIFTEEN EXTRA RAWS FOR EDGAR<x_0.668><y_0.6281><class_Section-header>\n\n<x_0.2012><y_0.6469>Prof. Altenburg:-O Waitah, bring me two dozen oysters, one dozen fresh, and the others spoiled.<x_0.7656><y_0.6734><class_Text>\n\n<x_0.2285><y_0.6781>Waiter:-Pardon, sir! But why the spoiled creatures.<x_0.584><y_0.6898><class_Text>\n\n<x_0.2295><y_0.6945>P. A.:-Ah-er-the fresh ones are for myself, the others for the tapeworms.<x_0.7451><y_0.707><class_Text>\n\n<x_0.3369><y_0.7391>Co-ed:--Goulash? Shum? What a strange menu! But what's in it?<x_0.6436><y_0.7609><class_Text>\n\n<x_0.3359><y_0.7664>Mere \"He\":-It's a dead secret.<x_0.541><y_0.7773><class_Text>\n\n<x_0.2002><y_0.8109>Blond Kween:-(Buying a pencil.) Yes, I've heard of Venus, but I didn't know her initials were \"H-B.\"<x_0.7656><y_0.8367><class_Text>",
+  "elapsed_sec": 2.2469434440135956,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 293,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

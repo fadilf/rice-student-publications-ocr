@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.9736729297147,
+        277.44,
+        1595.654897703549,
+        810.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        841.1351148225469,
+        845.52,
+        1159.3719304105778,
+        879.36
+      ],
+      "text": "_Hess shooting free goal_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        429.63208350730696,
+        1173.84,
+        845.0374669450244,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        601.1404592901879,
+        2004.48,
+        667.8706805845512,
+        2025.12
+      ],
+      "text": "**HESS**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        968.9371468336813,
+        1168.0800000000002,
+        1601.508425887265,
+        1983.84
+      ],
+      "text": "HESS--Fourth in individual scoring in a Conference race which included such history-making stars as Brock of Texas and Pickel and Schoonover of Arkansas, this speedy little sophomore was the main attraction for local basketball fans when the Rice team took the floor. He was one of the four men in the Conference who passed the century mark in scoring; 103 points accrued to Rice’s total by means of his dexterous heaves. He scored 19 points in the second game with A. & M., and was high-point man in several other Conference games. His work at forward was such as to win for him a place on at least one all-Conference selection; a second team position was certainly no less than he deserved. In fact, one might well say that he was crowded into that place by the unusual competition of such men as are enumerated above--all veterans at the game."
+    }
+  ],
+  "raw_text": "<x_0.2852><y_0.1156><x_0.8857><y_0.3375><class_Picture>\n\n<x_0.499><y_0.3523>_Hess shooting free goal_<x_0.6621><y_0.3664><class_Caption>\n\n<x_0.2881><y_0.4891><x_0.501><y_0.8156><class_Picture>\n\n<x_0.376><y_0.8352>**HESS**<x_0.4102><y_0.8438><class_Caption>\n\n<x_0.5645><y_0.4867>HESS--Fourth in individual scoring in a Conference race which included such history-making stars as Brock of Texas and Pickel and Schoonover of Arkansas, this speedy little sophomore was the main attraction for local basketball fans when the Rice team took the floor. He was one of the four men in the Conference who passed the century mark in scoring; 103 points accrued to Rice’s total by means of his dexterous heaves. He scored 19 points in the second game with A. & M., and was high-point man in several other Conference games. His work at forward was such as to win for him a place on at least one all-Conference selection; a second team position was certainly no less than he deserved. In fact, one might well say that he was crowded into that place by the unusual competition of such men as are enumerated above--all veterans at the game.<x_0.8887><y_0.8266><class_Text>",
+  "elapsed_sec": 1.826651692390442,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 298,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

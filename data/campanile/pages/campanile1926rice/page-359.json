@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        612.3945947148818,
+        898.0799999999999,
+        947.7674303198886,
+        948.7199999999999
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.10227315716273,
+        1033.2,
+        1330.7440890125174,
+        1140.0
+      ],
+      "text": "Humphreys Corporation"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        646.731778581363,
+        1194.48,
+        903.8704623087622,
+        1231.9199999999998
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3818><y_0.3742>Compliments of<x_0.5537><y_0.3953><class_Text>\n\n<x_0.1797><y_0.4305>Humphreys Corporation<x_0.75><y_0.475><class_Text>\n\n<x_0.3994><y_0.4977>Houston, Texas<x_0.5312><y_0.5133><class_Text>",
+  "elapsed_sec": 1.559097796678543,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.51",
+  "page": 359,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

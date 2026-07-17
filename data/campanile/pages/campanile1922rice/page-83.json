@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        818.3460719592134,
+        315.12,
+        1044.9382723962128,
+        405.12
+      ],
+      "text": "CLASS 2"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        142.46950852148584,
+        489.36,
+        538.5183545520757,
+        553.2
+      ],
+      "text": "ACHESON, MARCUS ALEXANDER Denison, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        190.04997057538236,
+        590.64,
+        496.59294741442096,
+        652.56
+      ],
+      "text": "AKIN, WILLIAM FRANK Nash, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        144.2245255644574,
+        691.92,
+        536.5683356154407,
+        753.84
+      ],
+      "text": "ALEXANDER, WM. THOMAS, JR. Cade, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.86519213401309,
+        909.36,
+        467.92766904588495,
+        969.3599999999999
+      ],
+      "text": "ALPHA, EMMET, JR. Franklin, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        216.57022811361983,
+        1010.64,
+        473.7777258557902,
+        1070.64
+      ],
+      "text": "BAKER, CLARENCE Franklin, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        222.4202849235251,
+        1111.92,
+        464.2226330662782,
+        1171.92
+      ],
+      "text": "BALLEW, HOMER R. Troup, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        191.80498761835398,
+        1329.36,
+        487.0378546249089,
+        1389.36
+      ],
+      "text": "BENNETT, JACK GORDON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        197.6550444282593,
+        1430.6399999999999,
+        481.3827997086673,
+        1490.6399999999999
+      ],
+      "text": "BERRY, ALBERT HENRY Mexia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.21013721777126,
+        1531.9199999999998,
+        469.87768798252,
+        1591.92
+      ],
+      "text": "BISHKIN, SAM LEON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        195.70502549162418,
+        1781.28,
+        479.4327807720321,
+        1843.2
+      ],
+      "text": "BOATNER, JAMES POLK Timpson, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.26011828113616,
+        1882.56,
+        475.7277447924254,
+        1944.48
+      ],
+      "text": "BOWLING, LEONARD C. Bonham, Texas"
+    }
+  ],
+  "raw_text": "<x_0.5068><y_0.1313>CLASS 2<x_0.623><y_0.1688><class_Caption>\n\n<x_0.1602><y_0.2039>ACHESON, MARCUS ALEXANDER Denison, Texas<x_0.3633><y_0.2305><class_Caption>\n\n<x_0.1846><y_0.2461>AKIN, WILLIAM FRANK Nash, Texas<x_0.3418><y_0.2719><class_Caption>\n\n<x_0.1611><y_0.2883>ALEXANDER, WM. THOMAS, JR. Cade, Louisiana<x_0.3623><y_0.3141><class_Caption>\n\n<x_0.1963><y_0.3789>ALPHA, EMMET, JR. Franklin, Louisiana<x_0.3271><y_0.4039><class_Caption>\n\n<x_0.1982><y_0.4211>BAKER, CLARENCE Franklin, Louisiana<x_0.3301><y_0.4461><class_Caption>\n\n<x_0.2012><y_0.4633>BALLEW, HOMER R. Troup, Texas<x_0.3252><y_0.4883><class_Caption>\n\n<x_0.1855><y_0.5539>BENNETT, JACK GORDON Houston, Texas<x_0.3369><y_0.5789><class_Caption>\n\n<x_0.1885><y_0.5961>BERRY, ALBERT HENRY Mexia, Texas<x_0.334><y_0.6211><class_Caption>\n\n<x_0.1934><y_0.6383>BISHKIN, SAM LEON Houston, Texas<x_0.3281><y_0.6633><class_Caption>\n\n<x_0.1875><y_0.7422>BOATNER, JAMES POLK Timpson, Texas<x_0.333><y_0.768><class_Caption>\n\n<x_0.1924><y_0.7844>BOWLING, LEONARD C. Bonham, Texas<x_0.3311><y_0.8102><class_Caption>",
+  "elapsed_sec": 0.9965973198413849,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 83,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.51181807580176,
+        333.84000000000003,
+        1409.545609329446,
+        909.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        167.8358204081633,
+        1010.64,
+        525.8975720116619,
+        1078.08
+      ],
+      "text": "JOSEPH ROBERT SHANNON La Porte, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        148.91861457725943,
+        1093.2,
+        546.9600279883382,
+        1280.6399999999999
+      ],
+      "text": "Candidate for B.S. in Engineering; Honor Council '18-'19, President '19-'20; Thresher '16-'19, Editor in Chief '19; Engineering Society '16-’20; Owl Literary Society '17-'18; Congressional Club '19-’20; Y. M. C. A. '17-’20, Vice President '18-’19; Assistant in English and Mathematics '18-‘20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        592.5953492711369,
+        1173.84,
+        975.4249889212826,
+        1237.4399999999998
+      ],
+      "text": "ANNA GILLILAND SCHIRMER Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        583.0392349854227,
+        1254.48,
+        981.0806483965014,
+        1380.0
+      ],
+      "text": "Candidate for B.A. degree; Class Secretary '17-\"18-\"19; E. B. L. S. '16- '20; Y.W.C.A. '16+'20; Cabinet '19- '20: Woman's Council '19-\"20; Sharp Scholar in Civics and Philanthrophy '19-20; Tattlers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1042.1227661807577,
+        1364.8799999999999,
+        1388.6781760932943,
+        1426.8000000000002
+      ],
+      "text": "CLIFTON RAYMOND SHAW Weatherford, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1017.354878134111,
+        1443.8400000000001,
+        1415.3962915451896,
+        1550.64
+      ],
+      "text": "Candidate for B. S. in C.E.; Engineering Society 'I7-'20, Vice President' 18-'119, President \"19-\"2O; Football '19; \"R\" Association; Student Council '19 -'20; Idlers."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.31272769679305,
+        1865.52,
+        1430.6080653061224,
+        2218.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1562><y_0.1391><x_0.8105><y_0.3789><class_Picture>\n\n<x_0.1738><y_0.4211>JOSEPH ROBERT SHANNON La Porte, Texas.<x_0.3574><y_0.4492><class_Section-header>\n\n<x_0.1641><y_0.4555>Candidate for B.S. in Engineering; Honor Council '18-'19, President '19-'20; Thresher '16-'19, Editor in Chief '19; Engineering Society '16-’20; Owl Literary Society '17-'18; Congressional Club '19-’20; Y. M. C. A. '17-’20, Vice President '18-’19; Assistant in English and Mathematics '18-‘20.<x_0.3682><y_0.5336><class_Text>\n\n<x_0.3916><y_0.4891>ANNA GILLILAND SCHIRMER Houston, Texas.<x_0.5879><y_0.5156><class_Section-header>\n\n<x_0.3867><y_0.5227>Candidate for B.A. degree; Class Secretary '17-\"18-\"19; E. B. L. S. '16- '20; Y.W.C.A. '16+'20; Cabinet '19- '20: Woman's Council '19-\"20; Sharp Scholar in Civics and Philanthrophy '19-20; Tattlers.<x_0.5908><y_0.575><class_Text>\n\n<x_0.6221><y_0.5687>CLIFTON RAYMOND SHAW Weatherford, Texas.<x_0.7998><y_0.5945><class_Section-header>\n\n<x_0.6094><y_0.6016>Candidate for B. S. in C.E.; Engineering Society 'I7-'20, Vice President' 18-'119, President \"19-\"2O; Football '19; \"R\" Association; Student Council '19 -'20; Idlers.<x_0.8135><y_0.6461><class_Text>\n\n<x_0.1602><y_0.7773><x_0.8213><y_0.9242><class_Picture>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 63,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

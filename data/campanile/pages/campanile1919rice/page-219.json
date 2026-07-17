@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.55199999999996,
+        369.36,
+        1395.7129943502823,
+        1260.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        538.5602711864407,
+        1273.1999999999998,
+        1136.6554576271187,
+        1303.2
+      ],
+      "text": "CHEM. 210. BY ORDER OF COL. CRANE."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.11059887005655,
+        1355.52,
+        814.7842711864406,
+        1981.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1062.3324745762711,
+        1511.2800000000002,
+        1239.6542372881356,
+        1543.2
+      ],
+      "text": "THE CAPS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        904.3229830508475,
+        1567.44,
+        1321.5850847457627,
+        1786.8000000000002
+      ],
+      "text": "The caps seemed very odd at first And we were really shy, But soon the people ceased to laugh, Whenever we went by. And, now, we're not ashamed at all And everywhere are seen Bright faces of a rosy red <sup>'</sup>Neath everlasting (?) green."
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1539><x_0.79><y_0.525><class_Picture>\n\n<x_0.3506><y_0.5305>CHEM. 210. BY ORDER OF COL. CRANE.<x_0.6572><y_0.543><class_Caption>\n\n<x_0.2217><y_0.5648><x_0.4922><y_0.8258><class_Picture>\n\n<x_0.6191><y_0.6297>THE CAPS<x_0.71><y_0.643><class_Section-header>\n\n<x_0.5381><y_0.6531>The caps seemed very odd at first And we were really shy, But soon the people ceased to laugh, Whenever we went by. And, now, we're not ashamed at all And everywhere are seen Bright faces of a rosy red <sup>'</sup>Neath everlasting (?) green.<x_0.752><y_0.7445><class_Text>",
+  "elapsed_sec": 1.9359768331050873,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 219,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

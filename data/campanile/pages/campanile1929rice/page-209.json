@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 209,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1685,
+        2400
+      ],
+      "text": "FIRST ROW: Dawson, Frerichs, Hale, Hicks, Holland.\nSECOND ROW: Johnson, Mendell, Campbell, Ruth, Schwedler.\n\nAMERICAN SOCIETY OF CIVIL ENGINEERS\n\nJOHN G. HOLLAND............President\nDAN MENDELL...........Vice-President\nMORGAN S. CAMPBELL...Secretary-Treasurer\n\nMEMBERS\n\nJ. A. Ruth\nG. C. Schwedler\nJ. R. Dawson\nDan Mendell\nJ. G. Holland\nJ. S. Hale\nJ. C. Frerichs\nW. K. Van Zandt\nN. A. Hicks\nL. H. Johnson\nM. S. Campbell\nJ. H. Atlas\n"
+    }
+  ],
+  "raw_text": "FIRST ROW: Dawson, Frerichs, Hale, Hicks, Holland.\nSECOND ROW: Johnson, Mendell, Campbell, Ruth, Schwedler.\n\nAMERICAN SOCIETY OF CIVIL ENGINEERS\n\nJOHN G. HOLLAND............President\nDAN MENDELL...........Vice-President\nMORGAN S. CAMPBELL...Secretary-Treasurer\n\nMEMBERS\n\nJ. A. Ruth\nG. C. Schwedler\nJ. R. Dawson\nDan Mendell\nJ. G. Holland\nJ. S. Hale\nJ. C. Frerichs\nW. K. Van Zandt\nN. A. Hicks\nL. H. Johnson\nM. S. Campbell\nJ. H. Atlas\n",
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

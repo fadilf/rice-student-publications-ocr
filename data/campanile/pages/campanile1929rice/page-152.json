@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 152,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "The coldest day cannot keep the Rice co-eds away from the football games, and a short rally during the half always draws a crowd from the stands. Some freshmen never mind a stroll with \"Sammy\" around the track before the game, or staging a great big shoe race for the spectators during the half.\n"
+    }
+  ],
+  "raw_text": "The coldest day cannot keep the Rice co-eds away from the football games, and a short rally during the half always draws a crowd from the stands. Some freshmen never mind a stroll with \"Sammy\" around the track before the game, or staging a great big shoe race for the spectators during the half.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        409.88772253020613,
+        95.52000000000001,
+        905.0443326226014,
+        144.48
+      ],
+      "text": "# COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        107.02115479744137,
+        309.35999999999996,
+        577.41018336887,
+        363.84000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        89.85936602700781,
+        414.47999999999996,
+        594.5719721393035,
+        487.44
+      ],
+      "text": "Lester, Margaret Montgomery Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.43589140014214,
+        534.48,
+        486.1406703624733,
+        605.5200000000001
+      ],
+      "text": "LEVINSON, ROSAIE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        150.90072835820897,
+        770.64,
+        535.6758334044066,
+        841.92
+      ],
+      "text": "LICHTE, Herman Jeffery San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.618513148543,
+        888.72,
+        508.9580486140725,
+        960.0
+      ],
+      "text": "Logan, Marie Louise Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.76790334044065,
+        1125.12,
+        516.5638413646055,
+        1196.16
+      ],
+      "text": "LyTleton, Margaret Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        97.66017910447762,
+        1243.2,
+        590.8665859275053,
+        1314.48
+      ],
+      "text": "McConnell, Ethel Farrington Athens, Alabama"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        116.57715081734186,
+        1486.8000000000002,
+        571.7545938877043,
+        1558.08
+      ],
+      "text": "McGregor, Mildred Lucille Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.1041830845771,
+        1604.8799999999999,
+        598.4723786780384,
+        1678.0800000000002
+      ],
+      "text": "McWhORter, Lawrence Stancel Palestine, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        173.7181066098081,
+        1848.72,
+        514.6136380952381,
+        1920.0
+      ],
+      "text": "Maddux, Lillis Anita Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.3860946695096,
+        1966.8,
+        489.8460565742715,
+        2038.08
+      ],
+      "text": "May, Mira Donna Galveston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        712.7542902629708,
+        254.88,
+        1242.234477896233,
+        2083.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1324.143015209666,
+        99.36,
+        1510.777468088131,
+        2223.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2871><y_0.0398># COMPANY<x_0.541><y_0.0602><class_Title>\n\n<x_0.1318><y_0.1289><x_0.373><y_0.1516><class_Picture>\n\n<x_0.123><y_0.1727>Lester, Margaret Montgomery Houston, Texas<x_0.3818><y_0.2031><class_Text>\n\n<x_0.1797><y_0.2227>LEVINSON, ROSAIE Houston, Texas<x_0.3262><y_0.2523><class_Text>\n\n<x_0.1543><y_0.3211>LICHTE, Herman Jeffery San Antonio, Texas<x_0.3516><y_0.3508><class_Text>\n\n<x_0.168><y_0.3703>Logan, Marie Louise Houston, Texas<x_0.3379><y_0.4><class_Text>\n\n<x_0.165><y_0.4688>LyTleton, Margaret Houston, Texas<x_0.3418><y_0.4984><class_Text>\n\n<x_0.127><y_0.518>McConnell, Ethel Farrington Athens, Alabama<x_0.3799><y_0.5477><class_Text>\n\n<x_0.1367><y_0.6195>McGregor, Mildred Lucille Houston, Texas<x_0.3701><y_0.6492><class_Text>\n\n<x_0.1221><y_0.6687>McWhORter, Lawrence Stancel Palestine, Texas<x_0.3838><y_0.6992><class_Text>\n\n<x_0.166><y_0.7703>Maddux, Lillis Anita Houston, Texas<x_0.3408><y_0.8><class_Text>\n\n<x_0.1807><y_0.8195>May, Mira Donna Galveston, Texas<x_0.3281><y_0.8492><class_Text>\n\n<x_0.4424><y_0.1062><x_0.7139><y_0.868><class_Picture>\n\n<x_0.7559><y_0.0414><x_0.8516><y_0.9266><class_Picture>",
+  "elapsed_sec": 1.6597495377063751,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 95,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

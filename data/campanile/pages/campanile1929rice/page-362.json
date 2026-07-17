@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        422.0224968684761,
+        264.48,
+        1365.2210048712595,
+        496.79999999999995
+      ],
+      "text": "The UNION NATIONAL BANK OF HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        816.3551788448156,
+        622.5600000000001,
+        972.6443813500348,
+        710.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        484.8503660403619,
+        916.8000000000001,
+        1304.1491941544884,
+        1025.52
+      ],
+      "text": "_Capital, Surplus and Undivided Profit Over Two Million Dollars_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        726.7961976339597,
+        1213.1999999999998,
+        1062.2033625608906,
+        1284.48
+      ],
+      "text": "Our Motto<br> Service and Dependability"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        519.1910647181629,
+        1304.8799999999999,
+        1271.7596715379261,
+        1361.2800000000002
+      ],
+      "text": "S. L. RICHARDS CORP."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        549.6294112734864,
+        1391.28,
+        1241.3213249826026,
+        1473.84
+      ],
+      "text": "SODA FOUNTAINS FOUNTAIN AND JANITOR SUPPLIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.7324036186499,
+        1514.8799999999999,
+        603.0916353514266,
+        1599.36
+      ],
+      "text": "Phones:<br> Fairfax 2360-2369"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1203.273391788448,
+        1516.8,
+        1483.2671565762005,
+        1595.52
+      ],
+      "text": "608 Dallas Street Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        254.2213556019485,
+        1743.8400000000001,
+        812.6479443284621,
+        1839.36
+      ],
+      "text": "The Best of Everything Men Wear Including"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.73329436325685,
+        1860.0,
+        797.4287710508004,
+        1888.08
+      ],
+      "text": "KUPPPENHEIMER GOOD CLOTHES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.7812275574113,
+        1951.92,
+        761.1368963117608,
+        2025.12
+      ],
+      "text": "Leopold & Price"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        242.90453444676407,
+        2051.28,
+        823.9647654836465,
+        2126.16
+      ],
+      "text": "The House of Kuppenheimer Good Clothes for 22 Years"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1128.9335838552538,
+        1777.44,
+        1380.4401781489212,
+        1820.64
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        989.8147306889354,
+        1886.16,
+        1517.6078552540014,
+        2017.44
+      ],
+      "text": "Beard & Stone Electric Co., Inc."
+    }
+  ],
+  "raw_text": "<x_0.2842><y_0.1102>The UNION NATIONAL BANK OF HOUSTON, TEXAS<x_0.7676><y_0.207><class_Title>\n\n<x_0.4863><y_0.2594><x_0.5664><y_0.2961><class_Picture>\n\n<x_0.3164><y_0.382>_Capital, Surplus and Undivided Profit Over Two Million Dollars_<x_0.7363><y_0.4273><class_Caption>\n\n<x_0.4404><y_0.5055>Our Motto<br> Service and Dependability<x_0.6123><y_0.5352><class_Caption>\n\n<x_0.334><y_0.5437>S. L. RICHARDS CORP.<x_0.7197><y_0.5672><class_Section-header>\n\n<x_0.3496><y_0.5797>SODA FOUNTAINS FOUNTAIN AND JANITOR SUPPLIES<x_0.7041><y_0.6141><class_Section-header>\n\n<x_0.2246><y_0.6312>Phones:<br> Fairfax 2360-2369<x_0.377><y_0.6664><class_Text>\n\n<x_0.6846><y_0.632>608 Dallas Street Houston, Texas<x_0.8281><y_0.6648><class_Text>\n\n<x_0.1982><y_0.7266>The Best of Everything Men Wear Including<x_0.4844><y_0.7664><class_Text>\n\n<x_0.2041><y_0.775>KUPPPENHEIMER GOOD CLOTHES<x_0.4766><y_0.7867><class_Text>\n\n<x_0.2236><y_0.8133>Leopold & Price<x_0.458><y_0.8438><class_Text>\n\n<x_0.1924><y_0.8547>The House of Kuppenheimer Good Clothes for 22 Years<x_0.4902><y_0.8859><class_Text>\n\n<x_0.6465><y_0.7406>Compliments of<x_0.7754><y_0.7586><class_Text>\n\n<x_0.5752><y_0.7859>Beard & Stone Electric Co., Inc.<x_0.8457><y_0.8406><class_Text>",
+  "elapsed_sec": 2.070344924926758,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 362,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.50493772893773,
+        245.52,
+        328.1807472527472,
+        442.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1055.903413919414,
+        253.2,
+        1332.0908424908425,
+        384.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        288.19598534798536,
+        706.8,
+        1240.613509157509,
+        783.84
+      ],
+      "text": "Linked Together in Service"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.14646153846155,
+        900.0,
+        1231.0561758241759,
+        1012.56
+      ],
+      "text": "The purpose of education is service-and we acquire an education in order to be able to render higher service. The great educational factors are"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        324.4748424908425,
+        1053.84,
+        903.3761758241758,
+        1083.84
+      ],
+      "text": "The Church--Through its ministers."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        326.23027106227096,
+        1125.12,
+        880.5556043956045,
+        1155.1200000000001
+      ],
+      "text": "The School--Through its teachers."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        326.23027106227096,
+        1198.08,
+        914.8839853479852,
+        1230.0
+      ],
+      "text": "The Newspaper--Through its editors."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.09693772893775,
+        1271.28,
+        1233.006652014652,
+        1381.9199999999998
+      ],
+      "text": "These are not all the educational mediums, but they are the most unselfish, for the men and women engaged in these pursuits get their greatest reward through service."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        293.85236630036627,
+        1425.12,
+        1231.0561758241759,
+        1494.48
+      ],
+      "text": "In a more modest way the telephone is an educational factor, and it is our greatest pleasure to serve adequately."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        362.50912820512815,
+        1693.2,
+        1160.643985347985,
+        1830.0
+      ],
+      "text": "Southwestern Bell Telephone Company"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.9632234432234,
+        1912.5600000000002,
+        343.3944615384615,
+        2182.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1170.2013186813188,
+        1920.0,
+        1333.846271062271,
+        2167.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1023><x_0.2578><y_0.1844><class_Picture>\n\n<x_0.6309><y_0.1055><x_0.7725><y_0.1602><class_Picture>\n\n<x_0.2373><y_0.2945>Linked Together in Service<x_0.7256><y_0.3266><class_Title>\n\n<x_0.2383><y_0.375>The purpose of education is service-and we acquire an education in order to be able to render higher service. The great educational factors are<x_0.7207><y_0.4219><class_Text>\n\n<x_0.2559><y_0.4391>The Church--Through its ministers.<x_0.5527><y_0.4516><class_List-item>\n\n<x_0.2568><y_0.4688>The School--Through its teachers.<x_0.541><y_0.4813><class_List-item>\n\n<x_0.2568><y_0.4992>The Newspaper--Through its editors.<x_0.5586><y_0.5125><class_List-item>\n\n<x_0.2393><y_0.5297>These are not all the educational mediums, but they are the most unselfish, for the men and women engaged in these pursuits get their greatest reward through service.<x_0.7217><y_0.5758><class_Text>\n\n<x_0.2402><y_0.5938>In a more modest way the telephone is an educational factor, and it is our greatest pleasure to serve adequately.<x_0.7207><y_0.6227><class_Text>\n\n<x_0.2754><y_0.7055>Southwestern Bell Telephone Company<x_0.6846><y_0.7625><class_Section-header>\n\n<x_0.1895><y_0.7969><x_0.2656><y_0.9094><class_Picture>\n\n<x_0.6895><y_0.8><x_0.7734><y_0.9031><class_Picture>",
+  "elapsed_sec": 1.4847153425216675,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 325,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

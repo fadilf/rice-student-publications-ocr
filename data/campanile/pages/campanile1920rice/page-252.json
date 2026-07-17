@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.80782740524774,
+        463.2,
+        741.2026775510205,
+        1224.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        798.3443405247813,
+        614.88,
+        1453.4257259475216,
+        1220.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        242.13948454810497,
+        1246.8,
+        754.4642239067056,
+        1291.92
+      ],
+      "text": "# A CONCENTRATION TEST FOR STUDENTS ON PROBATION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        244.08971195335278,
+        1308.72,
+        752.5139965014578,
+        1351.92
+      ],
+      "text": "See how long you can keep your eyes on the sand."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        866.7973224489796,
+        1248.72,
+        1379.1220618075804,
+        1355.52
+      ],
+      "text": "The only picture yet published of the applicants for the position of night watchman in the First Residential Hall for Women."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.9698285714286,
+        1410.0,
+        598.2510087463556,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        912.6276664723033,
+        1545.1200000000001,
+        1245.9215300291546,
+        1582.56
+      ],
+      "text": "## A CONFESSION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        706.8786752186588,
+        1623.84,
+        1451.475498542274,
+        1886.16
+      ],
+      "text": "\"Yes, my name is William Rudersdorf. And it is true that I edited this section of the Campanile '20 and wrote the Horrorscope. I believe that a thing can be corrective without being scathing that a thing can be funny without being vile. If you find that I fail, in any instance, to live up to the editorial policy that I am now outlining, or if you, or any of your friends, feel hurt or slighted, look me up in Fish Hook, Alaska. I won’t be there."
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.193><x_0.4678><y_0.5102><class_Picture>\n\n<x_0.4971><y_0.2562><x_0.833><y_0.5086><class_Picture>\n\n<x_0.2119><y_0.5195># A CONCENTRATION TEST FOR STUDENTS ON PROBATION<x_0.4746><y_0.5383><class_Caption>\n\n<x_0.2129><y_0.5453>See how long you can keep your eyes on the sand.<x_0.4736><y_0.5633><class_Text>\n\n<x_0.5322><y_0.5203>The only picture yet published of the applicants for the position of night watchman in the First Residential Hall for Women.<x_0.7949><y_0.5648><class_Text>\n\n<x_0.2354><y_0.5875><x_0.3945><y_0.8516><class_Picture>\n\n<x_0.5557><y_0.6438>## A CONFESSION<x_0.7266><y_0.6594><class_Section-header>\n\n<x_0.4502><y_0.6766>\"Yes, my name is William Rudersdorf. And it is true that I edited this section of the Campanile '20 and wrote the Horrorscope. I believe that a thing can be corrective without being scathing that a thing can be funny without being vile. If you find that I fail, in any instance, to live up to the editorial policy that I am now outlining, or if you, or any of your friends, feel hurt or slighted, look me up in Fish Hook, Alaska. I won’t be there.<x_0.832><y_0.7859><class_Text>",
+  "elapsed_sec": 2.195684939622879,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 252,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

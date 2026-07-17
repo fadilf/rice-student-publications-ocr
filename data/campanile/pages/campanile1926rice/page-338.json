@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        324.82067983310156,
+        90.0,
+        1427.9027115438107,
+        165.12
+      ],
+      "text": "The 1925 Campouile"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.8697034770514,
+        296.15999999999997,
+        711.5041936022253,
+        470.64
+      ],
+      "text": "This fellow was once famous as an author of wildly imaginative fiction-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        922.990030598053,
+        309.35999999999996,
+        1229.683513769124,
+        465.12
+      ],
+      "text": "His critics often scored him for his curiously unreal writings -"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        338.087319054242,
+        883.1999999999999,
+        713.4551699582754,
+        1040.6399999999999
+      ],
+      "text": "No flight of fancy was too far fetched - No theme too grotesque to engage his pen-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        913.4302464534076,
+        871.9200000000001,
+        1258.3628662030596,
+        1029.36
+      ],
+      "text": "His imagination knew no bounds - his stories were wierd, mad, fantastic beyond description."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.26089568845623,
+        1415.52,
+        608.6877396383866,
+        1516.8
+      ],
+      "text": "But one night he was found having mad -"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        944.0605752433934,
+        1426.8000000000002,
+        1256.4118898470097,
+        1503.8400000000001
+      ],
+      "text": "reading a copy of the Thresher."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1164.9110987482613,
+        1959.3600000000001,
+        1355.5214887343534,
+        1989.36
+      ],
+      "text": "\\--Joel Rosen ’26"
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.0375>The 1925 Campouile<x_0.7998><y_0.0688><class_Title>\n\n<x_0.2334><y_0.1234>This fellow was once famous as an author of wildly imaginative fiction-<x_0.4326><y_0.1961><class_Text>\n\n<x_0.541><y_0.1289>His critics often scored him for his curiously unreal writings -<x_0.6982><y_0.1938><class_Text>\n\n<x_0.2412><y_0.368>No flight of fancy was too far fetched - No theme too grotesque to engage his pen-<x_0.4336><y_0.4336><class_Text>\n\n<x_0.5361><y_0.3633>His imagination knew no bounds - his stories were wierd, mad, fantastic beyond description.<x_0.7129><y_0.4289><class_Text>\n\n<x_0.2295><y_0.5898>But one night he was found having mad -<x_0.3799><y_0.632><class_Text>\n\n<x_0.5518><y_0.5945>reading a copy of the Thresher.<x_0.7119><y_0.6266><class_Text>\n\n<x_0.665><y_0.8164>\\--Joel Rosen ’26<x_0.7627><y_0.8289><class_Page-footer>",
+  "elapsed_sec": 3.4923178255558014,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 338,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

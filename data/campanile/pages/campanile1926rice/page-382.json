@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        374.3754792767732,
+        296.15999999999997,
+        1092.529875938804,
+        373.2
+      ],
+      "text": "WALK-OVER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.9037730180807,
+        429.36,
+        1027.7574609179414,
+        480.0
+      ],
+      "text": "The College Man’s Favorite"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        604.7857869262865,
+        506.16,
+        860.1685919332407,
+        568.08
+      ],
+      "text": "SHOE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        376.1313579972184,
+        894.4799999999999,
+        1399.4184567454797,
+        946.8000000000001
+      ],
+      "text": "WALK-OVERY SHOE STORE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        644.7808022253129,
+        978.72,
+        1132.5248912378304,
+        1014.48
+      ],
+      "text": "618 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1178.372835605007,
+        1053.84,
+        1475.5065346314327,
+        1085.52
+      ],
+      "text": "Accounts Solicited"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        305.70111154381084,
+        1228.0800000000002,
+        1473.5555582753825,
+        1280.6399999999999
+      ],
+      "text": "CRAIN READY-CUT HOUSE CO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        381.9842870653685,
+        1348.08,
+        1385.9567198887344,
+        2030.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        549.5731560500697,
+        2070.0,
+        1225.9766586926287,
+        2130.0
+      ],
+      "text": "MANUFACTURERS OF READY-CUT AND SECTIONAL HOUSES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        303.7501351877608,
+        2158.08,
+        568.6927243393602,
+        2174.88
+      ],
+      "text": "OFFICE AND PLANT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        743.8904011126565,
+        2156.16,
+        1050.5838842837275,
+        2176.8
+      ],
+      "text": "COR, MILEBY AND FOLK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1239.243297913769,
+        2154.48,
+        1471.7996795549373,
+        2178.7200000000003
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2598><y_0.1234>WALK-OVER<x_0.6279><y_0.1555><class_Title>\n\n<x_0.2939><y_0.1789>The College Man’s Favorite<x_0.5947><y_0.2><class_Caption>\n\n<x_0.3779><y_0.2109>SHOE<x_0.5088><y_0.2367><class_Caption>\n\n<x_0.2607><y_0.3727>WALK-OVERY SHOE STORE<x_0.7852><y_0.3945><class_Section-header>\n\n<x_0.3984><y_0.4078>618 MAIN STREET<x_0.6484><y_0.4227><class_Text>\n\n<x_0.6719><y_0.4391>Accounts Solicited<x_0.8242><y_0.4523><class_Caption>\n\n<x_0.2246><y_0.5117>CRAIN READY-CUT HOUSE CO.<x_0.8232><y_0.5336><class_Section-header>\n\n<x_0.2637><y_0.5617><x_0.7783><y_0.8461><class_Picture>\n\n<x_0.3496><y_0.8625>MANUFACTURERS OF READY-CUT AND SECTIONAL HOUSES<x_0.6963><y_0.8875><class_Caption>\n\n<x_0.2236><y_0.8992>OFFICE AND PLANT<x_0.3594><y_0.9062><class_Caption>\n\n<x_0.4492><y_0.8984>COR, MILEBY AND FOLK<x_0.6064><y_0.907><class_Caption>\n\n<x_0.7031><y_0.8977>HOUSTON, TEXAS<x_0.8223><y_0.9078><class_Caption>",
+  "elapsed_sec": 1.436271458864212,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 382,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

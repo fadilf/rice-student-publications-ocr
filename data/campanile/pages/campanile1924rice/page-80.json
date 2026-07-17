@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        243.8286300784034,
+        260.64,
+        699.1965217391304,
+        888.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        779.1883107626514,
+        275.52,
+        1436.681796151105,
+        478.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        899.3710962223806,
+        579.36,
+        1341.2769550962223,
+        643.2
+      ],
+      "text": "WILMER THURMOND TIDWELL<br> Mexia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        800.2593186029936,
+        663.84,
+        1438.4377134711335,
+        740.64
+      ],
+      "text": "Candidate for B.A. degree; Assistant in Biology; Band '23-'24; Senior Ring Committee; Managing Editor Senior Thresher."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        973.5098275124731,
+        832.56,
+        1425.1707826086954,
+        1458.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        384.887321454027,
+        1083.84,
+        745.0454739843193,
+        1147.44
+      ],
+      "text": "JOSEPH JUDD UPCHURCH<br> Mart, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        247.73066856735568,
+        1168.0800000000002,
+        811.5752302209551,
+        1196.16
+      ],
+      "text": "Candidate for B. A., degree; Campanile '23-’24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        245.77964932287958,
+        1428.72,
+        703.0985602280826,
+        2032.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7359885958662,
+        1650.0,
+        1337.5700185317178,
+        1715.52
+      ],
+      "text": "ROBERT HAROLD WATERMAN<br> Texarkana, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        805.9172744119743,
+        1734.48,
+        1442.3397519600858,
+        1788.7199999999998
+      ],
+      "text": "Candidate for B.S. degree; Rice Chapter A.S.C.E.;<br> Vice President Rice Chapter A.A.E."
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1086><x_0.4365><y_0.3703><class_Picture>\n\n<x_0.4775><y_0.1148><x_0.8145><y_0.1992><class_Picture>\n\n<x_0.5391><y_0.2414>WILMER THURMOND TIDWELL<br> Mexia, Texas<x_0.7656><y_0.268><class_Caption>\n\n<x_0.4883><y_0.2766>Candidate for B.A. degree; Assistant in Biology; Band '23-'24; Senior Ring Committee; Managing Editor Senior Thresher.<x_0.8154><y_0.3086><class_Caption>\n\n<x_0.5771><y_0.3469><x_0.8086><y_0.6078><class_Picture>\n\n<x_0.2754><y_0.4516>JOSEPH JUDD UPCHURCH<br> Mart, Texas<x_0.46><y_0.4781><class_Caption>\n\n<x_0.2051><y_0.4867>Candidate for B. A., degree; Campanile '23-’24.<x_0.4941><y_0.4984><class_Caption>\n\n<x_0.2041><y_0.5953><x_0.4385><y_0.8469><class_Picture>\n\n<x_0.5439><y_0.6875>ROBERT HAROLD WATERMAN<br> Texarkana, Texas<x_0.7637><y_0.7148><class_Caption>\n\n<x_0.4912><y_0.7227>Candidate for B.S. degree; Rice Chapter A.S.C.E.;<br> Vice President Rice Chapter A.A.E.<x_0.8174><y_0.7453><class_Caption>",
+  "elapsed_sec": 1.3997585773468018,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 80,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

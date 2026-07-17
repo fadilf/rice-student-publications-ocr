@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        839.3093376782078,
+        206.16,
+        919.2976934147996,
+        253.2
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.14668947725727,
+        301.92,
+        1460.4872027155466,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        290.70627345553294,
+        914.88,
+        1407.0315698574339,
+        1395.1200000000001
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**ELIZABETH SMITH Houston** & **JOHN SPEAR Liberty** & **MARGARET STUART Houston** & \\multicolumn{2}{c}{**MARY E. TISDALE Houston**}\\\\\nLEWIS EDWIN SMITH Clemville & IONE SPENCE Houston & OSCAR TALBERT WACO & \\multicityed ADELE TORIAN Houston & \\\\\nRUSSELL SMITH Houston & CATHERINE SPENCER Marlin & UDELL TEAGUE West Columbia & \\multyed ALENE VANDAVEER Houston & \\\\ PAUL ALLEN SMITH Galveston & JOE STANDEFER Roscoe & NELL DEAN TEUTSCH Houston & \\mulptyed RUTLEDGE VINING Pine Bluff, Ark. & \\\\ ANTHDNY SPAMPINATO Mart & EDITH Stevenson Alvin & INEZ Terry Houston & \\multirow{2}{*}{LAURINE Wade Houston} & \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        288.7553379497624,
+        1514.8799999999999,
+        1464.1939801765104,
+        1998.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4873><y_0.0859>'30<x_0.5283><y_0.1055><class_Caption>\n\n<x_0.2012><y_0.1258><x_0.8057><y_0.3242><class_Picture>\n\n<x_0.2061><y_0.3812>\\begin{tabular}{ccccc}\n**ELIZABETH SMITH Houston** & **JOHN SPEAR Liberty** & **MARGARET STUART Houston** & \\multicolumn{2}{c}{**MARY E. TISDALE Houston**}\\\\\nLEWIS EDWIN SMITH Clemville & IONE SPENCE Houston & OSCAR TALBERT WACO & \\multicityed ADELE TORIAN Houston & \\\\\nRUSSELL SMITH Houston & CATHERINE SPENCER Marlin & UDELL TEAGUE West Columbia & \\multyed ALENE VANDAVEER Houston & \\\\ PAUL ALLEN SMITH Galveston & JOE STANDEFER Roscoe & NELL DEAN TEUTSCH Houston & \\mulptyed RUTLEDGE VINING Pine Bluff, Ark. & \\\\ ANTHDNY SPAMPINATO Mart & EDITH Stevenson Alvin & INEZ Terry Houston & \\multirow{2}{*}{LAURINE Wade Houston} & \\\\\n\\end{tabular}<x_0.7783><y_0.5813><class_Table>\n\n<x_0.2051><y_0.6312><x_0.8076><y_0.8328><class_Picture>",
+  "elapsed_sec": 1.270679235458374,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 128,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

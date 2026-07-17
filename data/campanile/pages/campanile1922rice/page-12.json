@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        482.04155923566873,
+        1132.56,
+        1308.5217426751592,
+        1961.2800000000002
+      ],
+      "text": "TO JOHN THOMAS MCCANTS,\nBURSAR OF RICE INSTITUTE,\nOUR ADVISOR IN MANY\nTIMES OF NEED, OUR FRIEND\nWHETHER THERE BE NEED\nOR NOT, WHO HAS NEVER\nHAD A THOUIGHT CONCERN-\nING THIS INSTITUTE WHICH\nWAS NOT FOR ITS GOOD, NOR\nDONE A THING WHICH WAS\nNOT FOR ITS BETTERMENT,\nLOYAL, FRIENDLY, AND WISE,\nTIRELESS EXPENDER OF ENERY, THIS BOOK IS DEDICATED."
+    }
+  ],
+  "raw_text": "<x_0.3223><y_0.4719>TO JOHN THOMAS MCCANTS,\nBURSAR OF RICE INSTITUTE,\nOUR ADVISOR IN MANY\nTIMES OF NEED, OUR FRIEND\nWHETHER THERE BE NEED\nOR NOT, WHO HAS NEVER\nHAD A THOUIGHT CONCERN-\nING THIS INSTITUTE WHICH\nWAS NOT FOR ITS GOOD, NOR\nDONE A THING WHICH WAS\nNOT FOR ITS BETTERMENT,\nLOYAL, FRIENDLY, AND WISE,\nTIRELESS EXPENDER OF ENERY, THIS BOOK IS DEDICATED.<x_0.7461><y_0.8172><class_Text>",
+  "elapsed_sec": 0.9432874321937561,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 12,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

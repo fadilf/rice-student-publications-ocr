@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        226.68960000000004,
+        453.84,
+        358.17737142857146,
+        483.84000000000003
+      ],
+      "text": "_Tumblers_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1253.6208,
+        1664.8799999999999,
+        1333.6059428571427,
+        1693.2
+      ],
+      "text": "_Rain!_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        472.4976000000001,
+        1998.72,
+        1036.4904000000001,
+        2034.48
+      ],
+      "text": "_Aggies Come to Rice—Rain and Clouds_"
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.1891>_Tumblers_<x_0.2461><y_0.2016><class_Caption>\n\n<x_0.7051><y_0.6937>_Rain!_<x_0.7461><y_0.7055><class_Caption>\n\n<x_0.3047><y_0.8328>_Aggies Come to Rice—Rain and Clouds_<x_0.5938><y_0.8477><class_Caption>",
+  "elapsed_sec": 0.8380281031131744,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 109,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        699.2978877043355,
+        148.07999999999998,
+        1190.7491115849325,
+        195.12
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        354.6969700071073,
+        281.28,
+        1533.5948463397299,
+        1094.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        482.2402638237384,
+        1128.72,
+        1409.756938734897,
+        1181.28
+      ],
+      "text": "_Top Row:_ Dickson, Business Manager; Hill, Editor; Cathcart, Society<br> _Bottom Row:_ Sorrells, Sports; Trammell, Managing Editor; Duff, Humor"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        604.127968159204,
+        1261.92,
+        1276.3630351101635,
+        1297.4399999999998
+      ],
+      "text": "The Annual Co-ED Thresher"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        354.6969700071073,
+        1340.6399999999999,
+        1531.6446430703622,
+        1490.6399999999999
+      ],
+      "text": "The Co-ed edition of the Thresher came out on the twenty-first of February. There were eight pages of news and features which proved conclusively the ability of the Co-eds to accomplish what they set out to do The staff was capable and not afraid of work, while the other girls heartily cooperated in the undertaking."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.64717327647475,
+        1498.08,
+        1531.6446430703622,
+        1608.72
+      ],
+      "text": "The _Thresher_ office was adorned with ruffles of pink and blue crepe during its occupancy by the girls. However, this adornment did not interfere with the quite masculine efficiency displayed by its occupants."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        608.0283746979388,
+        1693.2,
+        1284.1638481876332,
+        1728.72
+      ],
+      "text": "The Y. M. Slime StUNT NIGHT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.64717327647475,
+        1771.9199999999998,
+        1535.545049609097,
+        1998.72
+      ],
+      "text": "A large audience witnessed the Slime Stunt Night program staged by the Y.M.C.A. on October ninth. Slime Baker Armstrong, the great magician, capped his wonderful exhibition of tricks by locating some \"dogs\" in Jack Glenn's pockets. Following the magician, Slimes Sherrod and Hambleton entertained with a collection of songs. A terrific bout was fought by Hussa and Herting as preliminary to the real treat of the evening, a jazz concert by Eddie's Syncopators."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.3027627576403,
+        2004.48,
+        1535.545049609097,
+        2077.44
+      ],
+      "text": "This was but one of a series of smokers and entertainments that featured the work of the Rice Y which was headed by George Red."
+    }
+  ],
+  "raw_text": "<x_0.4355><y_0.0617># Campanie<x_0.6875><y_0.0813><class_Page-header>\n\n<x_0.2588><y_0.1172><x_0.8633><y_0.4562><class_Picture>\n\n<x_0.3242><y_0.4703>_Top Row:_ Dickson, Business Manager; Hill, Editor; Cathcart, Society<br> _Bottom Row:_ Sorrells, Sports; Trammell, Managing Editor; Duff, Humor<x_0.7998><y_0.4922><class_Caption>\n\n<x_0.3867><y_0.5258>The Annual Co-ED Thresher<x_0.7314><y_0.5406><class_Section-header>\n\n<x_0.2588><y_0.5586>The Co-ed edition of the Thresher came out on the twenty-first of February. There were eight pages of news and features which proved conclusively the ability of the Co-eds to accomplish what they set out to do The staff was capable and not afraid of work, while the other girls heartily cooperated in the undertaking.<x_0.8623><y_0.6211><class_Text>\n\n<x_0.2598><y_0.6242>The _Thresher_ office was adorned with ruffles of pink and blue crepe during its occupancy by the girls. However, this adornment did not interfere with the quite masculine efficiency displayed by its occupants.<x_0.8623><y_0.6703><class_Text>\n\n<x_0.3887><y_0.7055>The Y. M. Slime StUNT NIGHT<x_0.7354><y_0.7203><class_Section-header>\n\n<x_0.2598><y_0.7383>A large audience witnessed the Slime Stunt Night program staged by the Y.M.C.A. on October ninth. Slime Baker Armstrong, the great magician, capped his wonderful exhibition of tricks by locating some \"dogs\" in Jack Glenn's pockets. Following the magician, Slimes Sherrod and Hambleton entertained with a collection of songs. A terrific bout was fought by Hussa and Herting as preliminary to the real treat of the evening, a jazz concert by Eddie's Syncopators.<x_0.8643><y_0.8328><class_Text>\n\n<x_0.2627><y_0.8352>This was but one of a series of smokers and entertainments that featured the work of the Rice Y which was headed by George Red.<x_0.8643><y_0.8656><class_Text>",
+  "elapsed_sec": 3.2168215811252594,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 150,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

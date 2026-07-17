@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        169.78604781341113,
+        223.2,
+        1491.4551603498542,
+        243.84
+      ],
+      "text": "J. L. TRYON S. F. CARTER, JR."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        571.7279160349855,
+        303.84,
+        1007.7987638483966,
+        350.64000000000004
+      ],
+      "text": "\"_Everything's Pretty_\""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        295.57571545189506,
+        408.72,
+        1367.810742857143,
+        502.56
+      ],
+      "text": "TRYON & CARTER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        501.12968396501446,
+        570.0,
+        1177.2735253644316,
+        607.4399999999999
+      ],
+      "text": "LONG LEAF YELLOW PINE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        598.2510087463556,
+        644.88,
+        1068.6458588921284,
+        720.0
+      ],
+      "text": "LUMBER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        674.5049002915451,
+        766.8000000000001,
+        1003.8983090379008,
+        789.36
+      ],
+      "text": "WHOLESALE AND RETAIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        510.6857982507289,
+        858.72,
+        1160.1115241982507,
+        886.8
+      ],
+      "text": "906-907 CARTER BUILDING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.2811475218659,
+        956.16,
+        661.24335393586,
+        984.48
+      ],
+      "text": "S. W. Phone: Preston 704"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1030.616424489796,
+        958.08,
+        1360.2048559766763,
+        993.84
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.14092594752196,
+        1063.2,
+        1276.3450775510205,
+        1100.64
+      ],
+      "text": "Representing mills with over a million feet per day capacity"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        419.2201329446064,
+        1299.36,
+        1243.9713026239067,
+        1908.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.4929212827988,
+        1974.48,
+        1354.354173760933,
+        2036.16
+      ],
+      "text": "ECANHOUSE OPTICAL CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        421.17036034985426,
+        2088.72,
+        1249.6269620991256,
+        2126.16
+      ],
+      "text": "OPTICAL SERVICE AND KODAKS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        535.4536862973762,
+        2173.2,
+        1131.6382040816327,
+        2204.88
+      ],
+      "text": "713 MAIN STREET, HOUSTON, TEXas"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.093>J. L. TRYON S. F. CARTER, JR.<x_0.8525><y_0.1016><class_Page-header>\n\n<x_0.3809><y_0.1266>\"_Everything's Pretty_\"<x_0.6045><y_0.1461><class_Caption>\n\n<x_0.2393><y_0.1703>TRYON & CARTER<x_0.7891><y_0.2094><class_Title>\n\n<x_0.3447><y_0.2375>LONG LEAF YELLOW PINE<x_0.6914><y_0.2531><class_Text>\n\n<x_0.3945><y_0.2687>LUMBER<x_0.6357><y_0.3><class_Text>\n\n<x_0.4336><y_0.3195>WHOLESALE AND RETAIL<x_0.6025><y_0.3289><class_Text>\n\n<x_0.3496><y_0.3578>906-907 CARTER BUILDING<x_0.6826><y_0.3695><class_Text>\n\n<x_0.2412><y_0.3984>S. W. Phone: Preston 704<x_0.4268><y_0.4102><class_Text>\n\n<x_0.6162><y_0.3992>HOUSTON, TEXAS<x_0.7852><y_0.4141><class_Text>\n\n<x_0.2842><y_0.443>Representing mills with over a million feet per day capacity<x_0.7422><y_0.4586><class_Text>\n\n<x_0.3027><y_0.5414><x_0.7256><y_0.7953><class_Picture>\n\n<x_0.249><y_0.8227>ECANHOUSE OPTICAL CO.<x_0.7822><y_0.8484><class_Text>\n\n<x_0.3037><y_0.8703>OPTICAL SERVICE AND KODAKS<x_0.7285><y_0.8859><class_Text>\n\n<x_0.3623><y_0.9055>713 MAIN STREET, HOUSTON, TEXas<x_0.668><y_0.9187><class_Text>",
+  "elapsed_sec": 1.1820738911628723,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 282,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

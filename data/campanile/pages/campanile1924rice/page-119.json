@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        169.49479686386317,
+        247.44,
+        1362.3479629365643,
+        380.64
+      ],
+      "text": "# Freshmen 9"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.2947683535281,
+        521.28,
+        478.1460413399857,
+        581.28
+      ],
+      "text": "Livingston, Muriel<br> Fort Stockton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        620.64,
+        501.168068424804,
+        680.6400000000001
+      ],
+      "text": "Locbridge, Tom Austin Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.43760513186027,
+        721.9200000000001,
+        445.75912188168206,
+        781.92
+      ],
+      "text": "Lovan, Ellen Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.88171632216682,
+        920.64,
+        499.217049180328,
+        980.6400000000001
+      ],
+      "text": "Maoden, Jesse Albert El Campo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1020.0,
+        502.92398574483246,
+        1080.0
+      ],
+      "text": "Martino, Ralph Floyd El Campo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.44581610833927,
+        1119.36,
+        508.7770434782608,
+        1179.36
+      ],
+      "text": "Matthews, Dallas J., Jr. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.05068567355667,
+        1320.0,
+        483.9990990734141,
+        1378.0800000000002
+      ],
+      "text": "McDougal, Harmon Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.9568296507484,
+        1419.3600000000001,
+        522.0439743406986,
+        1479.36
+      ],
+      "text": "McGinty, Milton Bowles Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.56580470420528,
+        1518.72,
+        483.9990990734141,
+        1578.72
+      ],
+      "text": "McGilvray, Ella Lois Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        1715.52,
+        508.7770434782608,
+        1775.52
+      ],
+      "text": "McKean, Edith Evelyn Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.56580470420528,
+        1814.8799999999999,
+        518.3370377761939,
+        1874.88
+      ],
+      "text": "McVey, William Mozart Cleveland, Ohio"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.10377191732002,
+        1910.64,
+        523.9949935851746,
+        1976.16
+      ],
+      "text": "McWhorter, Lawrence S. Palestine, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        594.4267883107626,
+        410.64,
+        1383.223868852459,
+        2111.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.165><y_0.1031># Freshmen 9<x_0.7764><y_0.1586><class_Title>\n\n<x_0.1895><y_0.2172>Livingston, Muriel<br> Fort Stockton, Texas<x_0.3232><y_0.2422><class_Text>\n\n<x_0.1777><y_0.2586>Locbridge, Tom Austin Houston, Texas<x_0.335><y_0.2836><class_Text>\n\n<x_0.207><y_0.3008>Lovan, Ellen Houston, Texas<x_0.3066><y_0.3258><class_Text>\n\n<x_0.1816><y_0.3836>Maoden, Jesse Albert El Campo, Texas<x_0.334><y_0.4086><class_Text>\n\n<x_0.1797><y_0.425>Martino, Ralph Floyd El Campo, Texas<x_0.3359><y_0.45><class_Text>\n\n<x_0.166><y_0.4664>Matthews, Dallas J., Jr. Houston, Texas<x_0.3389><y_0.4914><class_Text>\n\n<x_0.1904><y_0.55>McDougal, Harmon Houston, Texas<x_0.3262><y_0.5742><class_Text>\n\n<x_0.1719><y_0.5914>McGinty, Milton Bowles Houston, Texas<x_0.3457><y_0.6164><class_Text>\n\n<x_0.1758><y_0.6328>McGilvray, Ella Lois Houston, Texas<x_0.3262><y_0.6578><class_Text>\n\n<x_0.1787><y_0.7148>McKean, Edith Evelyn Houston, Texas<x_0.3389><y_0.7398><class_Text>\n\n<x_0.1758><y_0.7562>McVey, William Mozart Cleveland, Ohio<x_0.3438><y_0.7812><class_Text>\n\n<x_0.1689><y_0.7961>McWhorter, Lawrence S. Palestine, Texas<x_0.3467><y_0.8234><class_Text>\n\n<x_0.3828><y_0.1711><x_0.7871><y_0.8797><class_Picture>",
+  "elapsed_sec": 1.4112955927848816,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 119,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

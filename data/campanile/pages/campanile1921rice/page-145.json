@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        234.37052738853504,
+        418.08,
+        775.3464662420383,
+        596.16
+      ],
+      "text": "Guests"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        177.23067515923566,
+        2013.84,
+        379.07281528662423,
+        2041.92
+      ],
+      "text": "MBRUSBINE"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1742>Guests<x_0.4727><y_0.2484><class_Title>\n\n<x_0.166><y_0.8391>MBRUSBINE<x_0.2695><y_0.8508><class_Caption>",
+  "elapsed_sec": 1.612981528043747,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 145,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

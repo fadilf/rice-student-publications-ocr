@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        501.57808058608066,
+        271.92,
+        998.7544615384616,
+        316.8
+      ],
+      "text": "MID-SEASON SQUAD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.7338901098901,
+        354.48,
+        1337.7472234432234,
+        1235.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        263.4249377289377,
+        1271.28,
+        1234.9571282051281,
+        1366.8
+      ],
+      "text": "_Top Row_--Embree, Tierney, Spencer, Bushong, Jamerson _Second Row_--Delhomme, Depew, Edwards, Mayer, McKellar, Coach Taylor _Bottom Row_--Eaton, White, Luecke"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        676.7308424908425,
+        1466.16,
+        823.4066520146521,
+        1492.56
+      ],
+      "text": "RECORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        404.44436630036637,
+        1533.84,
+        1095.8881758241757,
+        1565.52
+      ],
+      "text": "Games Played, 0; Games Lost, 0; Pct., 1,000."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        164.3407472527473,
+        1586.16,
+        1339.6976996336996,
+        1719.3600000000001
+      ],
+      "text": "If the season had lasted a few months longer, members of the mid-season squad would undoubtedly have had numerous chances to participate in the Varsity schedule. At the rate injuries were carrying off the first-string men, the Varsity would have dwindled down to Dr. Jack and the coaches by that time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        166.2912234432235,
+        1734.48,
+        1341.4531282051282,
+        2032.56
+      ],
+      "text": "Shortly after the Texas game, Coach Yerges issued a call for additional men to fill the depleted ranks. The men who answered were grouped into a special squad and given intensive tutelage. They were handicapped with the nickname of \"The Dumbs;\" some of them had much to learn about football; and they all knew that the chances were slim for berths on the first squad; but they responded willingly and did their durndest to help out. Under the guidance of Yerges and Hilty, assisted by Taylor and Rafferty, they picked up quite a bit of gridiron lore, and it is to be hoped that many of them will report for the 1922 squad."
+    }
+  ],
+  "raw_text": "<x_0.3467><y_0.1133>MID-SEASON SQUAD<x_0.6016><y_0.132><class_Title>\n\n<x_0.1699><y_0.1477><x_0.7754><y_0.5148><class_Picture>\n\n<x_0.2246><y_0.5297>_Top Row_--Embree, Tierney, Spencer, Bushong, Jamerson _Second Row_--Delhomme, Depew, Edwards, Mayer, McKellar, Coach Taylor _Bottom Row_--Eaton, White, Luecke<x_0.7227><y_0.5695><class_Caption>\n\n<x_0.4365><y_0.6109>RECORD<x_0.5117><y_0.6219><class_Title>\n\n<x_0.2969><y_0.6391>Games Played, 0; Games Lost, 0; Pct., 1,000.<x_0.6514><y_0.6523><class_Text>\n\n<x_0.1738><y_0.6609>If the season had lasted a few months longer, members of the mid-season squad would undoubtedly have had numerous chances to participate in the Varsity schedule. At the rate injuries were carrying off the first-string men, the Varsity would have dwindled down to Dr. Jack and the coaches by that time.<x_0.7764><y_0.7164><class_Text>\n\n<x_0.1748><y_0.7227>Shortly after the Texas game, Coach Yerges issued a call for additional men to fill the depleted ranks. The men who answered were grouped into a special squad and given intensive tutelage. They were handicapped with the nickname of \"The Dumbs;\" some of them had much to learn about football; and they all knew that the chances were slim for berths on the first squad; but they responded willingly and did their durndest to help out. Under the guidance of Yerges and Hilty, assisted by Taylor and Rafferty, they picked up quite a bit of gridiron lore, and it is to be hoped that many of them will report for the 1922 squad.<x_0.7773><y_0.8469><class_Text>",
+  "elapsed_sec": 1.5903139412403107,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 231,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

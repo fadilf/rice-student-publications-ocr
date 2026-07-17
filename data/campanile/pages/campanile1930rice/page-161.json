@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        483.8711172413793,
+        292.56,
+        1440.3956965517239,
+        1364.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        489.72380689655176,
+        1458.72,
+        1438.4447999999998,
+        1522.56
+      ],
+      "text": "SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        139.14769655172412,
+        1800.0,
+        280.0024275862069,
+        1978.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.29500689655174,
+        2066.16,
+        1436.493903448276,
+        2139.36
+      ],
+      "text": "CANNALLED HOLDER"
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.1219><x_0.7852><y_0.5687><class_Picture>\n\n<x_0.2979><y_0.6078>SOCIETY<x_0.7842><y_0.6344><class_Caption>\n\n<x_0.1182><y_0.75><x_0.1904><y_0.8242><class_Picture>\n\n<x_0.1152><y_0.8609>CANNALLED HOLDER<x_0.7832><y_0.8914><class_Caption>",
+  "elapsed_sec": 1.9373673796653748,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 161,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

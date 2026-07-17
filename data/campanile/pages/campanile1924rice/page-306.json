@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        282.0686072701355,
+        264.48,
+        1375.6148937990022,
+        386.15999999999997
+      ],
+      "text": "BARNUM WAS RIGHT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        236.16,
+        1430.8287384176763,
+        2124.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.1102>BARNUM WAS RIGHT<x_0.7832><y_0.1609><class_Caption>\n\n<x_0.1992><y_0.0984><x_0.8115><y_0.8852><class_Picture>",
+  "elapsed_sec": 2.3431732654571533,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 306,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

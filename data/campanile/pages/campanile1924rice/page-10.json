@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        694.2669068613139,
+        847.0,
+        1026.5944280291972,
+        1064.316
+      ],
+      "text": "J. I. CAMPBELL Editor-in-Chief LINDSAY BLAYNEY, Jr. Business Manager RUTH G.YOUNG Art Editor"
+    }
+  ],
+  "raw_text": "<x_0.4414><y_0.35>J. I. CAMPBELL Editor-in-Chief LINDSAY BLAYNEY, Jr. Business Manager RUTH G.YOUNG Art Editor<x_0.6104><y_0.4398><class_Caption>",
+  "elapsed_sec": 1.7113196849822998,
+  "image_size": [
+    1619,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.44",
+  "page": 10,
+  "render_size": [
+    1619,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.44",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

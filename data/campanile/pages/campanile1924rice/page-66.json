@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.51271846044193,
+        260.64,
+        682.0275523877406,
+        864.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        758.312404846757,
+        270.0,
+        1415.6107883107627,
+        474.47999999999996
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.7359885958662,
+        594.48,
+        1295.6231047754811,
+        624.48
+      ],
+      "text": "JOSEPH KATHALO KELSEY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        935.4649522451889,
+        628.0799999999999,
+        1268.8941411261583,
+        660.0
+      ],
+      "text": "Salamanca, New York"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        783.0903492516036,
+        680.6400000000001,
+        1419.512826799715,
+        735.12
+      ],
+      "text": "Candidate for B.S. degree; Cranmer Club '20-'24; Engineering Society; Chemical Society."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        962.193915894512,
+        862.56,
+        1417.5618075552388,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.5045074839629,
+        1113.84,
+        785.0413684960798,
+        1140.0
+      ],
+      "text": "LUDDYE CHARLOTTE KENNERLY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        432.49219101924444,
+        1149.36,
+        666.8096022808269,
+        1177.44
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        230.56169921596575,
+        1198.08,
+        866.9841767640769,
+        1280.6399999999999
+      ],
+      "text": "Candidate for B.A. degree; E.B.L.S. '20-\"24; Les Hiboux '21-'24; Treasurer '22-'23; Y.W.C.A. '20~'24; Rice-Central Club '23-'24; May Fete '22."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.61067997148965,
+        1456.8,
+        683.9785716322167,
+        2047.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        941.1229080541696,
+        1710.0,
+        1261.2851660727013,
+        1736.16
+      ],
+      "text": "Allen DUPREE King"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.2918774055595,
+        1743.8400000000001,
+        1248.0182352102638,
+        1773.84
+      ],
+      "text": "Karnes City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        785.0413684960798,
+        1794.48,
+        1421.2687441197434,
+        1845.1200000000001
+      ],
+      "text": "Candidate for B. A. degree; Assistant in Biology '22-\"24."
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.1086><x_0.4277><y_0.3602><class_Picture>\n\n<x_0.4668><y_0.1125><x_0.8037><y_0.1977><class_Picture>\n\n<x_0.5439><y_0.2477>JOSEPH KATHALO KELSEY<x_0.7422><y_0.2602><class_Caption>\n\n<x_0.5576><y_0.2617>Salamanca, New York<x_0.7285><y_0.275><class_Caption>\n\n<x_0.4795><y_0.2836>Candidate for B.S. degree; Cranmer Club '20-'24; Engineering Society; Chemical Society.<x_0.8057><y_0.3063><class_Caption>\n\n<x_0.5713><y_0.3594><x_0.8047><y_0.6219><class_Picture>\n\n<x_0.2383><y_0.4641>LUDDYE CHARLOTTE KENNERLY<x_0.4805><y_0.475><class_Caption>\n\n<x_0.2998><y_0.4789>Houston, Texas<x_0.4199><y_0.4906><class_Caption>\n\n<x_0.1963><y_0.4992>Candidate for B.A. degree; E.B.L.S. '20-\"24; Les Hiboux '21-'24; Treasurer '22-'23; Y.W.C.A. '20~'24; Rice-Central Club '23-'24; May Fete '22.<x_0.5225><y_0.5336><class_Caption>\n\n<x_0.1953><y_0.607><x_0.4287><y_0.8531><class_Picture>\n\n<x_0.5605><y_0.7125>Allen DUPREE King<x_0.7246><y_0.7234><class_Caption>\n\n<x_0.5693><y_0.7266>Karnes City, Texas<x_0.7178><y_0.7391><class_Caption>\n\n<x_0.4805><y_0.7477>Candidate for B. A. degree; Assistant in Biology '22-\"24.<x_0.8066><y_0.7688><class_Caption>",
+  "elapsed_sec": 1.3241906762123108,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 66,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

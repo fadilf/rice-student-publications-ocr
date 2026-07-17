@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        391.6169635359116,
+        260.64,
+        1317.70053480663,
+        1389.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1104.4242298342542,
+        1454.8799999999999,
+        1386.3860419889502,
+        1481.28
+      ],
+      "text": "MAIN AT TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        330.7366276243094,
+        1775.52,
+        757.4843668508288,
+        1820.64
+      ],
+      "text": "INTELLECT ..."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        749.8743248618783,
+        1910.64,
+        1270.0889900552488,
+        2152.56
+      ],
+      "text": "PLUS SHOTWELL’S<br>\nCLOTHES EQUALS<br>\nSUCCESS<br>\nAND THIS STORE<br>\nNVITES<br>\nYOU TO USE ITS SERVICE"
+    }
+  ],
+  "raw_text": "<x_0.2656><y_0.1086><x_0.7402><y_0.5789><class_Picture>\n\n<x_0.6309><y_0.6062>MAIN AT TEXAS<x_0.7754><y_0.6172><class_Text>\n\n<x_0.2344><y_0.7398>INTELLECT ...<x_0.4531><y_0.7586><class_Caption>\n\n<x_0.4492><y_0.7961>PLUS SHOTWELL’S<br>\nCLOTHES EQUALS<br>\nSUCCESS<br>\nAND THIS STORE<br>\nNVITES<br>\nYOU TO USE ITS SERVICE<x_0.7158><y_0.8969><class_Caption>",
+  "elapsed_sec": 2.0068129003047943,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 250,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.87219138755978,
+        226.8,
+        559.0557703349283,
+        376.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        658.1473684210526,
+        253.2,
+        926.7480191387559,
+        363.84000000000003
+      ],
+      "text": "O.W.L.S.\nSOCIals"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1029.545799043062,
+        230.64000000000001,
+        1374.2207081339714,
+        374.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.62775119617226,
+        442.56,
+        1376.1713301435407,
+        671.28
+      ],
+      "text": "The Owen Wister Literary Society was hostess at a novel affair when the pledges were entertained at the Autry House on November the Fifth with an \"Alice in Won-derland\" party. The knave of hearts, the queen, and the rabbit, together with many other characters from the well known story, were present. There was dancing during the evening and the pledges were presented with pins in the form of little green and and silver owls. Fruit punch, sandwiches, and cake were the refreshments served."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.62775119617226,
+        676.8,
+        1376.1713301435407,
+        789.36
+      ],
+      "text": "The O.W.L.s. Alumnae breakfast was held at the Houston Club on Thanksgiving morning. Miss Archa Flagg opened the breakfast with a toast to the Alumnae, and Miss Allene Waller responded, Miss Marjorie Kimball Cooke spoke for the pledges."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.62775119617226,
+        794.88,
+        1378.12195215311,
+        946.8000000000001
+      ],
+      "text": "On the afternoon of February the twenty-fifth, the Owen Wister Literary society entertained with a tea at the home of Miss Virginia Morgan. The Pallas Athene and Elizabeth Baldwin Literary Societies and the Y.W.C.A. were the guests. The officers of the Society formed the receiving line."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.62775119617226,
+        952.56,
+        1378.12195215311,
+        1025.52
+      ],
+      "text": "The initiation took place on the fourteenth of March. After going through many ordeals, the new members were welcomed into the Society."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.62775119617226,
+        1029.36,
+        1380.0725741626793,
+        1104.48
+      ],
+      "text": "According to an annual custom, a morning bridge was given on the twenty-first of April, and, later in the year, a banquet was given in honor of the Seniors."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        206.5783732057416,
+        1413.84,
+        1372.465148325359,
+        2008.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1641><y_0.0945><x_0.3467><y_0.157><class_Picture>\n\n<x_0.3975><y_0.1055>O.W.L.S.\nSOCIals<x_0.5352><y_0.1516><class_Caption>\n\n<x_0.5879><y_0.0961><x_0.7646><y_0.1562><class_Picture>\n\n<x_0.165><y_0.1844>The Owen Wister Literary Society was hostess at a novel affair when the pledges were entertained at the Autry House on November the Fifth with an \"Alice in Won-derland\" party. The knave of hearts, the queen, and the rabbit, together with many other characters from the well known story, were present. There was dancing during the evening and the pledges were presented with pins in the form of little green and and silver owls. Fruit punch, sandwiches, and cake were the refreshments served.<x_0.7656><y_0.2797><class_Text>\n\n<x_0.165><y_0.282>The O.W.L.s. Alumnae breakfast was held at the Houston Club on Thanksgiving morning. Miss Archa Flagg opened the breakfast with a toast to the Alumnae, and Miss Allene Waller responded, Miss Marjorie Kimball Cooke spoke for the pledges.<x_0.7656><y_0.3289><class_Text>\n\n<x_0.165><y_0.3312>On the afternoon of February the twenty-fifth, the Owen Wister Literary society entertained with a tea at the home of Miss Virginia Morgan. The Pallas Athene and Elizabeth Baldwin Literary Societies and the Y.W.C.A. were the guests. The officers of the Society formed the receiving line.<x_0.7666><y_0.3945><class_Text>\n\n<x_0.165><y_0.3969>The initiation took place on the fourteenth of March. After going through many ordeals, the new members were welcomed into the Society.<x_0.7666><y_0.4273><class_Text>\n\n<x_0.165><y_0.4289>According to an annual custom, a morning bridge was given on the twenty-first of April, and, later in the year, a banquet was given in honor of the Seniors.<x_0.7676><y_0.4602><class_Text>\n\n<x_0.166><y_0.5891><x_0.7637><y_0.8367><class_Picture>",
+  "elapsed_sec": 1.3570809960365295,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 169,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

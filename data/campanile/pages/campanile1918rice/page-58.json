@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        400.211222487702,
+        562.56,
+        605.9882681658468,
+        581.28
+      ],
+      "text": "## CARRIE HODGES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        484.0824354181307,
+        592.5600000000001,
+        520.3616112438509,
+        607.4399999999999
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        394.55479184820797,
+        628.0799999999999,
+        609.8892548137736,
+        648.7199999999999
+      ],
+      "text": "**Nacogdoches, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        308.92813492621224,
+        667.44,
+        695.5159117357695,
+        712.56
+      ],
+      "text": "Elizabeth Baldwin Literary Society; Y. W. C. A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.9776416022488,
+        770.64,
+        693.5654184118061,
+        892.5600000000001
+      ],
+      "text": "One about whom little is known. No mere man ever aspired to sully her doorstep, or ventured so much as to talk to her of things lovely--though she does wear a solitare."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        771.7802007027407,
+        328.08,
+        1348.9311752635278,
+        1134.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        310.68357891777936,
+        1263.84,
+        887.8345534785665,
+        2047.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1006.0344489107518,
+        1449.36,
+        1299.3886448348558,
+        1466.16
+      ],
+      "text": "# LELAND ALLEN HODGES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1133.596712297962,
+        1479.36,
+        1171.8263814476459,
+        1494.48
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1049.92054869993,
+        1514.8799999999999,
+        1255.5025450456783,
+        1533.84
+      ],
+      "text": "# Georgetown, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        962.148349121574,
+        1552.5600000000002,
+        1345.030188615601,
+        1595.52
+      ],
+      "text": "Baseball ’16, ’17; Architectural Society, President ’18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        960.3929051300071,
+        1657.44,
+        1346.9806819395644,
+        1805.52
+      ],
+      "text": "Known widely as \"Punk\", and reputed to be an English shark. Displayed great interest in Oklahoma and Thing Oklahoma; on the whole, a very lovable man, but prone to succomb to any epidemic of rabid atmosphere."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1038.4126380885455,
+        1824.48,
+        1268.960948981026,
+        1845.1200000000001
+      ],
+      "text": "(Absent in war service.)"
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.2344>## CARRIE HODGES<x_0.3828><y_0.2422><class_Section-header>\n\n<x_0.3203><y_0.2469>B.A.<x_0.3389><y_0.2531><class_Text>\n\n<x_0.2744><y_0.2617>**Nacogdoches, Texas**<x_0.3848><y_0.2703><class_Text>\n\n<x_0.2305><y_0.2781>Elizabeth Baldwin Literary Society; Y. W. C. A.<x_0.4287><y_0.2969><class_Text>\n\n<x_0.2295><y_0.3211>One about whom little is known. No mere man ever aspired to sully her doorstep, or ventured so much as to talk to her of things lovely--though she does wear a solitare.<x_0.4277><y_0.3719><class_Text>\n\n<x_0.4678><y_0.1367><x_0.7637><y_0.4727><class_Picture>\n\n<x_0.2314><y_0.5266><x_0.5273><y_0.8531><class_Picture>\n\n<x_0.5879><y_0.6039># LELAND ALLEN HODGES<x_0.7383><y_0.6109><class_Section-header>\n\n<x_0.6533><y_0.6164>B.A.<x_0.6729><y_0.6227><class_Text>\n\n<x_0.6104><y_0.6312># Georgetown, Texas<x_0.7158><y_0.6391><class_Text>\n\n<x_0.5654><y_0.6469>Baseball ’16, ’17; Architectural Society, President ’18.<x_0.7617><y_0.6648><class_Text>\n\n<x_0.5645><y_0.6906>Known widely as \"Punk\", and reputed to be an English shark. Displayed great interest in Oklahoma and Thing Oklahoma; on the whole, a very lovable man, but prone to succomb to any epidemic of rabid atmosphere.<x_0.7627><y_0.7523><class_Text>\n\n<x_0.6045><y_0.7602>(Absent in war service.)<x_0.7227><y_0.7688><class_Text>",
+  "elapsed_sec": 1.8496371507644653,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 58,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        331.7489068165847,
+        513.84,
+        653.5803052705551,
+        558.72
+      ],
+      "text": "## HELEN BROWDER BARBER\nB.A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        406.0627024595924,
+        579.36,
+        577.5110656359802,
+        598.08
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.3707176387913,
+        616.8000000000001,
+        684.2030504567814,
+        714.48
+      ],
+      "text": "Editorial Staff, Campanile; Honor Council '16-'17 '17-'18; Class Secretary '17-’18; Goethe Verein Vice-President '16-’17; Assistant Librarian."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.3707176387913,
+        772.5600000000001,
+        685.9584944483486,
+        918.7199999999999
+      ],
+      "text": "Known as the \"Library Queen.\" Her eyes runneth down with tears for the forwardness of other women--hut vamping professors is her specialty. One of the \"triumfeminate conserva- tives.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        762.2227834153197,
+        330.0,
+        1333.717327336613,
+        1132.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        303.07665495432184,
+        1254.48,
+        872.6207055516514,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        986.9196143359098,
+        1468.0800000000002,
+        1303.0945821503865,
+        1513.1999999999998
+      ],
+      "text": "# WILLIAM RALPH BARRON\nB.A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1061.2334099789177,
+        1533.84,
+        1230.7312798313421,
+        1552.5600000000002
+      ],
+      "text": "**Houston, Texas`**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.5116514406184,
+        1571.28,
+        1234.6322664792692,
+        1590.0
+      ],
+      "text": "Engineering Society."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        952.5909318341531,
+        1648.08,
+        1339.3737579761068,
+        1796.1599999999999
+      ],
+      "text": "He is the possessor of information of which Socrates never dreamed, and could quote laws which Justinian himself would not recognize. Speaking of efficiency: he had reduced his waist to a minimum."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1030.805714125088,
+        1816.8,
+        1261.3540250175686,
+        1835.52
+      ],
+      "text": "(Absent in war service.)"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.2141>## HELEN BROWDER BARBER\nB.A.<x_0.4072><y_0.2328><class_Section-header>\n\n<x_0.2803><y_0.2414>**Houston, Texas**<x_0.3682><y_0.2492><class_Section-header>\n\n<x_0.2256><y_0.257>Editorial Staff, Campanile; Honor Council '16-'17 '17-'18; Class Secretary '17-’18; Goethe Verein Vice-President '16-’17; Assistant Librarian.<x_0.4229><y_0.2977><class_Text>\n\n<x_0.2256><y_0.3219>Known as the \"Library Queen.\" Her eyes runneth down with tears for the forwardness of other women--hut vamping professors is her specialty. One of the \"triumfeminate conserva- tives.\"<x_0.4238><y_0.3828><class_Text>\n\n<x_0.4629><y_0.1375><x_0.7559><y_0.4719><class_Picture>\n\n<x_0.2275><y_0.5227><x_0.5195><y_0.8562><class_Picture>\n\n<x_0.5781><y_0.6117># WILLIAM RALPH BARRON\nB.A.<x_0.7402><y_0.6305><class_Section-header>\n\n<x_0.6162><y_0.6391>**Houston, Texas`**<x_0.7031><y_0.6469><class_Section-header>\n\n<x_0.6025><y_0.6547>Engineering Society.<x_0.7051><y_0.6625><class_Text>\n\n<x_0.5605><y_0.6867>He is the possessor of information of which Socrates never dreamed, and could quote laws which Justinian himself would not recognize. Speaking of efficiency: he had reduced his waist to a minimum.<x_0.7588><y_0.7484><class_Text>\n\n<x_0.6006><y_0.757>(Absent in war service.)<x_0.7188><y_0.7648><class_Text>",
+  "elapsed_sec": 1.5356305837631226,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 52,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        308.6024689950107,
+        258.72,
+        1392.783863150392,
+        367.44000000000005
+      ],
+      "text": "Teolin Pilot Company"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        769.8234183891661,
+        425.52000000000004,
+        929.8069964362081,
+        451.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        499.217049180328,
+        564.48,
+        1200.4133656450463,
+        616.8000000000001
+      ],
+      "text": "_Books - Fine Stationery_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        705.0495794725588,
+        665.52,
+        998.28777191732,
+        738.72
+      ],
+      "text": "_Engraving_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        767.87239914469,
+        830.6400000000001,
+        927.8559771917319,
+        856.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        251.43760513186027,
+        954.48,
+        718.3165103349965,
+        1003.1999999999999
+      ],
+      "text": "1013 Texas Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        249.68168781183178,
+        1010.64,
+        716.3654910905203,
+        1050.0
+      ],
+      "text": "_Sixty Steps From Main St._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        933.5139330007128,
+        993.84,
+        1444.2907712045617,
+        1059.3600000000001
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.7060356379187,
+        1350.0,
+        1206.0713214540272,
+        1410.0
+      ],
+      "text": "Long and Short Leaf Yellow Pine"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        626.8137077690662,
+        1430.6399999999999,
+        1066.9636493228795,
+        1470.0
+      ],
+      "text": "_Southern Hardwoods_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        373.376307911618,
+        1633.2,
+        1320.401049180328,
+        1670.64
+      ],
+      "text": "LUMBER TIMBERSTIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        283.82452459016395,
+        1790.6399999999999,
+        1404.2948766928012,
+        1901.28
+      ],
+      "text": "Kirby Lumber Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        630.7157462580185,
+        1935.1200000000001,
+        1015.4567412687101,
+        1974.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.00731004989314,
+        2094.48,
+        1282.3561739130434,
+        2139.36
+      ],
+      "text": "_Ask your retail dealer for “ KIRBY’S STOCK”_"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        203.83273556664292,
+        2323.2,
+        276.2155495367071,
+        2356.8
+      ],
+      "text": "[46]"
+    }
+  ],
+  "raw_text": "<x_0.2363><y_0.1078>Teolin Pilot Company<x_0.792><y_0.1531><class_Caption>\n\n<x_0.4727><y_0.1773><x_0.5547><y_0.1883><class_Picture>\n\n<x_0.334><y_0.2352>_Books - Fine Stationery_<x_0.6934><y_0.257><class_Caption>\n\n<x_0.4395><y_0.2773>_Engraving_<x_0.5898><y_0.3078><class_Caption>\n\n<x_0.4717><y_0.3461><x_0.5537><y_0.357><class_Picture>\n\n<x_0.207><y_0.3977>1013 Texas Avenue<x_0.4463><y_0.418><class_Caption>\n\n<x_0.2061><y_0.4211>_Sixty Steps From Main St._<x_0.4453><y_0.4375><class_Caption>\n\n<x_0.5566><y_0.4141>Houston, Texas<x_0.8184><y_0.4414><class_Caption>\n\n<x_0.3281><y_0.5625>Long and Short Leaf Yellow Pine<x_0.6963><y_0.5875><class_Caption>\n\n<x_0.3994><y_0.5961>_Southern Hardwoods_<x_0.625><y_0.6125><class_Caption>\n\n<x_0.2695><y_0.6805>LUMBER TIMBERSTIES<x_0.7549><y_0.6961><class_Caption>\n\n<x_0.2236><y_0.7461>Kirby Lumber Company<x_0.7979><y_0.7922><class_Caption>\n\n<x_0.4014><y_0.8063>HOUSTON, TEXAS<x_0.5986><y_0.8227><class_Caption>\n\n<x_0.2852><y_0.8727>_Ask your retail dealer for “ KIRBY’S STOCK”_<x_0.7354><y_0.8914><class_Caption>\n\n<x_0.1826><y_0.968>[46]<x_0.2197><y_0.982><class_Page-footer>",
+  "elapsed_sec": 1.8003033101558685,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 364,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

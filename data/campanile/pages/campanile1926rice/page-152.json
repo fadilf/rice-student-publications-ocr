@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        632.6447640449438,
+        125.52,
+        1000.274831460674,
+        157.44000000000003
+      ],
+      "text": "\"ON TO AUSTIN\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.33371685393257,
+        210.0,
+        1487.8478651685393,
+        808.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        253.50797303370786,
+        832.56,
+        1394.4288719101125,
+        858.72
+      ],
+      "text": "The Texas stadium with its great crowd witnesses the maneuvers of the Owl Band"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.3834247191011,
+        1008.72,
+        668.7251685393258,
+        1464.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        202.21528988764047,
+        1492.56,
+        636.3503191011235,
+        1548.72
+      ],
+      "text": "**Four Rice students go up in the air over the Austin trip--**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        981.1619685393259,
+        991.92,
+        1495.4540044943822,
+        1462.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1015.4871101123597,
+        1486.8000000000002,
+        1449.622139325843,
+        1543.2
+      ],
+      "text": "--while most go in the usual way--on the special"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.28400898876404,
+        1661.2800000000002,
+        1493.5037123595507,
+        2191.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.60915056179775,
+        2218.08,
+        1451.5724314606744,
+        2244.48
+      ],
+      "text": "The Rally Club replaces the Texas Cowboys in forming the T. U. on the field between halves"
+    }
+  ],
+  "raw_text": "<x_0.3965><y_0.0523>\"ON TO AUSTIN\"<x_0.585><y_0.0656><class_Title>\n\n<x_0.1533><y_0.0875><x_0.835><y_0.3367><class_Picture>\n\n<x_0.2021><y_0.3469>The Texas stadium with its great crowd witnesses the maneuvers of the Owl Band<x_0.7871><y_0.3578><class_Text>\n\n<x_0.1523><y_0.4203><x_0.415><y_0.6102><class_Picture>\n\n<x_0.1758><y_0.6219>**Four Rice students go up in the air over the Austin trip--**<x_0.3984><y_0.6453><class_Caption>\n\n<x_0.5752><y_0.4133><x_0.8389><y_0.6094><class_Picture>\n\n<x_0.5928><y_0.6195>--while most go in the usual way--on the special<x_0.8154><y_0.643><class_Caption>\n\n<x_0.1543><y_0.6922><x_0.8379><y_0.9133><class_Picture>\n\n<x_0.1719><y_0.9242>The Rally Club replaces the Texas Cowboys in forming the T. U. on the field between halves<x_0.8164><y_0.9352><class_Text>",
+  "elapsed_sec": 1.2685482800006866,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 152,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

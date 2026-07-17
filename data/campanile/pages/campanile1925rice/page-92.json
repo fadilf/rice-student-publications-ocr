@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        684.0863022032694,
+        133.2,
+        1183.1433188343995,
+        183.84
+      ],
+      "text": "# Campanied"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        983.247483724236,
+        335.52000000000004,
+        1449.7361057569296,
+        390.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.4853845060412,
+        279.36,
+        878.3265478322671,
+        2105.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1040.3884395167024,
+        434.88,
+        1392.5951499644634,
+        506.16
+      ],
+      "text": "Garrison, Willie MaE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1103.184984790334,
+        553.2,
+        1331.748807960199,
+        624.48
+      ],
+      "text": "GLenn, Jack Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.9320369580669,
+        794.88,
+        1407.8067354655295,
+        868.08
+      ],
+      "text": "Griffin, Jack Carnonhan Arlington, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1032.5876264392325,
+        914.88,
+        1404.1013492537313,
+        986.16
+      ],
+      "text": "Hall, LOTIE ElizabetH Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1002.1644554371001,
+        1151.28,
+        1434.5245202558635,
+        1222.56
+      ],
+      "text": "Harlesss, Charles Malcolm Gulfport, Mississippi"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1008.0150652452025,
+        1269.3600000000001,
+        1430.6241137171287,
+        1340.6399999999999
+      ],
+      "text": "Harris, William Randolph Henderson, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        981.2972804548684,
+        1518.72,
+        1423.0183209665956,
+        1590.0
+      ],
+      "text": "Harrison, Beatrice Yvonne Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1006.0648619758351,
+        1636.8000000000002,
+        1432.5743169864961,
+        1708.08
+      ],
+      "text": "Hartsfield, James Monroe Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        998.459069225302,
+        1873.1999999999998,
+        1440.1801097370292,
+        1942.56
+      ],
+      "text": "Hawkins, Leonora Sherill Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1051.6996184790335,
+        1987.4399999999998,
+        1402.151145984364,
+        2062.56
+      ],
+      "text": "Helmle, Edward Carl Dallas, Texas"
+    }
+  ],
+  "raw_text": "<x_0.4277><y_0.0555># Campanied<x_0.6836><y_0.0766><class_Title>\n\n<x_0.5811><y_0.1398><x_0.8203><y_0.1625><class_Picture>\n\n<x_0.251><y_0.1164><x_0.5273><y_0.8773><class_Picture>\n\n<x_0.6104><y_0.1812>Garrison, Willie MaE Houston, Texas<x_0.791><y_0.2109><class_Caption>\n\n<x_0.6426><y_0.2305>GLenn, Jack Houston, Texas<x_0.7598><y_0.2602><class_Caption>\n\n<x_0.6035><y_0.3312>Griffin, Jack Carnonhan Arlington, Texas<x_0.7988><y_0.3617><class_Caption>\n\n<x_0.6064><y_0.3812>Hall, LOTIE ElizabetH Houston, Texas<x_0.7969><y_0.4109><class_Caption>\n\n<x_0.5908><y_0.4797>Harlesss, Charles Malcolm Gulfport, Mississippi<x_0.8125><y_0.5094><class_Caption>\n\n<x_0.5938><y_0.5289>Harris, William Randolph Henderson, Texas<x_0.8105><y_0.5586><class_Caption>\n\n<x_0.5801><y_0.6328>Harrison, Beatrice Yvonne Houston, Texas<x_0.8066><y_0.6625><class_Caption>\n\n<x_0.5928><y_0.682>Hartsfield, James Monroe Dallas, Texas<x_0.8115><y_0.7117><class_Caption>\n\n<x_0.5889><y_0.7805>Hawkins, Leonora Sherill Houston, Texas<x_0.8154><y_0.8094><class_Caption>\n\n<x_0.6162><y_0.8281>Helmle, Edward Carl Dallas, Texas<x_0.7959><y_0.8594><class_Caption>",
+  "elapsed_sec": 1.6597495377063751,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 92,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

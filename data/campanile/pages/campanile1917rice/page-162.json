@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        260.1110365591398,
+        354.48,
+        1431.448946236559,
+        740.64
+      ],
+      "text": "brilliant dances of the year. The finals in the tennis tournament occupied a very interesting afternoon, followed by an evening made memorable by the Class Night Exercises, the last function of the first graduating class of Rice. At the prettiest spot on the campus, the stillness of a perfect night was gently broken by the impassioned reading of Henry Van Dyke’s eloquent poem, \"Texas: A Democratic Ode,\" written for the dedi- catory ceremonies of the Institute, and as the most inspiring senti- ments of the poem were voiced, appropriate tableaux were presented by the class."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        498.0451440860214,
+        763.2,
+        1202.8761806451612,
+        995.52
+      ],
+      "text": "\"Then the wisest of the Tejas Laid his pipe aside and answered: ‘O my brothers, these are people, Very little, winged people, Countless, busy, banded people, Coming humming through the timber’.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        263.81656774193544,
+        1036.8,
+        1435.154477419355,
+        1426.8000000000002
+      ],
+      "text": "A typical Indian camp, realistic and life-like in every detail, was an able picturization of the idea expressed. The next stage in the his- tory of Texas was symbolized by a group of Spaniards gathered about a grandee on a charger,--‘proud Hidalgoes’’ of the early days. A train of pioneers on their way to homes in the freedom of the West, in Texas, represented the period of settlement. Raising their eyes to the Spirit of the Confederacy, characterized by a girl draped with a Confederate Flag, a host of grey-clad veterans pic- tured the later history of Texas. The history was brought up to the present day by a final tableau signifying Rice Institute of today,"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        265.7668473118279,
+        1500.0,
+        1440.8102881720429,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1477>brilliant dances of the year. The finals in the tennis tournament occupied a very interesting afternoon, followed by an evening made memorable by the Class Night Exercises, the last function of the first graduating class of Rice. At the prettiest spot on the campus, the stillness of a perfect night was gently broken by the impassioned reading of Henry Van Dyke’s eloquent poem, \"Texas: A Democratic Ode,\" written for the dedi- catory ceremonies of the Institute, and as the most inspiring senti- ments of the poem were voiced, appropriate tableaux were presented by the class.<x_0.8145><y_0.3086><class_Text>\n\n<x_0.3359><y_0.318>\"Then the wisest of the Tejas Laid his pipe aside and answered: ‘O my brothers, these are people, Very little, winged people, Countless, busy, banded people, Coming humming through the timber’.\"<x_0.6973><y_0.4148><class_Text>\n\n<x_0.2158><y_0.432>A typical Indian camp, realistic and life-like in every detail, was an able picturization of the idea expressed. The next stage in the his- tory of Texas was symbolized by a group of Spaniards gathered about a grandee on a charger,--‘proud Hidalgoes’’ of the early days. A train of pioneers on their way to homes in the freedom of the West, in Texas, represented the period of settlement. Raising their eyes to the Spirit of the Confederacy, characterized by a girl draped with a Confederate Flag, a host of grey-clad veterans pic- tured the later history of Texas. The history was brought up to the present day by a final tableau signifying Rice Institute of today,<x_0.8164><y_0.5945><class_Text>\n\n<x_0.2168><y_0.625><x_0.8193><y_0.8539><class_Picture>",
+  "elapsed_sec": 2.495329350233078,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 162,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

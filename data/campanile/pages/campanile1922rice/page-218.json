@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.53960439560444,
+        315.12,
+        1465.3083663003665,
+        785.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        284.4900805860806,
+        883.1999999999999,
+        1461.6024615384615,
+        991.92
+      ],
+      "text": "The game saw the end of Eddie Dyer's football career; a wrenched knee received in the first quarter turned into an alarming injury and the fleet half- back was lost to the team for the season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        284.4900805860806,
+        1023.8399999999999,
+        1459.6519853479854,
+        1218.72
+      ],
+      "text": "Kennedy and McGee were the stars of the day. The Rice fullback plunged time after time for needed line gains, while the swift Irishman startled the stands with a 40-yard dash through a narrow breach shortly after he entered the fray. It was Kennedy who threw a beautiful 30-yard pass and McGee who received it and ran thirty more for Rice's score."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.53960439560444,
+        1245.1200000000001,
+        1457.7015091575092,
+        1475.52
+      ],
+      "text": "This play was executed during the last few seconds, and even as \"Maggie\" crossed the goal line the whistle blew for the end of the game. Rice was en- titled, however, to try for goal from touchdown, which would have meant a final score of 7 to 7 if successful. Called upon to perform this nerve-rack- ing duty, Kennedy kicked—and failed. It was the most sensational finish ever seen on Rice field."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.6881758241758,
+        1674.48,
+        1463.3578901098901,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.1313><x_0.8408><y_0.3273><class_Picture>\n\n<x_0.2354><y_0.368>The game saw the end of Eddie Dyer's football career; a wrenched knee received in the first quarter turned into an alarming injury and the fleet half- back was lost to the team for the season.<x_0.8389><y_0.4133><class_Text>\n\n<x_0.2354><y_0.4266>Kennedy and McGee were the stars of the day. The Rice fullback plunged time after time for needed line gains, while the swift Irishman startled the stands with a 40-yard dash through a narrow breach shortly after he entered the fray. It was Kennedy who threw a beautiful 30-yard pass and McGee who received it and ran thirty more for Rice's score.<x_0.8379><y_0.5078><class_Text>\n\n<x_0.2344><y_0.5188>This play was executed during the last few seconds, and even as \"Maggie\" crossed the goal line the whistle blew for the end of the game. Rice was en- titled, however, to try for goal from touchdown, which would have meant a final score of 7 to 7 if successful. Called upon to perform this nerve-rack- ing duty, Kennedy kicked—and failed. It was the most sensational finish ever seen on Rice field.<x_0.8369><y_0.6148><class_Text>\n\n<x_0.2314><y_0.6977><x_0.8398><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 218,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.3927298645759,
+        254.88,
+        1419.512826799715,
+        363.84000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        628.7647270135424,
+        391.92,
+        1406.0507940128296,
+        2083.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.83273556664292,
+        474.47999999999996,
+        563.9908880969351,
+        534.48
+      ],
+      "text": "GIBBON, HARRY AYDELOTTE\nArdmore, Oklahoma"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        287.72656307911615,
+        573.84,
+        482.048079828938,
+        633.84
+      ],
+      "text": "GLENN, Jack\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.05068567355667,
+        673.2,
+        550.7239572344976,
+        733.1999999999999
+      ],
+      "text": "GODLEY, EDGAR BARTLETT\nCleveland, Ohio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        255.33964362081255,
+        892.5600000000001,
+        514.4349992872416,
+        952.56
+      ],
+      "text": "GRAY, SARAH GAGNE\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        285.7755438346401,
+        993.84,
+        483.9990990734141,
+        1051.92
+      ],
+      "text": "GROSSMAN, ABE\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        241.8776108339273,
+        1093.2,
+        527.7019301496794,
+        1153.2
+      ],
+      "text": "HAIRSTON, CHARLES L.\nBartlett, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.78375481111902,
+        1303.2,
+        565.9419073414113,
+        1364.8799999999999
+      ],
+      "text": "HALE, WILLIAM LINDSAY, JR.\nMayfield, Kentucky"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        215.343749109052,
+        1404.48,
+        558.3329322879545,
+        1464.48
+      ],
+      "text": "Hamburger, Mary Louise\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        245.77964932287958,
+        1503.8400000000001,
+        529.6529493941555,
+        1563.84
+      ],
+      "text": "Hannon, Robert Hal\nTexarkana, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        217.2947683535281,
+        1732.56,
+        556.3819130434782,
+        1792.56
+      ],
+      "text": "Harding, William Gibson\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        247.73066856735568,
+        1831.9199999999998,
+        527.7019301496794,
+        1891.92
+      ],
+      "text": "Harris, NELL Hester\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.4906913756237,
+        1931.28,
+        567.6978246614397,
+        1991.28
+      ],
+      "text": "Henderson, Donald Vines\nHouston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1062><x_0.8057><y_0.1516><class_Picture>\n\n<x_0.4004><y_0.1633><x_0.7988><y_0.868><class_Picture>\n\n<x_0.1826><y_0.1977>GIBBON, HARRY AYDELOTTE\nArdmore, Oklahoma<x_0.3672><y_0.2227><class_Caption>\n\n<x_0.2256><y_0.2391>GLENN, Jack\nHouston, Texas<x_0.3252><y_0.2641><class_Caption>\n\n<x_0.1904><y_0.2805>GODLEY, EDGAR BARTLETT\nCleveland, Ohio<x_0.3604><y_0.3055><class_Caption>\n\n<x_0.209><y_0.3719>GRAY, SARAH GAGNE\nHouston, Texas<x_0.3418><y_0.3969><class_Caption>\n\n<x_0.2246><y_0.4141>GROSSMAN, ABE\nHouston, Texas<x_0.3262><y_0.4383><class_Caption>\n\n<x_0.2021><y_0.4555>HAIRSTON, CHARLES L.\nBartlett, Texas<x_0.3486><y_0.4805><class_Caption>\n\n<x_0.1836><y_0.543>HALE, WILLIAM LINDSAY, JR.\nMayfield, Kentucky<x_0.3682><y_0.5687><class_Caption>\n\n<x_0.1885><y_0.5852>Hamburger, Mary Louise\nHouston, Texas<x_0.3643><y_0.6102><class_Caption>\n\n<x_0.2041><y_0.6266>Hannon, Robert Hal\nTexarkana, Texas<x_0.3496><y_0.6516><class_Caption>\n\n<x_0.1895><y_0.7219>Harding, William Gibson\nHouston, Texas<x_0.3633><y_0.7469><class_Caption>\n\n<x_0.2051><y_0.7633>Harris, NELL Hester\nHouston, Texas<x_0.3486><y_0.7883><class_Caption>\n\n<x_0.1855><y_0.8047>Henderson, Donald Vines\nHouston, Texas<x_0.3691><y_0.8297><class_Caption>",
+  "elapsed_sec": 1.470353752374649,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 87,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

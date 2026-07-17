@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        577.2578189593728,
+        260.64,
+        1091.7415937277265,
+        298.08
+      ],
+      "text": "Y. W. C. A. Vaudeville"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.17067426942262,
+        341.28,
+        1434.7307769066288,
+        570.0
+      ],
+      "text": "Seven \"big time\" acts, a la Majestic, made up the annual Y. W. Vaudeville presented to appreciative audiences on the afternoon and night of Tuesday, November 6. The versatile performance opened with the E. B. L. S. orchestra and closed with a colorful musical revue in which beautiful co-eds furnished both the color and the music. Mammy's Return was billed as a \"song and patter\" act."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.21965502494652,
+        581.28,
+        1432.7797576621526,
+        731.2800000000001
+      ],
+      "text": "The big hits of the bill were I Love Me, featuring Miss Lottie Hall, the boy- girl, and a playlet, The Green Scarf. This was a very amusing dialogue between a foppish young man bent on committing suicide and a fair maiden with the same idea in her mind."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.72656307911615,
+        740.64,
+        1106.9595438346398,
+        774.48
+      ],
+      "text": "Sybilmarie Denniston had charge of this variety show."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        600.0847441197434,
+        862.56,
+        1068.9146685673556,
+        914.88
+      ],
+      "text": "The Y. W. Wedding"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.21965502494652,
+        946.8000000000001,
+        1436.681796151105,
+        1260.0
+      ],
+      "text": "The Major and his blushing bride-to-be walked slowly under the canopy of gleaming swords--no, this is not the Society section. We refer to the wedding of Miss Newgirl and Mr. Oldboy at the annual Y. W Big Sister-Little Sister party, the first term, a symbolic event typifying the union of the new and the old. The principals, \"Major\" Ethel MacKenzie, the bride, Miss Lucile Smith, and their attendants, Miss Thompson and \"Colonel\" Denniston enacted their parts correctly, and didn’t even start when the sergeant dropped his scabbard. Marie Longino Davis directed this ceremony, and the reception which followed it."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.51271846044193,
+        1318.0800000000002,
+        1430.8287384176763,
+        2058.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.374><y_0.1086>Y. W. C. A. Vaudeville<x_0.6377><y_0.1242><class_Title>\n\n<x_0.2002><y_0.1422>Seven \"big time\" acts, a la Majestic, made up the annual Y. W. Vaudeville presented to appreciative audiences on the afternoon and night of Tuesday, November 6. The versatile performance opened with the E. B. L. S. orchestra and closed with a colorful musical revue in which beautiful co-eds furnished both the color and the music. Mammy's Return was billed as a \"song and patter\" act.<x_0.8135><y_0.2375><class_Text>\n\n<x_0.1992><y_0.2422>The big hits of the bill were I Love Me, featuring Miss Lottie Hall, the boy- girl, and a playlet, The Green Scarf. This was a very amusing dialogue between a foppish young man bent on committing suicide and a fair maiden with the same idea in her mind.<x_0.8125><y_0.3047><class_Text>\n\n<x_0.2256><y_0.3086>Sybilmarie Denniston had charge of this variety show.<x_0.6455><y_0.3227><class_Text>\n\n<x_0.3857><y_0.3594>The Y. W. Wedding<x_0.626><y_0.3812><class_Title>\n\n<x_0.1992><y_0.3945>The Major and his blushing bride-to-be walked slowly under the canopy of gleaming swords--no, this is not the Society section. We refer to the wedding of Miss Newgirl and Mr. Oldboy at the annual Y. W Big Sister-Little Sister party, the first term, a symbolic event typifying the union of the new and the old. The principals, \"Major\" Ethel MacKenzie, the bride, Miss Lucile Smith, and their attendants, Miss Thompson and \"Colonel\" Denniston enacted their parts correctly, and didn’t even start when the sergeant dropped his scabbard. Marie Longino Davis directed this ceremony, and the reception which followed it.<x_0.8145><y_0.525><class_Text>\n\n<x_0.1973><y_0.5492><x_0.8115><y_0.8578><class_Picture>",
+  "elapsed_sec": 1.5841094553470612,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 146,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

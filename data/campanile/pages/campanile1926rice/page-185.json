@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        221.13312359550565,
+        95.52000000000001,
+        1324.0233258426967,
+        165.12
+      ],
+      "text": "# Rice Institute 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        183.10242696629211,
+        221.28,
+        1356.3981752808988,
+        750.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        710.6564494382022,
+        774.48,
+        817.3374292134831,
+        789.36
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        476.42636404494385,
+        832.56,
+        1043.961375280899,
+        868.08
+      ],
+      "text": "THE DRAMATIC CLUB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.44657977528087,
+        885.12,
+        743.0312988764045,
+        1035.1200000000001
+      ],
+      "text": "The Rice Dramatic Club, since its organization four years ago, has made for itself a place at Rice and in Little Theatre circles in Houston."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.44657977528087,
+        1042.56,
+        744.981591011236,
+        1434.48
+      ],
+      "text": "It is made up of the people at Rice who are interested in dramat- ics and whose interest leads them to try out for entrance into the club. In these tryouts, which the club holds at the beginning of each term, they are judged solely upon their dramatic talent, and are taken in for a year on probation. At the end of each year, permanent members are"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        783.0122876404495,
+        886.8,
+        1350.5472988764045,
+        922.5600000000001
+      ],
+      "text": "elected on the merit they have shown."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        783.0122876404495,
+        926.1600000000001,
+        1352.497591011236,
+        1080.0
+      ],
+      "text": "In the year 1925-26 J. B. Earth- man managed the club during the fall bill, and on his resignation Fred Shelton was elected manager."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        783.0122876404495,
+        1081.9199999999998,
+        1352.497591011236,
+        1235.52
+      ],
+      "text": "Adele Roensch held the only other office of the club, that of secretary- treasurer, and John Clark Tidden served as faculty advisor."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        783.0122876404495,
+        1239.36,
+        1352.497591011236,
+        1426.8000000000002
+      ],
+      "text": "Although the club has no regular meetings, called meetings are held for the election of officers and of new members, and before and after the one bill of each term."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.15213483146067,
+        1464.48,
+        1348.7920359550562,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        703.0503101123595,
+        2017.44,
+        824.9435685393258,
+        2034.48
+      ],
+      "text": "DIRECTORS"
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.0398># Rice Institute 20<x_0.751><y_0.0688><class_Title>\n\n<x_0.166><y_0.0922><x_0.7676><y_0.3125><class_Picture>\n\n<x_0.4365><y_0.3227>OFFICERS<x_0.4912><y_0.3289><class_Caption>\n\n<x_0.3164><y_0.3469>THE DRAMATIC CLUB<x_0.6074><y_0.3617><class_Section-header>\n\n<x_0.1631><y_0.3688>The Rice Dramatic Club, since its organization four years ago, has made for itself a place at Rice and in Little Theatre circles in Houston.<x_0.4531><y_0.4313><class_Text>\n\n<x_0.1631><y_0.4344>It is made up of the people at Rice who are interested in dramat- ics and whose interest leads them to try out for entrance into the club. In these tryouts, which the club holds at the beginning of each term, they are judged solely upon their dramatic talent, and are taken in for a year on probation. At the end of each year, permanent members are<x_0.4541><y_0.5977><class_Text>\n\n<x_0.4736><y_0.3695>elected on the merit they have shown.<x_0.7646><y_0.3844><class_Text>\n\n<x_0.4736><y_0.3859>In the year 1925-26 J. B. Earth- man managed the club during the fall bill, and on his resignation Fred Shelton was elected manager.<x_0.7656><y_0.45><class_Text>\n\n<x_0.4736><y_0.4508>Adele Roensch held the only other office of the club, that of secretary- treasurer, and John Clark Tidden served as faculty advisor.<x_0.7656><y_0.5148><class_Text>\n\n<x_0.4736><y_0.5164>Although the club has no regular meetings, called meetings are held for the election of officers and of new members, and before and after the one bill of each term.<x_0.7656><y_0.5945><class_Text>\n\n<x_0.165><y_0.6102><x_0.7637><y_0.8289><class_Picture>\n\n<x_0.4326><y_0.8406>DIRECTORS<x_0.4951><y_0.8477><class_Page-footer>",
+  "elapsed_sec": 1.7982785403728485,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 185,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

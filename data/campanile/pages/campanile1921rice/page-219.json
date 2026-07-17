@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.28050955414014,
+        654.48,
+        1354.1556178343947,
+        1423.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        661.0667617834396,
+        1458.72,
+        874.2198624203821,
+        1473.84
+      ],
+      "text": "FROM THE FIELD"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        550.4923719745224,
+        1522.56,
+        982.8440866242038,
+        1560.0
+      ],
+      "text": "THE FIELD HOUSE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.55358980891722,
+        1606.8,
+        1314.1772229299363,
+        1935.1200000000001
+      ],
+      "text": "A new era was nshered in in the realm of Rice Athletics when the new Field House which graces the southern extremity of the Athletic field was completed in mid football season of 1920. It is a beautiful structure of concrete and brick quite in keeping with the architectural perfection which characterizes the other buildings of the Institute. It contains a gymnasium, a storeroom for athletic equipment, separate lockers and showers for Varsity and visiting teams and for all forms of intra- mural athletic activities. The gym floor provides ample space for the basketball teams to practice, and in the future we should look for improvement in that line of athletics considering that the great handicap of a place to practice which was the bane of previous teams in that sport has been eliminated."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        213.50375541401274,
+        1950.0,
+        1314.1772229299363,
+        2041.92
+      ],
+      "text": "The Field House is not a gymnasium in the proper sense of the word nor does it make aspirations in that direction. The gymnasium proper will be a noble structure costing approximately a million dollars, and when it is erected the Field House"
+    }
+  ],
+  "raw_text": "<x_0.165><y_0.2727><x_0.7695><y_0.593><class_Picture>\n\n<x_0.4141><y_0.6078>FROM THE FIELD<x_0.5234><y_0.6141><class_Caption>\n\n<x_0.3574><y_0.6344>THE FIELD HOUSE<x_0.5791><y_0.65><class_Section-header>\n\n<x_0.1836><y_0.6695>A new era was nshered in in the realm of Rice Athletics when the new Field House which graces the southern extremity of the Athletic field was completed in mid football season of 1920. It is a beautiful structure of concrete and brick quite in keeping with the architectural perfection which characterizes the other buildings of the Institute. It contains a gymnasium, a storeroom for athletic equipment, separate lockers and showers for Varsity and visiting teams and for all forms of intra- mural athletic activities. The gym floor provides ample space for the basketball teams to practice, and in the future we should look for improvement in that line of athletics considering that the great handicap of a place to practice which was the bane of previous teams in that sport has been eliminated.<x_0.749><y_0.8063><class_Text>\n\n<x_0.1846><y_0.8125>The Field House is not a gymnasium in the proper sense of the word nor does it make aspirations in that direction. The gymnasium proper will be a noble structure costing approximately a million dollars, and when it is erected the Field House<x_0.749><y_0.8508><class_Text>",
+  "elapsed_sec": 2.9972728490829468,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 219,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.22993352769677,
+        318.72,
+        1432.55829271137,
+        898.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        173.6865026239067,
+        1001.2800000000001,
+        550.6654600583091,
+        1020.0
+      ],
+      "text": "## ALBERT LANGSTON THOMAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.7453714285714,
+        1042.56,
+        474.6065912536444,
+        1063.2
+      ],
+      "text": "**Nacogdoches, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        166.08061574344023,
+        1081.9199999999998,
+        560.2215743440233,
+        1245.1200000000001
+      ],
+      "text": "Candidate for B.A. degree; Owl Literary Society '16-'17; Thresher Staff '17-'18; Business Manager of the Campanile '19; Officers’ Club '19; Business Manager of the Cam panile '20; Y.W.C.A. Play '19; Glee Club Manager '20; Chairman Final Ball Committee '20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        682.1107871720117,
+        1160.6399999999999,
+        908.7272116618076,
+        1177.44
+      ],
+      "text": "## THELMA THOMAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        704.928447813411,
+        1200.0,
+        883.9593236151604,
+        1220.64
+      ],
+      "text": "**Houston, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        598.2510087463556,
+        1239.36,
+        990.6367626822158,
+        1280.6399999999999
+      ],
+      "text": "Candidate for B. A. degree; Les Hi boux '17-’20; Y. W. C.A. '19-’20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1049.7286530612246,
+        1374.48,
+        1403.8899498542273,
+        1393.2
+      ],
+      "text": "## TALMAGE DEWITT THOMAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1125.7875218658892,
+        1413.84,
+        1325.8808536443148,
+        1436.16
+      ],
+      "text": "**Greenville, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1028.666197084548,
+        1453.2,
+        1428.6578379008747,
+        1516.8
+      ],
+      "text": "Candidate for B.S. in M.E.; En gineering Society '15-'17 and '19-'20; Baseball '18; Hall Committee '19-\"20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.4122728862974,
+        1845.1200000000001,
+        1441.9193842565596,
+        2212.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1328><x_0.8223><y_0.3742><class_Picture>\n\n<x_0.1768><y_0.4172>## ALBERT LANGSTON THOMAS<x_0.3701><y_0.425><class_Section-header>\n\n<x_0.2158><y_0.4344>**Nacogdoches, Texas.**<x_0.3311><y_0.443><class_Text>\n\n<x_0.1729><y_0.4508>Candidate for B.A. degree; Owl Literary Society '16-'17; Thresher Staff '17-'18; Business Manager of the Campanile '19; Officers’ Club '19; Business Manager of the Cam panile '20; Y.W.C.A. Play '19; Glee Club Manager '20; Chairman Final Ball Committee '20.<x_0.375><y_0.5188><class_Text>\n\n<x_0.4375><y_0.4836>## THELMA THOMAS<x_0.5537><y_0.4906><class_Section-header>\n\n<x_0.4492><y_0.5>**Houston, Texas.**<x_0.541><y_0.5086><class_Text>\n\n<x_0.3945><y_0.5164>Candidate for B. A. degree; Les Hi boux '17-’20; Y. W. C.A. '19-’20.<x_0.5957><y_0.5336><class_Text>\n\n<x_0.626><y_0.5727>## TALMAGE DEWITT THOMAS<x_0.8076><y_0.5805><class_Section-header>\n\n<x_0.665><y_0.5891>**Greenville, Texas.**<x_0.7676><y_0.5984><class_Text>\n\n<x_0.6152><y_0.6055>Candidate for B.S. in M.E.; En gineering Society '15-'17 and '19-'20; Baseball '18; Hall Committee '19-\"20.<x_0.8203><y_0.632><class_Text>\n\n<x_0.1582><y_0.7688><x_0.8271><y_0.9219><class_Picture>",
+  "elapsed_sec": 1.1409987807273865,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 65,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

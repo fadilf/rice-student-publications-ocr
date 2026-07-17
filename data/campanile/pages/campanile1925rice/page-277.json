@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        449.8668895522387,
+        136.8,
+        943.0732963752665,
+        181.92000000000002
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        86.15397981520967,
+        405.12,
+        1278.313238379531,
+        873.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        103.3157685856432,
+        939.36,
+        1282.2136449182658,
+        1130.64
+      ],
+      "text": "Fred Stancliff took seconds in both the shot put and broad jump. Dayvault, Texas, and Jackson, Texas, carried off first place honors in these events. The surprise of the meet was Stancliff's failure to place in his favorite event, the discus throw. He was off his stride, however, and Dayvault and Harris of Texas took the two places. Distance, one hundred thirty-two feet, eight and one half inches."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        105.26597185501062,
+        1136.16,
+        1280.2634416488984,
+        1246.8
+      ],
+      "text": "Though Stancliff was high point man for the Owls with six points, Jackson, Texas University, won high point honors of the meet. He scored eighteen markers. Dayvault and Barmore of Texas both made ten points."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        103.3157685856432,
+        1254.48,
+        1280.2634416488984,
+        1404.48
+      ],
+      "text": "The other events were practically uncontested and Texas won them easily. Of interest to Rice students was the work of McCorquodale, former Rice letterman on the '21 track team, who, under the colors of Texas, won second place in the pole vault."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        288.00001819474056,
+        1588.08,
+        503.30245913290696,
+        1640.6399999999999
+      ],
+      "text": "Lonvie Thomas Greenville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        105.26597185501062,
+        1659.3600000000001,
+        693.6422982231699,
+        1790.6399999999999
+      ],
+      "text": "Thomas specialty was the javelin toss and he cornered this event for Rice on a couple of occasions. Thomas threw the spear for good distance consistently. 1924 ended his career of three years steady work on Rice track teams."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        969.7910811656006,
+        1470.0,
+        1164.0313267945983,
+        1798.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3076><y_0.057># Campanile<x_0.5605><y_0.0758><class_Title>\n\n<x_0.1211><y_0.1688><x_0.7324><y_0.3641><class_Picture>\n\n<x_0.1299><y_0.3914>Fred Stancliff took seconds in both the shot put and broad jump. Dayvault, Texas, and Jackson, Texas, carried off first place honors in these events. The surprise of the meet was Stancliff's failure to place in his favorite event, the discus throw. He was off his stride, however, and Dayvault and Harris of Texas took the two places. Distance, one hundred thirty-two feet, eight and one half inches.<x_0.7344><y_0.4711><class_Text>\n\n<x_0.1309><y_0.4734>Though Stancliff was high point man for the Owls with six points, Jackson, Texas University, won high point honors of the meet. He scored eighteen markers. Dayvault and Barmore of Texas both made ten points.<x_0.7334><y_0.5195><class_Text>\n\n<x_0.1299><y_0.5227>The other events were practically uncontested and Texas won them easily. Of interest to Rice students was the work of McCorquodale, former Rice letterman on the '21 track team, who, under the colors of Texas, won second place in the pole vault.<x_0.7334><y_0.5852><class_Text>\n\n<x_0.2246><y_0.6617>Lonvie Thomas Greenville, Texas<x_0.335><y_0.6836><class_Caption>\n\n<x_0.1309><y_0.6914>Thomas specialty was the javelin toss and he cornered this event for Rice on a couple of occasions. Thomas threw the spear for good distance consistently. 1924 ended his career of three years steady work on Rice track teams.<x_0.4326><y_0.7461><class_Caption>\n\n<x_0.5742><y_0.6125><x_0.6738><y_0.7492><class_Picture>",
+  "elapsed_sec": 7.2195985317230225,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 277,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

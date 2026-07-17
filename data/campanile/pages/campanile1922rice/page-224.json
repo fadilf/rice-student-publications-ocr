@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        261.4744615384615,
+        277.44,
+        1442.4877948717947,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        642.4024615384615,
+        856.8,
+        1069.166652014652,
+        892.5600000000001
+      ],
+      "text": "RICE 28, TRINITY 14"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.37541391941386,
+        914.88,
+        1444.438271062271,
+        1108.08
+      ],
+      "text": "Full credit is due Trinity for the surprises they sprang on that windy day in mid-November. Certain of defeat at the hands of the bigger and better team, they did not leave their heads behind, but used them to good advantage; while the Owls were caught with their digits in the wrong position. As long as Trinity \"quit fooling\" Rice mowed them down."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.3258901098901,
+        1123.2,
+        1446.3887472527472,
+        1316.16
+      ],
+      "text": "On Rice's first kick-off against the gale, Trinity promptly returned with a punt which sailed far down the field toward the Owl goal. Pettit was on side and he got down and recovered the ball, taking it over for a touchdown in the first minute of play. In the last quarter two long passes from Lowex to Learning gained sixty yards for a second Tiger score."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.3258901098901,
+        1329.36,
+        1446.3887472527472,
+        1501.92
+      ],
+      "text": "Trinity's two tallies were not sufficient to counterbalance the points Rice rolled up, but they were unbargained for at that. It was just another proof of the axiom that the best place to play a football game is a good dirt field--not the dope sheets."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.4249377289377,
+        1574.88,
+        1442.4877948717947,
+        2047.4399999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2236><y_0.1156><x_0.8291><y_0.3133><class_Picture>\n\n<x_0.4189><y_0.357>RICE 28, TRINITY 14<x_0.6377><y_0.3719><class_Title>\n\n<x_0.2256><y_0.3812>Full credit is due Trinity for the surprises they sprang on that windy day in mid-November. Certain of defeat at the hands of the bigger and better team, they did not leave their heads behind, but used them to good advantage; while the Owls were caught with their digits in the wrong position. As long as Trinity \"quit fooling\" Rice mowed them down.<x_0.8301><y_0.4617><class_Text>\n\n<x_0.2266><y_0.468>On Rice's first kick-off against the gale, Trinity promptly returned with a punt which sailed far down the field toward the Owl goal. Pettit was on side and he got down and recovered the ball, taking it over for a touchdown in the first minute of play. In the last quarter two long passes from Lowex to Learning gained sixty yards for a second Tiger score.<x_0.8311><y_0.5484><class_Text>\n\n<x_0.2266><y_0.5539>Trinity's two tallies were not sufficient to counterbalance the points Rice rolled up, but they were unbargained for at that. It was just another proof of the axiom that the best place to play a football game is a good dirt field--not the dope sheets.<x_0.8311><y_0.6258><class_Text>\n\n<x_0.2246><y_0.6562><x_0.8291><y_0.8531><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 224,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

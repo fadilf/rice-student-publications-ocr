@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        330.7004513238289,
+        277.44,
+        599.3442704684318,
+        697.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        486.77529178547184,
+        699.36,
+        580.2251025118804,
+        714.48
+      ],
+      "text": "**RUSSELL**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1163.1646316361168,
+        283.2,
+        1466.144915682281,
+        695.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1273.7826748133064,
+        701.2800000000001,
+        1336.6027980991175,
+        712.56
+      ],
+      "text": "WEBB"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        715.4249330617787,
+        815.52,
+        1098.393572844535,
+        847.44
+      ],
+      "text": "_Conference Meet (Continued)_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.4831543788187,
+        873.8399999999999,
+        1494.6285740665312,
+        1066.8
+      ],
+      "text": "Goodrich and Boone finished third and fourth respectively in the javelin throw, an event in which a new mark was set by Dietrich of the Aggies who hurled the spear 193 feet. Shepherd of Texas broke the record for the high jump, making a leap of 6 feet 31⁄2 inches. Bill Smiley of Rice won third place in this event. Baldwin, another Long-horn star, made another Conference record by putting the shot 46 feet and 6 inches."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.4831543788187,
+        1070.64,
+        1492.8727321113372,
+        1183.2
+      ],
+      "text": "Wright of Texas was the individual star of the day with ten points. He broke the Conference record for the 120 yard high hurdles and took first place in the other hur- dling event as well."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.4831543788187,
+        1188.72,
+        1492.8727321113372,
+        1293.8400000000001
+      ],
+      "text": "Though the performance of the Owls in this meet was not brilliant, it was entirely satisfactory and gave great promise of what Coach Hjertberg will accomplish in the future."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        313.5322188730482,
+        1498.08,
+        1487.0199255940256,
+        2041.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        770.6364078750847,
+        2070.0,
+        1029.9157365919891,
+        2085.12
+      ],
+      "text": "THE FINISH OF THE 220"
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1156><x_0.3643><y_0.2906><class_Picture>\n\n<x_0.3066><y_0.2914>**RUSSELL**<x_0.3545><y_0.2977><class_Caption>\n\n<x_0.6533><y_0.118><x_0.8086><y_0.2898><class_Picture>\n\n<x_0.71><y_0.2922>WEBB<x_0.7422><y_0.2969><class_Caption>\n\n<x_0.4238><y_0.3398>_Conference Meet (Continued)_<x_0.6201><y_0.3531><class_Section-header>\n\n<x_0.2188><y_0.3641>Goodrich and Boone finished third and fourth respectively in the javelin throw, an event in which a new mark was set by Dietrich of the Aggies who hurled the spear 193 feet. Shepherd of Texas broke the record for the high jump, making a leap of 6 feet 31⁄2 inches. Bill Smiley of Rice won third place in this event. Baldwin, another Long-horn star, made another Conference record by putting the shot 46 feet and 6 inches.<x_0.8232><y_0.4445><class_Text>\n\n<x_0.2188><y_0.4461>Wright of Texas was the individual star of the day with ten points. He broke the Conference record for the 120 yard high hurdles and took first place in the other hur- dling event as well.<x_0.8223><y_0.493><class_Text>\n\n<x_0.2188><y_0.4953>Though the performance of the Owls in this meet was not brilliant, it was entirely satisfactory and gave great promise of what Coach Hjertberg will accomplish in the future.<x_0.8223><y_0.5391><class_Text>\n\n<x_0.2178><y_0.6242><x_0.8193><y_0.8508><class_Picture>\n\n<x_0.4521><y_0.8625>THE FINISH OF THE 220<x_0.585><y_0.8688><class_Caption>",
+  "elapsed_sec": 1.2373585104942322,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 268,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

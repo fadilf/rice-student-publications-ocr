@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        672.5442133333335,
+        296.15999999999997,
+        1025.0136177777779,
+        371.28000000000003
+      ],
+      "text": "Rice, Fight!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        262.92288,
+        418.08,
+        562.1415111111112,
+        727.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        609.7356088888889,
+        416.15999999999997,
+        1516.3641599999999,
+        650.64
+      ],
+      "text": "When you come to read in the Sports Section- if you haven't done so already-the review of the year in sports by Andy of the Post, and the basketball review by Ed Rider of the Press, you will see that the thing which most impressed outsiders in connection with the athletics was the spirit and the fight shown by the teams."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.21678222222215,
+        654.48,
+        1520.2653155555554,
+        1245.1200000000001
+      ],
+      "text": "This has not been limited to the teams, though, but the same spirit and fight has permeated the whole works. The football team was not daunted by a handicap of twenty or thirty pounds, neither were the rooters daunted by a handicup of thousands in yelling. The three hundred that went to College Station to see the football game raised plenty racket. The thirty or forty that made the trip to A. & M. to see the basketball game couldn't be drowned out by the whole Kaydet corps. When a pep parade was called, every person susceptible to the classification of Rice Student who was not crippled or an invalid turned out, and all Houston within hearing distance came to look on-which means from miles around-and everything stopped until they were through. Whenever a pep meeting was called, enough were always able to endure the pangs of hunger to fill the Amphitheater to overflowing-especially if it meant getting out of class fifteen minutes earlier-and with the band going and the hollering, enough enthusiasm would be generated to put 'most anything across."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.16736,
+        1267.44,
+        1518.3147377777777,
+        1383.84
+      ],
+      "text": "All in all, Dale Shepherd is to be commended on the success which crowned his first essay at Yell Leading. He filled the shoes of the redoubtable Shorty admirably."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.8734577777778,
+        1449.36,
+        1514.60864,
+        2096.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4121><y_0.1234>Rice, Fight!<x_0.5928><y_0.1547><class_Title>\n\n<x_0.2021><y_0.1742><x_0.3555><y_0.3031><class_Picture>\n\n<x_0.3799><y_0.1734>When you come to read in the Sports Section- if you haven't done so already-the review of the year in sports by Andy of the Post, and the basketball review by Ed Rider of the Press, you will see that the thing which most impressed outsiders in connection with the athletics was the spirit and the fight shown by the teams.<x_0.8447><y_0.2711><class_Text>\n\n<x_0.2002><y_0.2727>This has not been limited to the teams, though, but the same spirit and fight has permeated the whole works. The football team was not daunted by a handicap of twenty or thirty pounds, neither were the rooters daunted by a handicup of thousands in yelling. The three hundred that went to College Station to see the football game raised plenty racket. The thirty or forty that made the trip to A. & M. to see the basketball game couldn't be drowned out by the whole Kaydet corps. When a pep parade was called, every person susceptible to the classification of Rice Student who was not crippled or an invalid turned out, and all Houston within hearing distance came to look on-which means from miles around-and everything stopped until they were through. Whenever a pep meeting was called, enough were always able to endure the pangs of hunger to fill the Amphitheater to overflowing-especially if it meant getting out of class fifteen minutes earlier-and with the band going and the hollering, enough enthusiasm would be generated to put 'most anything across.<x_0.8467><y_0.5188><class_Text>\n\n<x_0.2012><y_0.5281>All in all, Dale Shepherd is to be commended on the success which crowned his first essay at Yell Leading. He filled the shoes of the redoubtable Shorty admirably.<x_0.8457><y_0.5766><class_Text>\n\n<x_0.2031><y_0.6039><x_0.8438><y_0.8734><class_Picture>",
+  "elapsed_sec": 2.23628506064415,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 154,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

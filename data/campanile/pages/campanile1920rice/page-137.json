@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        483.9676827988338,
+        468.72,
+        1139.244090962099,
+        526.8
+      ],
+      "text": "# JACQUES HADAMARD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        647.7867848396502,
+        626.1600000000001,
+        1396.284062973761,
+        973.2
+      ],
+      "text": "• Rice was the sharer with Yale University when Professor Jacques Hadamard visited the United States last March. Professor Hadamard is a member of the French Academy, holding the chair of mathematics at the College de France, successor to Poincare. He is the author of many noted mathematical books and has a great war record of investigation and achievement in scientific fields."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        649.737012244898,
+        982.56,
+        1398.2342903790088,
+        1252.5600000000002
+      ],
+      "text": "At Rice Professor Hadamard delivered two technical lectures on \"The Early Mathematical Work of Poincare.\" It is in the public lecture of \"France's Effort in the War\" that most of the students will remember him. From Texas, Professor Hadamard sailed for Panama where he went to study the distribution of plants in the tropics."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        244.08971195335278,
+        581.28,
+        605.8568956268222,
+        1304.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        443.9880209912537,
+        1593.8400000000001,
+        1177.2735253644316,
+        1950.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3359><y_0.1953># JACQUES HADAMARD<x_0.6719><y_0.2195><class_Title>\n\n<x_0.4199><y_0.2609>• Rice was the sharer with Yale University when Professor Jacques Hadamard visited the United States last March. Professor Hadamard is a member of the French Academy, holding the chair of mathematics at the College de France, successor to Poincare. He is the author of many noted mathematical books and has a great war record of investigation and achievement in scientific fields.<x_0.8037><y_0.4055><class_Text>\n\n<x_0.4209><y_0.4094>At Rice Professor Hadamard delivered two technical lectures on \"The Early Mathematical Work of Poincare.\" It is in the public lecture of \"France's Effort in the War\" that most of the students will remember him. From Texas, Professor Hadamard sailed for Panama where he went to study the distribution of plants in the tropics.<x_0.8047><y_0.5219><class_Text>\n\n<x_0.2129><y_0.2422><x_0.3984><y_0.5437><class_Picture>\n\n<x_0.3154><y_0.6641><x_0.6914><y_0.8125><class_Picture>",
+  "elapsed_sec": 2.419473797082901,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 137,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

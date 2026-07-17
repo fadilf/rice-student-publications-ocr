@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.34785459729156,
+        279.36,
+        836.3531746258018,
+        502.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        920.247002138275,
+        275.52,
+        1373.663874554526,
+        896.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        186.66376621525308,
+        780.0,
+        638.3247213114754,
+        1402.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        914.5890463292945,
+        1447.4399999999998,
+        1369.9569379900215,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        373.376307911618,
+        588.72,
+        611.5957576621526,
+        652.56
+      ],
+      "text": "ALFRED DIPPEL Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        173.39683535281543,
+        673.2,
+        809.8193129009267,
+        723.8399999999999
+      ],
+      "text": "Candidate for B.A. degree; Assistant in Biology '22-'24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        882.2021268709908,
+        1029.36,
+        1230.8492658588737,
+        1096.8
+      ],
+      "text": "JOHN ALLISON DRYDEN Fort Worth, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        735.4854796863863,
+        1115.52,
+        1375.6148937990022,
+        1196.16
+      ],
+      "text": "Candidate for B. A. degree; Y.M.C.A. '21-'24; Treasurer '22-\"23; Class Treasurer ''22-'33; Thresher '22-''24; Secretary Co-op Board of Control '23-'24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        289.6775823235923,
+        1616.16,
+        691.5875466856735,
+        1681.9199999999998
+      ],
+      "text": "Benjamin Hardy Dugan San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.49479686386317,
+        1702.5600000000002,
+        807.8682936564504,
+        1860.0
+      ],
+      "text": "Candidate for B.a. degree; Class Treasurer'20-'21; Y.W. Play '21; Y..M.C.A '22- '24; Treasurer '21- '22; Vice President '23-\"24; Cranmer Club '23-''24; Senior Ring Committee; Sharpe Scholar '23- '24, International Discussion Group '22-24; Chairman '23-24."
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.1164><x_0.5068><y_0.2094><class_Picture>\n\n<x_0.5498><y_0.1148><x_0.7822><y_0.3734><class_Picture>\n\n<x_0.1738><y_0.325><x_0.4053><y_0.5844><class_Picture>\n\n<x_0.5469><y_0.6031><x_0.7803><y_0.8539><class_Picture>\n\n<x_0.2695><y_0.2453>ALFRED DIPPEL Houston, Texas<x_0.3916><y_0.2719><class_Caption>\n\n<x_0.167><y_0.2805>Candidate for B.A. degree; Assistant in Biology '22-'24.<x_0.4932><y_0.3016><class_Caption>\n\n<x_0.5303><y_0.4289>JOHN ALLISON DRYDEN Fort Worth, Texas<x_0.709><y_0.457><class_Caption>\n\n<x_0.4551><y_0.4648>Candidate for B. A. degree; Y.M.C.A. '21-'24; Treasurer '22-\"23; Class Treasurer ''22-'33; Thresher '22-''24; Secretary Co-op Board of Control '23-'24.<x_0.7832><y_0.4984><class_Caption>\n\n<x_0.2266><y_0.6734>Benjamin Hardy Dugan San Antonio, Texas<x_0.4326><y_0.7008><class_Caption>\n\n<x_0.165><y_0.7094>Candidate for B.a. degree; Class Treasurer'20-'21; Y.W. Play '21; Y..M.C.A '22- '24; Treasurer '21- '22; Vice President '23-\"24; Cranmer Club '23-''24; Senior Ring Committee; Sharpe Scholar '23- '24, International Discussion Group '22-24; Chairman '23-24.<x_0.4922><y_0.775><class_Caption>",
+  "elapsed_sec": 1.633929193019867,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 59,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

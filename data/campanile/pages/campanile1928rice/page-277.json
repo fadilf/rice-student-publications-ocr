@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        327.744,
+        241.92000000000002,
+        1310.7809142857143,
+        1140.0
+      ],
+      "text": "Sugestions for your Summer Vacation XCursions daily this summer from Houston, Texas To"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.1356571428571,
+        1156.8,
+        801.9973714285715,
+        1477.44
+      ],
+      "text": "Denver $54.85<br> Colorado Springs $51.15<br> Pueblo $48.90<br> Salt Lake City $75.60 San Francisco, San Diego, Long Beach, Los Angeles, Santa Barbara, Oakland going and return- ing, direct routes $75.50"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        819.1649142857144,
+        1158.72,
+        1304.928342857143,
+        1479.36
+      ],
+      "text": "Albuquerque, N. M..... $52.90 Santa Fe, N. M.....$54.70 Las Vegas, N. M.....§52.90 Grand Canyon, Ariz.....$62.45 San Francisco, one way via Portland Seattle and North Pacific Coast $103.05"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.05154285714275,
+        1503.8400000000001,
+        1247.7682285714286,
+        1664.8799999999999
+      ],
+      "text": "Tickets on Sale May 15th to September 30th inclusive, limited to October 5, 1928 Stopovers Allowed In Both Directions"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        609.6428571428571,
+        1698.72,
+        1015.4211428571427,
+        1730.6399999999999
+      ],
+      "text": "SIDE TRIPS —"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.8422857142857,
+        1749.36,
+        1303.1725714285715,
+        1944.48
+      ],
+      "text": "Denver, Colorado Springs, Pueblo—Grand Canyon National Park— Phoenix, Ariz.—Mesa Verde National Park, via Gallup, N. M.— Prescott, Ariz.—Santa Fe, N. M.--Yosemite National Park, California—Sequoia National Park, California—Exeter—General Grant National Park, California. Indian Detour, N. M."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        504.8818285714285,
+        1972.56,
+        1120.1821714285716,
+        2002.5600000000002
+      ],
+      "text": "For detailed information and reservations"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.07165714285713,
+        2030.6399999999999,
+        1223.1874285714284,
+        2131.92
+      ],
+      "text": "Jo. R. Greenhill, Div. Pass. Agent 904 Texas Avenue Phone Preston 0602 Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.1008>Sugestions for your Summer Vacation XCursions daily this summer from Houston, Texas To<x_0.7344><y_0.475><class_Title>\n\n<x_0.2266><y_0.482>Denver $54.85<br> Colorado Springs $51.15<br> Pueblo $48.90<br> Salt Lake City $75.60 San Francisco, San Diego, Long Beach, Los Angeles, Santa Barbara, Oakland going and return- ing, direct routes $75.50<x_0.4736><y_0.6156><class_Text>\n\n<x_0.4824><y_0.4828>Albuquerque, N. M..... $52.90 Santa Fe, N. M.....$54.70 Las Vegas, N. M.....§52.90 Grand Canyon, Ariz.....$62.45 San Francisco, one way via Portland Seattle and North Pacific Coast $103.05<x_0.7314><y_0.6164><class_Text>\n\n<x_0.2568><y_0.6266>Tickets on Sale May 15th to September 30th inclusive, limited to October 5, 1928 Stopovers Allowed In Both Directions<x_0.7021><y_0.6937><class_Text>\n\n<x_0.375><y_0.7078>SIDE TRIPS —<x_0.583><y_0.7211><class_Section-header>\n\n<x_0.2285><y_0.7289>Denver, Colorado Springs, Pueblo—Grand Canyon National Park— Phoenix, Ariz.—Mesa Verde National Park, via Gallup, N. M.— Prescott, Ariz.—Santa Fe, N. M.--Yosemite National Park, California—Sequoia National Park, California—Exeter—General Grant National Park, California. Indian Detour, N. M.<x_0.7305><y_0.8102><class_Text>\n\n<x_0.3213><y_0.8219>For detailed information and reservations<x_0.6367><y_0.8344><class_Text>\n\n<x_0.2686><y_0.8461>Jo. R. Greenhill, Div. Pass. Agent 904 Texas Avenue Phone Preston 0602 Houston, Texas<x_0.6895><y_0.8883><class_Text>",
+  "elapsed_sec": 2.058279514312744,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 277,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

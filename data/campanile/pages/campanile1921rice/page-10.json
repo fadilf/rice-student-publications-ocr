@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 10,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1641,
+        2400
+      ],
+      "text": "COPYRIGHTED\nBY\nCALDWELL McFADDIN\nEDITOR\nCLARENCE WADEMAN\nMGR.\n"
+    }
+  ],
+  "raw_text": "COPYRIGHTED\nBY\nCALDWELL McFADDIN\nEDITOR\nCLARENCE WADEMAN\nMGR.\n",
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.63",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

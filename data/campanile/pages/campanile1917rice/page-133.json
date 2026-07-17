@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.30580989247312,
+        208.296,
+        1644.1296997849463,
+        1183.776
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        711.5198463082438,
+        1573.704,
+        1583.4006182078854,
+        1742.928
+      ],
+      "text": "ASKETBALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.5199621505376,
+        1284.8880000000001,
+        1620.953937204301,
+        2442.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1543><y_0.0789><x_0.8467><y_0.4484><class_Picture>\n\n<x_0.4121><y_0.5961>ASKETBALL<x_0.8184><y_0.6602><class_Title>\n\n<x_0.1777><y_0.4867><x_0.8359><y_0.925><class_Picture>",
+  "elapsed_sec": 1.4473669528961182,
+  "image_size": [
+    1799,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 133,
+  "render_size": [
+    1799,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.66",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

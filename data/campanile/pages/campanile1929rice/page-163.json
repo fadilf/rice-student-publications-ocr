@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 163,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "The seniors enjoy a dining room to themselves and are supposed to show some table manners. All the other dorm students must eat in the large mess hall and nothing is expected from them. All agree that prompt service is available only if one participates in the grub-hound contest, and that the only way to get any good food at all is to \"serve yourself\" in your own room.\n"
+    }
+  ],
+  "raw_text": "The seniors enjoy a dining room to themselves and are supposed to show some table manners. All the other dorm students must eat in the large mess hall and nothing is expected from them. All agree that prompt service is available only if one participates in the grub-hound contest, and that the only way to get any good food at all is to \"serve yourself\" in your own room.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

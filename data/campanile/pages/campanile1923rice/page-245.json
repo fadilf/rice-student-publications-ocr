@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        518.8829394572026,
+        489.36,
+        1135.8686641614472,
+        560.64
+      ],
+      "text": "1923 Basketball Squad"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        758.7351649269311,
+        764.88,
+        909.2765617258177,
+        793.2
+      ],
+      "text": "RECORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        375.9466132219902,
+        830.6400000000001,
+        892.1164025052191,
+        1177.44
+      ],
+      "text": "Good Gulf, 26; Rice 20<br> Rice, 26; Oklahoma Aggies, 16<br> Oklahoma Aggies, 29; Rice 18<br> Rice,  24; Triangles, 11<br> Rice,   22; Sam Houston Normal, 13<br> Rice,    27; Sam Houston Normal,   20<br> A. & M.,   33; Rice,   24<br> Rice,\t26; A. & M..,   15<br> Rice, \t22; Baylor,   20<tbc>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1017.6975677105079,
+        830.6400000000001,
+        1333.9905024356297,
+        1175.52
+      ],
+      "text": "<tbc>Baylor, 11; Rice 8<br> Texas, 36; Rice 17<br> Texas,   24; Rice 17-<br> A.  & M.,   29; Rice,   25<br> A.   & M.,   15; Rice,   23<br> Rice.   29; Texas,   21<br> Rice. 32; Texas,   26<br> Baylor,   26; Rice,   26<tbc>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1019.6475858037577,
+        1181.28,
+        1307.275254558107,
+        1196.16
+      ],
+      "text": "<tbc>Rice,   32; Baylor, 18<tbc>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        606.4387518441197,
+        1201.92,
+        1046.3628336812803,
+        1237.4399999999998
+      ],
+      "text": "<tbc>RICE,   28; Oklahoma Aggies,   21"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        244.71039554627694,
+        1438.08,
+        1417.6462786360473,
+        2021.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.2669316631871,
+        2043.8400000000001,
+        1238.6346176757133,
+        2101.92
+      ],
+      "text": "First Row: Morris, Coleman, Coach Arbuckle, Baker, Fedderman. Second Row: Kessler, Fitch, Capt. Willis, Ray, Swartz."
+    }
+  ],
+  "raw_text": "<x_0.334><y_0.2039>1923 Basketball Squad<x_0.6504><y_0.2336><class_Title>\n\n<x_0.457><y_0.3187>RECORD<x_0.5342><y_0.3305><class_Section-header>\n\n<x_0.2607><y_0.3461>Good Gulf, 26; Rice 20<br> Rice, 26; Oklahoma Aggies, 16<br> Oklahoma Aggies, 29; Rice 18<br> Rice,  24; Triangles, 11<br> Rice,   22; Sam Houston Normal, 13<br> Rice,    27; Sam Houston Normal,   20<br> A. & M.,   33; Rice,   24<br> Rice,\t26; A. & M..,   15<br> Rice, \t22; Baylor,   20<tbc><x_0.5254><y_0.4906><class_Text>\n\n<x_0.5898><y_0.3461><tbc>Baylor, 11; Rice 8<br> Texas, 36; Rice 17<br> Texas,   24; Rice 17-<br> A.  & M.,   29; Rice,   25<br> A.   & M.,   15; Rice,   23<br> Rice.   29; Texas,   21<br> Rice. 32; Texas,   26<br> Baylor,   26; Rice,   26<tbc><x_0.752><y_0.4898><class_Text>\n\n<x_0.5908><y_0.4922><tbc>Rice,   32; Baylor, 18<tbc><x_0.7383><y_0.4984><class_Text>\n\n<x_0.3789><y_0.5008><tbc>RICE,   28; Oklahoma Aggies,   21<x_0.6045><y_0.5156><class_Text>\n\n<x_0.1934><y_0.5992><x_0.7949><y_0.8422><class_Picture>\n\n<x_0.2783><y_0.8516>First Row: Morris, Coleman, Coach Arbuckle, Baker, Fedderman. Second Row: Kessler, Fitch, Capt. Willis, Ray, Swartz.<x_0.7031><y_0.8758><class_Caption>",
+  "elapsed_sec": 1.5269304513931274,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 245,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.5181455525607,
+        251.28,
+        1426.439805929919,
+        1897.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        561.3436981132076,
+        1966.8,
+        1115.8324528301887,
+        2011.92
+      ],
+      "text": "_Engravers for the Rice Campanile_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        466.1323989218329,
+        2073.84,
+        1220.6039029649596,
+        2120.6400000000003
+      ],
+      "text": "Parke Engraving Company"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1047><x_0.7852><y_0.7906><class_Picture>\n\n<x_0.3418><y_0.8195>_Engravers for the Rice Campanile_<x_0.626><y_0.8383><class_Caption>\n\n<x_0.293><y_0.8641>Parke Engraving Company<x_0.6797><y_0.8836><class_Caption>",
+  "elapsed_sec": 1.1413108110427856,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 417,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

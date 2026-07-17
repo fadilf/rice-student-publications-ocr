@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        423.72205650661107,
+        1295.52,
+        1133.9186460681974,
+        1539.36
+      ],
+      "text": "# SOUTHWESTERN ENGRAVING CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        516.9329213639528,
+        1556.1599999999999,
+        1046.3628336812803,
+        1680.0
+      ],
+      "text": "Designers & Engravers of College Annuals"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        549.3032217118998,
+        1725.12,
+        1010.0924971468336,
+        1756.8
+      ],
+      "text": "Houston Fort Worth Dallas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        496.0677277661795,
+        630.0,
+        1067.2280272790535,
+        1235.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1383.3259601948505,
+        2347.44,
+        1419.5962967292971,
+        2366.16
+      ],
+      "text": "24"
+    }
+  ],
+  "raw_text": "<x_0.2852><y_0.5398># SOUTHWESTERN ENGRAVING CO.<x_0.6494><y_0.6414><class_Caption>\n\n<x_0.333><y_0.6484>Designers & Engravers of College Annuals<x_0.6045><y_0.7><class_Caption>\n\n<x_0.3496><y_0.7188>Houston Fort Worth Dallas<x_0.5859><y_0.732><class_Caption>\n\n<x_0.3223><y_0.2625><x_0.6152><y_0.5148><class_Picture>\n\n<x_0.7773><y_0.9781>24<x_0.7959><y_0.9859><class_Page-footer>",
+  "elapsed_sec": 1.4157003164291382,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 359,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

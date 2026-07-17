@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.174905263158,
+        1520.64,
+        1363.9018610526314,
+        1614.48
+      ],
+      "text": "Horton & Horton"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        578.9103865263157,
+        1661.2800000000002,
+        1181.0688976842105,
+        1723.1999999999998
+      ],
+      "text": "General Contractors"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        580.6665195789473,
+        1801.92,
+        1177.1663797894737,
+        1845.1200000000001
+      ],
+      "text": "IF TIME IS AN ITEM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        616.959936,
+        1865.52,
+        1179.117638736842,
+        1912.5600000000002
+      ],
+      "text": "LET US BUILD IT :"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        727.4011924210527,
+        1970.64,
+        1032.3829658947368,
+        1991.28
+      ],
+      "text": "Plant and General Offices :"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        493.05499284210526,
+        2017.44,
+        1264.7779065263157,
+        2060.64
+      ],
+      "text": "McKinney Avenue and Velasco Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        696.9615528421052,
+        2081.2799999999997,
+        1062.8226054736842,
+        2118.7200000000003
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2725><y_0.6336>Horton & Horton<x_0.7705><y_0.6727><class_Caption>\n\n<x_0.3682><y_0.6922>General Contractors<x_0.6768><y_0.718><class_Caption>\n\n<x_0.3691><y_0.7508>IF TIME IS AN ITEM<x_0.6748><y_0.7688><class_Caption>\n\n<x_0.3877><y_0.7773>LET US BUILD IT :<x_0.6758><y_0.7969><class_Caption>\n\n<x_0.4443><y_0.8211>Plant and General Offices :<x_0.6006><y_0.8297><class_Caption>\n\n<x_0.3242><y_0.8406>McKinney Avenue and Velasco Street<x_0.7197><y_0.8586><class_Caption>\n\n<x_0.4287><y_0.8672>HOUSTON, TEXAS<x_0.6162><y_0.8828><class_Caption>",
+  "elapsed_sec": 4.8196887373924255,
+  "image_size": [
+    1671,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 202,
+  "render_size": [
+    1671,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

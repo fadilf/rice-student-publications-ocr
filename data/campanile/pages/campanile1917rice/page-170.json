@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        256.21047741935485,
+        406.8,
+        599.0696258064515,
+        1068.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        627.5437075268817,
+        555.12,
+        1004.7277763440861,
+        965.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1039.0526967741935,
+        408.72,
+        1374.3057548387096,
+        1066.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        254.26019784946237,
+        1291.92,
+        631.4442666666665,
+        1953.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        629.4939870967742,
+        1141.92,
+        966.6973247311829,
+        1807.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        995.1714064516128,
+        1293.8400000000001,
+        1376.061006451613,
+        1955.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        300.0917677419355,
+        1080.0,
+        551.4828043010752,
+        1132.56
+      ],
+      "text": "\"SIR EDWARD\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        646.656447311828,
+        963.84,
+        981.9095053763441,
+        1014.48
+      ],
+      "text": "\"THE BRAIN TRUST ?\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1080.9837075268817,
+        1078.08,
+        1343.6863655913976,
+        1119.36
+      ],
+      "text": "\"AH! MY OWN\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        667.7194666666667,
+        1822.56,
+        957.1409548387098,
+        1871.28
+      ],
+      "text": "\"ARENT I SWEET\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        305.74757849462367,
+        1964.8799999999999,
+        570.4005161290323,
+        2004.48
+      ],
+      "text": "\"THE SENATOR\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        997.1216860215053,
+        1966.8,
+        1360.8488258064517,
+        2006.1599999999999
+      ],
+      "text": "\"HAVE A Cigarette?\""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1695><x_0.3877><y_0.4453><class_Picture>\n\n<x_0.4023><y_0.2313><x_0.5957><y_0.4023><class_Picture>\n\n<x_0.6133><y_0.1703><x_0.7852><y_0.4445><class_Picture>\n\n<x_0.2109><y_0.5383><x_0.4043><y_0.8141><class_Picture>\n\n<x_0.4033><y_0.4758><x_0.5762><y_0.7531><class_Picture>\n\n<x_0.5908><y_0.5391><x_0.7861><y_0.8148><class_Picture>\n\n<x_0.2344><y_0.45>\"SIR EDWARD\"<x_0.3633><y_0.4719><class_Caption>\n\n<x_0.4121><y_0.4016>\"THE BRAIN TRUST ?\"<x_0.584><y_0.4227><class_Caption>\n\n<x_0.6348><y_0.4492>\"AH! MY OWN\"<x_0.7695><y_0.4664><class_Caption>\n\n<x_0.4229><y_0.7594>\"ARENT I SWEET\"<x_0.5713><y_0.7797><class_Caption>\n\n<x_0.2373><y_0.8187>\"THE SENATOR\"<x_0.373><y_0.8352><class_Caption>\n\n<x_0.5918><y_0.8195>\"HAVE A Cigarette?\"<x_0.7783><y_0.8359><class_Caption>",
+  "elapsed_sec": 3.603026568889618,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 170,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

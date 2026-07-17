@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        820.1901697216564,
+        226.8,
+        900.3736190088255,
+        271.92
+      ],
+      "text": "'29"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.8534669382213,
+        324.47999999999996,
+        1458.536267209776,
+        802.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        277.2448184657162,
+        952.56,
+        1403.3247923964698,
+        1454.8799999999999
+      ],
+      "text": "\\begin{tabular}{ccccc}\nEMMA L. BROWNE & NOIMA L. CLAY & KATE M. COX & W. ROY DAVIS & Texarkana\\\\\nHouston & Houston & Monrce, La. & & \\\\\nMARY S. CAMPBELL & James L. COLIER & Winnie D. CRISP & TULIE R. DEEN & Cleburne\\\\\nHouston  Houston & Houston & Houston \\& & & \\multirow{3}{*}{}\\\\\nLOUIS CASTELLANOS & KATHLEEN COLLINS & H. GRAHAM CULL & LOUTISE DERRICK & Houston\\\\\nHouston \\& \\& Houston & Houston\\& & \\multicolumn{2}{c}{}\\\\\nWALTON M. CATES & EVELYN L. COULTER & HOWELL H. CUNYUS & RUTH L. DREAPER & \\multimultirow{2}{*}{Houston}\\\\\nAbilene & Houston & Longview & & &\\\\\nMILES W. CLARK & LADY G. COWAN & SIDNEY B. DAILY & Hilda M. DUKE & \\multi{2}{*\\}{Lake Charles, La.}\\\\\nRosenberg & Houston & Richmond & & 1\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.8044024439919,
+        1560.0,
+        1466.144915682281,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4775><y_0.0945>'29<x_0.5186><y_0.1133><class_Caption>\n\n<x_0.2031><y_0.1352><x_0.8047><y_0.3344><class_Picture>\n\n<x_0.1992><y_0.3969>\\begin{tabular}{ccccc}\nEMMA L. BROWNE & NOIMA L. CLAY & KATE M. COX & W. ROY DAVIS & Texarkana\\\\\nHouston & Houston & Monrce, La. & & \\\\\nMARY S. CAMPBELL & James L. COLIER & Winnie D. CRISP & TULIE R. DEEN & Cleburne\\\\\nHouston  Houston & Houston & Houston \\& & & \\multirow{3}{*}{}\\\\\nLOUIS CASTELLANOS & KATHLEEN COLLINS & H. GRAHAM CULL & LOUTISE DERRICK & Houston\\\\\nHouston \\& \\& Houston & Houston\\& & \\multicolumn{2}{c}{}\\\\\nWALTON M. CATES & EVELYN L. COULTER & HOWELL H. CUNYUS & RUTH L. DREAPER & \\multimultirow{2}{*}{Houston}\\\\\nAbilene & Houston & Longview & & &\\\\\nMILES W. CLARK & LADY G. COWAN & SIDNEY B. DAILY & Hilda M. DUKE & \\multi{2}{*\\}{Lake Charles, La.}\\\\\nRosenberg & Houston & Richmond & & 1\\\\\n\\end{tabular}<x_0.7764><y_0.6062><class_Table>\n\n<x_0.2041><y_0.65><x_0.8086><y_0.843><class_Picture>",
+  "elapsed_sec": 1.542087882757187,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 110,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

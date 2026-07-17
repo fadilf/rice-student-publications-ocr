@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        95.7850627424749,
+        301.92,
+        1386.9146070903012,
+        1978.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        92.07996361204015,
+        2060.64,
+        1384.9645549163881,
+        2146.7999999999997
+      ],
+      "text": "CANT PANTLER 149300"
+    }
+  ],
+  "raw_text": "<x_0.0996><y_0.1258><x_0.7617><y_0.8242><class_Picture>\n\n<x_0.0977><y_0.8586>CANT PANTLER 149300<x_0.7607><y_0.8945><class_Caption>",
+  "elapsed_sec": 1.1252408623695374,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 15,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

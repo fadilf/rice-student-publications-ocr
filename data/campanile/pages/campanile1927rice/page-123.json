@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        772.4538181818182,
+        204.48,
+        850.4786985645932,
+        249.36
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.25251674641146,
+        298.08,
+        1412.452899521531,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        233.30189473684212,
+        916.8000000000001,
+        1391.3861818181817,
+        1395.1200000000001
+      ],
+      "text": "\\begin{tabular}{ccccc}\nMARY Louise GOSS Houston & James S. GUPTON West Columbia & CLIFFORD HARDY Corpus Christi & THERESE HEBEL Houston \\\\\nZerilda Grant Houston & Homoiselle Haden Houston & KITIE HARRIS Houston & MARGUERITE HERZIK Houston \\\\\nMARGARET GREAY Houston & John H. Hailey, Jr. Houston & GEORGE Hawley Houston & EDWARD F. Heyne, Jr. Houston \\\\\nWalter Roy Griffin Houston & John David Hancock Houston & PAUL HAYNES Fort Worth & MILORED HeYNE Houston \\\\\nKatherine Griggs Orange & Audrey Hannon Houston & BERT HAZelwood Houston & ALTHEA Hill Houston \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.5661244019139,
+        1514.8799999999999,
+        1408.5516555023924,
+        1976.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4561><y_0.0852>'30<x_0.4961><y_0.1039><class_Page-header>\n\n<x_0.1807><y_0.1242><x_0.7842><y_0.3211><class_Picture>\n\n<x_0.1797><y_0.382>\\begin{tabular}{ccccc}\nMARY Louise GOSS Houston & James S. GUPTON West Columbia & CLIFFORD HARDY Corpus Christi & THERESE HEBEL Houston \\\\\nZerilda Grant Houston & Homoiselle Haden Houston & KITIE HARRIS Houston & MARGUERITE HERZIK Houston \\\\\nMARGARET GREAY Houston & John H. Hailey, Jr. Houston & GEORGE Hawley Houston & EDWARD F. Heyne, Jr. Houston \\\\\nWalter Roy Griffin Houston & John David Hancock Houston & PAUL HAYNES Fort Worth & MILORED HeYNE Houston \\\\\nKatherine Griggs Orange & Audrey Hannon Houston & BERT HAZelwood Houston & ALTHEA Hill Houston \\\\\n\\end{tabular}<x_0.7734><y_0.5813><class_Table>\n\n<x_0.1865><y_0.6312><x_0.7822><y_0.8234><class_Picture>",
+  "elapsed_sec": 1.270679235458374,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 123,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        418.12014474599863,
+        264.48,
+        1595.654897703549,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        524.8494752957549,
+        832.56,
+        1412.8297007654837,
+        901.9200000000001
+      ],
+      "text": "_Back row: YARBOROUGH. WILLIS, HILLIARD, BRUNSON, captain Front row: JACOBE, ARNOLD, KAPLAN, WILMOTH_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        757.4296617954071,
+        971.28,
+        1258.491674321503,
+        997.44
+      ],
+      "text": "THE CROSS-COUNTRY TEAM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        422.0224968684761,
+        1048.08,
+        1599.5572498260265,
+        1312.5600000000002
+      ],
+      "text": "The cross-country team of 1928, the fifth in the history of the school, met with decided success during the year. Brunson and his squad, getting off to a slow start, gradually gathered speed as the season grew to an end and finished the year in a tie with the Aggies. The team, without a coach, defeated S.M.U., A. & M., and Texas in dual meets, and tied A. & M for the championship, a feat that is most commendable. The men on the squad were Captain Yarborough, Brunson, Jacobc, Willis, and Hilliard."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        427.6809074460682,
+        1545.1200000000001,
+        1591.9476631871955,
+        2021.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        770.6976590118301,
+        2053.2000000000003,
+        1260.4428503827419,
+        2086.8
+      ],
+      "text": "_The start of the Rice-A. & M. race_"
+    }
+  ],
+  "raw_text": "<x_0.2822><y_0.1102><x_0.8857><y_0.3352><class_Picture>\n\n<x_0.3369><y_0.3469>_Back row: YARBOROUGH. WILLIS, HILLIARD, BRUNSON, captain Front row: JACOBE, ARNOLD, KAPLAN, WILMOTH_<x_0.792><y_0.3758><class_Caption>\n\n<x_0.4561><y_0.4047>THE CROSS-COUNTRY TEAM<x_0.7129><y_0.4156><class_Section-header>\n\n<x_0.2842><y_0.4367>The cross-country team of 1928, the fifth in the history of the school, met with decided success during the year. Brunson and his squad, getting off to a slow start, gradually gathered speed as the season grew to an end and finished the year in a tie with the Aggies. The team, without a coach, defeated S.M.U., A. & M., and Texas in dual meets, and tied A. & M for the championship, a feat that is most commendable. The men on the squad were Captain Yarborough, Brunson, Jacobc, Willis, and Hilliard.<x_0.8877><y_0.5469><class_Text>\n\n<x_0.2871><y_0.6438><x_0.8838><y_0.8422><class_Picture>\n\n<x_0.4629><y_0.8555>_The start of the Rice-A. & M. race_<x_0.7139><y_0.8695><class_Caption>",
+  "elapsed_sec": 1.826651692390442,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 302,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

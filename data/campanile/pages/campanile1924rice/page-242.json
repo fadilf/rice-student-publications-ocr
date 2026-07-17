@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        265.70204657727595,
+        741.2460000000001,
+        1475.7835144671844,
+        1535.2479999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        540.2914043754412,
+        1557.996,
+        1197.2602117148904,
+        1607.122
+      ],
+      "text": "The Seventh Point Against A. & M."
+    }
+  ],
+  "raw_text": "<x_0.209><y_0.3063><x_0.8242><y_0.6344><class_Picture>\n\n<x_0.3486><y_0.6438>The Seventh Point Against A. & M.<x_0.6826><y_0.6641><class_Caption>",
+  "elapsed_sec": 1.3384218215942383,
+  "image_size": [
+    1675,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.66",
+  "page": 242,
+  "render_size": [
+    1675,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.66",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

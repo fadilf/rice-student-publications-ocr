@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        509.8590545454546,
+        688.2479999999999,
+        1279.9582545454546,
+        826.188
+      ],
+      "text": "THE FOOTBALL SQUAD OF 1919"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        296.6855272727273,
+        937.75,
+        1479.5626181818182,
+        1652.376
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        298.65207272727275,
+        1682.626,
+        469.5448727272727,
+        1705.374
+      ],
+      "text": "Left to Right:"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        342.70269090909085,
+        1710.9399999999998,
+        1206.999418181818,
+        1743.1260000000002
+      ],
+      "text": "First Row. Tatum, Heath, Kinnear, Gerlach, Powell, McGee, Hair."
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        340.7361454545454,
+        1739.496,
+        1418.2064,
+        1773.376
+      ],
+      "text": "Second Row. Watson, Williams, Shaw, Dyer, Brick, Nash, Brown, Hewitt, Bickford."
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        340.7361454545454,
+        1765.874,
+        1466.1901090909091,
+        1826.374
+      ],
+      "text": "Third Row. Drummond, Pollard, Harlan, Alexander, Underwood, Emmett McFarland, Dain, Duggan, Jarvis, William McFarland, Coach Arbuckle."
+    }
+  ],
+  "raw_text": "<x_0.3428><y_0.2844>THE FOOTBALL SQUAD OF 1919<x_0.7344><y_0.3414><class_Title>\n\n<x_0.2344><y_0.3875><x_0.8359><y_0.6828><class_Picture>\n\n<x_0.2354><y_0.6953>Left to Right:<x_0.3223><y_0.7047><class_Caption>\n\n<x_0.2578><y_0.707>First Row. Tatum, Heath, Kinnear, Gerlach, Powell, McGee, Hair.<x_0.6973><y_0.7203><class_Bibliography>\n\n<x_0.2568><y_0.7188>Second Row. Watson, Williams, Shaw, Dyer, Brick, Nash, Brown, Hewitt, Bickford.<x_0.8047><y_0.7328><class_Bibliography>\n\n<x_0.2568><y_0.7297>Third Row. Drummond, Pollard, Harlan, Alexander, Underwood, Emmett McFarland, Dain, Duggan, Jarvis, William McFarland, Coach Arbuckle.<x_0.8291><y_0.7547><class_Bibliography>",
+  "elapsed_sec": 2.1447787284851074,
+  "image_size": [
+    1638,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 144,
+  "render_size": [
+    1638,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

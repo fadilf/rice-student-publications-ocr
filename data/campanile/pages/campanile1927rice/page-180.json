@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        766.9296304141208,
+        313.2,
+        1026.013865580448,
+        436.8
+      ],
+      "text": "The 1927\nCampanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        294.48,
+        658.262522742702,
+        444.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1140.3386862186014,
+        292.56,
+        1487.0199255940256,
+        442.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.9235704005431,
+        506.16,
+        1488.9708610997964,
+        661.92
+      ],
+      "text": "In the building of the 1927 Campanile, the editors have endeavored to do the usual thing: to create a book that represented all sides of the life of the Institute, to create a book that would be valuable to each student as soon as it should be completed, and to create a book that, most of all, would be priceless after a lapse of years."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.67941235573653,
+        665.52,
+        1487.0199255940256,
+        738.72
+      ],
+      "text": "Although most yearbook staffs can claim the same purpose in editing their books, the interest in this book has been deeper, the work has been more pleasant."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        744.4799999999999,
+        1490.921796605567,
+        1048.08
+      ],
+      "text": "As long as Rice lives there will be great possibilities for themes for such books. Moorish, Byzantine, Italian, Gothic, and a thousand motifs offer themselves for use. The 1927Campanile made use of the Gothic idea in the whole volume. Color plates, borders, lay-outs, everything was planned from the Gothic standpoint. It was only fitting, not by way of apology but by way of explanation, that the opening pages should exhibit tapestries--woven in the style of the Middle Ages. Art glass windows tie up beautifully with the theme, statues in niches and bas-reliefs are thoroughly in accordance with the theme."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        1059.3600000000001,
+        1487.0199255940256,
+        1213.1999999999998
+      ],
+      "text": "The Sallyport section as begun in the 1926 volume was continued this year with possibly a greater representation of the general affairs of the whole school. Greater emphasis was placed on the happenings of the scholastic year, 1926-7, than upon the affairs of the previous spring."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        336.35816429056354,
+        1216.8,
+        1029.9157365919891,
+        1254.48
+      ],
+      "text": "It is hoped that this volume will fulfill its purpose."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        1505.52,
+        1483.3131481330618,
+        2079.3599999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        465.90028187372707,
+        2105.52,
+        1365.0864564833673,
+        2124.48
+      ],
+      "text": "MOORE DUFF CANTERBERRY"
+    }
+  ],
+  "raw_text": "<x_0.4502><y_0.1305>The 1927\nCampanile<x_0.583><y_0.182><class_Title>\n\n<x_0.2148><y_0.1227><x_0.3945><y_0.1852><class_Picture>\n\n<x_0.6416><y_0.1219><x_0.8193><y_0.1844><class_Picture>\n\n<x_0.2139><y_0.2109>In the building of the 1927 Campanile, the editors have endeavored to do the usual thing: to create a book that represented all sides of the life of the Institute, to create a book that would be valuable to each student as soon as it should be completed, and to create a book that, most of all, would be priceless after a lapse of years.<x_0.8203><y_0.2758><class_Text>\n\n<x_0.2148><y_0.2773>Although most yearbook staffs can claim the same purpose in editing their books, the interest in this book has been deeper, the work has been more pleasant.<x_0.8193><y_0.3078><class_Text>\n\n<x_0.2129><y_0.3102>As long as Rice lives there will be great possibilities for themes for such books. Moorish, Byzantine, Italian, Gothic, and a thousand motifs offer themselves for use. The 1927Campanile made use of the Gothic idea in the whole volume. Color plates, borders, lay-outs, everything was planned from the Gothic standpoint. It was only fitting, not by way of apology but by way of explanation, that the opening pages should exhibit tapestries--woven in the style of the Middle Ages. Art glass windows tie up beautifully with the theme, statues in niches and bas-reliefs are thoroughly in accordance with the theme.<x_0.8213><y_0.4367><class_Text>\n\n<x_0.2129><y_0.4414>The Sallyport section as begun in the 1926 volume was continued this year with possibly a greater representation of the general affairs of the whole school. Greater emphasis was placed on the happenings of the scholastic year, 1926-7, than upon the affairs of the previous spring.<x_0.8193><y_0.5055><class_Text>\n\n<x_0.2295><y_0.507>It is hoped that this volume will fulfill its purpose.<x_0.585><y_0.5227><class_Text>\n\n<x_0.2148><y_0.6273><x_0.8174><y_0.8664><class_Picture>\n\n<x_0.2959><y_0.8773>MOORE DUFF CANTERBERRY<x_0.7568><y_0.8852><class_Page-footer>",
+  "elapsed_sec": 1.4994313716888428,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 180,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

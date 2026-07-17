@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        176.5039548022599,
+        273.84,
+        1454.8202485875706,
+        480.0
+      ],
+      "text": "TRY THE Houston Ice Cream Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        719.5884293785311,
+        596.16,
+        913.881581920904,
+        628.0799999999999
+      ],
+      "text": "FOR THE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        452.7279548022599,
+        665.52,
+        1110.1254689265536,
+        828.72
+      ],
+      "text": "_Best Ice Cream_\nService Unsurpassed"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        182.35615819209042,
+        1010.64,
+        904.3229830508475,
+        1048.08
+      ],
+      "text": "Phones: Preston 787 and 3780"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1104.273265536723,
+        1008.72,
+        1458.7217175141243,
+        1050.0
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        262.3362711864407,
+        1276.8000000000002,
+        1382.448,
+        1470.0
+      ],
+      "text": "GREAT SOUTHERN LIFE INSURANCE CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.9822372881356,
+        1681.9199999999998,
+        1245.3113672316383,
+        1803.8400000000001
+      ],
+      "text": "ASK ABOUT OUR MONTHLY INCOME POLICY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        481.40375141242936,
+        2041.92,
+        1186.20411299435,
+        2098.08
+      ],
+      "text": "O. S. CARLTON, President"
+    }
+  ],
+  "raw_text": "<x_0.165><y_0.1141>TRY THE Houston Ice Cream Company<x_0.8203><y_0.2><class_Caption>\n\n<x_0.4434><y_0.2484>FOR THE<x_0.543><y_0.2617><class_Caption>\n\n<x_0.3066><y_0.2773>_Best Ice Cream_\nService Unsurpassed<x_0.6436><y_0.3453><class_Caption>\n\n<x_0.168><y_0.4211>Phones: Preston 787 and 3780<x_0.5381><y_0.4367><class_Caption>\n\n<x_0.6406><y_0.4203>Houston, Texas<x_0.8223><y_0.4375><class_Caption>\n\n<x_0.209><y_0.532>GREAT SOUTHERN LIFE INSURANCE CO.<x_0.7832><y_0.6125><class_Caption>\n\n<x_0.2852><y_0.7008>ASK ABOUT OUR MONTHLY INCOME POLICY<x_0.7129><y_0.7516><class_Caption>\n\n<x_0.3213><y_0.8508>O. S. CARLTON, President<x_0.6826><y_0.8742><class_Caption>",
+  "elapsed_sec": 1.3705289363861084,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 283,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        297.3895460674157,
+        86.16,
+        1405.935595505618,
+        157.44000000000003
+      ],
+      "text": "The 1926 Campeonile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.06440449438196,
+        200.64,
+        1440.0657078651684,
+        960.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        659.3637662921349,
+        990.0,
+        1042.0110831460674,
+        1010.64
+      ],
+      "text": "OFFICE OF THE PRESIDENT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.96498876404496,
+        1055.52,
+        1436.3601528089887,
+        1445.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        649.8073348314607,
+        1505.52,
+        1038.3055280898877,
+        1524.48
+      ],
+      "text": "OFFICE OF THE REGISTRAR"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.6705438202248,
+        1588.08,
+        822.9932764044944,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        884.037420224719,
+        1574.88,
+        1438.3104449438201,
+        1968.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        447.9520988764045,
+        2002.5600000000002,
+        651.562597752809,
+        2023.1999999999998
+      ],
+      "text": "THE STADIUM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1015.4871101123597,
+        2000.64,
+        1306.8607550561799,
+        2021.28
+      ],
+      "text": "COMMUNITY HOUSE"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.0359>The 1926 Campeonile<x_0.793><y_0.0656><class_Title>\n\n<x_0.207><y_0.0836><x_0.8105><y_0.4><class_Picture>\n\n<x_0.4102><y_0.4125>OFFICE OF THE PRESIDENT<x_0.6064><y_0.4211><class_Caption>\n\n<x_0.209><y_0.4398><x_0.8086><y_0.6023><class_Picture>\n\n<x_0.4053><y_0.6273>OFFICE OF THE REGISTRAR<x_0.6045><y_0.6352><class_Caption>\n\n<x_0.2109><y_0.6617><x_0.4941><y_0.8211><class_Picture>\n\n<x_0.5254><y_0.6562><x_0.8096><y_0.8203><class_Picture>\n\n<x_0.3018><y_0.8344>THE STADIUM<x_0.4062><y_0.843><class_Caption>\n\n<x_0.5928><y_0.8336>COMMUNITY HOUSE<x_0.7422><y_0.8422><class_Caption>",
+  "elapsed_sec": 3.40281480550766,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 306,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

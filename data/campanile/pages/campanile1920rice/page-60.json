@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        190.6534810495627,
+        343.2,
+        1464.9320676384839,
+        920.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        213.66616443148692,
+        1029.36,
+        567.8274612244898,
+        1055.52
+      ],
+      "text": "ROBERT WILLIAM PATTEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.4929212827988,
+        1072.56,
+        476.3617959183673,
+        1094.8799999999999
+      ],
+      "text": "**Jasper, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.20959533527696,
+        1110.0,
+        594.5455766763848,
+        1218.72
+      ],
+      "text": "Candidate for B.A. degree; Class President '18; Assistant Business Manager of Thresher '16-'17; Busi-ness Manager of Thresher'17-'18; Campanile Staff '17-' 18; Alpha Rho."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        727.7461084548105,
+        1183.2,
+        929.7896676384839,
+        1203.8400000000001
+      ],
+      "text": "JANIE OGILVIE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        739.2524501457725,
+        1222.56,
+        916.3330985422741,
+        1245.1200000000001
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        632.5750110787172,
+        1261.92,
+        1024.9607650145772,
+        1325.52
+      ],
+      "text": "Candidate for B. A. degree; Tennis Club '16-’17; '19-’20; Y.W.C.A. '19- ’20; Y. W. Gym Class '19-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1074.496541107872,
+        1336.8000000000002,
+        1445.8198390670555,
+        1359.3600000000001
+      ],
+      "text": "JESSE RAYMOND PETERSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1182.9291848396501,
+        1378.0800000000002,
+        1339.1424,
+        1398.72
+      ],
+      "text": "Ferris, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1066.890654227405,
+        1415.52,
+        1459.0813854227406,
+        1560.0
+      ],
+      "text": "Candidate for B. a. degree; Owl Literary Society '16-‘18; Congress-ional Club '19-‘20; President pro- tem.; Y. M. C.A. ' 16-’20; Business Manager of Thres her '19 (first term); Assistant in Chemistry '18- ‘20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        184.99782157434404,
+        1891.92,
+        1483.8492734693878,
+        2236.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.143><x_0.8389><y_0.3836><class_Picture>\n\n<x_0.1973><y_0.4289>ROBERT WILLIAM PATTEN<x_0.3789><y_0.4398><class_Section-header>\n\n<x_0.249><y_0.4469>**Jasper, Texas.**<x_0.332><y_0.4562><class_Text>\n\n<x_0.1904><y_0.4625>Candidate for B.A. degree; Class President '18; Assistant Business Manager of Thresher '16-'17; Busi-ness Manager of Thresher'17-'18; Campanile Staff '17-' 18; Alpha Rho.<x_0.3926><y_0.5078><class_Text>\n\n<x_0.4609><y_0.493>JANIE OGILVIE<x_0.5645><y_0.5016><class_Section-header>\n\n<x_0.4668><y_0.5094>Houston, Texas.<x_0.5576><y_0.5188><class_Text>\n\n<x_0.4121><y_0.5258>Candidate for B. A. degree; Tennis Club '16-’17; '19-’20; Y.W.C.A. '19- ’20; Y. W. Gym Class '19-'20.<x_0.6133><y_0.5523><class_Text>\n\n<x_0.6387><y_0.557>JESSE RAYMOND PETERSON<x_0.8291><y_0.5664><class_Section-header>\n\n<x_0.6943><y_0.5742>Ferris, Texas.<x_0.7744><y_0.5828><class_Text>\n\n<x_0.6348><y_0.5898>Candidate for B. a. degree; Owl Literary Society '16-‘18; Congress-ional Club '19-‘20; President pro- tem.; Y. M. C.A. ' 16-’20; Business Manager of Thres her '19 (first term); Assistant in Chemistry '18- ‘20.<x_0.8359><y_0.65><class_Text>\n\n<x_0.1826><y_0.7883><x_0.8486><y_0.932><class_Picture>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 60,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

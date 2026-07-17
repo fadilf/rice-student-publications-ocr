@@ -1,0 +1,168 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        380.3718187909687,
+        376.8,
+        1010.8129410050984,
+        418.08
+      ],
+      "text": "SENIOR CIVIL ENGINEERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        157.67965622723963,
+        485.52000000000004,
+        1237.4051414420976,
+        1055.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        515.703132993445,
+        1160.6399999999999,
+        883.0867006554989,
+        1190.6399999999999
+      ],
+      "text": "\"THE CHAIN GANG\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        548.0734473415878,
+        1235.52,
+        850.7163863073562,
+        1318.0800000000002
+      ],
+      "text": "Four years together<br> Now friends forever"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        427.95228084486524,
+        1438.08,
+        603.2589832483613,
+        1464.48
+      ],
+      "text": "C. G. WEB"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        462.2726141296431,
+        1486.8000000000002,
+        624.1241858703568,
+        1514.8799999999999
+      ],
+      "text": "J. HUMBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        492.69290954115075,
+        1531.9199999999998,
+        749.9004072833212,
+        1558.08
+      ],
+      "text": "W. B. MARSHALL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        528.9632617625638,
+        1578.72,
+        755.5554621995631,
+        1604.8799999999999
+      ],
+      "text": "P. D. BUSHONG"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        563.2835950473416,
+        1625.52,
+        719.4801118718136,
+        1651.92
+      ],
+      "text": "R. W. Lee"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        595.6539093954843,
+        1672.56,
+        782.270721631464,
+        1702.5600000000002
+      ],
+      "text": "J. N. Meyer"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        628.0242237436272,
+        1719.3600000000001,
+        864.1715169701384,
+        1745.52
+      ],
+      "text": "G. L. MORRISON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        662.344557028405,
+        1766.16,
+        881.3316836125273,
+        1792.56
+      ],
+      "text": "A. H. Pollard"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        696.4698884195193,
+        1813.1999999999998,
+        923.0620888565187,
+        1839.36
+      ],
+      "text": "W. E. MERRIT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        730.7902217042971,
+        1860.0,
+        906.0969241077931,
+        1891.92
+      ],
+      "text": "H. S. Jones"
+    }
+  ],
+  "raw_text": "<x_0.2822><y_0.157>SENIOR CIVIL ENGINEERS<x_0.6055><y_0.1742><class_Title>\n\n<x_0.168><y_0.2023><x_0.7217><y_0.4398><class_Picture>\n\n<x_0.3516><y_0.4836>\"THE CHAIN GANG\"<x_0.54><y_0.4961><class_Caption>\n\n<x_0.3682><y_0.5148>Four years together<br> Now friends forever<x_0.5234><y_0.5492><class_Caption>\n\n<x_0.3066><y_0.5992>C. G. WEB<x_0.3965><y_0.6102><class_Caption>\n\n<x_0.3242><y_0.6195>J. HUMBER<x_0.4072><y_0.6312><class_Caption>\n\n<x_0.3398><y_0.6383>W. B. MARSHALL<x_0.4717><y_0.6492><class_Caption>\n\n<x_0.3584><y_0.6578>P. D. BUSHONG<x_0.4746><y_0.6687><class_Caption>\n\n<x_0.376><y_0.6773>R. W. Lee<x_0.4561><y_0.6883><class_Caption>\n\n<x_0.3926><y_0.6969>J. N. Meyer<x_0.4883><y_0.7094><class_Caption>\n\n<x_0.4092><y_0.7164>G. L. MORRISON<x_0.5303><y_0.7273><class_Caption>\n\n<x_0.4268><y_0.7359>A. H. Pollard<x_0.5391><y_0.7469><class_Caption>\n\n<x_0.4443><y_0.7555>W. E. MERRIT<x_0.5605><y_0.7664><class_Caption>\n\n<x_0.4619><y_0.775>H. S. Jones<x_0.5518><y_0.7883><class_Caption>",
+  "elapsed_sec": 2.409889340400696,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 159,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

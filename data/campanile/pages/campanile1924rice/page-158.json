@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.26863578047042,
+        373.2,
+        720.2675295794725,
+        1181.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        805.9172744119743,
+        378.71999999999997,
+        1423.2197633642193,
+        436.8
+      ],
+      "text": "Engineering Society Dance"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        788.7483050605845,
+        463.2,
+        1436.681796151105,
+        856.8
+      ],
+      "text": "A most unique and delightful dance was that given by the Engineering Society in the Commons on November 9. The decorations were distinctively charming due to their originality, simplicity, and appropriateness. Various and sundry surveying instruments lined the halls, while an enormous slide-rule and several pieces of machinery hung at one end, thereby completing the decorative scheme."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.6993243050606,
+        864.48,
+        1438.4377134711335,
+        1175.52
+      ],
+      "text": "Partly hidden behind this machinery, Harley Berg’s orchestra furnished the music for the occasion. The Grand March was led by the President of the society. Dancing began at nine and continued until two, and everyone present seemed to consider the dance one of the most enjoyable of the term."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        493.55909337134716,
+        1378.0800000000002,
+        1160.4174711332857,
+        1426.8000000000002
+      ],
+      "text": "E. B. L. S. Alumnae Breakfast"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1460.64,
+        1434.7307769066288,
+        1695.1200000000001
+      ],
+      "text": "On Thanksgiving morning the members of the Elizabeth Baldwin Literary Society entertained their alumnae members with an enjoyable breakfast in the banquet room of the Rice Hotel. The guests after having been welcomed by Misses Anna Marie du Perier and Weldon Davis, president and vice president of the society, were assigned to private tables where large white chrysanthemums tied with purple tulle carried out the club colors."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.56169921596575,
+        1700.64,
+        1432.7797576621526,
+        1816.8
+      ],
+      "text": "Miss Bernice Herbelin, accompanied by Miss Louie Lee Berry gave a most delightful violin solo, and Miss Mary Louise Hamburger sang \"Best Lit. of old R. I.\" to the tune of _Sweetheart of Sigma Chi_."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1820.64,
+        1430.8287384176763,
+        1991.28
+      ],
+      "text": "At the close of the breakfast the President welcomed the alumnae members. Miss Adele Waggerman and Miss Verna Benton responded for the alumnae members, The meeting came to a joyous end with the playing of \"_For Rice's Honor.\"_"
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1555><x_0.4473><y_0.4922><class_Picture>\n\n<x_0.4912><y_0.1578>Engineering Society Dance<x_0.8076><y_0.182><class_Section-header>\n\n<x_0.4824><y_0.193>A most unique and delightful dance was that given by the Engineering Society in the Commons on November 9. The decorations were distinctively charming due to their originality, simplicity, and appropriateness. Various and sundry surveying instruments lined the halls, while an enormous slide-rule and several pieces of machinery hung at one end, thereby completing the decorative scheme.<x_0.8145><y_0.357><class_Text>\n\n<x_0.4834><y_0.3602>Partly hidden behind this machinery, Harley Berg’s orchestra furnished the music for the occasion. The Grand March was led by the President of the society. Dancing began at nine and continued until two, and everyone present seemed to consider the dance one of the most enjoyable of the term.<x_0.8154><y_0.4898><class_Text>\n\n<x_0.3311><y_0.5742>E. B. L. S. Alumnae Breakfast<x_0.6729><y_0.5945><class_Section-header>\n\n<x_0.1973><y_0.6086>On Thanksgiving morning the members of the Elizabeth Baldwin Literary Society entertained their alumnae members with an enjoyable breakfast in the banquet room of the Rice Hotel. The guests after having been welcomed by Misses Anna Marie du Perier and Weldon Davis, president and vice president of the society, were assigned to private tables where large white chrysanthemums tied with purple tulle carried out the club colors.<x_0.8135><y_0.7063><class_Text>\n\n<x_0.1963><y_0.7086>Miss Bernice Herbelin, accompanied by Miss Louie Lee Berry gave a most delightful violin solo, and Miss Mary Louise Hamburger sang \"Best Lit. of old R. I.\" to the tune of _Sweetheart of Sigma Chi_.<x_0.8125><y_0.757><class_Text>\n\n<x_0.1973><y_0.7586>At the close of the breakfast the President welcomed the alumnae members. Miss Adele Waggerman and Miss Verna Benton responded for the alumnae members, The meeting came to a joyous end with the playing of \"_For Rice's Honor.\"_<x_0.8115><y_0.8297><class_Text>",
+  "elapsed_sec": 1.9984425902366638,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 158,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

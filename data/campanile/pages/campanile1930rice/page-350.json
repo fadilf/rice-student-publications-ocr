@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.4636137931035,
+        241.92000000000002,
+        1009.8328275862068,
+        1175.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1061.1414068965516,
+        277.44,
+        1558.4249379310345,
+        331.92
+      ],
+      "text": "_The Rice Co-Eds_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1030.7074206896552,
+        380.64,
+        1585.1522206896552,
+        564.48
+      ],
+      "text": "... who have learned to depend on Harris-Hahlo for their clothes ... have learned an important lesson that they will carry with them all through their lives."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1063.0923034482757,
+        616.8000000000001,
+        1400.207227586207,
+        650.64
+      ],
+      "text": "—That style is the thing"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1065.0432,
+        674.88,
+        1413.6684137931034,
+        708.72
+      ],
+      "text": "—that quality is essential"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1063.0923034482757,
+        735.12,
+        1583.201324137931,
+        847.44
+      ],
+      "text": "—that correct dress plays an impor tant part in the cultural and social advancement of women"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1063.0923034482757,
+        871.9200000000001,
+        1583.201324137931,
+        976.8
+      ],
+      "text": "—that this store sponsors nothing but what has the highest endorsement of Fashion"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1059.1905103448275,
+        1027.44,
+        1556.4740413793104,
+        1081.9199999999998
+      ],
+      "text": "**Harris-Hahlo Co.**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1110.6941793103447,
+        1108.08,
+        1505.1654620689658,
+        1134.48
+      ],
+      "text": "\"HEART O’ HOUSTON\""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        434.3183448275862,
+        1434.48,
+        1436.493903448276,
+        1590.0
+      ],
+      "text": "# GENERAL ELECTRIC SUPPLY CORPORATION"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        649.697324137931,
+        1751.28,
+        1217.408220689655,
+        1886.16
+      ],
+      "text": "_Wholesalers of Electric Apparatus and Supplies_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        341.0654896551724,
+        2028.72,
+        470.6050206896552,
+        2054.88
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1324.1222620689657,
+        2030.6399999999999,
+        1520.382455172414,
+        2053.2000000000003
+      ],
+      "text": "SAN ANTONIO"
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.1008><x_0.5645><y_0.4898><class_Picture>\n\n<x_0.5908><y_0.1156>_The Rice Co-Eds_<x_0.8457><y_0.1383><class_Section-header>\n\n<x_0.5752><y_0.1586>... who have learned to depend on Harris-Hahlo for their clothes ... have learned an important lesson that they will carry with them all through their lives.<x_0.8594><y_0.2352><class_Text>\n\n<x_0.5918><y_0.257>—That style is the thing<x_0.7646><y_0.2711><class_List-item>\n\n<x_0.5928><y_0.2812>—that quality is essential<x_0.7715><y_0.2953><class_List-item>\n\n<x_0.5918><y_0.3063>—that correct dress plays an impor tant part in the cultural and social advancement of women<x_0.8584><y_0.3531><class_List-item>\n\n<x_0.5918><y_0.3633>—that this store sponsors nothing but what has the highest endorsement of Fashion<x_0.8584><y_0.407><class_List-item>\n\n<x_0.5898><y_0.4281>**Harris-Hahlo Co.**<x_0.8447><y_0.4508><class_Caption>\n\n<x_0.6162><y_0.4617>\"HEART O’ HOUSTON\"<x_0.8184><y_0.4727><class_Caption>\n\n<x_0.2695><y_0.5977># GENERAL ELECTRIC SUPPLY CORPORATION<x_0.7832><y_0.6625><class_Title>\n\n<x_0.3799><y_0.7297>_Wholesalers of Electric Apparatus and Supplies_<x_0.6709><y_0.7859><class_Section-header>\n\n<x_0.2217><y_0.8453>HOUSTON<x_0.2881><y_0.8562><class_Caption>\n\n<x_0.7256><y_0.8461>SAN ANTONIO<x_0.8262><y_0.8555><class_Caption>",
+  "elapsed_sec": 1.459621012210846,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 350,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.9065142857143,
+        292.56,
+        1015.4211428571427,
+        678.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        396.21908571428565,
+        806.16,
+        1394.472685714286,
+        860.64
+      ],
+      "text": "Largest Selling Brand of Coffee in The World"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        525.756,
+        1230.0,
+        1264.9357714285713,
+        1288.08
+      ],
+      "text": "WE PAY RETURN CHARGES ON ALL PARCEL POST PACKAGES AMOUNTING TO ONE DOLLAR OR OVER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        550.5318857142856,
+        1329.36,
+        1236.4532571428572,
+        1370.64
+      ],
+      "text": "\"We Treat Your Clothes White\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        398.16994285714287,
+        1421.28,
+        1400.3252571428573,
+        1593.8400000000001
+      ],
+      "text": "BURKHART'S LAUNDRY & DYE WORKS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        743.0814857142858,
+        1636.8000000000002,
+        1045.8545142857142,
+        1668.72
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        428.60331428571436,
+        1790.6399999999999,
+        1369.6968,
+        1852.5600000000002
+      ],
+      "text": "BALDWIN & CARGILL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        792.6332571428572,
+        1908.72,
+        998.2536,
+        1935.1200000000001
+      ],
+      "text": "WHOLESALE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        579.2094857142857,
+        1983.84,
+        1221.2365714285716,
+        2021.28
+      ],
+      "text": "FRUITS AND PRODUCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        752.4456,
+        2092.56,
+        1044.098742857143,
+        2126.16
+      ],
+      "text": "HOUSTON, TXAS"
+    }
+  ],
+  "raw_text": "<x_0.4551><y_0.1219><x_0.583><y_0.2828><class_Picture>\n\n<x_0.2656><y_0.3359>Largest Selling Brand of Coffee in The World<x_0.7773><y_0.3586><class_Text>\n\n<x_0.332><y_0.5125>WE PAY RETURN CHARGES ON ALL PARCEL POST PACKAGES AMOUNTING TO ONE DOLLAR OR OVER<x_0.7109><y_0.5367><class_Text>\n\n<x_0.3447><y_0.5539>\"We Treat Your Clothes White\"<x_0.6963><y_0.5711><class_Text>\n\n<x_0.2666><y_0.5922>BURKHART'S LAUNDRY & DYE WORKS<x_0.7803><y_0.6641><class_Text>\n\n<x_0.4434><y_0.682>HOUSTON, TEXAS<x_0.5986><y_0.6953><class_Text>\n\n<x_0.2822><y_0.7461>BALDWIN & CARGILL<x_0.7646><y_0.7719><class_Text>\n\n<x_0.4688><y_0.7953>WHOLESALE<x_0.5742><y_0.8063><class_Text>\n\n<x_0.3594><y_0.8266>FRUITS AND PRODUCE<x_0.6885><y_0.8422><class_Text>\n\n<x_0.4482><y_0.8719>HOUSTON, TXAS<x_0.5977><y_0.8859><class_Text>",
+  "elapsed_sec": 1.7032446265220642,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 324,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

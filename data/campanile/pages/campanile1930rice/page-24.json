@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.4310731772575,
+        296.15999999999997,
+        1613.5106696989967,
+        1966.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        478.5803044816053,
+        1998.72,
+        1459.2615427424748,
+        2034.48
+      ],
+      "text": "EDG AR ODELL LOVETT, PH. D., LL. D., _President of the Institute_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        331.9363810033445,
+        2051.28,
+        1603.9554140468229,
+        2126.16
+      ],
+      "text": "INSTALLATION"
+    }
+  ],
+  "raw_text": "<x_0.2148><y_0.1234><x_0.8779><y_0.8195><class_Picture>\n\n<x_0.2959><y_0.8328>EDG AR ODELL LOVETT, PH. D., LL. D., _President of the Institute_<x_0.7988><y_0.8477><class_Caption>\n\n<x_0.2207><y_0.8547>INSTALLATION<x_0.873><y_0.8859><class_Caption>",
+  "elapsed_sec": 0.8854258954524994,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 24,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

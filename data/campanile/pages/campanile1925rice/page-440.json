@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        546.9870123667378,
+        1119.36,
+        1089.7285822316987,
+        1340.6399999999999
+      ],
+      "text": "THE policy of the store stands for courtesy and the finest Ready - for - Service Clothes -- Fruhauf hand-tailored Clothes."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        628.8955496801706,
+        1417.44,
+        1017.3760409381664,
+        1471.9199999999998
+      ],
+      "text": "$50 and $55"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        569.8043906183368,
+        1582.56,
+        1074.5169967306326,
+        1732.56
+      ],
+      "text": "SHOTWELL'S \"RELIABILITY\""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        217.59768017057567,
+        2268.7200000000003,
+        305.1618069651741,
+        2302.56
+      ],
+      "text": "[ 104]"
+    }
+  ],
+  "raw_text": "<x_0.3574><y_0.4664>THE policy of the store stands for courtesy and the finest Ready - for - Service Clothes -- Fruhauf hand-tailored Clothes.<x_0.6357><y_0.5586><class_Text>\n\n<x_0.3994><y_0.5906>$50 and $55<x_0.5986><y_0.6133><class_Text>\n\n<x_0.3691><y_0.6594>SHOTWELL'S \"RELIABILITY\"<x_0.6279><y_0.7219><class_Text>\n\n<x_0.1885><y_0.9453>[ 104]<x_0.2334><y_0.9594><class_Page-footer>",
+  "elapsed_sec": 2.691318094730377,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 440,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

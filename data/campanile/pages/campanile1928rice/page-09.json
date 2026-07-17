@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        453.3792,
+        530.64,
+        1221.2365714285716,
+        643.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        411.43577142857134,
+        871.9200000000001,
+        1257.3274285714285,
+        1678.0800000000002
+      ],
+      "text": "O capture in color, print, and picture, the spirit that lives in Rice; that lifts itself in the beauty of her buildings, and is absorbed within the fouls of her true lovers a fpirit animated with love of beauty, color, sound and motion, replete with honor, gentlenefs, courage and strength such has been our aim, to reflect in a measure this fpirit. To Rice, then, as we fee and love her, we prefent our book."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        0.0,
+        1770.0,
+        1682.2241142857142,
+        2349.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.2211><x_0.6885><y_0.268><class_Picture>\n\n<x_0.2734><y_0.3633>O capture in color, print, and picture, the spirit that lives in Rice; that lifts itself in the beauty of her buildings, and is absorbed within the fouls of her true lovers a fpirit animated with love of beauty, color, sound and motion, replete with honor, gentlenefs, courage and strength such has been our aim, to reflect in a measure this fpirit. To Rice, then, as we fee and love her, we prefent our book.<x_0.707><y_0.6992><class_Text>\n\n<x_0.0625><y_0.7375><x_0.9248><y_0.9789><class_Picture>",
+  "elapsed_sec": 1.0302020907402039,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 9,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

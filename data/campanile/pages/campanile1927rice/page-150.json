@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.14668947725727,
+        290.64,
+        1448.9766832315001,
+        840.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        279.19575397148674,
+        924.48,
+        829.7497536999321,
+        1393.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        1470.0,
+        1452.8785542430412,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1037.5243850644943,
+        1063.2,
+        1355.7219660556686,
+        1254.48
+      ],
+      "text": "The vicarious thrill of basketball is no match for nickel- pitching and outlaw Scullions’ Balls."
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1211><x_0.7998><y_0.35><class_Picture>\n\n<x_0.2002><y_0.3852><x_0.4824><y_0.5805><class_Picture>\n\n<x_0.1992><y_0.6125><x_0.8018><y_0.8578><class_Picture>\n\n<x_0.5889><y_0.443>The vicarious thrill of basketball is no match for nickel- pitching and outlaw Scullions’ Balls.<x_0.752><y_0.5227><class_Text>",
+  "elapsed_sec": 0.788967102766037,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 150,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

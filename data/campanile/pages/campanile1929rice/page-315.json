@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        132.27285177453024,
+        296.15999999999997,
+        1277.613199721642,
+        1867.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        338.1219262352123,
+        1904.8799999999999,
+        1086.9832985386222,
+        1938.7199999999998
+      ],
+      "text": "_Close up of what was left in the Park after the Picnic_"
+    }
+  ],
+  "raw_text": "<x_0.1357><y_0.1234><x_0.7227><y_0.7781><class_Picture>\n\n<x_0.2412><y_0.7937>_Close up of what was left in the Park after the Picnic_<x_0.625><y_0.8078><class_Caption>",
+  "elapsed_sec": 3.013650953769684,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 315,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        227.2561731790334,
+        202.56,
+        1503.5233307011572,
+        1897.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        602.5485484002724,
+        1964.8799999999999,
+        1107.3597059223962,
+        1998.72
+      ],
+      "text": "Edgar Odell Lovett, Ph.D., I.L.D."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.043967869299,
+        2004.48,
+        1046.306424506467,
+        2038.08
+      ],
+      "text": "_President of the Rice Institute_"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.0844><x_0.8291><y_0.7906><class_Picture>\n\n<x_0.3672><y_0.8187>Edgar Odell Lovett, Ph.D., I.L.D.<x_0.626><y_0.8328><class_Caption>\n\n<x_0.3936><y_0.8352>_President of the Rice Institute_<x_0.5947><y_0.8492><class_Caption>",
+  "elapsed_sec": 0.7460809648036957,
+  "image_size": [
+    1722,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 32,
+  "render_size": [
+    1722,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

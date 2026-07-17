@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.9507659140568,
+        301.92,
+        1473.552434668609,
+        1263.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        521.3581879096868,
+        1370.64,
+        1151.604308230153,
+        1404.48
+      ],
+      "text": "J. L. Davis.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        523.3082068463219,
+        1411.92,
+        1227.8500486525857,
+        1440.0
+      ],
+      "text": "E. R. DUGGAN.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        523.3082068463219,
+        1453.2,
+        1153.5543271667882,
+        1485.1200000000001
+      ],
+      "text": "A. D. BATJER.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        523.3082068463219,
+        1492.56,
+        1155.5043461034231,
+        1518.72
+      ],
+      "text": "B. H. DUGGAN.....Treasurer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        492.69290954115075,
+        1604.8799999999999,
+        1248.715251274581,
+        1636.8000000000002
+      ],
+      "text": "Chairman of Publicity Committee : B. F. MAYER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        502.2480023306627,
+        1644.48,
+        1237.4051414420976,
+        1676.16
+      ],
+      "text": "Chairman of Social Committee : M. L. Lindsey"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        534.6183166788055,
+        1685.52,
+        1206.9848460305898,
+        1715.52
+      ],
+      "text": "Chairman of Religious Work : K. T. ROWE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        530.9132806991988,
+        1726.8000000000002,
+        1208.7398630735613,
+        1758.72
+      ],
+      "text": "Chairman of Social Service : L. ABERNATHY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        666.0495930080117,
+        1837.4399999999998,
+        1075.5535697013838,
+        1865.52
+      ],
+      "text": "AUXILIARY MEMBERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        582.1987787327021,
+        1891.92,
+        1157.4543650400583,
+        1921.9199999999998
+      ],
+      "text": "E. F. CARTER J. B. GOODWIN"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        582.1987787327021,
+        1933.2,
+        1107.9238840495266,
+        1959.3600000000001
+      ],
+      "text": "M. H. ALEXANDER A. B. CAIN"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        778.3706837581939,
+        1972.56,
+        957.3824221412963,
+        2004.48
+      ],
+      "text": "J. C. RITTER"
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1258><x_0.8428><y_0.5266><class_Picture>\n\n<x_0.3545><y_0.5711>J. L. Davis.....President<x_0.6777><y_0.5852><class_List-item>\n\n<x_0.3555><y_0.5883>E. R. DUGGAN.....Vice President<x_0.7168><y_0.6><class_List-item>\n\n<x_0.3555><y_0.6055>A. D. BATJER.....Secretary<x_0.6787><y_0.6188><class_List-item>\n\n<x_0.3555><y_0.6219>B. H. DUGGAN.....Treasurer<x_0.6797><y_0.6328><class_List-item>\n\n<x_0.3398><y_0.6687>Chairman of Publicity Committee : B. F. MAYER<x_0.7275><y_0.682><class_Text>\n\n<x_0.3447><y_0.6852>Chairman of Social Committee : M. L. Lindsey<x_0.7217><y_0.6984><class_Text>\n\n<x_0.3613><y_0.7023>Chairman of Religious Work : K. T. ROWE<x_0.7061><y_0.7148><class_Text>\n\n<x_0.3594><y_0.7195>Chairman of Social Service : L. ABERNATHY<x_0.707><y_0.7328><class_Text>\n\n<x_0.4287><y_0.7656>AUXILIARY MEMBERS<x_0.6387><y_0.7773><class_Section-header>\n\n<x_0.3857><y_0.7883>E. F. CARTER J. B. GOODWIN<x_0.6807><y_0.8008><class_List-item>\n\n<x_0.3857><y_0.8055>M. H. ALEXANDER A. B. CAIN<x_0.6553><y_0.8164><class_List-item>\n\n<x_0.4863><y_0.8219>J. C. RITTER<x_0.5781><y_0.8352><class_List-item>",
+  "elapsed_sec": 2.409889340400696,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 154,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

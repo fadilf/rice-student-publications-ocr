@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.44258121546954,
+        258.72,
+        1413.1187535911602,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        641.3824441988951,
+        2079.3599999999997,
+        1056.617555801105,
+        2100.0
+      ],
+      "text": "COL.CRANE'S STAFF OFFICERS"
+    }
+  ],
+  "raw_text": "<x_0.2158><y_0.1078><x_0.7891><y_0.8578><class_Picture>\n\n<x_0.3936><y_0.8664>COL.CRANE'S STAFF OFFICERS<x_0.6064><y_0.875><class_Caption>",
+  "elapsed_sec": 1.5585278570652008,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 126,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        596.2427586206896,
+        352.56,
+        1070.7008,
+        418.08
+      ],
+      "text": "\"SAXET\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        501.03900689655177,
+        530.64,
+        1167.855448275862,
+        571.9200000000001
+      ],
+      "text": "ICE CREAM IS THE BEST"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        647.7464275862069,
+        735.12,
+        1021.1480275862069,
+        759.36
+      ],
+      "text": "MANUFACTURED BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        240.00904827586203,
+        849.36,
+        1424.9836137931036,
+        937.44
+      ],
+      "text": "SAXET ICE & ICE CREAM CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        523.8644965517242,
+        1033.2,
+        1145.0299586206897,
+        1063.2
+      ],
+      "text": "PRESTON 3630 HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        268.6872275862069,
+        1301.28,
+        1404.1090206896552,
+        1400.64
+      ],
+      "text": "FIRST in the GETAWAY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        236.30234482758624,
+        1460.64,
+        1428.8854068965516,
+        1612.5600000000002
+      ],
+      "text": "For the man with sporting blood, there is a real thrill in the surging power of Flash- like Gasoline. Press the starter and your motor awakens instantly. In a turn or two of the crankshaft, full power is developed. Shift gears, step on the throttle. You get results such as you have never felt before!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        236.30234482758624,
+        1633.2,
+        1426.9345103448277,
+        1824.48
+      ],
+      "text": "Flashlike Gasoline makes any car--new or old--run smoothly and powerfully. Easy starting--fast getaway, without sputtering--velvety release of power--clean combustion, with less motor oil dilution and full mileage per gallon, are all combined in Flashlike Gasoline to give you the thrill of flashlike motoring--and at the price of ordinary gasoline."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        537.3256827586207,
+        1850.64,
+        1129.8129655172413,
+        2064.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.11459310344827,
+        2103.84,
+        1326.0731586206896,
+        2178.7200000000003
+      ],
+      "text": "Humble Oil & Refining Company"
+    }
+  ],
+  "raw_text": "<x_0.3525><y_0.1469>\"SAXET\"<x_0.5957><y_0.1742><class_Caption>\n\n<x_0.3037><y_0.2211>ICE CREAM IS THE BEST<x_0.6455><y_0.2383><class_Caption>\n\n<x_0.3789><y_0.3063>MANUFACTURED BY<x_0.5703><y_0.3164><class_Caption>\n\n<x_0.1699><y_0.3539>SAXET ICE & ICE CREAM CO.<x_0.7773><y_0.3906><class_Caption>\n\n<x_0.3154><y_0.4305>PRESTON 3630 HOUSTON, TEXAS<x_0.6338><y_0.443><class_Caption>\n\n<x_0.1846><y_0.5422>FIRST in the GETAWAY<x_0.7666><y_0.5836><class_Caption>\n\n<x_0.168><y_0.6086>For the man with sporting blood, there is a real thrill in the surging power of Flash- like Gasoline. Press the starter and your motor awakens instantly. In a turn or two of the crankshaft, full power is developed. Shift gears, step on the throttle. You get results such as you have never felt before!<x_0.7793><y_0.6719><class_Caption>\n\n<x_0.168><y_0.6805>Flashlike Gasoline makes any car--new or old--run smoothly and powerfully. Easy starting--fast getaway, without sputtering--velvety release of power--clean combustion, with less motor oil dilution and full mileage per gallon, are all combined in Flashlike Gasoline to give you the thrill of flashlike motoring--and at the price of ordinary gasoline.<x_0.7783><y_0.7602><class_Caption>\n\n<x_0.3223><y_0.7711><x_0.626><y_0.8602><class_Picture>\n\n<x_0.2207><y_0.8766>Humble Oil & Refining Company<x_0.7266><y_0.9078><class_Caption>",
+  "elapsed_sec": 1.8269026279449463,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 331,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        306.72971034482765,
+        457.44,
+        1322.1713655172414,
+        515.52
+      ],
+      "text": "_Long and Short Leaf Yellow Pine_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        499.0881103448276,
+        556.8000000000001,
+        1129.8129655172413,
+        611.28
+      ],
+      "text": "_Southern Hardwoods_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        383.0097655172414,
+        914.88,
+        1249.7931034482758,
+        969.3599999999999
+      ],
+      "text": "# LUMBER TIMBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        733.585875862069,
+        1012.56,
+        893.5593931034483,
+        1070.64
+      ],
+      "text": "#TIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        272.39393103448276,
+        1468.0800000000002,
+        1362.164744827586,
+        1582.56
+      ],
+      "text": "# Kirby Lumber Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        632.5294344827586,
+        1606.8,
+        1007.8819310344828,
+        1644.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        381.05886896551726,
+        1948.08,
+        1253.694896551724,
+        1993.2
+      ],
+      "text": "_Ask your retail dealer for ...KIRBY’S STOCK_"
+    }
+  ],
+  "raw_text": "<x_0.2041><y_0.1906>_Long and Short Leaf Yellow Pine_<x_0.7246><y_0.2148><class_Caption>\n\n<x_0.3027><y_0.232>_Southern Hardwoods_<x_0.626><y_0.2547><class_Caption>\n\n<x_0.2432><y_0.3812># LUMBER TIMBER<x_0.6875><y_0.4039><class_Caption>\n\n<x_0.4229><y_0.4219>#TIES<x_0.5049><y_0.4461><class_Caption>\n\n<x_0.1865><y_0.6117># Kirby Lumber Company<x_0.7451><y_0.6594><class_Caption>\n\n<x_0.3711><y_0.6695>HOUSTON, TEXAS<x_0.5635><y_0.6852><class_Caption>\n\n<x_0.2422><y_0.8117>_Ask your retail dealer for ...KIRBY’S STOCK_<x_0.6895><y_0.8305><class_Caption>",
+  "elapsed_sec": 1.8269026279449463,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 335,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

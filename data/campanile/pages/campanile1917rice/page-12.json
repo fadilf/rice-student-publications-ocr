@@ -1,0 +1,59 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        696.1139263681591,
+        926.112,
+        1117.2445339019189,
+        983.9279999999999
+      ],
+      "text": "# CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        750.605609665956,
+        1051.7759999999998,
+        1064.6836582800286,
+        1563.408
+      ],
+      "text": "THE STAFF OF THE 1917 CAMPANILE OFFER THIS VOLUME TO THE MEMBERS AND FRIENDS OF THE RICE INSTITUTE AS A PERMANENT RECORD OF SCENES AND EXPERIENCES APT TO BE FORGOTTEN"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        846.9314592750533,
+        1670.592,
+        970.5031505330489,
+        1728.408
+      ],
+      "text": "1917"
+    }
+  ],
+  "raw_text": "<x_0.4014><y_0.3508># CAMPANILE<x_0.5977><y_0.3727><class_Title>\n\n<x_0.4268><y_0.3984>THE STAFF OF THE 1917 CAMPANILE OFFER THIS VOLUME TO THE MEMBERS AND FRIENDS OF THE RICE INSTITUTE AS A PERMANENT RECORD OF SCENES AND EXPERIENCES APT TO BE FORGOTTEN<x_0.5732><y_0.5922><class_Text>\n\n<x_0.4717><y_0.6328>1917<x_0.5293><y_0.6547><class_Page-footer>",
+  "elapsed_sec": 2.7634594440460205,
+  "image_size": [
+    1814,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.65",
+  "page": 12,
+  "render_size": [
+    1814,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.65",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

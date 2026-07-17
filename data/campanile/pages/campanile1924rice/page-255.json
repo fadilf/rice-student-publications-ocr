@@ -1,0 +1,109 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.56446243763367,
+        616.704,
+        1558.8871184604418,
+        1419.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        461.02036208125446,
+        1454.1119999999999,
+        1315.798778617249,
+        1485.0
+      ],
+      "text": "Standing: Coach F. D. Ashcraft, Buhler, Underwood, Dodson."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        462.9513374198147,
+        1487.112,
+        1175.4812373485388,
+        1513.776
+      ],
+      "text": "Sitting: Bloxsom, Prafka (c), Greer, and Morris."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        714.4072370634356,
+        1746.888,
+        1049.7532875267284,
+        1775.9279999999999
+      ],
+      "text": "# SEASON RECORD"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        624.2950545972914,
+        1810.7759999999998,
+        1200.583916749822,
+        1847.9999999999998
+      ],
+      "text": "Freshmen 22; Heights High 18"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        624.2950545972914,
+        1856.184,
+        1198.4383885958662,
+        1893.408
+      ],
+      "text": "Freshmen 18; Central High 21"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        624.2950545972914,
+        1901.592,
+        1196.2928604419103,
+        1936.7040000000002
+      ],
+      "text": "Freshmen 19; Harrisburg High 5"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        624.2950545972914,
+        1944.8880000000001,
+        1200.583916749822,
+        1982.112
+      ],
+      "text": "Freshmen 21; Heights High 9"
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.2336><x_0.8047><y_0.5375><class_Picture>\n\n<x_0.293><y_0.5508>Standing: Coach F. D. Ashcraft, Buhler, Underwood, Dodson.<x_0.6914><y_0.5625><class_Text>\n\n<x_0.2939><y_0.5633>Sitting: Bloxsom, Prafka (c), Greer, and Morris.<x_0.626><y_0.5734><class_Text>\n\n<x_0.4111><y_0.6617># SEASON RECORD<x_0.5674><y_0.6727><class_Section-header>\n\n<x_0.3691><y_0.6859>Freshmen 22; Heights High 18<x_0.6377><y_0.7><class_List-item>\n\n<x_0.3691><y_0.7031>Freshmen 18; Central High 21<x_0.6367><y_0.7172><class_List-item>\n\n<x_0.3691><y_0.7203>Freshmen 19; Harrisburg High 5<x_0.6357><y_0.7336><class_List-item>\n\n<x_0.3691><y_0.7367>Freshmen 21; Heights High 9<x_0.6377><y_0.7508><class_List-item>",
+  "elapsed_sec": 3.31390380859375,
+  "image_size": [
+    1809,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 255,
+  "render_size": [
+    1809,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

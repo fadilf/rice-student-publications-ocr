@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        609.836217765043,
+        788.4359999999999,
+        1141.8453868194842,
+        847.0
+      ],
+      "text": "GOETHE-VEREIN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        279.61684813753584,
+        896.1260000000001,
+        1456.9206876790831,
+        1493.624
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        331.34269340974214,
+        1521.938,
+        1397.3277936962752,
+        1608.8159999999998
+      ],
+      "text": "FIRST ROW: KLOTZ, RUDD, MIDDLETON (E.), BRYANT, MEHARG, UNDERWOOD (F. J ), UNDERWOOD  (P. H.) SECOND ROW: GARBRECHI, EISENLOHR, WEBER, MIDDLETON  (E. B.), RILEY, LILLARD THIRD ROW: ELLIS, ROWE, BENNETT, BARBER, JOHN FOURTH ROW: GLANCOCK, BENTON, WHEELER, MICHAUX, BLANEY, BANKHEAD, BUNTING"
+    }
+  ],
+  "raw_text": "<x_0.3906><y_0.3258>GOETHE-VEREIN<x_0.6611><y_0.35><class_Title>\n\n<x_0.2227><y_0.3703><x_0.8213><y_0.6172><class_Picture>\n\n<x_0.249><y_0.6289>FIRST ROW: KLOTZ, RUDD, MIDDLETON (E.), BRYANT, MEHARG, UNDERWOOD (F. J ), UNDERWOOD  (P. H.) SECOND ROW: GARBRECHI, EISENLOHR, WEBER, MIDDLETON  (E. B.), RILEY, LILLARD THIRD ROW: ELLIS, ROWE, BENNETT, BARBER, JOHN FOURTH ROW: GLANCOCK, BENTON, WHEELER, MICHAUX, BLANEY, BANKHEAD, BUNTING<x_0.791><y_0.6648><class_Text>",
+  "elapsed_sec": 3.01482892036438,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.66",
+  "page": 96,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.66",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

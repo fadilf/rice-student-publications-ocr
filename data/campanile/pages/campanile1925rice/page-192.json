@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        689.9369120113718,
+        133.2,
+        1183.1433188343995,
+        183.84
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        347.0911772565743,
+        268.08,
+        1484.0596832977967,
+        1183.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.9791852167733,
+        1224.48,
+        1504.9268582800285,
+        1492.56
+      ],
+      "text": "Scholastic difficulties played more havoc with the publications of the Insti- tute during the year 1924-'25 than ever before, resulting for one thing in continuous changes in the _Thresher_ editorial staff thruout the year. Mercer (Mamie) Ingram, Merne Sharpley, Kern Tips, E. Oren Arnold, Julius Jockusch, and J. M. Fariss are those not mentioned below who withdrew from responsible staff positions at various times during the year. Below is the organization as it stood at the end of the year."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        495.6966663823739,
+        1498.08,
+        1339.354600710732,
+        1608.72
+      ],
+      "text": "JACK GLENN.....Editor-in-Chief<br> ROBERT VADEN LOGSDON.....Business Manager<br> THEODORE BAYTOP STUBBS.....Managing Editor"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        781.2064250177683,
+        1635.1200000000001,
+        1053.6498217484009,
+        1661.2800000000002
+      ],
+      "text": "DEPARTMENTS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        493.74646311300637,
+        1674.48,
+        1337.4043974413646,
+        1745.52
+      ],
+      "text": "TOM RICE.....Literary<br> GORDON TURRENTINE.....Sports"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        779.4512420753376,
+        1771.9199999999998,
+        1061.2556144989337,
+        1798.08
+      ],
+      "text": "CONTRIBUTORS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        326.02898194740584,
+        1809.3600000000001,
+        1501.22147206823,
+        2077.44
+      ],
+      "text": "Donald B. Flint, Bernard Segal, Mike Looby, Lura Duff, Ruth Cathcart, Donald Barthelme, Herbert S. McConnell, Thomas P. Jackson, Martha Frances Hill, Gene Rhodes, Pinckney Fleming, Will Rivers Smith, Jack Bridgewater, Hazel Cannan, Geraldine Jennings, Sadie McLean, Jack Shannon, James Porter, lone Kidder, Katherine Thompson, Andree Falligant, B. E. Brewer, R. Carmen Davis, Marmaduke Wigglesworth, Dr. Theo Bald Blinkus, Solitary Sal, Famo- jo, Lyko, and Hal Hannon."
+    }
+  ],
+  "raw_text": "<x_0.4307><y_0.0555># Campanie<x_0.6836><y_0.0766><class_Title>\n\n<x_0.2549><y_0.1117><x_0.8379><y_0.493><class_Picture>\n\n<x_0.2451><y_0.5102>Scholastic difficulties played more havoc with the publications of the Insti- tute during the year 1924-'25 than ever before, resulting for one thing in continuous changes in the _Thresher_ editorial staff thruout the year. Mercer (Mamie) Ingram, Merne Sharpley, Kern Tips, E. Oren Arnold, Julius Jockusch, and J. M. Fariss are those not mentioned below who withdrew from responsible staff positions at various times during the year. Below is the organization as it stood at the end of the year.<x_0.8486><y_0.6219><class_Text>\n\n<x_0.3311><y_0.6242>JACK GLENN.....Editor-in-Chief<br> ROBERT VADEN LOGSDON.....Business Manager<br> THEODORE BAYTOP STUBBS.....Managing Editor<x_0.7637><y_0.6703><class_List-item>\n\n<x_0.4775><y_0.6813>DEPARTMENTS<x_0.6172><y_0.6922><class_Section-header>\n\n<x_0.3301><y_0.6977>TOM RICE.....Literary<br> GORDON TURRENTINE.....Sports<x_0.7627><y_0.7273><class_List-item>\n\n<x_0.4766><y_0.7383>CONTRIBUTORS<x_0.6211><y_0.7492><class_Section-header>\n\n<x_0.2441><y_0.7539>Donald B. Flint, Bernard Segal, Mike Looby, Lura Duff, Ruth Cathcart, Donald Barthelme, Herbert S. McConnell, Thomas P. Jackson, Martha Frances Hill, Gene Rhodes, Pinckney Fleming, Will Rivers Smith, Jack Bridgewater, Hazel Cannan, Geraldine Jennings, Sadie McLean, Jack Shannon, James Porter, lone Kidder, Katherine Thompson, Andree Falligant, B. E. Brewer, R. Carmen Davis, Marmaduke Wigglesworth, Dr. Theo Bald Blinkus, Solitary Sal, Famo- jo, Lyko, and Hal Hannon.<x_0.8467><y_0.8656><class_Text>",
+  "elapsed_sec": 6.37999764084816,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 192,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

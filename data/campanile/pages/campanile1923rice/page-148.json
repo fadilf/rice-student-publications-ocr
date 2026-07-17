@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        562.1415111111112,
+        420.0,
+        1219.2911644444446,
+        498.72
+      ],
+      "text": "Y. W. C. A. Vaudeville"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        413.50748444444446,
+        543.84,
+        1360.1228800000001,
+        768.7199999999999
+      ],
+      "text": "Autry House was the scene of much excitement and mystery on the night of October 17. Excitement because a wonderful entertainment was in progress, mystery because the audience was limited to the feminine part of Rice Institute. A bill of great variety and genius was presented to a most appreciative audience."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        411.55690666666663,
+        787.44,
+        1362.0734577777778,
+        1254.48
+      ],
+      "text": "Rumors of some of the happenings indicate that much talent, hitherto undiscovered, was on display. The Rice Co-ed Moving Picture Company made its successful debut in Tolstoi's great masterpiece of dramatic art The Ballad of the Beautious Hepzibah and the Luckless Ferdinaud. Great monologists and prima donnas thrilled and swayed their audience at will. A gypsy troupe caught snatches of blue sky and freedom and love, bringing them in and captivating the hearts of their hearers with their irresistible charms. But the sensation of the evening came, we are told, when a group of Rice's most dangerous flappers in daring costume appeared on the stage in a jazzy revue of song and dance."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        413.50748444444446,
+        1265.52,
+        1362.0734577777778,
+        1413.84
+      ],
+      "text": "The affair was so successful that a special dispensation was granted by the Supreme Committee, permitting a second perpetration of the bill--slightly modified--to which the other half of the Institute was invited."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.81088,
+        1488.7199999999998,
+        1463.1133866666667,
+        1950.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3555><y_0.175>Y. W. C. A. Vaudeville<x_0.6924><y_0.2078><class_Title>\n\n<x_0.2793><y_0.2266>Autry House was the scene of much excitement and mystery on the night of October 17. Excitement because a wonderful entertainment was in progress, mystery because the audience was limited to the feminine part of Rice Institute. A bill of great variety and genius was presented to a most appreciative audience.<x_0.7646><y_0.3203><class_Text>\n\n<x_0.2783><y_0.3281>Rumors of some of the happenings indicate that much talent, hitherto undiscovered, was on display. The Rice Co-ed Moving Picture Company made its successful debut in Tolstoi's great masterpiece of dramatic art The Ballad of the Beautious Hepzibah and the Luckless Ferdinaud. Great monologists and prima donnas thrilled and swayed their audience at will. A gypsy troupe caught snatches of blue sky and freedom and love, bringing them in and captivating the hearts of their hearers with their irresistible charms. But the sensation of the evening came, we are told, when a group of Rice's most dangerous flappers in daring costume appeared on the stage in a jazzy revue of song and dance.<x_0.7656><y_0.5227><class_Text>\n\n<x_0.2793><y_0.5273>The affair was so successful that a special dispensation was granted by the Supreme Committee, permitting a second perpetration of the bill--slightly modified--to which the other half of the Institute was invited.<x_0.7656><y_0.5891><class_Text>\n\n<x_0.2246><y_0.6203><x_0.8174><y_0.8125><class_Picture>",
+  "elapsed_sec": 1.895231306552887,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 148,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

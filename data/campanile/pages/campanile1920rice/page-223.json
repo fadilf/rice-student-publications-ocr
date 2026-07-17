@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.2720513119533,
+        457.44,
+        1430.6080653061224,
+        1318.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        325.99926297376095,
+        1470.0,
+        1337.1921725947523,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.32182390670553,
+        1989.36,
+        1394.3338355685132,
+        2068.08
+      ],
+      "text": "Our impression of the man who crammed all night trying to pep up for a nine o'clock final exam."
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1906><x_0.8213><y_0.5492><class_Picture>\n\n<x_0.2549><y_0.6125><x_0.7734><y_0.8172><class_Picture>\n\n<x_0.2002><y_0.8289>Our impression of the man who crammed all night trying to pep up for a nine o'clock final exam.<x_0.8027><y_0.8617><class_Text>",
+  "elapsed_sec": 0.9470914602279663,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 223,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

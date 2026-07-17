@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        173.9476951856946,
+        253.2,
+        1440.5423801925722,
+        1938.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        602.5812775790921,
+        2002.5600000000002,
+        1002.3532720770288,
+        2038.08
+      ],
+      "text": "Administration Cloister"
+    }
+  ],
+  "raw_text": "<x_0.1523><y_0.1055><x_0.8018><y_0.8078><class_Picture>\n\n<x_0.3721><y_0.8344>Administration Cloister<x_0.5771><y_0.8492><class_Caption>",
+  "elapsed_sec": 0.7247829437255859,
+  "image_size": [
+    1704,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 23,
+  "render_size": [
+    1704,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

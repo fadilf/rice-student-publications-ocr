@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        416.1263732962448,
+        661.92,
+        1149.693483171071,
+        723.8399999999999
+      ],
+      "text": "# BAKER, BOTTS, PARKER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        736.2815933240612,
+        776.1600000000001,
+        820.1735766342142,
+        794.88
+      ],
+      "text": "AND"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        625.8563315716272,
+        843.84,
+        936.4517674547985,
+        894.4799999999999
+      ],
+      "text": "GARWOOD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        723.0149541029207,
+        1072.56,
+        843.0,
+        1108.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        591.519147705146,
+        1263.84,
+        970.5938536856746,
+        1321.9199999999998
+      ],
+      "text": "Attorneys at Law"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        724.9659304589708,
+        1496.1599999999999,
+        844.9509763560501,
+        1531.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        452.4145335187761,
+        1726.8000000000002,
+        1041.219197774687,
+        1747.4399999999998
+      ],
+      "text": "COMMERCIAL BANK BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        621.9543788595271,
+        1792.56,
+        945.8164539638385,
+        1814.8799999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2812><y_0.2758># BAKER, BOTTS, PARKER<x_0.6572><y_0.3016><class_Caption>\n\n<x_0.4453><y_0.3234>AND<x_0.4883><y_0.3312><class_Caption>\n\n<x_0.3887><y_0.3516>GARWOOD<x_0.5479><y_0.3727><class_Caption>\n\n<x_0.4385><y_0.4469><x_0.5><y_0.4617><class_Picture>\n\n<x_0.3711><y_0.5266>Attorneys at Law<x_0.5654><y_0.5508><class_Caption>\n\n<x_0.4395><y_0.6234><x_0.501><y_0.6383><class_Picture>\n\n<x_0.2998><y_0.7195>COMMERCIAL BANK BUILDING<x_0.6016><y_0.7281><class_Caption>\n\n<x_0.3867><y_0.7469>HOUSTON, TEXAS<x_0.5527><y_0.7562><class_Caption>",
+  "elapsed_sec": 2.05116468667984,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 411,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

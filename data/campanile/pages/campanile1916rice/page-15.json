@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1916rice",
+  "page": 15,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1840,
+        2640
+      ],
+      "text": "WITH abiding faith in his plans and in the future of our university;\n\nWith profound respect for him and his achievements, and with deep appreciation of the good that he has done;\n\nWe, the first group of Seniors at the Rice Institute, now dedicate this consummation of our efforts to the man whose keen insight into the needs of the youth of Texas, and whose ready generosity has made possible the building of this Institute:\n\nWILLIAM MARSH RICE\nTHE FOUNDER\n"
+    }
+  ],
+  "raw_text": "WITH abiding faith in his plans and in the future of our university;\n\nWith profound respect for him and his achievements, and with deep appreciation of the good that he has done;\n\nWe, the first group of Seniors at the Rice Institute, now dedicate this consummation of our efforts to the man whose keen insight into the needs of the youth of Texas, and whose ready generosity has made possible the building of this Institute:\n\nWILLIAM MARSH RICE\nTHE FOUNDER\n",
+  "render_size": [
+    1840,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.69",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

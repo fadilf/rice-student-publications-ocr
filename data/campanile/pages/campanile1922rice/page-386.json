@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        490.070271062271,
+        845.52,
+        1141.5293186813185,
+        907.4399999999999
+      ],
+      "text": "## A Gateway to Progress"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        488.1197948717948,
+        914.88,
+        1143.4797948717949,
+        1108.08
+      ],
+      "text": "There it stands--a simple forty-foot gateway but unlike any other in the entire world. Through it have come many of the engineering ideas that have made this an electrical America."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        492.02074725274724,
+        1123.2,
+        1145.430271062271,
+        1372.56
+      ],
+      "text": "The story of electrical development begins in the Research Laboratories. Here the ruling spirit is one of knowledge--truth-- rather than immediate practical results. In this manner are established new theories-- tools for future use--which sooner or later find ready application."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        486.3643663003662,
+        1383.84,
+        1147.1856996336996,
+        1745.52
+      ],
+      "text": "The great industries that cluster around Niagara Falls, the electrically driven battleships, the trolley cars and electrified railways that carry millions, the lamps that glow in homes and streets, the household conveniences that have relieved women of drudgery, the labor-saving electrical tools of factories, all owe their existence, partly at least, to the co-ordinated efforts of the thousands who daily stream through this gateway."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        526.3491282051283,
+        1768.0800000000002,
+        1120.6592234432235,
+        1901.28
+      ],
+      "text": "General Electric General Office Company Schenectady N. Y. 95-486-U"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.8142710622711,
+        264.48,
+        1522.4573186813186,
+        2223.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3408><y_0.3523>## A Gateway to Progress<x_0.6748><y_0.3781><class_Title>\n\n<x_0.3398><y_0.3812>There it stands--a simple forty-foot gateway but unlike any other in the entire world. Through it have come many of the engineering ideas that have made this an electrical America.<x_0.6758><y_0.4617><class_Text>\n\n<x_0.3418><y_0.468>The story of electrical development begins in the Research Laboratories. Here the ruling spirit is one of knowledge--truth-- rather than immediate practical results. In this manner are established new theories-- tools for future use--which sooner or later find ready application.<x_0.6768><y_0.5719><class_Text>\n\n<x_0.3389><y_0.5766>The great industries that cluster around Niagara Falls, the electrically driven battleships, the trolley cars and electrified railways that carry millions, the lamps that glow in homes and streets, the household conveniences that have relieved women of drudgery, the labor-saving electrical tools of factories, all owe their existence, partly at least, to the co-ordinated efforts of the thousands who daily stream through this gateway.<x_0.6777><y_0.7273><class_Text>\n\n<x_0.3594><y_0.7367>General Electric General Office Company Schenectady N. Y. 95-486-U<x_0.6641><y_0.7922><class_Caption>\n\n<x_0.1602><y_0.1102><x_0.8701><y_0.9266><class_Picture>",
+  "elapsed_sec": 1.647863547007243,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 386,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

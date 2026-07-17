@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        737.3754516853933,
+        157.44000000000003,
+        859.2687101123596,
+        191.27999999999997
+      ],
+      "text": "SNOW"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        139.41588314606742,
+        226.8,
+        1457.2282786516853,
+        789.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.98956404494385,
+        813.84,
+        1419.1975820224718,
+        841.92
+      ],
+      "text": "Snow, a rare treat for Houston and Vicinity, conceals the campus beneath a white\\_blanket"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.17114606741572,
+        1158.72,
+        638.300611235955,
+        1670.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        187.00301123595509,
+        1696.8,
+        575.501204494382,
+        1751.28
+      ],
+      "text": "Cold-hearted co-eds find the climate very agreeable"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        937.2803955056179,
+        997.44,
+        1474.3908494382022,
+        1483.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        994.4239550561798,
+        1505.52,
+        1424.8534292134832,
+        1560.0
+      ],
+      "text": "Exactly 113 girls try to put snow down somebody's back"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        939.2306876404492,
+        1678.0800000000002,
+        1468.735002247191,
+        2171.2799999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        175.49628764044942,
+        2212.56,
+        680.2318921348315,
+        2261.28
+      ],
+      "text": "A huge snow-fight fills the cloisters with shouts and even disturbs classes"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.7681078651685,
+        2199.36,
+        1417.2472898876404,
+        2253.84
+      ],
+      "text": "Between and during lectures, big he-men display their prowess"
+    }
+  ],
+  "raw_text": "<x_0.4502><y_0.0656>SNOW<x_0.5127><y_0.0797><class_Section-header>\n\n<x_0.1436><y_0.0945><x_0.8193><y_0.3289><class_Picture>\n\n<x_0.1562><y_0.3391>Snow, a rare treat for Houston and Vicinity, conceals the campus beneath a white\\_blanket<x_0.7998><y_0.3508><class_Text>\n\n<x_0.1445><y_0.4828><x_0.3994><y_0.6961><class_Picture>\n\n<x_0.168><y_0.707>Cold-hearted co-eds find the climate very agreeable<x_0.3672><y_0.7297><class_Caption>\n\n<x_0.5527><y_0.4156><x_0.8281><y_0.618><class_Picture>\n\n<x_0.582><y_0.6273>Exactly 113 girls try to put snow down somebody's back<x_0.8027><y_0.65><class_Caption>\n\n<x_0.5537><y_0.6992><x_0.8252><y_0.9047><class_Picture>\n\n<x_0.1621><y_0.9219>A huge snow-fight fills the cloisters with shouts and even disturbs classes<x_0.4209><y_0.9422><class_Caption>\n\n<x_0.5791><y_0.9164>Between and during lectures, big he-men display their prowess<x_0.7988><y_0.9391><class_Caption>",
+  "elapsed_sec": 1.2617522776126862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 167,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

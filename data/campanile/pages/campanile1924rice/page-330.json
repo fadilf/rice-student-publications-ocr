@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        291.43349964362085,
+        337.44,
+        1402.343857448325,
+        414.47999999999996
+      ],
+      "text": "GALTEX PETROLEUM PRODUCTS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        293.3845188880969,
+        656.16,
+        1398.4418189593728,
+        733.1999999999999
+      ],
+      "text": "GALENA-SIGNAL OIL COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        735.4854796863863,
+        787.44,
+        954.5849408410548,
+        815.52
+      ],
+      "text": "OF TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.7811489665005,
+        958.08,
+        1225.191310049893,
+        1003.1999999999999
+      ],
+      "text": "HOUSTON, TEXAS, U. S. A."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        257.29066286528865,
+        1404.48,
+        737.4364989308625,
+        2107.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        906.9800712758375,
+        1291.92,
+        1484.286665716322,
+        1513.1999999999998
+      ],
+      "text": "Sylvan Beach Park"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1137.3954440484677,
+        1608.72,
+        1255.6272102637204,
+        1728.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        943.0739272986457,
+        1809.3600000000001,
+        1455.6066828225232,
+        1873.1999999999998
+      ],
+      "text": "SWIM—EAT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1158.4664518888096,
+        1970.64,
+        1240.4092601568068,
+        2008.08
+      ],
+      "text": "and"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1038.4787683535283,
+        2109.36,
+        1354.7389878831077,
+        2171.2799999999997
+      ],
+      "text": "DANCE"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        209.4906913756237,
+        2326.8,
+        282.0686072701355,
+        2356.8
+      ],
+      "text": "[14]"
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.1406>GALTEX PETROLEUM PRODUCTS<x_0.7969><y_0.1727><class_Caption>\n\n<x_0.2285><y_0.2734>GALENA-SIGNAL OIL COMPANY<x_0.7949><y_0.3055><class_Caption>\n\n<x_0.4551><y_0.3281>OF TEXAS<x_0.5674><y_0.3398><class_Caption>\n\n<x_0.3184><y_0.3992>HOUSTON, TEXAS, U. S. A.<x_0.7061><y_0.418><class_Caption>\n\n<x_0.21><y_0.5852><x_0.4561><y_0.8781><class_Picture>\n\n<x_0.543><y_0.5383>Sylvan Beach Park<x_0.8389><y_0.6305><class_Caption>\n\n<x_0.6611><y_0.6703><x_0.7217><y_0.7203><class_Picture>\n\n<x_0.5615><y_0.7539>SWIM—EAT<x_0.8242><y_0.7805><class_Caption>\n\n<x_0.6719><y_0.8211>and<x_0.7139><y_0.8367><class_Caption>\n\n<x_0.6104><y_0.8789>DANCE<x_0.7725><y_0.9047><class_Caption>\n\n<x_0.1855><y_0.9695>[14]<x_0.2227><y_0.982><class_Page-footer>",
+  "elapsed_sec": 2.087509661912918,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 330,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

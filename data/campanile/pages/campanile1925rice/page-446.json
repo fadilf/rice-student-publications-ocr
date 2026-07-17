@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        785.1068315565032,
+        519.36,
+        922.2061213930348,
+        637.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        556.5430083866382,
+        716.16,
+        1145.1143550817342,
+        1168.0800000000002
+      ],
+      "text": "Books constitute the world's memory in visible form; they are steadfast, unpre- suming friends and silent coun- sellors. Martin Luther said every great book is an action, and ev- ery great action is a book. Books too, are the windows through which the soul looks out."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        552.8376221748401,
+        1216.8,
+        1143.1641518123668,
+        1672.56
+      ],
+      "text": "In the natural sequence of all the events in the world's history, printing constitutes an impor- tant step. It came as a simple, an inevitable, comparatively in- significant corollary of writing which Carlyle said was the most miraculous of all things man has devised."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        381.4147547974414,
+        1788.7199999999998,
+        1234.6286851457,
+        1899.36
+      ],
+      "text": "Rein Printing Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.46455152807397,
+        1920.0,
+        817.4802058280029,
+        1959.3600000000001
+      ],
+      "text": "Caroline at McKinney"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        905.0443326226014,
+        1921.9199999999998,
+        1236.3838680881308,
+        1953.8400000000001
+      ],
+      "text": "Phone Preston 5555"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        148.9505250888415,
+        2295.12,
+        234.75946894100926,
+        2326.8
+      ],
+      "text": "[ 110 ]"
+    }
+  ],
+  "raw_text": "<x_0.4795><y_0.2164><x_0.5498><y_0.2656><class_Picture>\n\n<x_0.3623><y_0.2984>Books constitute the world's memory in visible form; they are steadfast, unpre- suming friends and silent coun- sellors. Martin Luther said every great book is an action, and ev- ery great action is a book. Books too, are the windows through which the soul looks out.<x_0.6641><y_0.4867><class_Text>\n\n<x_0.3604><y_0.507>In the natural sequence of all the events in the world's history, printing constitutes an impor- tant step. It came as a simple, an inevitable, comparatively in- significant corollary of writing which Carlyle said was the most miraculous of all things man has devised.<x_0.6631><y_0.6969><class_Text>\n\n<x_0.2725><y_0.7453>Rein Printing Co.<x_0.71><y_0.7914><class_Section-header>\n\n<x_0.2715><y_0.8>Caroline at McKinney<x_0.4961><y_0.8164><class_Text>\n\n<x_0.541><y_0.8008>Phone Preston 5555<x_0.7109><y_0.8141><class_Text>\n\n<x_0.1533><y_0.9563>[ 110 ]<x_0.1973><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 1.748653531074524,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 446,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.87793819241983,
+        481.92,
+        485.9179102040816,
+        1110.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        242.13948454810497,
+        1132.56,
+        470.70613644314864,
+        1170.0
+      ],
+      "text": "PHILIP HECKMAN ARBUCKLE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1122.0820897959184,
+        1338.7199999999998,
+        1354.354173760933,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1152.5056373177842,
+        2068.08,
+        1323.9306262390671,
+        2086.8
+      ],
+      "text": "LESLIE MANN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        522.192139941691,
+        660.0,
+        1390.6284034985422,
+        928.0799999999999
+      ],
+      "text": "Philip Heckman Arbuckle, the gentleman coach, who has faithfully guided the Owls through eight years of ups and downs of collegiate athletics. Working winning teams from scanty material and a slender student body, the record written into Texas football history for those years stands as a tribute to this one man. He is known wherever Rice is known."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.81548221574343,
+        1496.1599999999999,
+        1076.2517457725946,
+        1886.16
+      ],
+      "text": "Leslie Mann, big league baseball player, basketball star, and gymnast of note, piloted the basketball team through a strenuous season, and launched the baseball nine onto its rocky career. Liked by the men under him and admired by the whole student body, basketball results would certainly have been more gratifying had this coach been provided with more ample facilities for building a good team. Baseball results could not have been as dis- astrous as they were, if Leslie had been able to remain with us throughout the year."
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.2008><x_0.3369><y_0.4625><class_Picture>\n\n<x_0.2119><y_0.4719>PHILIP HECKMAN ARBUCKLE<x_0.3291><y_0.4875><class_Caption>\n\n<x_0.6631><y_0.5578><x_0.7822><y_0.8484><class_Picture>\n\n<x_0.6787><y_0.8617>LESLIE MANN<x_0.7666><y_0.8695><class_Caption>\n\n<x_0.3555><y_0.275>Philip Heckman Arbuckle, the gentleman coach, who has faithfully guided the Owls through eight years of ups and downs of collegiate athletics. Working winning teams from scanty material and a slender student body, the record written into Texas football history for those years stands as a tribute to this one man. He is known wherever Rice is known.<x_0.8008><y_0.3867><class_Text>\n\n<x_0.1943><y_0.6234>Leslie Mann, big league baseball player, basketball star, and gymnast of note, piloted the basketball team through a strenuous season, and launched the baseball nine onto its rocky career. Liked by the men under him and admired by the whole student body, basketball results would certainly have been more gratifying had this coach been provided with more ample facilities for building a good team. Baseball results could not have been as dis- astrous as they were, if Leslie had been able to remain with us throughout the year.<x_0.6396><y_0.7859><class_Text>",
+  "elapsed_sec": 2.419473797082901,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 141,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        181.13100636942676,
+        223.2,
+        1358.0559490445858,
+        382.55999999999995
+      ],
+      "text": "LUMBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        384.92331210191094,
+        440.64000000000004,
+        1144.7078318471338,
+        489.36
+      ],
+      "text": "Yellow Pine and Hardwood"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        512.4641426751591,
+        515.52,
+        1019.117166878981,
+        573.84
+      ],
+      "text": "For Every Purpose"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        200.04761273885345,
+        663.84,
+        323.8831286624204,
+        768.7199999999999
+      ],
+      "text": "Largest and Most Complete Stock of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        350.60039745222934,
+        656.16,
+        1194.2420382165606,
+        789.36
+      ],
+      "text": "HARDWOOD FLOORING IN TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1213.3536611464967,
+        665.52,
+        1333.2888458598725,
+        770.64
+      ],
+      "text": "CHEAPER Than Carpet and More Sanitary"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        228.71504713375793,
+        885.12,
+        1308.5217426751592,
+        978.72
+      ],
+      "text": "Farrar Lumber Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.6970394904459,
+        1020.0,
+        1051.4899159235667,
+        1057.44
+      ],
+      "text": "\"Service Plus the Goods\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        175.28050955414014,
+        1104.48,
+        489.6472050955413,
+        1132.56
+      ],
+      "text": "2401 Texas Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        864.8590675159236,
+        1106.1599999999999,
+        1360.0061146496816,
+        1130.64
+      ],
+      "text": "Phones Preston 1246 and 737"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.83632101910828,
+        1331.28,
+        1354.1556178343947,
+        1460.64
+      ],
+      "text": "Put Your Duds"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.80506496815286,
+        1550.64,
+        1257.0373707006368,
+        1781.28
+      ],
+      "text": "IN Eureka Suds"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        563.9485146496816,
+        1871.28,
+        969.5829605095543,
+        1918.0800000000002
+      ],
+      "text": "PRESTON 565"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.56021401273887,
+        2008.08,
+        1262.8878675159235,
+        2085.12
+      ],
+      "text": "# EUREKA LAUNDRY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        588.7156178343948,
+        2137.44,
+        952.4215031847134,
+        2176.8
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.093>LUMBER<x_0.7715><y_0.1594><class_Title>\n\n<x_0.2725><y_0.1836>Yellow Pine and Hardwood<x_0.6621><y_0.2039><class_Caption>\n\n<x_0.3379><y_0.2148>For Every Purpose<x_0.5977><y_0.2391><class_Caption>\n\n<x_0.1777><y_0.2766>Largest and Most Complete Stock of<x_0.2412><y_0.3203><class_Caption>\n\n<x_0.2549><y_0.2734>HARDWOOD FLOORING IN TEXAS<x_0.6875><y_0.3289><class_Caption>\n\n<x_0.6973><y_0.2773>CHEAPER Than Carpet and More Sanitary<x_0.7588><y_0.3211><class_Caption>\n\n<x_0.1924><y_0.3688>Farrar Lumber Co.<x_0.7461><y_0.4078><class_Caption>\n\n<x_0.3252><y_0.425>\"Service Plus the Goods\"<x_0.6143><y_0.4406><class_Caption>\n\n<x_0.165><y_0.4602>2401 Texas Avenue<x_0.3262><y_0.4719><class_Caption>\n\n<x_0.5186><y_0.4609>Phones Preston 1246 and 737<x_0.7725><y_0.4711><class_Caption>\n\n<x_0.1699><y_0.5547>Put Your Duds<x_0.7695><y_0.6086><class_Text>\n\n<x_0.2227><y_0.6461>IN Eureka Suds<x_0.7197><y_0.7422><class_Text>\n\n<x_0.3643><y_0.7797>PRESTON 565<x_0.5723><y_0.7992><class_Text>\n\n<x_0.2236><y_0.8367># EUREKA LAUNDRY<x_0.7227><y_0.8688><class_Text>\n\n<x_0.377><y_0.8906>HOUSTON, TEXAS<x_0.5635><y_0.907><class_Text>",
+  "elapsed_sec": 1.9562398791313171,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 347,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

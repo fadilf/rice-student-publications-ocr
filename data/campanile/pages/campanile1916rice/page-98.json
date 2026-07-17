@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        123.25081915336571,
+        120.0,
+        1618.4112866065232,
+        286.8
+      ],
+      "text": "# THE CAMPANLE & AN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        553.6994431644691,
+        502.56,
+        1189.913041498959,
+        551.28
+      ],
+      "text": "THE CHORAL CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        128.90691797362942,
+        620.64,
+        1627.9681432338652,
+        1809.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        250.80559944482997,
+        1835.52,
+        1500.2183250520472,
+        1912.5600000000002
+      ],
+      "text": "TOP: BERAUD, HARRIS (F. L.), WALL, SCALES, ROBINSON, DUNSETH, BANKHEAD, KALB MIDDLE: MARTIN, JOHN, ROWE, HALL (O.), INABNIT, SKINNER, HARRIS [E.), SULLIVAN, WAGGAMAN BOTTOM: McALLISTER, RED, LEESEMAN, SCHULTZ, GOAR, HALL (H. R.)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        130.85729687716864,
+        2137.44,
+        1620.3616655100625,
+        2340.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1299><y_0.05># THE CAMPANLE & AN<x_0.8965><y_0.1195><class_Title>\n\n<x_0.3506><y_0.2094>THE CHORAL CLUB<x_0.6768><y_0.2297><class_Section-header>\n\n<x_0.1328><y_0.2586><x_0.9014><y_0.7539><class_Picture>\n\n<x_0.1953><y_0.7648>TOP: BERAUD, HARRIS (F. L.), WALL, SCALES, ROBINSON, DUNSETH, BANKHEAD, KALB MIDDLE: MARTIN, JOHN, ROWE, HALL (O.), INABNIT, SKINNER, HARRIS [E.), SULLIVAN, WAGGAMAN BOTTOM: McALLISTER, RED, LEESEMAN, SCHULTZ, GOAR, HALL (H. R.)<x_0.8359><y_0.7969><class_Caption>\n\n<x_0.1338><y_0.8906><x_0.8975><y_0.975><class_Picture>",
+  "elapsed_sec": 2.635230243206024,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 98,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

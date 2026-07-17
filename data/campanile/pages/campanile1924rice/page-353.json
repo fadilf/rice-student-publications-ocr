@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.49479686386317,
+        941.28,
+        1446.04668852459,
+        1027.44
+      ],
+      "text": "**HOUSTON'S BANK of SERVICE**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        468.7811489665005,
+        1188.72,
+        1146.9554383464008,
+        1301.28
+      ],
+      "text": "Student Accounts are Given<br> Special Attention"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        485.7550163934426,
+        1370.64,
+        1124.12851318603,
+        1520.64
+      ],
+      "text": "Our Savings Department is Open<br> Every Saturday Evening<br> From 5 p. m. to 8 p. m."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        560.088849607983,
+        1638.7199999999998,
+        1059.3546742694225,
+        1670.64
+      ],
+      "text": "CAPITAL and SURPLUS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        682.0275523877406,
+        1704.48,
+        939.3669907341412,
+        1753.2
+      ],
+      "text": "$2,000,000"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.73477405559512,
+        1940.6399999999999,
+        617.2537134711332,
+        2081.2799999999997
+      ],
+      "text": "SAVINGS<br> DEPARTMENT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        691.5875466856735,
+        1861.92,
+        927.8559771917319,
+        2148.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1101.3015880256594,
+        1938.7199999999998,
+        1316.4990106913758,
+        2075.52
+      ],
+      "text": "SAFETY<br> BOXES"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1377.565913043478,
+        2334.48,
+        1451.8997462580185,
+        2368.08
+      ],
+      "text": "[35]"
+    }
+  ],
+  "raw_text": "<x_0.165><y_0.3922>**HOUSTON'S BANK of SERVICE**<x_0.8193><y_0.4281><class_Caption>\n\n<x_0.3184><y_0.4953>Student Accounts are Given<br> Special Attention<x_0.666><y_0.5422><class_Text>\n\n<x_0.3271><y_0.5711>Our Savings Department is Open<br> Every Saturday Evening<br> From 5 p. m. to 8 p. m.<x_0.6543><y_0.6336><class_Text>\n\n<x_0.3652><y_0.6828>CAPITAL and SURPLUS<x_0.6211><y_0.6961><class_Section-header>\n\n<x_0.4277><y_0.7102>$2,000,000<x_0.5596><y_0.7305><class_Text>\n\n<x_0.1846><y_0.8086>SAVINGS<br> DEPARTMENT<x_0.3945><y_0.8672><class_Text>\n\n<x_0.4326><y_0.7758><x_0.5537><y_0.8953><class_Picture>\n\n<x_0.6426><y_0.8078>SAFETY<br> BOXES<x_0.7529><y_0.8648><class_Text>\n\n<x_0.7842><y_0.9727>[35]<x_0.8223><y_0.9867><class_Page-footer>",
+  "elapsed_sec": 2.1357250809669495,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 353,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

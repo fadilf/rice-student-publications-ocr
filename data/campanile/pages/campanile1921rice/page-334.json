@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        150.51340636942672,
+        363.84000000000003,
+        1485.5967796178343,
+        943.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        232.42036178343952,
+        1338.7199999999998,
+        704.7504713375796,
+        1419.3600000000001
+      ],
+      "text": "Battelstein’s"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.39213248407648,
+        1475.52,
+        662.8219108280254,
+        1507.44
+      ],
+      "text": "Good-looking Clothes full of—"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.44196687898094,
+        1561.92,
+        741.0235515923566,
+        1616.16
+      ],
+      "text": "STYLE-QUALITY-FIT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.342298089172,
+        1661.2800000000002,
+        742.9737171974522,
+        1741.92
+      ],
+      "text": "is what you get when buying your clothes at—"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        230.66521273885348,
+        1794.48,
+        701.045156687898,
+        1895.52
+      ],
+      "text": "Battelstein’S"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.29246369426752,
+        1950.0,
+        556.3428687898089,
+        1980.0
+      ],
+      "text": "Ready-to-Wear Clothes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        432.50735286624206,
+        2004.48,
+        742.9737171974522,
+        2030.6399999999999
+      ],
+      "text": "Tailor-Made Clothes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.51700382165603,
+        2083.2,
+        569.6039949044587,
+        2109.36
+      ],
+      "text": "618 Main St."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        946.5710063694268,
+        1511.2800000000002,
+        1417.1459668789807,
+        1897.4399999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1523><y_0.1516><x_0.8369><y_0.393><class_Picture>\n\n<x_0.1943><y_0.5578>Battelstein’s<x_0.4365><y_0.5914><class_Title>\n\n<x_0.1748><y_0.6148>Good-looking Clothes full of—<x_0.415><y_0.6281><class_Text>\n\n<x_0.1738><y_0.6508>STYLE-QUALITY-FIT<x_0.4551><y_0.6734><class_Text>\n\n<x_0.1758><y_0.6922>is what you get when buying your clothes at—<x_0.4561><y_0.7258><class_Text>\n\n<x_0.1934><y_0.7477>Battelstein’S<x_0.4346><y_0.7898><class_Title>\n\n<x_0.1768><y_0.8125>Ready-to-Wear Clothes<x_0.3604><y_0.825><class_Text>\n\n<x_0.2969><y_0.8352>Tailor-Made Clothes<x_0.4561><y_0.8461><class_Text>\n\n<x_0.2646><y_0.868>618 Main St.<x_0.3672><y_0.8789><class_Text>\n\n<x_0.5605><y_0.6297><x_0.8018><y_0.7906><class_Picture>",
+  "elapsed_sec": 1.163274884223938,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 334,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

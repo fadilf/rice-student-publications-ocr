@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        286.8,
+        627.8279288526816,
+        434.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        740.2018139850645,
+        307.44,
+        1001.2369846571622,
+        427.44
+      ],
+      "text": "# Engineers' Ball"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1104.0512858112695,
+        288.72,
+        1450.927618737271,
+        436.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        275.2938829599457,
+        500.64000000000004,
+        1454.634396198235,
+        652.56
+      ],
+      "text": "The annual dance sponsored by the Rice Engineering Society was held at the River Oaks Country Club on the tenth of November and had the distinction of being the first large dance of the new term. The large crowd in attendance made evident the fact that Rice students had lost none of their enthusiasm for dancing during vacation."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.2448184657162,
+        660.0,
+        1456.5853317040053,
+        928.0799999999999
+      ],
+      "text": "An enormous electric sign blazing across the front of the building could be seen from the very entrance of River Oaks Boulevard and proclaimed to the world at large that the Engineers were giving the dance. Inside, the setting for the dance was made attractive as well as appropriate by a large engineering shield at one end of the ball room and streamers of red and white, the colors of the Society, festooned from the chandeliers. Some unusual lighting effects, obtained through the clever use of spotlights, and a dance indicator made to represent an ammeter perfected the engineering theme."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.2448184657162,
+        933.84,
+        1452.8785542430412,
+        1001.2800000000001
+      ],
+      "text": "The grand march was led by Mr. R. C. Wallis of Denison and Miss Eloise Pardue of Houston to the music of the Houstonians."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        279.19575397148674,
+        1012.56,
+        1452.8785542430412,
+        1085.52
+      ],
+      "text": "At midnight a salad course was served, and Lee’s Owls arrived to furnish the music for the second half of the dance. Three o’clock brought the affair to a close."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.2448184657162,
+        1093.2,
+        1452.8785542430412,
+        1241.28
+      ],
+      "text": "Those responsible for such a delightful evening were Mr. K. K. Kreamer, general chairman of the dance committee; Mr. W. F. Black, decorations; Mr. F. W. Godsey, electrical effects; Mr. W. J. Grace, music; Mr. J. H. Hunter, programs; Mr. J. B. Alexander, refreshments."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        279.19575397148674,
+        1483.2,
+        1448.9766832315001,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1195><x_0.3789><y_0.1812><class_Picture>\n\n<x_0.4365><y_0.1281># Engineers' Ball<x_0.5703><y_0.1781><class_Title>\n\n<x_0.623><y_0.1203><x_0.8008><y_0.182><class_Picture>\n\n<x_0.1982><y_0.2086>The annual dance sponsored by the Rice Engineering Society was held at the River Oaks Country Club on the tenth of November and had the distinction of being the first large dance of the new term. The large crowd in attendance made evident the fact that Rice students had lost none of their enthusiasm for dancing during vacation.<x_0.8027><y_0.2719><class_Text>\n\n<x_0.1992><y_0.275>An enormous electric sign blazing across the front of the building could be seen from the very entrance of River Oaks Boulevard and proclaimed to the world at large that the Engineers were giving the dance. Inside, the setting for the dance was made attractive as well as appropriate by a large engineering shield at one end of the ball room and streamers of red and white, the colors of the Society, festooned from the chandeliers. Some unusual lighting effects, obtained through the clever use of spotlights, and a dance indicator made to represent an ammeter perfected the engineering theme.<x_0.8037><y_0.3867><class_Text>\n\n<x_0.1992><y_0.3891>The grand march was led by Mr. R. C. Wallis of Denison and Miss Eloise Pardue of Houston to the music of the Houstonians.<x_0.8018><y_0.4172><class_Text>\n\n<x_0.2002><y_0.4219>At midnight a salad course was served, and Lee’s Owls arrived to furnish the music for the second half of the dance. Three o’clock brought the affair to a close.<x_0.8018><y_0.4523><class_Text>\n\n<x_0.1992><y_0.4555>Those responsible for such a delightful evening were Mr. K. K. Kreamer, general chairman of the dance committee; Mr. W. F. Black, decorations; Mr. F. W. Godsey, electrical effects; Mr. W. J. Grace, music; Mr. J. H. Hunter, programs; Mr. J. B. Alexander, refreshments.<x_0.8018><y_0.5172><class_Text>\n\n<x_0.2002><y_0.618><x_0.7998><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.2787851095199585,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 158,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

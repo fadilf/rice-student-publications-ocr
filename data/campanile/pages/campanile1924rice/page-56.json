@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.8776108339273,
+        238.07999999999998,
+        697.2455024946544,
+        849.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        771.5793357091948,
+        241.92000000000002,
+        1432.7797576621526,
+        446.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        893.5180384889524,
+        564.48,
+        1333.6679800427657,
+        590.64
+      ],
+      "text": "EDWARD FAUCETT CHAVANNE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        933.5139330007128,
+        598.08,
+        1293.672085531005,
+        630.0
+      ],
+      "text": "Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        796.3572801140413,
+        650.64,
+        1430.8287384176763,
+        757.4399999999999
+      ],
+      "text": "Candidate for B.A. degree; Louisiana Society; Senior Cane Committee; President B.S.U. Council '23-'24; Assistant in Business Administration '23- '24; Y.M.C.A."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        977.4118660014256,
+        834.48,
+        1428.8777191732001,
+        1441.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.27834640057023,
+        1059.3600000000001,
+        743.0944547398433,
+        1125.12
+      ],
+      "text": "Audrey Merle College<br> Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        241.8776108339273,
+        1145.52,
+        880.2511076265146,
+        1196.16
+      ],
+      "text": "Candidate for B. A. degree; P. A. L.S. '22-'24; Senior Cane Committee."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.12169351389872,
+        1440.0,
+        695.4895851746259,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        948.9269850320742,
+        1653.8400000000001,
+        1278.4541354240912,
+        1719.3600000000001
+      ],
+      "text": "John Scurlock Cook Texarkana, Arkansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        796.3572801140413,
+        1740.0,
+        1126.079532430506,
+        1768.0800000000002
+      ],
+      "text": "Candidate for B. a. degree."
+    }
+  ],
+  "raw_text": "<x_0.2021><y_0.0992><x_0.4355><y_0.3539><class_Picture>\n\n<x_0.4736><y_0.1008><x_0.8125><y_0.1859><class_Picture>\n\n<x_0.5361><y_0.2352>EDWARD FAUCETT CHAVANNE<x_0.7617><y_0.2461><class_Caption>\n\n<x_0.5566><y_0.2492>Lake Charles, Louisiana<x_0.7412><y_0.2625><class_Caption>\n\n<x_0.4863><y_0.2711>Candidate for B.A. degree; Louisiana Society; Senior Cane Committee; President B.S.U. Council '23-'24; Assistant in Business Administration '23- '24; Y.M.C.A.<x_0.8115><y_0.3156><class_Caption>\n\n<x_0.5791><y_0.3477><x_0.8105><y_0.6008><class_Picture>\n\n<x_0.2715><y_0.4414>Audrey Merle College<br> Houston, Texas<x_0.459><y_0.4688><class_Caption>\n\n<x_0.2021><y_0.4773>Candidate for B. A. degree; P. A. L.S. '22-'24; Senior Cane Committee.<x_0.5293><y_0.4984><class_Caption>\n\n<x_0.2012><y_0.6><x_0.4346><y_0.8539><class_Picture>\n\n<x_0.5645><y_0.6891>John Scurlock Cook Texarkana, Arkansas<x_0.7334><y_0.7164><class_Caption>\n\n<x_0.4863><y_0.725>Candidate for B. a. degree.<x_0.6553><y_0.7367><class_Caption>",
+  "elapsed_sec": 1.340429961681366,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 56,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

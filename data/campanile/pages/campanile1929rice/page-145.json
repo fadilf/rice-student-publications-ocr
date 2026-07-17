@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 145,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1720,
+        2400
+      ],
+      "text": "A person who sees the campus of Rice Institute only at noon cannot fully realize its charming beauty. The bell tower of the Palmer Chapel late in the evening, the Administration Building with its lighted cloisters on a moon-lit night, or the dimly lighted walks of the Academic Court with its tall, waving trees can hardly be equalled from the standpoint of beauty.\n"
+    }
+  ],
+  "raw_text": "A person who sees the campus of Rice Institute only at noon cannot fully realize its charming beauty. The bell tower of the Palmer Chapel late in the evening, the Administration Building with its lighted cloisters on a moon-lit night, or the dimly lighted walks of the Academic Court with its tall, waving trees can hardly be equalled from the standpoint of beauty.\n",
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

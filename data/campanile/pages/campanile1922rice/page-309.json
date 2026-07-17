@@ -1,0 +1,49 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        411.20407912087916,
+        513.48,
+        1356.307317216117,
+        585.8159999999999
+      ],
+      "text": "# Texas Outsplashes Rice..."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        187.2113934065934,
+        476.52,
+        1477.743964835165,
+        2103.8160000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2812><y_0.1945># Texas Outsplashes Rice...<x_0.7217><y_0.2219><class_Title>\n\n<x_0.1768><y_0.1805><x_0.7783><y_0.7969><class_Picture>",
+  "elapsed_sec": 0.7701859474182129,
+  "image_size": [
+    1760,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 309,
+  "render_size": [
+    1760,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

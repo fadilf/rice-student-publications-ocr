@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        191.37389707927676,
+        315.12,
+        1359.2283438108484,
+        346.79999999999995
+      ],
+      "text": "COMFORT WITHOUT EXTRAVAGANCE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.92869652294854,
+        399.35999999999996,
+        1298.3578815020862,
+        1344.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        423.9302787204451,
+        1385.52,
+        1123.16020472879,
+        1475.52
+      ],
+      "text": "The Rice Hotel"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        580.0083872044507,
+        1488.7199999999998,
+        972.5448300417246,
+        1546.8
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        509.57814075104307,
+        1574.88,
+        1041.219197774687,
+        1693.2
+      ],
+      "text": "The University Student’s Headquarters"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        764.9609457579973,
+        1719.3600000000001,
+        783.8854164116829,
+        1736.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        522.8447799721836,
+        1775.52,
+        856.2666392211405,
+        1807.44
+      ],
+      "text": "Francis I Dining Room"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        521.0889012517385,
+        1814.8799999999999,
+        993.4202770514602,
+        1845.1200000000001
+      ],
+      "text": "Roof Garden-200 foot elevation"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        521.0889012517385,
+        1852.5600000000002,
+        844.9509763560501,
+        1886.16
+      ],
+      "text": "Cafeteria-seating 700"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        521.0889012517385,
+        1893.8400000000001,
+        951.6693830319889,
+        1925.52
+      ],
+      "text": "Lunch Room and Coffee Shop"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        522.8447799721836,
+        1933.2,
+        726.7218091794159,
+        1963.1999999999998
+      ],
+      "text": "Beauty Parlor"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        189.42292072322672,
+        2036.16,
+        1361.1793201668984,
+        2070.0
+      ],
+      "text": "600 ROOMS OF SOLID COMFORT"
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.1313>COMFORT WITHOUT EXTRAVAGANCE<x_0.7646><y_0.1445><class_Caption>\n\n<x_0.1914><y_0.1664><x_0.7334><y_0.5602><class_Picture>\n\n<x_0.2852><y_0.5773>The Rice Hotel<x_0.6436><y_0.6148><class_Title>\n\n<x_0.3652><y_0.6203>Houston, Texas<x_0.5664><y_0.6445><class_Text>\n\n<x_0.3291><y_0.6562>The University Student’s Headquarters<x_0.6016><y_0.7055><class_Text>\n\n<x_0.46><y_0.7164><x_0.4697><y_0.7234><class_Picture>\n\n<x_0.3359><y_0.7398>Francis I Dining Room<x_0.5068><y_0.7531><class_List-item>\n\n<x_0.335><y_0.7562>Roof Garden-200 foot elevation<x_0.5771><y_0.7688><class_List-item>\n\n<x_0.335><y_0.7719>Cafeteria-seating 700<x_0.501><y_0.7859><class_List-item>\n\n<x_0.335><y_0.7891>Lunch Room and Coffee Shop<x_0.5557><y_0.8023><class_List-item>\n\n<x_0.3359><y_0.8055>Beauty Parlor<x_0.4404><y_0.818><class_List-item>\n\n<x_0.165><y_0.8484>600 ROOMS OF SOLID COMFORT<x_0.7656><y_0.8625><class_Text>",
+  "elapsed_sec": 1.7875052392482758,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 373,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

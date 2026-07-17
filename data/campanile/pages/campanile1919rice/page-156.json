@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        337.92820041067756,
+        440.804,
+        612.8715696098562,
+        1055.7498
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        620.5471540041068,
+        554.3958,
+        902.969297741273,
+        1165.7086
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        912.6129806981518,
+        696.3249999999999,
+        1185.5882513347024,
+        1305.7002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1195.2319342915812,
+        864.654,
+        1475.685979466119,
+        1475.9668000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        326.51322874743323,
+        1074.6414,
+        608.9353724845996,
+        1443.7541999999999
+      ],
+      "text": "GERLACH - Too speedy to be followed around the court in his rush after the ball, Gerlach was a consistent scoring asset for the Owls. He never let his push and figh waver for an instant; frequently he carried the brunt of the attack. A clean player all the way, he nevertheless made many personal fouls in his eagerness to fight for the ball. Keep your eyes on Gerlach next year!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        622.5152525667351,
+        1188.2332,
+        897.2618119096509,
+        1536.5167999999999
+      ],
+      "text": "McKEAN - Came out from comparative obscurity or early season to a remarkable finish. This Freshman won his first \"R\" on the basketball team this year; it will not be his last. Experience will make McKeen a player to be feared on the court. He is fast and heavy enough to follow the ball to all four corners and back again. McKeen's position on the Owl squad was guarding."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        906.9054948665297,
+        1324.5918000000001,
+        1187.5563498973306,
+        1731.2456
+      ],
+      "text": "**LOVETT. -- Little \"Doc\" made his debut into the \"R\" association via the basketball road this year. What Lovett lacked in weight and experience, he more than made up for in speed, never and unmistakable basketball stuff, and his accuracy in shooting goals became proverbial. With the invaluable experience that he received on the quintet this year, \"Little Doc\" should show the big things that are expected of him in the 1620 season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1185.5882513347024,
+        1494.8583999999998,
+        1464.2710078028747,
+        1820.3752000000002
+      ],
+      "text": "WINSBOROUGH. - A Georgia peach product and an all around athlete. Robb won his initial \"R\" with the quiet this season. In every game he was a hard worker and scrapper of the first class. His scooped up long shots in several games favored strongly of flattering luck until they became a habit. Winsborough has a great basketball future in store for him."
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.182><x_0.3721><y_0.4359><class_Picture>\n\n<x_0.376><y_0.2289><x_0.5195><y_0.4813><class_Picture>\n\n<x_0.5244><y_0.2875><x_0.6631><y_0.5391><class_Picture>\n\n<x_0.668><y_0.357><x_0.8105><y_0.6094><class_Picture>\n\n<x_0.2266><y_0.4437>GERLACH - Too speedy to be followed around the court in his rush after the ball, Gerlach was a consistent scoring asset for the Owls. He never let his push and figh waver for an instant; frequently he carried the brunt of the attack. A clean player all the way, he nevertheless made many personal fouls in his eagerness to fight for the ball. Keep your eyes on Gerlach next year!<x_0.3701><y_0.5961><class_Text>\n\n<x_0.377><y_0.4906>McKEAN - Came out from comparative obscurity or early season to a remarkable finish. This Freshman won his first \"R\" on the basketball team this year; it will not be his last. Experience will make McKeen a player to be feared on the court. He is fast and heavy enough to follow the ball to all four corners and back again. McKeen's position on the Owl squad was guarding.<x_0.5166><y_0.6344><class_Text>\n\n<x_0.5215><y_0.5469>**LOVETT. -- Little \"Doc\" made his debut into the \"R\" association via the basketball road this year. What Lovett lacked in weight and experience, he more than made up for in speed, never and unmistakable basketball stuff, and his accuracy in shooting goals became proverbial. With the invaluable experience that he received on the quintet this year, \"Little Doc\" should show the big things that are expected of him in the 1620 season.<x_0.6641><y_0.7148><class_Text>\n\n<x_0.6631><y_0.6172>WINSBOROUGH. - A Georgia peach product and an all around athlete. Robb won his initial \"R\" with the quiet this season. In every game he was a hard worker and scrapper of the first class. His scooped up long shots in several games favored strongly of flattering luck until they became a habit. Winsborough has a great basketball future in store for him.<x_0.8047><y_0.7516><class_Text>",
+  "elapsed_sec": 6.7230894565582275,
+  "image_size": [
+    1728,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 156,
+  "render_size": [
+    1728,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

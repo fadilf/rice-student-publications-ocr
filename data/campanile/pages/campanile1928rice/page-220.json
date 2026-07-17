@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        306.67474285714286,
+        916.8000000000001,
+        619.2020571428571,
+        941.28
+      ],
+      "text": "# CABANISS PUTS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        743.0814857142858,
+        1136.16,
+        948.7018285714286,
+        1164.48
+      ],
+      "text": "**SMILEY, (Captain)**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        758.2981714285714,
+        1188.72,
+        950.6526857142856,
+        1216.8
+      ],
+      "text": "_T. C. U. Meet_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.85714285714286,
+        1233.84,
+        1442.2686857142858,
+        1470.0
+      ],
+      "text": "The Rice track team defeated the Texas Christian University cinder path artists in a one-sided meet opening their Conference schedule. The Owls captured thirteen of the fifteen first places and also added numerous second places. Captain Bill Smiley was in form and carried off 10% points, with Elbert Myers a close second having a total of 10 points. Captain Smiley won his on the track events as well as in the field, while Myers devoted his energy to the weights."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        765.9065142857143,
+        1494.48,
+        927.8276571428571,
+        1526.16
+      ],
+      "text": "_Baylor Meet_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.808,
+        1539.36,
+        1440.3178285714284,
+        1614.48
+      ],
+      "text": "The Baylor Bears were the next team to suffer defeat at the hands of the Rice squad. The well balanced Rice team completely walked away with the meet, capturing twelve"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        596.3770285714286,
+        1625.52,
+        1080.1896,
+        2017.44
+      ],
+      "text": "of the fifteen first places. The meet took on a one-sided aspect soon after the first two events, and then it was all Rice’s meet. Jack Taylor, the giant Baylor star, heaved the discus 145 feet 4 inches, unofficially, to better the Conference record, and Greer of Rice equaled the Confederec record of 50.4 second on the 440 yard dash."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        251.4654857142857,
+        1653.8400000000001,
+        563.9928000000001,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1114.5246857142859,
+        1651.92,
+        1434.6603428571427,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        259.0738285714285,
+        2075.52,
+        546.8252571428571,
+        2105.52
+      ],
+      "text": "**CABANISS (Captain-Elect)**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1141.2514285714287,
+        2077.44,
+        1396.4235428571428,
+        2107.44
+      ],
+      "text": "GREER (Captain-Elect)"
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.382># CABANISS PUTS<x_0.3799><y_0.3922><class_Caption>\n\n<x_0.4434><y_0.4734>**SMILEY, (Captain)**<x_0.5488><y_0.4852><class_Caption>\n\n<x_0.4512><y_0.4953>_T. C. U. Meet_<x_0.5498><y_0.507><class_Section-header>\n\n<x_0.1875><y_0.5141>The Rice track team defeated the Texas Christian University cinder path artists in a one-sided meet opening their Conference schedule. The Owls captured thirteen of the fifteen first places and also added numerous second places. Captain Bill Smiley was in form and carried off 10% points, with Elbert Myers a close second having a total of 10 points. Captain Smiley won his on the track events as well as in the field, while Myers devoted his energy to the weights.<x_0.8018><y_0.6125><class_Text>\n\n<x_0.4551><y_0.6227>_Baylor Meet_<x_0.5381><y_0.6359><class_Section-header>\n\n<x_0.1885><y_0.6414>The Baylor Bears were the next team to suffer defeat at the hands of the Rice squad. The well balanced Rice team completely walked away with the meet, capturing twelve<x_0.8008><y_0.6727><class_Text>\n\n<x_0.3682><y_0.6773>of the fifteen first places. The meet took on a one-sided aspect soon after the first two events, and then it was all Rice’s meet. Jack Taylor, the giant Baylor star, heaved the discus 145 feet 4 inches, unofficially, to better the Conference record, and Greer of Rice equaled the Confederec record of 50.4 second on the 440 yard dash.<x_0.6162><y_0.8406><class_Text>\n\n<x_0.1914><y_0.6891><x_0.3516><y_0.8516><class_Picture>\n\n<x_0.6338><y_0.6883><x_0.7979><y_0.8539><class_Picture>\n\n<x_0.1953><y_0.8648>**CABANISS (Captain-Elect)**<x_0.3428><y_0.8773><class_Caption>\n\n<x_0.6475><y_0.8656>GREER (Captain-Elect)<x_0.7783><y_0.8781><class_Caption>",
+  "elapsed_sec": 1.6167535781860352,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 220,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

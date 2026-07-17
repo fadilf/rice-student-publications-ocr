@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.5073008797654,
+        363.84000000000003,
+        1405.1880703812317,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        607.1623390029325,
+        1151.28,
+        1016.611375953079,
+        1198.08
+      ],
+      "text": "SCHARNBERG, LESTER NATHAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        267.93800586510264,
+        1263.84,
+        572.8302615835777,
+        1310.64
+      ],
+      "text": "# RUDERSDORF, WILLIAM Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        266.1823882697947,
+        1368.72,
+        576.5365653958944,
+        1417.44
+      ],
+      "text": "# SHANDS, LALU NOBLES Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1010.9543859237538,
+        1265.52,
+        1365.1990029325514,
+        1308.72
+      ],
+      "text": "# SHACKLETT, JOHN WILSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        978.5729947214074,
+        1370.64,
+        1367.1496891495603,
+        1415.52
+      ],
+      "text": "# SHELBURN, SAMUEL AINSLIE Sherman, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.55661466275663,
+        1601.28,
+        1407.1387565982404,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1516><x_0.8105><y_0.4086><class_Picture>\n\n<x_0.4014><y_0.4797>SCHARNBERG, LESTER NATHAN Houston, Texas<x_0.6113><y_0.4992><class_Caption>\n\n<x_0.2275><y_0.5266># RUDERSDORF, WILLIAM Houston, Texas<x_0.3838><y_0.5461><class_Caption>\n\n<x_0.2266><y_0.5703># SHANDS, LALU NOBLES Houston, Texas<x_0.3857><y_0.5906><class_Caption>\n\n<x_0.6084><y_0.5273># SHACKLETT, JOHN WILSON Houston, Texas<x_0.79><y_0.5453><class_Caption>\n\n<x_0.5918><y_0.5711># SHELBURN, SAMUEL AINSLIE Sherman, Texas<x_0.791><y_0.5898><class_Caption>\n\n<x_0.2109><y_0.6672><x_0.8115><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.1203775703907013,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 89,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

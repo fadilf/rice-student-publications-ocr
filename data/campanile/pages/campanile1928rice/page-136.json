@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.1356571428571,
+        254.88,
+        1514.6454857142855,
+        1524.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        602.0345142857143,
+        1586.16,
+        1223.1874285714284,
+        1638.7199999999998
+      ],
+      "text": "# Engineers and the Rally Club"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.1356571428571,
+        1668.72,
+        1516.4012571428573,
+        1863.84
+      ],
+      "text": "The Rally Club entertained in honor of the Football Team Thanksgiving night at the University Club. On panels between the windows were the various academic seals of the Texas colleges, which served as a background for the particular school emblem. The Rice Owl and the Blue and Gray prevailed, however, and due to the victory over Baylor that day the dance was unusually spirited. Lee’s Owls played for the dance."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.89142857142855,
+        1867.44,
+        1512.6946285714284,
+        2021.28
+      ],
+      "text": "The Engineers gave their annual ball on November tenth at the University Club. The shield of this organization was at the far end of the ballroom and was lighted by electricity. Toward midnight balloons of all colors were dropped from the ceiling and caps and noise-makers were given as favors."
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1062><x_0.8389><y_0.6352><class_Picture>\n\n<x_0.3711><y_0.6609># Engineers and the Rally Club<x_0.6895><y_0.6828><class_Title>\n\n<x_0.2266><y_0.6953>The Rally Club entertained in honor of the Football Team Thanksgiving night at the University Club. On panels between the windows were the various academic seals of the Texas colleges, which served as a background for the particular school emblem. The Rice Owl and the Blue and Gray prevailed, however, and due to the victory over Baylor that day the dance was unusually spirited. Lee’s Owls played for the dance.<x_0.8398><y_0.7766><class_Text>\n\n<x_0.2275><y_0.7781>The Engineers gave their annual ball on November tenth at the University Club. The shield of this organization was at the far end of the ballroom and was lighted by electricity. Toward midnight balloons of all colors were dropped from the ceiling and caps and noise-makers were given as favors.<x_0.8379><y_0.8422><class_Text>",
+  "elapsed_sec": 1.8802109062671661,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 136,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

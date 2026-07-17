@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        656.1967464114833,
+        326.15999999999997,
+        1002.8222775119618,
+        450.0
+      ],
+      "text": "# The Romantic Age"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        242.85994258373202,
+        305.52,
+        589.4854736842105,
+        453.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1067.5829282296652,
+        309.35999999999996,
+        1412.452899521531,
+        455.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        536.2334928229666,
+        517.44,
+        1121.029971291866,
+        841.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        240.90932057416268,
+        922.5600000000001,
+        1416.1590813397129,
+        1113.84
+      ],
+      "text": "The Dramatic Club in a successful attempt to begin the new year with a production of a quality above any of the preceding years presented \"The Romantic Age\" by A. A. Milne, a three act comedy. The theme-that of the search of a dreamer of a girl for romance in a materialistic world-offered a chance for a display of the Milne subtlety of humor and fantasy of thought."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.9586985645933,
+        1119.36,
+        1418.1097033492824,
+        1391.28
+      ],
+      "text": "In every mannerism and turn of the voice Helen Clarke caught the character of Mrs. Knowle, giving what was undoubtedly the outstanding performance. Herbert McConnell as Mr. Knowle, interpreted the role with care. Ruth Blackwell as Ern and Patterson Lillard as Gentleman Susan brought notice to two unusual characters. Celeste Jones, Maxine Jeanes, J. I. Campbell, and Chauncey Stewart gave performances of merit in the romantic leads. The contrast of the two feminine leads was particularly ironic and effective. Florence Brown as the maid made a slight part interesting."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        244.61550239234452,
+        1505.52,
+        1408.5516555023924,
+        2081.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3965><y_0.1359># The Romantic Age<x_0.5742><y_0.1875><class_Title>\n\n<x_0.1846><y_0.1273><x_0.3623><y_0.1891><class_Picture>\n\n<x_0.6074><y_0.1289><x_0.7842><y_0.1898><class_Picture>\n\n<x_0.335><y_0.2156><x_0.6348><y_0.3508><class_Picture>\n\n<x_0.1836><y_0.3844>The Dramatic Club in a successful attempt to begin the new year with a production of a quality above any of the preceding years presented \"The Romantic Age\" by A. A. Milne, a three act comedy. The theme-that of the search of a dreamer of a girl for romance in a materialistic world-offered a chance for a display of the Milne subtlety of humor and fantasy of thought.<x_0.7861><y_0.4641><class_Text>\n\n<x_0.1826><y_0.4664>In every mannerism and turn of the voice Helen Clarke caught the character of Mrs. Knowle, giving what was undoubtedly the outstanding performance. Herbert McConnell as Mr. Knowle, interpreted the role with care. Ruth Blackwell as Ern and Patterson Lillard as Gentleman Susan brought notice to two unusual characters. Celeste Jones, Maxine Jeanes, J. I. Campbell, and Chauncey Stewart gave performances of merit in the romantic leads. The contrast of the two feminine leads was particularly ironic and effective. Florence Brown as the maid made a slight part interesting.<x_0.7871><y_0.5797><class_Text>\n\n<x_0.1855><y_0.6273><x_0.7822><y_0.8672><class_Picture>",
+  "elapsed_sec": 1.3570809960365295,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 173,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

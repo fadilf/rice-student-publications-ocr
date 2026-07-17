@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        214.1857990430622,
+        232.56,
+        570.3693779904305,
+        384.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1041.0544688995217,
+        234.48,
+        1398.9936076555025,
+        382.55999999999995
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        637.0806507177033,
+        277.44,
+        978.0493779904306,
+        330.0
+      ],
+      "text": "Senior Commons"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        734.2216267942583,
+        348.72,
+        878.9577799043064,
+        367.44000000000005
+      ],
+      "text": "Dances"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        468.72,
+        1395.2874258373206,
+        575.52
+      ],
+      "text": "At the first of the term, it was decided that the Senior Class should sponsor the weekly Rice dance the first Saturday of every month, these dances to be held in the Commons."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        586.8,
+        1397.23804784689,
+        935.52
+      ],
+      "text": "The first Senior dance was given on October the second, and, from that time on, the chosen Saturday was looked forward to as furnishing a break in the usual weekly diversion. Somehow the dances in the Commons were to most people more completely characteristic of college life. The cloisters leading to South Hall awoke once more to the sound of feminine voices, and were filled with promenaders who went outside to cool off between dances. The dances were favored by the presence of some of the faculty as well as by the expected array of campus sheiks, frivolous minded co-eds, and a goodly number of representatives from among the more serious students who were indulging in their weekly recreation."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.03766507177033,
+        941.28,
+        1393.336803827751,
+        1093.2
+      ],
+      "text": "A new feature was introduced this year in the advent of a bid system whose purpose was to limit the dances more exclusively to Rice students and their friends. Town boys could obtain bids only after being recommended by a Rice student. This idea was generally approved of and helped make the dances more enjoyable."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.79322488038284,
+        1096.8,
+        1393.336803827751,
+        1171.92
+      ],
+      "text": "The syncopation of Lee's Owls furnished a well known and approved accompaniment for the dancing."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.79322488038284,
+        1175.52,
+        1393.336803827751,
+        1250.64
+      ],
+      "text": "Among those who chaperoned were Mesdames F. C. Smith, E. E. Stowe, M. G. Jones, George Armistead, J. R. Williamson, and J. W. Tucker."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        1451.28,
+        1383.7787559808612,
+        2034.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.0969><x_0.3525><y_0.1602><class_Picture>\n\n<x_0.5938><y_0.0977><x_0.7773><y_0.1594><class_Picture>\n\n<x_0.3867><y_0.1156>Senior Commons<x_0.5615><y_0.1375><class_Title>\n\n<x_0.4365><y_0.1453>Dances<x_0.5107><y_0.1531><class_Section-header>\n\n<x_0.1719><y_0.1953>At the first of the term, it was decided that the Senior Class should sponsor the weekly Rice dance the first Saturday of every month, these dances to be held in the Commons.<x_0.7754><y_0.2398><class_Text>\n\n<x_0.1719><y_0.2445>The first Senior dance was given on October the second, and, from that time on, the chosen Saturday was looked forward to as furnishing a break in the usual weekly diversion. Somehow the dances in the Commons were to most people more completely characteristic of college life. The cloisters leading to South Hall awoke once more to the sound of feminine voices, and were filled with promenaders who went outside to cool off between dances. The dances were favored by the presence of some of the faculty as well as by the expected array of campus sheiks, frivolous minded co-eds, and a goodly number of representatives from among the more serious students who were indulging in their weekly recreation.<x_0.7764><y_0.3898><class_Text>\n\n<x_0.1729><y_0.3922>A new feature was introduced this year in the advent of a bid system whose purpose was to limit the dances more exclusively to Rice students and their friends. Town boys could obtain bids only after being recommended by a Rice student. This idea was generally approved of and helped make the dances more enjoyable.<x_0.7744><y_0.4555><class_Text>\n\n<x_0.1738><y_0.457>The syncopation of Lee's Owls furnished a well known and approved accompaniment for the dancing.<x_0.7744><y_0.4883><class_Text>\n\n<x_0.1738><y_0.4898>Among those who chaperoned were Mesdames F. C. Smith, E. E. Stowe, M. G. Jones, George Armistead, J. R. Williamson, and J. W. Tucker.<x_0.7744><y_0.5211><class_Text>\n\n<x_0.1748><y_0.6047><x_0.7695><y_0.8477><class_Picture>",
+  "elapsed_sec": 1.385368674993515,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 165,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

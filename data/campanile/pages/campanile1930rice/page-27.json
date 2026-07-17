@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        110.99546969899663,
+        316.8,
+        981.3037549163878,
+        763.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        189.1925618729097,
+        849.36,
+        1327.8280262207359,
+        986.16
+      ],
+      "text": "# RICE INSTITUTE OFFICERS OF ADMINISTRATION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.8976610033445,
+        1089.3600000000001,
+        516.6063218729097,
+        1115.52
+      ],
+      "text": "Edgar Odell Lovett"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.84771317725753,
+        1284.48,
+        642.384687090301,
+        1310.64
+      ],
+      "text": "Robert Granville Caldwell"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.84771317725753,
+        1481.28,
+        564.1875949163879,
+        1507.44
+      ],
+      "text": "Samuel Glenn McCann"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.55281230769225,
+        1676.16,
+        548.9771879598662,
+        1706.1599999999999
+      ],
+      "text": "John Thomas McCants"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.4529166555184,
+        1966.8,
+        743.2023844816052,
+        2002.5600000000002
+      ],
+      "text": "The pictures follow the order of names."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        771.868151438127,
+        1123.2,
+        899.4015636120403,
+        1149.36
+      ],
+      "text": "President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        830.9547323076923,
+        1320.0,
+        901.3516157859533,
+        1344.48
+      ],
+      "text": "Dean"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        779.473354916388,
+        1533.84,
+        903.3016679598663,
+        1565.52
+      ],
+      "text": "Registrar"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        809.8941688294314,
+        1730.6399999999999,
+        905.0567149163878,
+        1756.8
+      ],
+      "text": "Bursar"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        973.698551438127,
+        1091.28,
+        1406.0251183946486,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        112.9455218729097,
+        2075.52,
+        1407.975170568562,
+        2161.92
+      ],
+      "text": "CAMI PANILLE HOLD"
+    }
+  ],
+  "raw_text": "<x_0.1074><y_0.132><x_0.5537><y_0.318><class_Picture>\n\n<x_0.1475><y_0.3539># RICE INSTITUTE OFFICERS OF ADMINISTRATION<x_0.7314><y_0.4109><class_Title>\n\n<x_0.1494><y_0.4539>Edgar Odell Lovett<x_0.3154><y_0.4648><class_Text>\n\n<x_0.1504><y_0.5352>Robert Granville Caldwell<x_0.3799><y_0.5461><class_Text>\n\n<x_0.1504><y_0.6172>Samuel Glenn McCann<x_0.3398><y_0.6281><class_Text>\n\n<x_0.1523><y_0.6984>John Thomas McCants<x_0.332><y_0.7109><class_Text>\n\n<x_0.1543><y_0.8195>The pictures follow the order of names.<x_0.4316><y_0.8344><class_Text>\n\n<x_0.4463><y_0.468>President<x_0.5117><y_0.4789><class_Text>\n\n<x_0.4766><y_0.55>Dean<x_0.5127><y_0.5602><class_Text>\n\n<x_0.4502><y_0.6391>Registrar<x_0.5137><y_0.6523><class_Text>\n\n<x_0.4658><y_0.7211>Bursar<x_0.5146><y_0.732><class_Text>\n\n<x_0.5498><y_0.4547><x_0.7715><y_0.832><class_Picture>\n\n<x_0.1084><y_0.8648>CAMI PANILLE HOLD<x_0.7725><y_0.9008><class_Page-footer>",
+  "elapsed_sec": 2.0285431146621704,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 27,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

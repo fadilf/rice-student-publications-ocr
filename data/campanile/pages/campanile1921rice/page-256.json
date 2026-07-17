@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.41071082802546,
+        339.36,
+        495.3026853503184,
+        935.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        565.7036636942676,
+        418.08,
+        1392.3788636942675,
+        658.08
+      ],
+      "text": "McGEE-Another Abilene product and a whirlwind at football, as had already been proven, this Fish continued to \"eat 'em up\" in track. His forte was the getaway in the dashes, in which he participated with varying degrees of success, but his greatest achievement lay in the 220 low hurdles. He was consistently close to the finish in this event, and he had remarkably strong competition in Moss and Lemon. He furnished surprises of the season when he bested the much touted Frazier of A. & M. in the Aggie's own pet race, the 220 Low hurdles."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        291.51037961783436,
+        1003.1999999999999,
+        1119.9407286624203,
+        1138.08
+      ],
+      "text": "WINN-Another Freshman to win laurels in 1920 and a place in the \"R\" Association was this youngster from Temple. His race was the mile, and although of slight build, he stuck to his guns with a degree of pluck which never failed to arouse the applause and admiration of the spectators."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        299.11602547770696,
+        1263.84,
+        462.9299363057325,
+        1786.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1207.5031643312102,
+        781.92,
+        1390.428698089172,
+        1364.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        579.1598063694267,
+        1505.52,
+        1401.7396585987262,
+        1640.6399999999999
+      ],
+      "text": "Powell-Already a letter man in football and baseball, \"Jargo\" added to his list of athletic honors by winning his \"R\" in track in 192o. His event was the pole vault, and he frequently tied for first place, and could always be depended on for the two or three points which go with a second."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.80506496815286,
+        1876.8000000000002,
+        1380.8728866242036,
+        2013.84
+      ],
+      "text": "POLLARD-He surprised everyone, and himself most of all, when he copped first place in the javelin throw in the Conference, defeating such big guns as Mahan and Keen of A. &M. and our own redoubtable Here. This act of his was a life-saver and put the Grey and Blue in striking distance of victory in the next event, the relay. He also took a hand in the shotput."
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1414><x_0.3291><y_0.3898><class_Picture>\n\n<x_0.3652><y_0.1742>McGEE-Another Abilene product and a whirlwind at football, as had already been proven, this Fish continued to \"eat 'em up\" in track. His forte was the getaway in the dashes, in which he participated with varying degrees of success, but his greatest achievement lay in the 220 low hurdles. He was consistently close to the finish in this event, and he had remarkably strong competition in Moss and Lemon. He furnished surprises of the season when he bested the much touted Frazier of A. & M. in the Aggie's own pet race, the 220 Low hurdles.<x_0.7891><y_0.2742><class_Text>\n\n<x_0.2246><y_0.418>WINN-Another Freshman to win laurels in 1920 and a place in the \"R\" Association was this youngster from Temple. His race was the mile, and although of slight build, he stuck to his guns with a degree of pluck which never failed to arouse the applause and admiration of the spectators.<x_0.6494><y_0.4742><class_Text>\n\n<x_0.2285><y_0.5266><x_0.3125><y_0.7445><class_Picture>\n\n<x_0.6943><y_0.3258><x_0.7881><y_0.5687><class_Picture>\n\n<x_0.3721><y_0.6273>Powell-Already a letter man in football and baseball, \"Jargo\" added to his list of athletic honors by winning his \"R\" in track in 192o. His event was the pole vault, and he frequently tied for first place, and could always be depended on for the two or three points which go with a second.<x_0.7939><y_0.6836><class_Text>\n\n<x_0.2227><y_0.782>POLLARD-He surprised everyone, and himself most of all, when he copped first place in the javelin throw in the Conference, defeating such big guns as Mahan and Keen of A. &M. and our own redoubtable Here. This act of his was a life-saver and put the Grey and Blue in striking distance of victory in the next event, the relay. He also took a hand in the shotput.<x_0.7832><y_0.8391><class_Text>",
+  "elapsed_sec": 1.5005512237548828,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

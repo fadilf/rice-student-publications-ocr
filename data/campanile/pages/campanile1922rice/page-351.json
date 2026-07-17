@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        383.37922344322357,
+        264.48,
+        1099.5940805860807,
+        1110.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        153.02798534798538,
+        1246.8,
+        1316.6820805860807,
+        1364.8799999999999
+      ],
+      "text": "Young Men’s Clothes"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        415.75712820512825,
+        1385.52,
+        1067.216175824176,
+        1445.52
+      ],
+      "text": "Good-or We Make Good"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.6237948717949,
+        1485.1200000000001,
+        1090.036747252747,
+        1650.0
+      ],
+      "text": "As a wise wife sticks to a gay husband- 95% of our customers stick to us year in and year out. Then, there must be something more to Shotwell's merchandising policy than Good Intentions."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        490.070271062271,
+        1683.84,
+        981.5902710622711,
+        1710.0
+      ],
+      "text": "HAND-TAILORED CLOTHES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.67331868131873,
+        1736.16,
+        1086.3308424908423,
+        1801.92
+      ],
+      "text": "always give the wearer more for his money than he expects."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        158.68436630036626,
+        1931.28,
+        240.6043663003663,
+        2086.8
+      ],
+      "text": "604 Main"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        263.4249377289377,
+        1936.8000000000002,
+        1322.5335091575091,
+        2146.7999999999997
+      ],
+      "text": "SHOTWELL'S 920 Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        598.711794871795,
+        2158.08,
+        865.3418901098902,
+        2188.08
+      ],
+      "text": "\"The Rice Store\""
+    }
+  ],
+  "raw_text": "<x_0.2861><y_0.1102><x_0.6533><y_0.4625><class_Picture>\n\n<x_0.168><y_0.5195>Young Men’s Clothes<x_0.7646><y_0.5687><class_Title>\n\n<x_0.3027><y_0.5773>Good-or We Make Good<x_0.6367><y_0.6023><class_Section-header>\n\n<x_0.2852><y_0.6188>As a wise wife sticks to a gay husband- 95% of our customers stick to us year in and year out. Then, there must be something more to Shotwell's merchandising policy than Good Intentions.<x_0.6484><y_0.6875><class_Text>\n\n<x_0.3408><y_0.7016>HAND-TAILORED CLOTHES<x_0.5928><y_0.7125><class_Section-header>\n\n<x_0.2842><y_0.7234>always give the wearer more for his money than he expects.<x_0.6465><y_0.7508><class_Text>\n\n<x_0.1709><y_0.8047>604 Main<x_0.2129><y_0.8695><class_Caption>\n\n<x_0.2246><y_0.807>SHOTWELL'S 920 Texas<x_0.7676><y_0.8945><class_Caption>\n\n<x_0.3965><y_0.8992>\"The Rice Store\"<x_0.5332><y_0.9117><class_Caption>",
+  "elapsed_sec": 1.516780287027359,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 351,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

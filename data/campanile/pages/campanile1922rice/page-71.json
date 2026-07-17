@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        230.02535877640204,
+        570.0,
+        618.469130954115,
+        631.92
+      ],
+      "text": "Alexander, Miller Hutchins Decatur, Georgia"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.3108568099053,
+        671.28,
+        570.8886689002185,
+        731.2800000000001
+      ],
+      "text": "Batjer, Arch Dunbar Abilene, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        256.7406182083029,
+        967.44,
+        593.7038904588492,
+        1027.44
+      ],
+      "text": "BATSCH, Frank Ferdeline Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        325.18628288419524,
+        1066.8,
+        523.3082068463219,
+        1126.8
+      ],
+      "text": "Beard, Bernice Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.4812469045885,
+        1383.84,
+        521.3581879096868,
+        1443.8400000000001
+      ],
+      "text": "Bell, Burnice Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        279.55583976693373,
+        1485.1200000000001,
+        565.2336139839766,
+        1545.1200000000001
+      ],
+      "text": "Best, Frances Lenita Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        254.79059927166787,
+        1781.28,
+        588.0488355426074,
+        1843.2
+      ],
+      "text": "Bickford, Reginald Scott Boston, Massachusetts"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.0007469774217,
+        1880.6399999999999,
+        572.8386878368538,
+        1942.56
+      ],
+      "text": "Black, Fanny Hamlin Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        753.6054432629279,
+        281.28,
+        1277.3805296431174,
+        2116.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.2375>Alexander, Miller Hutchins Decatur, Georgia<x_0.4043><y_0.2633><class_Text>\n\n<x_0.2314><y_0.2797>Batjer, Arch Dunbar Abilene, Texas<x_0.3799><y_0.3047><class_Text>\n\n<x_0.2188><y_0.4031>BATSCH, Frank Ferdeline Houston, Texas<x_0.3916><y_0.4281><class_Text>\n\n<x_0.2539><y_0.4445>Beard, Bernice Houston, Texas<x_0.3555><y_0.4695><class_Text>\n\n<x_0.252><y_0.5766>Bell, Burnice Houston, Texas<x_0.3545><y_0.6016><class_Text>\n\n<x_0.2305><y_0.6188>Best, Frances Lenita Houston, Texas<x_0.377><y_0.6438><class_Text>\n\n<x_0.2178><y_0.7422>Bickford, Reginald Scott Boston, Massachusetts<x_0.3887><y_0.768><class_Text>\n\n<x_0.2256><y_0.7836>Black, Fanny Hamlin Houston, Texas<x_0.3809><y_0.8094><class_Text>\n\n<x_0.4736><y_0.1172><x_0.7422><y_0.882><class_Picture>",
+  "elapsed_sec": 1.1841646432876587,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 71,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

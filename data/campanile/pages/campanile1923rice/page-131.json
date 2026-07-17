@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        631.2039816283924,
+        245.52,
+        992.932337926235,
+        320.64
+      ],
+      "text": "Rice at War"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.70018204592904,
+        365.52,
+        1398.731103131524,
+        598.08
+      ],
+      "text": "Rice has an enviable war record. Ninety per cent of the men students were in service, some of the women, and half of the faculty. There are some brilliant passages in this record, and none for which we could be ashamed. Rice was represented in all of the wartime activities of the United States, and after the war, Rice was represented at the Conferences. Rice was in Belgium, in France, and in Italy; Rice was in the training camps of America."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.94516576200417,
+        620.64,
+        1400.486119415449,
+        1316.16
+      ],
+      "text": "War times were serious times at the Institute, and there was little colorful happening, except for once. The army took over the administration of student activities, and strict military discipline took the place of the free and easy times of democratic Rice. No more could the dorm dweller lie abed until the last bell before breakfast and then dash down half clad. He had to be up before the sun and all spic and span. No more trips to Blodgett or to Main Street Park across the way for the foaming tankard. He was in his quarters by nine. No more gladsome evenings in town at the shows, it was 'Hup! two-tree-fore' on the drill field. Not even did the Sallyport resist the change, for the co-eds had to play like they were in the army too, and tripped out with heavy khaki uniforms from chin to ground-almost-and army brogans. Can you blame 'em for being irked? Such a sudden change very naturally was badly received, and when an unpopular martinet took charge, things grew worse. Reveille was so early that setting up exercises were, at times, performed by moonlight-rather humorous now, but only too serious then. One Chem section was placed under arrest for cutting a lab and was kept in close confinement for a week. They were marched to classes and meals under an armed guard and not permitted to leave their rooms without it."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        227.5502363256785,
+        1432.56,
+        1392.8810488517745,
+        2101.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3916><y_0.1023>Rice at War<x_0.5771><y_0.1336><class_Title>\n\n<x_0.1816><y_0.1523>Rice has an enviable war record. Ninety per cent of the men students were in service, some of the women, and half of the faculty. There are some brilliant passages in this record, and none for which we could be ashamed. Rice was represented in all of the wartime activities of the United States, and after the war, Rice was represented at the Conferences. Rice was in Belgium, in France, and in Italy; Rice was in the training camps of America.<x_0.7852><y_0.2492><class_Text>\n\n<x_0.1807><y_0.2586>War times were serious times at the Institute, and there was little colorful happening, except for once. The army took over the administration of student activities, and strict military discipline took the place of the free and easy times of democratic Rice. No more could the dorm dweller lie abed until the last bell before breakfast and then dash down half clad. He had to be up before the sun and all spic and span. No more trips to Blodgett or to Main Street Park across the way for the foaming tankard. He was in his quarters by nine. No more gladsome evenings in town at the shows, it was 'Hup! two-tree-fore' on the drill field. Not even did the Sallyport resist the change, for the co-eds had to play like they were in the army too, and tripped out with heavy khaki uniforms from chin to ground-almost-and army brogans. Can you blame 'em for being irked? Such a sudden change very naturally was badly received, and when an unpopular martinet took charge, things grew worse. Reveille was so early that setting up exercises were, at times, performed by moonlight-rather humorous now, but only too serious then. One Chem section was placed under arrest for cutting a lab and was kept in close confinement for a week. They were marched to classes and meals under an armed guard and not permitted to leave their rooms without it.<x_0.7861><y_0.5484><class_Text>\n\n<x_0.1846><y_0.5969><x_0.7822><y_0.8758><class_Picture>",
+  "elapsed_sec": 1.9554500579833984,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 131,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

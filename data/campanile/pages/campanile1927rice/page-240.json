@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        277.44,
+        684.9903391717584,
+        684.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1003.1879201629329,
+        270.0,
+        1445.2699057705363,
+        686.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        441.1234009504413,
+        688.08,
+        566.9587410726409,
+        701.2800000000001
+      ],
+      "text": "SCHROEDER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1218.3761064494229,
+        690.0,
+        1279.4403877800407,
+        703.1999999999999
+      ],
+      "text": "WOOD"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        850.8198571622538,
+        810.0,
+        938.416861371351,
+        841.92
+      ],
+      "text": "_Baylor_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.67941235573653,
+        868.08,
+        1485.2640836388325,
+        980.6400000000001
+      ],
+      "text": "Remaining consistent to the last, the Owls dropped the final game of the season to Baylor on Rice Field Thanksgiving day. Until late in the fourth quarter it seemed that the Rice gridders might score a conference victory."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.67941235573653,
+        986.16,
+        1483.3131481330618,
+        1218.72
+      ],
+      "text": "Each team had scored once but Rice was leading by virtue of a point scored after touchdown when Weir Washam, Baylor quarterback, cut through the Owls' defense and was only downed on the two-yard line. The Owls fiercely resisted three assaults at the goal, but Morris kicked away Rice's chances with a well placed field goal on the fourth down. Merle Comstock made the lone touchdown for the Blue and Gray after Hochuli had snatched a pass from Schroeder that seemed impossible to catch."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        313.5322188730482,
+        1447.4399999999998,
+        1481.3622126272912,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        772.5873433808554,
+        2068.08,
+        1014.5033460964019,
+        2083.2
+      ],
+      "text": "A BAYLOR PLAY GAINS"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1156><x_0.4082><y_0.2852><class_Picture>\n\n<x_0.5713><y_0.1125><x_0.7979><y_0.2859><class_Picture>\n\n<x_0.2832><y_0.2867>SCHROEDER<x_0.3477><y_0.2922><class_Caption>\n\n<x_0.6816><y_0.2875>WOOD<x_0.7129><y_0.293><class_Caption>\n\n<x_0.4932><y_0.3375>_Baylor_<x_0.5381><y_0.3508><class_Section-header>\n\n<x_0.2148><y_0.3617>Remaining consistent to the last, the Owls dropped the final game of the season to Baylor on Rice Field Thanksgiving day. Until late in the fourth quarter it seemed that the Rice gridders might score a conference victory.<x_0.8184><y_0.4086><class_Text>\n\n<x_0.2148><y_0.4109>Each team had scored once but Rice was leading by virtue of a point scored after touchdown when Weir Washam, Baylor quarterback, cut through the Owls' defense and was only downed on the two-yard line. The Owls fiercely resisted three assaults at the goal, but Morris kicked away Rice's chances with a well placed field goal on the fourth down. Merle Comstock made the lone touchdown for the Blue and Gray after Hochuli had snatched a pass from Schroeder that seemed impossible to catch.<x_0.8174><y_0.5078><class_Text>\n\n<x_0.2178><y_0.6031><x_0.8164><y_0.8484><class_Picture>\n\n<x_0.4531><y_0.8617>A BAYLOR PLAY GAINS<x_0.5771><y_0.868><class_Page-footer>",
+  "elapsed_sec": 1.3314719498157501,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 240,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

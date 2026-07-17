@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        119.3500613462873,
+        114.48,
+        1616.4609077029838,
+        281.28
+      ],
+      "text": "THE SAMFANLE <unknown>"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        568.912398612075,
+        496.79999999999995,
+        1166.8985704371962,
+        545.52
+      ],
+      "text": "THE IDLERS CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        121.30044024982647,
+        611.28,
+        1622.1170065232477,
+        1803.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        387.91723636363633,
+        1830.0,
+        1368.9578248438584,
+        1906.8
+      ],
+      "text": "TOP: EGGERS, WHITE, KEILLER, HODGES, CARTER MIDDLE: ARBUCKLE, TOMFOHRDE, BALL, CUNNINGHAM, McFADDIN, STEVENS BOTTOM: CUMMINGS, McKENZIE, ROLFE, KALB, DUPREE, WOOTEN, CLYCE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        123.25081915336571,
+        2133.84,
+        1614.5105287994447,
+        2340.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1279><y_0.0477>THE SAMFANLE <unknown><x_0.8955><y_0.1172><class_Title>\n\n<x_0.3584><y_0.207>THE IDLERS CLUB<x_0.665><y_0.2273><class_Section-header>\n\n<x_0.1289><y_0.2547><x_0.8984><y_0.7516><class_Picture>\n\n<x_0.2656><y_0.7625>TOP: EGGERS, WHITE, KEILLER, HODGES, CARTER MIDDLE: ARBUCKLE, TOMFOHRDE, BALL, CUNNINGHAM, McFADDIN, STEVENS BOTTOM: CUMMINGS, McKENZIE, ROLFE, KALB, DUPREE, WOOTEN, CLYCE<x_0.7686><y_0.7945><class_Caption>\n\n<x_0.1299><y_0.8891><x_0.8945><y_0.975><class_Picture>",
+  "elapsed_sec": 2.003023624420166,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 96,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

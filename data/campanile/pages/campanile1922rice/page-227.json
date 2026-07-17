@@ -1,0 +1,128 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        309.06608058608066,
+        330.0,
+        1162.399413919414,
+        376.8
+      ],
+      "text": "FRESHMAN FOOTBALL SQUAD 1921"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        147.17655677655677,
+        418.08,
+        1328.1898901098898,
+        1168.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        153.02798534798538,
+        1201.92,
+        1326.239413919414,
+        1263.84
+      ],
+      "text": "_Top Row_--Coach Arbuckle, Ulrich, Kendrick, McMurtray, Bodet, Watters, Lamb, Woodward, Williams, Hill, Muckleroy, Becker, Coach Taylor, Coach Nicholas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        177.79903296703296,
+        1282.56,
+        1297.7624615384618,
+        1342.56
+      ],
+      "text": "_Second Row_--Thomas, Irvine, Colley, Wilford, Smith, McCoy (C), Asbury, Heflin, Sullivan, Randall, Lokey"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        189.1117948717949,
+        1363.1999999999998,
+        1286.254652014652,
+        1389.36
+      ],
+      "text": "_Bottom Row_--Simmons, Grossman, Hill, Rife, Starling, Dixon, Brooks, Hale, Johnson"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        585.2535091575091,
+        1625.52,
+        890.1129377289378,
+        1651.92
+      ],
+      "text": "SEASON RECORD"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        349.2458901098901,
+        1685.52,
+        1048.2965567765568,
+        1715.52
+      ],
+      "text": "Oct. 8--Port Arthur Pirates, 0; Freshmen, 0."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        351.0013186813187,
+        1740.0,
+        855.7845567765568,
+        1768.0800000000002
+      ],
+      "text": "Oct. 21--Rusk, 0; Freshnen, 81."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        349.2458901098901,
+        1792.56,
+        865.3418901098902,
+        1822.56
+      ],
+      "text": "Nov. 12--Terrill, 0; Freshmen, 27."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        349.2458901098901,
+        1845.1200000000001,
+        947.2618901098903,
+        1876.8000000000002
+      ],
+      "text": "Nov. 19--Breckenridge, 0; Freshmon, 7."
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.1375>FRESHMAN FOOTBALL SQUAD 1921<x_0.6855><y_0.157><class_Title>\n\n<x_0.165><y_0.1742><x_0.7705><y_0.4867><class_Picture>\n\n<x_0.168><y_0.5008>_Top Row_--Coach Arbuckle, Ulrich, Kendrick, McMurtray, Bodet, Watters, Lamb, Woodward, Williams, Hill, Muckleroy, Becker, Coach Taylor, Coach Nicholas<x_0.7695><y_0.5266><class_Caption>\n\n<x_0.1807><y_0.5344>_Second Row_--Thomas, Irvine, Colley, Wilford, Smith, McCoy (C), Asbury, Heflin, Sullivan, Randall, Lokey<x_0.7549><y_0.5594><class_Caption>\n\n<x_0.1865><y_0.568>_Bottom Row_--Simmons, Grossman, Hill, Rife, Starling, Dixon, Brooks, Hale, Johnson<x_0.749><y_0.5789><class_Caption>\n\n<x_0.3896><y_0.6773>SEASON RECORD<x_0.5459><y_0.6883><class_Section-header>\n\n<x_0.2686><y_0.7023>Oct. 8--Port Arthur Pirates, 0; Freshmen, 0.<x_0.627><y_0.7148><class_List-item>\n\n<x_0.2695><y_0.725>Oct. 21--Rusk, 0; Freshnen, 81.<x_0.5283><y_0.7367><class_List-item>\n\n<x_0.2686><y_0.7469>Nov. 12--Terrill, 0; Freshmen, 27.<x_0.5332><y_0.7594><class_List-item>\n\n<x_0.2686><y_0.7688>Nov. 19--Breckenridge, 0; Freshmon, 7.<x_0.5752><y_0.782><class_List-item>",
+  "elapsed_sec": 1.5903139412403107,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 227,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

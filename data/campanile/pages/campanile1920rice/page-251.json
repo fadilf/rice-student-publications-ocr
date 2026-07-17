@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        272.56303206997086,
+        442.56,
+        1198.140958600583,
+        526.8
+      ],
+      "text": "A LESSON IN OPTICS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        664.9487860058309,
+        536.16,
+        1177.2735253644316,
+        614.88
+      ],
+      "text": "By H.A.Wilson"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        329.7046950437317,
+        631.92,
+        1295.457306122449,
+        1239.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.94804897959185,
+        1261.92,
+        1361.9600606413994,
+        1447.4399999999998
+      ],
+      "text": "Your eyesight may lead you to believe that the lady on the right is larger than the lady on the left. Look closely and see if this is not the case. Now hold the book at arm's length and observe. The illusion is apparently the same. Look at the drawing sidewise. The proportions remain unchanged. Why? Because the lady on theright IS larger."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.76570962099123,
+        1586.16,
+        804.0,
+        2056.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        830.7181154518952,
+        1642.56,
+        1363.9102880466473,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        923.9389854227405,
+        2075.52,
+        1293.5070787172012,
+        2100.0
+      ],
+      "text": "(As conferred in the South Wing)"
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.1844>A LESSON IN OPTICS<x_0.7021><y_0.2195><class_Title>\n\n<x_0.4287><y_0.2234>By H.A.Wilson<x_0.6914><y_0.2562><class_Caption>\n\n<x_0.2568><y_0.2633><x_0.752><y_0.5164><class_Picture>\n\n<x_0.1836><y_0.5258>Your eyesight may lead you to believe that the lady on the right is larger than the lady on the left. Look closely and see if this is not the case. Now hold the book at arm's length and observe. The illusion is apparently the same. Look at the drawing sidewise. The proportions remain unchanged. Why? Because the lady on theright IS larger.<x_0.7861><y_0.6031><class_Text>\n\n<x_0.1953><y_0.6609><x_0.5><y_0.857><class_Picture>\n\n<x_0.5137><y_0.6844><x_0.7871><y_0.8539><class_Picture>\n\n<x_0.5615><y_0.8648>(As conferred in the South Wing)<x_0.751><y_0.875><class_Caption>",
+  "elapsed_sec": 2.195684939622879,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 251,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

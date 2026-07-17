@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        535.3109052031361,
+        311.28000000000003,
+        1141.29748253742,
+        350.64000000000004
+      ],
+      "text": "E. B. L. S. Valentine Frolic"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        240.12169351389872,
+        391.92,
+        1434.7307769066288,
+        466.8
+      ],
+      "text": "An outstanding social feature of the year for the Elizabeth Baldwin Literary Society was its Queen of Hearts Frolic held at Autry House February 13."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.21965502494652,
+        474.47999999999996,
+        1438.4377134711335,
+        764.88
+      ],
+      "text": "\"Love's Pageant,\" a colorful review of Cupid's activities from the time of Mother Eve to the Flapper, was enacted before dancing began. The scene of the pageant opened in a palace where Love was lying asleep at the foot of an empty throne. Cupid, nearby, presently awoke the spirit who tells of a beautiful dream she has had, in which the lovely Queen of Hearts was seated on a throne before whom, throughout the years, passed the lovers of all time, the last one appearing alone, and on bended knee declaring himself to be King of Hearts."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        772.5600000000001,
+        1430.8287384176763,
+        843.84
+      ],
+      "text": "As love related her dream, the various characters appeared and acted out the story, in song, dance, or rhyme."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        851.2800000000001,
+        1430.8287384176763,
+        924.48
+      ],
+      "text": "With the ending of the pageant, amid confetti and serpentine, dancing began in their Majesties' ballroom. Music was furnished by the Troubadours."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        930.0,
+        1428.8777191732001,
+        1083.84
+      ],
+      "text": "The role of King was taken by Miss Mary Louise Howze, Love, by Miss Mary Freeman, and the Queen by Miss Mercedes Romero. Miss Lucile Smith was the Queen's Lady in Waiting, and Miss Gene Rhodes the Cupid. The pageant was written by Miss Anna Marie duPerier, President of the Society."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.90374340698497,
+        1196.16,
+        1427.1218018531717,
+        2045.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3525><y_0.1297>E. B. L. S. Valentine Frolic<x_0.6631><y_0.1461><class_Title>\n\n<x_0.2012><y_0.1633>An outstanding social feature of the year for the Elizabeth Baldwin Literary Society was its Queen of Hearts Frolic held at Autry House February 13.<x_0.8135><y_0.1945><class_Text>\n\n<x_0.1992><y_0.1977>\"Love's Pageant,\" a colorful review of Cupid's activities from the time of Mother Eve to the Flapper, was enacted before dancing began. The scene of the pageant opened in a palace where Love was lying asleep at the foot of an empty throne. Cupid, nearby, presently awoke the spirit who tells of a beautiful dream she has had, in which the lovely Queen of Hearts was seated on a throne before whom, throughout the years, passed the lovers of all time, the last one appearing alone, and on bended knee declaring himself to be King of Hearts.<x_0.8154><y_0.3187><class_Text>\n\n<x_0.1982><y_0.3219>As love related her dream, the various characters appeared and acted out the story, in song, dance, or rhyme.<x_0.8115><y_0.3516><class_Text>\n\n<x_0.1982><y_0.3547>With the ending of the pageant, amid confetti and serpentine, dancing began in their Majesties' ballroom. Music was furnished by the Troubadours.<x_0.8115><y_0.3852><class_Text>\n\n<x_0.1973><y_0.3875>The role of King was taken by Miss Mary Louise Howze, Love, by Miss Mary Freeman, and the Queen by Miss Mercedes Romero. Miss Lucile Smith was the Queen's Lady in Waiting, and Miss Gene Rhodes the Cupid. The pageant was written by Miss Anna Marie duPerier, President of the Society.<x_0.8105><y_0.4516><class_Text>\n\n<x_0.1934><y_0.4984><x_0.8096><y_0.8523><class_Picture>",
+  "elapsed_sec": 2.0177846252918243,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 164,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

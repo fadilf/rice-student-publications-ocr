@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        266.6821714285714,
+        474.47999999999996,
+        358.17737142857146,
+        504.48
+      ],
+      "text": "_Shine!_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1244.0616,
+        1616.16,
+        1369.6968,
+        1730.6399999999999
+      ],
+      "text": "_Suits and Laundry_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        476.20422857142853,
+        2017.44,
+        1028.6869714285715,
+        2086.8
+      ],
+      "text": "_Dorms Have Everything but Barbers;<br> Shine-Newspapers-Suits-Laundry_"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1977>_Shine!_<x_0.2461><y_0.2102><class_Caption>\n\n<x_0.7002><y_0.6734>_Suits and Laundry_<x_0.7646><y_0.7211><class_Caption>\n\n<x_0.3066><y_0.8406>_Dorms Have Everything but Barbers;<br> Shine-Newspapers-Suits-Laundry_<x_0.5898><y_0.8695><class_Caption>",
+  "elapsed_sec": 0.8793210685253143,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 117,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

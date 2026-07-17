@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        749.1081912350596,
+        395.52,
+        1082.3926958831341,
+        450.0
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        465.3580717131475,
+        517.44,
+        1360.4873147410356,
+        733.1999999999999
+      ],
+      "text": "JONES LUMBER COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        758.664037184595,
+        1201.92,
+        1067.1813492695883,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        541.6098220451527,
+        1522.56,
+        1326.1642762284196,
+        1636.8000000000002
+      ],
+      "text": "From the Life of School to the School of Life."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        328.2609349269588,
+        1650.0,
+        1505.1901248339975,
+        1876.8000000000002
+      ],
+      "text": "Linked inseparably with the successful business man is an office of refinement and efficiency. And this applies not to furniture alone but to the multitude of record keeping devices that perpetuate business. Within the Wilson organization are office specialists who can help solve your problems when you emerge from \"the life of school to the school of life\"."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        330.21110756972115,
+        1886.16,
+        1503.4349694555115,
+        2021.28
+      ],
+      "text": "And here at Wilson’s you buy confidently, knowing the price is right, that years of constant growth in the stationery and office supply field is in itself proof positive of a progressive policy and plan"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        629.1725737051793,
+        2030.6399999999999,
+        1202.5233306772907,
+        2064.48
+      ],
+      "text": "\"A PLESURE TO SHOW YOU\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        387.35116600265604,
+        2109.36,
+        545.3151500664011,
+        2184.48
+      ],
+      "text": "508-10 FANNIN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        678.7069588313415,
+        2101.92,
+        1164.29994687915,
+        2193.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1276.6298911022575,
+        2107.44,
+        1467.1617583001328,
+        2182.56
+      ],
+      "text": "HOUSTON TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.4316><y_0.1648>Compliments of<x_0.6025><y_0.1875><class_Caption>\n\n<x_0.2861><y_0.2156>JONES LUMBER COMPANY<x_0.7451><y_0.3055><class_Title>\n\n<x_0.4365><y_0.5008><x_0.5947><y_0.6219><class_Picture>\n\n<x_0.3252><y_0.6344>From the Life of School to the School of Life.<x_0.7275><y_0.682><class_Caption>\n\n<x_0.2158><y_0.6875>Linked inseparably with the successful business man is an office of refinement and efficiency. And this applies not to furniture alone but to the multitude of record keeping devices that perpetuate business. Within the Wilson organization are office specialists who can help solve your problems when you emerge from \"the life of school to the school of life\".<x_0.8193><y_0.782><class_Text>\n\n<x_0.2168><y_0.7859>And here at Wilson’s you buy confidently, knowing the price is right, that years of constant growth in the stationery and office supply field is in itself proof positive of a progressive policy and plan<x_0.8184><y_0.8422><class_Text>\n\n<x_0.3701><y_0.8461>\"A PLESURE TO SHOW YOU\"<x_0.6641><y_0.8602><class_Text>\n\n<x_0.2461><y_0.8789>508-10 FANNIN<x_0.3271><y_0.9102><class_Caption>\n\n<x_0.3955><y_0.8758><x_0.6445><y_0.9141><class_Picture>\n\n<x_0.7021><y_0.8781>HOUSTON TEXAS<x_0.7998><y_0.9094><class_Caption>",
+  "elapsed_sec": 1.3984410166740417,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 414,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

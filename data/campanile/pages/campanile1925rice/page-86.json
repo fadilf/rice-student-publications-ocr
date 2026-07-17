@@ -1,0 +1,78 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        761.8808842105262,
+        160.776,
+        1304.5244210526316,
+        214.632
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        715.7486736842106,
+        884.928,
+        1308.8157894736842,
+        940.6320000000001
+      ],
+      "text": "Joseph Lawrence Power"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        883.5411789473684,
+        967.296,
+        1139.0921684210527,
+        1014.816
+      ],
+      "text": "_Class of 1925_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        885.4722947368422,
+        1173.48,
+        1153.6828210526314,
+        1214.9279999999999
+      ],
+      "text": "1903-1924"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        85.13208421052633,
+        167.112,
+        296.696547368421,
+        2495.592
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4326><y_0.0609># Campanile<x_0.6855><y_0.0813><class_Title>\n\n<x_0.4111><y_0.3352>Joseph Lawrence Power<x_0.6875><y_0.3563><class_Text>\n\n<x_0.4893><y_0.3664>_Class of 1925_<x_0.6084><y_0.3844><class_Text>\n\n<x_0.4902><y_0.4445>1903-1924<x_0.6152><y_0.4602><class_Text>\n\n<x_0.1172><y_0.0633><x_0.2158><y_0.9453><class_Picture>",
+  "elapsed_sec": 2.218228340148926,
+  "image_size": [
+    1813,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 86,
+  "render_size": [
+    1813,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.46",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

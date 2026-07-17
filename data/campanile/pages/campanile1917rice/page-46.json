@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.5238668596237,
+        390.0,
+        1316.7566309696092,
+        1005.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        992.9629406657019,
+        1336.8000000000002,
+        1326.1193400868308,
+        1357.44
+      ],
+      "text": "ROBERT PORTER FORREST"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1143.351455861071,
+        1366.8,
+        1179.6319536903038,
+        1383.84
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1088.150483357453,
+        1389.36,
+        1236.783490593343,
+        1411.92
+      ],
+      "text": "MENIA, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        964.2896439942112,
+        1428.72,
+        1356.7432011577425,
+        1530.0
+      ],
+      "text": "Honor Council, Chairman '16-'17; Class Treasurer '16-’17; Band '15-’16-’18; Final Ball Committee, Chairman '17; Campanile Businesss Staff."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1015.784544138929,
+        1689.36,
+        1303.2977366136038,
+        1710.0
+      ],
+      "text": "HOWARD D. FULWIER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1110.9720868306802,
+        1719.3600000000001,
+        1217.6679594790157,
+        1734.48
+      ],
+      "text": "B.S. IN E.E."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1074.6915890014473,
+        1741.92,
+        1242.4401273516642,
+        1762.5600000000002
+      ],
+      "text": "ABILENE, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        964.2896439942112,
+        1779.36,
+        1354.7926367583214,
+        1906.8
+      ],
+      "text": "\"R\" Association, President '16-17; Class Vice-President '15-'16; Engineering Society, President '15-17; VicePresident '16- '16; Football '13, '14, '15, '16; Track '13,'14."
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.1625><x_0.7598><y_0.4188><class_Picture>\n\n<x_0.5938><y_0.557>ROBERT PORTER FORREST<x_0.7646><y_0.5656><class_Section-header>\n\n<x_0.6709><y_0.5695>B.A.<x_0.6895><y_0.5766><class_Text>\n\n<x_0.6426><y_0.5789>MENIA, TEXAS<x_0.7188><y_0.5883><class_Text>\n\n<x_0.5791><y_0.5953>Honor Council, Chairman '16-'17; Class Treasurer '16-’17; Band '15-’16-’18; Final Ball Committee, Chairman '17; Campanile Businesss Staff.<x_0.7803><y_0.6375><class_Text>\n\n<x_0.6055><y_0.7039>HOWARD D. FULWIER<x_0.7529><y_0.7125><class_Section-header>\n\n<x_0.6543><y_0.7164>B.S. IN E.E.<x_0.709><y_0.7227><class_Text>\n\n<x_0.6357><y_0.7258>ABILENE, TEXAS<x_0.7217><y_0.7344><class_Text>\n\n<x_0.5791><y_0.7414>\"R\" Association, President '16-17; Class Vice-President '15-'16; Engineering Society, President '15-17; VicePresident '16- '16; Football '13, '14, '15, '16; Track '13,'14.<x_0.7793><y_0.7945><class_Text>",
+  "elapsed_sec": 1.6208883225917816,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 46,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

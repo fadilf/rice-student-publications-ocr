@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        417.7076043956044,
+        470.64,
+        1217.7929377289377,
+        570.0
+      ],
+      "text": "The Gray Studio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        718.6660805860807,
+        613.2,
+        910.9830329670328,
+        641.28
+      ],
+      "text": "MAKER OF"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        455.74189010989016,
+        684.48,
+        1173.9072234432235,
+        723.8399999999999
+      ],
+      "text": "HIGH GRADE PHOTOGRAPHS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        604.3681758241758,
+        868.08,
+        1015.9186520146521,
+        916.8000000000001
+      ],
+      "text": "Where there is Beauty"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        686.2881758241758,
+        933.84,
+        947.2618901098903,
+        973.2
+      ],
+      "text": "we will take it"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        633.0401758241759,
+        1061.28,
+        1000.5098901098901,
+        1100.64
+      ],
+      "text": "Where there is none"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        676.7308424908425,
+        1128.72,
+        956.8192234432234,
+        1166.16
+      ],
+      "text": "we will make it"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        526.3491282051283,
+        1320.0,
+        1101.5445567765569,
+        1380.0
+      ],
+      "text": "Special Prices to Students"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        701.50189010989,
+        1526.16,
+        924.4413186813186,
+        1811.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        655.8607472527473,
+        1968.72,
+        972.0329377289377,
+        2030.6399999999999
+      ],
+      "text": "STUDIO"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        366.2150329670329,
+        2103.84,
+        810.1434139194139,
+        2137.44
+      ],
+      "text": "PHONE PRESTON 1446"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        981.5902710622711,
+        2101.92,
+        1267.335032967033,
+        2145.12
+      ],
+      "text": "502<sup>1</sup> MAIN ST."
+    }
+  ],
+  "raw_text": "<x_0.3037><y_0.1961>The Gray Studio<x_0.7139><y_0.2375><class_Title>\n\n<x_0.458><y_0.2555>MAKER OF<x_0.5566><y_0.2672><class_Caption>\n\n<x_0.3232><y_0.2852>HIGH GRADE PHOTOGRAPHS<x_0.6914><y_0.3016><class_Caption>\n\n<x_0.3994><y_0.3617>Where there is Beauty<x_0.6104><y_0.382><class_Text>\n\n<x_0.4414><y_0.3891>we will take it<x_0.5752><y_0.4055><class_Text>\n\n<x_0.4141><y_0.4422>Where there is none<x_0.6025><y_0.4586><class_Text>\n\n<x_0.4365><y_0.4703>we will make it<x_0.5801><y_0.4859><class_Text>\n\n<x_0.3594><y_0.55>Special Prices to Students<x_0.6543><y_0.575><class_Text>\n\n<x_0.4492><y_0.6359><x_0.5635><y_0.7547><class_Picture>\n\n<x_0.4258><y_0.8203>STUDIO<x_0.5879><y_0.8461><class_Caption>\n\n<x_0.2773><y_0.8766>PHONE PRESTON 1446<x_0.5049><y_0.8906><class_Caption>\n\n<x_0.5928><y_0.8758>502<sup>1</sup> MAIN ST.<x_0.7393><y_0.8938><class_Caption>",
+  "elapsed_sec": 1.4847153425216675,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 326,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

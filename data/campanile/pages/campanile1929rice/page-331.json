@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.90720668058452,
+        300.0,
+        1302.3931356993737,
+        946.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        134.22402783576896,
+        978.72,
+        1304.1491941544884,
+        1018.08
+      ],
+      "text": "_T. O. Wood just after having concocted some dirt on the editors of the other publications._"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        250.51412108559495,
+        1057.44,
+        1172.6399276270008,
+        1128.72
+      ],
+      "text": "INTELLIGENTSIA DECLARES THAT THE DRAMATIC CLUB HAS NOT GONE TO HELL !! !! !! ! !! !"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.2443423799583,
+        1143.8400000000001,
+        1113.7144105775924,
+        1177.44
+      ],
+      "text": "_Waldo Thundergod McNeir too late to sare organization!_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        132.27285177453024,
+        1188.72,
+        1308.0515462769658,
+        1458.72
+      ],
+      "text": "Waldo Thunderged McNeir made another radical statement recently to the effect that the Dramatic Club had not gone to hell. A rumor seemed to be out concerning the relations of the Dramatic club and the intelligentsia. The president of said club heard some ignorant, illiterate, half-witted student of the average type state that the club had gone to hell. He immediately became violently wrathful and felt the primitive urge to defend his cohorts. Hence the common herd was permitted to read thundergod’s statement on the bulletin board the next morning."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        528.7518274182323,
+        1464.48,
+        925.0356854558107,
+        1890.0
+      ],
+      "text": "The cloisters were filled with laughter and joy, for even the most insignificant of the common herd appreciated the irony of the situation. The idea of Waldo God McNeir trying to save the dramatic club from going to hell, when everyone knew that it had already gone to hell, long ago."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        534.4102379958246,
+        1955.52,
+        923.0845093945721,
+        2148.72
+      ],
+      "text": "_The boy in one of these pictures goes with the girl in the other, and the other couple should go together._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        130.51679331941543,
+        1490.6399999999999,
+        502.0207153792623,
+        2139.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        955.4740320111343,
+        1494.48,
+        1300.4419596381351,
+        2141.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1309><y_0.125><x_0.7354><y_0.3945><class_Picture>\n\n<x_0.1367><y_0.4078>_T. O. Wood just after having concocted some dirt on the editors of the other publications._<x_0.7363><y_0.4242><class_Caption>\n\n<x_0.1963><y_0.4406>INTELLIGENTSIA DECLARES THAT THE DRAMATIC CLUB HAS NOT GONE TO HELL !! !! !! ! !! !<x_0.6689><y_0.4703><class_Section-header>\n\n<x_0.2305><y_0.4766>_Waldo Thundergod McNeir too late to sare organization!_<x_0.6387><y_0.4906><class_Text>\n\n<x_0.1357><y_0.4953>Waldo Thunderged McNeir made another radical statement recently to the effect that the Dramatic Club had not gone to hell. A rumor seemed to be out concerning the relations of the Dramatic club and the intelligentsia. The president of said club heard some ignorant, illiterate, half-witted student of the average type state that the club had gone to hell. He immediately became violently wrathful and felt the primitive urge to defend his cohorts. Hence the common herd was permitted to read thundergod’s statement on the bulletin board the next morning.<x_0.7383><y_0.6078><class_Text>\n\n<x_0.3389><y_0.6102>The cloisters were filled with laughter and joy, for even the most insignificant of the common herd appreciated the irony of the situation. The idea of Waldo God McNeir trying to save the dramatic club from going to hell, when everyone knew that it had already gone to hell, long ago.<x_0.542><y_0.7875><class_Text>\n\n<x_0.3418><y_0.8148>_The boy in one of these pictures goes with the girl in the other, and the other couple should go together._<x_0.541><y_0.8953><class_Text>\n\n<x_0.1348><y_0.6211><x_0.3252><y_0.8914><class_Picture>\n\n<x_0.5576><y_0.6227><x_0.7344><y_0.8922><class_Picture>",
+  "elapsed_sec": 2.744105726480484,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 331,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

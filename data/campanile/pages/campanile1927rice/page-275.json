@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        330.4428708133972,
+        309.35999999999996,
+        515.1667751196172,
+        682.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        406.7121913875598,
+        712.56,
+        475.17902392344496,
+        729.36
+      ],
+      "text": "**WHITE**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1004.7728995215311,
+        303.84,
+        1398.9936076555025,
+        697.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1067.5829282296652,
+        714.48,
+        1303.803253588517,
+        753.84
+      ],
+      "text": "SLOAN<br> Manager-Captain Elect"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.40065071770331,
+        834.48,
+        1402.8948516746411,
+        948.7199999999999
+      ],
+      "text": "Doing unto others as others did unto them, the Rice netmen defeated the A. & M. team six to nothing on the local courts. The Owls reached the peak of their performance in this meet and fully deserved the victory."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        231.35127272727274,
+        954.48,
+        1400.9442296650718,
+        1027.44
+      ],
+      "text": "Rice was represented by a team of four in the Conference meet held at Austin under the auspices of Texas University, but none of the Owls reached the semi-finals."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.40065071770331,
+        1033.2,
+        1400.9442296650718,
+        1104.48
+      ],
+      "text": "Members of the Rice Tennis Team in ’26 were Edwin Beckenbach, Ben Brewer, Tom Barr, \"Shortty\" White, and Charley Buhler."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.6450909090909,
+        1110.0,
+        1400.9442296650718,
+        1263.84
+      ],
+      "text": "Captain Beckenbach was the outstanding player on the team. He won three of his singles matches, while Barr and White turned in two victories each. With most of the squad returning in 1927 with a year of profitable experience to their credit, Rice will no doubt be capably represented on the Conference courts."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.30189473684212,
+        1501.92,
+        1393.336803827751,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        722.908019138756,
+        2079.3599999999997,
+        915.2393492822965,
+        2096.16
+      ],
+      "text": "**WHITE AND BARR**"
+    }
+  ],
+  "raw_text": "<x_0.2295><y_0.1289><x_0.3242><y_0.2844><class_Picture>\n\n<x_0.2686><y_0.2969>**WHITE**<x_0.3037><y_0.3039><class_Caption>\n\n<x_0.5752><y_0.1266><x_0.7773><y_0.2906><class_Picture>\n\n<x_0.6074><y_0.2977>SLOAN<br> Manager-Captain Elect<x_0.7285><y_0.3141><class_Caption>\n\n<x_0.1777><y_0.3477>Doing unto others as others did unto them, the Rice netmen defeated the A. & M. team six to nothing on the local courts. The Owls reached the peak of their performance in this meet and fully deserved the victory.<x_0.7793><y_0.3953><class_Text>\n\n<x_0.1787><y_0.3977>Rice was represented by a team of four in the Conference meet held at Austin under the auspices of Texas University, but none of the Owls reached the semi-finals.<x_0.7783><y_0.4281><class_Text>\n\n<x_0.1777><y_0.4305>Members of the Rice Tennis Team in ’26 were Edwin Beckenbach, Ben Brewer, Tom Barr, \"Shortty\" White, and Charley Buhler.<x_0.7783><y_0.4602><class_Text>\n\n<x_0.1768><y_0.4625>Captain Beckenbach was the outstanding player on the team. He won three of his singles matches, while Barr and White turned in two victories each. With most of the squad returning in 1927 with a year of profitable experience to their credit, Rice will no doubt be capably represented on the Conference courts.<x_0.7783><y_0.5266><class_Text>\n\n<x_0.1797><y_0.6258><x_0.7744><y_0.8562><class_Picture>\n\n<x_0.4307><y_0.8664>**WHITE AND BARR**<x_0.5293><y_0.8734><class_Caption>",
+  "elapsed_sec": 1.289975643157959,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 275,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

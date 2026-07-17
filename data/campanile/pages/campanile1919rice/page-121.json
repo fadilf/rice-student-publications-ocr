@@ -1,0 +1,109 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        336.635995480226,
+        486.81600000000003,
+        1480.780772881356,
+        523.776
+      ],
+      "text": "The following program had been arranged for their Rice Institute visit:"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        649.065627118644,
+        544.3679999999999,
+        1160.1970711864406,
+        579.48
+      ],
+      "text": "MONDAY, DECEMBER 9TH"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        267.5409807909604,
+        587.928,
+        1550.090368361582,
+        800.184
+      ],
+      "text": "11:30 A. M.-In the Faculty Chamber of the Rice Institute, a lecture on the Real France Revealed in Her Scenery and Peoples, by Dr. Emmanuel de Martonne, Professor of Geography at the University of Paris; Professor Benjamin Mather Woodbridge of the Rice Institute presiding."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        282.34705536723163,
+        822.8879999999999,
+        1552.2361762711867,
+        987.8879999999999
+      ],
+      "text": "3:00 P. M.-In The Faculty Chamber of the Rice institute, a lecture on the Unity of France, by Dr. Louis Cazamian, Professor of English Literature at the University of Paris ; Professor Frederic Thomas Blanchard of the Rice Institute presiding."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        284.27828248587565,
+        1010.592,
+        1547.9445604519774,
+        1177.704
+      ],
+      "text": "5:00 P. m.-At the Majestic Theatre, a lecture on Tradition in French Music, by Mr. Charles Koechlin, composer and musical critic, with vocal music illustrations by Mrs. Louis Cazamlan; Dr. Lester Burton Struthers of the Rice Institute presidding."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        280.2012474576271,
+        1200.408,
+        1545.798752542373,
+        1322.112
+      ],
+      "text": "8:00 P. Mi.-In the Physics Amphitheatre of the Rice Institute,a lecture on \"Family Life in France,\" by Mrs. Louis Cazaamian, visiting lecturer; Dr. Neil Cole Arvin of the Rice Institute presilding."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.3951728813559,
+        1344.8159999999998,
+        1550.090368361582,
+        1509.8159999999998
+      ],
+      "text": "This program was carried out in detail with the exception of the lecture by Professor de Martonne, who, following his sudden recall to France to participate in the deliberations of the Peace Conference, was compelled to cancel all his subsequent American engagements."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.3951728813559,
+        1532.52,
+        1550.090368361582,
+        1916.112
+      ],
+      "text": "The visit of these eminent citizens of France recalled the cordial recognition accorded the Rice Institute in its earliest days by the University of Paris, the mother and model of all modern universities, for that ancient university sent not only an elaborate address for the permanent records of the Rice Institute, but also one of its leading scientists, Professor Emil Borel, as an official representative at the dedicatory ceremonies, in the place of his most distinguished colleague, the late Professor Henri Poincare, who had shortly before his death accepted the invitation of the Trustees to deliver the first of the inaugural lectures at the Rice Institute."
+    }
+  ],
+  "raw_text": "<x_0.2314><y_0.1844>The following program had been arranged for their Rice Institute visit:<x_0.7646><y_0.1984><class_Text>\n\n<x_0.377><y_0.2062>MONDAY, DECEMBER 9TH<x_0.6152><y_0.2195><class_Section-header>\n\n<x_0.1992><y_0.2227>11:30 A. M.-In the Faculty Chamber of the Rice Institute, a lecture on the Real France Revealed in Her Scenery and Peoples, by Dr. Emmanuel de Martonne, Professor of Geography at the University of Paris; Professor Benjamin Mather Woodbridge of the Rice Institute presiding.<x_0.7969><y_0.3031><class_List-item>\n\n<x_0.2061><y_0.3117>3:00 P. M.-In The Faculty Chamber of the Rice institute, a lecture on the Unity of France, by Dr. Louis Cazamian, Professor of English Literature at the University of Paris ; Professor Frederic Thomas Blanchard of the Rice Institute presiding.<x_0.7979><y_0.3742><class_List-item>\n\n<x_0.207><y_0.3828>5:00 P. m.-At the Majestic Theatre, a lecture on Tradition in French Music, by Mr. Charles Koechlin, composer and musical critic, with vocal music illustrations by Mrs. Louis Cazamlan; Dr. Lester Burton Struthers of the Rice Institute presidding.<x_0.7959><y_0.4461><class_List-item>\n\n<x_0.2051><y_0.4547>8:00 P. Mi.-In the Physics Amphitheatre of the Rice Institute,a lecture on \"Family Life in France,\" by Mrs. Louis Cazaamian, visiting lecturer; Dr. Neil Cole Arvin of the Rice Institute presilding.<x_0.7949><y_0.5008><class_List-item>\n\n<x_0.1982><y_0.5094>This program was carried out in detail with the exception of the lecture by Professor de Martonne, who, following his sudden recall to France to participate in the deliberations of the Peace Conference, was compelled to cancel all his subsequent American engagements.<x_0.7969><y_0.5719><class_Text>\n\n<x_0.1982><y_0.5805>The visit of these eminent citizens of France recalled the cordial recognition accorded the Rice Institute in its earliest days by the University of Paris, the mother and model of all modern universities, for that ancient university sent not only an elaborate address for the permanent records of the Rice Institute, but also one of its leading scientists, Professor Emil Borel, as an official representative at the dedicatory ceremonies, in the place of his most distinguished colleague, the late Professor Henri Poincare, who had shortly before his death accepted the invitation of the Trustees to deliver the first of the inaugural lectures at the Rice Institute.<x_0.7969><y_0.7258><class_Text>",
+  "elapsed_sec": 5.846851348876953,
+  "image_size": [
+    1826,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 121,
+  "render_size": [
+    1826,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.72",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

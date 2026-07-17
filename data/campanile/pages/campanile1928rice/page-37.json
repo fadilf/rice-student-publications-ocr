@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        489.6651428571428,
+        270.0,
+        1124.0838857142858,
+        305.52
+      ],
+      "text": "GRADUATE STUDENT'S"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        209.52205714285714,
+        348.72,
+        1411.6402285714287,
+        2062.56
+      ],
+      "text": "\\begin{tabular}{cc}\nHenry Eugene BANTA & Electra, Texas\\\\\nSAM Leon Bishkin & Houston, Texas\\\\\nErnest Eugene Blondeau & Houston, Texas \\\\\nClyde Ferguson Bull & Houston, Texas\nCHaille Margaret Cage. & Houston, Texas John Stuart Campbell Pasadena, California Mary Trowell Carothers Houston, Texas GEoffrey Everett Cunningham Little Rock, Arkansas BETTY Ward DeffebACH Houston, Texas Charles Howitt Dix Pasadena, California Edward Josephi Durham Portland, Oregon NAT EDMONDSON, Jr Sherman, Texas LACOSTE George Ellis Houston, Texas Mary Louise Embrry Houston, Texas Jacques Jean engerrand Austin, Texas William Maurice Ewing Lockney, Texas Deborah May Hickey Houston, Texas Henry S. Hoffman Houston, Texas Claude Edgar Hootton Houston, Texas EMILY Hutson Houston, Texas Clyde Roland Johnson Houston, Texas Bernice Jeannette Keating Waco, Texas HARRIET Maxwell Keeling Houston, Texas Arthur George King Gatesville, Texas JUVANta Harper KIRNIR Houston, Texas Eugene Patterson LILLARD Kaufman, Texas Gordon Lee Lucher Parkville, Missouri Burnice Bell LoftIS Dallas, Texas ELIZABETH Lurie Houston, Texas Ethel Farrington McConnell Athens, Alabama Milton Bowles McGinty Houston, Texas Guilford Leroy Mack Corvallis, Oregon Harvin Cooper Moore Houston, Texas William Byron Morgan Houston, Texas Edith T. Parker Louisville Kentucky Walter Lee Porter Houston, Texas Mary Augusta Powars Houston, Texas Gene Rhodes Houston, Texas George Holmes Richter Dallas, Texas Fred Vernon Shelton Hubbard, Texas William Gilmore Smiley Houston, Texas Michael Spaminato Mart, Texas Frank Wannall Stones Houston, Texas \\\\\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.3135><y_0.1125>GRADUATE STUDENT'S<x_0.6387><y_0.1273><class_Title>\n\n<x_0.1699><y_0.1453>\\begin{tabular}{cc}\nHenry Eugene BANTA & Electra, Texas\\\\\nSAM Leon Bishkin & Houston, Texas\\\\\nErnest Eugene Blondeau & Houston, Texas \\\\\nClyde Ferguson Bull & Houston, Texas\nCHaille Margaret Cage. & Houston, Texas John Stuart Campbell Pasadena, California Mary Trowell Carothers Houston, Texas GEoffrey Everett Cunningham Little Rock, Arkansas BETTY Ward DeffebACH Houston, Texas Charles Howitt Dix Pasadena, California Edward Josephi Durham Portland, Oregon NAT EDMONDSON, Jr Sherman, Texas LACOSTE George Ellis Houston, Texas Mary Louise Embrry Houston, Texas Jacques Jean engerrand Austin, Texas William Maurice Ewing Lockney, Texas Deborah May Hickey Houston, Texas Henry S. Hoffman Houston, Texas Claude Edgar Hootton Houston, Texas EMILY Hutson Houston, Texas Clyde Roland Johnson Houston, Texas Bernice Jeannette Keating Waco, Texas HARRIET Maxwell Keeling Houston, Texas Arthur George King Gatesville, Texas JUVANta Harper KIRNIR Houston, Texas Eugene Patterson LILLARD Kaufman, Texas Gordon Lee Lucher Parkville, Missouri Burnice Bell LoftIS Dallas, Texas ELIZABETH Lurie Houston, Texas Ethel Farrington McConnell Athens, Alabama Milton Bowles McGinty Houston, Texas Guilford Leroy Mack Corvallis, Oregon Harvin Cooper Moore Houston, Texas William Byron Morgan Houston, Texas Edith T. Parker Louisville Kentucky Walter Lee Porter Houston, Texas Mary Augusta Powars Houston, Texas Gene Rhodes Houston, Texas George Holmes Richter Dallas, Texas Fred Vernon Shelton Hubbard, Texas William Gilmore Smiley Houston, Texas Michael Spaminato Mart, Texas Frank Wannall Stones Houston, Texas \\\\\\end{tabular}<x_0.7861><y_0.8594><class_Table>",
+  "elapsed_sec": 2.58610200881958,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 37,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

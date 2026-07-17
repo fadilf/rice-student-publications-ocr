@@ -1,0 +1,138 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.73874285714282,
+        268.08,
+        1417.4928,
+        864.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        890.64,
+        1423.150285714286,
+        941.28
+      ],
+      "text": "_Back:_ Bryan, Woodward, Green, Sutterfield, Jansen, Wade, Horlock, Howard, Jacobe, White, Bu-chanan."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.73874285714282,
+        948.7199999999999,
+        1425.101142857143,
+        1005.12
+      ],
+      "text": "_Third:_ Blair, Richardson, Lallier, Parker, Gorski, Cullen, Berling, Jett, M.V., Van Law, Ammerman, Becker, South."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.51462857142857,
+        1010.64,
+        1301.2217142857146,
+        1038.72
+      ],
+      "text": "_Second:_ Jett, James, Jacobs, Cullom, Clarke, Waples, Vanderveer, Fonville, Inkley, Curzon."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.51462857142857,
+        1042.56,
+        1354.4801142857143,
+        1072.56
+      ],
+      "text": "_First:_ Naples, R., Blackwell, Toler, Branch, Matthaei, Place, Boone, Felder, Koehler, Wildman."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        432.50502857142857,
+        1245.1200000000001,
+        1196.4606857142858,
+        1276.8000000000002
+      ],
+      "text": "THE RICE INSTITUTE Y.W.C. A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        693.5297142857144,
+        1329.36,
+        937.3868571428571,
+        1355.52
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        379.05154285714275,
+        1389.36,
+        1263.18,
+        1417.44
+      ],
+      "text": "HELEN CLARKE .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        379.05154285714275,
+        1447.4399999999998,
+        1264.9357714285713,
+        1477.44
+      ],
+      "text": "O. RACHEL WAPLES .....Vice-President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        381.0023999999999,
+        1507.44,
+        1261.2291428571427,
+        1541.28
+      ],
+      "text": "BEVERLY FONVILLE .....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        381.0023999999999,
+        1567.44,
+        1259.2782857142854,
+        1601.28
+      ],
+      "text": "ANNIE OMA JACOBS .....Treasurer"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1117><x_0.7891><y_0.3602><class_Picture>\n\n<x_0.1768><y_0.3711>_Back:_ Bryan, Woodward, Green, Sutterfield, Jansen, Wade, Horlock, Howard, Jacobe, White, Bu-chanan.<x_0.792><y_0.3922><class_Text>\n\n<x_0.1777><y_0.3953>_Third:_ Blair, Richardson, Lallier, Parker, Gorski, Cullen, Berling, Jett, M.V., Van Law, Ammerman, Becker, South.<x_0.793><y_0.4188><class_Text>\n\n<x_0.1904><y_0.4211>_Second:_ Jett, James, Jacobs, Cullom, Clarke, Waples, Vanderveer, Fonville, Inkley, Curzon.<x_0.7295><y_0.4328><class_Text>\n\n<x_0.1904><y_0.4344>_First:_ Naples, R., Blackwell, Toler, Branch, Matthaei, Place, Boone, Felder, Koehler, Wildman.<x_0.7568><y_0.4469><class_Text>\n\n<x_0.2842><y_0.5188>THE RICE INSTITUTE Y.W.C. A.<x_0.6758><y_0.532><class_Title>\n\n<x_0.418><y_0.5539>OFFICERS<x_0.543><y_0.5648><class_Section-header>\n\n<x_0.2568><y_0.5789>HELEN CLARKE .....President<x_0.71><y_0.5906><class_List-item>\n\n<x_0.2568><y_0.6031>O. RACHEL WAPLES .....Vice-President<x_0.7109><y_0.6156><class_List-item>\n\n<x_0.2578><y_0.6281>BEVERLY FONVILLE .....Secretary<x_0.709><y_0.6422><class_List-item>\n\n<x_0.2578><y_0.6531>ANNIE OMA JACOBS .....Treasurer<x_0.708><y_0.6672><class_List-item>",
+  "elapsed_sec": 2.6171990633010864,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.67",
+  "page": 159,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

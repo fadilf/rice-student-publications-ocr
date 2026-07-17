@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.68616767123288,
+        277.44,
+        1288.583469589041,
+        1016.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        581.6597391780822,
+        1057.44,
+        806.4392416438358,
+        1087.44
+      ],
+      "text": "RALLY CLUB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        114.73495671232875,
+        1110.0,
+        1286.632258630137,
+        1301.28
+      ],
+      "text": "Again honoring the football men, the Rally Club entertained November twenty- sixth at the University Club with their usually well-attended dance. The traditional football decorations--goal posts at each end of the hall, football dummies, Rice blankets, and football programs, converted the hall into a gridiron. Music was provided by the Collegians. Joe Shimek was general chairman of the dance."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        532.0989808219178,
+        1338.7199999999998,
+        873.1706564383562,
+        1366.8
+      ],
+      "text": "E.B.L.S. ACTIVITIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        114.73495671232875,
+        1383.84,
+        1290.534680547945,
+        1535.52
+      ],
+      "text": "On March fourth Miss Katrina Smith, Senior member of the E.B.L. S. honored the pledges with a lovely luncheon at the Warwick. The club’s colors were cleverly used in the decorations. Each pledge was presented with a lovely gift. Impromptu recitations by the pledges added to the spirit of the party."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        116.68616767123288,
+        1541.28,
+        1292.2907704109589,
+        1651.92
+      ],
+      "text": "The E.B.L .S. had its annual card party on March sixteenth at the University Club. The merchants of Houston, responding to the call in an unusually generous manner, donated many lovely gifts to be used as prizes."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        116.68616767123288,
+        1659.3600000000001,
+        1290.534680547945,
+        1770.0
+      ],
+      "text": "The annual E.B.L S. Alumnae breakfast was held on Thanksgiving morning at the Lamar Hotel. This get-together between the Alumnae and active members is always well attended. Dr. Axson, following the custom, gave the address."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        116.68616767123288,
+        1775.52,
+        1294.2419813698632,
+        2045.52
+      ],
+      "text": "The initiation of the pledges began at 7:30 the morning of March eighth. The pledges, Misses Marian Cooke. Jessie Robinson, Evelyn Hancock, Marjorie Dunn, Dorothy Dunn, Cleo Segrest, Adele Wharton, Marian Mellinger, Margaret Car- ter, and Catherine Montgomery, came to school dressed in the mode of \"the nineties,\" in an old-fashioned carry-all. This was followed by initiation at the Gieseke country home. The climax of the day was in the lovely buffet dinner held at the home of Miss Kathryn Logue. Each honoree was presented with a compact."
+    }
+  ],
+  "raw_text": "<x_0.1211><y_0.1156><x_0.7217><y_0.4234><class_Picture>\n\n<x_0.3594><y_0.4406>RALLY CLUB<x_0.4746><y_0.4531><class_Section-header>\n\n<x_0.1201><y_0.4625>Again honoring the football men, the Rally Club entertained November twenty- sixth at the University Club with their usually well-attended dance. The traditional football decorations--goal posts at each end of the hall, football dummies, Rice blankets, and football programs, converted the hall into a gridiron. Music was provided by the Collegians. Joe Shimek was general chairman of the dance.<x_0.7207><y_0.5422><class_Text>\n\n<x_0.334><y_0.5578>E.B.L.S. ACTIVITIES<x_0.5088><y_0.5695><class_Section-header>\n\n<x_0.1201><y_0.5766>On March fourth Miss Katrina Smith, Senior member of the E.B.L. S. honored the pledges with a lovely luncheon at the Warwick. The club’s colors were cleverly used in the decorations. Each pledge was presented with a lovely gift. Impromptu recitations by the pledges added to the spirit of the party.<x_0.7227><y_0.6398><class_Text>\n\n<x_0.1211><y_0.6422>The E.B.L .S. had its annual card party on March sixteenth at the University Club. The merchants of Houston, responding to the call in an unusually generous manner, donated many lovely gifts to be used as prizes.<x_0.7236><y_0.6883><class_Text>\n\n<x_0.1211><y_0.6914>The annual E.B.L S. Alumnae breakfast was held on Thanksgiving morning at the Lamar Hotel. This get-together between the Alumnae and active members is always well attended. Dr. Axson, following the custom, gave the address.<x_0.7227><y_0.7375><class_Text>\n\n<x_0.1211><y_0.7398>The initiation of the pledges began at 7:30 the morning of March eighth. The pledges, Misses Marian Cooke. Jessie Robinson, Evelyn Hancock, Marjorie Dunn, Dorothy Dunn, Cleo Segrest, Adele Wharton, Marian Mellinger, Margaret Car- ter, and Catherine Montgomery, came to school dressed in the mode of \"the nineties,\" in an old-fashioned carry-all. This was followed by initiation at the Gieseke country home. The climax of the day was in the lovely buffet dinner held at the home of Miss Kathryn Logue. Each honoree was presented with a compact.<x_0.7246><y_0.8523><class_Text>",
+  "elapsed_sec": 2.1256279945373535,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 179,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

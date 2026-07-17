@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        177.39193469387757,
+        367.44000000000005,
+        748.808564431487,
+        2109.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        857.2412081632654,
+        556.8000000000001,
+        1040.17253877551,
+        594.48
+      ],
+      "text": "C. E. BROWN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1122.0820897959184,
+        556.8000000000001,
+        1308.718852478134,
+        596.16
+      ],
+      "text": "V. I. BROWN Houston , Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1002.1431043731778,
+        674.88,
+        1184.879412244898,
+        712.56
+      ],
+      "text": "B. O. BURCH Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        857.2412081632654,
+        851.2800000000001,
+        1038.2223113702623,
+        890.64
+      ],
+      "text": "J. C. BYBEE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1118.1816349854228,
+        853.1999999999999,
+        1318.2749667638486,
+        892.5600000000001
+      ],
+      "text": "M. H. L. CASHION Texarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1019.3051055393587,
+        971.28,
+        1165.7671836734694,
+        1008.72
+      ],
+      "text": "W. CHILDERS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        859.191435568513,
+        1130.64,
+        1091.6585422740525,
+        1168.0800000000002
+      ],
+      "text": "A. A. COOK New Waverly, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1124.0323172011663,
+        1130.64,
+        1297.2125107871723,
+        1170.0
+      ],
+      "text": "H. E. COPELAND Leesville, La."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1017.354878134111,
+        1248.72,
+        1167.717411078717,
+        1286.16
+      ],
+      "text": "R. G. CRAGER Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        859.191435568513,
+        1406.1599999999999,
+        1043.877970845481,
+        1443.8400000000001
+      ],
+      "text": "J. W. CUMMIGS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        861.1416629737608,
+        1876.8000000000002,
+        1042.1227661807577,
+        1916.16
+      ],
+      "text": "L. DANNENBAUM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.4264303206996,
+        1878.72,
+        1310.6690798833818,
+        1914.48
+      ],
+      "text": "M. DARGAN Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.1531><x_0.4717><y_0.8789><class_Picture>\n\n<x_0.5273><y_0.232>C. E. BROWN Houston, Texas<x_0.6211><y_0.2477><class_Text>\n\n<x_0.6631><y_0.232>V. I. BROWN Houston , Texas<x_0.7588><y_0.2484><class_Text>\n\n<x_0.6016><y_0.2812>B. O. BURCH Port Arthur, Texas<x_0.6953><y_0.2969><class_Text>\n\n<x_0.5273><y_0.3547>J. C. BYBEE Houston, Texas<x_0.6201><y_0.3711><class_Text>\n\n<x_0.6611><y_0.3555>M. H. L. CASHION Texarkana, Texas<x_0.7637><y_0.3719><class_Text>\n\n<x_0.6104><y_0.4047>W. CHILDERS Houston, Texas<x_0.6855><y_0.4203><class_Text>\n\n<x_0.5283><y_0.4711>A. A. COOK New Waverly, Texas<x_0.6475><y_0.4867><class_Text>\n\n<x_0.6641><y_0.4711>H. E. COPELAND Leesville, La.<x_0.7529><y_0.4875><class_Text>\n\n<x_0.6094><y_0.5203>R. G. CRAGER Houston, Texas<x_0.6865><y_0.5359><class_Text>\n\n<x_0.5283><y_0.5859>J. W. CUMMIGS Houston, Texas<x_0.623><y_0.6016><class_Text>\n\n<x_0.5293><y_0.782>L. DANNENBAUM Houston, Texas<x_0.6221><y_0.7984><class_Text>\n\n<x_0.6602><y_0.7828>M. DARGAN Houston, Texas<x_0.7598><y_0.7977><class_Text>",
+  "elapsed_sec": 1.0493001341819763,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

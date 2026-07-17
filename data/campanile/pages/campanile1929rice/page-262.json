@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        683.089853862213,
+        301.92,
+        1277.613199721642,
+        1096.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        793.526418928323,
+        1141.92,
+        1180.4446318719554,
+        1166.16
+      ],
+      "text": "COACH CLAUDE J. ROTHGEB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        395.291384829506,
+        1207.44,
+        1574.777313848295,
+        1631.28
+      ],
+      "text": "National Intercollegiate shotgun champion and ten-second 100-yard dash man: outfielder in baseball; all-time, all-Illinois end; the first athlete to letter in all the major sports at the University of Illinois; the greatest all-round athlete that the University of Illinois ever has had, and, in all probability, will ever have: such is the man who, in the spring of 1928, guided the Rice Owls to the first Conference championship they have ever won in a major sport--the Track and Field champion- ship of the Southwest Athletic Conference. In addition to his accomplishments at his University, he played professional baseball in the major leagues for two years with the Chicago Cubs and with Washington, being forced to retire at the end of that time because of a leg injury received while making football history for his school."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        397.24256089074464,
+        1638.7199999999998,
+        1570.8749617258175,
+        1869.3600000000001
+      ],
+      "text": "Coach Rothgeb has had fifteen years experience in coaching track and field, having coached at the Colorado Agricultural College, at the Colorado College, the University of Illinois, and the Texas A. and M. College before his services were secured at Rice. He has coached only two track teams in the Southwest Confer-ence, the A. and M. squad of 1921 and the Owls of 1923, and both teams were winners of the title in those years."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        397.24256089074464,
+        1873.1999999999998,
+        1572.8261377870565,
+        2023.1999999999998
+      ],
+      "text": "The Owls are indeed fortunate in having this man who is one of the most famous all-round athletes this country has ever produced to guide them, for he can lead them not only by his coaching genius, but can bring inspiration by his own personal record."
+    }
+  ],
+  "raw_text": "<x_0.418><y_0.1258><x_0.7227><y_0.457><class_Picture>\n\n<x_0.4746><y_0.4758>COACH CLAUDE J. ROTHGEB<x_0.6729><y_0.4859><class_Caption>\n\n<x_0.2705><y_0.5031>National Intercollegiate shotgun champion and ten-second 100-yard dash man: outfielder in baseball; all-time, all-Illinois end; the first athlete to letter in all the major sports at the University of Illinois; the greatest all-round athlete that the University of Illinois ever has had, and, in all probability, will ever have: such is the man who, in the spring of 1928, guided the Rice Owls to the first Conference championship they have ever won in a major sport--the Track and Field champion- ship of the Southwest Athletic Conference. In addition to his accomplishments at his University, he played professional baseball in the major leagues for two years with the Chicago Cubs and with Washington, being forced to retire at the end of that time because of a leg injury received while making football history for his school.<x_0.875><y_0.6797><class_Text>\n\n<x_0.2715><y_0.6828>Coach Rothgeb has had fifteen years experience in coaching track and field, having coached at the Colorado Agricultural College, at the Colorado College, the University of Illinois, and the Texas A. and M. College before his services were secured at Rice. He has coached only two track teams in the Southwest Confer-ence, the A. and M. squad of 1921 and the Owls of 1923, and both teams were winners of the title in those years.<x_0.873><y_0.7789><class_Text>\n\n<x_0.2715><y_0.7805>The Owls are indeed fortunate in having this man who is one of the most famous all-round athletes this country has ever produced to guide them, for he can lead them not only by his coaching genius, but can bring inspiration by his own personal record.<x_0.874><y_0.843><class_Text>",
+  "elapsed_sec": 2.289494812488556,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 262,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

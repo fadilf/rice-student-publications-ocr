@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        86.61533194154488,
+        277.44,
+        1262.1989088378568,
+        853.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        88.56650800278355,
+        888.72,
+        1258.491674321503,
+        999.36
+      ],
+      "text": "_Bottom Row:_ Schoenfield, Knipple, Hyde, Harder, Ables, Doss, Murray, Hanks. _Second Row:_ Garrison, McKinnon, S. Smith, Jones, Blackstone, Morgan, Mc- Karble, Herting, Gragg."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        120.95603061934584,
+        1005.12,
+        1256.5404982602645,
+        1078.08
+      ],
+      "text": "_Third Row:_ Hailey, Beggs, Kennedy, Power, Calvin, Covin, Reynolds, J. Allen. _Fourth Row:_ Thomas, Allnoch, Stoppel, Payne, T. Allen, Ward, Braden."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        86.61533194154488,
+        1136.16,
+        1260.4428503827419,
+        1325.52
+      ],
+      "text": "The playing of the 1928 team was very inconsistent and erratic. Some of the most brilliant football ever played in Houston and some of the worst ever seen anywhere was played by this team. The indifferent attitude so apparent in one game would become, a week later, an undeniable determination to win. and the Owls would battle a much stronger opponent to a standstill."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.56650800278355,
+        1333.2,
+        1260.4428503827419,
+        1516.8
+      ],
+      "text": "After two years of invaluable service on Rice teams, George Murray and Joe Knipple closed their colorful careers as Co-Captains of the '28 team. Both men were All-Conference material during their three years playing for Rice, and their inspiring leadership during the '28 season was not indicative of the small number of victories."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        92.2737425191371,
+        1554.48,
+        1254.5893221990257,
+        2053.2000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        437.2416701461377,
+        2083.2,
+        913.5237466945025,
+        2118.7200000000003
+      ],
+      "text": "_Trinity end run stopped by Power_"
+    }
+  ],
+  "raw_text": "<x_0.1123><y_0.1156><x_0.7148><y_0.3555><class_Picture>\n\n<x_0.1133><y_0.3703>_Bottom Row:_ Schoenfield, Knipple, Hyde, Harder, Ables, Doss, Murray, Hanks. _Second Row:_ Garrison, McKinnon, S. Smith, Jones, Blackstone, Morgan, Mc- Karble, Herting, Gragg.<x_0.7129><y_0.4164><class_Caption>\n\n<x_0.1299><y_0.4188>_Third Row:_ Hailey, Beggs, Kennedy, Power, Calvin, Covin, Reynolds, J. Allen. _Fourth Row:_ Thomas, Allnoch, Stoppel, Payne, T. Allen, Ward, Braden.<x_0.7119><y_0.4492><class_Caption>\n\n<x_0.1123><y_0.4734>The playing of the 1928 team was very inconsistent and erratic. Some of the most brilliant football ever played in Houston and some of the worst ever seen anywhere was played by this team. The indifferent attitude so apparent in one game would become, a week later, an undeniable determination to win. and the Owls would battle a much stronger opponent to a standstill.<x_0.7139><y_0.5523><class_Text>\n\n<x_0.1133><y_0.5555>After two years of invaluable service on Rice teams, George Murray and Joe Knipple closed their colorful careers as Co-Captains of the '28 team. Both men were All-Conference material during their three years playing for Rice, and their inspiring leadership during the '28 season was not indicative of the small number of victories.<x_0.7139><y_0.632><class_Text>\n\n<x_0.1152><y_0.6477><x_0.7109><y_0.8555><class_Picture>\n\n<x_0.292><y_0.868>_Trinity end run stopped by Power_<x_0.5361><y_0.8828><class_Caption>",
+  "elapsed_sec": 1.7037435173988342,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 281,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

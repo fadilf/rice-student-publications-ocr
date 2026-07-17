@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.55393586005832,
+        204.48,
+        1453.4257259475216,
+        1558.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.58337026239064,
+        1618.0800000000002,
+        1383.0225166180758,
+        1730.6399999999999
+      ],
+      "text": "YOUNG MEN in college are forming friendships which are of great importance in their lives."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.82816559766766,
+        1736.16,
+        1384.9727440233237,
+        1920.0
+      ],
+      "text": "The kind of classmates they associate with depends almost altogether upon their personal appearance. Give yourself the advantage of Sakowitz Bros. clothes. They'll help you to better your acquaintance- ship in college, society and business."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        247.7951440233236,
+        1987.4399999999998,
+        1373.4664023323617,
+        2182.56
+      ],
+      "text": "Sakowitz Bros."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        583.0392349854227,
+        2208.72,
+        1038.2223113702623,
+        2236.8
+      ],
+      "text": "MAIN STREET AT PRESTON"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0852><x_0.833><y_0.6492><class_Picture>\n\n<x_0.207><y_0.6742>YOUNG MEN in college are forming friendships which are of great importance in their lives.<x_0.7969><y_0.7211><class_Text>\n\n<x_0.2061><y_0.7234>The kind of classmates they associate with depends almost altogether upon their personal appearance. Give yourself the advantage of Sakowitz Bros. clothes. They'll help you to better your acquaintance- ship in college, society and business.<x_0.7979><y_0.8><class_Text>\n\n<x_0.2148><y_0.8281>Sakowitz Bros.<x_0.792><y_0.9094><class_Caption>\n\n<x_0.3867><y_0.9203>MAIN STREET AT PRESTON<x_0.6201><y_0.932><class_Caption>",
+  "elapsed_sec": 1.2824150621891022,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 271,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

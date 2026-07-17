@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.08125714285714,
+        270.0,
+        1425.101142857143,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        247.7588571428571,
+        914.88,
+        621.1529142857144,
+        995.52
+      ],
+      "text": "_Back:_ Allnoch, Dacamara, Ables, B., Montgomery, Underwood, Grant, Knippel."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1011.7145142857142,
+        913.2,
+        1407.9335999999998,
+        969.3599999999999
+      ],
+      "text": "_Seated:_ Ables, P., Fox, Barnes, Tolle, Bloxsom, Bobbitt, Beissner."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        701.1380571428572,
+        1155.1200000000001,
+        925.8768000000001,
+        1170.0
+      ],
+      "text": "CAPTAIN BOB ABLES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.08125714285714,
+        1239.36,
+        1421.1994285714288,
+        1426.8000000000002
+      ],
+      "text": "Captain Bob Ables concluded his college baseball career with one of his best seasons as a mound performer for the Owls. His performance during the 1927 season is made the more brilliant by the fact that the support afforded the Owl pitchers was not of the high- est order, and several well pitched games were lost because of errors made by the in- fielders at crucial times."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.08125714285714,
+        1438.08,
+        1419.2485714285713,
+        1554.48
+      ],
+      "text": "Several times Captain Ables was called upon to act as a relief pitcher, besides taking his regular turn with the rest of the pitching staff, and it was because of the way that he responded to this call, that the Owls enjoyed as successful a season as they did."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        645.9288,
+        1599.36,
+        983.0369142857144,
+        1625.52
+      ],
+      "text": "RESUME OF SEASON"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        268.63302857142855,
+        1659.3600000000001,
+        1358.3818285714285,
+        2071.92
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**T.C.U. Rice** & & & **Texas Rice** & \\\\\n2.....4 & & 5.....2 & & \\\\\n5.....4 & 1.....4 & 3.....1 & & \\multirow{2}{*}{}\\\\\n1.....2 & 9.....2 & 5.....3 & & 1\\\\\n1.....0 & 13.....2 & 3.....2 & A&M Rice & \\\\\nBaylor Rice & 12.....4 & — & 6.....5 & \\\\\n4.....5 & & 3.....4 & 2.....4 & •\\\\\n1.....4 & — — & 7.....3 & \\multicolumn{2}{c}{}\\\\\n6.....5 & — — 2 & & • & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1125><x_0.793><y_0.3617><class_Picture>\n\n<x_0.1895><y_0.3812>_Back:_ Allnoch, Dacamara, Ables, B., Montgomery, Underwood, Grant, Knippel.<x_0.3809><y_0.4148><class_Caption>\n\n<x_0.5811><y_0.3805>_Seated:_ Ables, P., Fox, Barnes, Tolle, Bloxsom, Bobbitt, Beissner.<x_0.7842><y_0.4039><class_Caption>\n\n<x_0.4219><y_0.4813>CAPTAIN BOB ABLES<x_0.5371><y_0.4875><class_Caption>\n\n<x_0.1748><y_0.5164>Captain Bob Ables concluded his college baseball career with one of his best seasons as a mound performer for the Owls. His performance during the 1927 season is made the more brilliant by the fact that the support afforded the Owl pitchers was not of the high- est order, and several well pitched games were lost because of errors made by the in- fielders at crucial times.<x_0.791><y_0.5945><class_Text>\n\n<x_0.1748><y_0.5992>Several times Captain Ables was called upon to act as a relief pitcher, besides taking his regular turn with the rest of the pitching staff, and it was because of the way that he responded to this call, that the Owls enjoyed as successful a season as they did.<x_0.79><y_0.6477><class_Text>\n\n<x_0.3936><y_0.6664>RESUME OF SEASON<x_0.5664><y_0.6773><class_Section-header>\n\n<x_0.2002><y_0.6914>\\begin{tabular}{ccccc}\n**T.C.U. Rice** & & & **Texas Rice** & \\\\\n2.....4 & & 5.....2 & & \\\\\n5.....4 & 1.....4 & 3.....1 & & \\multirow{2}{*}{}\\\\\n1.....2 & 9.....2 & 5.....3 & & 1\\\\\n1.....0 & 13.....2 & 3.....2 & A&M Rice & \\\\\nBaylor Rice & 12.....4 & — & 6.....5 & \\\\\n4.....5 & & 3.....4 & 2.....4 & •\\\\\n1.....4 & — — & 7.....3 & \\multicolumn{2}{c}{}\\\\\n6.....5 & — — 2 & & • & \\\\\n\\end{tabular}<x_0.7588><y_0.8633><class_Table>",
+  "elapsed_sec": 1.8901644051074982,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 211,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

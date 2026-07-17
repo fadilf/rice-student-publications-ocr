@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        163.96954904458605,
+        436.8,
+        1363.711429299363,
+        1198.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.2090700636943,
+        1288.08,
+        1321.782868789809,
+        1410.0
+      ],
+      "text": "We realize the departure we are making from the precedents set by humor sections in Campaniles of yore. These books, however, do not completely fill a small shelf, even though they fill many of the shelves of memory; catalogued for pleasant mementos."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.2090700636943,
+        1436.16,
+        1320.027719745223,
+        1659.3600000000001
+      ],
+      "text": "If the SALLYPORT may do it's share to add to these shelves of memory, one volume never to be forgotten; a volume instrumental correctively if need be, but as free from evidences of the temptations which may be found to indulge in the cheaper kinds of comicality as our student life in the classrooms and the cloisters is free from that element, we shall glory in the departure we have made. It is but a mirror, and no mirror can be made to reflect untruthfully when the point of view is straightforward."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.2090700636943,
+        1683.84,
+        1320.027719745223,
+        1946.1599999999999
+      ],
+      "text": "If while turning the pages and gathering impressions at first, as all will do, you sense an aberration; try changing to the other point of view. If there are those who find in the pages that follow many unheeded opportunities for \"stronger stuff\" remember that \"good jests ought to bite like lambs, not dogs; they should cut, not wound.\" If there are those who take the opposite view, who feel some thrust too deeply, and would wish that more type and ink had been spared, or that a little more had been used-just enough to put a name after each article-remember that \"the better part of valour is discretion.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.39875668789807,
+        1972.56,
+        950.4713375796179,
+        1995.1200000000001
+      ],
+      "text": "SALLYPORT is dedicated to the advancement of-"
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.182><x_0.7744><y_0.4992><class_Picture>\n\n<x_0.1865><y_0.5367>We realize the departure we are making from the precedents set by humor sections in Campaniles of yore. These books, however, do not completely fill a small shelf, even though they fill many of the shelves of memory; catalogued for pleasant mementos.<x_0.7529><y_0.5875><class_Text>\n\n<x_0.1865><y_0.5984>If the SALLYPORT may do it's share to add to these shelves of memory, one volume never to be forgotten; a volume instrumental correctively if need be, but as free from evidences of the temptations which may be found to indulge in the cheaper kinds of comicality as our student life in the classrooms and the cloisters is free from that element, we shall glory in the departure we have made. It is but a mirror, and no mirror can be made to reflect untruthfully when the point of view is straightforward.<x_0.752><y_0.6914><class_Text>\n\n<x_0.1865><y_0.7016>If while turning the pages and gathering impressions at first, as all will do, you sense an aberration; try changing to the other point of view. If there are those who find in the pages that follow many unheeded opportunities for \"stronger stuff\" remember that \"good jests ought to bite like lambs, not dogs; they should cut, not wound.\" If there are those who take the opposite view, who feel some thrust too deeply, and would wish that more type and ink had been spared, or that a little more had been used-just enough to put a name after each article-remember that \"the better part of valour is discretion.\"<x_0.752><y_0.8109><class_Text>\n\n<x_0.2148><y_0.8219>SALLYPORT is dedicated to the advancement of-<x_0.5625><y_0.8313><class_Text>",
+  "elapsed_sec": 1.4663454592227936,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 267,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

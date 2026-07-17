@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.64788571428576,
+        275.52,
+        1404.0318857142856,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        712.4530285714286,
+        787.44,
+        893.4925714285714,
+        813.84
+      ],
+      "text": "_Around End_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.81542857142858,
+        898.0799999999999,
+        1392.7169142857142,
+        1380.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        710.6972571428572,
+        1408.08,
+        922.1701714285714,
+        1434.48
+      ],
+      "text": "_Nice Take-Out_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        199.96285714285713,
+        1518.72,
+        1394.472685714286,
+        1995.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        714.4038857142857,
+        2023.1999999999998,
+        885.8842285714286,
+        2049.36
+      ],
+      "text": "_Pass In Air_"
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.1148><x_0.7822><y_0.3156><class_Picture>\n\n<x_0.4277><y_0.3281>_Around End_<x_0.5205><y_0.3391><class_Caption>\n\n<x_0.168><y_0.3742><x_0.7764><y_0.575><class_Picture>\n\n<x_0.4268><y_0.5867>_Nice Take-Out_<x_0.5352><y_0.5977><class_Caption>\n\n<x_0.165><y_0.6328><x_0.7773><y_0.8313><class_Picture>\n\n<x_0.4287><y_0.843>_Pass In Air_<x_0.5166><y_0.8539><class_Caption>",
+  "elapsed_sec": 1.8240129947662354,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 201,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

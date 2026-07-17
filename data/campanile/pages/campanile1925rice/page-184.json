@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        684.0863022032694,
+        123.84,
+        1183.1433188343995,
+        178.08
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.1409739872068,
+        301.92,
+        1522.088647050462,
+        1005.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        579.3603866382374,
+        1104.48,
+        1278.313238379531,
+        1141.92
+      ],
+      "text": "# South Main Baptist Rice Class"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        758.389046766169,
+        1179.36,
+        1106.890371002132,
+        1207.44
+      ],
+      "text": "Mr. Rex G. Baker, _Teacher_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        531.7754268656716,
+        1226.16,
+        855.509169580668,
+        1983.84
+      ],
+      "text": "William French Arnold Muriel Abell Gladys Armstrong Edward B. ARrants Lovett Abercrombie Darrow Babcock Mildred Barr Hazel Barr Eugene Banta Clifford Berglund Sue Beasley Dan Bloxson George Bloxson Mary Davidge Buck Annie Claire Byrne Tom B. Crews Shirley Da Camera Ed Danner Irene Davidson W. R. Feather R. M. Garrison Marshall Heard J. M. Hartsfield, Jr. Louise Farford J. B. Hill Edwin Hill Avarilla Hildenbrand Mary Virginia Jeff Leola Jinks"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        992.6084594171997,
+        1228.0800000000002,
+        1324.143015209666,
+        1981.9199999999998
+      ],
+      "text": "Louie King Joe KINSer James Kreimeyer Roy L. Lay Milton Liljestrand Charlie Love Frances McLanahan Harold McKellar Bessie Melton Pauline McIntire Clarice McIntire Joe Miller Leona Morrison Robert Moore Albert Murdoch, Jr. Mary Nash Homer G. Patrick Mattie Lou Perry King Rhodes Ransom S. H. Ranson Michael Spampinato Jeff Taylor ED Tully Warren T. Waterman Tennyson Wharton Sarah Elizabeth Waller Edwin Wolf Vivian Wolf Ernest YeatTS"
+    }
+  ],
+  "raw_text": "<x_0.4277><y_0.0516># Campanile<x_0.6836><y_0.0742><class_Title>\n\n<x_0.2539><y_0.1258><x_0.8574><y_0.4188><class_Picture>\n\n<x_0.374><y_0.4602># South Main Baptist Rice Class<x_0.7324><y_0.4758><class_Section-header>\n\n<x_0.4658><y_0.4914>Mr. Rex G. Baker, _Teacher_<x_0.6445><y_0.5031><class_Text>\n\n<x_0.3496><y_0.5109>William French Arnold Muriel Abell Gladys Armstrong Edward B. ARrants Lovett Abercrombie Darrow Babcock Mildred Barr Hazel Barr Eugene Banta Clifford Berglund Sue Beasley Dan Bloxson George Bloxson Mary Davidge Buck Annie Claire Byrne Tom B. Crews Shirley Da Camera Ed Danner Irene Davidson W. R. Feather R. M. Garrison Marshall Heard J. M. Hartsfield, Jr. Louise Farford J. B. Hill Edwin Hill Avarilla Hildenbrand Mary Virginia Jeff Leola Jinks<x_0.5156><y_0.8266><class_Text>\n\n<x_0.5859><y_0.5117>Louie King Joe KINSer James Kreimeyer Roy L. Lay Milton Liljestrand Charlie Love Frances McLanahan Harold McKellar Bessie Melton Pauline McIntire Clarice McIntire Joe Miller Leona Morrison Robert Moore Albert Murdoch, Jr. Mary Nash Homer G. Patrick Mattie Lou Perry King Rhodes Ransom S. H. Ranson Michael Spampinato Jeff Taylor ED Tully Warren T. Waterman Tennyson Wharton Sarah Elizabeth Waller Edwin Wolf Vivian Wolf Ernest YeatTS<x_0.7559><y_0.8258><class_Text>",
+  "elapsed_sec": 4.6795913875103,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 184,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

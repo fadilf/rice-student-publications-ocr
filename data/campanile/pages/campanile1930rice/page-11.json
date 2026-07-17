@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        360.6021479598662,
+        271.92,
+        1428.8407288294313,
+        337.44
+      ],
+      "text": "ABLE OF CONTENTS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        509.00111839464887,
+        427.44,
+        1346.9385375250836,
+        476.15999999999997
+      ],
+      "text": "BOOK 1- UNIVERSITY"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        208.10806795986622,
+        592.5600000000001,
+        1344.9884853511705,
+        641.28
+      ],
+      "text": "Administration « Classes « Seniors"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        210.05812013377925,
+        755.5200000000001,
+        1343.2334383946486,
+        815.52
+      ],
+      "text": "Juniors « Sophomores « Freshmen"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        212.00817230769238,
+        918.7199999999999,
+        1341.2833862207356,
+        978.72
+      ],
+      "text": "BOOK 2 – CAMPUS « Sallyport"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        210.05812013377925,
+        1083.84,
+        1344.9884853511705,
+        1141.92
+      ],
+      "text": "Society « Dramatics « Publications"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        210.05812013377925,
+        1248.72,
+        1343.2334383946486,
+        1303.2
+      ],
+      "text": "Organizations « BOOK 3—VANITY FAIR"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        210.05812013377925,
+        1410.0,
+        1344.9884853511705,
+        1470.0
+      ],
+      "text": "BOOK 4—SPORTS « Pep « Football"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        208.10806795986622,
+        1574.88,
+        1344.9884853511705,
+        1621.9199999999998
+      ],
+      "text": "Basket Ball « Track « Baseball"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        208.10806795986622,
+        1738.08,
+        1344.9884853511705,
+        1796.1599999999999
+      ],
+      "text": "Other Sports « Freshman Sports &"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        208.10806795986622,
+        1901.28,
+        1343.2334383946486,
+        1948.08
+      ],
+      "text": "Intramurals« BOOK 5–THE Rack"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        122.50077752508359,
+        2047.4399999999998,
+        1413.6303218729097,
+        2124.48
+      ],
+      "text": "CAMPANULE DATEO"
+    }
+  ],
+  "raw_text": "<x_0.2354><y_0.1133>ABLE OF CONTENTS<x_0.7832><y_0.1406><class_Title>\n\n<x_0.3115><y_0.1781>BOOK 1- UNIVERSITY<x_0.7412><y_0.1984><class_Caption>\n\n<x_0.1572><y_0.2469>Administration « Classes « Seniors<x_0.7402><y_0.2672><class_List-item>\n\n<x_0.1582><y_0.3148>Juniors « Sophomores « Freshmen<x_0.7393><y_0.3398><class_List-item>\n\n<x_0.1592><y_0.3828>BOOK 2 – CAMPUS « Sallyport<x_0.7383><y_0.4078><class_List-item>\n\n<x_0.1582><y_0.4516>Society « Dramatics « Publications<x_0.7402><y_0.4758><class_List-item>\n\n<x_0.1582><y_0.5203>Organizations « BOOK 3—VANITY FAIR<x_0.7393><y_0.543><class_List-item>\n\n<x_0.1582><y_0.5875>BOOK 4—SPORTS « Pep « Football<x_0.7402><y_0.6125><class_List-item>\n\n<x_0.1572><y_0.6562>Basket Ball « Track « Baseball<x_0.7402><y_0.6758><class_List-item>\n\n<x_0.1572><y_0.7242>Other Sports « Freshman Sports &<x_0.7402><y_0.7484><class_List-item>\n\n<x_0.1572><y_0.7922>Intramurals« BOOK 5–THE Rack<x_0.7393><y_0.8117><class_List-item>\n\n<x_0.1133><y_0.8531>CAMPANULE DATEO<x_0.7754><y_0.8852><class_Caption>",
+  "elapsed_sec": 1.1252408623695374,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 11,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

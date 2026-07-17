@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.5238668596237,
+        420.0,
+        1316.7566309696092,
+        1029.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1025.3423096960928,
+        1370.64,
+        1309.1494298118669,
+        1395.1200000000001
+      ],
+      "text": "LEWIS JAY WOODRUFF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1147.252584659913,
+        1402.5600000000002,
+        1187.2391548480464,
+        1417.44
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1069.0349522431259,
+        1426.8000000000002,
+        1244.3906917510851,
+        1445.52
+      ],
+      "text": "BLESSING, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        971.8968451519537,
+        1462.5600000000002,
+        1366.3009667149058,
+        1719.3600000000001
+      ],
+      "text": "Honor Conncil '13-'14; Hall Committee '13-’14, Chairman '15-’16; Class VicePresident '14-’15; Owl Literary Society President '14-'15, Treasurer '15-'16, '16-'17; Les Hiboux, Secretary-Treasurer '16-’16, Vice-President '16-‘17; Architectural Society, Chairman '16-17; Young Men's Christian Association; Glee Club; Student Athletic Manager '16-\"17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        979.504046309696,
+        1869.3600000000001,
+        1356.7432011577425,
+        1893.8400000000001
+      ],
+      "text": "RICHARD PRESTON YEATMAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1149.008092619392,
+        1901.28,
+        1188.9946628075254,
+        1918.0800000000002
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1074.6915890014473,
+        1923.84,
+        1263.3111664254704,
+        1946.1599999999999
+      ],
+      "text": "MARION, ALABAMA"
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.175><x_0.7598><y_0.4289><class_Picture>\n\n<x_0.6104><y_0.5711>LEWIS JAY WOODRUFF<x_0.7559><y_0.5813><class_Section-header>\n\n<x_0.6729><y_0.5844>B.A.<x_0.6934><y_0.5906><class_Text>\n\n<x_0.6328><y_0.5945>BLESSING, TEXAS<x_0.7227><y_0.6023><class_Text>\n\n<x_0.583><y_0.6094>Honor Conncil '13-'14; Hall Committee '13-’14, Chairman '15-’16; Class VicePresident '14-’15; Owl Literary Society President '14-'15, Treasurer '15-'16, '16-'17; Les Hiboux, Secretary-Treasurer '16-’16, Vice-President '16-‘17; Architectural Society, Chairman '16-17; Young Men's Christian Association; Glee Club; Student Athletic Manager '16-\"17.<x_0.7852><y_0.7164><class_Text>\n\n<x_0.5869><y_0.7789>RICHARD PRESTON YEATMAN<x_0.7803><y_0.7891><class_Section-header>\n\n<x_0.6738><y_0.7922>B.A.<x_0.6943><y_0.7992><class_Text>\n\n<x_0.6357><y_0.8016>MARION, ALABAMA<x_0.7324><y_0.8109><class_Text>",
+  "elapsed_sec": 1.3163343369960785,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 62,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

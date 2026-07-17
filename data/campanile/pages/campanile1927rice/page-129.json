@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        753.3377224880383,
+        204.48,
+        831.3626028708135,
+        249.36
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.52899521531103,
+        307.44,
+        1376.1713301435407,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        206.5783732057416,
+        914.88,
+        1345.7416267942583,
+        1395.1200000000001
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**FRANCES WADKINS** & **GUY WEBB** & **TOOLEY WILLIAMSON** & **MARY E. WRIGHT** & \\\\\nHouston & Comanche & Houston & Houston & \\\\\nCathryn Walker & EONA WEISMANN & JAMES WILMOTH & WILLIAM Wynn, Jr. & \\\\\nHauston & Houston & HOuston & Edna & \\\\\nLESLIE WARBURTON & EDYTHE WESTERFIELD & SIONEY J. WILSON, Jr. & FRANK YEATMAN, Jr. & Lake Charles, La.\\\\\nMart & Houston & Fort Worth & & \\\\\nELIZABETH WASHBURN & GENEVIEVE WHITE & MAVIS WOOD & FRANCES ZILKER & \\\\\nHOuston & Houston & Houston & Houston \\\\\nMadeline Watts Center & ALICE WILLIAMSON & CHRISTINE WOODALL & NICHOLAS ZIRBEL & \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.92156937799044,
+        1511.2800000000002,
+        1383.7787559808612,
+        1985.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4463><y_0.0852>'30<x_0.4863><y_0.1039><class_Page-header>\n\n<x_0.167><y_0.1281><x_0.7656><y_0.3211><class_Picture>\n\n<x_0.166><y_0.3812>\\begin{tabular}{ccccc}\n**FRANCES WADKINS** & **GUY WEBB** & **TOOLEY WILLIAMSON** & **MARY E. WRIGHT** & \\\\\nHouston & Comanche & Houston & Houston & \\\\\nCathryn Walker & EONA WEISMANN & JAMES WILMOTH & WILLIAM Wynn, Jr. & \\\\\nHauston & Houston & HOuston & Edna & \\\\\nLESLIE WARBURTON & EDYTHE WESTERFIELD & SIONEY J. WILSON, Jr. & FRANK YEATMAN, Jr. & Lake Charles, La.\\\\\nMart & Houston & Fort Worth & & \\\\\nELIZABETH WASHBURN & GENEVIEVE WHITE & MAVIS WOOD & FRANCES ZILKER & \\\\\nHOuston & Houston & Houston & Houston \\\\\nMadeline Watts Center & ALICE WILLIAMSON & CHRISTINE WOODALL & NICHOLAS ZIRBEL & \\\\\n\\end{tabular}<x_0.75><y_0.5813><class_Table>\n\n<x_0.1631><y_0.6297><x_0.7695><y_0.8273><class_Picture>",
+  "elapsed_sec": 1.4109829366207123,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 129,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

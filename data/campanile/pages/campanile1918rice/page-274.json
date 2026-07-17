@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        413.1984259337562,
+        335.52000000000004,
+        1292.90128372093,
+        450.0
+      ],
+      "text": "SHOTWELL’S RELIABILITY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        336.9484109936575,
+        701.2800000000001,
+        1369.1512986610287,
+        740.64
+      ],
+      "text": "Houston’s Greater Young Men’s Store. Catering to Better"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        453.1760552501762,
+        772.5600000000001,
+        1254.8737826638478,
+        811.92
+      ],
+      "text": "Dressed Men in Civilian and Military Clothes"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        529.231057364341,
+        1016.16,
+        1178.623767723749,
+        1046.16
+      ],
+      "text": "_It’s Our Pleasure to Serve You--And You’ll_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        620.6920727272727,
+        1061.28,
+        1087.3577651867513,
+        1098.72
+      ],
+      "text": "_Appreciate How Well We Do It_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        300.6760253699789,
+        1231.9199999999998,
+        834.036104298802,
+        1344.48
+      ],
+      "text": "The Vogue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.20355630725857,
+        1460.64,
+        645.4587016208596,
+        1498.08
+      ],
+      "text": "High Class"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        302.62615362931643,
+        1539.36,
+        837.7413479915434,
+        1616.16
+      ],
+      "text": "Women’s Wear"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        479.6977995771671,
+        1852.5600000000002,
+        660.6697020436927,
+        1910.64
+      ],
+      "text": "Popular"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        498.8090565186751,
+        1931.28,
+        635.9030731501057,
+        1978.0800000000002
+      ],
+      "text": "Prices"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        891.1748622973926,
+        1196.16,
+        1407.1787997181113,
+        1614.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        892.9299777307964,
+        1646.1599999999999,
+        1403.4735560253703,
+        2064.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2852><y_0.1398>SHOTWELL’S RELIABILITY<x_0.7363><y_0.1875><class_Title>\n\n<x_0.2461><y_0.2922>Houston’s Greater Young Men’s Store. Catering to Better<x_0.7754><y_0.3086><class_Caption>\n\n<x_0.3057><y_0.3219>Dressed Men in Civilian and Military Clothes<x_0.7168><y_0.3383><class_Caption>\n\n<x_0.3447><y_0.4234>_It’s Our Pleasure to Serve You--And You’ll_<x_0.6777><y_0.4359><class_Caption>\n\n<x_0.3916><y_0.4422>_Appreciate How Well We Do It_<x_0.6309><y_0.4578><class_Caption>\n\n<x_0.2275><y_0.5133>The Vogue<x_0.501><y_0.5602><class_Section-header>\n\n<x_0.3252><y_0.6086>High Class<x_0.4043><y_0.6242><class_Text>\n\n<x_0.2285><y_0.6414>Women’s Wear<x_0.5029><y_0.6734><class_Section-header>\n\n<x_0.3193><y_0.7719>Popular<x_0.4121><y_0.7961><class_Text>\n\n<x_0.3291><y_0.8047>Prices<x_0.3994><y_0.8242><class_Text>\n\n<x_0.5303><y_0.4984><x_0.7949><y_0.6727><class_Picture>\n\n<x_0.5312><y_0.6859><x_0.793><y_0.8602><class_Picture>",
+  "elapsed_sec": 2.3185085356235504,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 274,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

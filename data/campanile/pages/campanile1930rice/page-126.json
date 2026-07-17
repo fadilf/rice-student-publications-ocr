@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.11459310344827,
+        780.0,
+        941.1612689655171,
+        1983.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1011.5886344827586,
+        292.56,
+        1632.7540965517242,
+        785.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        346.72308965517243,
+        2064.48,
+        1630.8032,
+        2143.2
+      ],
+      "text": "HOLCK INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.325><x_0.5293><y_0.8266><class_Picture>\n\n<x_0.5654><y_0.1219><x_0.8838><y_0.3273><class_Picture>\n\n<x_0.2246><y_0.8602>HOLCK INSTITUTE<x_0.8828><y_0.893><class_Caption>",
+  "elapsed_sec": 86.64275941252708,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 126,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

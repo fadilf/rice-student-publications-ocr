@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        357.2742099447514,
+        423.84000000000003,
+        1270.0889900552488,
+        1820.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1292.9191160220994,
+        1016.16,
+        1317.70053480663,
+        1237.4399999999998
+      ],
+      "text": "THE SQUAD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1319.6518276243094,
+        616.8000000000001,
+        1344.4332464088398,
+        1620.0
+      ],
+      "text": "Top row: Hargis, Lovett, Alexander, Kingsland, Underwood, Coach Tisdale."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1348.3358320441992,
+        727.4399999999999,
+        1373.1172508287293,
+        1618.0800000000002
+      ],
+      "text": "Middle row: Winsborough, Bell, Brown, Gerlach, McKean, Williams."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1374.8734143646407,
+        1081.9199999999998,
+        1399.6548331491713,
+        1616.16
+      ],
+      "text": "Bottom row: Moore, Myer, Putton, Rose."
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.1766><x_0.7158><y_0.7586><class_Picture>\n\n<x_0.7275><y_0.4234>THE SQUAD<x_0.7402><y_0.5156><class_Section-header>\n\n<x_0.7412><y_0.257>Top row: Hargis, Lovett, Alexander, Kingsland, Underwood, Coach Tisdale.<x_0.7539><y_0.675><class_Text>\n\n<x_0.7559><y_0.3031>Middle row: Winsborough, Bell, Brown, Gerlach, McKean, Williams.<x_0.7686><y_0.6742><class_Text>\n\n<x_0.7695><y_0.4508>Bottom row: Moore, Myer, Putton, Rose.<x_0.7822><y_0.6734><class_Text>",
+  "elapsed_sec": 3.5269670486450195,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 154,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

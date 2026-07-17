@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.65966072701355,
+        258.72,
+        821.1352245188881,
+        918.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        906.9800712758375,
+        262.56,
+        1383.223868852459,
+        315.12
+      ],
+      "text": "The Y. W. C. A. Play"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        863.0821382751247,
+        339.36,
+        1423.2197633642193,
+        736.8
+      ],
+      "text": "A delightful satire on amateur pro- ductions was the Y. W. C . A. play, _The Torchbearers_, by George Kelly. Mrs. Ritter, an innocently foolish little wife has become entangled in a Little Theatre play, much to the dis- tress and chagrin of her sane husband. Her acting is abominable, and from the moment he first sees her and falls in a faint down the stairs, until the night of the performance, Mr. Ritter does not regain consciousness."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        865.0331575196009,
+        738.72,
+        1425.1707826086954,
+        986.16
+      ],
+      "text": "The second act, the performance, one horrible blunder after another, from the gambols of Mr. Spindler’s telephone to the breaking down of the final curtain, brought round after round of hilarious outbursts from the audience. In the third Mr. Ritter re-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        988.08,
+        1427.1218018531717,
+        1115.52
+      ],
+      "text": "turns home, humiliated to think that friends of his have seen his wife act. He bursts forth in brutal frankness and tells her his opinion of the whole affair. After considerable shedding of tears, Mrs. Ritter agrees to give up her career as an actress and return to her domestic duties."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        1121.28,
+        1428.8777191732001,
+        1256.1599999999999
+      ],
+      "text": "The outstanding figure of the play is Mrs. Pampinelli, directress. Full of \"the professional,\" she balms all good and bad acting as \"dramatic instinct,\" and insists upon dominating all situations. Mrs. Sheppard, a pretty young widow whose husband has died at the prospect of her acting, sobs through the second"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.90374340698497,
+        1304.8799999999999,
+        1421.2687441197434,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1943><y_0.1078><x_0.499><y_0.3828><class_Picture>\n\n<x_0.543><y_0.1094>The Y. W. C. A. Play<x_0.7871><y_0.1313><class_Section-header>\n\n<x_0.5205><y_0.1414>A delightful satire on amateur pro- ductions was the Y. W. C . A. play, _The Torchbearers_, by George Kelly. Mrs. Ritter, an innocently foolish little wife has become entangled in a Little Theatre play, much to the dis- tress and chagrin of her sane husband. Her acting is abominable, and from the moment he first sees her and falls in a faint down the stairs, until the night of the performance, Mr. Ritter does not regain consciousness.<x_0.8076><y_0.307><class_Text>\n\n<x_0.5215><y_0.3078>The second act, the performance, one horrible blunder after another, from the gambols of Mr. Spindler’s telephone to the breaking down of the final curtain, brought round after round of hilarious outbursts from the audience. In the third Mr. Ritter re-<x_0.8086><y_0.4109><class_Text>\n\n<x_0.1953><y_0.4117>turns home, humiliated to think that friends of his have seen his wife act. He bursts forth in brutal frankness and tells her his opinion of the whole affair. After considerable shedding of tears, Mrs. Ritter agrees to give up her career as an actress and return to her domestic duties.<x_0.8096><y_0.4648><class_Text>\n\n<x_0.1953><y_0.4672>The outstanding figure of the play is Mrs. Pampinelli, directress. Full of \"the professional,\" she balms all good and bad acting as \"dramatic instinct,\" and insists upon dominating all situations. Mrs. Sheppard, a pretty young widow whose husband has died at the prospect of her acting, sobs through the second<x_0.8105><y_0.5234><class_Text>\n\n<x_0.1934><y_0.5437><x_0.8066><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.7916687428951263,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 174,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        170.84682485875706,
+        198.72,
+        1447.212384180791,
+        330.0
+      ],
+      "text": "Southwestern Paper Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        248.8762033898305,
+        350.64000000000004,
+        1370.938666666667,
+        390.0
+      ],
+      "text": "The Home of \"Cravenette\" Waterproof Wrapping Paper for Market Use"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        489.011615819209,
+        594.48,
+        1121.4397288135592,
+        654.48
+      ],
+      "text": "Fine Papers, Stationery,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        422.2964971751412,
+        712.56,
+        1195.7627118644068,
+        772.5600000000001
+      ],
+      "text": "Wrapping Paper, Printing Inks"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        496.6194802259887,
+        974.88,
+        1127.0968587570624,
+        1012.56
+      ],
+      "text": "Private Telephone Exchange Preston 517"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        174.7482937853107,
+        1033.2,
+        590.0596610169491,
+        1064.8799999999999
+      ],
+      "text": "1214-1220 Franklin Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1212.929175141243,
+        1035.1200000000001,
+        1451.1138531073448,
+        1066.8
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        182.35615819209042,
+        1110.0,
+        1452.8695141242938,
+        1158.72
+      ],
+      "text": "WE CARRY BUTLER BRANDS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        252.77767231638424,
+        1423.1999999999998,
+        1372.8894011299437,
+        1573.1999999999998
+      ],
+      "text": "Edwards Studio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        603.3246553672316,
+        1738.08,
+        1028.1946214689265,
+        1777.44
+      ],
+      "text": "NEW LOCATION"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        443.3644293785311,
+        1846.8,
+        1176.6455141242936,
+        1920.0
+      ],
+      "text": "925-27 Mason Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        359.4828474576271,
+        2034.48,
+        1264.4285649717513,
+        2085.12
+      ],
+      "text": "“ WE TREAT YOU RIGHT”"
+    }
+  ],
+  "raw_text": "<x_0.1621><y_0.0828>Southwestern Paper Company<x_0.8164><y_0.1375><class_Title>\n\n<x_0.2021><y_0.1461>The Home of \"Cravenette\" Waterproof Wrapping Paper for Market Use<x_0.7773><y_0.1625><class_Caption>\n\n<x_0.3252><y_0.2477>Fine Papers, Stationery,<x_0.6494><y_0.2727><class_Caption>\n\n<x_0.291><y_0.2969>Wrapping Paper, Printing Inks<x_0.6875><y_0.3219><class_Caption>\n\n<x_0.3291><y_0.4062>Private Telephone Exchange Preston 517<x_0.6523><y_0.4219><class_Caption>\n\n<x_0.1641><y_0.4305>1214-1220 Franklin Avenue<x_0.377><y_0.4437><class_Caption>\n\n<x_0.6963><y_0.4313>Houston, Texas<x_0.8184><y_0.4445><class_Caption>\n\n<x_0.168><y_0.4625>WE CARRY BUTLER BRANDS<x_0.8193><y_0.4828><class_Caption>\n\n<x_0.2041><y_0.593>Edwards Studio<x_0.7783><y_0.6555><class_Caption>\n\n<x_0.3838><y_0.7242>NEW LOCATION<x_0.6016><y_0.7406><class_Caption>\n\n<x_0.3018><y_0.7695>925-27 Mason Building<x_0.6777><y_0.8><class_Caption>\n\n<x_0.2588><y_0.8477>“ WE TREAT YOU RIGHT”<x_0.7227><y_0.8688><class_Caption>",
+  "elapsed_sec": 1.3705289363861084,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 281,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

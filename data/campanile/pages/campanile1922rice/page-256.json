@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        324.4748424908425,
+        330.0,
+        808.1929377289377,
+        1145.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        326.23027106227096,
+        1700.64,
+        836.8649377289377,
+        2094.48
+      ],
+      "text": "McCORQUODALE - One of the surprises of the season was the lanky Beaumont boy who out- stripped the veteran DePrato in several instances with the long bamboo pole. There was only one meet he failed to tally in, and he won his event in three others. Unfortunately he will not complete his last year with the Owls."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        874.8992234432234,
+        326.15999999999997,
+        1389.2397948717949,
+        718.08
+      ],
+      "text": "HARGIS - The distance runs were again taken care of by this mile- eating spike wearer. Fred was in at the finish of every race and showed his grit time after time. He ran a beautiful mile against Baylor and took first again in the S. M. U. meet. Medical orders will keep him off the cinders in 1922, it is feared."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        912.9335091575092,
+        1278.72,
+        1381.6329377289378,
+        2081.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2559><y_0.1375><x_0.5039><y_0.4773><class_Picture>\n\n<x_0.2568><y_0.7086>McCORQUODALE - One of the surprises of the season was the lanky Beaumont boy who out- stripped the veteran DePrato in several instances with the long bamboo pole. There was only one meet he failed to tally in, and he won his event in three others. Unfortunately he will not complete his last year with the Owls.<x_0.5186><y_0.8727><class_Text>\n\n<x_0.5381><y_0.1359>HARGIS - The distance runs were again taken care of by this mile- eating spike wearer. Fred was in at the finish of every race and showed his grit time after time. He ran a beautiful mile against Baylor and took first again in the S. M. U. meet. Medical orders will keep him off the cinders in 1922, it is feared.<x_0.8018><y_0.2992><class_Text>\n\n<x_0.5576><y_0.5328><x_0.7979><y_0.8672><class_Picture>",
+  "elapsed_sec": 1.405182272195816,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

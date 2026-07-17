@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        203.83273556664292,
+        260.64,
+        866.9841767640769,
+        466.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        943.0739272986457,
+        256.8,
+        1398.4418189593728,
+        862.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.12579900213825,
+        873.8399999999999,
+        666.8096022808269,
+        1486.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        941.1229080541696,
+        1471.9199999999998,
+        1396.4907997148969,
+        2081.2799999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        350.5493827512472,
+        588.72,
+        697.2455024946544,
+        654.48
+      ],
+      "text": "LILLIE ELLEN JASCHKE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.78375481111902,
+        674.88,
+        533.5549878831076,
+        703.1999999999999
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        895.4690577334284,
+        1115.52,
+        1259.3341468282254,
+        1183.2
+      ],
+      "text": "RUBEN CUMBY JOHNSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        758.312404846757,
+        1201.92,
+        1400.392838203849,
+        1258.08
+      ],
+      "text": "Candidate for B.S. degree; Rice Chapter A.S.C.E.; Rice Chapter A.A.E."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        405.76322736992165,
+        1698.72,
+        638.3247213114754,
+        1764.48
+      ],
+      "text": "GUS KAUFAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.83273556664292,
+        1785.1200000000001,
+        840.2552131147543,
+        1839.36
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '20-'24; Chemical Society '23-'24."
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1086><x_0.5225><y_0.1945><class_Picture>\n\n<x_0.5615><y_0.107><x_0.7949><y_0.3594><class_Picture>\n\n<x_0.1807><y_0.3641><x_0.4199><y_0.6195><class_Picture>\n\n<x_0.5605><y_0.6133><x_0.7939><y_0.8672><class_Picture>\n\n<x_0.2578><y_0.2453>LILLIE ELLEN JASCHKE Houston, Texas<x_0.4355><y_0.2727><class_Caption>\n\n<x_0.1836><y_0.2812>Candidate for B.A. degree.<x_0.3516><y_0.293><class_Caption>\n\n<x_0.5371><y_0.4648>RUBEN CUMBY JOHNSON Houston, Texas<x_0.7236><y_0.493><class_Caption>\n\n<x_0.4668><y_0.5008>Candidate for B.S. degree; Rice Chapter A.S.C.E.; Rice Chapter A.A.E.<x_0.7959><y_0.5242><class_Caption>\n\n<x_0.2861><y_0.7078>GUS KAUFAN Houston, Texas<x_0.4053><y_0.7352><class_Caption>\n\n<x_0.1826><y_0.7438>Candidate for B. S. degree; Engineering Society '20-'24; Chemical Society '23-'24.<x_0.5088><y_0.7664><class_Caption>",
+  "elapsed_sec": 1.3241906762123108,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 65,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

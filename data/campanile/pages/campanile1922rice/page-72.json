@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        443.35743044428256,
+        309.35999999999996,
+        660.3945380917698,
+        382.55999999999995
+      ],
+      "text": "CL 53 2"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        323.23626394756013,
+        442.56,
+        797.4808693372178,
+        2034.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1003.2078671522214,
+        543.84,
+        1313.4558799708668,
+        605.5200000000001
+      ],
+      "text": "BLOXSOM, ALLAN PENNY\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        995.6027932993446,
+        644.88,
+        1324.960991697014,
+        705.12
+      ],
+      "text": "BOETCHER, FRED CHARLES\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        957.3824221412963,
+        943.2,
+        1364.9363798980337,
+        1003.1999999999999
+      ],
+      "text": "BRADSHAW, DOROTHY STUTZMAN\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        970.8375528040787,
+        1044.48,
+        1355.3812871085213,
+        1102.56
+      ],
+      "text": "BRADSHAW, MARGARET NAOMI\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1001.2578482155864,
+        1361.2800000000002,
+        1317.3559178441371,
+        1421.28
+      ],
+      "text": "BROWN, CHARLES EWING\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1008.8629220684633,
+        1462.5600000000002,
+        1307.800825054625,
+        1522.56
+      ],
+      "text": "BURCH, BERNARD OWEN\nPort Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1029.7281246904588,
+        1758.72,
+        1288.690639475601,
+        1818.72
+      ],
+      "text": "CALVIN, DEA BAILEY\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        957.3824221412963,
+        1860.0,
+        1362.9863609613985,
+        1920.0
+      ],
+      "text": "CASHION, MARTIN HENRY LYLE\nTexarkana, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3145><y_0.1289>CL 53 2<x_0.4258><y_0.1594><class_Caption>\n\n<x_0.2529><y_0.1844><x_0.4961><y_0.8477><class_Picture>\n\n<x_0.6016><y_0.2266>BLOXSOM, ALLAN PENNY\nHouston, Texas<x_0.7607><y_0.2523><class_Text>\n\n<x_0.5977><y_0.2687>BOETCHER, FRED CHARLES\nHouston, Texas<x_0.7666><y_0.2938><class_Text>\n\n<x_0.5781><y_0.393>BRADSHAW, DOROTHY STUTZMAN\nHouston, Texas<x_0.7871><y_0.418><class_Text>\n\n<x_0.585><y_0.4352>BRADSHAW, MARGARET NAOMI\nHouston, Texas<x_0.7822><y_0.4594><class_Text>\n\n<x_0.6006><y_0.5672>BROWN, CHARLES EWING\nHouston, Texas<x_0.7627><y_0.5922><class_Text>\n\n<x_0.6045><y_0.6094>BURCH, BERNARD OWEN\nPort Arthur, Texas<x_0.7578><y_0.6344><class_Text>\n\n<x_0.6152><y_0.7328>CALVIN, DEA BAILEY\nHouston, Texas<x_0.748><y_0.7578><class_Text>\n\n<x_0.5781><y_0.775>CASHION, MARTIN HENRY LYLE\nTexarkana, Texas<x_0.7861><y_0.8><class_Text>",
+  "elapsed_sec": 1.1841646432876587,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 72,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

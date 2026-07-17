@@ -1,0 +1,150 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        252.4897856353591,
+        380.64,
+        751.825617679558,
+        558.72
+      ],
+      "text": "**ANNE ELIZABETH MORFORD,** 1622 Avenue L. Galveston, Texas Candidate for B. A. degree. Transferred from University of Texas '17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        599.4296486187845,
+        598.08,
+        908.1241723756907,
+        626.1600000000001
+      ],
+      "text": "J. TOM RATHER, JR.,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        734.6542408839779,
+        631.92,
+        970.9558011049724,
+        690.0
+      ],
+      "text": "1610 Webster Ave. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        650.7486497237569,
+        695.52,
+        1102.4729370165746,
+        911.28
+      ],
+      "text": "Candidate for B. A. degree. Owl Literary Society. President '17; Honor Council '17-'18; Managing Editor of The Thresher '17-’18; Editor-in-chief elect for '18-'19; Les Hiboux '16; Architectural Society. Secretary and Treasurer '17-\"19; Campanile Board '19."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        948.1256751381214,
+        950.64,
+        1365.312079558011,
+        978.72
+      ],
+      "text": "THOMAS SHIRLEY SIMONS,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1100.521644198895,
+        982.56,
+        1294.8704088397792,
+        1010.64
+      ],
+      "text": "R. F. D. No. 3,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1075.7402254143647,
+        1016.16,
+        1319.6518276243094,
+        1042.56
+      ],
+      "text": "Fort Worth, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        997.6885127071823,
+        1048.08,
+        1447.2663779005522,
+        1260.0
+      ],
+      "text": "Candidate for B. a. degree. Architectural Society '18-\"19; Chairman Senior American Committee; Art Department Campanile '18; Athletic Editor Campanile 'I7: Athletic Editor Thresher 'I8; Assistant Secretary Glee Club '17; Class Treasurer 'I6."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        265.953706077348,
+        1288.08,
+        1449.217670718232,
+        1835.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        361.1767955801105,
+        1856.1599999999999,
+        485.0838895027624,
+        1882.56
+      ],
+      "text": "# RATHER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        763.3382453038674,
+        1858.08,
+        913.7829215469615,
+        1884.48
+      ],
+      "text": "# MORFORD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1195.7447337016574,
+        1860.0,
+        1313.9930784530386,
+        1886.16
+      ],
+      "text": "# SIMONS"
+    }
+  ],
+  "raw_text": "<x_0.1943><y_0.1586>**ANNE ELIZABETH MORFORD,** 1622 Avenue L. Galveston, Texas Candidate for B. A. degree. Transferred from University of Texas '17.<x_0.4502><y_0.2328><class_Text>\n\n<x_0.3721><y_0.2492>J. TOM RATHER, JR.,<x_0.5303><y_0.2609><class_Section-header>\n\n<x_0.4414><y_0.2633>1610 Webster Ave. Houston, Texas<x_0.5625><y_0.2875><class_Text>\n\n<x_0.3984><y_0.2898>Candidate for B. A. degree. Owl Literary Society. President '17; Honor Council '17-'18; Managing Editor of The Thresher '17-’18; Editor-in-chief elect for '18-'19; Les Hiboux '16; Architectural Society. Secretary and Treasurer '17-\"19; Campanile Board '19.<x_0.6299><y_0.3797><class_Text>\n\n<x_0.5508><y_0.3961>THOMAS SHIRLEY SIMONS,<x_0.7646><y_0.4078><class_Section-header>\n\n<x_0.6289><y_0.4094>R. F. D. No. 3,<x_0.7285><y_0.4211><class_Text>\n\n<x_0.6162><y_0.4234>Fort Worth, Texas<x_0.7412><y_0.4344><class_Text>\n\n<x_0.5762><y_0.4367>Candidate for B. a. degree. Architectural Society '18-\"19; Chairman Senior American Committee; Art Department Campanile '18; Athletic Editor Campanile 'I7: Athletic Editor Thresher 'I8; Assistant Secretary Glee Club '17; Class Treasurer 'I6.<x_0.8066><y_0.525><class_Text>\n\n<x_0.2012><y_0.5367><x_0.8076><y_0.7648><class_Picture>\n\n<x_0.25><y_0.7734># RATHER<x_0.3135><y_0.7844><class_Caption>\n\n<x_0.4561><y_0.7742># MORFORD<x_0.5332><y_0.7852><class_Caption>\n\n<x_0.6777><y_0.775># SIMONS<x_0.7383><y_0.7859><class_Caption>",
+  "elapsed_sec": 8.944793939590454,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 54,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

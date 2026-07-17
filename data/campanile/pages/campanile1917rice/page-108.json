@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        535.7506454413893,
+        333.84000000000003,
+        1097.7082489146164,
+        384.48
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        289.979531114327,
+        423.84000000000003,
+        1343.2843068017366,
+        888.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        459.48357742402317,
+        930.0,
+        531.8495166425471,
+        943.2
+      ],
+      "text": "EGGERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        768.0628654124456,
+        928.0799999999999,
+        861.4949001447177,
+        941.28
+      ],
+      "text": "SULLIVAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1120.5298523878437,
+        930.0,
+        1194.8463560057887,
+        941.28
+      ],
+      "text": "RAYZOR"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.3723299565847,
+        984.48,
+        1358.4987091172213,
+        1464.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        436.6619739507959,
+        1501.92,
+        509.0279131693199,
+        1514.8799999999999
+      ],
+      "text": "NILAND"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        773.719502170767,
+        1503.8400000000001,
+        859.5443357452966,
+        1516.8
+      ],
+      "text": "MICHAEL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1150.9586570188133,
+        1501.92,
+        1213.7668306801736,
+        1514.8799999999999
+      ],
+      "text": "SOUTH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        288.0289667149059,
+        1556.1599999999999,
+        1354.7926367583214,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        448.17030390738057,
+        2071.92,
+        518.5856787264834,
+        2085.12
+      ],
+      "text": "SIMONS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        781.5217597684515,
+        2073.84,
+        869.1021013024603,
+        2086.8
+      ],
+      "text": "SANFORD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1158.5658581765558,
+        2071.92,
+        1228.9812329956587,
+        2085.12
+      ],
+      "text": "HARRIS"
+    }
+  ],
+  "raw_text": "<x_0.3594><y_0.1391>THE CAMPANILE<x_0.6475><y_0.1602><class_Title>\n\n<x_0.2334><y_0.1766><x_0.7734><y_0.3703><class_Picture>\n\n<x_0.3203><y_0.3875>EGGERS<x_0.3574><y_0.393><class_Caption>\n\n<x_0.4785><y_0.3867>SULLIVAN<x_0.5264><y_0.3922><class_Caption>\n\n<x_0.6592><y_0.3875>RAYZOR<x_0.6973><y_0.3922><class_Caption>\n\n<x_0.2295><y_0.4102><x_0.7812><y_0.6102><class_Picture>\n\n<x_0.3086><y_0.6258>NILAND<x_0.3457><y_0.6312><class_Caption>\n\n<x_0.4814><y_0.6266>MICHAEL<x_0.5254><y_0.632><class_Caption>\n\n<x_0.6748><y_0.6258>SOUTH<x_0.707><y_0.6312><class_Caption>\n\n<x_0.2324><y_0.6484><x_0.7793><y_0.8484><class_Picture>\n\n<x_0.3145><y_0.8633>SIMONS<x_0.3506><y_0.8688><class_Caption>\n\n<x_0.4854><y_0.8641>SANFORD<x_0.5303><y_0.8695><class_Caption>\n\n<x_0.6787><y_0.8633>HARRIS<x_0.7148><y_0.8688><class_Caption>",
+  "elapsed_sec": 2.221105933189392,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 108,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

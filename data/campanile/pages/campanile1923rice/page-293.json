@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        554.9582741823242,
+        686.16,
+        1076.7831159359775,
+        761.28
+      ],
+      "text": "_A Plea for Justice_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.4770727905359,
+        810.0,
+        1208.214335421016,
+        960.0
+      ],
+      "text": "Even in the midst of hilarity, we should strive to be just to everyone; accordingly, we desire to make here a serious appeal for a justice which has in the past been too flagrantly violated."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        423.72205650661107,
+        965.52,
+        1210.1643535142657,
+        1507.44
+      ],
+      "text": "Is it just to the monkey to accuse him, without giving him a hearing in the matter, of being a relative of some of us? We proudly claim kinship with him, and give him no opportunity to vindicate himself, or to present his views on the subject. We feel that we must voice a protest against such outrageous treatment of the monkey, and ask, as a simple matter of right and wrong, is it fair to any self-respecting hand- some monkey to be accused of being a relative of Messrs. Abbey and Fitch? Is it fair to any funny, humorous monkey to be accused ofbeing a relative of Messrs, Morris and Winsborough? And finally, is it fair to an intelligent monkey to be accused of Being a relative of Messrs Ritter and McLaughlin?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        423.72205650661107,
+        1513.1999999999998,
+        1206.264317327766,
+        1698.72
+      ],
+      "text": "We feel that, to be fair to the monkey, we should not, without his assent, link his ancestry with that of the gentlemen mentioned, and moreover, are confident in the belief that few monkeys will ever give voice to such assent."
+    }
+  ],
+  "raw_text": "<x_0.3525><y_0.2859>_A Plea for Justice_<x_0.6201><y_0.3172><class_Section-header>\n\n<x_0.2861><y_0.3375>Even in the midst of hilarity, we should strive to be just to everyone; accordingly, we desire to make here a serious appeal for a justice which has in the past been too flagrantly violated.<x_0.6875><y_0.4><class_Text>\n\n<x_0.2852><y_0.4023>Is it just to the monkey to accuse him, without giving him a hearing in the matter, of being a relative of some of us? We proudly claim kinship with him, and give him no opportunity to vindicate himself, or to present his views on the subject. We feel that we must voice a protest against such outrageous treatment of the monkey, and ask, as a simple matter of right and wrong, is it fair to any self-respecting hand- some monkey to be accused of being a relative of Messrs. Abbey and Fitch? Is it fair to any funny, humorous monkey to be accused ofbeing a relative of Messrs, Morris and Winsborough? And finally, is it fair to an intelligent monkey to be accused of Being a relative of Messrs Ritter and McLaughlin?<x_0.6885><y_0.6281><class_Text>\n\n<x_0.2852><y_0.6305>We feel that, to be fair to the monkey, we should not, without his assent, link his ancestry with that of the gentlemen mentioned, and moreover, are confident in the belief that few monkeys will ever give voice to such assent.<x_0.6865><y_0.7078><class_Text>",
+  "elapsed_sec": 1.4006578624248505,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 293,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

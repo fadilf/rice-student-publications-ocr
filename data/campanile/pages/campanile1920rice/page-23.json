@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        47.896834985422736,
+        296.15999999999997,
+        1369.5659475218658,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1162.0617516034984,
+        2026.8000000000002,
+        1343.0428548104956,
+        2047.4399999999998
+      ],
+      "text": "A DOORWAY"
+    }
+  ],
+  "raw_text": "<x_0.1123><y_0.1234><x_0.79><y_0.8305><class_Picture>\n\n<x_0.6836><y_0.8445>A DOORWAY<x_0.7764><y_0.8531><class_Caption>",
+  "elapsed_sec": 0.7738880813121796,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 23,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

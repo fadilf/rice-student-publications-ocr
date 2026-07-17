@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        301.2901303370786,
+        99.36,
+        1419.1975820224718,
+        174.48
+      ],
+      "text": "The 1925 Campaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.5214202247191,
+        217.44,
+        1449.622139325843,
+        761.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        657.4134741573034,
+        776.1600000000001,
+        1070.6803775280898,
+        813.84
+      ],
+      "text": "_Louisiana State University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.5711280898876,
+        821.28,
+        844.0564314606742,
+        978.72
+      ],
+      "text": "It is hard to believe that this was the same Rice team that faced Texas and Southwestern so brilliantly the preceding weeks."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.5711280898876,
+        980.6400000000001,
+        846.0067235955056,
+        1451.28
+      ],
+      "text": "Rice lost to L. S. U. 6-0 at Baton Rouge on November 7th, in a curiously played game, in which the desperate aerial attack of the Owls was far outshone by the more accurate one of the Tigers. The score was made in the fourth quarter on a 25 yard pass from Stephens to Haynes, who ran a remaining 20 yards for a touchdown. The first half of the game was played in intense heat, the second half in a heavy"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        882.0871280898875,
+        823.2,
+        1455.473015730337,
+        1246.8
+      ],
+      "text": "cold downpour of rain. Rice, though seriously handicapped by Murray’s injury, should have won from a weaker and inferior team: that they didn’t was due simply to poor team playing and neglect of opportunities; every man fought desperately for himself, and by himself. The reconstructed L. S. U, team was keyed up to a pitch of frenzy that would not be denied."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        884.037420224719,
+        1256.1599999999999,
+        1455.473015730337,
+        1453.2
+      ],
+      "text": "Rice’s best chances to score were all in the first half, as the Tigers kept the Owls continuously on the defensive throughout the latter part of the game."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.17726741573034,
+        1507.44,
+        1447.8668764044944,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.0414>The 1925 Campaile<x_0.7998><y_0.0727><class_Title>\n\n<x_0.2139><y_0.0906><x_0.8154><y_0.3172><class_Picture>\n\n<x_0.4092><y_0.3234>_Louisiana State University_<x_0.6211><y_0.3391><class_Caption>\n\n<x_0.2129><y_0.3422>It is hard to believe that this was the same Rice team that faced Texas and Southwestern so brilliantly the preceding weeks.<x_0.5049><y_0.4078><class_Text>\n\n<x_0.2129><y_0.4086>Rice lost to L. S. U. 6-0 at Baton Rouge on November 7th, in a curiously played game, in which the desperate aerial attack of the Owls was far outshone by the more accurate one of the Tigers. The score was made in the fourth quarter on a 25 yard pass from Stephens to Haynes, who ran a remaining 20 yards for a touchdown. The first half of the game was played in intense heat, the second half in a heavy<x_0.5059><y_0.6047><class_Text>\n\n<x_0.5244><y_0.343>cold downpour of rain. Rice, though seriously handicapped by Murray’s injury, should have won from a weaker and inferior team: that they didn’t was due simply to poor team playing and neglect of opportunities; every man fought desperately for himself, and by himself. The reconstructed L. S. U, team was keyed up to a pitch of frenzy that would not be denied.<x_0.8184><y_0.5195><class_Text>\n\n<x_0.5254><y_0.5234>Rice’s best chances to score were all in the first half, as the Tigers kept the Owls continuously on the defensive throughout the latter part of the game.<x_0.8184><y_0.6055><class_Text>\n\n<x_0.2168><y_0.6281><x_0.8145><y_0.843><class_Picture>",
+  "elapsed_sec": 1.7346858978271484,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

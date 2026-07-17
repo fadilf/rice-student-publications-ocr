@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        661.1190292134833,
+        133.2,
+        906.8558382022472,
+        163.20000000000002
+      ],
+      "text": "# MESS HALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.25331235955056,
+        193.20000000000002,
+        1445.916584269663,
+        774.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        160.28400898876404,
+        796.8000000000001,
+        1411.5914426966292,
+        823.2
+      ],
+      "text": "**Plates clatter and knives and forks click as the hungry studies get their fill in the Commons**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        124.00857528089885,
+        961.92,
+        630.6944719101125,
+        1430.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.84044044943826,
+        1468.0800000000002,
+        600.2699146067416,
+        1520.64
+      ],
+      "text": "**Cop, the mess hall dog, handles the surplus food**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        937.2803955056179,
+        993.84,
+        1449.622139325843,
+        1436.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.6552449438202,
+        1449.36,
+        1402.0350112359554,
+        1500.0
+      ],
+      "text": "The hard working cooks take time-out to pose"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        131.6147146067416,
+        1612.5600000000002,
+        1455.473015730337,
+        2141.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        343.0263820224719,
+        2171.2799999999997,
+        1236.4552089887638,
+        2199.36
+      ],
+      "text": "The Seniors entertain their lady friends in their own dining hall"
+    }
+  ],
+  "raw_text": "<x_0.4111><y_0.0555># MESS HALL<x_0.5371><y_0.068><class_Section-header>\n\n<x_0.1348><y_0.0805><x_0.8135><y_0.3227><class_Picture>\n\n<x_0.1543><y_0.332>**Plates clatter and knives and forks click as the hungry studies get their fill in the Commons**<x_0.7959><y_0.343><class_Caption>\n\n<x_0.1357><y_0.4008><x_0.3955><y_0.5961><class_Picture>\n\n<x_0.1592><y_0.6117>**Cop, the mess hall dog, handles the surplus food**<x_0.3799><y_0.6336><class_Caption>\n\n<x_0.5527><y_0.4141><x_0.8154><y_0.5984><class_Picture>\n\n<x_0.5693><y_0.6039>The hard working cooks take time-out to pose<x_0.791><y_0.625><class_Caption>\n\n<x_0.1396><y_0.6719><x_0.8184><y_0.8922><class_Picture>\n\n<x_0.248><y_0.9047>The Seniors entertain their lady friends in their own dining hall<x_0.7061><y_0.9164><class_Caption>",
+  "elapsed_sec": 1.2617522776126862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 161,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

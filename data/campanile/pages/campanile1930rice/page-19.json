@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.55072535117057,
+        279.36,
+        1404.0750662207358,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        128.15592882943142,
+        2040.0,
+        1428.8407288294313,
+        2116.8
+      ],
+      "text": "Figure 1: The _x<sub>i</sub>-y<sub>i<t</sub>_ plane of the \\(\\alpha^+\\) and \\(\\beta^+\\) planes. The solid line is a guide to the eye, while the dashed line is a guide to our eye."
+    }
+  ],
+  "raw_text": "<x_0.1123><y_0.1164><x_0.7705><y_0.8156><class_Picture>\n\n<x_0.1162><y_0.85>Figure 1: The _x<sub>i</sub>-y<sub>i<t</sub>_ plane of the \\(\\alpha^+\\) and \\(\\beta^+\\) planes. The solid line is a guide to the eye, while the dashed line is a guide to our eye.<x_0.7832><y_0.882><class_Caption>",
+  "elapsed_sec": 0.8854258954524994,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 19,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

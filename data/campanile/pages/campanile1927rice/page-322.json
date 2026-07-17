@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        821.6546135458167,
+        701.2800000000001,
+        1044.3643293492696,
+        791.28
+      ],
+      "text": "Established 1866"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        711.0798247011952,
+        1070.64,
+        1164.29994687915,
+        1293.8400000000001
+      ],
+      "text": "An old and conservative institution dominated by a spirit of progress"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        703.4741513944224,
+        1335.1200000000001,
+        1173.8557928286853,
+        1584.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        726.2911713147412,
+        1623.84,
+        1149.0886002656043,
+        1648.08
+      ],
+      "text": "RESOURCES FORTY MILLION DOLLARS"
+    }
+  ],
+  "raw_text": "<x_0.4688><y_0.2922>Established 1866<x_0.583><y_0.3297><class_Caption>\n\n<x_0.4121><y_0.4461>An old and conservative institution dominated by a spirit of progress<x_0.6445><y_0.5391><class_Caption>\n\n<x_0.4082><y_0.5563><x_0.6494><y_0.6602><class_Picture>\n\n<x_0.4199><y_0.6766>RESOURCES FORTY MILLION DOLLARS<x_0.6367><y_0.6867><class_Caption>",
+  "elapsed_sec": 1.3137822151184082,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.69",
+  "page": 322,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.68",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

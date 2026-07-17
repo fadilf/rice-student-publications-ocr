@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        780.0612440191388,
+        241.92000000000002,
+        858.0861244019138,
+        288.72
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        242.85994258373202,
+        333.84000000000003,
+        1418.1097033492824,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        240.90932057416268,
+        943.2,
+        1360.9564784688996,
+        1438.08
+      ],
+      "text": "\\begin{tabular}{ccccc}\nGUS E. CRANZ & ELIZABETH CURSON & FRANCES DELHEIM & EDMONO DOAK & \\\\\nFort Worth & Houston & Houston & Taylor & \\\\\nCORINNE CRAWFORD & ELIZAPBETH DAVIDSON & MERRITT DENISON & EVELYN DUKE & \\\\\nHouston & WACO & Lexington, Okla. & Lake Charles, La. & \\\\\nWYNN L. CREEKMORE & FRANCIS EUGENE DAVIS & LILLIE VEAL DEW & Joe EAGLE & \\\\\nHOuston & Houston & Houston & Houston \\\\\nLILLIE CULLEN & G. CHARLES DEBNEPY & ELDA DIEDERICH & WINFRED EASTHAM & \\\\\nHauston & Jasper & Houston & Huntsville & \\\\\nFRANCES CULLOM & MARY DELANEY & JOE DISHROON & FRANES J. EGAN & \\\\\nHuston & Angleton & Bellaire & Houston & \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        254.1735502392345,
+        1558.08,
+        1423.7665071770334,
+        2013.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.46><y_0.1008>'30<x_0.5><y_0.1203><class_Caption>\n\n<x_0.1846><y_0.1391><x_0.7871><y_0.3352><class_Picture>\n\n<x_0.1836><y_0.393>\\begin{tabular}{ccccc}\nGUS E. CRANZ & ELIZABETH CURSON & FRANCES DELHEIM & EDMONO DOAK & \\\\\nFort Worth & Houston & Houston & Taylor & \\\\\nCORINNE CRAWFORD & ELIZAPBETH DAVIDSON & MERRITT DENISON & EVELYN DUKE & \\\\\nHouston & WACO & Lexington, Okla. & Lake Charles, La. & \\\\\nWYNN L. CREEKMORE & FRANCIS EUGENE DAVIS & LILLIE VEAL DEW & Joe EAGLE & \\\\\nHOuston & Houston & Houston & Houston \\\\\nLILLIE CULLEN & G. CHARLES DEBNEPY & ELDA DIEDERICH & WINFRED EASTHAM & \\\\\nHauston & Jasper & Houston & Huntsville & \\\\\nFRANCES CULLOM & MARY DELANEY & JOE DISHROON & FRANES J. EGAN & \\\\\nHuston & Angleton & Bellaire & Houston & \\\\\n\\end{tabular}<x_0.7578><y_0.5992><class_Table>\n\n<x_0.1904><y_0.6492><x_0.79><y_0.8391><class_Picture>",
+  "elapsed_sec": 1.270679235458374,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 121,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

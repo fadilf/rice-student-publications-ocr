@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.44170728862971,
+        354.48,
+        1443.8696116618075,
+        920.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        223.02725597667637,
+        1023.8399999999999,
+        545.0098005830904,
+        1046.16
+      ],
+      "text": "**PAUL FREDERICK BOBB**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.1689189504373,
+        1064.8799999999999,
+        485.9179102040816,
+        1085.52
+      ],
+      "text": "**Livingston, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.94804897959185,
+        1104.48,
+        581.089007580175,
+        1331.28
+      ],
+      "text": "Candidate for B.A. degree; Owl Literary Society '16-'17-'18; Freshman Debate '16; Y.M.C.A. '16-’20; Hollister Delegate '18; Vice-President 20; Library Assistant '48-’20; Chaplain-Treasurer of Congressional Club '19-’20; Secretary-Treasurer of Glee Club '20; The Thresher, Managing Editor '19, Editor-inChief '19-'20; De Moines Convention Delegate."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        725.9909037900876,
+        1183.2,
+        905.0217795918365,
+        1203.8400000000001
+      ],
+      "text": "## SADIE BLOCK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        727.7461084548105,
+        1224.48,
+        903.0715521865889,
+        1245.1200000000001
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        617.3632373177842,
+        1263.84,
+        1011.5041959183674,
+        1344.48
+      ],
+      "text": "Candidate for B. A. degree; the Memorial Society; Executive Council '16-17, Secretary '17-''18; Reporter '19-\"20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1133.3934087463558,
+        1293.8400000000001,
+        1358.2546285714284,
+        1314.48
+      ],
+      "text": "# LEON BROMBERG"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1146.8499778425655,
+        1335.1200000000001,
+        1341.0926274052476,
+        1355.52
+      ],
+      "text": "Galveston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1047.7784256559767,
+        1374.48,
+        1441.9193842565596,
+        1535.52
+      ],
+      "text": "Candidate for B.a. degree; VicePresident Ricconian Literary Society '46-'17; Assistant in the Department of English '17-’20; Thresher Staff '18-’20: Editorial Board of the Campanile '19; Editor-in-Chief of the Campanile ’20; Writing Club ’20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.78604781341113,
+        1873.1999999999998,
+        1459.0813854227406,
+        2227.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1477><x_0.8281><y_0.3836><class_Picture>\n\n<x_0.2021><y_0.4266>**PAUL FREDERICK BOBB**<x_0.3672><y_0.4359><class_Section-header>\n\n<x_0.2314><y_0.4437>**Livingston, Texas.**<x_0.3369><y_0.4523><class_Text>\n\n<x_0.1836><y_0.4602>Candidate for B.A. degree; Owl Literary Society '16-'17-'18; Freshman Debate '16; Y.M.C.A. '16-’20; Hollister Delegate '18; Vice-President 20; Library Assistant '48-’20; Chaplain-Treasurer of Congressional Club '19-’20; Secretary-Treasurer of Glee Club '20; The Thresher, Managing Editor '19, Editor-inChief '19-'20; De Moines Convention Delegate.<x_0.3857><y_0.5547><class_Text>\n\n<x_0.46><y_0.493>## SADIE BLOCK<x_0.5518><y_0.5016><class_Section-header>\n\n<x_0.4609><y_0.5102>Houston, Texas<x_0.5508><y_0.5188><class_Text>\n\n<x_0.4043><y_0.5266>Candidate for B. A. degree; the Memorial Society; Executive Council '16-17, Secretary '17-''18; Reporter '19-\"20.<x_0.6064><y_0.5602><class_Text>\n\n<x_0.6689><y_0.5391># LEON BROMBERG<x_0.7842><y_0.5477><class_Section-header>\n\n<x_0.6758><y_0.5563>Galveston, Texas.<x_0.7754><y_0.5648><class_Text>\n\n<x_0.625><y_0.5727>Candidate for B.a. degree; VicePresident Ricconian Literary Society '46-'17; Assistant in the Department of English '17-’20; Thresher Staff '18-’20: Editorial Board of the Campanile '19; Editor-in-Chief of the Campanile ’20; Writing Club ’20.<x_0.8271><y_0.6398><class_Text>\n\n<x_0.1748><y_0.7805><x_0.8359><y_0.9281><class_Picture>",
+  "elapsed_sec": 1.3358919024467468,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 42,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

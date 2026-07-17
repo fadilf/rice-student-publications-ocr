@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        279.55583976693373,
+        283.2,
+        1471.602415731974,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        719.4801118718136,
+        811.92,
+        1020.3680337946104,
+        845.52
+      ],
+      "text": "_\"Wurzel-Flummery\"_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.3108568099053,
+        916.8000000000001,
+        1467.7023778587036,
+        1072.56
+      ],
+      "text": "Humor occupied a large place on the second bill, presented on January 19th and 20th, with two of the three one-act plays out-and-out comedies. \"The Noble Lord,\" with Anah Marie Leland and P. J. Daniels playing opposite each other, opened the program."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.2608757465404,
+        1094.8799999999999,
+        1467.7023778587036,
+        1209.3600000000001
+      ],
+      "text": "\"Dust of the Road\" provided the serious note of the evening. John Clark Tidden, Ila Brown, Stayton Nunn, and Thomas Rather were effective in their respective roles."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.3108568099053,
+        1230.0,
+        1465.9473608157318,
+        1344.48
+      ],
+      "text": "Robert Perry, Sybil Denniston, Jean Sproule, and B. B. McElroy, formed the cast of \"Wurzel- Flummery,\" a satire of much strength, under the direction of John C. Tidden."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.6058208302987,
+        1449.36,
+        1469.6523967953387,
+        1983.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        715.5800739985433,
+        2021.28,
+        989.7527364894391,
+        2049.36
+      ],
+      "text": "_\"The Noble Lord\"_"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.118><x_0.8418><y_0.3211><class_Picture>\n\n<x_0.4561><y_0.3383>_\"Wurzel-Flummery\"_<x_0.6104><y_0.3523><class_Caption>\n\n<x_0.2314><y_0.382>Humor occupied a large place on the second bill, presented on January 19th and 20th, with two of the three one-act plays out-and-out comedies. \"The Noble Lord,\" with Anah Marie Leland and P. J. Daniels playing opposite each other, opened the program.<x_0.8398><y_0.4469><class_Text>\n\n<x_0.2324><y_0.4562>\"Dust of the Road\" provided the serious note of the evening. John Clark Tidden, Ila Brown, Stayton Nunn, and Thomas Rather were effective in their respective roles.<x_0.8398><y_0.5039><class_Text>\n\n<x_0.2314><y_0.5125>Robert Perry, Sybil Denniston, Jean Sproule, and B. B. McElroy, formed the cast of \"Wurzel- Flummery,\" a satire of much strength, under the direction of John C. Tidden.<x_0.8389><y_0.5602><class_Text>\n\n<x_0.2295><y_0.6039><x_0.8408><y_0.8266><class_Picture>\n\n<x_0.4541><y_0.8422>_\"The Noble Lord\"_<x_0.5947><y_0.8539><class_Caption>",
+  "elapsed_sec": 1.808471143245697,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 130,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

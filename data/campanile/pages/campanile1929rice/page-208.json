@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        402.9009714683367,
+        283.2,
+        1574.777313848295,
+        931.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        559.1901739735559,
+        965.52,
+        1393.7081753653442,
+        1020.0
+      ],
+      "text": "FIRST ROW: Ridley, Wagoner, Illig, Albaugh, Davidson, Jr., Gregg. SECOND ROW: Mendell, Parks, Rosenberg, Schumacher, Scott, Ward."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        823.9647654836465,
+        1136.16,
+        1149.8111677105078,
+        1162.56
+      ],
+      "text": "PRE-LAW SOCIETY"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        570.7021127348643,
+        1200.0,
+        1412.8297007654837,
+        1231.9199999999998
+      ],
+      "text": "John C. RIDLEy ..... President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        572.4581711899792,
+        1246.8,
+        1410.8785247042451,
+        1274.88
+      ],
+      "text": "J. T. WAGONER ..... Vice-President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        572.4581711899792,
+        1293.8400000000001,
+        1408.927348643006,
+        1325.52
+      ],
+      "text": "DURELL CAROTHERS ..... Secretary-Treasurer"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        570.7021127348643,
+        1338.7199999999998,
+        1408.927348643006,
+        1372.56
+      ],
+      "text": "CARL ILLIG, Jr. ..... Sergeant-at-arms"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        905.9141600556715,
+        1520.64,
+        1086.9832985386222,
+        1548.72
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        538.3125901183021,
+        1588.08,
+        907.8653361169103,
+        2053.2000000000003
+      ],
+      "text": "Reuren Alraugh Durell Carothers W. H. Davidson, Jr. John Gage Joe Garza David Garrison Dick Gregg Roy Hofheinz Gene Hauchins Carl Illig, Jr. Frederick Kohlhausen"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1130.8847599164928,
+        1586.16,
+        1403.2689380654142,
+        2008.08
+      ],
+      "text": "Griffith Lawhon Frank Mendell Fred Parks John C. Ridley Louis Rosenberg John Schumacher Spencer Scott Herbert Varner Charles Ward J. T. Wagoner"
+    }
+  ],
+  "raw_text": "<x_0.2744><y_0.118><x_0.875><y_0.3883><class_Picture>\n\n<x_0.3545><y_0.4023>FIRST ROW: Ridley, Wagoner, Illig, Albaugh, Davidson, Jr., Gregg. SECOND ROW: Mendell, Parks, Rosenberg, Schumacher, Scott, Ward.<x_0.7822><y_0.425><class_Caption>\n\n<x_0.4902><y_0.4734>PRE-LAW SOCIETY<x_0.6572><y_0.4844><class_Section-header>\n\n<x_0.3604><y_0.5>John C. RIDLEy ..... President<x_0.792><y_0.5133><class_List-item>\n\n<x_0.3613><y_0.5195>J. T. WAGONER ..... Vice-President<x_0.791><y_0.5312><class_List-item>\n\n<x_0.3613><y_0.5391>DURELL CAROTHERS ..... Secretary-Treasurer<x_0.79><y_0.5523><class_List-item>\n\n<x_0.3604><y_0.5578>CARL ILLIG, Jr. ..... Sergeant-at-arms<x_0.79><y_0.5719><class_List-item>\n\n<x_0.5322><y_0.6336>MEMBERS<x_0.625><y_0.6453><class_Section-header>\n\n<x_0.3438><y_0.6617>Reuren Alraugh Durell Carothers W. H. Davidson, Jr. John Gage Joe Garza David Garrison Dick Gregg Roy Hofheinz Gene Hauchins Carl Illig, Jr. Frederick Kohlhausen<x_0.5332><y_0.8555><class_Text>\n\n<x_0.6475><y_0.6609>Griffith Lawhon Frank Mendell Fred Parks John C. Ridley Louis Rosenberg John Schumacher Spencer Scott Herbert Varner Charles Ward J. T. Wagoner<x_0.7871><y_0.8367><class_Text>",
+  "elapsed_sec": 2.4873673915863037,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 208,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

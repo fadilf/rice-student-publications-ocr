@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        553.9976862579282,
+        360.0,
+        1106.2740093023256,
+        448.08
+      ],
+      "text": "Rice & Belk"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        615.0367007751937,
+        519.36,
+        1053.0355078224102,
+        579.36
+      ],
+      "text": "INSURANCE"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        578.7643151515151,
+        643.2,
+        1089.112880620155,
+        736.8
+      ],
+      "text": "Chronicle Building"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.52641014799156,
+        881.2800000000001,
+        1037.8245073995772,
+        958.08
+      ],
+      "text": "_Tailors for College Men_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        414.95354136716,
+        997.44,
+        1250.9735261451726,
+        1108.08
+      ],
+      "text": "Barringer-Norton Co."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        527.4759419309373,
+        1149.36,
+        1142.546394926004,
+        1200.0
+      ],
+      "text": "Tailors and Shirtmakers"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        525.5258136715997,
+        1233.84,
+        1140.5962666666667,
+        1263.84
+      ],
+      "text": "410 MAIN STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.920909936575,
+        1308.72,
+        1371.1014269203663,
+        1398.72
+      ],
+      "text": "We cover the tailoring field thoroughly—from the cheapest that’s good to the finest that’s made"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        325.4426542635658,
+        1483.2,
+        1346.3347980267795,
+        1666.8
+      ],
+      "text": "# A NATIONAL CASH REGISTER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.85952473572934,
+        1711.92,
+        1390.0176710359408,
+        1796.1599999999999
+      ],
+      "text": "Is a Machine which by Its Publicity in Handling Cash and Accounts enforces accurate records which check the contents of the cash drawer."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        390.1869124735729,
+        1848.72,
+        1279.6404115574348,
+        1890.0
+      ],
+      "text": "THE NEW NATIONAL CREDIT FILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        279.809652995067,
+        1914.48,
+        1391.9677992952784,
+        1978.0800000000002
+      ],
+      "text": "Cuts out all bookkeeping of customer’s accounts. No blotter--no daybook-- no customer’s ledger. Every customer’s account balanced to the minute."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        281.7597812544045,
+        2023.1999999999998,
+        969.1799926708949,
+        2081.2799999999997
+      ],
+      "text": "J. L. POOLE, Sales Agent"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1117.779766032417,
+        2025.12,
+        1388.2625556025368,
+        2073.84
+      ],
+      "text": "808 Texas Ave."
+    }
+  ],
+  "raw_text": "<x_0.3574><y_0.15>Rice & Belk<x_0.6406><y_0.1867><class_Title>\n\n<x_0.3887><y_0.2164>INSURANCE<x_0.6133><y_0.2414><class_Title>\n\n<x_0.3701><y_0.268>Chronicle Building<x_0.6318><y_0.307><class_Title>\n\n<x_0.2305><y_0.3672>_Tailors for College Men_<x_0.6055><y_0.3992><class_Text>\n\n<x_0.2861><y_0.4156>Barringer-Norton Co.<x_0.7148><y_0.4617><class_Section-header>\n\n<x_0.3438><y_0.4789>Tailors and Shirtmakers<x_0.6592><y_0.5><class_Section-header>\n\n<x_0.3428><y_0.5141>410 MAIN STREET<x_0.6582><y_0.5266><class_Text>\n\n<x_0.2266><y_0.5453>We cover the tailoring field thoroughly—from the cheapest that’s good to the finest that’s made<x_0.7764><y_0.5828><class_Text>\n\n<x_0.2402><y_0.618># A NATIONAL CASH REGISTER<x_0.7637><y_0.6945><class_Section-header>\n\n<x_0.2158><y_0.7133>Is a Machine which by Its Publicity in Handling Cash and Accounts enforces accurate records which check the contents of the cash drawer.<x_0.7861><y_0.7484><class_Text>\n\n<x_0.2734><y_0.7703>THE NEW NATIONAL CREDIT FILE<x_0.7295><y_0.7875><class_Section-header>\n\n<x_0.2168><y_0.7977>Cuts out all bookkeeping of customer’s accounts. No blotter--no daybook-- no customer’s ledger. Every customer’s account balanced to the minute.<x_0.7871><y_0.8242><class_Text>\n\n<x_0.2178><y_0.843>J. L. POOLE, Sales Agent<x_0.5703><y_0.8672><class_Caption>\n\n<x_0.6465><y_0.8438>808 Texas Ave.<x_0.7852><y_0.8641><class_Caption>",
+  "elapsed_sec": 2.542252093553543,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 270,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

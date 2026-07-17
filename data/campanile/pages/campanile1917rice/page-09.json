@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.37339246624026,
+        427.44,
+        1242.234477896233,
+        545.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        318.4231891968728,
+        581.28,
+        1245.9398641080313,
+        708.72
+      ],
+      "text": "CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        312.7675997157072,
+        750.0,
+        1243.989660838664,
+        1177.44
+      ],
+      "text": "PVBLISHED BY THE SENIOR CLASS OF WILLIAM MARSH RICE INSTITUTE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        644.1071351812367,
+        1468.0800000000002,
+        897.4385398720683,
+        1702.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        301.26140042643925,
+        2008.08,
+        663.2191272210376,
+        2058.72
+      ],
+      "text": "VOLUME 2"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1099.2845782515992,
+        1995.1200000000001,
+        1227.022892395167,
+        2062.56
+      ],
+      "text": "1917"
+    }
+  ],
+  "raw_text": "<x_0.2412><y_0.1781><x_0.7139><y_0.2273><class_Picture>\n\n<x_0.2402><y_0.2422>CAMPANILE<x_0.7158><y_0.2953><class_Title>\n\n<x_0.2373><y_0.3125>PVBLISHED BY THE SENIOR CLASS OF WILLIAM MARSH RICE INSTITUTE<x_0.7148><y_0.4906><class_Text>\n\n<x_0.4072><y_0.6117><x_0.5371><y_0.7094><class_Picture>\n\n<x_0.2314><y_0.8367>VOLUME 2<x_0.417><y_0.8578><class_Caption>\n\n<x_0.6406><y_0.8313>1917<x_0.7061><y_0.8594><class_Caption>",
+  "elapsed_sec": 1.1087128221988678,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 9,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

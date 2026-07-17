@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.25543542234334,
+        293.3042,
+        1499.1436446866485,
+        893.2336
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        649.3597013623977,
+        1006.5832,
+        1126.2310430517712,
+        1052.1168
+      ],
+      "text": "# AREN'T WE ALL?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        295.5455803814714,
+        1084.3294,
+        1489.4959585831066,
+        1252.6584
+      ],
+      "text": "The light comedy, _Aren't We All_, by Frederick Lonsdale, initiated the seventh year of the work of the Dramatic Club. It was presented at the Sidney Lanier Junior High School for the benefit of visiting teachers of the State Teachers Convention on Novem-ber II and was repeated on the nights of the seventeenth and eighteenth."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        285.8978942779292,
+        1243.2125999999998,
+        1487.7239346049046,
+        1808.9918
+      ],
+      "text": "The play itself, while thoroughly pleasing, offered little opportunity for distinguishing interpretation in any role except that of Lord Grenham, and the animation of the play was due in large part to the very finished work of Reginald Tucker, who appeared with the club for the first time in that role, and to the support of a uniformly capable cast. Nancy Forbes as Margot Tatham did much toward subtilizing a somewhat conventional part, and Mary Margaret Brown, playing Lady Frinton opposite Lord Grenham, sus-tained well a more difficult characterization. Helen Clarke as Angela Lynton did her usual good work in probably her unhappiest part. The customary creditable work of Chauncey Stewart showed to fair advantage in the part of Willie Tatham, and Fletcher Brown, working under the handicap of handling the thoroughly stock character of the vicar, made an advantageous first appearance with the club. The beauty of Marjorie Hayes and the lovely quality of her voice relieved a rather inflexible interpretation of the character of Kitty Lake. In support were Patterson Lillard, Vaughn Albertson, Robert Whinery, Durelle Carothers and Scott Hild."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.928978746594,
+        1799.546,
+        1476.107332970027,
+        1932.0294
+      ],
+      "text": "The play was directed by Patterson Lillard under the supervision of Mrs. C. F. Arrowood. Although delay in starting left little time for polishing and the final performances were not entirely smooth, the play was unusually well received at all presentations."
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1211><x_0.8203><y_0.3688><class_Picture>\n\n<x_0.3887><y_0.4156># AREN'T WE ALL?<x_0.6309><y_0.4344><class_Section-header>\n\n<x_0.209><y_0.4477>The light comedy, _Aren't We All_, by Frederick Lonsdale, initiated the seventh year of the work of the Dramatic Club. It was presented at the Sidney Lanier Junior High School for the benefit of visiting teachers of the State Teachers Convention on Novem-ber II and was repeated on the nights of the seventeenth and eighteenth.<x_0.8154><y_0.5172><class_Text>\n\n<x_0.2041><y_0.5133>The play itself, while thoroughly pleasing, offered little opportunity for distinguishing interpretation in any role except that of Lord Grenham, and the animation of the play was due in large part to the very finished work of Reginald Tucker, who appeared with the club for the first time in that role, and to the support of a uniformly capable cast. Nancy Forbes as Margot Tatham did much toward subtilizing a somewhat conventional part, and Mary Margaret Brown, playing Lady Frinton opposite Lord Grenham, sus-tained well a more difficult characterization. Helen Clarke as Angela Lynton did her usual good work in probably her unhappiest part. The customary creditable work of Chauncey Stewart showed to fair advantage in the part of Willie Tatham, and Fletcher Brown, working under the handicap of handling the thoroughly stock character of the vicar, made an advantageous first appearance with the club. The beauty of Marjorie Hayes and the lovely quality of her voice relieved a rather inflexible interpretation of the character of Kitty Lake. In support were Patterson Lillard, Vaughn Albertson, Robert Whinery, Durelle Carothers and Scott Hild.<x_0.8145><y_0.7469><class_Text>\n\n<x_0.2031><y_0.743>The play was directed by Patterson Lillard under the supervision of Mrs. C. F. Arrowood. Although delay in starting left little time for polishing and the final performances were not entirely smooth, the play was unusually well received at all presentations.<x_0.8086><y_0.7977><class_Text>",
+  "elapsed_sec": 6.073501348495483,
+  "image_size": [
+    1737,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 144,
+  "render_size": [
+    1737,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

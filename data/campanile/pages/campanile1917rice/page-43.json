@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.3723299565847,
+        384.48,
+        1238.538998552822,
+        990.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        328.0155369030391,
+        1340.6399999999999,
+        526.1928798842256,
+        1415.52
+      ],
+      "text": "OTTA LEE CAIN B.A. YOAKUM, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.82799421128803,
+        1432.56,
+        623.3309869753979,
+        1531.9199999999998
+      ],
+      "text": "Owl Literary Society, President '15-'16, '16-'17, Secretary '14-'15; Les Hiboux, President '16-’17; Young Men's Christian Association."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        246.09183212735172,
+        1696.8,
+        606.1660202604921,
+        1773.84
+      ],
+      "text": "RICHARD OLNEY CHANDLER B.A. PORT ARTHUR, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.87742981186682,
+        1788.7199999999998,
+        621.3804225759768,
+        1888.08
+      ],
+      "text": "Class President '15'16; \"R\" Association, Vice-President '16-17; Baseball '13-'14, '14-15, '15-16, Captain '16- '17; Tennis '14- '15."
+    }
+  ],
+  "raw_text": "<x_0.2295><y_0.1602><x_0.7197><y_0.4125><class_Picture>\n\n<x_0.2529><y_0.5586>OTTA LEE CAIN B.A. YOAKUM, TEXAS<x_0.3545><y_0.5898><class_Section-header>\n\n<x_0.2041><y_0.5969>Owl Literary Society, President '15-'16, '16-'17, Secretary '14-'15; Les Hiboux, President '16-’17; Young Men's Christian Association.<x_0.4043><y_0.6383><class_Text>\n\n<x_0.2109><y_0.707>RICHARD OLNEY CHANDLER B.A. PORT ARTHUR, TEXAS<x_0.3955><y_0.7391><class_Section-header>\n\n<x_0.2031><y_0.7453>Class President '15'16; \"R\" Association, Vice-President '16-17; Baseball '13-'14, '14-15, '15-16, Captain '16- '17; Tennis '14- '15.<x_0.4033><y_0.7867><class_Text>",
+  "elapsed_sec": 3.390620470046997,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 43,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

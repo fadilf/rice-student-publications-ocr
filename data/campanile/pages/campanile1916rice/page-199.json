@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.04917503467405,
+        254.88,
+        532.8962518723994,
+        555.12
+      ],
+      "text": "F"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        534.8475861303745,
+        249.36,
+        1457.2432898751733,
+        553.2
+      ],
+      "text": "OR you, who are the first to receive your degrees from the Rice Insti- tute and who are now standing at the threshold of life, we wish every success."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        151.80067128987514,
+        601.9200000000001,
+        1455.2919556171983,
+        853.1999999999999
+      ],
+      "text": "C. For you, who have not yet reached the goal of your ambition, we wish a most pleasant and successful career through your remaining college days."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        151.80067128987514,
+        892.5600000000001,
+        1453.3406213592232,
+        1014.48
+      ],
+      "text": "C. May the future of both be crowned with happiness and prosperity."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        390.0585841886269,
+        1190.6399999999999,
+        1293.3312122052707,
+        1629.36
+      ],
+      "text": "THE LUMBERMANS NATIONAL BANK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        740.7133503467406,
+        1689.36,
+        940.7251117891816,
+        1764.48
+      ],
+      "text": "HOUSTON TEXAS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        752.0310890429959,
+        1946.1599999999999,
+        919.845835228849,
+        1970.64
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        696.8083295423024,
+        2015.52,
+        978.9712632454924,
+        2040.0
+      ],
+      "text": "S. F. CARTER, President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        224.195172260749,
+        2071.92,
+        799.8387783633841,
+        2098.08
+      ],
+      "text": "Guy M. Bryan, - Active Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        224.195172260749,
+        2103.84,
+        797.8874441054093,
+        2128.08
+      ],
+      "text": "H. M. Garwood, - Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        226.146506518724,
+        2135.52,
+        799.8387783633841,
+        2161.92
+      ],
+      "text": "Wm. D. Cleveland, Jr., - Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        875.9408144244104,
+        2073.84,
+        1451.3892871012483,
+        2096.16
+      ],
+      "text": "M. S. Murray, - Cashier"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        875.9408144244104,
+        2105.52,
+        1451.3892871012483,
+        2130.0
+      ],
+      "text": "R. F. Nicholson, - Assistant Cashier"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        875.9408144244104,
+        2137.44,
+        1453.3406213592232,
+        2163.8399999999997
+      ],
+      "text": "J. A. Fite, - Assistant Cashier"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1062>F<x_0.3398><y_0.2313><class_Picture>\n\n<x_0.3408><y_0.1039>OR you, who are the first to receive your degrees from the Rice Insti- tute and who are now standing at the threshold of life, we wish every success.<x_0.8135><y_0.2305><class_Text>\n\n<x_0.1445><y_0.2508>C. For you, who have not yet reached the goal of your ambition, we wish a most pleasant and successful career through your remaining college days.<x_0.8125><y_0.3555><class_List-item>\n\n<x_0.1445><y_0.3719>C. May the future of both be crowned with happiness and prosperity.<x_0.8115><y_0.4227><class_List-item>\n\n<x_0.2666><y_0.4961>THE LUMBERMANS NATIONAL BANK<x_0.7295><y_0.6789><class_Title>\n\n<x_0.4463><y_0.7039>HOUSTON TEXAS<x_0.5488><y_0.7352><class_Caption>\n\n<x_0.4521><y_0.8109>OFFICERS<x_0.5381><y_0.8211><class_Section-header>\n\n<x_0.4238><y_0.8398>S. F. CARTER, President<x_0.5684><y_0.85><class_Text>\n\n<x_0.1816><y_0.8633>Guy M. Bryan, - Active Vice President<x_0.4766><y_0.8742><class_List-item>\n\n<x_0.1816><y_0.8766>H. M. Garwood, - Vice President<x_0.4756><y_0.8867><class_List-item>\n\n<x_0.1826><y_0.8898>Wm. D. Cleveland, Jr., - Vice President<x_0.4766><y_0.9008><class_List-item>\n\n<x_0.5156><y_0.8641>M. S. Murray, - Cashier<x_0.8105><y_0.8734><class_List-item>\n\n<x_0.5156><y_0.8773>R. F. Nicholson, - Assistant Cashier<x_0.8105><y_0.8875><class_List-item>\n\n<x_0.5156><y_0.8906>J. A. Fite, - Assistant Cashier<x_0.8115><y_0.9016><class_List-item>",
+  "elapsed_sec": 2.3757902681827545,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 199,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

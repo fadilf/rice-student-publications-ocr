@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        258.72,
+        1450.927618737271,
+        817.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        275.2938829599457,
+        888.72,
+        818.434327766463,
+        1380.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1037.5243850644943,
+        1050.0,
+        1353.7710305498981,
+        1200.0
+      ],
+      "text": "Campus life begins anew: College Nite, the Angle Theta, and Cloister activities."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        1432.56,
+        1448.9766832315001,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1078><x_0.8008><y_0.3406><class_Picture>\n\n<x_0.1982><y_0.3703><x_0.4766><y_0.575><class_Picture>\n\n<x_0.5889><y_0.4375>Campus life begins anew: College Nite, the Angle Theta, and Cloister activities.<x_0.751><y_0.5><class_Text>\n\n<x_0.1992><y_0.5969><x_0.7998><y_0.843><class_Picture>",
+  "elapsed_sec": 1.3913472294807434,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 144,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

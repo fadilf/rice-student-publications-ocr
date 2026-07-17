@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        407.8181464511596,
+        600.0,
+        602.2823308503163,
+        616.8000000000001
+      ],
+      "text": "**VIRGINIA STILL**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        464.9676008432889,
+        630.0,
+        501.2467766690091,
+        644.88
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        413.6696264230499,
+        663.84,
+        554.4952444132115,
+        684.48
+      ],
+      "text": "**Kemp, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        384.99737456078714,
+        703.1999999999999,
+        581.217002951511,
+        721.9200000000001
+      ],
+      "text": "Tennis Club '17-'18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.81330035137034,
+        780.0,
+        676.4010771609276,
+        875.52
+      ],
+      "text": "A newcomer: the keynote of the situa- tion being an imposing figure; time and experience alone would fit one to char- acterize her."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        745.0584421644412,
+        371.28000000000003,
+        1322.2094167252285,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.86280702740686,
+        1284.48,
+        866.9642749121573,
+        2092.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        937.3770839072381,
+        1514.8799999999999,
+        1322.2094167252285,
+        1531.9199999999998
+      ],
+      "text": "# FLORENCE ELAINE STOCKWELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1112.726433731553,
+        1545.1200000000001,
+        1148.810560224877,
+        1558.08
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1036.4621447645818,
+        1580.6399999999999,
+        1225.0748491918484,
+        1599.36
+      ],
+      "text": "**Beaumont, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        937.3770839072381,
+        1618.0800000000002,
+        1324.1599100491917,
+        1664.8799999999999
+      ],
+      "text": "Art Editor, Campanile; Elizabeth Baldwin Literary Society, Treasurer '17-’18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        935.6216399156709,
+        1719.3600000000001,
+        1322.2094167252285,
+        1837.4399999999998
+      ],
+      "text": "Upon retiring, she turns all the wicked staring faces of the pictures to the wall. Her greatest joy in life is solitude--perhaps a great thought is forthcoming."
+    }
+  ],
+  "raw_text": "<x_0.2812><y_0.25>**VIRGINIA STILL**<x_0.3809><y_0.257><class_Section-header>\n\n<x_0.3105><y_0.2625>B.A.<x_0.3291><y_0.2687><class_Text>\n\n<x_0.2842><y_0.2766>**Kemp, Texas**<x_0.3564><y_0.2852><class_Text>\n\n<x_0.2695><y_0.293>Tennis Club '17-'18.<x_0.3701><y_0.3008><class_Text>\n\n<x_0.2207><y_0.325>A newcomer: the keynote of the situa- tion being an imposing figure; time and experience alone would fit one to char- acterize her.<x_0.4189><y_0.3648><class_Text>\n\n<x_0.4541><y_0.1547><x_0.75><y_0.4789><class_Picture>\n\n<x_0.2197><y_0.5352><x_0.5166><y_0.8719><class_Picture>\n\n<x_0.5527><y_0.6312># FLORENCE ELAINE STOCKWELL<x_0.75><y_0.6383><class_Section-header>\n\n<x_0.6426><y_0.6438>B.A.<x_0.6611><y_0.6492><class_Text>\n\n<x_0.6035><y_0.6586>**Beaumont, Texas**<x_0.7002><y_0.6664><class_Text>\n\n<x_0.5527><y_0.6742>Art Editor, Campanile; Elizabeth Baldwin Literary Society, Treasurer '17-’18.<x_0.751><y_0.6937><class_Text>\n\n<x_0.5518><y_0.7164>Upon retiring, she turns all the wicked staring faces of the pictures to the wall. Her greatest joy in life is solitude--perhaps a great thought is forthcoming.<x_0.75><y_0.7656><class_Text>",
+  "elapsed_sec": 1.8496371507644653,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 64,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

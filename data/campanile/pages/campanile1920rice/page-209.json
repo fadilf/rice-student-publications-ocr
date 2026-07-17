@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        598.1569454545454,
+        576.686,
+        1059.1152,
+        627.748
+      ],
+      "text": "THE JUNIOR PROM."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.09920000000002,
+        656.062,
+        1418.2064,
+        1383.9979999999998
+      ],
+      "text": "The most elaborate social function of the University season was the an-<br> nual Junior Prom. The very artistic decorations were designed by Watson Neyland. The long collonade between the commons and South Hall was illuminated by strings of multi-colored lights, which extended in festoons from the towers of both buildings. The court of the first Res-idential Group was lighted by powerful searchlights which swung from the towers. Around the ballroom walls ribbon tissue bands of varied brilliant colors hung from the wainscoting. Gay balloons were sus-pended from the ceiling, and bobbed back and forth in the breeze. The decks of the chandeliers were rainbow tinted, and, when lighted, alone and in com-bination, gave the softest and most pleasing effects. Streamers likewise hung from the chandeliers, and the wall lights of blue and red blended into the general color scheme. At intervals searchlights were thrown on the guests from the balcony."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.4296727272727,
+        1372.624,
+        1408.5703272727271,
+        1620.19
+      ],
+      "text": "At ten o'clock Charlie Dickson's orchestra, stationed on a platform at the end of the hall behind a lattice work of colored streamers and balloons, took up the strains of the first dance. A most attractive program, designed also by Watson Neyland, scored twelve dances and four extras. On the cover page the sentiment of the evening was summed up in the line, \"On with the dance! Let joy be unconfined.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.49658181818182,
+        1612.6879999999999,
+        1406.6037818181817,
+        1896.312
+      ],
+      "text": "At midnight the grand march formed and was led by Mr. Harold Atkinson and Miss Mary Louise Hogg. The favors, caps and whistles, were then dis-tributed. Next the couples adjourned to the Commons where a two-course buffet supper was served. After the supper the dance continued amid a shower of serpentine, thrown from the balcony and floor, entangling the guests. With the merriment at its height the notes of \"Home Sweet Home\" were heard as the clock struck three a, m."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.16610909090906,
+        761.816,
+        584.7844363636365,
+        1349.876
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3877><y_0.2383>THE JUNIOR PROM.<x_0.6221><y_0.2594><class_Section-header>\n\n<x_0.2041><y_0.2711>The most elaborate social function of the University season was the an-<br> nual Junior Prom. The very artistic decorations were designed by Watson Neyland. The long collonade between the commons and South Hall was illuminated by strings of multi-colored lights, which extended in festoons from the towers of both buildings. The court of the first Res-idential Group was lighted by powerful searchlights which swung from the towers. Around the ballroom walls ribbon tissue bands of varied brilliant colors hung from the wainscoting. Gay balloons were sus-pended from the ceiling, and bobbed back and forth in the breeze. The decks of the chandeliers were rainbow tinted, and, when lighted, alone and in com-bination, gave the softest and most pleasing effects. Streamers likewise hung from the chandeliers, and the wall lights of blue and red blended into the general color scheme. At intervals searchlights were thrown on the guests from the balcony.<x_0.8047><y_0.5719><class_Text>\n\n<x_0.2002><y_0.5672>At ten o'clock Charlie Dickson's orchestra, stationed on a platform at the end of the hall behind a lattice work of colored streamers and balloons, took up the strains of the first dance. A most attractive program, designed also by Watson Neyland, scored twelve dances and four extras. On the cover page the sentiment of the evening was summed up in the line, \"On with the dance! Let joy be unconfined.\"<x_0.7998><y_0.6695><class_Text>\n\n<x_0.1982><y_0.6664>At midnight the grand march formed and was led by Mr. Harold Atkinson and Miss Mary Louise Hogg. The favors, caps and whistles, were then dis-tributed. Next the couples adjourned to the Commons where a two-course buffet supper was served. After the supper the dance continued amid a shower of serpentine, thrown from the balcony and floor, entangling the guests. With the merriment at its height the notes of \"Home Sweet Home\" were heard as the clock struck three a, m.<x_0.7988><y_0.7836><class_Text>\n\n<x_0.2021><y_0.3148><x_0.3809><y_0.5578><class_Picture>",
+  "elapsed_sec": 5.205718517303467,
+  "image_size": [
+    1638,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 209,
+  "render_size": [
+    1638,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.78",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

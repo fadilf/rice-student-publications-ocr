@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.12590967741934,
+        363.84000000000003,
+        1378.658737829912,
+        952.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        226.19332082111436,
+        1036.8,
+        500.4598029325514,
+        1059.3600000000001
+      ],
+      "text": "# ROSALEE HEMPHILL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.79006451612906,
+        1078.08,
+        450.9123730205278,
+        1098.72
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.2535671554252,
+        1117.44,
+        536.5474979472141,
+        1243.2
+      ],
+      "text": "Candidate for B. A. degree; Red Cros Instructor '17-'18: Y. W. C.A. '18-'21, Treasurer '21; Estes Park Delegate '20; P. A. L. S. '18 -'21, Secretary '21; Thresher '19-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        584.1442416422287,
+        1156.8,
+        955.7499659824047,
+        1175.52
+      ],
+      "text": "# RUDOLPH KEENER HARLAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        673.6807390029326,
+        1198.08,
+        843.3904398826978,
+        1216.8
+      ],
+      "text": "**Bartlett, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        591.946986510264,
+        1237.4399999999998,
+        944.2409173020529,
+        1316.16
+      ],
+      "text": "Candidate for B.A. degree; Baseball '18, '20, '21; Track '18-’21; Class Secretary '18, ’21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1045.2864633431086,
+        1194.48,
+        1319.5529454545454,
+        1213.1999999999998
+      ],
+      "text": "# MARIE LOUISE HOGG"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1094.833893255132,
+        1235.52,
+        1270.005515542522,
+        1254.48
+      ],
+      "text": "**Houston, Texas`**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1005.2973958944282,
+        1274.88,
+        1359.542012903226,
+        1500.0
+      ],
+      "text": "Candidate for B. . A. degree; E. B. L. S. ‘17-’20; Thresher \"18-’19; Y. W. C . A. Play '18; Class Vice President '19; Student Council '19; Vice President Students' Association '21; Society Editor Campanile '21; Tattlers '17-’21, President '21; Rice Grand Duchess to Houston Pageant '21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.78289970674487,
+        1590.0,
+        1376.7080516129033,
+        2045.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1516><x_0.7969><y_0.3969><class_Picture>\n\n<x_0.2061><y_0.432># ROSALEE HEMPHILL<x_0.3467><y_0.4414><class_Section-header>\n\n<x_0.2305><y_0.4492>**Houston, Texas**<x_0.3213><y_0.4578><class_Text>\n\n<x_0.1846><y_0.4656>Candidate for B. A. degree; Red Cros Instructor '17-'18: Y. W. C.A. '18-'21, Treasurer '21; Estes Park Delegate '20; P. A. L. S. '18 -'21, Secretary '21; Thresher '19-'20.<x_0.3652><y_0.518><class_Text>\n\n<x_0.3896><y_0.482># RUDOLPH KEENER HARLAN<x_0.5801><y_0.4898><class_Section-header>\n\n<x_0.4355><y_0.4992>**Bartlett, Texas**<x_0.5225><y_0.507><class_Text>\n\n<x_0.3936><y_0.5156>Candidate for B.A. degree; Baseball '18, '20, '21; Track '18-’21; Class Secretary '18, ’21.<x_0.5742><y_0.5484><class_Text>\n\n<x_0.626><y_0.4977># MARIE LOUISE HOGG<x_0.7666><y_0.5055><class_Section-header>\n\n<x_0.6514><y_0.5148>**Houston, Texas`**<x_0.7412><y_0.5227><class_Text>\n\n<x_0.6055><y_0.5312>Candidate for B. . A. degree; E. B. L. S. ‘17-’20; Thresher \"18-’19; Y. W. C . A. Play '18; Class Vice President '19; Student Council '19; Vice President Students' Association '21; Society Editor Campanile '21; Tattlers '17-’21, President '21; Rice Grand Duchess to Houston Pageant '21.<x_0.7871><y_0.625><class_Text>\n\n<x_0.1982><y_0.6625><x_0.7959><y_0.8523><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 57,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

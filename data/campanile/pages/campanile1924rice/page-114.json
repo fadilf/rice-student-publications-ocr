@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        251.43760513186027,
+        240.0,
+        1440.3887327156096,
+        343.2
+      ],
+      "text": "# Freshmen, 9"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        243.8286300784034,
+        376.8,
+        1017.4077605131861,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1143.248501781896,
+        485.52000000000004,
+        1396.4907997148969,
+        547.4399999999999
+      ],
+      "text": "COX, JOHN WILLIAM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1139.3464632929438,
+        584.88,
+        1400.392838203849,
+        644.88
+      ],
+      "text": "DANNER, EDWARD C. Fort Worth, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.519538132573,
+        684.48,
+        1423.2197633642193,
+        746.16
+      ],
+      "text": "DAUGHERTY, PAUL EVAN Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1122.1774939415538,
+        883.1999999999999,
+        1419.512826799715,
+        943.2
+      ],
+      "text": "DIXON, THOMAS KENNY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1118.470557377049,
+        982.56,
+        1425.1707826086954,
+        1042.56
+      ],
+      "text": "DODSON, JAMES WALKER Texarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1110.8615823235923,
+        1081.9199999999998,
+        1428.8777191732001,
+        1143.8400000000001
+      ],
+      "text": "DULLER, CHARLES E., JR. Blessing, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1162.1733884533144,
+        1282.56,
+        1375.6148937990022,
+        1340.6399999999999
+      ],
+      "text": "DUPRE, RAY Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1101.3015880256594,
+        1381.9199999999998,
+        1438.4377134711335,
+        1440.0
+      ],
+      "text": "EDWARDS, WILLIAM HENRY San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1152.6133941553815,
+        1481.28,
+        1385.174888096935,
+        1541.28
+      ],
+      "text": "EVANS, IVA CLYDE Nocona, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.9595438346398,
+        1698.72,
+        1430.8287384176763,
+        1756.8
+      ],
+      "text": "EVERSBERG, FLORENCE B. Brenham, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1103.2526072701353,
+        1798.08,
+        1436.681796151105,
+        1856.1599999999999
+      ],
+      "text": "FALLIGANT, NORINE ANITA Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1137.3954440484677,
+        1897.4399999999998,
+        1402.343857448325,
+        1957.44
+      ],
+      "text": "Fitch, MARY Louise Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.1># Freshmen, 9<x_0.8164><y_0.143><class_Title>\n\n<x_0.2031><y_0.157><x_0.5996><y_0.8617><class_Picture>\n\n<x_0.6641><y_0.2023>COX, JOHN WILLIAM Houston, Texas<x_0.7939><y_0.2281><class_Text>\n\n<x_0.6621><y_0.2437>DANNER, EDWARD C. Fort Worth, Texas<x_0.7959><y_0.2687><class_Text>\n\n<x_0.6504><y_0.2852>DAUGHERTY, PAUL EVAN Dallas, Texas<x_0.8076><y_0.3109><class_Text>\n\n<x_0.6533><y_0.368>DIXON, THOMAS KENNY Houston, Texas<x_0.8057><y_0.393><class_Text>\n\n<x_0.6514><y_0.4094>DODSON, JAMES WALKER Texarkana, Texas<x_0.8086><y_0.4344><class_Text>\n\n<x_0.6475><y_0.4508>DULLER, CHARLES E., JR. Blessing, Texas<x_0.8105><y_0.4766><class_Text>\n\n<x_0.6738><y_0.5344>DUPRE, RAY Galveston, Texas<x_0.7832><y_0.5586><class_Text>\n\n<x_0.6426><y_0.5758>EDWARDS, WILLIAM HENRY San Antonio, Texas<x_0.8154><y_0.6><class_Text>\n\n<x_0.6689><y_0.6172>EVANS, IVA CLYDE Nocona, Texas<x_0.7881><y_0.6422><class_Text>\n\n<x_0.6455><y_0.7078>EVERSBERG, FLORENCE B. Brenham, Texas<x_0.8115><y_0.732><class_Text>\n\n<x_0.6436><y_0.7492>FALLIGANT, NORINE ANITA Houston, Texas<x_0.8145><y_0.7734><class_Text>\n\n<x_0.6611><y_0.7906>Fitch, MARY Louise Houston, Texas<x_0.7969><y_0.8156><class_Text>",
+  "elapsed_sec": 1.4112955927848816,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 114,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

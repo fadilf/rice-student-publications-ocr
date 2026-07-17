@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        277.4657466307277,
+        395.52,
+        1334.9355040431265,
+        616.8000000000001
+      ],
+      "text": "The Second National Bank"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        567.0017466307278,
+        720.0,
+        1051.0575525606469,
+        783.84
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        715.6718490566037,
+        1074.48,
+        900.4363989218326,
+        1134.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        464.18134770889486,
+        1233.84,
+        1155.8290026954176,
+        1304.8799999999999
+      ],
+      "text": "\"Growing with Houston\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        713.7207978436659,
+        1404.48,
+        898.4853477088948,
+        1464.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        601.3402479784367,
+        1837.4399999999998,
+        1016.7190512129381,
+        1873.1999999999998
+      ],
+      "text": "MAIN AT RUSK"
+    }
+  ],
+  "raw_text": "<x_0.1963><y_0.1648>The Second National Bank<x_0.7383><y_0.257><class_Title>\n\n<x_0.3447><y_0.3>Houston, Texas<x_0.5928><y_0.3266><class_Caption>\n\n<x_0.4209><y_0.4477><x_0.5156><y_0.4727><class_Picture>\n\n<x_0.292><y_0.5141>\"Growing with Houston\"<x_0.6465><y_0.5437><class_Caption>\n\n<x_0.4199><y_0.5852><x_0.5146><y_0.6102><class_Picture>\n\n<x_0.3623><y_0.7656>MAIN AT RUSK<x_0.5752><y_0.7805><class_Caption>",
+  "elapsed_sec": 1.3588096797466278,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 379,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

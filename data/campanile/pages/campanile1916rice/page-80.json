@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        106.08748480222069,
+        104.88000000000001,
+        1604.9536721721026,
+        275.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        445.06333823733513,
+        500.64000000000004,
+        1269.8785765440666,
+        549.36
+      ],
+      "text": "OWL LITERARY SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        108.03786370575988,
+        873.8399999999999,
+        1612.7551877862595,
+        1809.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        332.7215133934768,
+        1826.16,
+        1395.4829779319916,
+        1903.2
+      ],
+      "text": "TOP: SUDANO, HATHORN (E. H.), HATHORN  (J. B.), EASTERWOOD, ROTHROCK, LOKEY MIDDLE: MILLIS, (E. R.) CLARK, CAIN, HARRIS, GREEN, STANDISH, WOODRUFF BOTTOM: BUNTING, PARKINSON, BROOKS, RAYZOR, HART, BROWN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        117.59472033310202,
+        2137.44,
+        1610.8048088827202,
+        2353.2000000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1211><y_0.0437><x_0.8896><y_0.1148><class_Picture>\n\n<x_0.2949><y_0.2086>OWL LITERARY SOCIETY<x_0.7178><y_0.2289><class_Section-header>\n\n<x_0.1221><y_0.3641><x_0.8936><y_0.7539><class_Picture>\n\n<x_0.2373><y_0.7609>TOP: SUDANO, HATHORN (E. H.), HATHORN  (J. B.), EASTERWOOD, ROTHROCK, LOKEY MIDDLE: MILLIS, (E. R.) CLARK, CAIN, HARRIS, GREEN, STANDISH, WOODRUFF BOTTOM: BUNTING, PARKINSON, BROOKS, RAYZOR, HART, BROWN<x_0.7822><y_0.793><class_Caption>\n\n<x_0.127><y_0.8906><x_0.8926><y_0.9805><class_Picture>",
+  "elapsed_sec": 3.588309943675995,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 80,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

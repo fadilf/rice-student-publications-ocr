@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.35977142857143,
+        382.55999999999995,
+        1375.5493714285712,
+        1730.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        369.68742857142854,
+        1904.8799999999999,
+        1287.9558857142856,
+        1998.72
+      ],
+      "text": "UNIVERSITY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.29794285714289,
+        1936.8000000000002,
+        350.5690285714286,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1308.8300571428572,
+        1938.7199999999998,
+        1423.150285714286,
+        1995.1200000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1594><x_0.7676><y_0.7211><class_Picture>\n\n<x_0.252><y_0.7937>UNIVERSITY<x_0.7227><y_0.8328><class_Caption>\n\n<x_0.1826><y_0.807><x_0.2422><y_0.832><class_Picture>\n\n<x_0.7334><y_0.8078><x_0.792><y_0.8313><class_Picture>",
+  "elapsed_sec": 1.0302020907402039,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 13,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

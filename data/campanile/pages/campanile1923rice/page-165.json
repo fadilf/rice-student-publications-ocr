@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.44005901183024,
+        301.92,
+        1375.7208896311759,
+        832.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        206.4900409185804,
+        980.6400000000001,
+        1379.6209258176755,
+        1173.84
+      ],
+      "text": "In the first, Hymen Plenn made a very good henpecked Caesar, with Kather-ine Dutton as _Calpurnia_, doing the pecking. The second Dinner Party had a much larger cast. Portia, Mary Freeman, Clodia, Margaret Blackwell, and Cleopatra, Agnes L. Tidden, appear at the house of Lucullus, played by John Clark Tidden in his best manner. Guy Rall, the Cockney Slave from Britian and H. B. Penix, the Cook, drew numerous laughs."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        206.4900409185804,
+        1177.44,
+        1377.6709077244257,
+        1438.08
+      ],
+      "text": "Beauty of setting, costumes, and lighting effects featured the presentation of _The Sire de Maletroit's Door_, adapted from Stevenson's short story by W. M. Darling. Guy Rall, as the sinister old nobleman who seeks to preserve the honor of his house at whatever cost, did a splendid piece of character work. Jean Sproule as _Blanche_, his persecuted niece, and Jack Glenn as Denis, a young soldier, enacted an adequate romance, while Kenneth Rowe was effective in a small part as Francois, the priest. The adaptation made an interesting and striking little drama. It was directed by John Clark Tidden."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.39007710508005,
+        1586.16,
+        1381.5709439109253,
+        2116.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1258><x_0.7734><y_0.3469><class_Picture>\n\n<x_0.1738><y_0.4086>In the first, Hymen Plenn made a very good henpecked Caesar, with Kather-ine Dutton as _Calpurnia_, doing the pecking. The second Dinner Party had a much larger cast. Portia, Mary Freeman, Clodia, Margaret Blackwell, and Cleopatra, Agnes L. Tidden, appear at the house of Lucullus, played by John Clark Tidden in his best manner. Guy Rall, the Cockney Slave from Britian and H. B. Penix, the Cook, drew numerous laughs.<x_0.7754><y_0.4891><class_Text>\n\n<x_0.1738><y_0.4906>Beauty of setting, costumes, and lighting effects featured the presentation of _The Sire de Maletroit's Door_, adapted from Stevenson's short story by W. M. Darling. Guy Rall, as the sinister old nobleman who seeks to preserve the honor of his house at whatever cost, did a splendid piece of character work. Jean Sproule as _Blanche_, his persecuted niece, and Jack Glenn as Denis, a young soldier, enacted an adequate romance, while Kenneth Rowe was effective in a small part as Francois, the priest. The adaptation made an interesting and striking little drama. It was directed by John Clark Tidden.<x_0.7744><y_0.5992><class_Text>\n\n<x_0.1758><y_0.6609><x_0.7764><y_0.882><class_Picture>",
+  "elapsed_sec": 1.364001840353012,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 165,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

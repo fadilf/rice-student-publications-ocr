@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        482.7377991746905,
+        225.11999999999998,
+        1174.4565337001375,
+        318.72
+      ],
+      "text": "SAVOY CAFE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        532.2995928473177,
+        378.71999999999997,
+        1130.7484951856945,
+        425.52000000000004
+      ],
+      "text": "_Under New Management_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        347.5160550206328,
+        485.52000000000004,
+        1313.5807812929847,
+        560.64
+      ],
+      "text": "Try Our Week End Dollar Dinner"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.80933700137547,
+        643.2,
+        1271.6288693259974,
+        718.08
+      ],
+      "text": "K C Meats Our Specialty"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        574.2515048143055,
+        776.1600000000001,
+        1084.8940797799173,
+        806.16
+      ],
+      "text": "MUSIC FROM 6:30 TO 8:30"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        345.56480330123793,
+        881.2800000000001,
+        684.887477303989,
+        911.28
+      ],
+      "text": "Phone Preston 4901"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        882.9395268225583,
+        879.36,
+        1309.8734030261348,
+        909.36
+      ],
+      "text": "1014-16-18 Rusk Avenue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        644.8868170563962,
+        944.88,
+        1004.8927592847316,
+        982.56
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.0752077028886,
+        1201.92,
+        776.2060577716644,
+        2111.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        880.9882751031636,
+        1203.8400000000001,
+        1412.7043686382394,
+        2105.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3105><y_0.0938>SAVOY CAFE<x_0.665><y_0.1328><class_Title>\n\n<x_0.3359><y_0.1578>_Under New Management_<x_0.6426><y_0.1773><class_Caption>\n\n<x_0.2412><y_0.2023>Try Our Week End Dollar Dinner<x_0.7363><y_0.2336><class_Section-header>\n\n<x_0.2598><y_0.268>K C Meats Our Specialty<x_0.7148><y_0.2992><class_Text>\n\n<x_0.3574><y_0.3234>MUSIC FROM 6:30 TO 8:30<x_0.6191><y_0.3359><class_Text>\n\n<x_0.2402><y_0.3672>Phone Preston 4901<x_0.4141><y_0.3797><class_Text>\n\n<x_0.5156><y_0.3664>1014-16-18 Rusk Avenue<x_0.7344><y_0.3789><class_Text>\n\n<x_0.3936><y_0.3937>HOUSTON, TEXAS<x_0.5781><y_0.4094><class_Text>\n\n<x_0.1846><y_0.5008><x_0.4609><y_0.8797><class_Picture>\n\n<x_0.5146><y_0.5016><x_0.7871><y_0.8773><class_Picture>",
+  "elapsed_sec": 1.3705289363861084,
+  "image_size": [
+    1705,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 286,
+  "render_size": [
+    1705,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.0216993890021,
+        284.88,
+        652.6048097759674,
+        433.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        787.8046403258655,
+        303.84,
+        993.6283361846572,
+        421.92
+      ],
+      "text": "# Country Dance"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1128.8281667345555,
+        283.2,
+        1475.7044996605568,
+        431.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.314921928038,
+        502.56,
+        1477.6554351663272,
+        620.64
+      ],
+      "text": "Variety was added to the dances by the Country Dance given by the Pallas Athene Literary Society on the thirty-first of March in the Commons. Gingham aprons and sunbonnets, overalls and big straw hats lent themselves to informality and a good time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        296.3639864222675,
+        622.5600000000001,
+        1479.411277121521,
+        1012.56
+      ],
+      "text": "The Commons was decorated to represent a farm yard. The supposedly unsophisti- cated lads and lassies of the country entered the yard by going over an old-fashioned stile placed at the door. A railed fence enclosed the yard so that none of the inhabitants of the farm could go astray. At one end of the room, the Kensington Hall Orchestra played in a separate little enclosure of their own. The barn furnished a background for the musicians, and some realistic specimens of live stock watched the activities from their stalls. A horse hitched to an old surrey and a coop of very live chickens made the surroundings still more true to life. A rustic well near the entrance and the back of the house which overlooked the farm yard, together with appropriate signs hung around the room completed the decorations."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        294.4130509164969,
+        1018.08,
+        1473.753564154786,
+        1171.92
+      ],
+      "text": "Some typical country girls refreshed the guests with root beer and hamburgers. A tin-type man came out during the evening to furnish \"likenesses\" of those who so desired.Much interest was taken in these pictures which were of the popular developed- while-you-wait variety."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        324.84764480651734,
+        1175.52,
+        1094.6867953835708,
+        1205.52
+      ],
+      "text": "The hours of the dance were from ten o'clock until two."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        1584.48,
+        1448.9766832315001,
+        1993.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1187><x_0.3916><y_0.1805><class_Picture>\n\n<x_0.4609><y_0.1266># Country Dance<x_0.5664><y_0.1758><class_Section-header>\n\n<x_0.6357><y_0.118><x_0.8135><y_0.1797><class_Picture>\n\n<x_0.21><y_0.2094>Variety was added to the dances by the Country Dance given by the Pallas Athene Literary Society on the thirty-first of March in the Commons. Gingham aprons and sunbonnets, overalls and big straw hats lent themselves to informality and a good time.<x_0.8145><y_0.2586><class_Text>\n\n<x_0.209><y_0.2594>The Commons was decorated to represent a farm yard. The supposedly unsophisti- cated lads and lassies of the country entered the yard by going over an old-fashioned stile placed at the door. A railed fence enclosed the yard so that none of the inhabitants of the farm could go astray. At one end of the room, the Kensington Hall Orchestra played in a separate little enclosure of their own. The barn furnished a background for the musicians, and some realistic specimens of live stock watched the activities from their stalls. A horse hitched to an old surrey and a coop of very live chickens made the surroundings still more true to life. A rustic well near the entrance and the back of the house which overlooked the farm yard, together with appropriate signs hung around the room completed the decorations.<x_0.8154><y_0.4219><class_Text>\n\n<x_0.208><y_0.4242>Some typical country girls refreshed the guests with root beer and hamburgers. A tin-type man came out during the evening to furnish \"likenesses\" of those who so desired.Much interest was taken in these pictures which were of the popular developed- while-you-wait variety.<x_0.8125><y_0.4883><class_Text>\n\n<x_0.2236><y_0.4898>The hours of the dance were from ten o'clock until two.<x_0.6182><y_0.5023><class_Text>\n\n<x_0.2148><y_0.6602><x_0.7998><y_0.8305><class_Picture>",
+  "elapsed_sec": 1.385368674993515,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 164,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

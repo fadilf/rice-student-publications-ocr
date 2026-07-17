@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        821.456175824176,
+        855.12,
+        954.8687472527472,
+        901.9200000000001
+      ],
+      "text": "# REIN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        619.5818901098901,
+        924.48,
+        1154.7925567765567,
+        950.64
+      ],
+      "text": "**ON YOUR PRINTING IS LIKE**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        688.2386520146521,
+        963.84,
+        1084.3803663003662,
+        991.92
+      ],
+      "text": "STERLING ON SILVER"
+    }
+  ],
+  "raw_text": "<x_0.5107><y_0.3563># REIN<x_0.5791><y_0.3758><class_Title>\n\n<x_0.4072><y_0.3852>**ON YOUR PRINTING IS LIKE**<x_0.6816><y_0.3961><class_Text>\n\n<x_0.4424><y_0.4016>STERLING ON SILVER<x_0.6455><y_0.4133><class_Text>",
+  "elapsed_sec": 1.1127357482910156,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.41",
+  "page": 334,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.41",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

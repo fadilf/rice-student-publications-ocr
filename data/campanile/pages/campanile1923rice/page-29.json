@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        334.12102184873953,
+        410.64,
+        1259.9021042016807,
+        491.28
+      ],
+      "text": "_To Rice Nineteen Twenty-Three_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        324.56281008403363,
+        530.64,
+        558.8365310924371,
+        763.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        560.7871865546219,
+        532.56,
+        1263.8034151260506,
+        764.88
+      ],
+      "text": "OUR YEARS AGO--how long they seemed in prospect, how brief they are in retrospect!- we had great pleasure, at the autumn assembly of 1919, in receiving you as students of Rice. Today, on the occasion of our eighth annual commencement, your commencement, we have"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        326.5134655462185,
+        768.7199999999999,
+        1261.8527596638655,
+        1036.8
+      ],
+      "text": "equal pride in recognizing you as graduates of Rice. As a class, you are sitting together for the last time. When you rise from this meeting you break physical rank, but the spiritual bond that binds you to us, and Rice to you, is a bond that can never be broken. And the consciousness of this inalterable fact is to those of us who remain behind the most precious of spiritual possessions."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        328.46412100840337,
+        1061.28,
+        1265.5590050420167,
+        1485.1200000000001
+      ],
+      "text": "To my mind it is singularly appropriate that the last words you carry away with you in imperishable memory from this temple of truth, of whose invisible spirit yourselves are the visible presence, should have fallen from the lips yesterday of a professor of philosophy, preaching a religion of hope, and have been borne on the voice of today of a professor of science, proclaiming consonant objectives for faith in human progress. And I pray that the liberating influences of philosophy and of science and of religion may attend you always on all your ways of service to state, or church, or university, on which we now confidently send you forth under the Homeric rubric of Rice:"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        859.8226689075631,
+        1528.0800000000002,
+        1080.8319327731092,
+        1563.84
+      ],
+      "text": "_To win renown;_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        494.07476974789915,
+        1565.52,
+        1099.948356302521,
+        1717.44
+      ],
+      "text": "_To stand the first in worth as in command; To add new honors to your native land; Before your eyes your mighty sires to place, And emulate the glories of our race._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        776.139549579832,
+        1768.0800000000002,
+        1256.000793277311,
+        1961.2800000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1711>_To Rice Nineteen Twenty-Three_<x_0.7168><y_0.2047><class_Title>\n\n<x_0.2373><y_0.2211><x_0.3574><y_0.318><class_Picture>\n\n<x_0.3584><y_0.2219>OUR YEARS AGO--how long they seemed in prospect, how brief they are in retrospect!- we had great pleasure, at the autumn assembly of 1919, in receiving you as students of Rice. Today, on the occasion of our eighth annual commencement, your commencement, we have<x_0.7188><y_0.3187><class_Text>\n\n<x_0.2383><y_0.3203>equal pride in recognizing you as graduates of Rice. As a class, you are sitting together for the last time. When you rise from this meeting you break physical rank, but the spiritual bond that binds you to us, and Rice to you, is a bond that can never be broken. And the consciousness of this inalterable fact is to those of us who remain behind the most precious of spiritual possessions.<x_0.7178><y_0.432><class_Text>\n\n<x_0.2393><y_0.4422>To my mind it is singularly appropriate that the last words you carry away with you in imperishable memory from this temple of truth, of whose invisible spirit yourselves are the visible presence, should have fallen from the lips yesterday of a professor of philosophy, preaching a religion of hope, and have been borne on the voice of today of a professor of science, proclaiming consonant objectives for faith in human progress. And I pray that the liberating influences of philosophy and of science and of religion may attend you always on all your ways of service to state, or church, or university, on which we now confidently send you forth under the Homeric rubric of Rice:<x_0.7197><y_0.6188><class_Text>\n\n<x_0.5117><y_0.6367>_To win renown;_<x_0.625><y_0.6516><class_Section-header>\n\n<x_0.3242><y_0.6523>_To stand the first in worth as in command; To add new honors to your native land; Before your eyes your mighty sires to place, And emulate the glories of our race._<x_0.6348><y_0.7156><class_Text>\n\n<x_0.4688><y_0.7367><x_0.7148><y_0.8172><class_Picture>",
+  "elapsed_sec": 1.885345607995987,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 29,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

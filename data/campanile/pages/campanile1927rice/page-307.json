@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        604.2533903743316,
+        86.9498,
+        1665.6173262032082,
+        130.5458
+      ],
+      "text": "_THE SATURDAY EVENING BOAST_ 1293"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1252.175614973262,
+        295.2418,
+        1402.1958930481285,
+        370.80820000000006
+      ],
+      "text": "IN SPITE OF IT--"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1198.428192513369,
+        374.6834,
+        1448.2651122994653,
+        531.629
+      ],
+      "text": "This shouldn’t surprise you, because every rule has its exceptions."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1190.749989304813,
+        533.5666,
+        1446.4932192513368,
+        1080.4542
+      ],
+      "text": "Here was a young, charming, and beautiful younggirl successful in spite of her handicap; but probably because she had gotten a running start at a time when these things were not regarded as such a social offense as they are today."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1186.812449197861,
+        1082.3918,
+        1440.5869090909089,
+        1472.0916
+      ],
+      "text": "Still, her friends used to whisper to each other about it--sometimes jokingly, sometimes with out- right disgust. Meanwhile, she remained blissfully unaware of it."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1183.0717860962566,
+        1474.0292000000002,
+        1434.877475935829,
+        1665.125
+      ],
+      "text": "You yourself rarely know when you are cursed with the social evil --DANDRUFF."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1184.843679144385,
+        1670.6956,
+        1423.261732620321,
+        1788.1625999999999
+      ],
+      "text": "Blisterine puts you on the safe and polite side."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        500.4992085561498,
+        1651.804,
+        786.9552513368983,
+        1778.7168000000001
+      ],
+      "text": "# A CHALLENGE Can you afford to lose your social rating be. cause of dandruff? Try"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        535.1495614973262,
+        1784.2874000000002,
+        740.8860320855615,
+        1852.3456
+      ],
+      "text": "**BLISTERINE TODAY**"
+    }
+  ],
+  "raw_text": "<x_0.3574><y_0.0359>_THE SATURDAY EVENING BOAST_ 1293<x_0.8965><y_0.0539><class_Page-header>\n\n<x_0.6865><y_0.1219>IN SPITE OF IT--<x_0.7627><y_0.1531><class_Section-header>\n\n<x_0.6592><y_0.1547>This shouldn’t surprise you, because every rule has its exceptions.<x_0.7861><y_0.2195><class_Text>\n\n<x_0.6553><y_0.2203>Here was a young, charming, and beautiful younggirl successful in spite of her handicap; but probably because she had gotten a running start at a time when these things were not regarded as such a social offense as they are today.<x_0.7852><y_0.4461><class_Text>\n\n<x_0.6533><y_0.4469>Still, her friends used to whisper to each other about it--sometimes jokingly, sometimes with out- right disgust. Meanwhile, she remained blissfully unaware of it.<x_0.7822><y_0.6078><class_Text>\n\n<x_0.6514><y_0.6086>You yourself rarely know when you are cursed with the social evil --DANDRUFF.<x_0.7793><y_0.6875><class_Text>\n\n<x_0.6523><y_0.6898>Blisterine puts you on the safe and polite side.<x_0.7734><y_0.7383><class_Text>\n\n<x_0.3047><y_0.682># A CHALLENGE Can you afford to lose your social rating be. cause of dandruff? Try<x_0.4502><y_0.7344><class_Caption>\n\n<x_0.3223><y_0.7367>**BLISTERINE TODAY**<x_0.4268><y_0.7648><class_Caption>",
+  "elapsed_sec": 3.129028558731079,
+  "image_size": [
+    1770,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 307,
+  "render_size": [
+    1770,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

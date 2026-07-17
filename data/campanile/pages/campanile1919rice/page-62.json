@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        601.2597880903492,
+        561.904,
+        1189.327638603696,
+        611.0706
+      ],
+      "text": "# JUNIOR CLASS HISTORY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        470.5780435318276,
+        658.5418,
+        822.2772566735113,
+        692.4498
+      ],
+      "text": "President: Fred Fraley"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        618.5790554414784,
+        698.2626,
+        1083.6407457905543,
+        734.1081999999999
+      ],
+      "text": "Vice-President: Maurine Mills."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        783.8993347022588,
+        741.8586,
+        1183.620152772074,
+        773.8290000000001
+      ],
+      "text": "Secretary: Anna Schirmer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        972.2463671457906,
+        781.5794,
+        1310.5625100616016,
+        811.8543999999999
+      ],
+      "text": "Treasurer: Paul Bobb."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        372.5667351129363,
+        866.5916,
+        1412.3132057494868,
+        1297.9498
+      ],
+      "text": "Only once has the pride of the class of '20 been lowered. A well directed stream of water quenched the burning spirit of revolt that the men of '20 harbored one afternoon against the oppressive Sophomores. But even then the Freshmen acquitted themselves creditably in the brief fight which followed. They then proceeded to win all the inter-class football, basketball, and baseball contests and declare themselves the athletic champions of Rice. Quite naturally, Coach Arbuckle turned to the class of ' 20 for some of the mainstays of the football team—and he found, among others, Grif Vance, Little MacFarland, Jim Potts, and Dud Jarvis. It is said—parenthetically—that these men had some little to do with the origin of the famous 20-0 score."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        370.598636550308,
+        1296.2544,
+        1408.5738184804927,
+        1492.9207999999999
+      ],
+      "text": "The class of '22 returned in the fall of '18 to play the rather unpopular role of non-coms in the R. O. T. C. But in the fall of \"18, too, came the unforgettable trip to Texas University. Seven Sophomores were on the Rice team that we carried off the field on our shoulders that momentous afternoon."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        368.6305379876797,
+        1494.8583999999998,
+        1406.6057199178642,
+        1733.1832
+      ],
+      "text": "In January, 1919, when the Juniors who had been real soldiers came back to their proud old class, Rice activities were renewed. Then it was that some unassuming members of the Junior class proposed to make the moon rise. Through no fault of their own, the business of running Rice was pressed upon the class of '30 for these last two terms. And who can justly say that affairs were not managed well?"
+    }
+  ],
+  "raw_text": "<x_0.3662><y_0.232># JUNIOR CLASS HISTORY<x_0.665><y_0.2523><class_Section-header>\n\n<x_0.2998><y_0.2719>President: Fred Fraley<x_0.4785><y_0.2859><class_Text>\n\n<x_0.375><y_0.2883>Vice-President: Maurine Mills.<x_0.6113><y_0.3031><class_Text>\n\n<x_0.459><y_0.3063>Secretary: Anna Schirmer<x_0.6621><y_0.3195><class_Text>\n\n<x_0.5547><y_0.3227>Treasurer: Paul Bobb.<x_0.7266><y_0.3352><class_Text>\n\n<x_0.25><y_0.3578>Only once has the pride of the class of '20 been lowered. A well directed stream of water quenched the burning spirit of revolt that the men of '20 harbored one afternoon against the oppressive Sophomores. But even then the Freshmen acquitted themselves creditably in the brief fight which followed. They then proceeded to win all the inter-class football, basketball, and baseball contests and declare themselves the athletic champions of Rice. Quite naturally, Coach Arbuckle turned to the class of ' 20 for some of the mainstays of the football team—and he found, among others, Grif Vance, Little MacFarland, Jim Potts, and Dud Jarvis. It is said—parenthetically—that these men had some little to do with the origin of the famous 20-0 score.<x_0.7783><y_0.5359><class_Text>\n\n<x_0.249><y_0.5352>The class of '22 returned in the fall of '18 to play the rather unpopular role of non-coms in the R. O. T. C. But in the fall of \"18, too, came the unforgettable trip to Texas University. Seven Sophomores were on the Rice team that we carried off the field on our shoulders that momentous afternoon.<x_0.7764><y_0.6164><class_Text>\n\n<x_0.248><y_0.6172>In January, 1919, when the Juniors who had been real soldiers came back to their proud old class, Rice activities were renewed. Then it was that some unassuming members of the Junior class proposed to make the moon rise. Through no fault of their own, the business of running Rice was pressed upon the class of '30 for these last two terms. And who can justly say that affairs were not managed well?<x_0.7754><y_0.7156><class_Text>",
+  "elapsed_sec": 6.9559972286224365,
+  "image_size": [
+    1728,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 62,
+  "render_size": [
+    1728,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.71",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

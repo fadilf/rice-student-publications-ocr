@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        423.06531555555557,
+        251.28,
+        1409.6675555555555,
+        414.47999999999996
+      ],
+      "text": "The Newest and Best in\nGood Furniture"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.6589511111111,
+        508.08,
+        1541.1364977777778,
+        543.84
+      ],
+      "text": "If you admire beautiful furniture, you will be keenly interested in our display."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        213.5732622222222,
+        558.72,
+        1543.0870755555554,
+        660.0
+      ],
+      "text": "You will find charming reproductions of old Italian Motifs in antique walnut;\nChippendale, William and Mary, Queen Anne, and dainty Louis XVI in mahog-\nany, walnut and ivory."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.62268444444445,
+        680.6400000000001,
+        1543.0870755555554,
+        778.0799999999999
+      ],
+      "text": "Furniture that gives the largest measure of service and satisfaction--that re-\ntains the essential merit of the old masterpieces and expresses the needs and spirit\nof today."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.6952177777777,
+        798.7199999999999,
+        1541.1364977777778,
+        864.48
+      ],
+      "text": "No matter what particular effect you wish to create, you will find the correct\npattern at Waddell’s--priced moderately."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        569.7487644444444,
+        954.48,
+        1188.862151111111,
+        1033.2
+      ],
+      "text": "WADDELL’S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        539.3197511111111,
+        1089.3600000000001,
+        1215.390008888889,
+        1115.52
+      ],
+      "text": "PRAIRIE AVENUE AND FANNIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        350.69888,
+        1419.3600000000001,
+        1483.9845688888888,
+        1736.16
+      ],
+      "text": "Houston Packing\nCompany"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        445.8870755555555,
+        1890.0,
+        1396.4036266666665,
+        2077.44
+      ],
+      "text": "Beef and Pork Products\nEdible Oils and Shortening"
+    }
+  ],
+  "raw_text": "<x_0.2842><y_0.1047>The Newest and Best in\nGood Furniture<x_0.79><y_0.1727><class_Title>\n\n<x_0.1953><y_0.2117>If you admire beautiful furniture, you will be keenly interested in our display.<x_0.8574><y_0.2266><class_Text>\n\n<x_0.1768><y_0.2328>You will find charming reproductions of old Italian Motifs in antique walnut;\nChippendale, William and Mary, Queen Anne, and dainty Louis XVI in mahog-\nany, walnut and ivory.<x_0.8584><y_0.275><class_Text>\n\n<x_0.1758><y_0.2836>Furniture that gives the largest measure of service and satisfaction--that re-\ntains the essential merit of the old masterpieces and expresses the needs and spirit\nof today.<x_0.8584><y_0.3242><class_Text>\n\n<x_0.2148><y_0.3328>No matter what particular effect you wish to create, you will find the correct\npattern at Waddell’s--priced moderately.<x_0.8574><y_0.3602><class_Text>\n\n<x_0.3594><y_0.3977>WADDELL’S<x_0.6768><y_0.4305><class_Caption>\n\n<x_0.3438><y_0.4539>PRAIRIE AVENUE AND FANNIN STREET<x_0.6904><y_0.4648><class_Caption>\n\n<x_0.2471><y_0.5914>Houston Packing\nCompany<x_0.8281><y_0.7234><class_Caption>\n\n<x_0.2959><y_0.7875>Beef and Pork Products\nEdible Oils and Shortening<x_0.7832><y_0.8656><class_Caption>",
+  "elapsed_sec": 1.4397392868995667,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 372,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

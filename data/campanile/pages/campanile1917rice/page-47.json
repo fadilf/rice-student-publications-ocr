@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.81456439942116,
+        354.48,
+        1234.8329261939218,
+        965.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.72912301013022,
+        1353.8400000000001,
+        604.215455861071,
+        1430.6399999999999
+      ],
+      "text": "BRANTLY CALLAWAY HARRIS B.A. THOMASVILLE, GEORGIA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.22079305354555,
+        1445.52,
+        617.6743502170766,
+        1522.56
+      ],
+      "text": "Owl Literary Society, President '15; Baseball '12-'13; Assistant Business Manager Campanile."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.82799421128803,
+        1756.8,
+        610.0671490593344,
+        1833.84
+      ],
+      "text": "FLETCHER WOOTTEN HARRIS B. A. THOMASVILLLE, GEORGia"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1477><x_0.7178><y_0.4023><class_Picture>\n\n<x_0.2061><y_0.5641>BRANTLY CALLAWAY HARRIS B.A. THOMASVILLE, GEORGIA<x_0.3945><y_0.5961><class_Text>\n\n<x_0.2002><y_0.6023>Owl Literary Society, President '15; Baseball '12-'13; Assistant Business Manager Campanile.<x_0.4014><y_0.6344><class_Text>\n\n<x_0.2041><y_0.732>FLETCHER WOOTTEN HARRIS B. A. THOMASVILLLE, GEORGia<x_0.3975><y_0.7641><class_Text>",
+  "elapsed_sec": 1.6208883225917816,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 47,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

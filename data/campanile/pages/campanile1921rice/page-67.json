@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.8009970674487,
+        360.0,
+        1411.0401290322582,
+        946.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        256.62402580645164,
+        1020.0,
+        568.9288891495601,
+        1038.72
+      ],
+      "text": "# HELEN EMMA SHRINER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.04379824046913,
+        1061.28,
+        500.4598029325514,
+        1080.0
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.55661466275663,
+        1100.64,
+        586.0949278592375,
+        1200.0
+      ],
+      "text": "Candidate for B. A. degree; Y. W. C.A. '17-'21; Life Ser- vice Band '19-'21; De s Moines Delegate '20; Tennis Club '20-'21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        708.0128164222873,
+        1136.16,
+        944.2409173020529,
+        1155.1200000000001
+      ],
+      "text": "# LEONARD SMITH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        740.3942076246334,
+        1177.44,
+        913.8102123167156,
+        1196.16
+      ],
+      "text": "**Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        650.8577102639297,
+        1216.8,
+        1001.3960234604106,
+        1237.4399999999998
+      ],
+      "text": "Candidate for B.A. degree;"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1140.4799507331377,
+        1183.2,
+        1327.1606217008796,
+        1201.92
+      ],
+      "text": "# HELEN SOUTH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1125.2645982404695,
+        1231.9199999999998,
+        1340.4252879765397,
+        1250.64
+      ],
+      "text": "**San Marcos, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1052.8941395894428,
+        1273.1999999999998,
+        1407.1387565982404,
+        1496.1599999999999
+      ],
+      "text": "Candidate for B. \\(\\alpha\\). degree; E.B.L.S.'17-'31, Vice Presi- dent '21; Y.W.C.A. Cabinet '16-'21; Thresher '17-\"20, As- associate Editor '20; Writing Club '19-\"21; Les Hiboux '19- '20; Campanile Associate Ed- itor '21; Des Moines Dele- gate '20; Philanthropy Schol- arship '20-\"21; Assistant in English '17-20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.19332082111436,
+        1604.8799999999999,
+        1399.531080351906,
+        2064.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.21><y_0.15><x_0.8135><y_0.3945><class_Picture>\n\n<x_0.2217><y_0.425># HELEN EMMA SHRINER<x_0.3818><y_0.4328><class_Section-header>\n\n<x_0.2578><y_0.4422>**Houston, Texas**<x_0.3467><y_0.45><class_Text>\n\n<x_0.2109><y_0.4586>Candidate for B. A. degree; Y. W. C.A. '17-'21; Life Ser- vice Band '19-'21; De s Moines Delegate '20; Tennis Club '20-'21.<x_0.3906><y_0.5><class_Text>\n\n<x_0.4531><y_0.4734># LEONARD SMITH<x_0.5742><y_0.4813><class_Section-header>\n\n<x_0.4697><y_0.4906>**Houston, Texas<x_0.5586><y_0.4984><class_Text>\n\n<x_0.4238><y_0.507>Candidate for B.A. degree;<x_0.6035><y_0.5156><class_Text>\n\n<x_0.6748><y_0.493># HELEN SOUTH<x_0.7705><y_0.5008><class_Section-header>\n\n<x_0.667><y_0.5133>**San Marcos, Texas**<x_0.7773><y_0.5211><class_Text>\n\n<x_0.6299><y_0.5305>Candidate for B. \\(\\alpha\\). degree; E.B.L.S.'17-'31, Vice Presi- dent '21; Y.W.C.A. Cabinet '16-'21; Thresher '17-\"20, As- associate Editor '20; Writing Club '19-\"21; Les Hiboux '19- '20; Campanile Associate Ed- itor '21; Des Moines Dele- gate '20; Philanthropy Schol- arship '20-\"21; Assistant in English '17-20.<x_0.8115><y_0.6234><class_Text>\n\n<x_0.2061><y_0.6687><x_0.8076><y_0.8602><class_Picture>",
+  "elapsed_sec": 1.2042342126369476,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 67,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

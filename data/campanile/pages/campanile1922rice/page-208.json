@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.7533186813187,
+        258.72,
+        817.7502710622712,
+        1098.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        430.97084249084253,
+        1473.84,
+        697.7959853479853,
+        1552.5600000000002
+      ],
+      "text": "BARRETT, \"TOBY\" Gainesville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.310652014652,
+        1574.88,
+        819.7007472527473,
+        2047.4399999999998
+      ],
+      "text": "This specimen of brawny football warrior duplicated his work of the season before at the center of the line. Besides fulfilling the ordinary difficult duties of a quick- thinking and accurate passer, Barrett was a bear both on offense and defense when he and his flanking guards snapped into their stonewall formations as keystones of attack or parry. He was also lost through graduation."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1031.1323663003664,
+        271.92,
+        1280.598271062271,
+        350.64000000000004
+      ],
+      "text": "MKEAN, \"MAC\" Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        897.7197948717948,
+        371.28000000000003,
+        1412.0603663003662,
+        1042.56
+      ],
+      "text": "The lad who surprised them all by stepping from the line into the backfield and winning a place there in the short span of a week. Like Dutton, Hugh Raleigh had played three years without breaking into the inner circle of first-string men; and through most of this season he was misplaced at tackle. When necessity demanded another back, however, McKean's size and speed earned him the berth at full when Kennedy was switched to half. Inexperience was the only thing which kept McKean from stardom after the S. M. U. game, when he created a small sensation."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        933.9986520146522,
+        1224.48,
+        1427.2740805860806,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1078><x_0.5088><y_0.4578><class_Picture>\n\n<x_0.3105><y_0.6141>BARRETT, \"TOBY\" Gainesville, Texas<x_0.4473><y_0.6469><class_Section-header>\n\n<x_0.2471><y_0.6562>This specimen of brawny football warrior duplicated his work of the season before at the center of the line. Besides fulfilling the ordinary difficult duties of a quick- thinking and accurate passer, Barrett was a bear both on offense and defense when he and his flanking guards snapped into their stonewall formations as keystones of attack or parry. He was also lost through graduation.<x_0.5098><y_0.8531><class_Text>\n\n<x_0.6182><y_0.1133>MKEAN, \"MAC\" Houston, Texas<x_0.7461><y_0.1461><class_Section-header>\n\n<x_0.5498><y_0.1547>The lad who surprised them all by stepping from the line into the backfield and winning a place there in the short span of a week. Like Dutton, Hugh Raleigh had played three years without breaking into the inner circle of first-string men; and through most of this season he was misplaced at tackle. When necessity demanded another back, however, McKean's size and speed earned him the berth at full when Kennedy was switched to half. Inexperience was the only thing which kept McKean from stardom after the S. M. U. game, when he created a small sensation.<x_0.8135><y_0.4344><class_Text>\n\n<x_0.5684><y_0.5102><x_0.8213><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.211907684803009,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 208,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

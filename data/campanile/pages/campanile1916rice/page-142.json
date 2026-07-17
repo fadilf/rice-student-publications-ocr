@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        262.31283497571127,
+        0.0,
+        1445.0226020818875,
+        103.19999999999999
+      ],
+      "text": "THE CAMPANIT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        250.80559944482997,
+        133.2,
+        1494.5622262317831,
+        933.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        252.75597834836918,
+        997.44,
+        1486.9557485079806,
+        1261.92
+      ],
+      "text": "BROWN: Brown was the victim of hardluck, or he would probably have repeated his past football and basketball triumphs on the cinder path. He was barely defeated in the 220 at A. & M. and sprained his ankle in that race. Thereafter he was never able to get in condition, and his loss was a blow to the team, as he was a dependable man in the sprints. With better luck he will come through next year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        852.6925290770298,
+        1361.2800000000002,
+        885.0688188757806,
+        1393.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        254.7063572519084,
+        1490.6399999999999,
+        1485.0053696044415,
+        1754.8799999999999
+      ],
+      "text": "COLSTON: Colston was our only eligible representative in the weights, and the big Freshman acquitted himself well. Pitted against the best weight men in this section of the country he kept his coolness, and made his best throws in the meets. He won places at both the triangular meet and the T. I. A. A. at Austin. With another year’s practice and development he will probably be a topnotcher in 1916."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        854.642907980569,
+        1856.1599999999999,
+        887.0191977793198,
+        1886.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        256.4616982650937,
+        1985.52,
+        1488.9061274115195,
+        2246.16
+      ],
+      "text": "CARR: A thin little Freshman, packing an old track suit and a big reputation, came out for track last spring. He immediately proceeded to earn a new track suit and a bigger reputation in the meets which followed. Carr was the freshman, and his running of the mile was a revela- tion to track fans of Texas. He broke the state record last year, and in the next three years should break quite a few more records."
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.0>THE CAMPANIT<x_0.8076><y_0.043><class_Title>\n\n<x_0.1953><y_0.0555><x_0.833><y_0.3891><class_Picture>\n\n<x_0.1963><y_0.4156>BROWN: Brown was the victim of hardluck, or he would probably have repeated his past football and basketball triumphs on the cinder path. He was barely defeated in the 220 at A. & M. and sprained his ankle in that race. Thereafter he was never able to get in condition, and his loss was a blow to the team, as he was a dependable man in the sprints. With better luck he will come through next year.<x_0.8291><y_0.5258><class_Text>\n\n<x_0.5039><y_0.5672><x_0.5205><y_0.5805><class_Picture>\n\n<x_0.1973><y_0.6211>COLSTON: Colston was our only eligible representative in the weights, and the big Freshman acquitted himself well. Pitted against the best weight men in this section of the country he kept his coolness, and made his best throws in the meets. He won places at both the triangular meet and the T. I. A. A. at Austin. With another year’s practice and development he will probably be a topnotcher in 1916.<x_0.8281><y_0.7312><class_Text>\n\n<x_0.5049><y_0.7734><x_0.5215><y_0.7859><class_Picture>\n\n<x_0.1982><y_0.8273>CARR: A thin little Freshman, packing an old track suit and a big reputation, came out for track last spring. He immediately proceeded to earn a new track suit and a bigger reputation in the meets which followed. Carr was the freshman, and his running of the mile was a revela- tion to track fans of Texas. He broke the state record last year, and in the next three years should break quite a few more records.<x_0.8301><y_0.9359><class_Text>",
+  "elapsed_sec": 2.429466962814331,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 142,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

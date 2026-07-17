@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        132.87263803680983,
+        320.64,
+        399.57089025221535,
+        393.84
+      ],
+      "text": "ELIZABETH CLARK\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.84755282890256,
+        438.71999999999997,
+        708.215100204499,
+        511.91999999999996
+      ],
+      "text": "ALBERT JAMES CLUGSTON\nWelsh, Louisiana."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        134.62851533742332,
+        601.9200000000001,
+        368.94058623040223,
+        674.88
+      ],
+      "text": "W. D. CONNELL\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.84755282890256,
+        720.0,
+        546.2841935923653,
+        789.36
+      ],
+      "text": "GUS E. CRANZ\nFORT WORTH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        132.87263803680983,
+        885.12,
+        433.7129488752557,
+        956.16
+      ],
+      "text": "CORINNE CRAWFORD\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        334.798527607362,
+        1003.1999999999999,
+        631.9319863667348,
+        1072.56
+      ],
+      "text": "WYNNE CREEKMORE\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        132.87263803680983,
+        1168.0800000000002,
+        342.4073292433538,
+        1237.4399999999998
+      ],
+      "text": "WINNIE CRISP\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        330.89657805044305,
+        1286.16,
+        591.9370034083163,
+        1353.8400000000001
+      ],
+      "text": "FRANCES CULLOM\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        132.87263803680983,
+        1449.36,
+        416.7394683026585,
+        1518.72
+      ],
+      "text": "ELIZABETH CURSON\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.84755282890256,
+        1567.44,
+        645.198614860259,
+        1635.1200000000001
+      ],
+      "text": "W. H. DAVIDSON, Jr.\nHouston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        132.87263803680983,
+        1728.72,
+        452.8325017041582,
+        1801.92
+      ],
+      "text": "HAMLET I. Davis, Jr.\nGalveston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.84755282890256,
+        1848.72,
+        538.6753919563736,
+        1918.0800000000002
+      ],
+      "text": "LUCILE DAVIS\nHouston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        774.9384376278119,
+        260.64,
+        1321.6015705521472,
+        2008.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.127><y_0.1336>ELIZABETH CLARK\nHouston<x_0.2637><y_0.1641><class_Text>\n\n<x_0.2295><y_0.1828>ALBERT JAMES CLUGSTON\nWelsh, Louisiana.<x_0.4219><y_0.2133><class_Text>\n\n<x_0.1279><y_0.2508>W. D. CONNELL\nHouston<x_0.248><y_0.2812><class_Text>\n\n<x_0.2295><y_0.3>GUS E. CRANZ\nFORT WORTH<x_0.3389><y_0.3289><class_Text>\n\n<x_0.127><y_0.3688>CORINNE CRAWFORD\nHouston<x_0.2812><y_0.3984><class_Text>\n\n<x_0.2305><y_0.418>WYNNE CREEKMORE\nHouston<x_0.3828><y_0.4469><class_Text>\n\n<x_0.127><y_0.4867>WINNIE CRISP\nHouston<x_0.2344><y_0.5156><class_Text>\n\n<x_0.2285><y_0.5359>FRANCES CULLOM\nHouston<x_0.3623><y_0.5641><class_Text>\n\n<x_0.127><y_0.6039>ELIZABETH CURSON\nHouston<x_0.2725><y_0.6328><class_Text>\n\n<x_0.2295><y_0.6531>W. H. DAVIDSON, Jr.\nHouston<x_0.3896><y_0.6813><class_Text>\n\n<x_0.127><y_0.7203>HAMLET I. Davis, Jr.\nGalveston<x_0.291><y_0.7508><class_Text>\n\n<x_0.2295><y_0.7703>LUCILE DAVIS\nHouston<x_0.335><y_0.7992><class_Text>\n\n<x_0.4561><y_0.1086><x_0.7363><y_0.8367><class_Picture>",
+  "elapsed_sec": 1.4887397587299347,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 97,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        135.7611323076923,
+        305.52,
+        882.2411044816054,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        926.1172783946488,
+        313.2,
+        1360.1988923076924,
+        382.55999999999995
+      ],
+      "text": "Helen Niva Scott Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        928.0673305685618,
+        405.12,
+        1360.1988923076924,
+        474.47999999999996
+      ],
+      "text": "Lucile Scott Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        929.8223775250835,
+        496.79999999999995,
+        1362.1489444816054,
+        564.48
+      ],
+      "text": "Marian Seaman Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        928.0673305685618,
+        641.28,
+        1362.1489444816054,
+        690.0
+      ],
+      "text": "Gus SELLINGSLOH Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        928.0673305685618,
+        731.2800000000001,
+        1364.0989966555185,
+        804.48
+      ],
+      "text": "Marion Judson Smith Quanah"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        926.1172783946488,
+        823.2,
+        1362.1489444816054,
+        890.64
+      ],
+      "text": "Albert Gus Sollberger Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.40296882943142,
+        1048.08,
+        874.6359010033445,
+        1113.84
+      ],
+      "text": "Juanita Rose Stevens Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        206.1580157859532,
+        1203.8400000000001,
+        876.5859531772576,
+        1271.28
+      ],
+      "text": "Martha Katherine Stewart Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.10806795986622,
+        1400.64,
+        876.5859531772576,
+        1470.0
+      ],
+      "text": "Jean Eleanor Strobel Chenango"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.10806795986622,
+        1558.08,
+        876.5859531772576,
+        1623.84
+      ],
+      "text": "Millard Seals Taggart Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        210.05812013377925,
+        1753.2,
+        876.5859531772576,
+        1818.72
+      ],
+      "text": "Mary Tallichet Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.00817230769238,
+        1910.64,
+        876.5859531772576,
+        1976.16
+      ],
+      "text": "Charles Reece Taylor Houston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        924.1672262207358,
+        969.3599999999999,
+        1430.7907810033446,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.81108013377926,
+        2062.56,
+        1428.8407288294313,
+        2143.2
+      ],
+      "text": "Camping of the 1980"
+    }
+  ],
+  "raw_text": "<x_0.1201><y_0.1273><x_0.5029><y_0.4086><class_Picture>\n\n<x_0.5254><y_0.1305>Helen Niva Scott Houston<x_0.748><y_0.1594><class_Caption>\n\n<x_0.5264><y_0.1688>Lucile Scott Houston<x_0.748><y_0.1977><class_Caption>\n\n<x_0.5273><y_0.207>Marian Seaman Houston<x_0.749><y_0.2352><class_Caption>\n\n<x_0.5264><y_0.2672>Gus SELLINGSLOH Houston<x_0.749><y_0.2875><class_Caption>\n\n<x_0.5264><y_0.3047>Marion Judson Smith Quanah<x_0.75><y_0.3352><class_Caption>\n\n<x_0.5254><y_0.343>Albert Gus Sollberger Houston<x_0.749><y_0.3711><class_Caption>\n\n<x_0.1553><y_0.4367>Juanita Rose Stevens Houston<x_0.499><y_0.4641><class_Caption>\n\n<x_0.1562><y_0.5016>Martha Katherine Stewart Houston<x_0.5><y_0.5297><class_Caption>\n\n<x_0.1572><y_0.5836>Jean Eleanor Strobel Chenango<x_0.5><y_0.6125><class_Caption>\n\n<x_0.1572><y_0.6492>Millard Seals Taggart Houston<x_0.5><y_0.6766><class_Caption>\n\n<x_0.1582><y_0.7305>Mary Tallichet Houston<x_0.5><y_0.7578><class_Caption>\n\n<x_0.1592><y_0.7961>Charles Reece Taylor Houston<x_0.5><y_0.8234><class_Caption>\n\n<x_0.5244><y_0.4039><x_0.7842><y_0.832><class_Picture>\n\n<x_0.1191><y_0.8594>Camping of the 1980<x_0.7832><y_0.893><class_Caption>",
+  "elapsed_sec": 1.8045842349529266,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 99,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

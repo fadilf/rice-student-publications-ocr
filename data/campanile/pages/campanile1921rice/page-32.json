@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        176.65786971428568,
+        324.47999999999996,
+        1342.439273142857,
+        1254.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        546.2673325714286,
+        1541.28,
+        1069.962006857143,
+        1631.28
+      ],
+      "text": "_The Campanile_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        652.9567131428572,
+        1653.8400000000001,
+        1469.9984228571427,
+        1848.72
+      ],
+      "text": "When sunset lends its warm glow to add to the majesty of man made beauty."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        71.91893485714284,
+        1888.08,
+        386.13573942857136,
+        2313.8399999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1352><x_0.7676><y_0.5227><class_Picture>\n\n<x_0.3594><y_0.6422>_The Campanile_<x_0.6279><y_0.6797><class_Title>\n\n<x_0.4141><y_0.6891>When sunset lends its warm glow to add to the majesty of man made beauty.<x_0.833><y_0.7703><class_Text>\n\n<x_0.1162><y_0.7867><x_0.2773><y_0.9641><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 32,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

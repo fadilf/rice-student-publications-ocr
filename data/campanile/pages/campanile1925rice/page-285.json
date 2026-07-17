@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        436.60550732054014,
+        138.72,
+        929.8119141435677,
+        189.35999999999999
+      ],
+      "text": "# CHAPANIE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        78.54818706467663,
+        360.0,
+        1253.5456568585644,
+        826.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        459.4228855721393,
+        930.0,
+        861.3597793887704,
+        965.52
+      ],
+      "text": "## S. M. U. DEFEATED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        76.59798379530916,
+        1010.64,
+        1251.7904739161336,
+        1200.0
+      ],
+      "text": "The Owls defeated Southern Methodist University right handily, taking four out of six matches with the Methodists. Harold Moore, Sam Fitch, and Lindsey Blayney won their singles matches, while Robert Reed dropped in fourth. In the doubles, Moore and Fitch played McIntosh and Baird, S. M. U . doubles team, off their feet."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        379.46455152807397,
+        1282.56,
+        958.4799022032694,
+        1320.0
+      ],
+      "text": "TULANE UNIVERSITY MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        74.64778052594173,
+        1383.84,
+        1249.8402706467662,
+        1606.8
+      ],
+      "text": "The Rice net team journeyed to New Orleans to meet the Tulane University courtmen, and brought off a tie tournament in the singles and a win in the doubles. The feature matches brought Moore a victory over O'Kelly, Tulane ace, while Murray defeated Fitch. The tourney was two matches short owing to darkness. All matches were prolonged by even play. Rice won the doubles 6-1 and 6-1."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        310.8173964463398,
+        1730.6399999999999,
+        512.6634348258706,
+        1753.2
+      ],
+      "text": "SAM ASHE FITCH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.7675997157072,
+        1756.8,
+        501.3522558635395,
+        1783.2
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        74.64778052594173,
+        1801.92,
+        741.2272579957356,
+        1981.9199999999998
+      ],
+      "text": "Fitch was probably the most brilliant of the Rice net team, excepting Moore. Fitch possesses a nice sense of offensive tennis, and coupled ability with experience. In '23, he and Coleman, '23, won the Colorado singles and doubles championship. Last summer he won new laurels in the east. Fitch is captain-elect of the '25 team."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        855.509169580668,
+        1657.44,
+        1245.9398641080313,
+        2060.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3008><y_0.0578># CHAPANIE<x_0.5537><y_0.0789><class_Title>\n\n<x_0.1172><y_0.15><x_0.7197><y_0.3445><class_Picture>\n\n<x_0.3125><y_0.3875>## S. M. U. DEFEATED<x_0.5186><y_0.4023><class_Section-header>\n\n<x_0.1162><y_0.4211>The Owls defeated Southern Methodist University right handily, taking four out of six matches with the Methodists. Harold Moore, Sam Fitch, and Lindsey Blayney won their singles matches, while Robert Reed dropped in fourth. In the doubles, Moore and Fitch played McIntosh and Baird, S. M. U . doubles team, off their feet.<x_0.7188><y_0.5><class_Text>\n\n<x_0.2715><y_0.5344>TULANE UNIVERSITY MEET<x_0.5684><y_0.55><class_Section-header>\n\n<x_0.1152><y_0.5766>The Rice net team journeyed to New Orleans to meet the Tulane University courtmen, and brought off a tie tournament in the singles and a win in the doubles. The feature matches brought Moore a victory over O'Kelly, Tulane ace, while Murray defeated Fitch. The tourney was two matches short owing to darkness. All matches were prolonged by even play. Rice won the doubles 6-1 and 6-1.<x_0.7178><y_0.6695><class_Text>\n\n<x_0.2363><y_0.7211>SAM ASHE FITCH<x_0.3398><y_0.7305><class_Caption>\n\n<x_0.2373><y_0.732>Houston, Texas<x_0.334><y_0.743><class_Caption>\n\n<x_0.1152><y_0.7508>Fitch was probably the most brilliant of the Rice net team, excepting Moore. Fitch possesses a nice sense of offensive tennis, and coupled ability with experience. In '23, he and Coleman, '23, won the Colorado singles and doubles championship. Last summer he won new laurels in the east. Fitch is captain-elect of the '25 team.<x_0.457><y_0.8258><class_Caption>\n\n<x_0.5156><y_0.6906><x_0.7158><y_0.8586><class_Picture>",
+  "elapsed_sec": 2.4680116772651672,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 285,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

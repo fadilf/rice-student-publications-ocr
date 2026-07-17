@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        316.23394285714284,
+        286.8,
+        1510.7437714285713,
+        1005.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        624.8595428571429,
+        1094.8799999999999,
+        1206.0198857142857,
+        1149.36
+      ],
+      "text": "The \"R\" Football Banquet"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.28308571428573,
+        1177.44,
+        1514.6454857142855,
+        1608.72
+      ],
+      "text": "Every year soon after the close of the football season, a banquet is given to the team and coaching staff at the College Inn. Acts of the past are reviewed and plans for the future are made amid much spirit and enthusiasm. At the banquet this year sixteen letter men were announced, and Bush Jones was awarded the Herb Turner trophy for having shown the best football spirit during 1927. The co-captain plan was adopted for the season of 1928. George Murray was elected captain of the offense, and Joe Knippel, captain of the defense. Captain Baker in his talk pledged the whole-hearted and determined support of the Trustees in attaining a more victorious season in 1928 . It was at this banquet that John Heisman ended by resignation his four years term as head coach at Rice. Many of the team who had come to know and respect Coach Heisman felt keenly the loss to Rice."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        636.3695999999999,
+        1653.8400000000001,
+        1184.9506285714288,
+        1708.08
+      ],
+      "text": "The College Inn Banquet"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.28308571428573,
+        1736.16,
+        1512.6946285714284,
+        1972.56
+      ],
+      "text": "All the team look forward to an evening of enjoyment and informal fun at the banquet given by George Martin, proprietor of Ye Old College Inn. This banquet is smaller, less serious, and even more spirited than the \"R\" Banquet. Captain Merle Comstock was awarded the George Martin trophy for having been the most valuable player, and George Murray received the Claude Belk trophy for the most valuable backfield man. Mr. Rothgeb, who had been appointed head coach, delivered the address of the evening."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.18479999999994,
+        1974.48,
+        1512.6946285714284,
+        2090.64
+      ],
+      "text": "Only on the rarest of occasions is such spirit shown as was displayed at these banquets. Excellent talks were delivered by the boys and all seemed silently determined that the football of Rice in the future would be more glorious."
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1195><x_0.8369><y_0.4188><class_Picture>\n\n<x_0.3828><y_0.4562>The \"R\" Football Banquet<x_0.6807><y_0.4789><class_Section-header>\n\n<x_0.2236><y_0.4906>Every year soon after the close of the football season, a banquet is given to the team and coaching staff at the College Inn. Acts of the past are reviewed and plans for the future are made amid much spirit and enthusiasm. At the banquet this year sixteen letter men were announced, and Bush Jones was awarded the Herb Turner trophy for having shown the best football spirit during 1927. The co-captain plan was adopted for the season of 1928. George Murray was elected captain of the offense, and Joe Knippel, captain of the defense. Captain Baker in his talk pledged the whole-hearted and determined support of the Trustees in attaining a more victorious season in 1928 . It was at this banquet that John Heisman ended by resignation his four years term as head coach at Rice. Many of the team who had come to know and respect Coach Heisman felt keenly the loss to Rice.<x_0.8389><y_0.6703><class_Text>\n\n<x_0.3887><y_0.6891>The College Inn Banquet<x_0.6699><y_0.7117><class_Section-header>\n\n<x_0.2236><y_0.7234>All the team look forward to an evening of enjoyment and informal fun at the banquet given by George Martin, proprietor of Ye Old College Inn. This banquet is smaller, less serious, and even more spirited than the \"R\" Banquet. Captain Merle Comstock was awarded the George Martin trophy for having been the most valuable player, and George Murray received the Claude Belk trophy for the most valuable backfield man. Mr. Rothgeb, who had been appointed head coach, delivered the address of the evening.<x_0.8379><y_0.8219><class_Text>\n\n<x_0.2256><y_0.8227>Only on the rarest of occasions is such spirit shown as was displayed at these banquets. Excellent talks were delivered by the boys and all seemed silently determined that the football of Rice in the future would be more glorious.<x_0.8379><y_0.8711><class_Text>",
+  "elapsed_sec": 1.8802109062671661,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 134,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

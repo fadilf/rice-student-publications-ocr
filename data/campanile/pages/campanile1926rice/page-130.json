@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        308.8962696629214,
+        80.64,
+        1419.1975820224718,
+        157.44000000000003
+      ],
+      "text": "The 1926 Campaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.06440449438196,
+        189.35999999999999,
+        1455.473015730337,
+        1964.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        674.5760449438203,
+        1993.2,
+        1034.4049438202248,
+        2011.92
+      ],
+      "text": "MISS ALLIE MAY AUTRY"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.0336>The 1926 Campaile<x_0.7998><y_0.0656><class_Title>\n\n<x_0.207><y_0.0789><x_0.8184><y_0.8187><class_Picture>\n\n<x_0.418><y_0.8305>MISS ALLIE MAY AUTRY<x_0.6025><y_0.8383><class_Caption>",
+  "elapsed_sec": 2.0521001517772675,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 130,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

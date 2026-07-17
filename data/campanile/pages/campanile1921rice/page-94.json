@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 94,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1599,
+        2400
+      ],
+      "text": "SOPHOMORE CLASS OFFICERS\n\nFIRST TERM\n\nPresident, W. H. Winn\nVice-President, Bessie Smith\nTreasurer, Leslie Coleman\nSecretary, Catherine Dutton\n\nSECOND TERM\n\nPresident, Graves McGee\nVice-President, Mary Mackenzie\nTreasurer, Buford Goodwin\nSecretary, Courtenay Lay\n\nTHIRD TERM\n\nPresident, Earnest Shultz\nVice-President, Fannie Black\nTreasurer, R. M. Kinnear\nSecretary, Janice Thibodeaux\n"
+    }
+  ],
+  "raw_text": "SOPHOMORE CLASS OFFICERS\n\nFIRST TERM\n\nPresident, W. H. Winn\nVice-President, Bessie Smith\nTreasurer, Leslie Coleman\nSecretary, Catherine Dutton\n\nSECOND TERM\n\nPresident, Graves McGee\nVice-President, Mary Mackenzie\nTreasurer, Buford Goodwin\nSecretary, Courtenay Lay\n\nTHIRD TERM\n\nPresident, Earnest Shultz\nVice-President, Fannie Black\nTreasurer, R. M. Kinnear\nSecretary, Janice Thibodeaux\n",
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

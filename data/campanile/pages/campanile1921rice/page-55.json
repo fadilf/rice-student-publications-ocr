@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        216.6349583577712,
+        361.91999999999996,
+        1386.2664140762463,
+        948.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        247.0656633431085,
+        1020.0,
+        548.0565466275659,
+        1038.72
+      ],
+      "text": "# HELEN BESSIE FREYER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        311.8284457478006,
+        1061.28,
+        487.0000680351906,
+        1080.0
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.2919483870968,
+        1100.64,
+        572.8302615835777,
+        1181.28
+      ],
+      "text": "Candidate for B. A. degree; Menorah Society' 17-'18: P. A. L.S. '19-'21; Tennis Club '17-'21; Les Hiboux '18-'21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        593.7026041055718,
+        1201.92,
+        986.1806709677421,
+        1220.64
+      ],
+      "text": "# GEORGE CONKLIN GAINES, Jr."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        694.7481501466275,
+        1243.2,
+        849.0474299120234,
+        1261.92
+      ],
+      "text": "**Jasper, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        616.5256328445748,
+        1282.56,
+        967.0639460410556,
+        1320.0
+      ],
+      "text": "Candidate for B.A. degree; Assistant in Economics."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        993.7883472140763,
+        1274.88,
+        1384.3157278592373,
+        1293.8400000000001
+      ],
+      "text": "KATHLEEN HELENA GEMMER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1087.2262170087977,
+        1316.16,
+        1260.4471530791786,
+        1336.8000000000002
+      ],
+      "text": "**Houston, Texas`**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1014.8557583577714,
+        1357.44,
+        1367.1496891495603,
+        1518.72
+      ],
+      "text": "Candidate for B. a. degree; Vice-President Class '21; E. B. L. S. '15-'17, '19-\"21; Y. W. C. A. '16-'21, President '21; Ten- nis Club '19-’21; Life Service Band; Estes Park Delegate '20; Philanthropy Scholarship; As sistant in English."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        214.68427214076243,
+        1586.16,
+        1382.3650416422286,
+        2043.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1508><x_0.8008><y_0.3953><class_Picture>\n\n<x_0.2168><y_0.425># HELEN BESSIE FREYER<x_0.3711><y_0.4328><class_Section-header>\n\n<x_0.25><y_0.4422>**Houston, Texas**<x_0.3398><y_0.45><class_Section-header>\n\n<x_0.2041><y_0.4586>Candidate for B. A. degree; Menorah Society' 17-'18: P. A. L.S. '19-'21; Tennis Club '17-'21; Les Hiboux '18-'21.<x_0.3838><y_0.4922><class_Text>\n\n<x_0.3945><y_0.5008># GEORGE CONKLIN GAINES, Jr.<x_0.5957><y_0.5086><class_Section-header>\n\n<x_0.4463><y_0.518>**Jasper, Texas**<x_0.5254><y_0.5258><class_Section-header>\n\n<x_0.4062><y_0.5344>Candidate for B.A. degree; Assistant in Economics.<x_0.5859><y_0.55><class_Text>\n\n<x_0.5996><y_0.5312>KATHLEEN HELENA GEMMER<x_0.7998><y_0.5391><class_Section-header>\n\n<x_0.6475><y_0.5484>**Houston, Texas`**<x_0.7363><y_0.557><class_Section-header>\n\n<x_0.6104><y_0.5656>Candidate for B. a. degree; Vice-President Class '21; E. B. L. S. '15-'17, '19-\"21; Y. W. C. A. '16-'21, President '21; Ten- nis Club '19-’21; Life Service Band; Estes Park Delegate '20; Philanthropy Scholarship; As sistant in English.<x_0.791><y_0.6328><class_Text>\n\n<x_0.2002><y_0.6609><x_0.7988><y_0.8516><class_Picture>",
+  "elapsed_sec": 1.1912886798381805,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 55,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

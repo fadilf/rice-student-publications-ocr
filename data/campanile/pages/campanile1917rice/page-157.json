@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        412.42787096774197,
+        414.47999999999996,
+        1176.157350537634,
+        465.12
+      ],
+      "text": "TRACK CLASS CHAMPIONS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        661.8686279569893,
+        513.84,
+        928.4718451612903,
+        545.52
+      ],
+      "text": "SOPHOMORES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.88555698924733,
+        605.5200000000001,
+        1383.6670967741934,
+        1481.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        528.6645333333335,
+        1520.64,
+        1063.8212473118278,
+        1558.08
+      ],
+      "text": "TOP ROW: COLEMAN, LOHREN, TILLETT, DELLA VALLE\nBOTTOM ROW: WHITE, COLSTON, PAYNE"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        313.3536688172043,
+        1657.44,
+        1278.9370838709676,
+        1687.4399999999998
+      ],
+      "text": "J. P. Coleman ..... Half Mile"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        313.3536688172043,
+        1708.08,
+        1278.9370838709676,
+        1740.0
+      ],
+      "text": "T. M. Colston ..... Shot Put, Discus, Hammer"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        315.3039483870968,
+        1760.64,
+        1278.9370838709676,
+        1788.7199999999998
+      ],
+      "text": "E. H. Della Valle ..... Shot Put"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        315.3039483870968,
+        1811.2800000000002,
+        1277.1818322580646,
+        1843.2
+      ],
+      "text": "E. L. Lohren ..... 440, 220, 22o Low Hurdles"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        315.3039483870968,
+        1863.84,
+        1277.1818322580646,
+        1893.8400000000001
+      ],
+      "text": "J. P. Payne ..... 220 Low Hurdles"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        315.3039483870968,
+        1914.48,
+        1278.9370838709676,
+        1950.0
+      ],
+      "text": "H. A. Tilllett ..... Broad Jump"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        315.3039483870968,
+        1966.8,
+        1280.88736344086,
+        2000.64
+      ],
+      "text": "L. Y. White ..... 120 High Hurdles, Shot Put, Discus. Hammer"
+    }
+  ],
+  "raw_text": "<x_0.292><y_0.1727>TRACK CLASS CHAMPIONS<x_0.6836><y_0.1938><class_Title>\n\n<x_0.4199><y_0.2141>SOPHOMORES<x_0.5566><y_0.2273><class_Section-header>\n\n<x_0.1943><y_0.2523><x_0.79><y_0.6172><class_Picture>\n\n<x_0.3516><y_0.6336>TOP ROW: COLEMAN, LOHREN, TILLETT, DELLA VALLE\nBOTTOM ROW: WHITE, COLSTON, PAYNE<x_0.626><y_0.6492><class_Caption>\n\n<x_0.2412><y_0.6906>J. P. Coleman ..... Half Mile<x_0.7363><y_0.7031><class_List-item>\n\n<x_0.2412><y_0.7117>T. M. Colston ..... Shot Put, Discus, Hammer<x_0.7363><y_0.725><class_List-item>\n\n<x_0.2422><y_0.7336>E. H. Della Valle ..... Shot Put<x_0.7363><y_0.7453><class_List-item>\n\n<x_0.2422><y_0.7547>E. L. Lohren ..... 440, 220, 22o Low Hurdles<x_0.7354><y_0.768><class_List-item>\n\n<x_0.2422><y_0.7766>J. P. Payne ..... 220 Low Hurdles<x_0.7354><y_0.7891><class_List-item>\n\n<x_0.2422><y_0.7977>H. A. Tilllett ..... Broad Jump<x_0.7363><y_0.8125><class_List-item>\n\n<x_0.2422><y_0.8195>L. Y. White ..... 120 High Hurdles, Shot Put, Discus. Hammer<x_0.7373><y_0.8336><class_List-item>",
+  "elapsed_sec": 2.122571051120758,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 157,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

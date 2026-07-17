@@ -1,0 +1,98 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.68855677655677,
+        511.91999999999996,
+        1076.7735091575091,
+        616.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        372.0664615384615,
+        695.52,
+        1061.5597948717948,
+        875.52
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        461.5933186813186,
+        914.88,
+        973.9834139194138,
+        1021.9200000000001
+      ],
+      "text": "IS THE PRODUCT OF THE REIN PLANT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        459.6428424908425,
+        1222.56,
+        975.7388424908426,
+        1404.48
+      ],
+      "text": "You are the judge of the quality of work we do"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        354.9022710622711,
+        1674.48,
+        1080.6744615384614,
+        1751.28
+      ],
+      "text": "Rein Printing Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        545.2687472527472,
+        1768.0800000000002,
+        892.0634139194141,
+        1809.3600000000001
+      ],
+      "text": "McKinney at Caroline"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.9750329670329,
+        1830.0,
+        823.4066520146521,
+        1858.08
+      ],
+      "text": "PRESTON 800"
+    }
+  ],
+  "raw_text": "<x_0.2637><y_0.2133><x_0.6416><y_0.257><class_Picture>\n\n<x_0.2803><y_0.2898>THE CAMPANILE<x_0.6338><y_0.3648><class_Title>\n\n<x_0.3262><y_0.3812>IS THE PRODUCT OF THE REIN PLANT<x_0.5889><y_0.4258><class_Text>\n\n<x_0.3252><y_0.5094>You are the judge of the quality of work we do<x_0.5898><y_0.5852><class_Text>\n\n<x_0.2715><y_0.6977>Rein Printing Company<x_0.6436><y_0.7297><class_Text>\n\n<x_0.3691><y_0.7367>McKinney at Caroline<x_0.5469><y_0.7539><class_Text>\n\n<x_0.4033><y_0.7625>PRESTON 800<x_0.5117><y_0.7742><class_Text>",
+  "elapsed_sec": 1.5456710457801819,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 333,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

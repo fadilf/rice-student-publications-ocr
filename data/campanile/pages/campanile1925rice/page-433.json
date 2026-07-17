@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        147.000321819474,
+        176.16000000000003,
+        1388.8897637526652,
+        888.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        324.2737990049751,
+        935.52,
+        1215.516693105899,
+        1044.48
+      ],
+      "text": "# Be Old College Inn"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.32389936034113,
+        1070.64,
+        743.1774612651031,
+        1115.52
+      ],
+      "text": "It is more than an eating place."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        792.7126243070363,
+        1072.56,
+        1362.1719789623312,
+        1113.84
+      ],
+      "text": "It is a part of your college days."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        248.02085117270792,
+        1396.8,
+        1303.0808199004975,
+        1708.08
+      ],
+      "text": "Houston Packing Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        345.1409739872068,
+        1861.92,
+        1217.4668963752665,
+        2064.48
+      ],
+      "text": "Beef and Pork Products \nEdible Oils and Shortening"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1325.8981981520967,
+        2296.7999999999997,
+        1396.4955565031985,
+        2330.64
+      ],
+      "text": "[97]"
+    }
+  ],
+  "raw_text": "<x_0.1523><y_0.0734><x_0.7891><y_0.3703><class_Picture>\n\n<x_0.2432><y_0.3898># Be Old College Inn<x_0.7002><y_0.4352><class_Section-header>\n\n<x_0.1699><y_0.4461>It is more than an eating place.<x_0.458><y_0.4648><class_Text>\n\n<x_0.4834><y_0.4469>It is a part of your college days.<x_0.7754><y_0.4641><class_Text>\n\n<x_0.2041><y_0.582>Houston Packing Company<x_0.7451><y_0.7117><class_Section-header>\n\n<x_0.2539><y_0.7758>Beef and Pork Products \nEdible Oils and Shortening<x_0.7012><y_0.8602><class_Text>\n\n<x_0.7568><y_0.957>[97]<x_0.793><y_0.9711><class_Page-footer>",
+  "elapsed_sec": 2.691318094730377,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 433,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

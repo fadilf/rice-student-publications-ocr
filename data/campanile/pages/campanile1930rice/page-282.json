@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.4503724137931,
+        311.28000000000003,
+        1668.8456827586208,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        371.499475862069,
+        2004.48,
+        1667.0898758620688,
+        2032.56
+      ],
+      "text": "BE-LOVETT-OR-NOT: The Derby Tradition conclusively disproved Dr Lovett is as versatile in hats as in all else."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.4503724137931,
+        2088.72,
+        1663.1880827586208,
+        2167.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.1297><x_0.9023><y_0.8289><class_Picture>\n\n<x_0.2373><y_0.8352>BE-LOVETT-OR-NOT: The Derby Tradition conclusively disproved Dr Lovett is as versatile in hats as in all else.<x_0.9014><y_0.8469><class_Caption>\n\n<x_0.2383><y_0.8703><x_0.8994><y_0.9031><class_Picture>",
+  "elapsed_sec": 2.993463099002838,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 282,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

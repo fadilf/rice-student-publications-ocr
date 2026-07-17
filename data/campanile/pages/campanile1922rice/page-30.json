@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.7548233951498,
+        301.92,
+        1458.4892576319544,
+        1978.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        376.1453238231099,
+        2026.8000000000002,
+        1336.5377597717547,
+        2058.72
+      ],
+      "text": "PRESIDENT EDGAR ODELL LOVETT, PH. D., LL. D."
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1258><x_0.8262><y_0.8242><class_Picture>\n\n<x_0.2715><y_0.8445>PRESIDENT EDGAR ODELL LOVETT, PH. D., LL. D.<x_0.7637><y_0.8578><class_Caption>",
+  "elapsed_sec": 0.9063661694526672,
+  "image_size": [
+    1644,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 30,
+  "render_size": [
+    1644,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

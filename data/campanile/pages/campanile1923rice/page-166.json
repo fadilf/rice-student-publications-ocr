@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        798.3564800000001,
+        434.88,
+        958.3038577777778,
+        504.48
+      ],
+      "text": "Dulcy"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        396.3424,
+        555.12,
+        1346.858951111111,
+        986.16
+      ],
+      "text": "The Y. W. C. A. play this year was Dulcy, and as the only three act play attempted, was the most ambitious and one of the most notable productions of the year. While it was not as serious as a good many of the Dramatic Club offerings, it had a wider appeal because of its very lightness. With no very well defined plot to carry through, with no very great problems to solve or crises to meet, it went along by force of its excellent characterization. There is no need to go over the story, for it seemed that everyone was there to see it. There was no escaping the efficient work of the Y. W. C . A. ladies once the tickets were put on sale, and the audience was large."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        394.39182222222223,
+        995.52,
+        1343.1528533333333,
+        1306.8
+      ],
+      "text": "To Martha Scott should go the laurels. Her work in the title role has been very favorably compared with that of the original production of this play by those who ought to know. She chatters incessantly through the three acts as the trite young wife determined to help her husband along. Not once was she out of character, nor did her voice fail to carry the proper shadings. There is no doubt that she did one of the best bits of acting done by amateurs in Houston."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.0879644444445,
+        1372.56,
+        1451.6049777777778,
+        1903.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4766><y_0.1812>Dulcy<x_0.5586><y_0.2102><class_Title>\n\n<x_0.2705><y_0.2313>The Y. W. C. A. play this year was Dulcy, and as the only three act play attempted, was the most ambitious and one of the most notable productions of the year. While it was not as serious as a good many of the Dramatic Club offerings, it had a wider appeal because of its very lightness. With no very well defined plot to carry through, with no very great problems to solve or crises to meet, it went along by force of its excellent characterization. There is no need to go over the story, for it seemed that everyone was there to see it. There was no escaping the efficient work of the Y. W. C . A. ladies once the tickets were put on sale, and the audience was large.<x_0.7578><y_0.4109><class_Text>\n\n<x_0.2695><y_0.4148>To Martha Scott should go the laurels. Her work in the title role has been very favorably compared with that of the original production of this play by those who ought to know. She chatters incessantly through the three acts as the trite young wife determined to help her husband along. Not once was she out of character, nor did her voice fail to carry the proper shadings. There is no doubt that she did one of the best bits of acting done by amateurs in Houston.<x_0.7559><y_0.5445><class_Text>\n\n<x_0.2109><y_0.5719><x_0.8115><y_0.793><class_Picture>",
+  "elapsed_sec": 6.278813123703003,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 166,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

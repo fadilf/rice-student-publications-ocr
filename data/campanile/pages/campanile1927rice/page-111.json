@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        753.3377224880383,
+        223.2,
+        833.3132248803829,
+        268.08
+      ],
+      "text": "'29"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        214.1857990430622,
+        320.64,
+        1383.7787559808612,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        218.087043062201,
+        930.0,
+        1345.7416267942583,
+        1408.08
+      ],
+      "text": "\\begin{tabular}{ccccc}\nFREDIKA EVERSHADE & GUY H. FOX & OLIVE GOETZ & PATRICIA HAMILTON & Houston\\\\\nHouston & Houston & Houston & & \\\\\nNina O. FARRINGTON & WALLACE FRANKLIN & John N. GREER & Wendell Hamrick & Houston\\\\\nHuston & Tulsa, Okla. & Texas City & & \\multirow{3}{*}{}\\\\\nCLUFF C. FILSON & MABEL FRAZER & BAYLESG GULLETTE & Wilbur Harless & \\\\\nHouston  Alief & Houston & Hudson & Gulfport, Miss. & \\\\\nBEVERLY FONVILLE & LORENE GAMIL & ALZIRA GUSMAN & Sterling Hatfield & Houston\\\\\nHauston & Houston  Houston & Houston \\& & & 10\\\\\nStephen A. Foote & Joseph A. Gillen & Lawrence Hamilton & Alice Novas & Houston\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        220.03766507177033,
+        1535.52,
+        1391.3861818181817,
+        2008.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4463><y_0.093>'29<x_0.4873><y_0.1117><class_Caption>\n\n<x_0.1699><y_0.1336><x_0.7695><y_0.332><class_Picture>\n\n<x_0.1719><y_0.3875>\\begin{tabular}{ccccc}\nFREDIKA EVERSHADE & GUY H. FOX & OLIVE GOETZ & PATRICIA HAMILTON & Houston\\\\\nHouston & Houston & Houston & & \\\\\nNina O. FARRINGTON & WALLACE FRANKLIN & John N. GREER & Wendell Hamrick & Houston\\\\\nHuston & Tulsa, Okla. & Texas City & & \\multirow{3}{*}{}\\\\\nCLUFF C. FILSON & MABEL FRAZER & BAYLESG GULLETTE & Wilbur Harless & \\\\\nHouston  Alief & Houston & Hudson & Gulfport, Miss. & \\\\\nBEVERLY FONVILLE & LORENE GAMIL & ALZIRA GUSMAN & Sterling Hatfield & Houston\\\\\nHauston & Houston  Houston & Houston \\& & & 10\\\\\nStephen A. Foote & Joseph A. Gillen & Lawrence Hamilton & Alice Novas & Houston\\\\\n\\end{tabular}<x_0.75><y_0.5867><class_Table>\n\n<x_0.1729><y_0.6398><x_0.7734><y_0.8367><class_Picture>",
+  "elapsed_sec": 1.542087882757187,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 111,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

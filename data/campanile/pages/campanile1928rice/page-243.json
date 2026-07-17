@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        0.0,
+        63.839999999999996,
+        1632.672342857143,
+        470.64
+      ],
+      "text": "Judginife"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        -1.9508571428571446,
+        268.08,
+        1164.0764571428572,
+        2077.44
+      ],
+      "text": "The Sargoonc\nReview"
+    }
+  ],
+  "raw_text": "<x_0.0625><y_0.0266>Judginife<x_0.8994><y_0.1961><class_Caption>\n\n<x_0.0615><y_0.1117>The Sargoonc\nReview<x_0.6592><y_0.8656><class_Caption>",
+  "elapsed_sec": 4.83964017033577,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 243,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        68.39574736842104,
+        367.224,
+        1623.1585263157892,
+        563.112
+      ],
+      "text": "# ORGANIZATIONS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        91.35456842105262,
+        594.0,
+        1608.353305263158,
+        715.7040000000001
+      ],
+      "text": "Part I **Campus**"
+    }
+  ],
+  "raw_text": "<x_0.1094><y_0.1391># ORGANIZATIONS<x_0.834><y_0.2133><class_Title>\n\n<x_0.1201><y_0.225>Part I **Campus**<x_0.8271><y_0.2711><class_Caption>",
+  "elapsed_sec": 1.8785414695739746,
+  "image_size": [
+    1813,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.27",
+  "page": 165,
+  "render_size": [
+    1813,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.26",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

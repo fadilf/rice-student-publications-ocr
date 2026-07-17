@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        214.68427214076243,
+        346.79999999999995,
+        1388.217100293255,
+        935.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        224.24263460410558,
+        999.36,
+        561.3212129032258,
+        1023.8399999999999
+      ],
+      "text": "FERNLEY ASBURY TATUM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        307.927073313783,
+        1040.6399999999999,
+        481.34307800586504,
+        1063.2
+      ],
+      "text": "Palacios, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        216.6349583577712,
+        1080.0,
+        568.9288891495601,
+        1183.2
+      ],
+      "text": "Candidate for B. A. degree: Students' Council '20; Class Vice President '19; Samurai Club; Assistant in Chemistry '21."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.8083964809384,
+        1173.84,
+        955.7499659824047,
+        1196.16
+      ],
+      "text": "EMILY OTWAY THOMAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        717.5711788856306,
+        1214.8799999999999,
+        892.9378697947216,
+        1237.4399999999998
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        628.0346815249268,
+        1254.48,
+        982.4743671554253,
+        1335.1200000000001
+      ],
+      "text": "Candidate for B.A. degree; E.B.L.S. '20-'21; Y.W.C. A. '20 '21; Life Service Band '20-\"21."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1060.5018158357773,
+        1265.52,
+        1374.7573653958946,
+        1288.08
+      ],
+      "text": "TRACY YERKES THOMAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1092.8832070381231,
+        1306.8,
+        1342.3759741935485,
+        1331.28
+      ],
+      "text": "Little Rock, Arkansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1041.3850909090909,
+        1348.08,
+        1393.8740903225805,
+        1513.1999999999998
+      ],
+      "text": "Candidate for B. **A. degree: Honors in Mathematics and Physics; Hohenthal Scholar '18-'19; Graham Baker Scholar '20- '21; Teaching Assistant in Mathematics '21; Prize in Mathematical Theory of Economics '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.07659589442812,
+        1582.56,
+        1391.9234041055718,
+        2043.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2002><y_0.1445><x_0.8018><y_0.3898><class_Picture>\n\n<x_0.2051><y_0.4164>FERNLEY ASBURY TATUM<x_0.3779><y_0.4266><class_Caption>\n\n<x_0.248><y_0.4336>Palacios, Texas<x_0.3369><y_0.443><class_Caption>\n\n<x_0.2012><y_0.45>Candidate for B. A. degree: Students' Council '20; Class Vice President '19; Samurai Club; Assistant in Chemistry '21.<x_0.3818><y_0.493><class_Caption>\n\n<x_0.4248><y_0.4891>EMILY OTWAY THOMAS<x_0.5801><y_0.4984><class_Caption>\n\n<x_0.458><y_0.5062>Houston, Texas<x_0.5479><y_0.5156><class_Caption>\n\n<x_0.4121><y_0.5227>Candidate for B.A. degree; E.B.L.S. '20-'21; Y.W.C. A. '20 '21; Life Service Band '20-\"21.<x_0.5938><y_0.5563><class_Caption>\n\n<x_0.6338><y_0.5273>TRACY YERKES THOMAS<x_0.7949><y_0.5367><class_Caption>\n\n<x_0.6504><y_0.5445>Little Rock, Arkansas<x_0.7783><y_0.5547><class_Caption>\n\n<x_0.624><y_0.5617>Candidate for B. **A. degree: Honors in Mathematics and Physics; Hohenthal Scholar '18-'19; Graham Baker Scholar '20- '21; Teaching Assistant in Mathematics '21; Prize in Mathematical Theory of Economics '20.<x_0.8047><y_0.6305><class_Caption>\n\n<x_0.1963><y_0.6594><x_0.8037><y_0.8516><class_Picture>",
+  "elapsed_sec": 1.2042342126369476,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 69,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

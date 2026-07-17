@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        329.3759312320917,
+        748.748,
+        1420.3389111747852,
+        801.504
+      ],
+      "text": "THE ELIZABETH BALDWIN LITERARY SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.3536962750716,
+        850.8720000000001,
+        1468.3279083094556,
+        1571.064
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.3869340974212,
+        1603.25,
+        1452.9871633237824,
+        1677.06
+      ],
+      "text": "FIRST ROW: COMPERTS, WARE, WARD, BARBER, KENNEDY, COTTINGHAM, BRADSHAW, HODGES, WILNER, MCALISTER SECOND ROW: JOHN (R. A.), SCHIRMER, MCCARTY, SPEER, PFEUFFER, MILLS, MACMASTER, STRATFORD, GEMMER, BAYER, RICKETS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.6058452722063,
+        1675.124,
+        1408.9316905444127,
+        1722.314
+      ],
+      "text": "THIRD ROW: SOUTH, LANE, PATTERSON-SMYTH, BENTON, WAGGAMAN (A.), DAUGHERTY, ELLLIS, WEINBERG, WAGGGANAN (C.), ROWE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        373.6280802292264,
+        1720.378,
+        1362.7127793696275,
+        1750.6280000000002
+      ],
+      "text": "FOURTH ROW: BERAU’D, JOHN (I. M.), PEARSON, PORTER, LUBBOCK, TILSON, GRUNEWALD, SULLIVAN"
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.3094>THE ELIZABETH BALDWIN LITERARY SOCIETY<x_0.8027><y_0.3312><class_Title>\n\n<x_0.2246><y_0.3516><x_0.8271><y_0.6492><class_Picture>\n\n<x_0.2236><y_0.6625>FIRST ROW: COMPERTS, WARE, WARD, BARBER, KENNEDY, COTTINGHAM, BRADSHAW, HODGES, WILNER, MCALISTER SECOND ROW: JOHN (R. A.), SCHIRMER, MCCARTY, SPEER, PFEUFFER, MILLS, MACMASTER, STRATFORD, GEMMER, BAYER, RICKETS<x_0.8193><y_0.693><class_Text>\n\n<x_0.2471><y_0.6922>THIRD ROW: SOUTH, LANE, PATTERSON-SMYTH, BENTON, WAGGAMAN (A.), DAUGHERTY, ELLLIS, WEINBERG, WAGGGANAN (C.), ROWE<x_0.7969><y_0.7117><class_Text>\n\n<x_0.2705><y_0.7109>FOURTH ROW: BERAU’D, JOHN (I. M.), PEARSON, PORTER, LUBBOCK, TILSON, GRUNEWALD, SULLIVAN<x_0.7734><y_0.7234><class_Text>",
+  "elapsed_sec": 4.0852577686309814,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 88,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.72",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

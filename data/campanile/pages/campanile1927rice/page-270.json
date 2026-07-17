@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        311.58128336727765,
+        294.48,
+        1485.2640836388325,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        618.268344874406,
+        774.48,
+        1178.381928581127,
+        789.36
+      ],
+      "text": "SOUTHWEST RELAYS—MISSOURI BREAKS THE TAPE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        918.7199999999999,
+        1483.3131481330618,
+        1391.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        776.4892143923964,
+        1411.92,
+        1008.8456331296675,
+        1425.12
+      ],
+      "text": "THE END OF THE 220"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        1574.88,
+        1479.411277121521,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        740.2018139850645,
+        2088.72,
+        1039.2802270196878,
+        2103.84
+      ],
+      "text": "KANSAS LEADS IN HURDLES"
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1227><x_0.8184><y_0.3133><class_Picture>\n\n<x_0.374><y_0.3227>SOUTHWEST RELAYS—MISSOURI BREAKS THE TAPE<x_0.6611><y_0.3289><class_Caption>\n\n<x_0.2148><y_0.3828><x_0.8174><y_0.5797><class_Picture>\n\n<x_0.4551><y_0.5883>THE END OF THE 220<x_0.5742><y_0.5938><class_Caption>\n\n<x_0.2139><y_0.6562><x_0.8154><y_0.8594><class_Picture>\n\n<x_0.4365><y_0.8703>KANSAS LEADS IN HURDLES<x_0.5898><y_0.8766><class_Caption>",
+  "elapsed_sec": 1.2373585104942322,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 270,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

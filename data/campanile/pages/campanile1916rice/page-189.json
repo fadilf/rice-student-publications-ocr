@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        87.016373925104,
+        181.92000000000002,
+        561.5808654646323,
+        240.0
+      ],
+      "text": "_The College Man_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        81.35750457697642,
+        254.88,
+        1460.950824965326,
+        423.84000000000003
+      ],
+      "text": "Wants--a store like Hutchinson & Mitchell to depend on. The College Man is a critical, careful clothes-buyer, and that’s just the kind of fellow we like to get hold"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        83.30883883495144,
+        434.88,
+        685.4905908460472,
+        481.92
+      ],
+      "text": "of. For you, let us suggest--"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        776.8130341192788,
+        427.44,
+        1459.1946241331484,
+        534.48
+      ],
+      "text": "Hart Schaffner & Marx<br> Clothes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.7056920943135,
+        624.48,
+        1358.1155095700417,
+        684.48
+      ],
+      "text": "HUTCHINSON & MITCHELL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        3.3041342579750332,
+        870.0,
+        1540.9555295423024,
+        1558.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        310.0538796116505,
+        1582.56,
+        1234.2057841886271,
+        1599.36
+      ],
+      "text": "POPULAR PLACE FOR CLOISTER COURSES AND THE INSPIRATION THEREOF"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        540.7015889042996,
+        1674.48,
+        1001.8018740638003,
+        1700.64
+      ],
+      "text": "THE SHOP WITH A CONSCIENCE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        167.0210785020804,
+        1807.44,
+        1380.9461203883493,
+        1865.52
+      ],
+      "text": "BARRINGER-NORTON CO. INC."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        445.28134368932035,
+        1897.4399999999998,
+        1102.6858552011095,
+        1953.8400000000001
+      ],
+      "text": "_Tailors for Young Men_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        567.2397348127602,
+        1981.9199999999998,
+        977.0199289875172,
+        2006.1599999999999
+      ],
+      "text": "NOW 410 MAIN STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        85.2601730929265,
+        2154.48,
+        1460.950824965326,
+        2238.72
+      ],
+      "text": "WE COVER THE TAILORING FIELD THOROUGHLY FROM THE CHEAPEST THAT'S GOOD TO THE FINEST THAT'S MADE"
+    }
+  ],
+  "raw_text": "<x_0.1113><y_0.0758>_The College Man_<x_0.3545><y_0.1><class_Text>\n\n<x_0.1084><y_0.1062>Wants--a store like Hutchinson & Mitchell to depend on. The College Man is a critical, careful clothes-buyer, and that’s just the kind of fellow we like to get hold<x_0.8154><y_0.1766><class_Text>\n\n<x_0.1094><y_0.1812>of. For you, let us suggest--<x_0.418><y_0.2008><class_Text>\n\n<x_0.4648><y_0.1781>Hart Schaffner & Marx<br> Clothes<x_0.8145><y_0.2227><class_Text>\n\n<x_0.167><y_0.2602>HUTCHINSON & MITCHELL<x_0.7627><y_0.2852><class_Text>\n\n<x_0.0684><y_0.3625><x_0.8564><y_0.6492><class_Picture>\n\n<x_0.2256><y_0.6594>POPULAR PLACE FOR CLOISTER COURSES AND THE INSPIRATION THEREOF<x_0.6992><y_0.6664><class_Caption>\n\n<x_0.3438><y_0.6977>THE SHOP WITH A CONSCIENCE<x_0.5801><y_0.7086><class_Section-header>\n\n<x_0.1523><y_0.7531>BARRINGER-NORTON CO. INC.<x_0.7744><y_0.7773><class_Section-header>\n\n<x_0.2949><y_0.7906>_Tailors for Young Men_<x_0.6318><y_0.8141><class_Text>\n\n<x_0.3574><y_0.8258>NOW 410 MAIN STREET<x_0.5674><y_0.8359><class_Text>\n\n<x_0.1104><y_0.8977>WE COVER THE TAILORING FIELD THOROUGHLY FROM THE CHEAPEST THAT'S GOOD TO THE FINEST THAT'S MADE<x_0.8154><y_0.9328><class_Text>",
+  "elapsed_sec": 1.6676287353038788,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 189,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

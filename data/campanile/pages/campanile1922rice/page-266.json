@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        269.0813186813187,
+        301.92,
+        1452.0451282051279,
+        871.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        543.5133186813187,
+        943.2,
+        1173.9072234432235,
+        973.2
+      ],
+      "text": "SOUTHWESTERN CONFERENCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        271.03179487179483,
+        1008.72,
+        1448.1441758241756,
+        1168.0800000000002
+      ],
+      "text": "With the odds against them the Owls still hoped to edge out in the confer- ence meet at Waco. A. & M., with a remarkably well balanced team, was bound to win it, however, and so they did, with a total of 54 points. Rice finished second with 32, getting four first places, a tie for one first, two seconds and one third."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        269.0813186813187,
+        1177.44,
+        1448.1441758241756,
+        1310.64
+      ],
+      "text": "Lindsey won his hundred and shot put, Coleman the half mile and Dyer the broad jump. DePrato tied for first in the pole vault, McCorquodale taking third. The relay team finished second, while Goss lost the 220 to Wier in a very close race."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.9822710622711,
+        1376.16,
+        1450.0946520146517,
+        2043.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.1258><x_0.834><y_0.3633><class_Picture>\n\n<x_0.3682><y_0.393>SOUTHWESTERN CONFERENCE<x_0.6914><y_0.4055><class_Section-header>\n\n<x_0.2285><y_0.4203>With the odds against them the Owls still hoped to edge out in the confer- ence meet at Waco. A. & M., with a remarkably well balanced team, was bound to win it, however, and so they did, with a total of 54 points. Rice finished second with 32, getting four first places, a tie for one first, two seconds and one third.<x_0.832><y_0.4867><class_Text>\n\n<x_0.2275><y_0.4906>Lindsey won his hundred and shot put, Coleman the half mile and Dyer the broad jump. DePrato tied for first in the pole vault, McCorquodale taking third. The relay team finished second, while Goss lost the 220 to Wier in a very close race.<x_0.832><y_0.5461><class_Text>\n\n<x_0.2295><y_0.5734><x_0.833><y_0.8516><class_Picture>",
+  "elapsed_sec": 1.4643273651599884,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 266,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

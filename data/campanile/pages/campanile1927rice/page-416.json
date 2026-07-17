@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        337.816780876494,
+        264.48,
+        1518.646316069057,
+        1216.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        347.3726268260292,
+        1310.64,
+        1516.6961434262948,
+        1483.2
+      ],
+      "text": "_In appreciation for the patronage of Rice students during the past year_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        492.0754369189907,
+        1584.48,
+        1354.8318140770252,
+        1696.8
+      ],
+      "text": "Ours is the only automatic cooled Kodak Finishing Plant in Houston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        751.058363877822,
+        1771.9199999999998,
+        1103.4545604249665,
+        1798.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        480.5694183266932,
+        1897.4399999999998,
+        1375.6986613545816,
+        2026.8000000000002
+      ],
+      "text": "TEXAS PHOTO SUPPLY COMPANY"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        345.42245418326695,
+        2092.56,
+        1514.7459707835326,
+        2137.44
+      ],
+      "text": "1017 Texas Avenue Preston 3165"
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.1102><x_0.8262><y_0.507><class_Picture>\n\n<x_0.2256><y_0.5461>_In appreciation for the patronage of Rice students during the past year_<x_0.8252><y_0.618><class_Caption>\n\n<x_0.2998><y_0.6602>Ours is the only automatic cooled Kodak Finishing Plant in Houston<x_0.7422><y_0.707><class_Caption>\n\n<x_0.4326><y_0.7383><x_0.6133><y_0.7492><class_Picture>\n\n<x_0.2939><y_0.7906>TEXAS PHOTO SUPPLY COMPANY<x_0.7529><y_0.8445><class_Caption>\n\n<x_0.2246><y_0.8719>1017 Texas Avenue Preston 3165<x_0.8242><y_0.8906><class_Page-footer>",
+  "elapsed_sec": 1.3984410166740417,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 416,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

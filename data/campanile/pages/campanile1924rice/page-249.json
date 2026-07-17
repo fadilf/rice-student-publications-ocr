@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        495.3150106913756,
+        506.16,
+        705.0495794725588,
+        583.1999999999999
+      ],
+      "text": "**WILLIIS, NOEL**\nHydro, Okla."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.83273556664292,
+        605.5200000000001,
+        1011.7498047042053,
+        1083.84
+      ],
+      "text": "An all around basketball player was Captain Willis, perfectly at ease at forward, center, or guard, and very efficient in each position. To say that he was popular with his teammates can be illustrated by the fact that he served the Owl cagers for two years as their captain. This feat has only been done about twice in the history of Rice athletics. Noel was a basketball player of great stamina, he was ever on the job and led the pace for his teammates. Captain Willis's services will be greatly missed next year when graduation will sever his connections with Rice in June."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        897.4200769779045,
+        1361.2800000000002,
+        1131.7374882394868,
+        1436.16
+      ],
+      "text": "RAY, ROBERT Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        613.5467769066286,
+        1460.64,
+        1419.512826799715,
+        1897.4399999999998
+      ],
+      "text": "Ray was considered one of the outstanding guards in conference basketball. He was a hard fighter and a level headed player. At T. C. U. Ray won the name of the \"Bull-necked fighting Ray.\" He created a sensation every time he stepped on the floor with his vicious fighting pace. Robert was the lone watchdog of the opponents' goal, his method of breaking up an opponents' attack was marvelous. Ray was truly a guard of guards. As a reward for his untiring brilliant efforts for the Owls, he was elected captain of the OWL cagers for 1925."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1021.3097990021383,
+        442.56,
+        1408.0018132573057,
+        1198.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.332><y_0.2109>**WILLIIS, NOEL**\nHydro, Okla.<x_0.4395><y_0.243><class_Section-header>\n\n<x_0.1826><y_0.2523>An all around basketball player was Captain Willis, perfectly at ease at forward, center, or guard, and very efficient in each position. To say that he was popular with his teammates can be illustrated by the fact that he served the Owl cagers for two years as their captain. This feat has only been done about twice in the history of Rice athletics. Noel was a basketball player of great stamina, he was ever on the job and led the pace for his teammates. Captain Willis's services will be greatly missed next year when graduation will sever his connections with Rice in June.<x_0.5967><y_0.4516><class_Text>\n\n<x_0.5381><y_0.5672>RAY, ROBERT Houston, Texas<x_0.6582><y_0.5984><class_Section-header>\n\n<x_0.3926><y_0.6086>Ray was considered one of the outstanding guards in conference basketball. He was a hard fighter and a level headed player. At T. C. U. Ray won the name of the \"Bull-necked fighting Ray.\" He created a sensation every time he stepped on the floor with his vicious fighting pace. Robert was the lone watchdog of the opponents' goal, his method of breaking up an opponents' attack was marvelous. Ray was truly a guard of guards. As a reward for his untiring brilliant efforts for the Owls, he was elected captain of the OWL cagers for 1925.<x_0.8057><y_0.7906><class_Text>\n\n<x_0.6016><y_0.1844><x_0.7998><y_0.4992><class_Picture>",
+  "elapsed_sec": 5.72429633140564,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 249,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

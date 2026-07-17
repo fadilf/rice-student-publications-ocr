@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.34248602150532,
+        493.2,
+        701.849359139785,
+        999.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        930.4221247311829,
+        504.48,
+        1383.6670967741934,
+        978.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        943.8790537634409,
+        1014.48,
+        1374.3057548387096,
+        1031.28
+      ],
+      "text": "AN ACADEMIC STUDENT'S OPINION OF C. E.'S"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.0977376344086,
+        1256.1599999999999,
+        494.3396129032259,
+        1486.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        673.3752774193548,
+        1282.56,
+        1214.1878021505377,
+        1454.8799999999999
+      ],
+      "text": "Tommy, on the street car track,<br> **Touched the trolley wire.**<br> Sister, on the sidewalk said,<br> \"Oh, what a nice, blue fire!\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        427.6400516129033,
+        1736.16,
+        987.5653161290322,
+        1901.28
+      ],
+      "text": "Ella, in her aeroplane,<br> Looked beneath in dread.<br> Later, on the ground, they found<br> Ella’d lost her head."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1160.9451698924731,
+        1710.0,
+        1389.517935483871,
+        1925.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.2055><x_0.4404><y_0.4164><class_Picture>\n\n<x_0.5576><y_0.2102><x_0.79><y_0.4078><class_Picture>\n\n<x_0.5645><y_0.4227>AN ACADEMIC STUDENT'S OPINION OF C. E.'S<x_0.7852><y_0.4297><class_Caption>\n\n<x_0.2021><y_0.5234><x_0.334><y_0.6195><class_Picture>\n\n<x_0.4258><y_0.5344>Tommy, on the street car track,<br> **Touched the trolley wire.**<br> Sister, on the sidewalk said,<br> \"Oh, what a nice, blue fire!\"<x_0.7031><y_0.6062><class_Text>\n\n<x_0.2998><y_0.7234>Ella, in her aeroplane,<br> Looked beneath in dread.<br> Later, on the ground, they found<br> Ella’d lost her head.<x_0.5869><y_0.7922><class_Text>\n\n<x_0.6758><y_0.7125><x_0.793><y_0.8023><class_Picture>",
+  "elapsed_sec": 1.9280340075492859,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 181,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

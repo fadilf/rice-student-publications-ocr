@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        252.11217582417578,
+        316.8,
+        1440.5373186813185,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        682.582271062271,
+        976.8,
+        1025.2809377289377,
+        1008.72
+      ],
+      "text": "BAYLOR BEATEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.3258901098901,
+        1040.6399999999999,
+        1448.1441758241756,
+        1438.08
+      ],
+      "text": "The initial trial found the Rice team in great form. Baylor, led by speedy Wolfe and hurdling Frazier, came and went away again with 40 points to the Owls' 77. Rice took first in eleven events, including the relay-a beautiful mile stepped off in 3:392/5 by Goss, Coleman, Harlan and Dowell. Lindsey and Goss snatched the sprints from the Bears, running the century and 220-yard dash in 10 and 222/5 seconds, respectively. Whether from loss of form on the journey down or from some other reason the Baylor track men were literally run off their feet by the Owls; while in the field events they were overwhelmingly outclassed. All in all it was one of the best track days Rice has ever experienced."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        269.0813186813187,
+        1614.48,
+        1455.7510329670329,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.132><x_0.8281><y_0.332><class_Picture>\n\n<x_0.4395><y_0.407>BAYLOR BEATEN<x_0.6152><y_0.4203><class_Section-header>\n\n<x_0.2266><y_0.4336>The initial trial found the Rice team in great form. Baylor, led by speedy Wolfe and hurdling Frazier, came and went away again with 40 points to the Owls' 77. Rice took first in eleven events, including the relay-a beautiful mile stepped off in 3:392/5 by Goss, Coleman, Harlan and Dowell. Lindsey and Goss snatched the sprints from the Bears, running the century and 220-yard dash in 10 and 222/5 seconds, respectively. Whether from loss of form on the journey down or from some other reason the Baylor track men were literally run off their feet by the Owls; while in the field events they were overwhelmingly outclassed. All in all it was one of the best track days Rice has ever experienced.<x_0.832><y_0.5992><class_Text>\n\n<x_0.2275><y_0.6727><x_0.8359><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.5782878696918488,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 260,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

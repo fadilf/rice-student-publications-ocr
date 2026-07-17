@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        438.1501468282253,
+        189.35999999999999,
+        1171.7333827512473,
+        388.08000000000004
+      ],
+      "text": "# UAN DYCK STUDIO"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.056290805417,
+        508.08,
+        1208.0223406985033,
+        658.08
+      ],
+      "text": "\"Your photograph represents your personality\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        405.76322736992165,
+        684.48,
+        1188.9023521026372,
+        727.4399999999999
+      ],
+      "text": "That is what we strive to get in our portraits"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        687.880610121169,
+        759.36,
+        914.5890463292945,
+        1048.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        444.0032045616536,
+        1091.28,
+        1162.1733884533144,
+        1130.64
+      ],
+      "text": "851 Kress Building Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        630.7157462580185,
+        1335.1200000000001,
+        975.4608467569492,
+        1387.4399999999998
+      ],
+      "text": "A TOAST"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.0645017818959,
+        1432.56,
+        1280.4051546685673,
+        1666.8
+      ],
+      "text": "_To the Seniors--You are now prepared to take a place among the workers of the world and, by whatever route your ambition may lead you, may you reach ultimate success._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.8204191019245,
+        1711.92,
+        1282.3561739130434,
+        1886.16
+      ],
+      "text": "_To all Undergraduates--Our best wish for you is that you may equal or surpass in every way the splendid class of 1924._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.0686072701355,
+        1940.6399999999999,
+        1337.5700185317178,
+        2008.08
+      ],
+      "text": "SECOND NATIONAL BANK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        483.9990990734141,
+        2036.16,
+        1126.079532430506,
+        2064.48
+      ],
+      "text": "MAIN STREET AND RUSK AVENUE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        583.1108766928011,
+        2111.28,
+        1023.065716322167,
+        2152.56
+      ],
+      "text": "\"Growing With Houston\""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1371.71285531005,
+        2317.44,
+        1444.2907712045617,
+        2349.36
+      ],
+      "text": "[45]"
+    }
+  ],
+  "raw_text": "<x_0.3027><y_0.0789># UAN DYCK STUDIO<x_0.6787><y_0.1617><class_Title>\n\n<x_0.2842><y_0.2117>\"Your photograph represents your personality\"<x_0.6973><y_0.2742><class_Text>\n\n<x_0.2861><y_0.2852>That is what we strive to get in our portraits<x_0.6875><y_0.3031><class_Text>\n\n<x_0.4307><y_0.3164><x_0.5469><y_0.4367><class_Picture>\n\n<x_0.3057><y_0.4547>851 Kress Building Houston, Texas<x_0.6738><y_0.4711><class_Caption>\n\n<x_0.4014><y_0.5563>A TOAST<x_0.5781><y_0.5781><class_Section-header>\n\n<x_0.2432><y_0.5969>_To the Seniors--You are now prepared to take a place among the workers of the world and, by whatever route your ambition may lead you, may you reach ultimate success._<x_0.7344><y_0.6945><class_Text>\n\n<x_0.2441><y_0.7133>_To all Undergraduates--Our best wish for you is that you may equal or surpass in every way the splendid class of 1924._<x_0.7354><y_0.7859><class_Text>\n\n<x_0.2227><y_0.8086>SECOND NATIONAL BANK<x_0.7637><y_0.8367><class_Text>\n\n<x_0.3262><y_0.8484>MAIN STREET AND RUSK AVENUE<x_0.6553><y_0.8602><class_Text>\n\n<x_0.377><y_0.8797>\"Growing With Houston\"<x_0.6025><y_0.8969><class_Text>\n\n<x_0.7812><y_0.9656>[45]<x_0.8184><y_0.9789><class_Page-footer>",
+  "elapsed_sec": 1.8003033101558685,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 363,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

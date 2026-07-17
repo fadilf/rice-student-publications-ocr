@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        269.6611624309392,
+        408.72,
+        580.3069790055249,
+        1087.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1092.9116022099447,
+        427.44,
+        1393.9960839779005,
+        1096.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.6124552486188,
+        1143.8400000000001,
+        582.2582718232044,
+        1816.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1092.9116022099447,
+        1158.72,
+        1388.3373348066298,
+        1813.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        605.0883977900553,
+        414.47999999999996,
+        1070.081476243094,
+        678.72
+      ],
+      "text": "McFARLAND,-crack c ent er, once upon a time played with the Brownwood high school, but his work with the gray and blue for three years has eclipsed all his high school activities. As defensive cen ter Mas could not be beat. He was chosen to lead the 1919 eleven by the teammates who played along side him during the 1918 season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        603.1371049723757,
+        825.12,
+        1072.0327690607733,
+        1085.52
+      ],
+      "text": "HEATH,-half back of talent, played with the high school team of Corpus Christi before he put on a Rice jersey. During 1917 he showed his speed in the bakefield, and in 1918 he was the regular for his position. In addition to Heath's ability to wend his way down the field with the ball under his arm, he is a kicker of merit."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        608.9909834254142,
+        1156.8,
+        1073.788932596685,
+        1421.28
+      ],
+      "text": "VILBIG,-left guard was his place and he did his job well. Though possessing a marked ability in getting black eyes in the games and out, Vilbig was a hard man to go through and his quickness and strength splattered many an opposing play. Vee Bee they called him but he was the king bee in the guard position."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        608.9909834254142,
+        1548.72,
+        1075.7402254143647,
+        1814.8799999999999
+      ],
+      "text": "POLLARD,-the husky right tackle, was one of the bright lights on the eleven of Jasper hich school before he journeyed down to Rice. His defensive work was as good as could be asked, for he seldom failed to get his man when the play was put through in his direction. With more experience Pollard should be a regulation battering ram."
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1703><x_0.3623><y_0.4531><class_Picture>\n\n<x_0.625><y_0.1781><x_0.7793><y_0.457><class_Picture>\n\n<x_0.2041><y_0.4766><x_0.3633><y_0.757><class_Picture>\n\n<x_0.625><y_0.4828><x_0.7764><y_0.7555><class_Picture>\n\n<x_0.375><y_0.1727>McFARLAND,-crack c ent er, once upon a time played with the Brownwood high school, but his work with the gray and blue for three years has eclipsed all his high school activities. As defensive cen ter Mas could not be beat. He was chosen to lead the 1919 eleven by the teammates who played along side him during the 1918 season.<x_0.6133><y_0.2828><class_Text>\n\n<x_0.374><y_0.3438>HEATH,-half back of talent, played with the high school team of Corpus Christi before he put on a Rice jersey. During 1917 he showed his speed in the bakefield, and in 1918 he was the regular for his position. In addition to Heath's ability to wend his way down the field with the ball under his arm, he is a kicker of merit.<x_0.6143><y_0.4523><class_Text>\n\n<x_0.377><y_0.482>VILBIG,-left guard was his place and he did his job well. Though possessing a marked ability in getting black eyes in the games and out, Vilbig was a hard man to go through and his quickness and strength splattered many an opposing play. Vee Bee they called him but he was the king bee in the guard position.<x_0.6152><y_0.5922><class_Text>\n\n<x_0.377><y_0.6453>POLLARD,-the husky right tackle, was one of the bright lights on the eleven of Jasper hich school before he journeyed down to Rice. His defensive work was as good as could be asked, for he seldom failed to get his man when the play was put through in his direction. With more experience Pollard should be a regulation battering ram.<x_0.6162><y_0.7562><class_Text>",
+  "elapsed_sec": 2.802492618560791,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 150,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

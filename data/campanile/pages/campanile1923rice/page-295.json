@@ -1,0 +1,98 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        305.5509600556715,
+        581.28,
+        1240.5846357689632,
+        693.84
+      ],
+      "text": "\"In the spring a young man's fancy lightly turns to thoughts of love,\" were the immortal words uttered by Tennyson-or was it Horatio Alger?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.6009419624217,
+        699.36,
+        1242.534653862213,
+        1123.2
+      ],
+      "text": "It seems rather late in the season for the Campanile to try to show where such a great man might have been wrong, but self-evident facts cause it to be thus. Dumb Dub has lost his title of the Boy Lover and now the boy who runs the Bugs Lab reigns supreme in his stead. Day after day, week after week and ad infinitum we are forced to view his puerile love-making and with much disgust to watch his childish affections perpetrated upon the sweet young thing from up in the piney woods. As there are exceptions to every rule, we are forced to admit that Tennyson was wrong, because this imbecile's thoughts turn constantly to love-be it winter, spring, or what not."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.5509600556715,
+        1128.72,
+        1242.534653862213,
+        1318.0800000000002
+      ],
+      "text": "We wonder if the joke printed in the Thresher about the remark made by the Chem. Assistant to another of the sweet young things can in any way apply to this case. All who do not think it will, will signify by raising their left hands and will receive a last year's straw hat as a gift of appreciation from the Editor."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.5509600556715,
+        1323.84,
+        1244.4846719554628,
+        1552.5600000000002
+      ],
+      "text": "This example of school spirit who is so wrapped up in his work that he doesn't have time to see any of the basketball games, yet spends hours cooing sweet nothing into his beloved's ear, while we sit and view sights which would make us blush, even when seen in the parlor with the shades lowered and the lamp burning low."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.5509600556715,
+        1558.08,
+        1244.4846719554628,
+        1710.0
+      ],
+      "text": "We see, after looking up his record, that we will be forced to endure such indoor sports for two years at the least, so we now start praying in those beautiful words of Hic Jacet, the great Swedish poet,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        471.30249798190675,
+        1734.48,
+        1111.1034343771748,
+        1768.0800000000002
+      ],
+      "text": "\"Oh, Father Tibur, to whom the Romans pray,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        469.35247988865694,
+        1773.84,
+        1109.153416283925,
+        1807.44
+      ],
+      "text": "\"Come and take this D-NED pest away.\""
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.2422>\"In the spring a young man's fancy lightly turns to thoughts of love,\" were the immortal words uttered by Tennyson-or was it Horatio Alger?<x_0.7041><y_0.2891><class_Text>\n\n<x_0.2236><y_0.2914>It seems rather late in the season for the Campanile to try to show where such a great man might have been wrong, but self-evident facts cause it to be thus. Dumb Dub has lost his title of the Boy Lover and now the boy who runs the Bugs Lab reigns supreme in his stead. Day after day, week after week and ad infinitum we are forced to view his puerile love-making and with much disgust to watch his childish affections perpetrated upon the sweet young thing from up in the piney woods. As there are exceptions to every rule, we are forced to admit that Tennyson was wrong, because this imbecile's thoughts turn constantly to love-be it winter, spring, or what not.<x_0.7051><y_0.468><class_Text>\n\n<x_0.2246><y_0.4703>We wonder if the joke printed in the Thresher about the remark made by the Chem. Assistant to another of the sweet young things can in any way apply to this case. All who do not think it will, will signify by raising their left hands and will receive a last year's straw hat as a gift of appreciation from the Editor.<x_0.7051><y_0.5492><class_Text>\n\n<x_0.2246><y_0.5516>This example of school spirit who is so wrapped up in his work that he doesn't have time to see any of the basketball games, yet spends hours cooing sweet nothing into his beloved's ear, while we sit and view sights which would make us blush, even when seen in the parlor with the shades lowered and the lamp burning low.<x_0.7061><y_0.6469><class_Text>\n\n<x_0.2246><y_0.6492>We see, after looking up his record, that we will be forced to endure such indoor sports for two years at the least, so we now start praying in those beautiful words of Hic Jacet, the great Swedish poet,<x_0.7061><y_0.7125><class_Text>\n\n<x_0.3096><y_0.7227>\"Oh, Father Tibur, to whom the Romans pray,<x_0.6377><y_0.7367><class_Text>\n\n<x_0.3086><y_0.7391>\"Come and take this D-NED pest away.\"<x_0.6367><y_0.7531><class_Text>",
+  "elapsed_sec": 1.4006578624248505,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 295,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

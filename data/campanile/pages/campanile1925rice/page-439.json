@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        196.53548486140724,
+        163.20000000000002,
+        1070.8116105188344,
+        234.48
+      ],
+      "text": "The Young Men of Today—"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        335.5849779673063,
+        258.72,
+        1219.2220793176973,
+        322.56
+      ],
+      "text": "DEMAND CORRECT STYLE, FINE TAILORING AND EXCLUSIVE FABRICS - THEY FIND ALL THREE IN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        552.8376221748401,
+        352.56,
+        1002.1644554371001,
+        388.08000000000004
+      ],
+      "text": "KUPENHEIMER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        569.8043906183368,
+        408.72,
+        985.0026666666665,
+        433.2
+      ],
+      "text": "-- GOOD CLOTHES--"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        413.78812906894103,
+        461.28000000000003,
+        1146.8695380241647,
+        515.52
+      ],
+      "text": "LEOPOLD & PRICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        415.54331201137165,
+        538.08,
+        1141.2139485429993,
+        586.8
+      ],
+      "text": "THE HOUSE OF KUPPENHEIMER GOOD CLOTHES FOR IS YEARS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.6972736318408,
+        815.52,
+        1310.6866126510306,
+        916.8000000000001
+      ],
+      "text": "CHAS. PARKER MUSIC CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.23213304904056,
+        956.16,
+        1110.7907775408669,
+        993.84
+      ],
+      "text": "STATE AGENTS ... HOLTON BAND INSTRUMENTS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        227.15367619047618,
+        1021.9200000000001,
+        686.0365054726368,
+        1126.8
+      ],
+      "text": "EVERYTHING FOR THE<br> BAND & ORCHESTRA"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        861.3597793887704,
+        1020.0,
+        1318.2924054015637,
+        1121.28
+      ],
+      "text": "908 CAPITOL AVENUE Houston ~ Texas."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        185.22430589907606,
+        1248.72,
+        1371.7279749822317,
+        2204.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1312.636815920398,
+        2272.56,
+        1398.250739445629,
+        2304.48
+      ],
+      "text": "[ 103 ]"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.068>The Young Men of Today—<x_0.626><y_0.0977><class_Title>\n\n<x_0.249><y_0.1078>DEMAND CORRECT STYLE, FINE TAILORING AND EXCLUSIVE FABRICS - THEY FIND ALL THREE IN<x_0.7021><y_0.1344><class_Text>\n\n<x_0.3604><y_0.1469>KUPENHEIMER<x_0.5908><y_0.1617><class_Section-header>\n\n<x_0.3691><y_0.1703>-- GOOD CLOTHES--<x_0.582><y_0.1805><class_Text>\n\n<x_0.2891><y_0.1922>LEOPOLD & PRICE<x_0.665><y_0.2148><class_Section-header>\n\n<x_0.29><y_0.2242>THE HOUSE OF KUPPENHEIMER GOOD CLOTHES FOR IS YEARS<x_0.6621><y_0.2445><class_Text>\n\n<x_0.1865><y_0.3398>CHAS. PARKER MUSIC CO.<x_0.749><y_0.382><class_Caption>\n\n<x_0.2842><y_0.3984>STATE AGENTS ... HOLTON BAND INSTRUMENTS<x_0.6465><y_0.4141><class_Caption>\n\n<x_0.1934><y_0.4258>EVERYTHING FOR THE<br> BAND & ORCHESTRA<x_0.4287><y_0.4695><class_Caption>\n\n<x_0.5186><y_0.425>908 CAPITOL AVENUE Houston ~ Texas.<x_0.7529><y_0.4672><class_Caption>\n\n<x_0.1719><y_0.5203><x_0.7803><y_0.9187><class_Picture>\n\n<x_0.75><y_0.9469>[ 103 ]<x_0.7939><y_0.9602><class_Page-footer>",
+  "elapsed_sec": 2.691318094730377,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 439,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

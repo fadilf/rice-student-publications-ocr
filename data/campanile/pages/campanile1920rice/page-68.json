@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        255.59605364431482,
+        408.72,
+        1312.424284548105,
+        586.8
+      ],
+      "text": "COUPUs that never go together."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.7453714285714,
+        596.16,
+        1306.7686250728864,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1703>COUPUs that never go together.<x_0.7607><y_0.2445><class_Title>\n\n<x_0.2158><y_0.2484><x_0.7578><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.1409987807273865,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 68,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

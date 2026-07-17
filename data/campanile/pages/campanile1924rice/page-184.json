@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.65966072701355,
+        277.44,
+        1425.1707826086954,
+        1230.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        422.93219672131147,
+        1306.8,
+        1223.240290805417,
+        1342.56
+      ],
+      "text": "J. I. Campbell ..... Editor-in-Chief"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        424.8832159657876,
+        1366.8,
+        1225.191310049893,
+        1402.5600000000002
+      ],
+      "text": "Lindsay Blayney, Jr. ..... Business Manager"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        590.7198517462581,
+        1488.7199999999998,
+        1025.0167355666429,
+        1514.8799999999999
+      ],
+      "text": "EDITORIAL ASSOCIATES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        426.8342352102637,
+        1548.72,
+        1225.191310049893,
+        1576.8000000000002
+      ],
+      "text": "SYBILMARIE DENNISTON ..... Associate Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        428.78525445473986,
+        1608.72,
+        1225.191310049893,
+        1635.1200000000001
+      ],
+      "text": "RUTH YOUNG ..... Art Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        428.78525445473986,
+        1668.72,
+        1225.191310049893,
+        1702.5600000000002
+      ],
+      "text": "P. Lee Harris ..... Sports Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        428.78525445473986,
+        1726.8000000000002,
+        1225.191310049893,
+        1760.64
+      ],
+      "text": "Chauncy Stewart ..... Campus Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        428.78525445473986,
+        1788.7199999999998,
+        1225.191310049893,
+        1820.64
+      ],
+      "text": "HAZEL CANNAN ..... Society Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        430.54117177476843,
+        1848.72,
+        1225.191310049893,
+        1880.6399999999999
+      ],
+      "text": "Harry Gibbon ..... Staff Photographer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        626.8137077690662,
+        1968.72,
+        1028.9187740555951,
+        1993.2
+      ],
+      "text": "BUSINESS ASSOCIATES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        430.54117177476843,
+        2028.72,
+        748.752410548824,
+        2053.2000000000003
+      ],
+      "text": "Lovett Abercrombe"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        950.6829023521026,
+        2026.8000000000002,
+        1225.191310049893,
+        2051.28
+      ],
+      "text": "Ben H. Mitchell"
+    }
+  ],
+  "raw_text": "<x_0.1943><y_0.1156><x_0.8086><y_0.5125><class_Picture>\n\n<x_0.2949><y_0.5445>J. I. Campbell ..... Editor-in-Chief<x_0.7051><y_0.5594><class_List-item>\n\n<x_0.2959><y_0.5695>Lindsay Blayney, Jr. ..... Business Manager<x_0.7061><y_0.5844><class_List-item>\n\n<x_0.3809><y_0.6203>EDITORIAL ASSOCIATES<x_0.6035><y_0.6312><class_Section-header>\n\n<x_0.2969><y_0.6453>SYBILMARIE DENNISTON ..... Associate Editor<x_0.7061><y_0.657><class_List-item>\n\n<x_0.2979><y_0.6703>RUTH YOUNG ..... Art Editor<x_0.7061><y_0.6813><class_List-item>\n\n<x_0.2979><y_0.6953>P. Lee Harris ..... Sports Editor<x_0.7061><y_0.7094><class_List-item>\n\n<x_0.2979><y_0.7195>Chauncy Stewart ..... Campus Editor<x_0.7061><y_0.7336><class_List-item>\n\n<x_0.2979><y_0.7453>HAZEL CANNAN ..... Society Editor<x_0.7061><y_0.7586><class_List-item>\n\n<x_0.2988><y_0.7703>Harry Gibbon ..... Staff Photographer<x_0.7061><y_0.7836><class_List-item>\n\n<x_0.3994><y_0.8203>BUSINESS ASSOCIATES<x_0.6055><y_0.8305><class_Section-header>\n\n<x_0.2988><y_0.8453>Lovett Abercrombe<x_0.4619><y_0.8555><class_Text>\n\n<x_0.5654><y_0.8445>Ben H. Mitchell<x_0.7061><y_0.8547><class_Text>",
+  "elapsed_sec": 1.3993821144104004,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 184,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

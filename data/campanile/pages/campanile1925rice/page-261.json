@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        447.9166862828713,
+        133.2,
+        943.0732963752665,
+        181.92000000000002
+      ],
+      "text": "# CHOPANIE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        379.46455152807397,
+        395.52,
+        520.4642479033405,
+        423.84000000000003
+      ],
+      "text": "MORRIS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        103.3157685856432,
+        451.92,
+        811.8246163468373,
+        918.7199999999999
+      ],
+      "text": "Dick Morris, a graduate of the Freshmen squad of '27, proved to be something of a surprise. Rather slight in stature and meager in experience, this lad had practically earned a first string berth by the end of the season. With an aptitude to learn, his progress was logical as well as astounding. His play in the S. M. U. contest was his best individual performance of the year and contributed much to the winning of the game. Young athletically, and with the possibilities of development, his future is perhaps a brilliant one."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        885.9323405828003,
+        388.08000000000004,
+        1278.313238379531,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        983.247483724236,
+        806.16,
+        1173.587322814499,
+        858.72
+      ],
+      "text": "DICK MORRIS Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        107.02115479744137,
+        982.56,
+        573.7047971570718,
+        1558.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        644.1071351812367,
+        1194.48,
+        750.7832540156361,
+        1316.16
+      ],
+      "text": "R"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        813.5797992892678,
+        1061.28,
+        1284.1638481876332,
+        1560.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        849.8535800995026,
+        1625.52,
+        1019.3262442075338,
+        1651.92
+      ],
+      "text": "BLOXSOM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        581.3105899076048,
+        1683.84,
+        1287.8692343994314,
+        2109.36
+      ],
+      "text": "Dan Bloxsom, one of the athletic lot of athletic brothers, finished his senior year by lettering in his second sport. With no previous experience in basketball, he stepped into the vacant position of running guard and filled the gap perfectly. Excelling at the \"spot pass\" around which the system of play was moulded, Bloxsom earned the position of regular. During the season he was changed to forward and floor man where he performed capably. His work was the redeeming feature of the A. and M. game."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.26597185501062,
+        1661.2800000000002,
+        518.5140446339731,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        225.20347292110873,
+        2058.72,
+        413.78812906894103,
+        2111.28
+      ],
+      "text": "DAN BLOXSOM Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3066><y_0.0555># CHOPANIE<x_0.5605><y_0.0758><class_Title>\n\n<x_0.2715><y_0.1648>MORRIS<x_0.3438><y_0.1766><class_Section-header>\n\n<x_0.1299><y_0.1883>Dick Morris, a graduate of the Freshmen squad of '27, proved to be something of a surprise. Rather slight in stature and meager in experience, this lad had practically earned a first string berth by the end of the season. With an aptitude to learn, his progress was logical as well as astounding. His play in the S. M. U. contest was his best individual performance of the year and contributed much to the winning of the game. Young athletically, and with the possibilities of development, his future is perhaps a brilliant one.<x_0.4932><y_0.3828><class_Text>\n\n<x_0.5312><y_0.1617><x_0.7324><y_0.332><class_Picture>\n\n<x_0.5811><y_0.3359>DICK MORRIS Houston, Texas<x_0.6787><y_0.3578><class_Caption>\n\n<x_0.1318><y_0.4094><x_0.3711><y_0.6492><class_Picture>\n\n<x_0.4072><y_0.4977>R<x_0.4619><y_0.5484><class_Caption>\n\n<x_0.4941><y_0.4422><x_0.7354><y_0.65><class_Picture>\n\n<x_0.5127><y_0.6773>BLOXSOM<x_0.5996><y_0.6883><class_Section-header>\n\n<x_0.375><y_0.7016>Dan Bloxsom, one of the athletic lot of athletic brothers, finished his senior year by lettering in his second sport. With no previous experience in basketball, he stepped into the vacant position of running guard and filled the gap perfectly. Excelling at the \"spot pass\" around which the system of play was moulded, Bloxsom earned the position of regular. During the season he was changed to forward and floor man where he performed capably. His work was the redeeming feature of the A. and M. game.<x_0.7373><y_0.8789><class_Text>\n\n<x_0.1309><y_0.6922><x_0.3428><y_0.8539><class_Picture>\n\n<x_0.1924><y_0.8578>DAN BLOXSOM Houston, Texas<x_0.2891><y_0.8797><class_Caption>",
+  "elapsed_sec": 3.3109081983566284,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 261,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

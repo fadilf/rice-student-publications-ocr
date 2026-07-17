@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.97617324840763,
+        337.44,
+        1003.710858598726,
+        2107.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1047.5895847133756,
+        534.48,
+        1415.1958012738853,
+        583.1999999999999
+      ],
+      "text": "WERNER, WINIFRED LOUISE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.328458598726,
+        705.12,
+        1373.2672407643313,
+        751.9200000000001
+      ],
+      "text": "WHITE, CLOYES JOHNSON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1032.3782929936308,
+        810.0,
+        1426.5067617834393,
+        856.8
+      ],
+      "text": "WHITEHURST, TROY NEWTON Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1085.6178140127388,
+        956.16,
+        1375.217406369427,
+        1003.1999999999999
+      ],
+      "text": "WHITESIDES, HUGH L. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1030.4281273885351,
+        1100.64,
+        1361.7612636942674,
+        1145.52
+      ],
+      "text": "WILKINS, WERNER G. JR. Fort Worth, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1135.1520203821656,
+        1207.44,
+        1424.7516127388535,
+        1252.5600000000002
+      ],
+      "text": "WILLIAMS, MURIEL C. Bellaire, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1051.4899159235667,
+        1331.28,
+        1401.7396585987262,
+        1378.0800000000002
+      ],
+      "text": "WILLIAMS, WILLIE AMALIE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1028.4779617834395,
+        1477.44,
+        1344.599806369427,
+        1522.56
+      ],
+      "text": "WILLIS, NOEL CHARLES Hydro, Okla."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1119.9407286624203,
+        1582.56,
+        1422.8014471337578,
+        1629.36
+      ],
+      "text": "WITT, ARTHUR LEWIS Gainesville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1137.102185987261,
+        1708.08,
+        1312.2270573248406,
+        1753.2
+      ],
+      "text": "ZUBER, MAX Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1026.7228127388535,
+        1852.5600000000002,
+        1327.6333656050956,
+        1899.36
+      ],
+      "text": "WOLF, VIVIAN MERLIN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1104.7294369426752,
+        1957.44,
+        1420.8512815286624,
+        2004.48
+      ],
+      "text": "WOLF, MARION LUCILE Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1406><x_0.5898><y_0.8781><class_Picture>\n\n<x_0.6123><y_0.2227>WERNER, WINIFRED LOUISE Houston, Texas<x_0.8008><y_0.243><class_Text>\n\n<x_0.6055><y_0.2938>WHITE, CLOYES JOHNSON Houston, Texas<x_0.7793><y_0.3133><class_Text>\n\n<x_0.6045><y_0.3375>WHITEHURST, TROY NEWTON Beaumont, Texas<x_0.8066><y_0.357><class_Text>\n\n<x_0.6318><y_0.3984>WHITESIDES, HUGH L. Houston, Texas<x_0.7803><y_0.418><class_Text>\n\n<x_0.6035><y_0.4586>WILKINS, WERNER G. JR. Fort Worth, Texas<x_0.7734><y_0.4773><class_Text>\n\n<x_0.6572><y_0.5031>WILLIAMS, MURIEL C. Bellaire, Texas<x_0.8057><y_0.5219><class_Text>\n\n<x_0.6143><y_0.5547>WILLIAMS, WILLIE AMALIE Houston, Texas<x_0.7939><y_0.5742><class_Text>\n\n<x_0.6025><y_0.6156>WILLIS, NOEL CHARLES Hydro, Okla.<x_0.7646><y_0.6344><class_Text>\n\n<x_0.6494><y_0.6594>WITT, ARTHUR LEWIS Gainesville, Texas<x_0.8047><y_0.6789><class_Text>\n\n<x_0.6582><y_0.7117>ZUBER, MAX Houston, Texas<x_0.748><y_0.7305><class_Text>\n\n<x_0.6016><y_0.7719>WOLF, VIVIAN MERLIN Houston, Texas<x_0.7559><y_0.7914><class_Text>\n\n<x_0.6416><y_0.8156>WOLF, MARION LUCILE Houston, Texas<x_0.8037><y_0.8352><class_Text>",
+  "elapsed_sec": 1.710947424173355,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 130,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

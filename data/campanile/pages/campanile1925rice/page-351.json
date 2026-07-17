@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        434.6553040511727,
+        652.56,
+        1173.587322814499,
+        716.16
+      ],
+      "text": "BAKER, BOTTS, PARKER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        764.2396565742715,
+        763.2,
+        842.2477873489696,
+        785.52
+      ],
+      "text": "AND"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        646.0573384506041,
+        830.6400000000001,
+        960.2350851457,
+        881.2800000000001
+      ],
+      "text": "GARWOOD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        743.1774612651031,
+        1061.28,
+        863.114962331201,
+        1094.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        604.127968159204,
+        1273.1999999999998,
+        996.5088659559345,
+        1329.36
+      ],
+      "text": "Attorneys at Law"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        739.4720750533049,
+        1505.52,
+        861.3597793887704,
+        1541.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        573.7047971570718,
+        1736.16,
+        1024.9818336886995,
+        1762.5600000000002
+      ],
+      "text": "COMMERCIAL BANK BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        674.7253265103056,
+        1809.3600000000001,
+        927.8617108742003,
+        1839.36
+      ],
+      "text": "HOUSTON, Texas"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1352.6159829424305,
+        2296.7999999999997,
+        1423.0183209665956,
+        2328.7200000000003
+      ],
+      "text": "[17]"
+    }
+  ],
+  "raw_text": "<x_0.2998><y_0.2719>BAKER, BOTTS, PARKER<x_0.6787><y_0.2984><class_Caption>\n\n<x_0.4688><y_0.318>AND<x_0.5088><y_0.3273><class_Caption>\n\n<x_0.4082><y_0.3461>GARWOOD<x_0.5693><y_0.3672><class_Caption>\n\n<x_0.458><y_0.4422><x_0.5195><y_0.4562><class_Picture>\n\n<x_0.3867><y_0.5305>Attorneys at Law<x_0.5879><y_0.5539><class_Caption>\n\n<x_0.4561><y_0.6273><x_0.5186><y_0.6422><class_Picture>\n\n<x_0.3711><y_0.7234>COMMERCIAL BANK BUILDING<x_0.6025><y_0.7344><class_Caption>\n\n<x_0.4229><y_0.7539>HOUSTON, Texas<x_0.5527><y_0.7664><class_Caption>\n\n<x_0.7705><y_0.957>[17]<x_0.8066><y_0.9703><class_Page-footer>",
+  "elapsed_sec": 2.6804131269454956,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 351,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

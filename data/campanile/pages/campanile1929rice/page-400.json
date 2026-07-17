@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        322.90275295755043,
+        223.2,
+        827.8671176061239,
+        284.88
+      ],
+      "text": "At these hotels"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        492.4599526791927,
+        322.56,
+        1246.9797355601947,
+        414.47999999999996
+      ],
+      "text": "You'll enjoy the convenience of hotel living plus the comforts and hospitality of a home."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        747.8688990953375,
+        474.47999999999996,
+        997.4243173277662,
+        504.48
+      ],
+      "text": "THE WARWICK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        620.0668670842032,
+        534.48,
+        1121.323997216423,
+        568.08
+      ],
+      "text": "The South’s Finest Apartment Hotel"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        561.1413500347948,
+        584.88,
+        1184.151866388309,
+        948.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        284.85481976339594,
+        973.2,
+        515.2887125956854,
+        1005.12
+      ],
+      "text": "SAM HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        263.7821183020181,
+        1018.08,
+        536.3614140570634,
+        1143.8400000000001
+      ],
+      "text": "San Jacinto and Prairie HOUSTON, TEXAS 200 Rooms, 200 Baths Every Room with Fan"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        261.8309422407794,
+        1166.16,
+        574.4093472512179,
+        1636.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1239.3701489213638,
+        974.88,
+        1447.1703994432844,
+        1003.1999999999999
+      ],
+      "text": "BEN MILAM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1172.6399276270008,
+        1021.9200000000001,
+        1513.900620737648,
+        1173.84
+      ],
+      "text": "Texas and Crawford HOUSTON, TTEXAS 250 Rooms, 350 Baths Ceiling Fans and Circulating Ice Water in Each Room"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        732.6497258176759,
+        1348.08,
+        1018.3019011830202,
+        1458.72
+      ],
+      "text": "LA SALLE HOTEL BEAUMONT, TEXAS 150 Rooms,250 Baths"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        713.5282004175365,
+        1496.1599999999999,
+        1029.8138399443285,
+        1876.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1165.0303409881697,
+        1194.48,
+        1525.2174418928323,
+        1638.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        517.2398886569242,
+        1966.8,
+        1235.6629144050105,
+        2083.2
+      ],
+      "text": "Operation of O'Leary, Mickelson & Hall"
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.093>At these hotels<x_0.4922><y_0.1187><class_Section-header>\n\n<x_0.3203><y_0.1344>You'll enjoy the convenience of hotel living plus the comforts and hospitality of a home.<x_0.707><y_0.1727><class_Text>\n\n<x_0.4512><y_0.1977>THE WARWICK<x_0.5791><y_0.2102><class_Caption>\n\n<x_0.3857><y_0.2227>The South’s Finest Apartment Hotel<x_0.6426><y_0.2367><class_Caption>\n\n<x_0.3555><y_0.2437><x_0.6748><y_0.3953><class_Picture>\n\n<x_0.2139><y_0.4055>SAM HOUSTON<x_0.332><y_0.4188><class_Caption>\n\n<x_0.2031><y_0.4242>San Jacinto and Prairie HOUSTON, TEXAS 200 Rooms, 200 Baths Every Room with Fan<x_0.3428><y_0.4766><class_Caption>\n\n<x_0.2021><y_0.4859><x_0.3623><y_0.682><class_Picture>\n\n<x_0.7031><y_0.4062>BEN MILAM<x_0.8096><y_0.418><class_Caption>\n\n<x_0.6689><y_0.4258>Texas and Crawford HOUSTON, TTEXAS 250 Rooms, 350 Baths Ceiling Fans and Circulating Ice Water in Each Room<x_0.8438><y_0.4891><class_Caption>\n\n<x_0.4434><y_0.5617>LA SALLE HOTEL BEAUMONT, TEXAS 150 Rooms,250 Baths<x_0.5898><y_0.6078><class_Caption>\n\n<x_0.4336><y_0.6234><x_0.5957><y_0.782><class_Picture>\n\n<x_0.665><y_0.4977><x_0.8496><y_0.6828><class_Picture>\n\n<x_0.333><y_0.8195>Operation of O'Leary, Mickelson & Hall<x_0.7012><y_0.868><class_Caption>",
+  "elapsed_sec": 1.882792443037033,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 400,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

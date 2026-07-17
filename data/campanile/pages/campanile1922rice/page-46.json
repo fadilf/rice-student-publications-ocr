@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        330.29156062767476,
+        266.15999999999997,
+        600.9263246790299,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        785.7072342368045,
+        494.88,
+        1315.4645409415123,
+        573.84
+      ],
+      "text": "MARGARET OUTHWAITE BLACKWELL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        658.0971868758916,
+        594.48,
+        1443.2697106990015,
+        729.36
+      ],
+      "text": "Candidate for B. A. degree; P. A. L. S., '18-'22, President, '21-'22, Vice President, '19-'20; Woman's Council, '18'-19; Y. W. C. A., '16-'22; Tennis Club, '18\"'22; Les Hiboux, '21\"'22; Writing Club, '20-'22, Secretary-Treasurer, '20\"'22: Dramatic Club, '22."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        869.609864764622,
+        933.84,
+        1227.8545848787444,
+        1012.56
+      ],
+      "text": "AUGUSTA UGLOW BREED Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        656.1459629101283,
+        1035.1200000000001,
+        1445.0258122681885,
+        1141.92
+      ],
+      "text": "Candidate for B.A. degree; E. B. L. S. '18-’22, Vice Presi­ dent, '21'-'22; Y. W.C.A., '20'-'22: Tennis Club, \"19\"'22, Presi­ dent, ’20-'21; Dramatic Club, ’21'-'12; Sigma Beta, ’21-'23, President, ’22."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        858.2927657631953,
+        1393.2,
+        1233.5131343794578,
+        1470.0
+      ],
+      "text": "FRANTZ PHILIP BROGNIEZ Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        682.8777312410842,
+        1494.48,
+        1043.07367532097,
+        1520.64
+      ],
+      "text": "Candidate for B. Ae degree,"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        903.9514065620542,
+        1775.52,
+        1189.8057175463623,
+        1854.48
+      ],
+      "text": "ILA CLOYCE BROWN Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        660.0484108416547,
+        1874.88,
+        1443.2697106990015,
+        1985.52
+      ],
+      "text": "Candidate for B. ae degree; E. B L. S., ’19-'22, president, '21 '22; Y.. W. C. A,, '18'22, Cabinet, ’20-21; Les Hiboux, ’19-21; Architectural Society, ’20-’22, vice President, ’20-121; May Queen, ’22."
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.1109><x_0.3867><y_0.8758><class_Picture>\n\n<x_0.4814><y_0.2062>MARGARET OUTHWAITE BLACKWELL Houston, Texas<x_0.7529><y_0.2391><class_Section-header>\n\n<x_0.416><y_0.2477>Candidate for B. A. degree; P. A. L. S., '18-'22, President, '21-'22, Vice President, '19-'20; Woman's Council, '18'-19; Y. W. C. A., '16-'22; Tennis Club, '18\"'22; Les Hiboux, '21\"'22; Writing Club, '20-'22, Secretary-Treasurer, '20\"'22: Dramatic Club, '22.<x_0.8184><y_0.3039><class_Text>\n\n<x_0.5244><y_0.3891>AUGUSTA UGLOW BREED Houston, Texas<x_0.708><y_0.4219><class_Section-header>\n\n<x_0.415><y_0.4313>Candidate for B.A. degree; E. B. L. S. '18-’22, Vice Presi­ dent, '21'-'22; Y. W.C.A., '20'-'22: Tennis Club, \"19\"'22, Presi­ dent, ’20-'21; Dramatic Club, ’21'-'12; Sigma Beta, ’21-'23, President, ’22.<x_0.8193><y_0.4758><class_Text>\n\n<x_0.5186><y_0.5805>FRANTZ PHILIP BROGNIEZ Houston, Texas<x_0.7109><y_0.6125><class_Section-header>\n\n<x_0.4287><y_0.6227>Candidate for B. Ae degree,<x_0.6133><y_0.6336><class_Text>\n\n<x_0.542><y_0.7398>ILA CLOYCE BROWN Galveston, Texas<x_0.6885><y_0.7727><class_Section-header>\n\n<x_0.417><y_0.7812>Candidate for B. ae degree; E. B L. S., ’19-'22, president, '21 '22; Y.. W. C. A,, '18'22, Cabinet, ’20-21; Les Hiboux, ’19-21; Architectural Society, ’20-’22, vice President, ’20-121; May Queen, ’22.<x_0.8184><y_0.8273><class_Text>",
+  "elapsed_sec": 1.4139283895492554,
+  "image_size": [
+    1644,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 46,
+  "render_size": [
+    1644,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

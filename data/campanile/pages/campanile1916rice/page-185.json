@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        182.43661914008325,
+        341.28,
+        1396.166527600555,
+        459.35999999999996
+      ],
+      "text": "Eganhouse Optical Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        977.0199289875172,
+        480.0,
+        1402.0205303744797,
+        511.91999999999996
+      ],
+      "text": "1017 TEXAS AVENUE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        775.0568332871012,
+        733.1999999999999,
+        1403.7767312066576,
+        909.36
+      ],
+      "text": "_Best in Houston_\nASK ANYONE"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        64.1857631067961,
+        1308.72,
+        1520.0762529819694,
+        1539.36
+      ],
+      "text": "Texas Blue Print & Supply\nCompany"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        264.19752454923713,
+        1604.8799999999999,
+        1331.3822302357837,
+        1726.8000000000002
+      ],
+      "text": "CIVIL ENGINEERS’\nAND SURVEYORS’ INSTRUMENTS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        264.19752454923713,
+        1826.16,
+        1333.3335644937586,
+        1950.0
+      ],
+      "text": "ARCHITECTS’ and DRAUGHTSMEN’S\nMATERIALS AND SUPPLIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        250.92845159500695,
+        2026.8000000000002,
+        1350.505305963939,
+        2064.48
+      ],
+      "text": "Blue and Black Print Papers, Detail, Drawing and Tracing Papers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        626.3651628294035,
+        2103.84,
+        973.1172604715673,
+        2124.48
+      ],
+      "text": "_MAPS OF ALL COUNTIES_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        79.40617031900136,
+        2167.44,
+        462.45308515950074,
+        2263.2
+      ],
+      "text": "1915 Main Street\nDALLAS, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1091.3681165048545,
+        2169.36,
+        1527.6864565880721,
+        2261.28
+      ],
+      "text": "514 FANNIN STREET\nHOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1602><y_0.1422>Eganhouse Optical Co.<x_0.7822><y_0.1914><class_Text>\n\n<x_0.5674><y_0.2>1017 TEXAS AVENUE<x_0.7852><y_0.2133><class_Caption>\n\n<x_0.4639><y_0.3055>_Best in Houston_\nASK ANYONE<x_0.7861><y_0.3789><class_Caption>\n\n<x_0.0996><y_0.5453>Texas Blue Print & Supply\nCompany<x_0.8457><y_0.6414><class_Title>\n\n<x_0.2021><y_0.6687>CIVIL ENGINEERS’\nAND SURVEYORS’ INSTRUMENTS<x_0.749><y_0.7195><class_Section-header>\n\n<x_0.2021><y_0.7609>ARCHITECTS’ and DRAUGHTSMEN’S\nMATERIALS AND SUPPLIES<x_0.75><y_0.8125><class_Section-header>\n\n<x_0.1953><y_0.8445>Blue and Black Print Papers, Detail, Drawing and Tracing Papers<x_0.7588><y_0.8602><class_Text>\n\n<x_0.3877><y_0.8766>_MAPS OF ALL COUNTIES_<x_0.5654><y_0.8852><class_Caption>\n\n<x_0.1074><y_0.9031>1915 Main Street\nDALLAS, TEXAS<x_0.3037><y_0.943><class_Caption>\n\n<x_0.626><y_0.9039>514 FANNIN STREET\nHOUSTON, TEXAS<x_0.8496><y_0.9422><class_Caption>",
+  "elapsed_sec": 1.6676287353038788,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 185,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

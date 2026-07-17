@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        344.6016471281296,
+        322.56,
+        1260.8583729013255,
+        555.12
+      ],
+      "text": "THE CAMPANILE \\*17"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        470.2285007363771,
+        2004.48,
+        1140.8886291605302,
+        2047.4399999999998
+      ],
+      "text": "C. W. NORDHOLTZ EGGERS"
+    }
+  ],
+  "raw_text": "<x_0.2686><y_0.1344>THE CAMPANILE \\*17<x_0.7383><y_0.2313><class_Title>\n\n<x_0.333><y_0.8352>C. W. NORDHOLTZ EGGERS<x_0.6768><y_0.8531><class_Text>",
+  "elapsed_sec": 1.0022209286689758,
+  "image_size": [
+    1592,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 1,
+  "render_size": [
+    1592,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

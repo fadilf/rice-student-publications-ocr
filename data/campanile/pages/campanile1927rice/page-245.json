@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        393.2528995215311,
+        2017.44,
+        1172.3313301435408,
+        2120.6400000000003
+      ],
+      "text": "**Basketball**"
+    }
+  ],
+  "raw_text": "<x_0.2617><y_0.8406>**Basketball**<x_0.6611><y_0.8836><class_Title>",
+  "elapsed_sec": 1.3924603760242462,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 245,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

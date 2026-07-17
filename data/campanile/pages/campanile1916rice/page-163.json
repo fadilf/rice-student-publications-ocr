@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        64.1857631067961,
+        114.48,
+        1552.4684016643548,
+        273.84
+      ],
+      "text": "THE CAMPANLEEN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.26487766990294,
+        369.36,
+        1440.071548404993,
+        1185.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        538.7502546463246,
+        1228.0800000000002,
+        1064.6348371705963,
+        1265.52
+      ],
+      "text": "WHEN DORIS PADDLES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        668.3188493758669,
+        1291.92,
+        937.0175766990292,
+        1316.16
+      ],
+      "text": "(A Few Years Later)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        418.5480643550624,
+        1338.7199999999998,
+        1226.5955805825242,
+        1734.48
+      ],
+      "text": "When Doris paddles in our little flat,<br> Loud wails arise, I seize my coat and hat,<br> To flee the sound of each resounding whack<br> That punctuates her motherly attack,<br> For why should I engage in vain combat<br> To stay her hand and soothe the little-rogue.<br> So through the door, I trail the flying cat,<br> And shun the scene, nor resolute turn back.<br> When Doris paddles."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        420.49939861303744,
+        1775.52,
+        1228.5469148404993,
+        2017.44
+      ],
+      "text": "Since sylph-like Doris led me into mat--<br> Rimony, she has grown (dare I say fat?)<br> And through I fain would rest, alas, slack!<br> I walk the floor at night, and curse each tack,<br> And tremble as I leave my habitat.<br> When Dorsis paddles."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        66.13709736477112,
+        2101.92,
+        1550.5170674063797,
+        2321.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0996><y_0.0477>THE CAMPANLEEN<x_0.8623><y_0.1141><class_Title>\n\n<x_0.1514><y_0.1539><x_0.8047><y_0.4938><class_Picture>\n\n<x_0.3428><y_0.5117>WHEN DORIS PADDLES<x_0.6123><y_0.5273><class_Section-header>\n\n<x_0.4092><y_0.5383>(A Few Years Later)<x_0.5469><y_0.5484><class_Text>\n\n<x_0.2812><y_0.5578>When Doris paddles in our little flat,<br> Loud wails arise, I seize my coat and hat,<br> To flee the sound of each resounding whack<br> That punctuates her motherly attack,<br> For why should I engage in vain combat<br> To stay her hand and soothe the little-rogue.<br> So through the door, I trail the flying cat,<br> And shun the scene, nor resolute turn back.<br> When Doris paddles.<x_0.6953><y_0.7227><class_Text>\n\n<x_0.2822><y_0.7398>Since sylph-like Doris led me into mat--<br> Rimony, she has grown (dare I say fat?)<br> And through I fain would rest, alas, slack!<br> I walk the floor at night, and curse each tack,<br> And tremble as I leave my habitat.<br> When Dorsis paddles.<x_0.6963><y_0.8406><class_Text>\n\n<x_0.1006><y_0.8758><x_0.8613><y_0.9672><class_Picture>",
+  "elapsed_sec": 1.9266417622566223,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 163,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

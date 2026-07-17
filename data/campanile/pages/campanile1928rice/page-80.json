@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.35977142857143,
+        264.48,
+        1495.5270857142855,
+        1590.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        339.05897142857145,
+        1666.8,
+        1383.157714285714,
+        1873.1999999999998
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**STRIBLING** & **TROTTER** & **WAPLES** & & \\\\\n**STUDNEY** & **UNDERWOOD** & **WarRICK** & **WIKENS** & \\\\\n****TAYLOR, I.**** & ****WAGONER**** & ****Watts**** & ****Wood**** & ****WRIGHT**** \\\\\n****TOWNSEND**** & ****VALKER**** & ******** & ****WEICHERT**** & ****YANCEY**** \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1102><x_0.8291><y_0.6625><class_Picture>\n\n<x_0.2363><y_0.6945>\\begin{tabular}{ccccc}\n**STRIBLING** & **TROTTER** & **WAPLES** & & \\\\\n**STUDNEY** & **UNDERWOOD** & **WarRICK** & **WIKENS** & \\\\\n****TAYLOR, I.**** & ****WAGONER**** & ****Watts**** & ****Wood**** & ****WRIGHT**** \\\\\n****TOWNSEND**** & ****VALKER**** & ******** & ****WEICHERT**** & ****YANCEY**** \\\\\n\\end{tabular}<x_0.7715><y_0.7805><class_Table>",
+  "elapsed_sec": 5.340167045593262,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 80,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.78",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

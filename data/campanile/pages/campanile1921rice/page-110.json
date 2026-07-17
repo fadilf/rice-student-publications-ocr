@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 110,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1656,
+        2400
+      ],
+      "text": "FRESHMEN CLASS OFFICERS\n\nFIRST TERM\n\nPresident, Robert Perry\nVice-President, Julia Ratcliff\nTreasurer, Ben Duggan\nSecretary, Henry Penix\n\nSECOND TERM\n\nPresident, Henry Penix\nVice-President, Mildred Miller\nTreasurer, Henry Dorsey\nSecretary, E. Weldon\n\nTHIRD TERM\n\nPresident, D. C. Lawrence\nVice-President, Lida Capell\nTreasurer, Clinton Roberts\nSecretary, C. A. Lowman\n"
+    }
+  ],
+  "raw_text": "FRESHMEN CLASS OFFICERS\n\nFIRST TERM\n\nPresident, Robert Perry\nVice-President, Julia Ratcliff\nTreasurer, Ben Duggan\nSecretary, Henry Penix\n\nSECOND TERM\n\nPresident, Henry Penix\nVice-President, Mildred Miller\nTreasurer, Henry Dorsey\nSecretary, E. Weldon\n\nTHIRD TERM\n\nPresident, D. C. Lawrence\nVice-President, Lida Capell\nTreasurer, Clinton Roberts\nSecretary, C. A. Lowman\n",
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.73",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

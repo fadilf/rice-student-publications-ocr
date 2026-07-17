@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        1027.8541283880172,
+        296.15999999999997,
+        1309.8059914407988,
+        2120.6400000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        429.41373808844514,
+        540.0,
+        747.6583669044222,
+        571.9200000000001
+      ],
+      "text": "JAMES WARREN DAIN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        463.7552798858773,
+        586.8,
+        717.2192730385163,
+        616.8000000000001
+      ],
+      "text": "Smithville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.9741877318117,
+        637.44,
+        978.2930396576319,
+        693.84
+      ],
+      "text": "Candidate for B. S. degree (E. E.); Football, '16-'19-'20, Captain, '20; President Temple Society, '22; Alpha Rho."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        652.4386373751784,
+        920.64,
+        808.7316770328102,
+        971.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        395.07219629101286,
+        986.16,
+        787.6584582025678,
+        1014.48
+      ],
+      "text": "CAESAR ANDREW DAMIANI"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        492.43827218259634,
+        1033.2,
+        690.4875047075607,
+        1064.8799999999999
+      ],
+      "text": "Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.68151326676175,
+        1085.52,
+        980.244263623395,
+        1138.08
+      ],
+      "text": "Candidate for B. A. degree; Manager Co-Operative Store, '21-'22."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        427.6576365192582,
+        1378.0800000000002,
+        751.5608148359486,
+        1404.48
+      ],
+      "text": "ALFRED NEAL DARGAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        475.26750128388016,
+        1423.1999999999998,
+        705.7070516405136,
+        1454.8799999999999
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.46205763195434,
+        1477.44,
+        833.5122213980029,
+        1505.52
+      ],
+      "text": "Candidate for B. s. degree (E E.); Samurai"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        471.3650533523538,
+        1816.8,
+        711.5607235378033,
+        1846.8
+      ],
+      "text": "ALMA DAVIDSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        469.4138293865906,
+        1863.84,
+        719.1704970042796,
+        1895.52
+      ],
+      "text": "Corsicana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.68151326676175,
+        1916.16,
+        983.9515891583452,
+        1996.8
+      ],
+      "text": "Candidate for B. a. degree; P. A. L. S., '19-' 22; Writing Club, '21 -' 22: Woman's Council, '21' '22; Thresher, '21\"'22; Tennis Club; Y. W. C. A."
+    }
+  ],
+  "raw_text": "<x_0.6055><y_0.1234><x_0.75><y_0.8836><class_Picture>\n\n<x_0.2988><y_0.225>JAMES WARREN DAIN<x_0.4619><y_0.2383><class_Section-header>\n\n<x_0.3164><y_0.2445>Smithville, Texas<x_0.4463><y_0.257><class_Text>\n\n<x_0.1807><y_0.2656>Candidate for B. S. degree (E. E.); Football, '16-'19-'20, Captain, '20; President Temple Society, '22; Alpha Rho.<x_0.5801><y_0.2891><class_Text>\n\n<x_0.4131><y_0.3836><x_0.4932><y_0.4047><class_Picture>\n\n<x_0.2812><y_0.4109>CAESAR ANDREW DAMIANI<x_0.4824><y_0.4227><class_Section-header>\n\n<x_0.3311><y_0.4305>Dallas, Texas<x_0.4326><y_0.4437><class_Text>\n\n<x_0.1826><y_0.4523>Candidate for B. A. degree; Manager Co-Operative Store, '21-'22.<x_0.5811><y_0.4742><class_Text>\n\n<x_0.2979><y_0.5742>ALFRED NEAL DARGAN<x_0.4639><y_0.5852><class_Section-header>\n\n<x_0.3223><y_0.593>Houston, Texas<x_0.4404><y_0.6062><class_Text>\n\n<x_0.1953><y_0.6156>Candidate for B. s. degree (E E.); Samurai<x_0.5059><y_0.6273><class_Text>\n\n<x_0.3203><y_0.757>ALMA DAVIDSON<x_0.4434><y_0.7695><class_Section-header>\n\n<x_0.3193><y_0.7766>Corsicana, Texas<x_0.4473><y_0.7898><class_Text>\n\n<x_0.1826><y_0.7984>Candidate for B. a. degree; P. A. L. S., '19-' 22; Writing Club, '21 -' 22: Woman's Council, '21' '22; Thresher, '21\"'22; Tennis Club; Y. W. C. A.<x_0.583><y_0.832><class_Text>",
+  "elapsed_sec": 1.3328648507595062,
+  "image_size": [
+    1644,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 49,
+  "render_size": [
+    1644,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

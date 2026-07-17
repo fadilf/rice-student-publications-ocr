@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        188.61478545972918,
+        238.07999999999998,
+        1385.174888096935,
+        487.44
+      ],
+      "text": "Bring ItBy Nine\nGet It By Six"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        531.6039686386315,
+        605.5200000000001,
+        1046.0877434069848,
+        761.28
+      ],
+      "text": "CLEANING AND PRESSING THAT WILL PLEASE YOU"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        888.72,
+        1348.885930149679,
+        976.8
+      ],
+      "text": "Eureka Laundry & Dye Works"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        190.56580470420528,
+        1027.44,
+        404.00731004989314,
+        1070.64
+      ],
+      "text": "Preston 565"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        682.0275523877406,
+        1029.36,
+        893.5180384889524,
+        1061.28
+      ],
+      "text": "610 Travis"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1173.6844019957234,
+        1031.28,
+        1387.1259073414112,
+        1059.3600000000001
+      ],
+      "text": "Preston 882"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        380.9852829650748,
+        1320.0,
+        1198.4623464005704,
+        1569.3600000000001
+      ],
+      "text": "\"LONE STAR\"\nQuality Cement"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        398.1542523164647,
+        1670.64,
+        1179.342357804704,
+        1706.1599999999999
+      ],
+      "text": "TWO WET PROCESS PLANTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        352.5004019957234,
+        1771.9199999999998,
+        1226.9472273699214,
+        1824.48
+      ],
+      "text": "DALLAS and HOUSTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        342.9404076977904,
+        1955.52,
+        1234.5562024233784,
+        2116.8
+      ],
+      "text": "TEXAS PORTLAND\nCEMENT COMPANY"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1356.494905203136,
+        2326.8,
+        1427.1218018531717,
+        2356.8
+      ],
+      "text": "[61]"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.0992>Bring ItBy Nine\nGet It By Six<x_0.7881><y_0.2031><class_Title>\n\n<x_0.3506><y_0.2523>CLEANING AND PRESSING THAT WILL PLEASE YOU<x_0.6143><y_0.3172><class_Text>\n\n<x_0.1953><y_0.3703>Eureka Laundry & Dye Works<x_0.7695><y_0.407><class_Text>\n\n<x_0.1758><y_0.4281>Preston 565<x_0.2852><y_0.4461><class_Caption>\n\n<x_0.4277><y_0.4289>610 Travis<x_0.5361><y_0.4422><class_Caption>\n\n<x_0.6797><y_0.4297>Preston 882<x_0.7891><y_0.4414><class_Caption>\n\n<x_0.2734><y_0.55>\"LONE STAR\"\nQuality Cement<x_0.6924><y_0.6539><class_Text>\n\n<x_0.2822><y_0.6961>TWO WET PROCESS PLANTS<x_0.6826><y_0.7109><class_Text>\n\n<x_0.2588><y_0.7383>DALLAS and HOUSTON<x_0.707><y_0.7602><class_Text>\n\n<x_0.2539><y_0.8148>TEXAS PORTLAND\nCEMENT COMPANY<x_0.7109><y_0.882><class_Text>\n\n<x_0.7734><y_0.9695>[61]<x_0.8096><y_0.982><class_Page-footer>",
+  "elapsed_sec": 1.876419723033905,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 379,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

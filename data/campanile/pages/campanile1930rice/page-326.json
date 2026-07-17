@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        350.6248827586207,
+        391.92,
+        1533.6485517241379,
+        418.08
+      ],
+      "text": "W.M. S. BAILEY E. R. DISCHER"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        626.8718344827587,
+        575.52,
+        1263.0592,
+        633.84
+      ],
+      "text": "W. S. BAILE Y & CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        685.7889103448275,
+        674.88,
+        1202.191227586207,
+        718.08
+      ],
+      "text": "Complete Insurance Service"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        699.2500965517243,
+        785.52,
+        1190.6809379310344,
+        817.44
+      ],
+      "text": "604-5 Bankers Mortgage Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        844.0066206896552,
+        885.12,
+        1042.2177103448275,
+        909.36
+      ],
+      "text": "FAIRFAX 2822"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        788.796248275862,
+        982.56,
+        1101.1347862068965,
+        1008.72
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        857.2727172413794,
+        1398.72,
+        1028.7565241379311,
+        1638.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        611.6548413793104,
+        1790.6399999999999,
+        1282.1779862068965,
+        1923.84
+      ],
+      "text": "J.J. Sweeney Jewelry Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        630.5785379310345,
+        1931.28,
+        1259.3524965517242,
+        1961.2800000000002
+      ],
+      "text": "700 MAIN STREET CORNER CAPITOL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        706.8585931034484,
+        2041.92,
+        1192.6318344827584,
+        2085.12
+      ],
+      "text": "\"It came from Sweeney's\""
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1633>W.M. S. BAILEY E. R. DISCHER<x_0.833><y_0.1742><class_Page-header>\n\n<x_0.3682><y_0.2398>W. S. BAILE Y & CO.<x_0.6943><y_0.2641><class_Title>\n\n<x_0.3984><y_0.2812>Complete Insurance Service<x_0.6631><y_0.2992><class_Caption>\n\n<x_0.4053><y_0.3273>604-5 Bankers Mortgage Building<x_0.6572><y_0.3406><class_Caption>\n\n<x_0.4795><y_0.3688>FAIRFAX 2822<x_0.5811><y_0.3789><class_Caption>\n\n<x_0.4512><y_0.4094>HOUSTON, TEXAS<x_0.6113><y_0.4203><class_Caption>\n\n<x_0.4863><y_0.5828><x_0.5742><y_0.6828><class_Picture>\n\n<x_0.3604><y_0.7461>J.J. Sweeney Jewelry Co.<x_0.7041><y_0.8016><class_Caption>\n\n<x_0.3701><y_0.8047>700 MAIN STREET CORNER CAPITOL<x_0.6924><y_0.8172><class_Caption>\n\n<x_0.4092><y_0.8508>\"It came from Sweeney's\"<x_0.6582><y_0.8688><class_Caption>",
+  "elapsed_sec": 2.2983416616916656,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 326,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

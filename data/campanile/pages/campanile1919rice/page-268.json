@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        241.17228729281766,
+        165.12,
+        976.6145502762431,
+        260.64
+      ],
+      "text": "_Tailors for College Men_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        435.52105193370164,
+        318.72,
+        1312.041785635359,
+        429.36
+      ],
+      "text": "Barringer-Norton Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        540.3054762430938,
+        457.44,
+        1195.7447337016574,
+        511.91999999999996
+      ],
+      "text": "# Tailors and Shirtmakers"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        538.3541834254142,
+        551.28,
+        1197.696026519337,
+        586.8
+      ],
+      "text": "410 MAIN STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.31840883977904,
+        637.44,
+        1502.683093922652,
+        735.12
+      ],
+      "text": "We cover the tailoring field thoroughly --from the cheapest that's good to the finest that's made"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        349.66416795580113,
+        843.84,
+        585.9657281767957,
+        885.12
+      ],
+      "text": "_FRAMES_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        843.3412508287292,
+        841.92,
+        1390.0934983425416,
+        886.8
+      ],
+      "text": "_KODAK FINISHING_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        467.9125127071824,
+        937.44,
+        850.9512928176796,
+        982.56
+      ],
+      "text": "_GRAFANOLAS_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1014.8598895027624,
+        939.36,
+        1273.9915756906078,
+        980.6400000000001
+      ],
+      "text": "_RECORDS_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        845.0974143646409,
+        1029.36,
+        904.2215867403315,
+        1061.28
+      ],
+      "text": "_AT_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        639.4311513812154,
+        1108.08,
+        1104.4242298342542,
+        1321.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.27270718232046,
+        1426.8000000000002,
+        1418.7775027624311,
+        2096.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        601.1858121546962,
+        2120.6400000000003,
+        1140.523146961326,
+        2148.72
+      ],
+      "text": "WINNERS OF THE \"BENCH SHOW\""
+    }
+  ],
+  "raw_text": "<x_0.1885><y_0.0688>_Tailors for College Men_<x_0.5654><y_0.1086><class_Text>\n\n<x_0.2881><y_0.1328>Barringer-Norton Co.<x_0.7373><y_0.1789><class_Section-header>\n\n<x_0.3418><y_0.1906># Tailors and Shirtmakers<x_0.6777><y_0.2133><class_Text>\n\n<x_0.3408><y_0.2297>410 MAIN STREET<x_0.6787><y_0.2445><class_Text>\n\n<x_0.1855><y_0.2656>We cover the tailoring field thoroughly --from the cheapest that's good to the finest that's made<x_0.835><y_0.3063><class_Text>\n\n<x_0.2441><y_0.3516>_FRAMES_<x_0.3652><y_0.3688><class_Caption>\n\n<x_0.4971><y_0.3508>_KODAK FINISHING_<x_0.7773><y_0.3695><class_Caption>\n\n<x_0.3047><y_0.3906>_GRAFANOLAS_<x_0.501><y_0.4094><class_Caption>\n\n<x_0.585><y_0.3914>_RECORDS_<x_0.7178><y_0.4086><class_Caption>\n\n<x_0.498><y_0.4289>_AT_<x_0.5283><y_0.4422><class_Caption>\n\n<x_0.3926><y_0.4617><x_0.6309><y_0.5508><class_Picture>\n\n<x_0.2275><y_0.5945><x_0.792><y_0.8734><class_Picture>\n\n<x_0.373><y_0.8836>WINNERS OF THE \"BENCH SHOW\"<x_0.6494><y_0.8953><class_Page-footer>",
+  "elapsed_sec": 1.4115023612976074,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 268,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

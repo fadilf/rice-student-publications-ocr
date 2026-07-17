@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        826.0429762389681,
+        221.28,
+        906.0313319755601,
+        268.08
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        288.7553379497624,
+        320.64,
+        1460.4872027155466,
+        791.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        286.8044024439919,
+        939.36,
+        1408.9825053632044,
+        1436.16
+      ],
+      "text": "\\begin{tabular}{ccccc}\nVIRGINIA EMERSON & LOUISE ETHEL FELDER & NANCY FORBES & DAVID GARRISON & Houston\\\\\nHouston & Houston & Houston & & \\\\\nLOUISE ESTES & VESTA FIELDS & JOHNNIE FRERICHS & VANNAH GIRARDEY & Houston\\\\\nHauston & Houston & Hauston & & <sup>∗</sup>Corresponding author: email: johnson@gmail.com \\\\\nMargaret Ewing & FRANCIS ALAN FISCHER & Emma M. Furman & WILTON GODFREY & \\\\\nHouston  Houston & Houston  San Antonio & & Welsh, La. & \\\\\nNORMAN W. FAUST & BEATRICE FLAM & John H. GAGE & GLADYS GOLDSTEIN & \\\\\nHauston Houston & Houston  Dallas & & Houston &\\\\\nGRACE FELOER & AL GRAY FORBES & ISAAC GarRETT & DIANA GONZALEZ & \\\\\nHuston & Houston  Wharton & & Houston\n & \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        290.70627345553294,
+        1548.72,
+        1466.144915682281,
+        2008.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4805><y_0.0922>'30<x_0.5215><y_0.1117><class_Page-header>\n\n<x_0.2051><y_0.1336><x_0.8057><y_0.3297><class_Picture>\n\n<x_0.2041><y_0.3914>\\begin{tabular}{ccccc}\nVIRGINIA EMERSON & LOUISE ETHEL FELDER & NANCY FORBES & DAVID GARRISON & Houston\\\\\nHouston & Houston & Houston & & \\\\\nLOUISE ESTES & VESTA FIELDS & JOHNNIE FRERICHS & VANNAH GIRARDEY & Houston\\\\\nHauston & Houston & Hauston & & <sup>∗</sup>Corresponding author: email: johnson@gmail.com \\\\\nMargaret Ewing & FRANCIS ALAN FISCHER & Emma M. Furman & WILTON GODFREY & \\\\\nHouston  Houston & Houston  San Antonio & & Welsh, La. & \\\\\nNORMAN W. FAUST & BEATRICE FLAM & John H. GAGE & GLADYS GOLDSTEIN & \\\\\nHauston Houston & Houston  Dallas & & Houston &\\\\\nGRACE FELOER & AL GRAY FORBES & ISAAC GarRETT & DIANA GONZALEZ & \\\\\nHuston & Houston  Wharton & & Houston\n & \\\\\n\\end{tabular}<x_0.7793><y_0.5984><class_Table>\n\n<x_0.2061><y_0.6453><x_0.8086><y_0.8367><class_Picture>",
+  "elapsed_sec": 1.270679235458374,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 122,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

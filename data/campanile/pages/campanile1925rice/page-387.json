@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        267.1328432125089,
+        294.48,
+        1282.2136449182658,
+        508.08
+      ],
+      "text": "Dodge Brothers\ncoach"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.16993773987207,
+        577.44,
+        1165.981530063966,
+        652.56
+      ],
+      "text": "Dodge Brothers Coach measures up in every detail to the high standards of its builders."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.4147547974414,
+        682.56,
+        1164.0313267945983,
+        757.4399999999999
+      ],
+      "text": "Low, graceful and sturdy, it looks and performs the part of a true aristocrat."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.46455152807397,
+        785.52,
+        1162.2761438521677,
+        823.2
+      ],
+      "text": "The interior is roomy, comfortable and inviting."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.46455152807397,
+        851.2800000000001,
+        1164.0313267945983,
+        965.52
+      ],
+      "text": "The lacquer finish is exceedingly attractive in Dodge Brothers blue with body stripe of cartouche yellow."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.51434825870655,
+        993.84,
+        1162.2761438521677,
+        1177.44
+      ],
+      "text": "The chassis is the same on which Dodge Brothers have concentrated all their experiences and resources for a decade. Comfortable riding qualities and dependable performance are therefore obvious attributes."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        447.9166862828713,
+        1211.2800000000002,
+        1095.579192039801,
+        1243.2
+      ],
+      "text": "SHELOR MOTOR COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        623.239960199005,
+        1260.0,
+        926.1065279317696,
+        1286.16
+      ],
+      "text": "TEXAS & LOUISIANA"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        74.64778052594173,
+        1280.6399999999999,
+        1470.798301066098,
+        2276.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1324.143015209666,
+        2296.7999999999997,
+        1394.545353233831,
+        2330.64
+      ],
+      "text": "[51]"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1227>Dodge Brothers\ncoach<x_0.7344><y_0.2117><class_Title>\n\n<x_0.2734><y_0.2406>Dodge Brothers Coach measures up in every detail to the high standards of its builders.<x_0.6748><y_0.2719><class_Text>\n\n<x_0.2725><y_0.2844>Low, graceful and sturdy, it looks and performs the part of a true aristocrat.<x_0.6738><y_0.3156><class_Text>\n\n<x_0.2715><y_0.3273>The interior is roomy, comfortable and inviting.<x_0.6729><y_0.343><class_Text>\n\n<x_0.2715><y_0.3547>The lacquer finish is exceedingly attractive in Dodge Brothers blue with body stripe of cartouche yellow.<x_0.6738><y_0.4023><class_Text>\n\n<x_0.2705><y_0.4141>The chassis is the same on which Dodge Brothers have concentrated all their experiences and resources for a decade. Comfortable riding qualities and dependable performance are therefore obvious attributes.<x_0.6729><y_0.4906><class_Text>\n\n<x_0.3066><y_0.5047>SHELOR MOTOR COMPANY<x_0.6387><y_0.518><class_Caption>\n\n<x_0.3965><y_0.525>TEXAS & LOUISIANA<x_0.5518><y_0.5359><class_Caption>\n\n<x_0.1152><y_0.5336><x_0.8311><y_0.9484><class_Picture>\n\n<x_0.7559><y_0.957>[51]<x_0.792><y_0.9711><class_Page-footer>",
+  "elapsed_sec": 2.510791838169098,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 387,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

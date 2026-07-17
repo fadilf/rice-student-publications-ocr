@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        315.12,
+        899.3710962223806,
+        521.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        975.4608467569492,
+        311.28000000000003,
+        1434.7307769066288,
+        920.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.4514212401995,
+        590.64,
+        756.3613856022808,
+        620.64
+      ],
+      "text": "ANNA GERTRUDE MCKEAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.10116607270135,
+        624.48,
+        672.6626600142552,
+        656.16
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        238.17067426942262,
+        676.8,
+        876.3490691375623,
+        781.92
+      ],
+      "text": "Candidate for B.A. degree; E.B.L.S. '22-'24; Critic '23-'24; Secretary Honor Council '22-\"24; Secretary '23-\"24; Hohenthal Scholar '22-''23; Graham Baker Student '23-''24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.26863578047042,
+        879.36,
+        691.5875466856735,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        380.9852829650748,
+        1706.1599999999999,
+        735.4854796863863,
+        1771.9199999999998
+      ],
+      "text": "RUBY PEARL McNulty Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        240.12169351389872,
+        1792.56,
+        569.6488439059159,
+        1820.64
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        918.295982893799,
+        1083.84,
+        1312.792074126871,
+        1147.44
+      ],
+      "text": "JAMES PERCIVAL MCKEAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        796.3572801140413,
+        1168.0800000000002,
+        1436.681796151105,
+        1303.2
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '20-'24; Treasurer '22-\"\"23; Rice Chapter A.S.C.E.; Students Council '22~\"23; Engineering Assistant '22-*24; Scullion; Treasurer Student's Association '23-*24; Basketball '24; R Association."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        969.8028909479688,
+        1466.16,
+        1428.8777191732001,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1313><x_0.5391><y_0.2172><class_Picture>\n\n<x_0.5781><y_0.1297><x_0.8135><y_0.3836><class_Picture>\n\n<x_0.2598><y_0.2461>ANNA GERTRUDE MCKEAN<x_0.4658><y_0.2586><class_Caption>\n\n<x_0.3037><y_0.2602>Houston, Texas<x_0.4229><y_0.2734><class_Caption>\n\n<x_0.2002><y_0.282>Candidate for B.A. degree; E.B.L.S. '22-'24; Critic '23-'24; Secretary Honor Council '22-\"24; Secretary '23-\"24; Hohenthal Scholar '22-''23; Graham Baker Student '23-''24.<x_0.5273><y_0.3258><class_Caption>\n\n<x_0.1982><y_0.3664><x_0.4326><y_0.6219><class_Picture>\n\n<x_0.2734><y_0.7109>RUBY PEARL McNulty Houston, Texas<x_0.4551><y_0.7383><class_Caption>\n\n<x_0.2012><y_0.7469>Candidate for B. A. degree.<x_0.3701><y_0.7586><class_Caption>\n\n<x_0.5488><y_0.4516>JAMES PERCIVAL MCKEAN Houston, Texas<x_0.751><y_0.4781><class_Caption>\n\n<x_0.4863><y_0.4867>Candidate for B. S. degree; Engineering Society '20-'24; Treasurer '22-\"\"23; Rice Chapter A.S.C.E.; Students Council '22~\"23; Engineering Assistant '22-*24; Scullion; Treasurer Student's Association '23-*24; Basketball '24; R Association.<x_0.8145><y_0.543><class_Caption>\n\n<x_0.5752><y_0.6109><x_0.8105><y_0.8648><class_Picture>",
+  "elapsed_sec": 1.3241906762123108,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 69,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

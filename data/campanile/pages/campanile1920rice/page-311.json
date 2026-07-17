@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        74.61495043731777,
+        76.8,
+        1542.9411638483966,
+        2306.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        89.82672419825074,
+        2323.2,
+        1537.2855043731777,
+        2345.52
+      ],
+      "text": "Fress of C. C. Young Printing Co., Houston, Succeeding Gray, Dillaye & Young Printed on Warren's Lustro Enamel"
+    }
+  ],
+  "raw_text": "<x_0.126><y_0.032><x_0.8789><y_0.9609><class_Picture>\n\n<x_0.1338><y_0.968>Fress of C. C. Young Printing Co., Houston, Succeeding Gray, Dillaye & Young Printed on Warren's Lustro Enamel<x_0.876><y_0.9773><class_Page-footer>",
+  "elapsed_sec": 1.109137773513794,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 311,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

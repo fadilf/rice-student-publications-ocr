@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        603.9867826086956,
+        470.64,
+        1356.494905203136,
+        584.88
+      ],
+      "text": "# The Horrorscope"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        363.84000000000003,
+        1428.8777191732001,
+        1085.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        360.1093770491803,
+        1267.44,
+        1291.7210662865289,
+        1320.0
+      ],
+      "text": "Oh! Hell, Helen, Here's the Horrorscope!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1350.0,
+        1427.1218018531717,
+        1543.2
+      ],
+      "text": "Vanity, in her annual comment upon those campus parasites who are un- worthy of favorable mention, would like to say that there has been improvement in the ranks since last year. But there has been no improvement. Each spring Vanity has developed a headache as the result of looking over her prospects. This year Vanity has a severe stomach ache."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1548.72,
+        1430.8287384176763,
+        1702.5600000000002
+      ],
+      "text": "It is not difficult to find the main cause of her mal de mer. All in favor of giving the doubtful honor to that most contemptible, despicable, and abject band of left-overs who insist upon endeavoring to retain the organization of their dis- gusting semi-frat say--Ah! The I's have it."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1710.0,
+        1428.8777191732001,
+        1901.28
+      ],
+      "text": "Vanity has to speak in gutteral tones to mention them at all. Gutteral to be taken as meaning \"_Pertaining to the gutter.\"_ It was hoped that when clubs were abolished from the campus that that bunch of anencephalous snobs would at least raise themselves far enough out of the slime of the gutter to be able to chin themselves on the curb, but such is not the case."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.82452459016395,
+        1908.72,
+        1428.8777191732001,
+        1942.56
+      ],
+      "text": "They are still acting as swineherds to the obnoxious and odious remains of"
+    }
+  ],
+  "raw_text": "<x_0.3877><y_0.1961># The Horrorscope<x_0.7734><y_0.2437><class_Title>\n\n<x_0.1992><y_0.1516><x_0.8105><y_0.4523><class_Picture>\n\n<x_0.2627><y_0.5281>Oh! Hell, Helen, Here's the Horrorscope!<x_0.7402><y_0.55><class_Section-header>\n\n<x_0.1973><y_0.5625>Vanity, in her annual comment upon those campus parasites who are un- worthy of favorable mention, would like to say that there has been improvement in the ranks since last year. But there has been no improvement. Each spring Vanity has developed a headache as the result of looking over her prospects. This year Vanity has a severe stomach ache.<x_0.8096><y_0.643><class_Text>\n\n<x_0.1973><y_0.6453>It is not difficult to find the main cause of her mal de mer. All in favor of giving the doubtful honor to that most contemptible, despicable, and abject band of left-overs who insist upon endeavoring to retain the organization of their dis- gusting semi-frat say--Ah! The I's have it.<x_0.8115><y_0.7094><class_Text>\n\n<x_0.1973><y_0.7125>Vanity has to speak in gutteral tones to mention them at all. Gutteral to be taken as meaning \"_Pertaining to the gutter.\"_ It was hoped that when clubs were abolished from the campus that that bunch of anencephalous snobs would at least raise themselves far enough out of the slime of the gutter to be able to chin themselves on the curb, but such is not the case.<x_0.8105><y_0.7922><class_Text>\n\n<x_0.2236><y_0.7953>They are still acting as swineherds to the obnoxious and odious remains of<x_0.8105><y_0.8094><class_Text>",
+  "elapsed_sec": 2.3431732654571533,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 308,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.8044024439919,
+        300.0,
+        711.7181556008146,
+        706.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        443.0743364562119,
+        727.4399999999999,
+        580.2251025118804,
+        766.8000000000001
+      ],
+      "text": "UNDERWOOD\nCaptain"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1069.909914460285,
+        301.92,
+        1462.24304467074,
+        710.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1199.4520320434488,
+        725.52,
+        1332.7009270875765,
+        768.7199999999999
+      ],
+      "text": "COSTOCK\nCaptain-Elect"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        751.7123334691106,
+        849.36,
+        993.6283361846572,
+        881.2800000000001
+      ],
+      "text": "Stephen F. Austin"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        284.8534669382213,
+        907.4399999999999,
+        1466.144915682281,
+        1100.64
+      ],
+      "text": "With Governor-elect Dan Moody providing the kick-off, the Owls opened the 1926 football season with a decisive win over Stephen F. Austin Teachers' College, September 25. Three complete Owl elevens on the field assured Rice supporters that reserve strength would not be lacking this year. To Roy Davis of the Varsity and Bridges of the visiting team go the honors for the best performances."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        721.2777395790902,
+        1185.1200000000001,
+        1008.8456331296675,
+        1211.2800000000002
+      ],
+      "text": "## Sam Houston Normal"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.7553379497624,
+        1243.2,
+        1468.0958511880513,
+        1396.8
+      ],
+      "text": "The Owls were victorious after a hard tussle with the Sam Houston Bearkats on Rice field, October 2. Straight football was employed by the Heismen to gain the victory. The hard charging of Herting and the elusive broken field running of Schroeder kept the ball constantly in a scoring position for the Owls."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        290.70627345553294,
+        1481.28,
+        1464.1939801765104,
+        2056.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        702.158571622539,
+        2086.8,
+        1052.7416820095045,
+        2101.92
+      ],
+      "text": "S. F. AUSTIN IS STOPPED EASILY"
+    }
+  ],
+  "raw_text": "<x_0.2041><y_0.125><x_0.4219><y_0.2945><class_Picture>\n\n<x_0.2842><y_0.3031>UNDERWOOD\nCaptain<x_0.3545><y_0.3195><class_Caption>\n\n<x_0.6055><y_0.1258><x_0.8066><y_0.2961><class_Picture>\n\n<x_0.6719><y_0.3023>COSTOCK\nCaptain-Elect<x_0.7402><y_0.3203><class_Caption>\n\n<x_0.4424><y_0.3539>Stephen F. Austin<x_0.5664><y_0.3672><class_Section-header>\n\n<x_0.2031><y_0.3781>With Governor-elect Dan Moody providing the kick-off, the Owls opened the 1926 football season with a decisive win over Stephen F. Austin Teachers' College, September 25. Three complete Owl elevens on the field assured Rice supporters that reserve strength would not be lacking this year. To Roy Davis of the Varsity and Bridges of the visiting team go the honors for the best performances.<x_0.8086><y_0.4586><class_Text>\n\n<x_0.4268><y_0.4938>## Sam Houston Normal<x_0.5742><y_0.5047><class_Section-header>\n\n<x_0.2051><y_0.518>The Owls were victorious after a hard tussle with the Sam Houston Bearkats on Rice field, October 2. Straight football was employed by the Heismen to gain the victory. The hard charging of Herting and the elusive broken field running of Schroeder kept the ball constantly in a scoring position for the Owls.<x_0.8096><y_0.582><class_Text>\n\n<x_0.2061><y_0.6172><x_0.8076><y_0.857><class_Picture>\n\n<x_0.417><y_0.8695>S. F. AUSTIN IS STOPPED EASILY<x_0.5967><y_0.8758><class_Caption>",
+  "elapsed_sec": 1.3314719498157501,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 234,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

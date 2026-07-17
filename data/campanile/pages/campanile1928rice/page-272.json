@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        339.05897142857145,
+        1066.8,
+        647.6845714285714,
+        1284.48
+      ],
+      "text": "# Happy Hit"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        272.33965714285716,
+        1342.56,
+        727.6697142857143,
+        1396.8
+      ],
+      "text": "_The Deadly Cigarette_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        453.3792,
+        1569.3600000000001,
+        1327.948457142857,
+        1873.1999999999998
+      ],
+      "text": "Happy Hits are recommended by all musical comedy stars, as keeping them slender and graceful. It is specially noted that Happy Hits keep their legs in first class trim."
+    },
+    {
+      "cls": "Footnote",
+      "bbox": [
+        409.68000000000006,
+        2103.84,
+        1325.9976,
+        2178.7200000000003
+      ],
+      "text": "NOTE:--We put this advertisement here just so you would know it was the end of Judgin’ Life."
+    }
+  ],
+  "raw_text": "<x_0.2363><y_0.4445># Happy Hit<x_0.3945><y_0.5352><class_Title>\n\n<x_0.2021><y_0.5594>_The Deadly Cigarette_<x_0.4355><y_0.582><class_Section-header>\n\n<x_0.2949><y_0.6539>Happy Hits are recommended by all musical comedy stars, as keeping them slender and graceful. It is specially noted that Happy Hits keep their legs in first class trim.<x_0.7432><y_0.7805><class_Text>\n\n<x_0.2725><y_0.8766>NOTE:--We put this advertisement here just so you would know it was the end of Judgin’ Life.<x_0.7422><y_0.9078><class_Footnote>",
+  "elapsed_sec": 4.8756406009197235,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 272,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

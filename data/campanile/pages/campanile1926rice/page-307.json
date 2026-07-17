@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        230.68955505617978,
+        86.16,
+        1342.941159550562,
+        165.12
+      ],
+      "text": "# Rice House 2019"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.5816089887641,
+        305.52,
+        962.0491056179775,
+        388.08000000000004
+      ],
+      "text": "MUNICIPAL HOT HOUSE VISITORS WELCOME. HOURS-8-P.M.TO 4-A.M."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.26499775280902,
+        421.92,
+        1371.6104539325843,
+        920.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        541.1760629213484,
+        948.7199999999999,
+        1025.0435415730337,
+        978.72
+      ],
+      "text": "PROPOSED WOMEN’S DORMITORY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        196.55944269662922,
+        1012.56,
+        1369.6601617977526,
+        1451.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        560.2889258426967,
+        1498.08,
+        1011.5865258426966,
+        1524.48
+      ],
+      "text": "CAMPUS ADJOINING MESSHALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.92084494382019,
+        1552.5600000000002,
+        758.24357752809,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        813.6318741573034,
+        1584.48,
+        1367.7098696629214,
+        1959.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        400.16994157303367,
+        1993.2,
+        585.0576359550562,
+        2015.52
+      ],
+      "text": "FIELD HOUSE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        859.2687101123596,
+        1995.1200000000001,
+        1333.5797573033708,
+        2017.44
+      ],
+      "text": "NEW ASTRONOMY LABORATORY"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.0359># Rice House 2019<x_0.7607><y_0.0688><class_Title>\n\n<x_0.3857><y_0.1273>MUNICIPAL HOT HOUSE VISITORS WELCOME. HOURS-8-P.M.TO 4-A.M.<x_0.5654><y_0.1617><class_Text>\n\n<x_0.1748><y_0.1758><x_0.7754><y_0.3836><class_Picture>\n\n<x_0.3496><y_0.3953>PROPOSED WOMEN’S DORMITORY<x_0.5977><y_0.4078><class_Caption>\n\n<x_0.1729><y_0.4219><x_0.7744><y_0.6047><class_Picture>\n\n<x_0.3594><y_0.6242>CAMPUS ADJOINING MESSHALL<x_0.5908><y_0.6352><class_Caption>\n\n<x_0.1777><y_0.6469><x_0.4609><y_0.8172><class_Picture>\n\n<x_0.4893><y_0.6602><x_0.7734><y_0.8164><class_Picture>\n\n<x_0.2773><y_0.8305>FIELD HOUSE<x_0.3721><y_0.8398><class_Caption>\n\n<x_0.5127><y_0.8313>NEW ASTRONOMY LABORATORY<x_0.7559><y_0.8406><class_Caption>",
+  "elapsed_sec": 3.40281480550766,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 307,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

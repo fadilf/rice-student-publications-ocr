@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        734.6902595775673,
+        425.52000000000004,
+        1039.2832174799707,
+        476.15999999999997
+      ],
+      "text": "GUESTS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        648.8894263656227,
+        543.84,
+        1111.6289200291333,
+        577.44
+      ],
+      "text": "DR. SHERWOOD EDDY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.3710613255645,
+        635.52,
+        894.591812381646,
+        1460.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        940.2222554989075,
+        637.44,
+        1477.2574706482155,
+        1355.52
+      ],
+      "text": "Delivering a message dealing primarily with the problems incidental to college life, Dr. Sherwood Eddy in his four addresses to the students of Rice made a most eloquent appeal to the better natures of the men and women whom he addressed. While his theme in general had to do with what he termed the \"touch- stone of character\"--honesty, purity and earnestness, he also touched upon the bigger problems before the world today, and particularly the conditions in eastern Europe. His words were particularly forceful, as he spoke from his actual experiences in his recent trips across Asia and Europe and not from hearsay."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        942.1722744355426,
+        1368.72,
+        1477.2574706482155,
+        1500.0
+      ],
+      "text": "Dr. Eddy arrived in the evening of January 27th. Going directly from his train to the Commons, he addressed an enthusiastic crowd of the"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        294.7659874726875,
+        1530.0,
+        1410.566823015295,
+        1561.92
+      ],
+      "text": "dormitory men. He made three more addresses on the two following days."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        405.1370592862345,
+        1666.8,
+        1362.9863609613985,
+        1706.1599999999999
+      ],
+      "text": "DR. EDWARD ARDERN AND ALDERMAN WEST"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.8159685360525,
+        1736.16,
+        1475.502453605244,
+        2008.08
+      ],
+      "text": "Early in November the Institute was honored by the presence of Dr. Edward Ardern, who is known as one of the foremost municipal engineers of England, and Alderman West, the head of various industrial enterprises in the city of Manchester. Dr. Ardern gave a lecture for the Engineering Society on \"Activated Sludge Processes.\" An appreciative audience heard the address, and at its conclusion the entire party adjourned to the Autry House, where a delicious supper was served by the Society."
+    }
+  ],
+  "raw_text": "<x_0.4639><y_0.1773>GUESTS<x_0.6201><y_0.1984><class_Title>\n\n<x_0.4199><y_0.2266>DR. SHERWOOD EDDY<x_0.6572><y_0.2406><class_Section-header>\n\n<x_0.2422><y_0.2648><x_0.5459><y_0.6086><class_Picture>\n\n<x_0.5693><y_0.2656>Delivering a message dealing primarily with the problems incidental to college life, Dr. Sherwood Eddy in his four addresses to the students of Rice made a most eloquent appeal to the better natures of the men and women whom he addressed. While his theme in general had to do with what he termed the \"touch- stone of character\"--honesty, purity and earnestness, he also touched upon the bigger problems before the world today, and particularly the conditions in eastern Europe. His words were particularly forceful, as he spoke from his actual experiences in his recent trips across Asia and Europe and not from hearsay.<x_0.8447><y_0.5648><class_Text>\n\n<x_0.5703><y_0.5703>Dr. Eddy arrived in the evening of January 27th. Going directly from his train to the Commons, he addressed an enthusiastic crowd of the<x_0.8447><y_0.625><class_Text>\n\n<x_0.2383><y_0.6375>dormitory men. He made three more addresses on the two following days.<x_0.8105><y_0.6508><class_Text>\n\n<x_0.2949><y_0.6945>DR. EDWARD ARDERN AND ALDERMAN WEST<x_0.7861><y_0.7109><class_Section-header>\n\n<x_0.2373><y_0.7234>Early in November the Institute was honored by the presence of Dr. Edward Ardern, who is known as one of the foremost municipal engineers of England, and Alderman West, the head of various industrial enterprises in the city of Manchester. Dr. Ardern gave a lecture for the Engineering Society on \"Activated Sludge Processes.\" An appreciative audience heard the address, and at its conclusion the entire party adjourned to the Autry House, where a delicious supper was served by the Society.<x_0.8438><y_0.8367><class_Text>",
+  "elapsed_sec": 1.808471143245697,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 134,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

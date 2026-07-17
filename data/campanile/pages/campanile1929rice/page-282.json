@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        422.0224968684761,
+        281.28,
+        1588.0453110647184,
+        810.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        683.089853862213,
+        849.36,
+        799.184829505915,
+        868.08
+      ],
+      "text": "MURRAY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1210.882978427279,
+        851.2800000000001,
+        1330.8803061934586,
+        870.0
+      ],
+      "text": "KNIPPLE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        778.307245650661,
+        961.92,
+        1241.3213249826026,
+        988.08
+      ],
+      "text": "THE SAM HOUSTON GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        416.16896868476,
+        1040.6399999999999,
+        1591.9476631871955,
+        1269.3600000000001
+      ],
+      "text": "During the pre-season training of the 1928 Rice football team, the coaches stressed the value of blocking, and their efforts were well rewarded in the opening game against Sam Houston State Teachers College. The Owls displayed a fast, hard-running game and impressed critics and sports writers so much that their favorable comments on the Rice team made one hope that the Institute had overcome the jinx that has been with us these many years."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        418.12014474599863,
+        1276.8000000000002,
+        1593.8988392484341,
+        1507.44
+      ],
+      "text": "With Jones, Allnoch, and Murray running beautiful inteference, Ward circled the Bearkat ends several times for sensational gains, while the entire forward wall of the Owls opened holes almost at will, to let the shifty Braden through into the Sam Houston secondary, where he proved himself to be a broken-field runner of merit. The score would probably have been much more one-sided than 24 to 6, but for three fumbles by the Rice backfield within the Sam Houston 15-yard line."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        420.0713208072373,
+        1573.1999999999998,
+        1589.996487125957,
+        2085.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        700.2602032011134,
+        2116.8,
+        1315.6611329157968,
+        2152.56
+      ],
+      "text": "_Power catches pass between two Trinity men_"
+    }
+  ],
+  "raw_text": "<x_0.2842><y_0.1172><x_0.8818><y_0.3375><class_Picture>\n\n<x_0.418><y_0.3539>MURRAY<x_0.4775><y_0.3617><class_Caption>\n\n<x_0.6885><y_0.3547>KNIPPLE<x_0.75><y_0.3625><class_Caption>\n\n<x_0.4668><y_0.4008>THE SAM HOUSTON GAME<x_0.7041><y_0.4117><class_Section-header>\n\n<x_0.2812><y_0.4336>During the pre-season training of the 1928 Rice football team, the coaches stressed the value of blocking, and their efforts were well rewarded in the opening game against Sam Houston State Teachers College. The Owls displayed a fast, hard-running game and impressed critics and sports writers so much that their favorable comments on the Rice team made one hope that the Institute had overcome the jinx that has been with us these many years.<x_0.8838><y_0.5289><class_Text>\n\n<x_0.2822><y_0.532>With Jones, Allnoch, and Murray running beautiful inteference, Ward circled the Bearkat ends several times for sensational gains, while the entire forward wall of the Owls opened holes almost at will, to let the shifty Braden through into the Sam Houston secondary, where he proved himself to be a broken-field runner of merit. The score would probably have been much more one-sided than 24 to 6, but for three fumbles by the Rice backfield within the Sam Houston 15-yard line.<x_0.8848><y_0.6281><class_Text>\n\n<x_0.2832><y_0.6555><x_0.8828><y_0.8688><class_Picture>\n\n<x_0.4268><y_0.882>_Power catches pass between two Trinity men_<x_0.7422><y_0.8969><class_Caption>",
+  "elapsed_sec": 1.7037435173988342,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 282,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

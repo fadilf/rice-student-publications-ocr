@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        106.71188571428571,
+        112.55999999999999,
+        1005.8619428571427,
+        136.8
+      ],
+      "text": "14 JUDGIN' LIFE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        112.36937142857141,
+        180.0,
+        1638.3298285714288,
+        2176.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1172><y_0.0469>14 JUDGIN' LIFE<x_0.5781><y_0.057><class_Page-header>\n\n<x_0.1201><y_0.075><x_0.9023><y_0.907><class_Picture>",
+  "elapsed_sec": 4.8011815547943115,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

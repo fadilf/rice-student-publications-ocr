@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        523.9949935851746,
+        316.8,
+        1141.29748253742,
+        369.36
+      ],
+      "text": "The Thanksgiving Reunion"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        399.35999999999996,
+        1432.7797576621526,
+        555.12
+      ],
+      "text": "Grads of the classes from '16 through '23 swarmed about the Campus, Thanksgiving 1923, renewing old friendships and visiting historic spots ever present in their memories-and, in general, out to make the most of their annual visit to the scene of their pursuit of a collegiate training."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.21965502494652,
+        560.64,
+        1432.7797576621526,
+        834.48
+      ],
+      "text": "The Pallas Athene and Elizabeth literary societies entertained the feminine contingent at the annual alumnae breakfast which was followed by the business meeting in the Amphitheater. Mrs. Mary Clark Weir Jarvis, '20, presided in the absence of L. M. Kingsland, the President, who was in Venezuela. The following officers for the year 1924 were chosen: Dudley C. Jarvis, '16, President; Miss Sarah Lane, '19, Vice President; E. R. Duggan, '22, and Mrs. F. McAllister Jameson, '18, new members of the Executive Board."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.21965502494652,
+        840.0,
+        1434.7307769066288,
+        952.56
+      ],
+      "text": "A snappy serving of that great alumni game, football, kept the bunch busy in the afternoon, and in the evening, a banquet of turkey-with all the fixings- served to take the mind from Horned Frogs and \"6 to o.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.17067426942262,
+        960.0,
+        1430.8287384176763,
+        1035.1200000000001
+      ],
+      "text": "The Dramatic Club presented \"Holbein at Blackfriars\" and \"The Wedding Gift\" as a prelude to the final event, a dance."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.8776108339273,
+        1119.36,
+        1428.8777191732001,
+        2030.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3467><y_0.132>The Thanksgiving Reunion<x_0.6631><y_0.1539><class_Title>\n\n<x_0.1982><y_0.1664>Grads of the classes from '16 through '23 swarmed about the Campus, Thanksgiving 1923, renewing old friendships and visiting historic spots ever present in their memories-and, in general, out to make the most of their annual visit to the scene of their pursuit of a collegiate training.<x_0.8125><y_0.2313><class_Text>\n\n<x_0.1992><y_0.2336>The Pallas Athene and Elizabeth literary societies entertained the feminine contingent at the annual alumnae breakfast which was followed by the business meeting in the Amphitheater. Mrs. Mary Clark Weir Jarvis, '20, presided in the absence of L. M. Kingsland, the President, who was in Venezuela. The following officers for the year 1924 were chosen: Dudley C. Jarvis, '16, President; Miss Sarah Lane, '19, Vice President; E. R. Duggan, '22, and Mrs. F. McAllister Jameson, '18, new members of the Executive Board.<x_0.8125><y_0.3477><class_Text>\n\n<x_0.1992><y_0.35>A snappy serving of that great alumni game, football, kept the bunch busy in the afternoon, and in the evening, a banquet of turkey-with all the fixings- served to take the mind from Horned Frogs and \"6 to o.\"<x_0.8135><y_0.3969><class_Text>\n\n<x_0.2002><y_0.4>The Dramatic Club presented \"Holbein at Blackfriars\" and \"The Wedding Gift\" as a prelude to the final event, a dance.<x_0.8115><y_0.4313><class_Text>\n\n<x_0.2021><y_0.4664><x_0.8105><y_0.8461><class_Picture>",
+  "elapsed_sec": 11.993634432554245,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 140,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

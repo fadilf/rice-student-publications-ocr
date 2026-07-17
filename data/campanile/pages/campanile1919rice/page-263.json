@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        483.3544858757062,
+        260.64,
+        1184.2533785310732,
+        318.72
+      ],
+      "text": "You always feel at home in the"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        191.91475706214692,
+        405.12,
+        1473.9374463276836,
+        515.52
+      ],
+      "text": "SOUTH TEXAS COMMERCIAL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        397.52216949152535,
+        646.8000000000001,
+        670.0397740112995,
+        686.16
+      ],
+      "text": "BECAUSE-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        395.5714350282486,
+        714.48,
+        1272.036429378531,
+        1021.9200000000001
+      ],
+      "text": "Every officer and employee is a perfectly normal individual--alive and alert to human interests and impulses. The entire absence of that cold, ponderous, mechanical, unsympathetic atmosphere will make your business relations unusually pleasant and cordial at this bank."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        618.540384180791,
+        1203.8400000000001,
+        1045.3610847457628,
+        1408.08
+      ],
+      "text": "CHECKING COMMERCIAL SAVINGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        407.08076836158193,
+        1588.08,
+        1260.5270960451978,
+        1700.64
+      ],
+      "text": "_Savings Department open Saturday Evenings 5 to 8_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        214.73835028248584,
+        1811.2800000000002,
+        1452.8695141242938,
+        2017.44
+      ],
+      "text": "South Texas Commercial National Bank"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        608.9817853107345,
+        2079.3599999999997,
+        1060.576813559322,
+        2122.56
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.3223><y_0.1086>You always feel at home in the<x_0.6816><y_0.1328><class_Text>\n\n<x_0.1729><y_0.1688>SOUTH TEXAS COMMERCIAL<x_0.8301><y_0.2148><class_Section-header>\n\n<x_0.2783><y_0.2695>BECAUSE-<x_0.418><y_0.2859><class_Section-header>\n\n<x_0.2773><y_0.2977>Every officer and employee is a perfectly normal individual--alive and alert to human interests and impulses. The entire absence of that cold, ponderous, mechanical, unsympathetic atmosphere will make your business relations unusually pleasant and cordial at this bank.<x_0.7266><y_0.4258><class_Text>\n\n<x_0.3916><y_0.5016>CHECKING COMMERCIAL SAVINGS<x_0.6104><y_0.5867><class_Section-header>\n\n<x_0.2832><y_0.6617>_Savings Department open Saturday Evenings 5 to 8_<x_0.7207><y_0.7086><class_Text>\n\n<x_0.1846><y_0.7547>South Texas Commercial National Bank<x_0.8193><y_0.8406><class_Section-header>\n\n<x_0.3867><y_0.8664>HOUSTON, TEXAS<x_0.6182><y_0.8844><class_Text>",
+  "elapsed_sec": 1.2495824694633484,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 263,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

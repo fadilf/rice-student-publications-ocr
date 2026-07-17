@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        676.4805094527363,
+        133.2,
+        1171.6371195451316,
+        180.0
+      ],
+      "text": "# CHOPANIE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1034.5378297086,
+        373.2,
+        1274.607852167733,
+        401.28
+      ],
+      "text": "UNDERWOOD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        804.2188235963041,
+        431.28,
+        1506.877061549396,
+        892.5600000000001
+      ],
+      "text": "Underwood, with practically no previous basketball experience, yet gifted with an enormous physique, stepped into regular position as guard. He presented an obstacle that was practically impassable and combined with size was a natural ability and skill so unusual in large men. And when the situation demanded it, Wash was speedy enough to advance the ball into enemy territory with a lightning like dribble. This being his first season in the sport, the following seasons should witness a rapid development."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.7178029850746,
+        952.56,
+        792.7126243070363,
+        1541.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        859.4095761194029,
+        1170.0,
+        975.446670646766,
+        1293.8400000000001
+      ],
+      "text": "R"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1046.0440289978678,
+        960.0,
+        1501.22147206823,
+        1539.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.6341674484719,
+        1588.08,
+        760.3392500355365,
+        1616.16
+      ],
+      "text": "PRAFKA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.6347746979389,
+        1648.08,
+        1038.438236247335,
+        2148.72
+      ],
+      "text": "Rolling up a season’s score of seventy odd points put Prafka well up among the conference scorers. Something praiseworthy when done with a losing team. In the S. M. U. game he was particularly accurate, scoring eighteen points, one of the highest scores of the season. Despite a tendency to individuality, Prafka proved more than a valuable addition from the '27 Freshmen Squad. He is an experienced player, with sound basketball judgment and a share of speed and skill. His ability in the S. M.U. game at Dallas excited much newspaper comment in that locality."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1093.6289887704336,
+        1689.36,
+        1499.2712687988628,
+        2088.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1179.2429122956644,
+        2092.56,
+        1409.756938734897,
+        2146.7999999999997
+      ],
+      "text": "JOE PRAFKA Port Arthur, Texas"
+    }
+  ],
+  "raw_text": "<x_0.4238><y_0.0555># CHOPANIE<x_0.6777><y_0.075><class_Title>\n\n<x_0.6074><y_0.1555>UNDERWOOD<x_0.7305><y_0.1672><class_Section-header>\n\n<x_0.4893><y_0.1797>Underwood, with practically no previous basketball experience, yet gifted with an enormous physique, stepped into regular position as guard. He presented an obstacle that was practically impassable and combined with size was a natural ability and skill so unusual in large men. And when the situation demanded it, Wash was speedy enough to advance the ball into enemy territory with a lightning like dribble. This being his first season in the sport, the following seasons should witness a rapid development.<x_0.8496><y_0.3719><class_Text>\n\n<x_0.2383><y_0.3969><x_0.4834><y_0.6422><class_Picture>\n\n<x_0.5176><y_0.4875>R<x_0.5771><y_0.5391><class_Caption>\n\n<x_0.6133><y_0.4><x_0.8467><y_0.6414><class_Picture>\n\n<x_0.3926><y_0.6617>PRAFKA<x_0.4668><y_0.6734><class_Section-header>\n\n<x_0.248><y_0.6867>Rolling up a season’s score of seventy odd points put Prafka well up among the conference scorers. Something praiseworthy when done with a losing team. In the S. M. U. game he was particularly accurate, scoring eighteen points, one of the highest scores of the season. Despite a tendency to individuality, Prafka proved more than a valuable addition from the '27 Freshmen Squad. He is an experienced player, with sound basketball judgment and a share of speed and skill. His ability in the S. M.U. game at Dallas excited much newspaper comment in that locality.<x_0.6094><y_0.8953><class_Text>\n\n<x_0.6377><y_0.7039><x_0.8457><y_0.8703><class_Picture>\n\n<x_0.6816><y_0.8719>JOE PRAFKA Port Arthur, Texas<x_0.7998><y_0.8945><class_Caption>",
+  "elapsed_sec": 3.3109081983566284,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 262,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

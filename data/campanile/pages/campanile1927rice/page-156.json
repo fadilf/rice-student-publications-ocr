@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        260.0765860149355,
+        301.92,
+        1431.8084507807198,
+        780.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        258.32074405974197,
+        855.12,
+        814.5324567549219,
+        1338.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1003.1879201629329,
+        988.08,
+        1351.8200950441276,
+        1230.0
+      ],
+      "text": "And then the roads are scraped, the hedges trimmed, and everything settles down for its three months rest."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        256.3698085539715,
+        1417.44,
+        1428.1016733197555,
+        2011.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1258><x_0.791><y_0.325><class_Picture>\n\n<x_0.1895><y_0.3563><x_0.4746><y_0.5578><class_Picture>\n\n<x_0.5713><y_0.4117>And then the roads are scraped, the hedges trimmed, and everything settles down for its three months rest.<x_0.75><y_0.5125><class_Text>\n\n<x_0.1885><y_0.5906><x_0.7891><y_0.8383><class_Picture>",
+  "elapsed_sec": 1.2787851095199585,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 156,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

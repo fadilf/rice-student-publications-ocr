@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.91750915750913,
+        316.8,
+        499.6276043956044,
+        898.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        316.8679853479853,
+        1500.0,
+        501.57808058608066,
+        2083.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1181.5140805860806,
+        914.88,
+        1373.831032967033,
+        1483.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        699.5514139194139,
+        320.64,
+        992.903032967033,
+        352.56
+      ],
+      "text": "# BOETCHER, \"BOSH\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        730.1738901098901,
+        369.36,
+        962.4756043956044,
+        399.35999999999996
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        549.1696996336997,
+        421.92,
+        1149.136175824176,
+        654.48
+      ],
+      "text": "Boettcher played baseball just as he did football-steadily, pluggingly, a hard worker all the way. He performed in the outfield without making a stellar showing, yet earned his place on the team and his letter. He will be back with the next squad."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        728.2234139194139,
+        1018.08,
+        958.7696996336996,
+        1050.0
+      ],
+      "text": "MELTON, \"PEG\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        726.2729377289377,
+        1064.8799999999999,
+        960.5251282051282,
+        1094.8799999999999
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        549.1696996336997,
+        1119.36,
+        1137.823413919414,
+        1413.84
+      ],
+      "text": "Melton was another member of the M. R. C.-\"Mound Relief Corps.\" Along with Dunkerly he kept opponents busy trotting around the sacks. Nevertheless Melton had more stuff on the ball than even Dyer; despite the handicap of a wooden leg he is a fair fielder; and with more inside dope and experience he will create a sensation."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        697.7959853479853,
+        1779.36,
+        998.7544615384616,
+        1811.2800000000002
+      ],
+      "text": "## STEPHENSON, \"DUG\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        722.567032967033,
+        1826.16,
+        973.9834139194138,
+        1856.1599999999999
+      ],
+      "text": "Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        552.8756043956045,
+        1880.6399999999999,
+        1143.4797948717949,
+        2079.3599999999997
+      ],
+      "text": "Stephenson earned his laurels as a utility man, stepping into Harlan's shoes at the end of the season and filling them ably. He proved to be a good fielder and fair hitter and will be back for two more years of Rice baseball."
+    }
+  ],
+  "raw_text": "<x_0.251><y_0.132><x_0.3457><y_0.3742><class_Picture>\n\n<x_0.252><y_0.625><x_0.3467><y_0.868><class_Picture>\n\n<x_0.6953><y_0.3812><x_0.7939><y_0.618><class_Picture>\n\n<x_0.4482><y_0.1336># BOETCHER, \"BOSH\"<x_0.5986><y_0.1469><class_Section-header>\n\n<x_0.4639><y_0.1539>Houston, Texas<x_0.583><y_0.1664><class_Text>\n\n<x_0.3711><y_0.1758>Boettcher played baseball just as he did football-steadily, pluggingly, a hard worker all the way. He performed in the outfield without making a stellar showing, yet earned his place on the team and his letter. He will be back with the next squad.<x_0.6787><y_0.2727><class_Text>\n\n<x_0.4629><y_0.4242>MELTON, \"PEG\"<x_0.5811><y_0.4375><class_Section-header>\n\n<x_0.4619><y_0.4437>Houston, Texas<x_0.582><y_0.4562><class_Text>\n\n<x_0.3711><y_0.4664>Melton was another member of the M. R. C.-\"Mound Relief Corps.\" Along with Dunkerly he kept opponents busy trotting around the sacks. Nevertheless Melton had more stuff on the ball than even Dyer; despite the handicap of a wooden leg he is a fair fielder; and with more inside dope and experience he will create a sensation.<x_0.6729><y_0.5891><class_Text>\n\n<x_0.4473><y_0.7414>## STEPHENSON, \"DUG\"<x_0.6016><y_0.7547><class_Section-header>\n\n<x_0.46><y_0.7609>Beaumont, Texas<x_0.5889><y_0.7734><class_Text>\n\n<x_0.373><y_0.7836>Stephenson earned his laurels as a utility man, stepping into Harlan's shoes at the end of the season and filling them ably. He proved to be a good fielder and fair hitter and will be back for two more years of Rice baseball.<x_0.6758><y_0.8664><class_Text>",
+  "elapsed_sec": 1.6767111122608185,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 248,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

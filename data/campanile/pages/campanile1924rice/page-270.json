@@ -1,0 +1,99 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        471.5334500356379,
+        649.7040000000001,
+        1286.4050429080542,
+        709.3679999999999
+      ],
+      "text": "# Review of Track Season"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        347.73647555238773,
+        758.9999999999999,
+        1397.5434012829653,
+        967.296
+      ],
+      "text": "The 1923 Rice track season was one of the best seasons that the Owls have had in some time. The Owls won three meets out of six that they participated in. The three meets that the Owls lost were not disgraces, for in most cases the Rice team was far outclassed before the meet ever started."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.88200370634354,
+        979.704,
+        1395.3978731290094,
+        1190.1119999999999
+      ],
+      "text": "These three meets that Rice lost were with Texas University, Texas A. & M., and the Southwestern Conference meet in which some seven colleges were entered. And so in reality the Owls only lost two out of five meets, which is an excellent record for a Rice track team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.88200370634354,
+        1200.408,
+        1401.6199047754812,
+        1501.368
+      ],
+      "text": "Rice kept up her tradition of having individual stars. Among these were Captain Burt Hinkley, who never failed to take first place in the broad jump, in which event he holds the Conference Record. Captain elect Stancliff, who in the majority of the meets was high point man, being tied once by Sam Fitch, who running for the Owls the first time proved to be a star in the 100 and 220-yard dashes."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.88200370634354,
+        1507.7040000000002,
+        1399.688929436921,
+        1633.632
+      ],
+      "text": "Goss kept up his 1922 record and stepped into Lindsey's shoes and succeeded in taking first place in the 10o and 220 in nearly every meet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.88200370634354,
+        1639.704,
+        1399.688929436921,
+        1808.928
+      ],
+      "text": "The prospect for the 1924 track team is anything but bright with both Hinkley and Goss graduating and the loss of Coach Phil Arbuckle, who resigned as head coach of athletics at the beginning of the year."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.88200370634354,
+        1815.0,
+        1399.688929436921,
+        1998.48
+      ],
+      "text": "Rice has always had sufficient amount of individual stars but has been lacking material that was capable of taking second place, and for this reason alone, many a track meet has been lost to Rice."
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.2461># Review of Track Season<x_0.6777><y_0.2687><class_Title>\n\n<x_0.2402><y_0.2875>The 1923 Rice track season was one of the best seasons that the Owls have had in some time. The Owls won three meets out of six that they participated in. The three meets that the Owls lost were not disgraces, for in most cases the Rice team was far outclassed before the meet ever started.<x_0.7295><y_0.3664><class_Text>\n\n<x_0.2412><y_0.3711>These three meets that Rice lost were with Texas University, Texas A. & M., and the Southwestern Conference meet in which some seven colleges were entered. And so in reality the Owls only lost two out of five meets, which is an excellent record for a Rice track team.<x_0.7285><y_0.4508><class_Text>\n\n<x_0.2412><y_0.4547>Rice kept up her tradition of having individual stars. Among these were Captain Burt Hinkley, who never failed to take first place in the broad jump, in which event he holds the Conference Record. Captain elect Stancliff, who in the majority of the meets was high point man, being tied once by Sam Fitch, who running for the Owls the first time proved to be a star in the 100 and 220-yard dashes.<x_0.7314><y_0.5687><class_Text>\n\n<x_0.2412><y_0.5711>Goss kept up his 1922 record and stepped into Lindsey's shoes and succeeded in taking first place in the 10o and 220 in nearly every meet.<x_0.7305><y_0.6188><class_Text>\n\n<x_0.2412><y_0.6211>The prospect for the 1924 track team is anything but bright with both Hinkley and Goss graduating and the loss of Coach Phil Arbuckle, who resigned as head coach of athletics at the beginning of the year.<x_0.7305><y_0.6852><class_Text>\n\n<x_0.2412><y_0.6875>Rice has always had sufficient amount of individual stars but has been lacking material that was capable of taking second place, and for this reason alone, many a track meet has been lost to Rice.<x_0.7305><y_0.757><class_Text>",
+  "elapsed_sec": 7.366490125656128,
+  "image_size": [
+    1809,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 270,
+  "render_size": [
+    1809,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

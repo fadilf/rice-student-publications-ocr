@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        225.03370786516854,
+        86.16,
+        1333.5797573033708,
+        157.44000000000003
+      ],
+      "text": "Gno Rice Insubile 200"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.60915056179775,
+        191.27999999999997,
+        1364.0043146067412,
+        1946.1599999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0359>Gno Rice Insubile 200<x_0.7559><y_0.0656><class_Title>\n\n<x_0.1719><y_0.0797><x_0.7715><y_0.8109><class_Picture>",
+  "elapsed_sec": 2.9347324669361115,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 205,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        148.512,
+        161.28,
+        1533.6485517241379,
+        922.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        702.9567999999999,
+        982.56,
+        872.4897103448275,
+        1218.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        870.7339034482759,
+        1160.6399999999999,
+        1413.6684137931034,
+        1203.8400000000001
+      ],
+      "text": "T’S EASIER than selecting a"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.45699310344827,
+        1265.52,
+        1413.6684137931034,
+        1308.72
+      ],
+      "text": "card or writing a letter ... and oh, the happiness it brings!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.45699310344827,
+        1351.92,
+        1411.7175172413793,
+        1395.1200000000001
+      ],
+      "text": "Don’t forget the folks back home on special occasions."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        331.5060965517241,
+        1438.08,
+        1413.6684137931034,
+        1479.36
+      ],
+      "text": "Let the telephone unite you with your loved ones more"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.45699310344827,
+        1522.56,
+        1413.6684137931034,
+        1565.52
+      ],
+      "text": "often. Long Distance mitigates the pain of separation."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.45699310344827,
+        1608.72,
+        1415.6193103448275,
+        1651.92
+      ],
+      "text": "$Miles away from home, trying to make your “mark” and"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        335.4078896551724,
+        1695.1200000000001,
+        1413.6684137931034,
+        1736.16
+      ],
+      "text": "feeling blue ... remember – a chat with mother and dad or"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        337.1636965517242,
+        1779.36,
+        1413.6684137931034,
+        1822.56
+      ],
+      "text": "your best pal over the telephone is a sure cure. Try it."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        243.91084137931037,
+        2006.1599999999999,
+        1501.2636689655174,
+        2058.72
+      ],
+      "text": "SOUTHWESTERN BELL TELEPHONE CO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        802.0623448275862,
+        2100.0,
+        943.1121655172415,
+        2236.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.123><y_0.0672><x_0.833><y_0.3844><class_Picture>\n\n<x_0.4072><y_0.4094><x_0.4941><y_0.5078><class_Picture>\n\n<x_0.4932><y_0.4836>T’S EASIER than selecting a<x_0.7715><y_0.5016><class_Text>\n\n<x_0.2178><y_0.5273>card or writing a letter ... and oh, the happiness it brings!<x_0.7715><y_0.5453><class_Text>\n\n<x_0.2178><y_0.5633>Don’t forget the folks back home on special occasions.<x_0.7705><y_0.5813><class_Text>\n\n<x_0.2168><y_0.5992>Let the telephone unite you with your loved ones more<x_0.7715><y_0.6164><class_Text>\n\n<x_0.2178><y_0.6344>often. Long Distance mitigates the pain of separation.<x_0.7715><y_0.6523><class_Text>\n\n<x_0.2178><y_0.6703>$Miles away from home, trying to make your “mark” and<x_0.7725><y_0.6883><class_Text>\n\n<x_0.2188><y_0.7063>feeling blue ... remember – a chat with mother and dad or<x_0.7715><y_0.7234><class_Text>\n\n<x_0.2197><y_0.7414>your best pal over the telephone is a sure cure. Try it.<x_0.7715><y_0.7594><class_Text>\n\n<x_0.1719><y_0.8359>SOUTHWESTERN BELL TELEPHONE CO.<x_0.8164><y_0.8578><class_Caption>\n\n<x_0.458><y_0.875><x_0.5303><y_0.932><class_Picture>",
+  "elapsed_sec": 1.459621012210846,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 345,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

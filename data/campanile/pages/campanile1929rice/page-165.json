@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 165,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1883,
+        2640
+      ],
+      "text": "This year, as usual, Miss Blake and Reverend Summers have made the Autry House one of the most popular places about the campus. Students flock to the Autry House for their morning \"cokes,\" a friendly game of bridge, or a quick lunch before that afternoon lab. And many is the ride that has been hopped while standing on the esplanade across the street.\n"
+    }
+  ],
+  "raw_text": "This year, as usual, Miss Blake and Reverend Summers have made the Autry House one of the most popular places about the campus. Students flock to the Autry House for their morning \"cokes,\" a friendly game of bridge, or a quick lunch before that afternoon lab. And many is the ride that has been hopped while standing on the esplanade across the street.\n",
+  "render_size": [
+    1883,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

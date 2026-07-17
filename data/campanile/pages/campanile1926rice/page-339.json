@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        229.41793602225314,
+        82.56,
+        1342.254849513213,
+        157.44000000000003
+      ],
+      "text": "69 Rice Lushube 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        193.32487343532688,
+        210.0,
+        1376.396935744089,
+        997.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.88465757997218,
+        1038.72,
+        1378.347912100139,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.0344>69 Rice Lushube 20<x_0.7559><y_0.0656><class_Title>\n\n<x_0.167><y_0.0875><x_0.7734><y_0.4156><class_Picture>\n\n<x_0.1719><y_0.4328><x_0.7744><y_0.843><class_Picture>",
+  "elapsed_sec": 3.4923178255558014,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 339,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

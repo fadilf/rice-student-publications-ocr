@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.7927724137931,
+        316.8,
+        1078.3092965517242,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        373.4503724137931,
+        2088.72,
+        1661.2371862068965,
+        2165.52
+      ],
+      "text": "THE HARD INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2354><y_0.132><x_0.5996><y_0.4789><class_Picture>\n\n<x_0.2383><y_0.8703>THE HARD INSTITUTE<x_0.8984><y_0.9023><class_Caption>",
+  "elapsed_sec": 3.6757183969020844,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 306,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

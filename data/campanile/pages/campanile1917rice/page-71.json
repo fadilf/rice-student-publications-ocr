@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        373.8538002894355,
+        423.84000000000003,
+        1095.757684515195,
+        513.84
+      ],
+      "text": "# SOPHOMORE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        175.67645730824893,
+        888.72,
+        288.0289667149059,
+        2229.3599999999997
+      ],
+      "text": "PERINALY"
+    }
+  ],
+  "raw_text": "<x_0.2764><y_0.1766># SOPHOMORE<x_0.6465><y_0.2141><class_Title>\n\n<x_0.1748><y_0.3703>PERINALY<x_0.2324><y_0.9289><class_Caption>",
+  "elapsed_sec": 0.9047970175743103,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 71,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

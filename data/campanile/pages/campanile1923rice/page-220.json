@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.81088,
+        367.44000000000005,
+        672.5442133333335,
+        721.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        441.98591999999996,
+        948.7199999999999,
+        544.9764266666667,
+        976.8
+      ],
+      "text": "TAYLOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.38186666666667,
+        1537.4399999999998,
+        876.379591111111,
+        1929.36
+      ],
+      "text": "Jack has not usually been placed along with the coaches in previous Athletic write-ups, but his interest in the university he works for and the men he works with should place him there. He has been here as long as we have had athletics. While he is now somewhat more portly than he was when he came, he is just as handy with his liniments, bandages and buckets."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        866.8217600000002,
+        474.47999999999996,
+        1543.0870755555554,
+        862.56
+      ],
+      "text": "For several years has Push Taylor assisted in directing the destinies of the Slime football squad with no return but the appreciation of the community he has served, and the satisfaction that he, as a true lover of the game, gets out of keeping up with it. In many ways has Taylor been responsible for the successes of the Freshman teams, which the university at large has heard little."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1144.9741511111113,
+        1520.64,
+        1459.2122311111114,
+        1940.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1112.5945600000002,
+        2002.5600000000002,
+        1379.2385422222223,
+        2032.56
+      ],
+      "text": "\"_DE.''_ JACK SHELTON"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1531><x_0.4121><y_0.3008><class_Picture>\n\n<x_0.2939><y_0.3953>TAYLOR<x_0.3467><y_0.407><class_Section-header>\n\n<x_0.209><y_0.6406>Jack has not usually been placed along with the coaches in previous Athletic write-ups, but his interest in the university he works for and the men he works with should place him there. He has been here as long as we have had athletics. While he is now somewhat more portly than he was when he came, he is just as handy with his liniments, bandages and buckets.<x_0.5166><y_0.8039><class_Text>\n\n<x_0.5117><y_0.1977>For several years has Push Taylor assisted in directing the destinies of the Slime football squad with no return but the appreciation of the community he has served, and the satisfaction that he, as a true lover of the game, gets out of keeping up with it. In many ways has Taylor been responsible for the successes of the Freshman teams, which the university at large has heard little.<x_0.8584><y_0.3594><class_Text>\n\n<x_0.6543><y_0.6336><x_0.8154><y_0.8086><class_Picture>\n\n<x_0.6377><y_0.8344>\"_DE.''_ JACK SHELTON<x_0.7744><y_0.8469><class_Caption>",
+  "elapsed_sec": 1.8132421374320984,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 220,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

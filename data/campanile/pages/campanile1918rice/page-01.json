@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        261.3530716981132,
+        355.498,
+        1359.9752603773586,
+        640.8159999999999
+      ],
+      "text": "THE CAMPANILE '18"
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1469>THE CAMPANILE '18<x_0.7773><y_0.2648><class_Title>",
+  "elapsed_sec": 1.0403454303741455,
+  "image_size": [
+    1629,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.26",
+  "page": 1,
+  "render_size": [
+    1629,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.26",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

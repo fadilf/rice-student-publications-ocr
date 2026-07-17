@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        272.6208359550562,
+        80.64,
+        1381.1668853932586,
+        151.92
+      ],
+      "text": "The 1926 Campaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.5404314606741,
+        181.92000000000002,
+        1413.5417348314606,
+        682.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        703.0503101123595,
+        690.0,
+        948.7871191011236,
+        708.72
+      ],
+      "text": "\"THE DEACON'S HAT\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        539.2257707865169,
+        744.4799999999999,
+        1108.7110741573033,
+        774.48
+      ],
+      "text": "THE FALL AND SPRING BILLS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.59013932584267,
+        789.36,
+        811.6815820224718,
+        1498.08
+      ],
+      "text": "The fall term productions of the Dramatic Club were presented before one of the largest and most responsive audiences ever present at any of the attempts of the club at Autry House. The bill included three one-act plays. In The Girl, by Edward Pepple, the excellent work of Frank Goodrich made much of the small part of Kreps, the butler. The action of the play centered around \"the girl,\" and with few exceptions moved easily through the smooth dialogue of Donald McRoberts and Henry"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        844.0564314606742,
+        785.52,
+        1419.1975820224718,
+        1500.0
+      ],
+      "text": "Easterling. _The Girl_ was carefully worked out and was well received. Philip Gove, Adele Roensch directed. Gilbert Cannan’s _Everybody’s Husband_ directed by Mrs. C. F. Arrowood, off e d good opportunity for the interpretation of contrasting parts by Louise Lamberson, Beatrice Harrison, and Florence Brown. The contrast was emphasized by effective costuming. The action of the Play as a whole was not smooth, but the unfavorable reception given it on its first presenta"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        247.8521258426966,
+        1522.56,
+        1411.5914426966292,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        682.182184269663,
+        2015.52,
+        981.1619685393259,
+        2036.16
+      ],
+      "text": "\"EVERYBODY'S HUSBAND\""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.0336>The 1926 Campaile<x_0.7803><y_0.0633><class_Title>\n\n<x_0.1934><y_0.0758><x_0.7969><y_0.2844><class_Picture>\n\n<x_0.4326><y_0.2875>\"THE DEACON'S HAT\"<x_0.5586><y_0.2953><class_Caption>\n\n<x_0.3486><y_0.3102>THE FALL AND SPRING BILLS<x_0.6406><y_0.3227><class_Section-header>\n\n<x_0.1924><y_0.3289>The fall term productions of the Dramatic Club were presented before one of the largest and most responsive audiences ever present at any of the attempts of the club at Autry House. The bill included three one-act plays. In The Girl, by Edward Pepple, the excellent work of Frank Goodrich made much of the small part of Kreps, the butler. The action of the play centered around \"the girl,\" and with few exceptions moved easily through the smooth dialogue of Donald McRoberts and Henry<x_0.4883><y_0.6242><class_Text>\n\n<x_0.5049><y_0.3273>Easterling. _The Girl_ was carefully worked out and was well received. Philip Gove, Adele Roensch directed. Gilbert Cannan’s _Everybody’s Husband_ directed by Mrs. C. F. Arrowood, off e d good opportunity for the interpretation of contrasting parts by Louise Lamberson, Beatrice Harrison, and Florence Brown. The contrast was emphasized by effective costuming. The action of the Play as a whole was not smooth, but the unfavorable reception given it on its first presenta<x_0.7998><y_0.625><class_Text>\n\n<x_0.1992><y_0.6344><x_0.7959><y_0.832><class_Picture>\n\n<x_0.4219><y_0.8398>\"EVERYBODY'S HUSBAND\"<x_0.5752><y_0.8484><class_Caption>",
+  "elapsed_sec": 1.7982785403728485,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 186,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

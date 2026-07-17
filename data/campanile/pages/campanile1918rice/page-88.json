@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        310.68357891777936,
+        513.84,
+        655.5307985945187,
+        586.8
+      ],
+      "text": "**FRED WILLIAM FRALEY, Jr.**\nEngineering\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1040.363131412509,
+        515.52,
+        1312.6519994378073,
+        588.72
+      ],
+      "text": "**JULIAN ELLIOT FRUIT**\nAcademic\nRichmond, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        442.1468289529164,
+        958.08,
+        716.5812396345748,
+        1029.36
+      ],
+      "text": "# CHARLES GARBRECHT\nEngineering\nSan Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        933.6711465917076,
+        960.0,
+        1217.4679252283906,
+        1031.28
+      ],
+      "text": "# ABRAM LEWIS GELLER\nAcademic\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        308.92813492621224,
+        1402.5600000000002,
+        979.3126903724526,
+        1473.84
+      ],
+      "text": "# KATHERINE HOWARD GRAVES DAVID FUQUA GRAY, Jr.\nAcademic\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1002.133462262825,
+        1400.64,
+        1337.4232646521434,
+        1481.28
+      ],
+      "text": "# GEORGE MAVERK C-REEN\nAcademic\nSan Antonio, Texas\n(President, Second Term)"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.4706653548841,
+        1852.5600000000002,
+        605.9882681658468,
+        1923.84
+      ],
+      "text": "# JENNIE JONES HAIL\nAcademic\nHooston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        979.3126903724526,
+        1850.64,
+        1346.9806819395644,
+        1921.9199999999998
+      ],
+      "text": "# WILLARD STEPIEN HAMILTON\nAcademic\nThrall, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2314><y_0.2141>**FRED WILLIAM FRALEY, Jr.**\nEngineering\nHouston, Texas<x_0.4082><y_0.2445><class_Caption>\n\n<x_0.6055><y_0.2148>**JULIAN ELLIOT FRUIT**\nAcademic\nRichmond, Texas<x_0.7451><y_0.2453><class_Caption>\n\n<x_0.2988><y_0.3992># CHARLES GARBRECHT\nEngineering\nSan Antonio, Texas<x_0.4395><y_0.4289><class_Caption>\n\n<x_0.5508><y_0.4># ABRAM LEWIS GELLER\nAcademic\nHouston, Texas<x_0.6963><y_0.4297><class_Caption>\n\n<x_0.2305><y_0.5844># KATHERINE HOWARD GRAVES DAVID FUQUA GRAY, Jr.\nAcademic\nHouston, Texas<x_0.5742><y_0.6141><class_Caption>\n\n<x_0.5859><y_0.5836># GEORGE MAVERK C-REEN\nAcademic\nSan Antonio, Texas\n(President, Second Term)<x_0.7578><y_0.6172><class_Caption>\n\n<x_0.2559><y_0.7719># JENNIE JONES HAIL\nAcademic\nHooston, Texas<x_0.3828><y_0.8016><class_Caption>\n\n<x_0.5742><y_0.7711># WILLARD STEPIEN HAMILTON\nAcademic\nThrall, Texas<x_0.7627><y_0.8008><class_Caption>",
+  "elapsed_sec": 1.515518844127655,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 88,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

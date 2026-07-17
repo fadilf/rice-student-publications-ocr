@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        261.16736,
+        260.64,
+        1480.278471111111,
+        367.44000000000005
+      ],
+      "text": "Teolin Pilot Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        527.8113422222222,
+        562.56,
+        1293.6081777777779,
+        630.0
+      ],
+      "text": "_Books - Fine Stationery_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        731.64672,
+        661.92,
+        1021.1124622222222,
+        735.12
+      ],
+      "text": "_Engraving_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        287.6952177777777,
+        965.52,
+        744.9106488888889,
+        1014.48
+      ],
+      "text": "1013 Texas Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        285.9396977777778,
+        1023.8399999999999,
+        746.8612266666667,
+        1063.2
+      ],
+      "text": "_Sixty Steps From Main St._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.2544355555556,
+        1005.12,
+        1537.4304,
+        1066.8
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        525.8607644444444,
+        1359.3600000000001,
+        1306.8721066666665,
+        1417.44
+      ],
+      "text": "Long and Short Leaf Yellow Pine"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        662.9863822222221,
+        1438.08,
+        1097.3800533333333,
+        1475.52
+      ],
+      "text": "_Southern Hardwoods_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        295.49752888888884,
+        1638.7199999999998,
+        1541.1364977777778,
+        1674.48
+      ],
+      "text": "LUMBER TIMBERS PILINGTIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        297.2530488888889,
+        1835.52,
+        1545.0376533333335,
+        1906.8
+      ],
+      "text": "Kirby-Bonner Lumber Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        674.4947911111111,
+        1936.8000000000002,
+        1051.5414755555557,
+        1974.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        449.78823111111114,
+        2094.48,
+        1392.5024711111112,
+        2139.36
+      ],
+      "text": "_Ask your retail dealer for “ KIRBY’S STOCK”_"
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1086>Teolin Pilot Company<x_0.8262><y_0.1531><class_Caption>\n\n<x_0.3379><y_0.2344>_Books - Fine Stationery_<x_0.7305><y_0.2625><class_Caption>\n\n<x_0.4424><y_0.2758>_Engraving_<x_0.5908><y_0.3063><class_Caption>\n\n<x_0.2148><y_0.4023>1013 Texas Avenue<x_0.4492><y_0.4227><class_Caption>\n\n<x_0.2139><y_0.4266>_Sixty Steps From Main St._<x_0.4502><y_0.443><class_Caption>\n\n<x_0.5596><y_0.4188>Houston, Texas<x_0.8555><y_0.4445><class_Caption>\n\n<x_0.3369><y_0.5664>Long and Short Leaf Yellow Pine<x_0.7373><y_0.5906><class_Caption>\n\n<x_0.4072><y_0.5992>_Southern Hardwoods_<x_0.6299><y_0.6148><class_Caption>\n\n<x_0.2188><y_0.6828>LUMBER TIMBERS PILINGTIES<x_0.8574><y_0.6977><class_Caption>\n\n<x_0.2197><y_0.7648>Kirby-Bonner Lumber Company<x_0.8594><y_0.7945><class_Caption>\n\n<x_0.4131><y_0.807>HOUSTON, TEXAS<x_0.6064><y_0.8227><class_Caption>\n\n<x_0.2979><y_0.8727>_Ask your retail dealer for “ KIRBY’S STOCK”_<x_0.7812><y_0.8914><class_Caption>",
+  "elapsed_sec": 1.4014519155025482,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 352,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

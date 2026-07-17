@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        273.75906241331484,
+        208.07999999999998,
+        1495.2943079056863,
+        939.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.0028615811373,
+        1051.92,
+        1500.9531772538141,
+        1260.0
+      ],
+      "text": "BEALL: Our fast backfield was the best in Texas football last year and Eric was one of the speed-merchants composing it. He was a wonder at circling ends and everyone remembers his spectacular run in the Trinity game. He tried one end, saw some one coming in and promptly turned around and circled the other for a touchdown."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        870.281945076283,
+        1381.9199999999998,
+        902.6740937586685,
+        1413.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.75906241331484,
+        1528.0800000000002,
+        1500.9531772538141,
+        1741.92
+      ],
+      "text": "CARROLL: Carroll was the freshman who helped fill the holes on the ends caused by Journey and Farr leaving school. But he was a stopper that would fit in more than one hole. Against Texas he played a fine tackle, while he filled in at guard in several games. He was handicapped by two weak knees, and if he can get in shape should prove a find in 1916."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        868.3306108183081,
+        1848.72,
+        900.7227595006934,
+        1880.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        275.71039667128986,
+        1993.2,
+        1502.9045115117892,
+        2253.84
+      ],
+      "text": "HALTOM: San Antonio put in its bid for fame for the first time this year by having a man on the Rice football team. The big freshman played guard and tackle, and at both positions put up a fine defensive game. He was at his best against Notre Dame, when he seemed absolutely undisturbed by the caliber of his opponents. After a little of his calmness wears off he will be a splendid man for the Owls."
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.0867><x_0.833><y_0.3914><class_Picture>\n\n<x_0.2061><y_0.4383>BEALL: Our fast backfield was the best in Texas football last year and Eric was one of the speed-merchants composing it. He was a wonder at circling ends and everyone remembers his spectacular run in the Trinity game. He tried one end, saw some one coming in and promptly turned around and circled the other for a touchdown.<x_0.8359><y_0.525><class_Text>\n\n<x_0.5127><y_0.5758><x_0.5293><y_0.5891><class_Picture>\n\n<x_0.207><y_0.6367>CARROLL: Carroll was the freshman who helped fill the holes on the ends caused by Journey and Farr leaving school. But he was a stopper that would fit in more than one hole. Against Texas he played a fine tackle, while he filled in at guard in several games. He was handicapped by two weak knees, and if he can get in shape should prove a find in 1916.<x_0.8359><y_0.7258><class_Text>\n\n<x_0.5117><y_0.7703><x_0.5283><y_0.7836><class_Picture>\n\n<x_0.208><y_0.8305>HALTOM: San Antonio put in its bid for fame for the first time this year by having a man on the Rice football team. The big freshman played guard and tackle, and at both positions put up a fine defensive game. He was at his best against Notre Dame, when he seemed absolutely undisturbed by the caliber of his opponents. After a little of his calmness wears off he will be a splendid man for the Owls.<x_0.8369><y_0.9391><class_Text>",
+  "elapsed_sec": 1.434344619512558,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 127,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

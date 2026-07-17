@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 280,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1656,
+        2400
+      ],
+      "text": "VERY NEAT TOBY\n\nWOOZIE\n\nLOVE IS BLIND\n\nTREASURE ISLAND\n\nWATCHFUL WAITING\n\n12:45 P.M.\n\nRONEY ROLLS HER OWN\n\nTOODLES & MAC\n\nHOLD IT DEUTCHMAN\n"
+    }
+  ],
+  "raw_text": "VERY NEAT TOBY\n\nWOOZIE\n\nLOVE IS BLIND\n\nTREASURE ISLAND\n\nWATCHFUL WAITING\n\n12:45 P.M.\n\nRONEY ROLLS HER OWN\n\nTOODLES & MAC\n\nHOLD IT DEUTCHMAN\n",
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

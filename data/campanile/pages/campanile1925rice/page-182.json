@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        684.0863022032694,
+        118.08,
+        1177.4877293532338,
+        166.8
+      ],
+      "text": "# CHOPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.1409739872068,
+        352.56,
+        1516.4330575692966,
+        1048.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        619.3395536602701,
+        1145.52,
+        1245.9398641080313,
+        1183.2
+      ],
+      "text": "First Methodist Rice Class"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        779.4512420753376,
+        1220.64,
+        1099.2845782515992,
+        1248.72
+      ],
+      "text": "Ewing Werlein, _Teacher_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        455.5224790334044,
+        1267.44,
+        743.1774612651031,
+        1993.2
+      ],
+      "text": "Avis Bailey<br> Ouida Bailey<br> Frieda Barbour<br> Bernice Barker<br> Florence Bering<br> J. T. Billups<br> Janet Blair<br> Ralph Boelsche<br> Nellie Barden<br> Evelyn Brisbine<br> John Bunch<br> Mabel Burden<br> Zella Burroughs<br> Myron Canon<br> Louise Carleton<br> Myrtle Cocke<br> Mayme Collins<br> Charles Duller<br> S. E. Dunnam<br> Wilmot Everett<br> Florence Eversberg<br> Pinckney Fleming<br> Eldridge Gammill<br> Willie Mae Garrison<br> Velma George<br> Ernest Gill<br> R. A. Glover<br> William Grace"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        804.2188235963041,
+        1265.52,
+        1074.5169967306326,
+        1966.8
+      ],
+      "text": "Margaret Haggart Lottie Hall Grace Harris Randolph Harris Stella Herzig Herbert Hitson Elizabeth Holt Esma Jones Vera Jones May Kattman William Killebrew M. Libjertrand Mike Looby Zoe McBride Ellen McCarter Sadie McLean Leona Martin Mira Donna May Margaret Milby Coy Mills Harold Mortimer O. W. Muckelroy Alice Murphy Esther Oberholtzer Selma Priesmeyer Jack Reynolds Edith Robinson"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1133.6081557924663,
+        1269.3600000000001,
+        1428.868930774698,
+        1995.1200000000001
+      ],
+      "text": "Vincent Rosheger John Saint DeWitt Sanders Arabella Scharnberg stella Scharnberg Bruce Schuller William Schwedler Louise Scoopmire Albert Simpson Fleda Smith Flossie Smith Will Rivers Smith Dorothy Sorrells Fred Stancliff Altha Stephens Mary Lynn Stevenson Jewel Stuart Hazel Tanner Tony Thompson George Titterington Virginia Warlick Margaret Watt Dorothy Whistle Norris White Grace Whitten Beverly Williams Louise Williams Zaleme Williamson"
+    }
+  ],
+  "raw_text": "<x_0.4277><y_0.0492># CHOPANILE<x_0.6807><y_0.0695><class_Title>\n\n<x_0.2539><y_0.1469><x_0.8545><y_0.4367><class_Picture>\n\n<x_0.3945><y_0.4773>First Methodist Rice Class<x_0.7158><y_0.493><class_Section-header>\n\n<x_0.4766><y_0.5086>Ewing Werlein, _Teacher_<x_0.6406><y_0.5203><class_Text>\n\n<x_0.3105><y_0.5281>Avis Bailey<br> Ouida Bailey<br> Frieda Barbour<br> Bernice Barker<br> Florence Bering<br> J. T. Billups<br> Janet Blair<br> Ralph Boelsche<br> Nellie Barden<br> Evelyn Brisbine<br> John Bunch<br> Mabel Burden<br> Zella Burroughs<br> Myron Canon<br> Louise Carleton<br> Myrtle Cocke<br> Mayme Collins<br> Charles Duller<br> S. E. Dunnam<br> Wilmot Everett<br> Florence Eversberg<br> Pinckney Fleming<br> Eldridge Gammill<br> Willie Mae Garrison<br> Velma George<br> Ernest Gill<br> R. A. Glover<br> William Grace<x_0.458><y_0.8305><class_Text>\n\n<x_0.4893><y_0.5273>Margaret Haggart Lottie Hall Grace Harris Randolph Harris Stella Herzig Herbert Hitson Elizabeth Holt Esma Jones Vera Jones May Kattman William Killebrew M. Libjertrand Mike Looby Zoe McBride Ellen McCarter Sadie McLean Leona Martin Mira Donna May Margaret Milby Coy Mills Harold Mortimer O. W. Muckelroy Alice Murphy Esther Oberholtzer Selma Priesmeyer Jack Reynolds Edith Robinson<x_0.6279><y_0.8195><class_Text>\n\n<x_0.6582><y_0.5289>Vincent Rosheger John Saint DeWitt Sanders Arabella Scharnberg stella Scharnberg Bruce Schuller William Schwedler Louise Scoopmire Albert Simpson Fleda Smith Flossie Smith Will Rivers Smith Dorothy Sorrells Fred Stancliff Altha Stephens Mary Lynn Stevenson Jewel Stuart Hazel Tanner Tony Thompson George Titterington Virginia Warlick Margaret Watt Dorothy Whistle Norris White Grace Whitten Beverly Williams Louise Williams Zaleme Williamson<x_0.8096><y_0.8313><class_Text>",
+  "elapsed_sec": 4.6795913875103,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 182,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

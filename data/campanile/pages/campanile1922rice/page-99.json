@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        228.07533983976694,
+        386.15999999999997,
+        443.35743044428256,
+        450.0
+      ],
+      "text": "BUTE, ElizabetH\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        150.07458237436268,
+        487.44,
+        530.9132806991988,
+        551.28
+      ],
+      "text": "Campbell, Edward Maxwell\nTemple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.360080407866,
+        592.5600000000001,
+        487.0378546249089,
+        654.48
+      ],
+      "text": "Cannan, Hazel Bell Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.3100993445011,
+        770.64,
+        485.08783568827386,
+        832.56
+      ],
+      "text": "Castle, Mary Wilma Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.14993270211218,
+        871.9200000000001,
+        496.59294741442096,
+        933.84
+      ],
+      "text": "Chambers, Bertie May Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        159.43467327021122,
+        1051.92,
+        523.3082068463219,
+        1111.92
+      ],
+      "text": "Chandler, Dorothy Renfro Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.33546860888572,
+        1153.2,
+        445.1124474872542,
+        1213.1999999999998
+      ],
+      "text": "Chivers, Fay Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.21013721777126,
+        1254.48,
+        483.3328186453023,
+        1314.48
+      ],
+      "text": "Christenson, Gladys Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        172.88980393299346,
+        1432.56,
+        519.4081689730516,
+        1492.56
+      ],
+      "text": "Clarke, Corinne Muldrow Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        174.83982286962856,
+        1531.9199999999998,
+        525.0632238892935,
+        1593.8400000000001
+      ],
+      "text": "Brown, Theodore St. John Texas City, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        191.80498761835398,
+        1633.2,
+        502.2480023306627,
+        1693.2
+      ],
+      "text": "Brooks, James Andrew New York, New York"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        214.81521107064825,
+        1811.2800000000002,
+        485.08783568827386,
+        1871.28
+      ],
+      "text": "Bugg, Joel Harrison Groesbeck, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.1253209031318,
+        1910.64,
+        469.87768798252,
+        1972.56
+      ],
+      "text": "Buhler, Elizabeth Victoria, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        578.4937427530954,
+        286.8,
+        1309.75084399126,
+        2101.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2041><y_0.1609>BUTE, ElizabetH\nHouston, Texas<x_0.3145><y_0.1875><class_Text>\n\n<x_0.1641><y_0.2031>Campbell, Edward Maxwell\nTemple, Texas<x_0.3594><y_0.2297><class_Text>\n\n<x_0.1904><y_0.2469>Cannan, Hazel Bell Houston, Texas<x_0.3369><y_0.2727><class_Text>\n\n<x_0.1914><y_0.3211>Castle, Mary Wilma Houston, Texas<x_0.3359><y_0.3469><class_Text>\n\n<x_0.1826><y_0.3633>Chambers, Bertie May Houston, Texas<x_0.3418><y_0.3891><class_Text>\n\n<x_0.1689><y_0.4383>Chandler, Dorothy Renfro Houston, Texas<x_0.3555><y_0.4633><class_Text>\n\n<x_0.2109><y_0.4805>Chivers, Fay Houston, Texas<x_0.3154><y_0.5055><class_Text>\n\n<x_0.1934><y_0.5227>Christenson, Gladys Houston, Texas<x_0.335><y_0.5477><class_Text>\n\n<x_0.1758><y_0.5969>Clarke, Corinne Muldrow Houston, Texas<x_0.3535><y_0.6219><class_Text>\n\n<x_0.1768><y_0.6383>Brown, Theodore St. John Texas City, Texas<x_0.3564><y_0.6641><class_Text>\n\n<x_0.1855><y_0.6805>Brooks, James Andrew New York, New York<x_0.3447><y_0.7055><class_Text>\n\n<x_0.1973><y_0.7547>Bugg, Joel Harrison Groesbeck, Texas<x_0.3359><y_0.7797><class_Text>\n\n<x_0.2031><y_0.7961>Buhler, Elizabeth Victoria, Texas<x_0.3281><y_0.8219><class_Text>\n\n<x_0.3838><y_0.1195><x_0.7588><y_0.8758><class_Picture>",
+  "elapsed_sec": 1.0949679911136627,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 99,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

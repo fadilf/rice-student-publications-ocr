@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.0367007751937,
+        303.84,
+        971.1301209302327,
+        335.52000000000004
+      ],
+      "text": "## THE FINAL BALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.15428104298803,
+        369.36,
+        1315.7177843551797,
+        671.28
+      ],
+      "text": "The final ball that night came as the crowning event, the end of a perfect day. The Commons was transformed into a veritable rainbow-land, its rosy hues significant of the high hopes of Commencement time. Cozy corners were ingeniously set aisde by bright festoons of bunting from which were suspended merrily bobbing balloons of \"all the colors of the rainbow.\" The cloisters and hedged paths of the Residential Court, softly lighted by Japanese lanterns, and fragrant with the sweet scents of the summer night were popular promenading places."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        275.90939647639175,
+        678.72,
+        1313.9626689217757,
+        885.12
+      ],
+      "text": "Delightful refreshments in the form of dainty ice cream baskets filled with cherries were served just as the evening reached its climax. Though the dancers were loath to leave, this pleasant affair, too, had to have an end. As the last guests departed under the glowing stars of that June night, the Second Commencement of Rice Institute passed into history and became a sacred memory in the hearts of the men and women of '17."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        565.5034429880197,
+        1179.36,
+        1030.2190071881607,
+        1916.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3887><y_0.1266>## THE FINAL BALL<x_0.5713><y_0.1398><class_Section-header>\n\n<x_0.2139><y_0.1539>The final ball that night came as the crowning event, the end of a perfect day. The Commons was transformed into a veritable rainbow-land, its rosy hues significant of the high hopes of Commencement time. Cozy corners were ingeniously set aisde by bright festoons of bunting from which were suspended merrily bobbing balloons of \"all the colors of the rainbow.\" The cloisters and hedged paths of the Residential Court, softly lighted by Japanese lanterns, and fragrant with the sweet scents of the summer night were popular promenading places.<x_0.748><y_0.2797><class_Text>\n\n<x_0.2148><y_0.2828>Delightful refreshments in the form of dainty ice cream baskets filled with cherries were served just as the evening reached its climax. Though the dancers were loath to leave, this pleasant affair, too, had to have an end. As the last guests departed under the glowing stars of that June night, the Second Commencement of Rice Institute passed into history and became a sacred memory in the hearts of the men and women of '17.<x_0.7471><y_0.3688><class_Text>\n\n<x_0.3633><y_0.4914><x_0.6016><y_0.7984><class_Picture>",
+  "elapsed_sec": 2.3921965658664703,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 141,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

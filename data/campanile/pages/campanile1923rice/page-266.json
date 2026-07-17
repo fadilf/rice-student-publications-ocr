@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        419.16416000000004,
+        494.88,
+        1358.3673600000002,
+        1899.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        716.4322133333334,
+        1946.1599999999999,
+        1063.0498844444444,
+        1989.36
+      ],
+      "text": "_Capt. J. H. Hughes_"
+    }
+  ],
+  "raw_text": "<x_0.2822><y_0.2062><x_0.7637><y_0.7914><class_Picture>\n\n<x_0.4346><y_0.8109>_Capt. J. H. Hughes_<x_0.6123><y_0.8289><class_Caption>",
+  "elapsed_sec": 1.7783313393592834,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 266,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

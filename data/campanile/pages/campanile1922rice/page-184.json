@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.3629449275362,
+        474.47999999999996,
+        1424.3390005797103,
+        1440.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        319.3040927536232,
+        1528.0800000000002,
+        1329.1311907246377,
+        1571.28
+      ],
+      "text": "THE KU KLUX KLAN OF RICE INSTITUTE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        546.0079350724639,
+        1614.48,
+        1075.6989263768116,
+        1644.48
+      ],
+      "text": "\"The Year the Owls Were So Bad\""
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.1977><x_0.8154><y_0.6><class_Picture>\n\n<x_0.249><y_0.6367>THE KU KLUX KLAN OF RICE INSTITUTE<x_0.7666><y_0.6547><class_Title>\n\n<x_0.3652><y_0.6727>\"The Year the Owls Were So Bad\"<x_0.6367><y_0.6852><class_Text>",
+  "elapsed_sec": 1.379858136177063,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.69",
+  "page": 184,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

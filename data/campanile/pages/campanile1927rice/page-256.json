@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.2389963340122,
+        301.92,
+        757.3700464358452,
+        712.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1047.08396904277,
+        288.72,
+        1485.2640836388325,
+        710.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        503.94352423625253,
+        714.48,
+        603.0510479293957,
+        727.4399999999999
+      ],
+      "text": "BLOXSOM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1220.3270419551934,
+        716.16,
+        1290.950907264087,
+        729.36
+      ],
+      "text": "GRANT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        787.8046403258655,
+        838.08,
+        1016.4542816021723,
+        862.56
+      ],
+      "text": "_Texas A. and M._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        340.0649417515275,
+        894.4799999999999,
+        1410.933440868975,
+        928.0799999999999
+      ],
+      "text": "The Rice nine was twice defeated by the Aggie team during the 1926 season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.67941235573653,
+        933.84,
+        1490.921796605567,
+        1078.08
+      ],
+      "text": "The first game was played on Rice Field. Ables who pitched the greater part of the game for the Owls was hit hard, especially in the early innings. The Owls fielded rag-gedly, making four errors. Wood held the Aggies at bay after he replaced Ables in the box."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        309.63034786150706,
+        1091.28,
+        1488.9708610997964,
+        1274.88
+      ],
+      "text": "The Owls could not solve the brilliant pitching of Hillin and lost the second game to the Farmers at College Station. Two meagre hits were all that the Aggie ace gave up. Wood also pitched well for Rice, but a bad first inning in which a double play was messed up gave the opponents the game. Five hits were sufficient to enable A. and M. to win."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        1509.3600000000001,
+        1487.0199255940256,
+        2056.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        740.2018139850645,
+        2081.2799999999997,
+        1043.1820980312289,
+        2094.48
+      ],
+      "text": "BLOXSOM SCORES ON TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1258><x_0.4453><y_0.2969><class_Picture>\n\n<x_0.5938><y_0.1203><x_0.8184><y_0.2961><class_Picture>\n\n<x_0.3154><y_0.2977>BLOXSOM<x_0.3662><y_0.3031><class_Caption>\n\n<x_0.6826><y_0.2984>GRANT<x_0.7188><y_0.3039><class_Caption>\n\n<x_0.4609><y_0.3492>_Texas A. and M._<x_0.5781><y_0.3594><class_Section-header>\n\n<x_0.2314><y_0.3727>The Rice nine was twice defeated by the Aggie team during the 1926 season.<x_0.7803><y_0.3867><class_Text>\n\n<x_0.2148><y_0.3891>The first game was played on Rice Field. Ables who pitched the greater part of the game for the Owls was hit hard, especially in the early innings. The Owls fielded rag-gedly, making four errors. Wood held the Aggies at bay after he replaced Ables in the box.<x_0.8213><y_0.4492><class_Text>\n\n<x_0.2158><y_0.4547>The Owls could not solve the brilliant pitching of Hillin and lost the second game to the Farmers at College Station. Two meagre hits were all that the Aggie ace gave up. Wood also pitched well for Rice, but a bad first inning in which a double play was messed up gave the opponents the game. Five hits were sufficient to enable A. and M. to win.<x_0.8203><y_0.5312><class_Text>\n\n<x_0.2148><y_0.6289><x_0.8193><y_0.857><class_Picture>\n\n<x_0.4365><y_0.8672>BLOXSOM SCORES ON TEXAS<x_0.5918><y_0.8727><class_Page-footer>",
+  "elapsed_sec": 1.5665058493614197,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

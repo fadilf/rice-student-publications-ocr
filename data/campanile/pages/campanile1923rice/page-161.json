@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        193.2299178844816,
+        320.64,
+        1360.5107485038275,
+        1094.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        189.3298816979819,
+        1158.72,
+        1364.410784690327,
+        1387.4399999999998
+      ],
+      "text": "izing the Dramatic Club in 1921. The entire cast for this play, which was directed by John Clarke Tidden, was well chosen, and each individual was excellent. Mrs. John C. Tidden was charming as the Duchess of Ferrara; the somewhat complex character of the Duke of Ferrara was skillfully interpreted by Ernest Robertson; Fra Pandolph was played with great feeling by J. Tom Rather; and the portrayal of the page Renee, was delightfully done by George Red. The climax of this play was a fitting finale for the first bill of the season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        191.2798997912317,
+        1395.1200000000001,
+        1362.4607665970773,
+        1526.16
+      ],
+      "text": "The repetition of these three plays on Thanksgiving night as the entertain- ment furnished the Rice Alumni Association for their annual re-union, was an event worthy of note, for this marked the first official recognition of the Dramatic Club as an important phase of Rice activities."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.83498844815583,
+        1590.0,
+        1358.5607304105777,
+        2094.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.167><y_0.1336><x_0.7656><y_0.4562><class_Picture>\n\n<x_0.165><y_0.4828>izing the Dramatic Club in 1921. The entire cast for this play, which was directed by John Clarke Tidden, was well chosen, and each individual was excellent. Mrs. John C. Tidden was charming as the Duchess of Ferrara; the somewhat complex character of the Duke of Ferrara was skillfully interpreted by Ernest Robertson; Fra Pandolph was played with great feeling by J. Tom Rather; and the portrayal of the page Renee, was delightfully done by George Red. The climax of this play was a fitting finale for the first bill of the season.<x_0.7676><y_0.5781><class_Text>\n\n<x_0.166><y_0.5813>The repetition of these three plays on Thanksgiving night as the entertain- ment furnished the Rice Alumni Association for their annual re-union, was an event worthy of note, for this marked the first official recognition of the Dramatic Club as an important phase of Rice activities.<x_0.7666><y_0.6359><class_Text>\n\n<x_0.1709><y_0.6625><x_0.7646><y_0.8727><class_Picture>",
+  "elapsed_sec": 1.364001840353012,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 161,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

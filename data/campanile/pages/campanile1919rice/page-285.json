@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        203.2290169491526,
+        245.52,
+        1483.4960451977402,
+        570.0
+      ],
+      "text": "EAT Honey Boy Ice Cream"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.27706214689266,
+        648.7199999999999,
+        1392.0065988700565,
+        714.48
+      ],
+      "text": "DELICIOUS AND NUTRITIOUS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.98345762711864,
+        785.52,
+        1388.1051299435028,
+        845.52
+      ],
+      "text": "12% Butter-Fat and Honey-Sweetened"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        208.8861468926554,
+        943.2,
+        1481.545310734463,
+        1074.48
+      ],
+      "text": "MAGNOLIA DAIRY PRODUCTS CO. PRESTON 4164 HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        210.83688135593223,
+        1186.8,
+        831.9507344632768,
+        1402.5600000000002
+      ],
+      "text": "EVERYTHING ELECTRICAL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        258.434802259887,
+        1436.16,
+        780.4513446327684,
+        1623.84
+      ],
+      "text": "Barden Electric & Contracting Company Houston Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        978.645966101695,
+        1185.1200000000001,
+        1370.938666666667,
+        1411.92
+      ],
+      "text": "GLOBE TIRES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        925.1958418079096,
+        1453.2,
+        1428.0951864406777,
+        1621.9199999999998
+      ],
+      "text": "Houston Motor Car Company Houston Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.20912994350283,
+        1792.56,
+        1418.7316610169491,
+        1871.28
+      ],
+      "text": "BALDWIN & CARGILL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        412.7378983050848,
+        1908.72,
+        1294.86002259887,
+        2139.36
+      ],
+      "text": "Wholesale FRUITS and PRODUCE Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.1023>EAT Honey Boy Ice Cream<x_0.835><y_0.2375><class_Title>\n\n<x_0.2305><y_0.2703>DELICIOUS AND NUTRITIOUS<x_0.7881><y_0.2977><class_Text>\n\n<x_0.2324><y_0.3273>12% Butter-Fat and Honey-Sweetened<x_0.7861><y_0.3523><class_Text>\n\n<x_0.1816><y_0.393>MAGNOLIA DAIRY PRODUCTS CO. PRESTON 4164 HOUSTON, TEXAS<x_0.834><y_0.4477><class_Text>\n\n<x_0.1826><y_0.4945>EVERYTHING ELECTRICAL<x_0.501><y_0.5844><class_Section-header>\n\n<x_0.207><y_0.5984>Barden Electric & Contracting Company Houston Texas<x_0.4746><y_0.6766><class_Text>\n\n<x_0.5762><y_0.4938>GLOBE TIRES<x_0.7773><y_0.5883><class_Section-header>\n\n<x_0.5488><y_0.6055>Houston Motor Car Company Houston Texas<x_0.8066><y_0.6758><class_Text>\n\n<x_0.2197><y_0.7469>BALDWIN & CARGILL<x_0.8018><y_0.7797><class_Text>\n\n<x_0.2861><y_0.7953>Wholesale FRUITS and PRODUCE Houston, Texas<x_0.7383><y_0.8914><class_Text>",
+  "elapsed_sec": 1.3705289363861084,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 285,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

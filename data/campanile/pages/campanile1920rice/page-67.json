@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        632.5750110787172,
+        356.16,
+        971.5245341107872,
+        412.56
+      ],
+      "text": "SENIOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.32182390670553,
+        1023.8399999999999,
+        558.2713469387755,
+        1042.56
+      ],
+      "text": "MABEL VIRGINIA WILSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.2811475218659,
+        1064.8799999999999,
+        478.3120233236153,
+        1083.84
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.6534810495627,
+        1104.48,
+        584.9894623906705,
+        1143.8400000000001
+      ],
+      "text": "Candidate for B.A. degree; Y.W.C. <br>\nA. and Girls’ Tennis Club."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        586.9396897959183,
+        1140.0,
+        1055.3843125364433,
+        1158.72
+      ],
+      "text": "WILLIAM GLADSTONE WHITEHOUSE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        729.6963358600582,
+        1181.28,
+        912.6276664723033,
+        1200.0
+      ],
+      "text": "Cleburne, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        623.0188967930028,
+        1220.64,
+        1017.354878134111,
+        1280.6399999999999
+      ],
+      "text": "Candidate for B. A. degree; Les <br>\nHiboux ’20; Chemistry Assistant '18-'20,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1122.0820897959184,
+        1288.08,
+        1383.0225166180758,
+        1304.8799999999999
+      ],
+      "text": "MARY CLARK WIER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1164.011979008746,
+        1327.44,
+        1343.0428548104956,
+        1346.1599999999999
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1055.3843125364433,
+        1366.8,
+        1447.7700664723031,
+        1531.9199999999998
+      ],
+      "text": "Candidate for B. a. degree; VicePresident Class '16; Y.W. C.A. '16-'20; Cabinet '19-'20; Vice-President '19-\"20; Honor Council '18-\"20; Secretary '19-20; Woman's Council '19; Y.W. G.A. play '20; Thresher Staff '17; Cambaniile '20; VicePresident Class ’20; Tattlers,"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.7362752186589,
+        1867.44,
+        1461.0316128279883,
+        2220.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4121><y_0.1484>SENIOR<x_0.5859><y_0.1719><class_Caption>\n\n<x_0.2002><y_0.4266>MABEL VIRGINIA WILSON<x_0.374><y_0.4344><class_Text>\n\n<x_0.2412><y_0.4437>Houston, Texas.<x_0.333><y_0.4516><class_Text>\n\n<x_0.1855><y_0.4602>Candidate for B.A. degree; Y.W.C. <br>\nA. and Girls’ Tennis Club.<x_0.3877><y_0.4766><class_Text>\n\n<x_0.3887><y_0.475>WILLIAM GLADSTONE WHITEHOUSE<x_0.6289><y_0.4828><class_Text>\n\n<x_0.4619><y_0.4922>Cleburne, Texas.<x_0.5557><y_0.5><class_Text>\n\n<x_0.4072><y_0.5086>Candidate for B. A. degree; Les <br>\nHiboux ’20; Chemistry Assistant '18-'20,<x_0.6094><y_0.5336><class_Text>\n\n<x_0.6631><y_0.5367>MARY CLARK WIER<x_0.7969><y_0.5437><class_Text>\n\n<x_0.6846><y_0.5531>Houston, Texas.<x_0.7764><y_0.5609><class_Text>\n\n<x_0.6289><y_0.5695>Candidate for B. a. degree; VicePresident Class '16; Y.W. C.A. '16-'20; Cabinet '19-'20; Vice-President '19-\"20; Honor Council '18-\"20; Secretary '19-20; Woman's Council '19; Y.W. G.A. play '20; Thresher Staff '17; Cambaniile '20; VicePresident Class ’20; Tattlers,<x_0.8301><y_0.6383><class_Text>\n\n<x_0.1758><y_0.7781><x_0.8369><y_0.925><class_Picture>",
+  "elapsed_sec": 1.1409987807273865,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 67,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

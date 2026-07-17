@@ -1,0 +1,149 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        195.70502549162418,
+        446.16,
+        469.87768798252,
+        513.84
+      ],
+      "text": "MORESI, PAUL G. Jeanerette, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        184.1999137654771,
+        549.36,
+        483.3328186453023,
+        613.2
+      ],
+      "text": "MORGAN, EDNA REBECCA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        226.1253209031318,
+        650.64,
+        445.1124474872542,
+        712.56
+      ],
+      "text": "HARRISON, LEONA Timpson, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.9651542607429,
+        870.0,
+        466.1726520029133,
+        933.84
+      ],
+      "text": "MUCKELROY, ARNOLD Nacogdoches, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        150.07458237436268,
+        971.28,
+        521.3581879096868,
+        1033.2
+      ],
+      "text": "PATTERSON, ORIEL CATHERINE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        182.44489672250546,
+        1070.64,
+        490.9378924981791,
+        1134.48
+      ],
+      "text": "PENIX, HENRY BENNETT Mineral Wells, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.86519213401309,
+        1288.08,
+        467.92766904588495,
+        1350.0
+      ],
+      "text": "REED, ROBERT CRAIG Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        197.6550444282593,
+        1389.36,
+        475.7277447924254,
+        1451.28
+      ],
+      "text": "REINHARDT, VIVIENNE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        190.04997057538236,
+        1490.6399999999999,
+        485.08783568827386,
+        1552.5600000000002
+      ],
+      "text": "ROBERTS, CLINT MILLER Duucan, Oklahoma"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.3100993445011,
+        1754.8799999999999,
+        477.4827618353969,
+        1816.8
+      ],
+      "text": "ROENSCH, MAX MOS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        201.360080407866,
+        1856.1599999999999,
+        475.7277447924254,
+        1918.0800000000002
+      ],
+      "text": "RoOS, ALBERT ERNEST Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        563.2835950473416,
+        226.8,
+        1300.195751201748,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1859>MORESI, PAUL G. Jeanerette, Louisiana<x_0.3281><y_0.2141><class_Caption>\n\n<x_0.1816><y_0.2289>MORGAN, EDNA REBECCA Houston, Texas<x_0.335><y_0.2555><class_Caption>\n\n<x_0.2031><y_0.2711>HARRISON, LEONA Timpson, Texas<x_0.3154><y_0.2969><class_Caption>\n\n<x_0.1943><y_0.3625>MUCKELROY, ARNOLD Nacogdoches, Texas<x_0.3262><y_0.3891><class_Caption>\n\n<x_0.1641><y_0.4047>PATTERSON, ORIEL CATHERINE Houston, Texas<x_0.3545><y_0.4305><class_Caption>\n\n<x_0.1807><y_0.4461>PENIX, HENRY BENNETT Mineral Wells, Texas<x_0.3389><y_0.4727><class_Caption>\n\n<x_0.1963><y_0.5367>REED, ROBERT CRAIG Houston, Texas<x_0.3271><y_0.5625><class_Caption>\n\n<x_0.1885><y_0.5789>REINHARDT, VIVIENNE Houston, Texas<x_0.3311><y_0.6047><class_Caption>\n\n<x_0.1846><y_0.6211>ROBERTS, CLINT MILLER Duucan, Oklahoma<x_0.3359><y_0.6469><class_Caption>\n\n<x_0.1914><y_0.7312>ROENSCH, MAX MOS Houston, Texas<x_0.332><y_0.757><class_Caption>\n\n<x_0.1904><y_0.7734>RoOS, ALBERT ERNEST Houston, Texas<x_0.3311><y_0.7992><class_Caption>\n\n<x_0.376><y_0.0945><x_0.7539><y_0.8617><class_Picture>",
+  "elapsed_sec": 2.8387680053710938,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 91,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

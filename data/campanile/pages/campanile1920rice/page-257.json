@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.43405247813413,
+        418.08,
+        956.312760349854,
+        1020.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.37303790087464,
+        1018.08,
+        826.8176606413995,
+        1050.0
+      ],
+      "text": "A Suggested Seal for the Rice Institute."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1043.877970845481,
+        660.0,
+        1327.8310810495627,
+        684.48
+      ],
+      "text": "THE GRIPER'S HYMN."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        988.6865352769679,
+        703.1999999999999,
+        1379.1220618075804,
+        871.9200000000001
+      ],
+      "text": "I don't like to kick around, It don't bring me no peace; But it's been my observation- 'Tis the squeaking wheel That gets the grease."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.20959533527696,
+        1074.48,
+        1394.3338355685132,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.21><y_0.1742><x_0.5781><y_0.425><class_Picture>\n\n<x_0.2715><y_0.4242>A Suggested Seal for the Rice Institute.<x_0.5117><y_0.4375><class_Caption>\n\n<x_0.623><y_0.275>THE GRIPER'S HYMN.<x_0.7686><y_0.2852><class_Section-header>\n\n<x_0.5947><y_0.293>I don't like to kick around, It don't bring me no peace; But it's been my observation- 'Tis the squeaking wheel That gets the grease.<x_0.7949><y_0.3633><class_Text>\n\n<x_0.1904><y_0.4477><x_0.8027><y_0.8562><class_Picture>",
+  "elapsed_sec": 6.232972651720047,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 257,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

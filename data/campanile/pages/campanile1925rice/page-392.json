@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.7675997157072,
+        281.28,
+        1377.3835644633973,
+        390.0
+      ],
+      "text": "Teolin Pilot Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        505.0576420753376,
+        581.28,
+        1192.6993148543,
+        755.5200000000001
+      ],
+      "text": "_Books - Fine Stationery Engraving_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        261.28223340440655,
+        980.6400000000001,
+        720.3600830135039,
+        1080.0
+      ],
+      "text": "1013 Texas Avenue<br> _Sixty Steps From Main St._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        931.7621174129354,
+        1021.9200000000001,
+        1432.5743169864961,
+        1087.44
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        324.2737990049751,
+        1393.2,
+        1375.4333611940299,
+        1447.4399999999998
+      ],
+      "text": "INVESTMENT SECURITIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        680.3809159914712,
+        1486.8000000000002,
+        1026.9320369580669,
+        1541.28
+      ],
+      "text": "Bought and Sold"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.5351812366738,
+        1604.8799999999999,
+        670.8249199715707,
+        1715.52
+      ],
+      "text": "HOUSTON<br> 718 McKinney Avenue<br> Phone Preston 1805"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1063.2058177683014,
+        1606.8,
+        1356.5163894811656,
+        1698.72
+      ],
+      "text": "DALLAS<br> 1223 Kirby Building<br> Phone X-2631"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        668.8747167022033,
+        1732.56,
+        1021.2764474769012,
+        1809.3600000000001
+      ],
+      "text": "NEW YORK OFFICE<br> 149 Broadway"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        693.6422982231699,
+        1845.1200000000001,
+        1004.1146587064676,
+        1920.0
+      ],
+      "text": "CHICAGO OFFICE<br>  105 W. Monroe St."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.4853845060412,
+        2040.0,
+        1360.2217756929638,
+        2145.12
+      ],
+      "text": "H. C. Burt & Company"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        145.24513887704336,
+        2291.28,
+        211.74707036247338,
+        2325.12
+      ],
+      "text": "[56]"
+    }
+  ],
+  "raw_text": "<x_0.2373><y_0.1172>Teolin Pilot Company<x_0.7832><y_0.1625><class_Caption>\n\n<x_0.3359><y_0.2422>_Books - Fine Stationery Engraving_<x_0.6885><y_0.3148><class_Caption>\n\n<x_0.2109><y_0.4086>1013 Texas Avenue<br> _Sixty Steps From Main St._<x_0.4463><y_0.45><class_Caption>\n\n<x_0.5547><y_0.4258>Houston, Texas<x_0.8115><y_0.4531><class_Caption>\n\n<x_0.2432><y_0.5805>INVESTMENT SECURITIES<x_0.7822><y_0.6031><class_Title>\n\n<x_0.4258><y_0.6195>Bought and Sold<x_0.6035><y_0.6422><class_Text>\n\n<x_0.25><y_0.6687>HOUSTON<br> 718 McKinney Avenue<br> Phone Preston 1805<x_0.4209><y_0.7148><class_Caption>\n\n<x_0.6221><y_0.6695>DALLAS<br> 1223 Kirby Building<br> Phone X-2631<x_0.7725><y_0.7078><class_Caption>\n\n<x_0.4199><y_0.7219>NEW YORK OFFICE<br> 149 Broadway<x_0.6006><y_0.7539><class_Caption>\n\n<x_0.4326><y_0.7688>CHICAGO OFFICE<br>  105 W. Monroe St.<x_0.5918><y_0.8><class_Caption>\n\n<x_0.251><y_0.85>H. C. Burt & Company<x_0.7744><y_0.8938><class_Caption>\n\n<x_0.1514><y_0.9547>[56]<x_0.1855><y_0.9688><class_Page-footer>",
+  "elapsed_sec": 2.510791838169098,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 392,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

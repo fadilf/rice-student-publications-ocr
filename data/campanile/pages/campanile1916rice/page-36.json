@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        149.40933426769445,
+        104.88000000000001,
+        1641.0340933426771,
+        279.36
+      ],
+      "text": "THE CAMPANILEEN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        145.50762158374212,
+        466.8,
+        1644.9358060266295,
+        1680.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        638.8791904695164,
+        1698.72,
+        1141.809955430974,
+        1728.72
+      ],
+      "text": "A CLOSTER OF THE RESIDENTIAL HALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.89928185003504,
+        1873.1999999999998,
+        1639.0832370007008,
+        2334.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1475><y_0.0437>THE CAMPANILEEN<x_0.9121><y_0.1164><class_Caption>\n\n<x_0.1455><y_0.1945><x_0.9141><y_0.7><class_Picture>\n\n<x_0.3984><y_0.7078>A CLOSTER OF THE RESIDENTIAL HALL<x_0.6562><y_0.7203><class_Caption>\n\n<x_0.1416><y_0.7805><x_0.9111><y_0.9727><class_Picture>",
+  "elapsed_sec": 1.6383259892463684,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 36,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

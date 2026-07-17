@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        4.66593736951984,
+        292.56,
+        1559.5581405706332,
+        1884.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        458.1192540013918,
+        1918.0800000000002,
+        1125.0312317327766,
+        1964.8799999999999
+      ],
+      "text": "**CHER LEADERS**"
+    }
+  ],
+  "raw_text": "<x_0.0703><y_0.1219><x_0.8672><y_0.7852><class_Picture>\n\n<x_0.3027><y_0.7992>**CHER LEADERS**<x_0.6445><y_0.8187><class_Caption>",
+  "elapsed_sec": 1.539575457572937,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 275,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

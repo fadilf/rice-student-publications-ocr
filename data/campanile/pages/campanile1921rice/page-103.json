@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        252.72265337243405,
+        438.71999999999997,
+        563.2718991202346,
+        485.52000000000004
+      ],
+      "text": "LETTS, BESSIE LUCILLE\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        210.78289970674487,
+        643.2,
+        510.01816539589447,
+        690.0
+      ],
+      "text": "LIEB, HERBERT JAMES\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.05473079178887,
+        770.64,
+        599.5546627565983,
+        815.52
+      ],
+      "text": "McCOLLOUGH, BYRON G.\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.07659589442812,
+        1005.12,
+        532.8411941348974,
+        1050.0
+      ],
+      "text": "McFARLAND, VAN HAILE\nEagle Pass, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.79006451612906,
+        1132.56,
+        599.5546627565983,
+        1177.44
+      ],
+      "text": "McGEE, GRAVES ALPHUS\nAbilene, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.12590967741934,
+        1361.2800000000002,
+        534.7918803519061,
+        1408.08
+      ],
+      "text": "McKEE, DAVID RICE\nSaranac Lake, New York"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.34842697947215,
+        1488.7199999999998,
+        597.6039765395896,
+        1533.84
+      ],
+      "text": "MACKENZIE, MARY LEE\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.5073008797654,
+        1668.72,
+        561.3212129032258,
+        1713.84
+      ],
+      "text": "MELTON, HENRY PALMER\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.17522346041056,
+        1822.56,
+        496.55843049853365,
+        1869.3600000000001
+      ],
+      "text": "MAURY, CORA HUNTON\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.17522346041056,
+        1957.44,
+        593.7026041055718,
+        2002.5600000000002
+      ],
+      "text": "MATTHEWS, DOROTHY LOUISE\nHouston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        635.6423577712609,
+        324.47999999999996,
+        1384.3157278592373,
+        2085.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1828>LETTS, BESSIE LUCILLE\nHouston, Texas<x_0.3789><y_0.2023><class_Text>\n\n<x_0.1982><y_0.268>LIEB, HERBERT JAMES\nHouston, Texas<x_0.3516><y_0.2875><class_Text>\n\n<x_0.2373><y_0.3211>McCOLLOUGH, BYRON G.\nHouston, Texas<x_0.3975><y_0.3398><class_Text>\n\n<x_0.1963><y_0.4188>McFARLAND, VAN HAILE\nEagle Pass, Texas<x_0.3633><y_0.4375><class_Text>\n\n<x_0.2305><y_0.4719>McGEE, GRAVES ALPHUS\nAbilene, Texas<x_0.3975><y_0.4906><class_Text>\n\n<x_0.1953><y_0.5672>McKEE, DAVID RICE\nSaranac Lake, New York<x_0.3643><y_0.5867><class_Text>\n\n<x_0.2354><y_0.6203>MACKENZIE, MARY LEE\nHouston, Texas<x_0.3965><y_0.6391><class_Text>\n\n<x_0.2119><y_0.6953>MELTON, HENRY PALMER\nHouston, Texas<x_0.3779><y_0.7141><class_Text>\n\n<x_0.1943><y_0.7594>MAURY, CORA HUNTON\nHouston, Texas<x_0.3447><y_0.7789><class_Text>\n\n<x_0.1943><y_0.8156>MATTHEWS, DOROTHY LOUISE\nHouston, Texas<x_0.3945><y_0.8344><class_Text>\n\n<x_0.416><y_0.1352><x_0.7998><y_0.8688><class_Picture>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 103,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

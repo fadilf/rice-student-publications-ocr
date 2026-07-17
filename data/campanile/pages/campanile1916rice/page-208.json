@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        174.34819624819625,
+        384.48,
+        1559.3190476190478,
+        663.84
+      ],
+      "text": "The Campanile IS THE PRODUCT OF THE REIN PLANT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        442.7972582972583,
+        847.44,
+        1290.6748917748916,
+        1078.08
+      ],
+      "text": "You are the Judge of the class of work we do"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        732.5115440115441,
+        1094.8799999999999,
+        999.204761904762,
+        1284.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        183.7126984126984,
+        1496.1599999999999,
+        1563.2209235209234,
+        1614.48
+      ],
+      "text": "Rein & Sons Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        427.5799422799423,
+        1638.7199999999998,
+        1309.7940836940838,
+        1683.84
+      ],
+      "text": "PRINTERS AND PUBLISHERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        559.0731601731602,
+        1730.6399999999999,
+        1174.3989898989898,
+        1758.72
+      ],
+      "text": "Corner Franklin and Travis Streets"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        743.8269841269841,
+        1801.92,
+        991.5961038961038,
+        1837.4399999999998
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        178.05497835497837,
+        1901.28,
+        702.076911976912,
+        1976.16
+      ],
+      "text": "\"REIN\" ON YOUR PRINTING IS LIKE STERLING ON SILVER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1008.764357864358,
+        1903.2,
+        1561.2699855699857,
+        1980.0
+      ],
+      "text": "We operate the most complete printing plant in Texas, and can handle anything from an engraved visiting card to a city directory."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        180.00591630591632,
+        2051.28,
+        1557.3681096681098,
+        2188.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1729><y_0.1602>The Campanile IS THE PRODUCT OF THE REIN PLANT<x_0.8828><y_0.2766><class_Title>\n\n<x_0.3105><y_0.3531>You are the Judge of the class of work we do<x_0.7451><y_0.4492><class_Caption>\n\n<x_0.459><y_0.4562><x_0.5957><y_0.5352><class_Picture>\n\n<x_0.1777><y_0.6234>Rein & Sons Company<x_0.8848><y_0.6727><class_Text>\n\n<x_0.3027><y_0.6828>PRINTERS AND PUBLISHERS<x_0.7549><y_0.7016><class_Text>\n\n<x_0.3701><y_0.7211>Corner Franklin and Travis Streets<x_0.6855><y_0.7328><class_Text>\n\n<x_0.4648><y_0.7508>HOUSTON<x_0.5918><y_0.7656><class_Text>\n\n<x_0.1748><y_0.7922>\"REIN\" ON YOUR PRINTING IS LIKE STERLING ON SILVER<x_0.4434><y_0.8234><class_Text>\n\n<x_0.6006><y_0.793>We operate the most complete printing plant in Texas, and can handle anything from an engraved visiting card to a city directory.<x_0.8838><y_0.825><class_Text>\n\n<x_0.1758><y_0.8547><x_0.8818><y_0.9117><class_Picture>",
+  "elapsed_sec": 1.9320913255214691,
+  "image_size": [
+    1625,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 208,
+  "render_size": [
+    1625,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

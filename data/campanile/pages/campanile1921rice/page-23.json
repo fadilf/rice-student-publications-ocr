@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.23288228571425,
+        290.64,
+        1496.719529142857,
+        1280.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        188.16549942857145,
+        1507.44,
+        551.9236251428572,
+        1584.48
+      ],
+      "text": "_The Grove_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        296.61028114285716,
+        1642.56,
+        1117.5528822857143,
+        1751.28
+      ],
+      "text": "_With its cool, quiet shade, beautiful, invaluable and undisturbed._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1275.7340297142857,
+        1861.92,
+        1588.1954331428572,
+        2285.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2148><y_0.1211><x_0.8467><y_0.5336><class_Picture>\n\n<x_0.1758><y_0.6281>_The Grove_<x_0.3623><y_0.6602><class_Title>\n\n<x_0.2314><y_0.6844>_With its cool, quiet shade, beautiful, invaluable and undisturbed._<x_0.6523><y_0.7297><class_Caption>\n\n<x_0.7334><y_0.7758><x_0.8936><y_0.9523><class_Picture>",
+  "elapsed_sec": 0.8542744517326355,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 23,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

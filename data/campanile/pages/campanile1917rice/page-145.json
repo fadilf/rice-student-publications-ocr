@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        848.5103827956987,
+        500.64000000000004,
+        1084.6892387096775,
+        530.64
+      ],
+      "text": "CHANDLER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        231.4419268817204,
+        556.8000000000001,
+        1086.63951827957,
+        714.48
+      ],
+      "text": "Looking over all infielders in the State we find few to compare with Olney and none, in Rice minds, to equal him. He played his position of short-stop in beautiful fashion and in addition was one of the best hitters on the team. As a reward and in recognition of his ability he is to captain the Rice team in 1917."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        541.9264344086022,
+        1093.2,
+        797.2180301075268,
+        1123.2
+      ],
+      "text": "McFARLAND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        539.9761548387097,
+        1151.28,
+        1082.738959139785,
+        1372.56
+      ],
+      "text": "\"Mac\" took the place of Captain Chandler at third and cut up around this difficult corner like a veteran. His hitting did not startle the league, but he was a hard and consistent worker in every game. He will improve with experience and should be out strong during his two remaining years."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        875.2292129032257,
+        1710.0,
+        1080.9837075268817,
+        1740.0
+      ],
+      "text": "HATHORN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.49164731182796,
+        1766.16,
+        1082.738959139785,
+        1890.0
+      ],
+      "text": "\"Jabo\" had lots of \"stuff,\" in fact everything but control. He had plenty of this on many occasions and if he got by the first few innings he could not be stopped. Protably it would have been a good idea to warm \"Jabo\" up for several hours before the game was called."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1151.3888000000002,
+        360.0,
+        1391.2731870967743,
+        1087.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1149.4385204301075,
+        1314.48,
+        1389.517935483871,
+        2019.3600000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.5156><y_0.2086>CHANDLER<x_0.6367><y_0.2211><class_Section-header>\n\n<x_0.1992><y_0.232>Looking over all infielders in the State we find few to compare with Olney and none, in Rice minds, to equal him. He played his position of short-stop in beautiful fashion and in addition was one of the best hitters on the team. As a reward and in recognition of his ability he is to captain the Rice team in 1917.<x_0.6377><y_0.2977><class_Text>\n\n<x_0.3584><y_0.4555>McFARLAND<x_0.4893><y_0.468><class_Section-header>\n\n<x_0.3574><y_0.4797>\"Mac\" took the place of Captain Chandler at third and cut up around this difficult corner like a veteran. His hitting did not startle the league, but he was a hard and consistent worker in every game. He will improve with experience and should be out strong during his two remaining years.<x_0.6357><y_0.5719><class_Text>\n\n<x_0.5293><y_0.7125>HATHORN<x_0.6348><y_0.725><class_Section-header>\n\n<x_0.1982><y_0.7359>\"Jabo\" had lots of \"stuff,\" in fact everything but control. He had plenty of this on many occasions and if he got by the first few innings he could not be stopped. Protably it would have been a good idea to warm \"Jabo\" up for several hours before the game was called.<x_0.6357><y_0.7875><class_Text>\n\n<x_0.6709><y_0.15><x_0.7939><y_0.4531><class_Picture>\n\n<x_0.6699><y_0.5477><x_0.793><y_0.8414><class_Picture>",
+  "elapsed_sec": 1.8496984541416168,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 145,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

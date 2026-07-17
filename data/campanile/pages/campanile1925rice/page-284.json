@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        716.459676474769,
+        142.56,
+        1211.6162865671643,
+        193.20000000000002
+      ],
+      "text": "# CHAMPANIC"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        385.1201410092395,
+        365.52,
+        1556.412224591329,
+        901.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        821.185592039801,
+        971.28,
+        1114.4961637526653,
+        1006.8
+      ],
+      "text": "**BAYLOR MEET**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.16993773987207,
+        1051.92,
+        1550.7566351101634,
+        1239.36
+      ],
+      "text": "The Rice Institute tennis team, 1924, made great strides towards popularizing the net game at Rice last year, and it remained for the quartet of Owl racquet men to bolster up the spring sport division of the Institute. In the first meet of the season, with Baylor University, the Rice men took three singles and one double match. Moore, with his reverse English service, was the star of the meet."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        830.7415880597016,
+        1323.84,
+        1101.2347815209666,
+        1359.3600000000001
+      ],
+      "text": "## TEXAS MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.16993773987207,
+        1404.48,
+        1548.8064318407958,
+        1591.92
+      ],
+      "text": "Against the nationally famous Texas University team, the Owls met with difficulty and suffered their only loss of the year, Thalheimer and White, the Texas champions, defeated Moore and Fitch in the hardest match the Texans fought during the year. Harold Moore played a good game and at one time had the champion 5 to 0. Texas won all of the matches."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1074.5169967306326,
+        1730.6399999999999,
+        1364.1221822316986,
+        1783.2
+      ],
+      "text": "**HAROLD MOORE<br> Lake Charles, Louisiana**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        891.7829503909028,
+        1801.92,
+        1554.4620213219619,
+        1953.8400000000001
+      ],
+      "text": "Moore captained the net squad in '24 and his performance in every match was well worth watching. Moore was responsible for much of Rice’s success. He suffered but two losses during the season. During the summer, he participated in tournaments under the colors of Rice."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        387.0703442786069,
+        1623.84,
+        657.5635377398721,
+        1942.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4443><y_0.0594># CHAMPANIC<x_0.6982><y_0.0805><class_Title>\n\n<x_0.2744><y_0.1523><x_0.875><y_0.3758><class_Picture>\n\n<x_0.498><y_0.4047>**BAYLOR MEET**<x_0.6484><y_0.4195><class_Section-header>\n\n<x_0.2734><y_0.4383>The Rice Institute tennis team, 1924, made great strides towards popularizing the net game at Rice last year, and it remained for the quartet of Owl racquet men to bolster up the spring sport division of the Institute. In the first meet of the season, with Baylor University, the Rice men took three singles and one double match. Moore, with his reverse English service, was the star of the meet.<x_0.8721><y_0.5164><class_Text>\n\n<x_0.5029><y_0.5516>## TEXAS MEET<x_0.6416><y_0.5664><class_Section-header>\n\n<x_0.2734><y_0.5852>Against the nationally famous Texas University team, the Owls met with difficulty and suffered their only loss of the year, Thalheimer and White, the Texas champions, defeated Moore and Fitch in the hardest match the Texans fought during the year. Harold Moore played a good game and at one time had the champion 5 to 0. Texas won all of the matches.<x_0.8711><y_0.6633><class_Text>\n\n<x_0.6279><y_0.7211>**HAROLD MOORE<br> Lake Charles, Louisiana**<x_0.7764><y_0.743><class_Caption>\n\n<x_0.5342><y_0.7508>Moore captained the net squad in '24 and his performance in every match was well worth watching. Moore was responsible for much of Rice’s success. He suffered but two losses during the season. During the summer, he participated in tournaments under the colors of Rice.<x_0.874><y_0.8141><class_Caption>\n\n<x_0.2754><y_0.6766><x_0.4141><y_0.8094><class_Picture>",
+  "elapsed_sec": 2.4680116772651672,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 284,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

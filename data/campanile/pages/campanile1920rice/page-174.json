@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.82816559766766,
+        380.64,
+        1400.1845177842565,
+        1338.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        535.4536862973762,
+        1473.84,
+        1102.96986122449,
+        1514.8799999999999
+      ],
+      "text": "THE HONOR COUNCIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        552.6156874635568,
+        1578.72,
+        996.2924221574344,
+        1604.8799999999999
+      ],
+      "text": "JOE SHANNON : President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        554.5659148688046,
+        1612.5600000000002,
+        998.2426495626823,
+        1640.6399999999999
+      ],
+      "text": "MARY CLARKE Wier : Secretary"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.14092594752196,
+        1678.0800000000002,
+        485.9179102040816,
+        1700.64
+      ],
+      "text": "Seniors:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        434.43190670553935,
+        1711.92,
+        699.2727883381924,
+        1732.56
+      ],
+      "text": "EMMETT McFARLAND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        436.3821341107872,
+        1743.8400000000001,
+        722.0904489795919,
+        1770.0
+      ],
+      "text": "Lucius M. Lamar, Jr."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.5855486880466,
+        1680.0,
+        954.3625329446063,
+        1698.72
+      ],
+      "text": "Juniors:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        903.0715521865889,
+        1713.84,
+        1080.1522005830905,
+        1734.48
+      ],
+      "text": "Lucy Zimmer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        905.0217795918365,
+        1745.52,
+        1184.879412244898,
+        1771.9199999999998
+      ],
+      "text": "James L. Autrey, Jr."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.14092594752196,
+        1854.48,
+        545.0098005830904,
+        1882.56
+      ],
+      "text": "Sophomores:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        434.43190670553935,
+        1888.08,
+        592.5953492711369,
+        1910.64
+      ],
+      "text": "FRED HARGIS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        436.3821341107872,
+        1921.9199999999998,
+        624.9691241982508,
+        1944.48
+      ],
+      "text": "FINLEY CARTER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.5855486880466,
+        1856.1599999999999,
+        986.9313306122449,
+        1878.72
+      ],
+      "text": "Freshman:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        905.0217795918365,
+        1890.0,
+        1122.0820897959184,
+        1912.5600000000002
+      ],
+      "text": "MILTON A. West"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1586><x_0.8057><y_0.5578><class_Picture>\n\n<x_0.3623><y_0.6141>THE HONOR COUNCIL<x_0.6533><y_0.6312><class_Section-header>\n\n<x_0.3711><y_0.6578>JOE SHANNON : President<x_0.5986><y_0.6687><class_Text>\n\n<x_0.3721><y_0.6719>MARY CLARKE Wier : Secretary<x_0.5996><y_0.6836><class_Text>\n\n<x_0.2842><y_0.6992>Seniors:<x_0.3369><y_0.7086><class_Text>\n\n<x_0.3105><y_0.7133>EMMETT McFARLAND<x_0.4463><y_0.7219><class_Text>\n\n<x_0.3115><y_0.7266>Lucius M. Lamar, Jr.<x_0.458><y_0.7375><class_Text>\n\n<x_0.5244><y_0.7>Juniors:<x_0.5771><y_0.7078><class_Text>\n\n<x_0.5508><y_0.7141>Lucy Zimmer<x_0.6416><y_0.7227><class_Text>\n\n<x_0.5518><y_0.7273>James L. Autrey, Jr.<x_0.6953><y_0.7383><class_Text>\n\n<x_0.2842><y_0.7727>Sophomores:<x_0.3672><y_0.7844><class_Text>\n\n<x_0.3105><y_0.7867>FRED HARGIS<x_0.3916><y_0.7961><class_Text>\n\n<x_0.3115><y_0.8008>FINLEY CARTER<x_0.4082><y_0.8102><class_Text>\n\n<x_0.5244><y_0.7734>Freshman:<x_0.5938><y_0.7828><class_Text>\n\n<x_0.5518><y_0.7875>MILTON A. West<x_0.6631><y_0.7969><class_Text>",
+  "elapsed_sec": 1.3887720704078674,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 174,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

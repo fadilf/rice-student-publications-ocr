@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.04761273885345,
+        315.12,
+        1380.8728866242036,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1398.0343439490448,
+        532.56,
+        1441.9130700636942,
+        1882.56
+      ],
+      "text": "Top Row: Goss, Mineey, Nye, Berlet, Dargan, Meyer, Etchison, Coleman, Hodges, Elliott, Tatum, McElroy, Hathorn. Bottom Row: Heyek, Sewell, Carson, Dowell, Moore, West, Shult."
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1313><x_0.7832><y_0.8695><class_Picture>\n\n<x_0.792><y_0.2219>Top Row: Goss, Mineey, Nye, Berlet, Dargan, Meyer, Etchison, Coleman, Hodges, Elliott, Tatum, McElroy, Hathorn. Bottom Row: Heyek, Sewell, Carson, Dowell, Moore, West, Shult.<x_0.8145><y_0.7844><class_Caption>",
+  "elapsed_sec": 1.6117329001426697,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 174,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

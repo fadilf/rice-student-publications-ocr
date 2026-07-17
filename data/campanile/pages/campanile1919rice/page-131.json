@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        755.6770169491525,
+        513.84,
+        911.9308474576271,
+        541.92
+      ],
+      "text": "## S. A. T. C."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.98345762711864,
+        566.16,
+        1355.7229378531072,
+        1233.84
+      ],
+      "text": "There was a marked falling off of old faces when the fall term of 1918 opened at Rice, but the loss was more than compensated by the influx of new men who recognized in the S. A. T.. C. the quickest and surest channel to an officer's training camp. In the morning shadows of the Administration building, the battalion, drawn up in a hollow square, swore allegiance to the flag and received an inspiritive charge from Dr. Lovett and the Commandant. Then began the active work of organization. Under the leadership of Colonel C. J. Crane, Captain R. W. Knight, and Lieutenants B. F. Adams, E. J. Coyle, Marvin Eicken- roht, L. F. Follet, and King Vivion, two war strength companies were formed. Cadet officers in the corps were appointed from the number who had received summer training at the Fort Sheridan and Plattsburg Camps. The schedule of duties, though calling for two hours morning drill, guard duty, and regular academic work, was carried out with re- markable harmony. A spirit of friendly rivalry sprang up between companies \"A\" and \"B\" which culminated in a football game--and decisive victory for the former company."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.98345762711864,
+        1246.8,
+        1353.9672768361581,
+        1436.16
+      ],
+      "text": "A stimulus to further effort on the part of the cadets was the selec tion of ten men for the Field Artillery training camp at Ft. Monroe, Virginia. The eight men of this detail who remained after the signing of the armistice until the completion of the camp were all commissioned second lieutenants."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.98345762711864,
+        1451.28,
+        1352.0165423728813,
+        1760.64
+      ],
+      "text": "Later two lists were made public by the Commandant--one recom mending eight men for transfer to the aviation service, the other detail ing seventeen cadets for infantry training at Camp McArthur, Texas. Since William, the Last, of Germany retired the night following the departure of these men, the former group received their only flying sensations from a whirling chair test, and the latter detail of embryo officers gratefully returned to Rice after thirty days of mud wading, freezing, and delectable police duty."
+    }
+  ],
+  "raw_text": "<x_0.4619><y_0.2141>## S. A. T. C.<x_0.542><y_0.2258><class_Section-header>\n\n<x_0.2324><y_0.2359>There was a marked falling off of old faces when the fall term of 1918 opened at Rice, but the loss was more than compensated by the influx of new men who recognized in the S. A. T.. C. the quickest and surest channel to an officer's training camp. In the morning shadows of the Administration building, the battalion, drawn up in a hollow square, swore allegiance to the flag and received an inspiritive charge from Dr. Lovett and the Commandant. Then began the active work of organization. Under the leadership of Colonel C. J. Crane, Captain R. W. Knight, and Lieutenants B. F. Adams, E. J. Coyle, Marvin Eicken- roht, L. F. Follet, and King Vivion, two war strength companies were formed. Cadet officers in the corps were appointed from the number who had received summer training at the Fort Sheridan and Plattsburg Camps. The schedule of duties, though calling for two hours morning drill, guard duty, and regular academic work, was carried out with re- markable harmony. A spirit of friendly rivalry sprang up between companies \"A\" and \"B\" which culminated in a football game--and decisive victory for the former company.<x_0.7695><y_0.5141><class_Text>\n\n<x_0.2324><y_0.5195>A stimulus to further effort on the part of the cadets was the selec tion of ten men for the Field Artillery training camp at Ft. Monroe, Virginia. The eight men of this detail who remained after the signing of the armistice until the completion of the camp were all commissioned second lieutenants.<x_0.7686><y_0.5984><class_Text>\n\n<x_0.2324><y_0.6047>Later two lists were made public by the Commandant--one recom mending eight men for transfer to the aviation service, the other detail ing seventeen cadets for infantry training at Camp McArthur, Texas. Since William, the Last, of Germany retired the night following the departure of these men, the former group received their only flying sensations from a whirling chair test, and the latter detail of embryo officers gratefully returned to Rice after thirty days of mud wading, freezing, and delectable police duty.<x_0.7676><y_0.7336><class_Text>",
+  "elapsed_sec": 2.1299875378608704,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 131,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

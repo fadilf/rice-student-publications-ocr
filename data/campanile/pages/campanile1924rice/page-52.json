@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.51271846044193,
+        249.36,
+        687.880610121169,
+        853.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        758.312404846757,
+        251.28,
+        1417.5618075552388,
+        453.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        981.3139044903776,
+        573.84,
+        1259.3341468282254,
+        605.5200000000001
+      ],
+      "text": "EMMET ALPHA, JR."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        998.28777191732,
+        607.4399999999999,
+        1230.8492658588737,
+        637.44
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        786.7972858161083,
+        660.0,
+        1106.9595438346398,
+        686.16
+      ],
+      "text": "Candidate for B.S. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        964.1449351389879,
+        845.52,
+        1421.2687441197434,
+        1451.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        380.9852829650748,
+        1066.8,
+        683.9785716322167,
+        1091.28
+      ],
+      "text": "CLARENCE BAKER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.22936564504636,
+        1098.72,
+        725.9254853884534,
+        1132.56
+      ],
+      "text": "Myrtlegrove, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        234.26863578047042,
+        1153.2,
+        872.6421325730578,
+        1231.9199999999998
+      ],
+      "text": "Candidate for B. S. degree; Class President '22-'23;\nBasketball '21-'23; Track '22-\"23; Students Council\n'22-'3; Engineering Society '21-\"24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.12169351389872,
+        1441.92,
+        693.5385659301497,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        914.5890463292945,
+        1683.84,
+        1299.3300413399857,
+        1708.08
+      ],
+      "text": "JOHNSON PEYTON BARNES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        992.6298161083392,
+        1715.52,
+        1223.240290805417,
+        1747.4399999999998
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        788.7483050605845,
+        1770.0,
+        1122.1774939415538,
+        1796.1599999999999
+      ],
+      "text": "Candidate for B.A. degree."
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.1039><x_0.4307><y_0.3555><class_Picture>\n\n<x_0.4668><y_0.1047><x_0.8047><y_0.1891><class_Picture>\n\n<x_0.5811><y_0.2391>EMMET ALPHA, JR.<x_0.7236><y_0.2523><class_Caption>\n\n<x_0.5898><y_0.2531>Houston, Texas<x_0.709><y_0.2656><class_Caption>\n\n<x_0.4814><y_0.275>Candidate for B.S. degree.<x_0.6455><y_0.2859><class_Caption>\n\n<x_0.5723><y_0.3523><x_0.8066><y_0.6047><class_Picture>\n\n<x_0.2734><y_0.4445>CLARENCE BAKER<x_0.4287><y_0.4547><class_Caption>\n\n<x_0.2725><y_0.4578>Myrtlegrove, Louisiana<x_0.4502><y_0.4719><class_Caption>\n\n<x_0.1982><y_0.4805>Candidate for B. S. degree; Class President '22-'23;\nBasketball '21-'23; Track '22-\"23; Students Council\n'22-'3; Engineering Society '21-\"24.<x_0.5254><y_0.5133><class_Caption>\n\n<x_0.2012><y_0.6008><x_0.4336><y_0.8539><class_Picture>\n\n<x_0.5469><y_0.7016>JOHNSON PEYTON BARNES<x_0.7441><y_0.7117><class_Caption>\n\n<x_0.5869><y_0.7148>Houston, Texas<x_0.7051><y_0.7281><class_Caption>\n\n<x_0.4824><y_0.7375>Candidate for B.A. degree.<x_0.6533><y_0.7484><class_Caption>",
+  "elapsed_sec": 1.340429961681366,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 52,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.5531136176066,
+        254.88,
+        1440.5423801925722,
+        1935.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        674.9302580467676,
+        1996.8,
+        931.9543988995873,
+        2038.08
+      ],
+      "text": "_Physics Cloister_"
+    }
+  ],
+  "raw_text": "<x_0.1562><y_0.1062><x_0.8018><y_0.8063><class_Picture>\n\n<x_0.4092><y_0.832>_Physics Cloister_<x_0.541><y_0.8492><class_Caption>",
+  "elapsed_sec": 0.7460809648036957,
+  "image_size": [
+    1704,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 27,
+  "render_size": [
+    1704,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

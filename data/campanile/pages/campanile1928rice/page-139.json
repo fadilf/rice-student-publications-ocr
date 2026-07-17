@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.29794285714289,
+        277.44,
+        1438.3669714285713,
+        1741.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.808,
+        1771.9199999999998,
+        1445.9753142857141,
+        2124.48
+      ],
+      "text": "The annual Prom of the Junior Class was exceptionally beautiful and elaborate this year. On the night of March first the ballroom of the River Oaks Country Club was turned into a Colonial garden. On the walls were trees and in the distance were planta- tion scenes. The orchestra played on the veranda of an old Colonial home. Above this was a blue sky with soft clouds from which a moon and stars blinked sleepily down on the dancers. The grand march was led by the class president and vice president, Mr. Roy Davis and Miss Beverly Fonville. The night was perfect, and the floor was crowded with dancers. An unusual breakfast was served at twelve, and the dance lasted until three. Henry Beisner was general chairman."
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1156><x_0.7998><y_0.7258><class_Picture>\n\n<x_0.1885><y_0.7383>The annual Prom of the Junior Class was exceptionally beautiful and elaborate this year. On the night of March first the ballroom of the River Oaks Country Club was turned into a Colonial garden. On the walls were trees and in the distance were planta- tion scenes. The orchestra played on the veranda of an old Colonial home. Above this was a blue sky with soft clouds from which a moon and stars blinked sleepily down on the dancers. The grand march was led by the class president and vice president, Mr. Roy Davis and Miss Beverly Fonville. The night was perfect, and the floor was crowded with dancers. An unusual breakfast was served at twelve, and the dance lasted until three. Henry Beisner was general chairman.<x_0.8037><y_0.8852><class_Text>",
+  "elapsed_sec": 2.508245497941971,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 139,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

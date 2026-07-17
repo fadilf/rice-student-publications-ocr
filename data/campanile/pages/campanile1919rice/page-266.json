@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        624.2110674033148,
+        498.72,
+        1140.523146961326,
+        860.64
+      ],
+      "text": "**Compliments MAHDEEN** The GUARANTEED Dandruff Remedy **Known Everywhere**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.8325392265194,
+        1304.8799999999999,
+        805.0959116022099,
+        1995.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        302.0526232044199,
+        2023.1999999999998,
+        797.4858696132596,
+        2098.08
+      ],
+      "text": "YAM, SHOULD BE THE LEADER OF A BAND"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        929.003005524862,
+        1335.1200000000001,
+        1439.6563359116024,
+        1413.84
+      ],
+      "text": "# Mothers and Daughters"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1016.6160530386741,
+        1552.5600000000002,
+        1510.2931359116021,
+        1803.8400000000001
+      ],
+      "text": "Alike appreciate the super value pricing policy in force throughout this increasingly popular women’s apparel store."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        927.0517127071824,
+        1950.0,
+        1500.7318011049722,
+        2030.6399999999999
+      ],
+      "text": "#oley Bros. Dry Goods Co."
+    }
+  ],
+  "raw_text": "<x_0.3848><y_0.2078>**Compliments MAHDEEN** The GUARANTEED Dandruff Remedy **Known Everywhere**<x_0.6494><y_0.3586><class_Text>\n\n<x_0.2119><y_0.5437><x_0.4775><y_0.8313><class_Picture>\n\n<x_0.2197><y_0.843>YAM, SHOULD BE THE LEADER OF A BAND<x_0.4736><y_0.8742><class_Caption>\n\n<x_0.541><y_0.5563># Mothers and Daughters<x_0.8027><y_0.5891><class_Section-header>\n\n<x_0.5859><y_0.6469>Alike appreciate the super value pricing policy in force throughout this increasingly popular women’s apparel store.<x_0.8389><y_0.7516><class_Text>\n\n<x_0.54><y_0.8125>#oley Bros. Dry Goods Co.<x_0.834><y_0.8461><class_Section-header>",
+  "elapsed_sec": 1.4115023612976074,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 266,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

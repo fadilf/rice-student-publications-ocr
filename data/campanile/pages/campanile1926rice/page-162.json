@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.482193258427,
+        136.8,
+        1026.798804494382,
+        174.48
+      ],
+      "text": "NO GRAFTS, BUT—"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        150.7275775280899,
+        202.56,
+        1489.6031280898876,
+        763.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.45270112359555,
+        785.52,
+        1324.0233258426967,
+        811.92
+      ],
+      "text": "The cleaning and pressing establishment announces a full line of goods"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        162.2343011235955,
+        974.88,
+        689.7883235955056,
+        1453.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.52698426966296,
+        1479.36,
+        647.8570426966292,
+        1535.52
+      ],
+      "text": "The Book Store permits a poker game to proceed"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1002.0300943820225,
+        969.3599999999999,
+        1497.2092674157307,
+        1655.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1053.517806741573,
+        1678.0800000000002,
+        1445.916584269663,
+        1728.72
+      ],
+      "text": "Candy can be bought right in the dormitories"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        163.98956404494385,
+        1663.1999999999998,
+        693.4938786516855,
+        2137.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        215.4772764044944,
+        2169.36,
+        645.9067505617977,
+        2223.84
+      ],
+      "text": "One of the best businesses--dis- tribution of daily newspapers"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        931.6245483146067,
+        1845.1200000000001,
+        1499.159559550562,
+        2145.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        944.8865348314606,
+        2165.52,
+        1455.473015730337,
+        2248.08
+      ],
+      "text": "Not the preparation for a shoe race, but a stack of shoes going out for repair"
+    }
+  ],
+  "raw_text": "<x_0.3877><y_0.057>NO GRAFTS, BUT—<x_0.5986><y_0.0727><class_Section-header>\n\n<x_0.1494><y_0.0844><x_0.8359><y_0.318><class_Picture>\n\n<x_0.2354><y_0.3273>The cleaning and pressing establishment announces a full line of goods<x_0.751><y_0.3383><class_Text>\n\n<x_0.1553><y_0.4062><x_0.4258><y_0.6055><class_Picture>\n\n<x_0.1816><y_0.6164>The Book Store permits a poker game to proceed<x_0.4043><y_0.6398><class_Caption>\n\n<x_0.5859><y_0.4039><x_0.8398><y_0.6898><class_Picture>\n\n<x_0.6123><y_0.6992>Candy can be bought right in the dormitories<x_0.8135><y_0.7203><class_Caption>\n\n<x_0.1562><y_0.693><x_0.4277><y_0.8906><class_Picture>\n\n<x_0.1826><y_0.9039>One of the best businesses--dis- tribution of daily newspapers<x_0.4033><y_0.9266><class_Caption>\n\n<x_0.5498><y_0.7688><x_0.8408><y_0.8938><class_Picture>\n\n<x_0.5566><y_0.9023>Not the preparation for a shoe race, but a stack of shoes going out for repair<x_0.8184><y_0.9367><class_Caption>",
+  "elapsed_sec": 1.2617522776126862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 162,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

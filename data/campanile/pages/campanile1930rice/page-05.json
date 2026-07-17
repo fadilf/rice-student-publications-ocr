@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        700.2076361167684,
+        309.35999999999996,
+        1479.411277121521,
+        1130.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        696.5008586558044,
+        1183.2,
+        1485.2640836388325,
+        1327.44
+      ],
+      "text": "THE CAMPANLE nineten-thirty"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.92581995926678,
+        1387.4399999999998,
+        288.7553379497624,
+        1533.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        124.87675546503733,
+        1389.36,
+        707.8162845892737,
+        1980.0
+      ],
+      "text": "Sit is a commen- dation of a good huntsman to find game in a wide wood. it is no imputation if he hat not found all. -Plato"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        140.09405241004748,
+        2032.56,
+        1481.3622126272912,
+        2118.7200000000003
+      ],
+      "text": "TANI PANILE TOBOD"
+    }
+  ],
+  "raw_text": "<x_0.416><y_0.1289><x_0.8154><y_0.4711><class_Picture>\n\n<x_0.4141><y_0.493>THE CAMPANLE nineten-thirty<x_0.8184><y_0.5531><class_Caption>\n\n<x_0.1201><y_0.5781><x_0.2051><y_0.6391><class_Picture>\n\n<x_0.1211><y_0.5789>Sit is a commen- dation of a good huntsman to find game in a wide wood. it is no imputation if he hat not found all. -Plato<x_0.4199><y_0.825><class_Text>\n\n<x_0.1289><y_0.8469>TANI PANILE TOBOD<x_0.8164><y_0.8828><class_Page-footer>",
+  "elapsed_sec": 1.1477496027946472,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 5,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

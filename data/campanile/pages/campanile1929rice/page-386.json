@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        656.3587418232428,
+        526.8,
+        1159.3719304105778,
+        693.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        812.6479443284621,
+        905.5200000000001,
+        1414.7808768267223,
+        948.7199999999999
+      ],
+      "text": "-- DAIRY PRODUCTS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        393.34020876826725,
+        1250.64,
+        742.0153709116214,
+        1348.08
+      ],
+      "text": "## Confidence"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        391.5841503131524,
+        1408.08,
+        1412.8297007654837,
+        1698.72
+      ],
+      "text": "THE most beautiful of all human relationships are based on \"Confidence. Love is based on confidence, friendship is based on confidence, happy marriages are based on confidence; and so, confidence, is the highest aim a business institution can achieve, because it introduces into the processes of buying and selling, something of the unselfish quality of those sacred human relationships that are untouched and uncontaminated by money. Munn's never wants to be guilty of such bad taste as to claim perfection, but it makes no secret of its ambition to foster and deserve at all times the confidence of its customers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        683.089853862213,
+        1743.8400000000001,
+        1121.323997216423,
+        1777.44
+      ],
+      "text": "There is no higher success than"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        730.6985497564369,
+        1788.7199999999998,
+        1077.4225358385524,
+        1814.8799999999999
+      ],
+      "text": "TO BE BELIEVED IN!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        524.8494752957549,
+        1882.56,
+        1277.613199721642,
+        2013.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        648.749155184412,
+        2028.72,
+        1153.7135198329854,
+        2064.48
+      ],
+      "text": "\"Style Headquarters for the South\""
+    }
+  ],
+  "raw_text": "<x_0.4043><y_0.2195><x_0.6621><y_0.2891><class_Picture>\n\n<x_0.4844><y_0.3773>-- DAIRY PRODUCTS<x_0.793><y_0.3953><class_Section-header>\n\n<x_0.2695><y_0.5211>## Confidence<x_0.4482><y_0.5617><class_Section-header>\n\n<x_0.2686><y_0.5867>THE most beautiful of all human relationships are based on \"Confidence. Love is based on confidence, friendship is based on confidence, happy marriages are based on confidence; and so, confidence, is the highest aim a business institution can achieve, because it introduces into the processes of buying and selling, something of the unselfish quality of those sacred human relationships that are untouched and uncontaminated by money. Munn's never wants to be guilty of such bad taste as to claim perfection, but it makes no secret of its ambition to foster and deserve at all times the confidence of its customers.<x_0.792><y_0.7078><class_Text>\n\n<x_0.418><y_0.7266>There is no higher success than<x_0.6426><y_0.7406><class_Text>\n\n<x_0.4424><y_0.7453>TO BE BELIEVED IN!<x_0.6201><y_0.7562><class_Text>\n\n<x_0.3369><y_0.7844><x_0.7227><y_0.8391><class_Picture>\n\n<x_0.4004><y_0.8453>\"Style Headquarters for the South\"<x_0.6592><y_0.8602><class_Caption>",
+  "elapsed_sec": 2.0674309730529785,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 386,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

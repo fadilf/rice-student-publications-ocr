@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        617.5843707178394,
+        637.44,
+        977.3968739161335,
+        673.2
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        324.2737990049751,
+        950.64,
+        1255.4958601279318,
+        1057.44
+      ],
+      "text": "Kirby Petroleum Co."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1327.8484014214641,
+        2298.72,
+        1398.250739445629,
+        2330.64
+      ],
+      "text": "[67]"
+    }
+  ],
+  "raw_text": "<x_0.3936><y_0.2656>Compliments of<x_0.5781><y_0.2805><class_Caption>\n\n<x_0.2432><y_0.3961>Kirby Petroleum Co.<x_0.7207><y_0.4406><class_Caption>\n\n<x_0.7578><y_0.9578>[67]<x_0.7939><y_0.9711><class_Page-footer>",
+  "elapsed_sec": 2.310500204563141,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 403,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

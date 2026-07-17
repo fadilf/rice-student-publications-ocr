@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.5214202247191,
+        254.88,
+        1459.178570786517,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        461.2140853932584,
+        862.56,
+        756.4883146067416,
+        926.1600000000001
+      ],
+      "text": "WILLIAM LINDAY HALE Mayfield, Kentucky"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.00180674157303,
+        988.08,
+        775.4061483146066,
+        1048.08
+      ],
+      "text": "MARY LOUISE HAMBURGER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        478.3766561797753,
+        1111.92,
+        746.9318831460673,
+        1171.92
+      ],
+      "text": "ROBERT HAL HANNON Texarkana, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        518.3576449438201,
+        1235.52,
+        708.7061573033709,
+        1295.52
+      ],
+      "text": "NELL HARRIS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        449.70736179775287,
+        1359.3600000000001,
+        781.2570247191012,
+        1419.3600000000001
+      ],
+      "text": "Donald Vines Henderson Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        444.05151460674165,
+        1483.2,
+        788.8631640449438,
+        1543.2
+      ],
+      "text": "William Allister Johnson Navasota, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.7681078651685,
+        860.64,
+        1259.273626966292,
+        920.64
+      ],
+      "text": "Kathleen Houseman Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        996.3742471910111,
+        984.48,
+        1253.4227505617978,
+        1044.48
+      ],
+      "text": "Anna Evelyn Howe Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        994.4239550561798,
+        1108.08,
+        1257.3233348314607,
+        1166.16
+      ],
+      "text": "Mary Louise Howze Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        973.5558292134833,
+        1231.9199999999998,
+        1282.0920449438204,
+        1291.92
+      ],
+      "text": "Mercer Thomas Ingram Mart, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1003.9803865168539,
+        1355.52,
+        1251.6674876404493,
+        1413.84
+      ],
+      "text": "Jesse Boone Hutts Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        992.6686921348314,
+        1479.36,
+        1264.9294741573033,
+        1539.36
+      ],
+      "text": "James Wilson Irvine San Antonio, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.83311460674156,
+        1601.28,
+        1457.2282786516853,
+        2139.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1062><x_0.8203><y_0.3211><class_Picture>\n\n<x_0.3086><y_0.3594>WILLIAM LINDAY HALE Mayfield, Kentucky<x_0.46><y_0.3859><class_Caption>\n\n<x_0.3008><y_0.4117>MARY LOUISE HAMBURGER Houston, Texas<x_0.4697><y_0.4367><class_Caption>\n\n<x_0.3174><y_0.4633>ROBERT HAL HANNON Texarkana, Texas<x_0.4551><y_0.4883><class_Caption>\n\n<x_0.3379><y_0.5148>NELL HARRIS Houston, Texas<x_0.4355><y_0.5398><class_Caption>\n\n<x_0.3027><y_0.5664>Donald Vines Henderson Houston, Texas<x_0.4727><y_0.5914><class_Caption>\n\n<x_0.2998><y_0.618>William Allister Johnson Navasota, Texas<x_0.4766><y_0.643><class_Caption>\n\n<x_0.5791><y_0.3586>Kathleen Houseman Houston, Texas<x_0.7178><y_0.3836><class_Caption>\n\n<x_0.583><y_0.4102>Anna Evelyn Howe Houston, Texas<x_0.7148><y_0.4352><class_Caption>\n\n<x_0.582><y_0.4617>Mary Louise Howze Houston, Texas<x_0.7168><y_0.4859><class_Caption>\n\n<x_0.5713><y_0.5133>Mercer Thomas Ingram Mart, Texas<x_0.7295><y_0.5383><class_Caption>\n\n<x_0.5869><y_0.5648>Jesse Boone Hutts Houston, Texas<x_0.7139><y_0.5891><class_Caption>\n\n<x_0.5811><y_0.6164>James Wilson Irvine San Antonio, Texas<x_0.7207><y_0.6414><class_Caption>\n\n<x_0.2197><y_0.6672><x_0.8193><y_0.8914><class_Picture>",
+  "elapsed_sec": 1.1682294309139252,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 82,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

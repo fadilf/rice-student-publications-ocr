@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.1430857142857,
+        271.92,
+        1474.6529142857146,
+        864.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        670.5096,
+        892.5600000000001,
+        1091.699657142857,
+        914.88
+      ],
+      "text": "MURRAY GETS LOOSE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        706.7955428571429,
+        1044.48,
+        1063.0220571428572,
+        1070.64
+      ],
+      "text": "_The Texas A. & M. Game_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.1922285714286,
+        1102.56,
+        1478.359542857143,
+        1415.52
+      ],
+      "text": "They said Joel Hunt, Texas Aggie captain and quarterback, could not be stopped, but when the brilliant Aggie leader brought his gang to Rice Field, it was discovered that somebody was wrong when they made the statement. For the Owls, end to end, and every backfield man, fought one of their best games of the season to hold the visitors to two touchdowns. And Joel Hunt was stopped; in fact, Spud Braden took over his role in this game, and practically out-Hunted Hunt, making the beautiful end runs that he and Jones and Comstock pinned Hunt down so nicely on. Every Rice player, and especially Joe Knippel, took particular pleasure in throwing the Aggie backs for a loss."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        640.0762285714285,
+        1426.8000000000002,
+        1124.0838857142858,
+        1620.0
+      ],
+      "text": "Captain Merle Comstock and Joe Knippel were the main cogs in the Rice line, while Danny Allnoch won glory for himself for the manner in which he backed up the forwards."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        640.0762285714285,
+        1625.52,
+        1122.1330285714287,
+        1860.0
+      ],
+      "text": "It was the first time in the season that the team had shown sustained fight, living up to tradition that Rice always fights hardest against A. & M ., whether they have Conference or cellar champions."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        285.80057142857146,
+        1451.28,
+        600.0836571428572,
+        1841.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1167.7830857142858,
+        1447.4399999999998,
+        1472.702057142857,
+        1843.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        411.43577142857134,
+        1873.1999999999998,
+        1348.8226285714286,
+        1888.08
+      ],
+      "text": "OGG PAYNE"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1133><x_0.8184><y_0.3602><class_Picture>\n\n<x_0.4062><y_0.3719>MURRAY GETS LOOSE<x_0.6221><y_0.3812><class_Caption>\n\n<x_0.4248><y_0.4352>_The Texas A. & M. Game_<x_0.6074><y_0.4461><class_Section-header>\n\n<x_0.2051><y_0.4594>They said Joel Hunt, Texas Aggie captain and quarterback, could not be stopped, but when the brilliant Aggie leader brought his gang to Rice Field, it was discovered that somebody was wrong when they made the statement. For the Owls, end to end, and every backfield man, fought one of their best games of the season to hold the visitors to two touchdowns. And Joel Hunt was stopped; in fact, Spud Braden took over his role in this game, and practically out-Hunted Hunt, making the beautiful end runs that he and Jones and Comstock pinned Hunt down so nicely on. Every Rice player, and especially Joe Knippel, took particular pleasure in throwing the Aggie backs for a loss.<x_0.8203><y_0.5898><class_Text>\n\n<x_0.3906><y_0.5945>Captain Merle Comstock and Joe Knippel were the main cogs in the Rice line, while Danny Allnoch won glory for himself for the manner in which he backed up the forwards.<x_0.6387><y_0.675><class_Text>\n\n<x_0.3906><y_0.6773>It was the first time in the season that the team had shown sustained fight, living up to tradition that Rice always fights hardest against A. & M ., whether they have Conference or cellar champions.<x_0.6377><y_0.775><class_Text>\n\n<x_0.209><y_0.6047><x_0.3701><y_0.7672><class_Picture>\n\n<x_0.6611><y_0.6031><x_0.8174><y_0.768><class_Picture>\n\n<x_0.2734><y_0.7805>OGG PAYNE<x_0.7539><y_0.7867><class_Page-footer>",
+  "elapsed_sec": 1.7897862195968628,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 198,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

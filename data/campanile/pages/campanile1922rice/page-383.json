@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        453.98646153846147,
+        238.07999999999998,
+        1124.3651282051285,
+        391.92
+      ],
+      "text": "REFINED IN ONE OF THE MOST MODERN REFINERIES IN THE WORLD"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        265.37541391941386,
+        450.0,
+        1322.5335091575091,
+        573.84
+      ],
+      "text": "HUMBLE OILS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        535.9064615384615,
+        669.3599999999999,
+        1046.3460805860805,
+        735.12
+      ],
+      "text": "have established a standard for High Quality Lubricating Oil"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        684.3376996336996,
+        819.3599999999999,
+        894.0138901098902,
+        851.2800000000001
+      ],
+      "text": "HUMBLE"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        206.27598534798534,
+        898.0799999999999,
+        1377.7319853479855,
+        924.48
+      ],
+      "text": "PRODUCING - PIPE LINES - REFINING - DISTRIBUTION"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        351.0013186813187,
+        1044.48,
+        1234.9571282051281,
+        1080.0
+      ],
+      "text": "HUMBLE OIL & REFINING COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        633.0401758241759,
+        1093.2,
+        947.2618901098903,
+        1125.12
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.22646153846154,
+        1486.8000000000002,
+        1379.6824615384617,
+        1657.44
+      ],
+      "text": "Houston Packing Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        345.34493772893774,
+        1891.92,
+        1244.3194139194138,
+        2092.56
+      ],
+      "text": "Beef and Pork Products Edible Oils and Shortening"
+    }
+  ],
+  "raw_text": "<x_0.3223><y_0.0992>REFINED IN ONE OF THE MOST MODERN REFINERIES IN THE WORLD<x_0.666><y_0.1633><class_Title>\n\n<x_0.2256><y_0.1875>HUMBLE OILS<x_0.7676><y_0.2391><class_Title>\n\n<x_0.3643><y_0.2789>have established a standard for High Quality Lubricating Oil<x_0.626><y_0.3063><class_Text>\n\n<x_0.4404><y_0.3414>HUMBLE<x_0.5479><y_0.3547><class_Title>\n\n<x_0.1953><y_0.3742>PRODUCING - PIPE LINES - REFINING - DISTRIBUTION<x_0.7959><y_0.3852><class_List-item>\n\n<x_0.2695><y_0.4352>HUMBLE OIL & REFINING COMPANY<x_0.7227><y_0.45><class_Title>\n\n<x_0.4141><y_0.4555>HOUSTON, TEXAS<x_0.5752><y_0.4688><class_Text>\n\n<x_0.1963><y_0.6195>Houston Packing Co.<x_0.7969><y_0.6906><class_Caption>\n\n<x_0.2666><y_0.7883>Beef and Pork Products Edible Oils and Shortening<x_0.7275><y_0.8719><class_Caption>",
+  "elapsed_sec": 1.2127408385276794,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 383,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

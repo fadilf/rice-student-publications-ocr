@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        184.99782157434404,
+        382.55999999999995,
+        466.8056816326531,
+        526.8
+      ],
+      "text": "Miss Campbell stars in the fiegfield Zollies"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        916.3330985422741,
+        374.88,
+        1316.3247393586007,
+        476.15999999999997
+      ],
+      "text": "Coleman does the mile in record time"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        200.20959533527696,
+        1340.6399999999999,
+        394.4522448979591,
+        1393.2
+      ],
+      "text": "Dancing ?"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        607.8071230320699,
+        1216.8,
+        769.6759976676386,
+        1357.44
+      ],
+      "text": "Kathryn's Feature Dance Dance"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1202.0414134110788,
+        1329.36,
+        1337.1921725947523,
+        1402.5600000000002
+      ],
+      "text": "Theda emmer"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.24047113702625,
+        1987.4399999999998,
+        558.2713469387755,
+        2100.0
+      ],
+      "text": "WILLARD makes his point"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1188.7798670553934,
+        1848.72,
+        1350.6487416909622,
+        2045.52
+      ],
+      "text": "PETE as Peter in The Goo-Goos of Guatamala\""
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1594>Miss Campbell stars in the fiegfield Zollies<x_0.3271><y_0.2195><class_Caption>\n\n<x_0.5576><y_0.1562>Coleman does the mile in record time<x_0.7627><y_0.1984><class_Caption>\n\n<x_0.1904><y_0.5586>Dancing ?<x_0.29><y_0.5805><class_Caption>\n\n<x_0.3994><y_0.507>Kathryn's Feature Dance Dance<x_0.4824><y_0.5656><class_Caption>\n\n<x_0.7041><y_0.5539>Theda emmer<x_0.7734><y_0.5844><class_Caption>\n\n<x_0.2822><y_0.8281>WILLARD makes his point<x_0.374><y_0.875><class_Caption>\n\n<x_0.6973><y_0.7703>PETE as Peter in The Goo-Goos of Guatamala\"<x_0.7803><y_0.8523><class_Caption>",
+  "elapsed_sec": 0.9470914602279663,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 219,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        652.0691752261655,
+        626.1600000000001,
+        949.2519326374392,
+        699.36
+      ],
+      "text": "P. A. L. S."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        701.5996347947113,
+        746.16,
+        878.8562794711203,
+        776.1600000000001
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        400.71184300626305,
+        804.48,
+        1193.0041942936675,
+        1038.72
+      ],
+      "text": "\\begin{tabular}{cc}\nKatherine Lee & President\\\\\nMargaret Turnbull & Vice President\\\\\nElizabeth Harrison & Secretary\\\\\nEleanor Taylor & Treasurer\\\\\nJean Sproule & Gritic\\\\\nKatherine Kincannon & Sergeant-at-Arms\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        703.5496528879611,
+        1100.64,
+        884.5113319415449,
+        1128.72
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        398.95682672233823,
+        1158.72,
+        1173.894016979819,
+        1700.64
+      ],
+      "text": "\\begin{tabular{cc}\nFanny Black & Geane King\\\\\nBurnice Bell & Kathryn Lee\\\\\nMerle Colley & Bessie McCloy\\\\\nMarie Longino Davis & Ethel MacKenzie\\\\\nSybilmarie Denninton & Alice Michaun\\\\\nMary Margaret Forbes & Guinevere Miller\\\\\nMary Louise Ford & Helen Neuman\\\\\nElizabeth Harrison & Elizabeth Rhodes\\\\\nJessie B. Hutts & Vivienne Reinhart\\\\\nDoris Heisig & Jean Sproule\\\\\nMarjorie lfrey & Leola Studdert\\\\\nHarriet Joeckel & Merifel Sherwood\\\\\nKatherine Kircannon & Flora Streetman\\\\\nAline Kingsland & Eleanor Taylor\\\\\n\\end{array}"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        667.4743181628393,
+        1706.1599999999999,
+        994.8823560194849,
+        1736.16
+      ],
+      "text": "MARGARET TURNBULL"
+    }
+  ],
+  "raw_text": "<x_0.4023><y_0.2609>P. A. L. S.<x_0.5547><y_0.2914><class_Title>\n\n<x_0.4277><y_0.3109>OFFICERS<x_0.5186><y_0.3234><class_Section-header>\n\n<x_0.2734><y_0.3352>\\begin{tabular}{cc}\nKatherine Lee & President\\\\\nMargaret Turnbull & Vice President\\\\\nElizabeth Harrison & Secretary\\\\\nEleanor Taylor & Treasurer\\\\\nJean Sproule & Gritic\\\\\nKatherine Kincannon & Sergeant-at-Arms\\\\\n\\end{tabular}<x_0.6797><y_0.4328><class_Table>\n\n<x_0.4287><y_0.4586>MEMBERS<x_0.5215><y_0.4703><class_Section-header>\n\n<x_0.2725><y_0.4828>\\begin{tabular{cc}\nFanny Black & Geane King\\\\\nBurnice Bell & Kathryn Lee\\\\\nMerle Colley & Bessie McCloy\\\\\nMarie Longino Davis & Ethel MacKenzie\\\\\nSybilmarie Denninton & Alice Michaun\\\\\nMary Margaret Forbes & Guinevere Miller\\\\\nMary Louise Ford & Helen Neuman\\\\\nElizabeth Harrison & Elizabeth Rhodes\\\\\nJessie B. Hutts & Vivienne Reinhart\\\\\nDoris Heisig & Jean Sproule\\\\\nMarjorie lfrey & Leola Studdert\\\\\nHarriet Joeckel & Merifel Sherwood\\\\\nKatherine Kircannon & Flora Streetman\\\\\nAline Kingsland & Eleanor Taylor\\\\\n\\end{array}<x_0.6699><y_0.7086><class_Table>\n\n<x_0.4102><y_0.7109>MARGARET TURNBULL<x_0.5781><y_0.7234><class_Text>",
+  "elapsed_sec": 1.4275184869766235,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 197,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

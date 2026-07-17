@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.4417106200998,
+        271.92,
+        1408.0018132573057,
+        483.84000000000003
+      ],
+      "text": "W. T. Carter Lumber & Building Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.4906913756237,
+        513.84,
+        413.37220242337844,
+        555.12
+      ],
+      "text": "Preston 796"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1101.3015880256594,
+        510.0,
+        1411.903851746258,
+        551.28
+      ],
+      "text": "1201 Capitol Ave."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        569.6488439059159,
+        674.88,
+        1061.3056935138986,
+        954.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        432.49219101924444,
+        1243.2,
+        1204.120302209551,
+        1353.8400000000001
+      ],
+      "text": "Thank You, Rice!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        337.28245188880965,
+        1406.1599999999999,
+        1293.672085531005,
+        1689.36
+      ],
+      "text": "I've been war correspondent on a hectic sector during the last few months-but I have represented a NEWSPAPER which proffered RICE the finest co-operation I have ever known."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        339.2334711332858,
+        1725.12,
+        1295.6231047754811,
+        1948.08
+      ],
+      "text": "And RICE, in turn, has been kind to us. We thank you--truly!-and urge you to hit the South Main trail with us next autumn."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        668.7606215253029,
+        1983.84,
+        964.1449351389879,
+        2025.12
+      ],
+      "text": "JACK GLENN-'25"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        788.7483050605845,
+        2038.08,
+        836.3531746258018,
+        2070.0
+      ],
+      "text": "for"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.9934939415538,
+        2092.56,
+        1329.961043478261,
+        2152.56
+      ],
+      "text": "THE HOUSTON DISPATCH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        527.7019301496794,
+        2169.36,
+        1108.910563079116,
+        2212.56
+      ],
+      "text": "Going-and Growing-FASTER!"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1368.0059187455452,
+        2317.44,
+        1457.5577020669994,
+        2351.28
+      ],
+      "text": "[30a]"
+    }
+  ],
+  "raw_text": "<x_0.1865><y_0.1133>W. T. Carter Lumber & Building Company<x_0.7998><y_0.2016><class_Caption>\n\n<x_0.1855><y_0.2141>Preston 796<x_0.29><y_0.2313><class_Caption>\n\n<x_0.6426><y_0.2125>1201 Capitol Ave.<x_0.8018><y_0.2297><class_Caption>\n\n<x_0.3701><y_0.2812><x_0.6221><y_0.3977><class_Picture>\n\n<x_0.2998><y_0.518>Thank You, Rice!<x_0.6953><y_0.5641><class_Title>\n\n<x_0.251><y_0.5859>I've been war correspondent on a hectic sector during the last few months-but I have represented a NEWSPAPER which proffered RICE the finest co-operation I have ever known.<x_0.7412><y_0.7039><class_Text>\n\n<x_0.252><y_0.7188>And RICE, in turn, has been kind to us. We thank you--truly!-and urge you to hit the South Main trail with us next autumn.<x_0.7422><y_0.8117><class_Text>\n\n<x_0.4209><y_0.8266>JACK GLENN-'25<x_0.5723><y_0.8438><class_Text>\n\n<x_0.4824><y_0.8492>for<x_0.5068><y_0.8625><class_Text>\n\n<x_0.2324><y_0.8719>THE HOUSTON DISPATCH<x_0.7598><y_0.8969><class_Text>\n\n<x_0.3486><y_0.9039>Going-and Growing-FASTER!<x_0.6465><y_0.9219><class_Text>\n\n<x_0.7793><y_0.9656>[30a]<x_0.8252><y_0.9797><class_Page-footer>",
+  "elapsed_sec": 1.5859940946102142,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 347,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

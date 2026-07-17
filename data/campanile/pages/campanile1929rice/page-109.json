@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 109,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1720,
+        2400
+      ],
+      "text": "JOE ALLEN\nFrost\n\nJANE AMERMAN\nHouston\n\nARTHUR B. AUSTIN\nHouston\n\nHOWARD M. BANNER\nFort Worth\n\nL. A. M. BARNETTE\nHouston\n\nESTELA BARREDA\nLaredo\n\nGRACE BERLING\nHouston\n\nGEORGIANA BONNER\nHouston\n\nCHARLES R. BRANARD\nHouston\n\nGLORIA BRANDT\nHouston\n\nHAROLD EUGENE BRAUN\nHouston\n\nWILSON BROOKS, JR.\nDallas\n\nJOHN OLIVER BROWN\nHouston\n\nMAURINE BROWN\nHouston\n"
+    }
+  ],
+  "raw_text": "JOE ALLEN\nFrost\n\nJANE AMERMAN\nHouston\n\nARTHUR B. AUSTIN\nHouston\n\nHOWARD M. BANNER\nFort Worth\n\nL. A. M. BARNETTE\nHouston\n\nESTELA BARREDA\nLaredo\n\nGRACE BERLING\nHouston\n\nGEORGIANA BONNER\nHouston\n\nCHARLES R. BRANARD\nHouston\n\nGLORIA BRANDT\nHouston\n\nHAROLD EUGENE BRAUN\nHouston\n\nWILSON BROOKS, JR.\nDallas\n\nJOHN OLIVER BROWN\nHouston\n\nMAURINE BROWN\nHouston\n",
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

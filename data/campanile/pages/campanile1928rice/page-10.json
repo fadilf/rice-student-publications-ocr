@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        462.93840000000006,
+        515.52,
+        1276.4458285714286,
+        613.2
+      ],
+      "text": "# Dedication"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        453.3792,
+        896.16,
+        1293.6133714285713,
+        1477.44
+      ],
+      "text": "O George S. Cohen, for his fincere intereft in the affairs of Rice Institute, for his hu- man love for the youth of Rice, and for his admirable example of filial devotion and his generosity in prefenting to Rice Intitute the Robert and Agnes Cohen Houfe, we dedicate our book."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        72.37679999999999,
+        1867.44,
+        1705.049142857143,
+        2340.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2998><y_0.2148># Dedication<x_0.7168><y_0.2555><class_Section-header>\n\n<x_0.2949><y_0.3734>O George S. Cohen, for his fincere intereft in the affairs of Rice Institute, for his hu- man love for the youth of Rice, and for his admirable example of filial devotion and his generosity in prefenting to Rice Intitute the Robert and Agnes Cohen Houfe, we dedicate our book.<x_0.7256><y_0.6156><class_Text>\n\n<x_0.0996><y_0.7781><x_0.9365><y_0.975><class_Picture>",
+  "elapsed_sec": 1.0302020907402039,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 10,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

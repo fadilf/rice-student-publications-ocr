@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        164.6623743910925,
+        213.84,
+        652.4563897007654,
+        1175.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        679.1875017397355,
+        451.92,
+        1382.39135421016,
+        658.08
+      ],
+      "text": "NOW~It's \"MAIN at RUSK\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1010.6923145441892,
+        813.84,
+        1058.4961280445373,
+        1141.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        597.2381071677105,
+        1297.4399999999998,
+        1363.269828810021,
+        1528.0800000000002
+      ],
+      "text": "THE GREATER<br> Sakowitz Bros."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        372.46262491301326,
+        1614.48,
+        1182.20069032707,
+        1736.16
+      ],
+      "text": "THE SOUTH’S GREATEST STORE FOR MEN AND BOYS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        492.4599526791927,
+        1813.1999999999998,
+        1066.105714683368,
+        1996.8
+      ],
+      "text": "~Is Now a Store For Women too!"
+    }
+  ],
+  "raw_text": "<x_0.1523><y_0.0891><x_0.4023><y_0.4898><class_Picture>\n\n<x_0.416><y_0.1883>NOW~It's \"MAIN at RUSK\"<x_0.7764><y_0.2742><class_Caption>\n\n<x_0.5859><y_0.3391><x_0.6104><y_0.4758><class_Picture>\n\n<x_0.374><y_0.5406>THE GREATER<br> Sakowitz Bros.<x_0.7666><y_0.6367><class_Caption>\n\n<x_0.2588><y_0.6727>THE SOUTH’S GREATEST STORE FOR MEN AND BOYS<x_0.6738><y_0.7234><class_Caption>\n\n<x_0.3203><y_0.7555>~Is Now a Store For Women too!<x_0.6143><y_0.832><class_Caption>",
+  "elapsed_sec": 2.1937828063964844,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 375,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        609.5823898089172,
+        296.15999999999997,
+        1041.9341044585988,
+        371.28000000000003
+      ],
+      "text": "PARENTS!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.39875668789807,
+        429.36,
+        1376.9725554140127,
+        508.08
+      ],
+      "text": "Providing the means to educate your children is only a small part of your obligation to them."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.3489222929936,
+        510.0,
+        1375.217406369427,
+        586.8
+      ],
+      "text": "Why not have them learn a trade that will enable them to be independent and profit-earners?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.64360764331207,
+        588.72,
+        1378.9227210191082,
+        746.16
+      ],
+      "text": "To capable men who can bring recommendations of good character and ability we can make it possible for them to learn any one of the bookbinding, paper-ruling, lithographing, printing pressmen or printers' trades."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        303.0163566878981,
+        802.56,
+        1336.9941605095544,
+        1702.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        607.6322242038217,
+        1738.08,
+        1032.3782929936308,
+        1756.8
+      ],
+      "text": "THE DORSEY FACTORY AT DALLAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        777.1016152866243,
+        1895.52,
+        864.8590675159236,
+        1920.0
+      ],
+      "text": "Address"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        579.1598063694267,
+        1944.48,
+        1055.1952305732484,
+        1974.48
+      ],
+      "text": "THE DORSEY COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        744.7288662420383,
+        1996.8,
+        889.4311541401274,
+        2023.1999999999998
+      ],
+      "text": "Stationers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        552.4425375796179,
+        2041.92,
+        1091.4683108280253,
+        2070.0
+      ],
+      "text": "Lithographers, Printers, Blank Book Makers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        710.6009681528662,
+        2086.8,
+        935.2600458598725,
+        2114.88
+      ],
+      "text": "DALLAS, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.3877><y_0.1234>PARENTS!<x_0.6094><y_0.1547><class_Title>\n\n<x_0.2148><y_0.1789>Providing the means to educate your children is only a small part of your obligation to them.<x_0.7812><y_0.2117><class_Text>\n\n<x_0.2158><y_0.2125>Why not have them learn a trade that will enable them to be independent and profit-earners?<x_0.7803><y_0.2445><class_Text>\n\n<x_0.2139><y_0.2453>To capable men who can bring recommendations of good character and ability we can make it possible for them to learn any one of the bookbinding, paper-ruling, lithographing, printing pressmen or printers' trades.<x_0.7822><y_0.3109><class_Text>\n\n<x_0.2305><y_0.3344><x_0.7607><y_0.7094><class_Picture>\n\n<x_0.3867><y_0.7242>THE DORSEY FACTORY AT DALLAS<x_0.6045><y_0.732><class_Caption>\n\n<x_0.4736><y_0.7898>Address<x_0.5186><y_0.8><class_Caption>\n\n<x_0.3721><y_0.8102>THE DORSEY COMPANY<x_0.6162><y_0.8227><class_Caption>\n\n<x_0.457><y_0.832>Stationers<x_0.5312><y_0.843><class_Caption>\n\n<x_0.3584><y_0.8508>Lithographers, Printers, Blank Book Makers<x_0.6348><y_0.8625><class_Caption>\n\n<x_0.4395><y_0.8695>DALLAS, TEXAS<x_0.5547><y_0.8812><class_Caption>",
+  "elapsed_sec": 1.666834533214569,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 377,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

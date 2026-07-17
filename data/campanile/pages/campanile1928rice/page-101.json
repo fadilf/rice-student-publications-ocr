@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        268.63302857142855,
+        442.56,
+        381.0023999999999,
+        468.72
+      ],
+      "text": "_Crowds!_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        262.9755428571429,
+        1754.8799999999999,
+        1312.7317714285714,
+        1801.92
+      ],
+      "text": "_Band_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        520.0985142857143,
+        2088.72,
+        998.2536,
+        2120.6400000000003
+      ],
+      "text": "_Louder, Stime! First Home Game_"
+    }
+  ],
+  "raw_text": "<x_0.2002><y_0.1844>_Crowds!_<x_0.2578><y_0.1953><class_Caption>\n\n<x_0.1973><y_0.7312>_Band_<x_0.7354><y_0.7508><class_Caption>\n\n<x_0.3291><y_0.8703>_Louder, Stime! First Home Game_<x_0.5742><y_0.8836><class_Caption>",
+  "elapsed_sec": 0.8244512677192688,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 101,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

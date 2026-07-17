@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        612.6984397790055,
+        429.36,
+        1140.523146961326,
+        461.28000000000003
+      ],
+      "text": "THE SEASON'S RESULTS:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        557.476853038674,
+        472.56,
+        1193.9885701657456,
+        794.88
+      ],
+      "text": "March 25, at Houston, Rice 5-Howard Payne 3. March 26, at Houston, Rice  4-Howard Payne 1. March 29, at Houston, Rice   2-S. M. U. 3. March 30, at Houston, Rice I1-S. M.U. 1. April 16, at Dallas, Rice 4-S. M. u. 5. April 17, at Fort Worth, Rice 1-T. C. U. 2. April 18, at Fort Worth, rice 3-T. C. u. 16 April 19, at Waxahachie, Rice 8-Trinity 1. April 20, at Waxahacie, Rice 4-Trinity 2. April 30, at Houston, Rice 3-Trinity 2, May 3, at Houston, Rice O-Texas University 7. May 4, at Houston, Rice H-Texas University 15."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        751.825617679558,
+        832.56,
+        997.6885127071823,
+        870.0
+      ],
+      "text": "## THE SQUAD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        275.5150408839779,
+        903.84,
+        1472.047796685083,
+        1695.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        412.6909259668507,
+        1717.44,
+        1313.9930784530386,
+        1798.08
+      ],
+      "text": "Top row: Coach Jack Coombs, Schrader, Harlan, Hulsey, Evans. Middle row: Williams, Mathewson, Nash, Smith, Thomas, Bailey, Bottom row: Vilbig, M. Heywood, Atkinson, Duffy, Starkey, Hathorn."
+    }
+  ],
+  "raw_text": "<x_0.3789><y_0.1789>THE SEASON'S RESULTS:<x_0.6494><y_0.1922><class_Section-header>\n\n<x_0.3506><y_0.1969>March 25, at Houston, Rice 5-Howard Payne 3. March 26, at Houston, Rice  4-Howard Payne 1. March 29, at Houston, Rice   2-S. M. U. 3. March 30, at Houston, Rice I1-S. M.U. 1. April 16, at Dallas, Rice 4-S. M. u. 5. April 17, at Fort Worth, Rice 1-T. C. U. 2. April 18, at Fort Worth, rice 3-T. C. u. 16 April 19, at Waxahachie, Rice 8-Trinity 1. April 20, at Waxahacie, Rice 4-Trinity 2. April 30, at Houston, Rice 3-Trinity 2, May 3, at Houston, Rice O-Texas University 7. May 4, at Houston, Rice H-Texas University 15.<x_0.6768><y_0.3312><class_Text>\n\n<x_0.4502><y_0.3469>## THE SQUAD<x_0.5762><y_0.3625><class_Section-header>\n\n<x_0.2061><y_0.3766><x_0.8193><y_0.7063><class_Picture>\n\n<x_0.2764><y_0.7156>Top row: Coach Jack Coombs, Schrader, Harlan, Hulsey, Evans. Middle row: Williams, Mathewson, Nash, Smith, Thomas, Bailey, Bottom row: Vilbig, M. Heywood, Atkinson, Duffy, Starkey, Hathorn.<x_0.7383><y_0.7492><class_Caption>",
+  "elapsed_sec": 2.3423533141613007,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 158,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

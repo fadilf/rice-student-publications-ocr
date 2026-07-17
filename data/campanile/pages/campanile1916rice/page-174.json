@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        157.5774878556558,
+        142.56,
+        1667.950910756419,
+        341.28
+      ],
+      "text": "WEN XO"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        509.8159178348369,
+        551.28,
+        1121.2597040943788,
+        628.0799999999999
+      ],
+      "text": "_Ask for TEXACO_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        546.0929654406663,
+        674.88,
+        1391.777258015267,
+        877.4399999999999
+      ],
+      "text": "This is the name which The Texas Company employs to identify the complete line of Petroleum Products which we manufacture."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        544.142586537127,
+        928.0799999999999,
+        1389.826879111728,
+        1035.1200000000001
+      ],
+      "text": "TEXACO Products are made in Texas and bought the World over."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        542.1922076335877,
+        1074.48,
+        1389.826879111728,
+        1415.52
+      ],
+      "text": "They are the choice of discriminating buyers not only throughout this country, but in Europe, China, Africa, in Australia, the Philippines—wherever there are people who appreciate high quality, uniform grades, and prompt service."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        542.1922076335877,
+        1453.2,
+        1387.8765002081889,
+        1738.08
+      ],
+      "text": "There is an agent in your town who will serve you whenever you need oil products for the home, for the farm, for the automobile, for shop, plant, or railroad, or for building and preserving roads."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        182.34729993060378,
+        1974.48,
+        414.63742734212354,
+        2204.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        507.8655389312977,
+        1978.0800000000002,
+        1669.9012896599584,
+        2143.2
+      ],
+      "text": "THE TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        858.3486278972936,
+        2173.2,
+        1671.6566306731436,
+        2218.08
+      ],
+      "text": "GENERAL OFFICES: HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1475><y_0.0594>WEN XO<x_0.9219><y_0.1422><class_Title>\n\n<x_0.3281><y_0.2297>_Ask for TEXACO_<x_0.6416><y_0.2617><class_Section-header>\n\n<x_0.3467><y_0.2812>This is the name which The Texas Company employs to identify the complete line of Petroleum Products which we manufacture.<x_0.7803><y_0.3656><class_Text>\n\n<x_0.3457><y_0.3867>TEXACO Products are made in Texas and bought the World over.<x_0.7793><y_0.4313><class_Text>\n\n<x_0.3447><y_0.4477>They are the choice of discriminating buyers not only throughout this country, but in Europe, China, Africa, in Australia, the Philippines—wherever there are people who appreciate high quality, uniform grades, and prompt service.<x_0.7793><y_0.5898><class_Text>\n\n<x_0.3447><y_0.6055>There is an agent in your town who will serve you whenever you need oil products for the home, for the farm, for the automobile, for shop, plant, or railroad, or for building and preserving roads.<x_0.7783><y_0.7242><class_Text>\n\n<x_0.1602><y_0.8227><x_0.2793><y_0.9187><class_Picture>\n\n<x_0.3271><y_0.8242>THE TEXAS<x_0.9229><y_0.893><class_Caption>\n\n<x_0.5068><y_0.9055>GENERAL OFFICES: HOUSTON, TEXAS<x_0.9238><y_0.9242><class_Caption>",
+  "elapsed_sec": 6.572395503520966,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 174,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

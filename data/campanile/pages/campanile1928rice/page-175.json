@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        99.10354285714283,
+        133.2,
+        1596.581485714286,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        756.3473142857142,
+        2092.56,
+        935.436,
+        2126.16
+      ],
+      "text": "_Kate Cox_"
+    }
+  ],
+  "raw_text": "<x_0.1133><y_0.0555><x_0.8809><y_0.8578><class_Picture>\n\n<x_0.4502><y_0.8719>_Kate Cox_<x_0.542><y_0.8859><class_Caption>",
+  "elapsed_sec": 2.5562950372695923,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 175,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        358.28733524355295,
+        397.122,
+        1353.2723209169053,
+        1013.496
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1005.5487679083093,
+        1359.3139999999999,
+        1358.9759312320914,
+        1438.69
+      ],
+      "text": "GLADSTONE BERING HEISIG B.A. HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1161.1196561604586,
+        1521.938,
+        1197.7014326647563,
+        1538.8780000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1053.53776504298,
+        1620.19,
+        1303.3165616045844,
+        1697.872
+      ],
+      "text": "ISABEL MARY JOHN B.A. HOuston, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        978.6041260744985,
+        1710.9399999999998,
+        1372.3499140401148,
+        1896.312
+      ],
+      "text": "Honor Council, Secretary '16-'17; Class Secretary '14-'15, '15-'16; Elizabeth Baldwin Literary Society; Goethe-Verein, Vice-President '16; Young Women's Christian Association, President '16-’17; Vice-President \"15-'18; Choral Club; Campanile Business Staff."
+    }
+  ],
+  "raw_text": "<x_0.2627><y_0.1641><x_0.7686><y_0.4188><class_Picture>\n\n<x_0.5918><y_0.5617>GLADSTONE BERING HEISIG B.A. HOUSTON, TEXAS<x_0.7715><y_0.5945><class_Text>\n\n<x_0.6709><y_0.6289><x_0.6895><y_0.6359><class_Picture>\n\n<x_0.6162><y_0.6695>ISABEL MARY JOHN B.A. HOuston, TEXAS<x_0.7432><y_0.7016><class_Text>\n\n<x_0.5781><y_0.707>Honor Council, Secretary '16-'17; Class Secretary '14-'15, '15-'16; Elizabeth Baldwin Literary Society; Goethe-Verein, Vice-President '16; Young Women's Christian Association, President '16-’17; Vice-President \"15-'18; Choral Club; Campanile Business Staff.<x_0.7783><y_0.7836><class_Text>",
+  "elapsed_sec": 2.805690050125122,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 48,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.78",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.5913142857143,
+        260.64,
+        1428.8077714285714,
+        888.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        531.6085714285715,
+        1016.16,
+        1122.1330285714287,
+        1051.92
+      ],
+      "text": "PERPETUAL PASSION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.64045714285717,
+        1094.8799999999999,
+        1425.101142857143,
+        1331.28
+      ],
+      "text": "The production of _Perpetual Passion, or a Hundred Miles from Winnipeg,_ a Melodrama in Three Acts, by Henry Gibson, was a thoroughly successful experiment. It was the first play by a member-author to be given since the earliest days of the Dramatic Club, and was the first venture of the club into the field of the drama of the Great Northwest. The dual personality of Henry Gibson was revealed at the end of the first act in the persons of William Hartman and S. A. Nock, who also directed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.68960000000004,
+        1336.8000000000002,
+        1426.8569142857143,
+        1786.8000000000002
+      ],
+      "text": "The cast was made up almost entirely of new members. The interpretation of Marjorie Nicks, who played Lucrezia Borgia, was finished; that of Rowena MacLaughlin as Winifred Wollop was pleasing and complete. Ernest Mills, in the role of Rudolf Orestes Oystershaw, was a convincing villain, and Homer Tinker, perfectly cast as Wilfred Wollop, supported his advantage with creditable acting. Fletcher Brown, although enjoyable, fell below the standard he had set by his appearance in _Aren't We All_ in his interpretation of Lord Benchpheasant. Mary Elliot as Mrs. Wollop (pronounced \"Wulp\") and Elsie Schneider as Lucy Coop both showed more than usual capability, marred in Miss Elliot by what became in even a melodrama over-acting, and in Miss Schneider by a slight lack of assurance. Patterson Lillard, the only veteran member of the cast, did some of his best work with the club in the role of Sebastian Plug."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.73874285714282,
+        1792.56,
+        1423.150285714286,
+        1948.08
+      ],
+      "text": "The support of the rest of the cast, Richard Petitfils, Bush Jones and A. C. Habberley, the reading of the prologues by Bonnie Boone, and the work of the technical staff in overcoming unusual mechanical difficulties contributed to the enthusiastic reception given the play. It was presented at San Jacinto High School on January 26 and 27."
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1086><x_0.7949><y_0.3703><class_Picture>\n\n<x_0.335><y_0.4234>PERPETUAL PASSION<x_0.6377><y_0.4383><class_Title>\n\n<x_0.1797><y_0.4562>The production of _Perpetual Passion, or a Hundred Miles from Winnipeg,_ a Melodrama in Three Acts, by Henry Gibson, was a thoroughly successful experiment. It was the first play by a member-author to be given since the earliest days of the Dramatic Club, and was the first venture of the club into the field of the drama of the Great Northwest. The dual personality of Henry Gibson was revealed at the end of the first act in the persons of William Hartman and S. A. Nock, who also directed.<x_0.793><y_0.5547><class_Text>\n\n<x_0.1787><y_0.557>The cast was made up almost entirely of new members. The interpretation of Marjorie Nicks, who played Lucrezia Borgia, was finished; that of Rowena MacLaughlin as Winifred Wollop was pleasing and complete. Ernest Mills, in the role of Rudolf Orestes Oystershaw, was a convincing villain, and Homer Tinker, perfectly cast as Wilfred Wollop, supported his advantage with creditable acting. Fletcher Brown, although enjoyable, fell below the standard he had set by his appearance in _Aren't We All_ in his interpretation of Lord Benchpheasant. Mary Elliot as Mrs. Wollop (pronounced \"Wulp\") and Elsie Schneider as Lucy Coop both showed more than usual capability, marred in Miss Elliot by what became in even a melodrama over-acting, and in Miss Schneider by a slight lack of assurance. Patterson Lillard, the only veteran member of the cast, did some of his best work with the club in the role of Sebastian Plug.<x_0.7939><y_0.7445><class_Text>\n\n<x_0.1777><y_0.7469>The support of the rest of the cast, Richard Petitfils, Bush Jones and A. C. Habberley, the reading of the prologues by Bonnie Boone, and the work of the technical staff in overcoming unusual mechanical difficulties contributed to the enthusiastic reception given the play. It was presented at San Jacinto High School on January 26 and 27.<x_0.792><y_0.8117><class_Text>",
+  "elapsed_sec": 1.8351580798625946,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 145,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

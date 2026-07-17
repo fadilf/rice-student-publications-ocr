@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        586.7224129668781,
+        738.72,
+        1011.7157525017617,
+        967.44
+      ],
+      "text": "The <sup>∗</sup>Corresponding author: email: hu@gmail.com <sup>†</sup>Correspondity author: email: yh@gmail.com"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        714.5326229739252,
+        1080.0,
+        876.4905990133897,
+        1147.44
+      ],
+      "text": "1923"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        598.2350883720931,
+        1155.1200000000001,
+        998.4469062720225,
+        1316.16
+      ],
+      "text": "PUBLISHED BY THE STUDENT BODY OF RIDE INSTITUTE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        659.1156769556027,
+        1391.28,
+        912.589665961945,
+        1443.8400000000001
+      ],
+      "text": "VOLUME VIII"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        733.4602418604651,
+        1483.2,
+        859.3191509513742,
+        1666.8
+      ],
+      "text": "R"
+    }
+  ],
+  "raw_text": "<x_0.374><y_0.3078>The <sup>∗</sup>Corresponding author: email: hu@gmail.com <sup>†</sup>Correspondity author: email: yh@gmail.com<x_0.5918><y_0.4031><class_Caption>\n\n<x_0.4395><y_0.45>1923<x_0.5225><y_0.4781><class_Caption>\n\n<x_0.3799><y_0.4813>PUBLISHED BY THE STUDENT BODY OF RIDE INSTITUTE<x_0.585><y_0.5484><class_Caption>\n\n<x_0.4111><y_0.5797>VOLUME VIII<x_0.541><y_0.6016><class_Caption>\n\n<x_0.4492><y_0.618>R<x_0.5137><y_0.6945><class_Caption>",
+  "elapsed_sec": 4.011784553527832,
+  "image_size": [
+    1664,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.69",
+  "page": 7,
+  "render_size": [
+    1664,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.69",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

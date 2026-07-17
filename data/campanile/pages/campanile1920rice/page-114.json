@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        278.4137142857143,
+        376.8,
+        872.648004664723,
+        2096.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.312760349854,
+        553.2,
+        1118.1816349854228,
+        590.64
+      ],
+      "text": "J. C. RITTER Ferris, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1217.2531871720116,
+        551.28,
+        1415.3962915451896,
+        588.72
+      ],
+      "text": "E. M. ROBERTSON Wichita Falls, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1091.6585422740525,
+        690.0,
+        1289.6066239067054,
+        727.4399999999999
+      ],
+      "text": "W. E. ROBERTSON Mineral Wells, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.262987755102,
+        847.44,
+        1139.244090962099,
+        885.12
+      ],
+      "text": "M. E. ROGAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1222.9088466472303,
+        845.52,
+        1405.8401772594752,
+        883.1999999999999
+      ],
+      "text": "F. L. SCHWARTZ Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1097.314201749271,
+        986.16,
+        1285.9011918367346,
+        1021.9200000000001
+      ],
+      "text": "M. L. SHACKLETT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.262987755102,
+        1141.92,
+        1171.617865889213,
+        1179.36
+      ],
+      "text": "J. F. SHAW Blue Ridge, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1215.3029597667637,
+        1140.0,
+        1407.790404664723,
+        1177.44
+      ],
+      "text": "F. B. SHERRY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1085.807860058309,
+        1280.6399999999999,
+        1295.457306122449,
+        1318.0800000000002
+      ],
+      "text": "J. W. SHIPMAN, JR. Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.2132151603497,
+        1438.08,
+        1156.4060921282799,
+        1475.52
+      ],
+      "text": "E. L. SHULT El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.2132151603497,
+        1869.3600000000001,
+        1158.1612967930027,
+        1908.72
+      ],
+      "text": "W. R. SHULT El Campe, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1219.2034145772593,
+        1867.44,
+        1426.7076104956268,
+        1906.8
+      ],
+      "text": "H. H. SHUTTS Lake Charles, La."
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.157><x_0.5352><y_0.8734><class_Picture>\n\n<x_0.5781><y_0.2305>J. C. RITTER Ferris, Texas<x_0.6611><y_0.2461><class_Caption>\n\n<x_0.7119><y_0.2297>E. M. ROBERTSON Wichita Falls, Texas<x_0.8135><y_0.2453><class_Caption>\n\n<x_0.6475><y_0.2875>W. E. ROBERTSON Mineral Wells, Texas<x_0.749><y_0.3031><class_Caption>\n\n<x_0.5791><y_0.3531>M. E. ROGAN Houston, Texas<x_0.6719><y_0.3688><class_Caption>\n\n<x_0.7148><y_0.3523>F. L. SCHWARTZ Houston, Texas<x_0.8086><y_0.368><class_Caption>\n\n<x_0.6504><y_0.4109>M. L. SHACKLETT Houston, Texas<x_0.7471><y_0.4258><class_Caption>\n\n<x_0.5791><y_0.4758>J. F. SHAW Blue Ridge, Texas<x_0.6885><y_0.4914><class_Caption>\n\n<x_0.7109><y_0.475>F. B. SHERRY Houston, Texas<x_0.8096><y_0.4906><class_Caption>\n\n<x_0.6445><y_0.5336>J. W. SHIPMAN, JR. Houston, Texas<x_0.752><y_0.5492><class_Caption>\n\n<x_0.5801><y_0.5992>E. L. SHULT El Campo, Texas<x_0.6807><y_0.6148><class_Caption>\n\n<x_0.5801><y_0.7789>W. R. SHULT El Campe, Texas<x_0.6816><y_0.7953><class_Caption>\n\n<x_0.7129><y_0.7781>H. H. SHUTTS Lake Charles, La.<x_0.8193><y_0.7945><class_Caption>",
+  "elapsed_sec": 1.0171292126178741,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 114,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

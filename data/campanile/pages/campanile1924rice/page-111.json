@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        163.8368410548824,
+        219.35999999999999,
+        1356.494905203136,
+        326.15999999999997
+      ],
+      "text": "# Freshmen \\('\\)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.9568296507484,
+        515.52,
+        495.3150106913756,
+        575.52
+      ],
+      "text": "**ABERCROMBE, L OVETT A. Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        215.343749109052,
+        616.8000000000001,
+        462.92809123307194,
+        674.88
+      ],
+      "text": "**ACKLIN, NORA MAE Holland, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        716.16,
+        483.9990990734141,
+        776.1600000000001
+      ],
+      "text": "**ACTON, JACK RAYMOND Abilene, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.00581040627225,
+        914.88,
+        499.217049180328,
+        974.88
+      ],
+      "text": "**ALEXANDER, ELENORA C. Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        179.05479116179615,
+        1016.16,
+        497.2660299358518,
+        1074.48
+      ],
+      "text": "**ALLEN, BENJAMIN HOGAN Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.8776108339273,
+        1115.52,
+        438.1501468282253,
+        1173.84
+      ],
+      "text": "**ALPHA, CALVIN Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.8286300784034,
+        1316.16,
+        436.39422950819676,
+        1374.48
+      ],
+      "text": "**BAIRD, J. D. Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        1417.44,
+        451.6121796151105,
+        1475.52
+      ],
+      "text": "**BARKER, BERNICE Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        161.8858218104063,
+        1516.8,
+        520.0929550962223,
+        1576.8000000000002
+      ],
+      "text": "**BARKER; Doris Antoinette Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1717.44,
+        485.7550163934426,
+        1775.52
+      ],
+      "text": "**BarRETT, John Henry Palestine, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        188.61478545972918,
+        1816.8,
+        493.55909337134716,
+        1876.8000000000002
+      ],
+      "text": "**BATES, MAURINE Marie Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1916.16,
+        447.7101411261582,
+        1976.16
+      ],
+      "text": "**BEASLEY, CECILE Houston, Texas**"
+    }
+  ],
+  "raw_text": "<x_0.1621><y_0.0914># Freshmen \\('\\)<x_0.7734><y_0.1359><class_Title>\n\n<x_0.1719><y_0.2148>**ABERCROMBE, L OVETT A. Houston, Texas**<x_0.332><y_0.2398><class_Text>\n\n<x_0.1885><y_0.257>**ACKLIN, NORA MAE Holland, Texas**<x_0.3154><y_0.2812><class_Text>\n\n<x_0.1777><y_0.2984>**ACTON, JACK RAYMOND Abilene, Texas**<x_0.3262><y_0.3234><class_Text>\n\n<x_0.1709><y_0.3812>**ALEXANDER, ELENORA C. Houston, Texas**<x_0.334><y_0.4062><class_Text>\n\n<x_0.1699><y_0.4234>**ALLEN, BENJAMIN HOGAN Houston, Texas**<x_0.333><y_0.4477><class_Text>\n\n<x_0.2021><y_0.4648>**ALPHA, CALVIN Houston, Texas**<x_0.3027><y_0.4891><class_Text>\n\n<x_0.2031><y_0.5484>**BAIRD, J. D. Houston, Texas**<x_0.3018><y_0.5727><class_Text>\n\n<x_0.1953><y_0.5906>**BARKER, BERNICE Houston, Texas**<x_0.3096><y_0.6148><class_Text>\n\n<x_0.1611><y_0.632>**BARKER; Doris Antoinette Houston, Texas**<x_0.3447><y_0.657><class_Text>\n\n<x_0.1797><y_0.7156>**BarRETT, John Henry Palestine, Texas**<x_0.3271><y_0.7398><class_Text>\n\n<x_0.1748><y_0.757>**BATES, MAURINE Marie Houston, Texas**<x_0.3311><y_0.782><class_Text>\n\n<x_0.1982><y_0.7984>**BEASLEY, CECILE Houston, Texas**<x_0.3076><y_0.8234><class_Text>",
+  "elapsed_sec": 1.3368031084537506,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 111,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

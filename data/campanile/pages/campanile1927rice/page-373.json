@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        626.1185983827494,
+        170.64,
+        1022.377099730458,
+        434.88
+      ],
+      "text": "Compliments of\nStRegis CANDLESING Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        717.6229002695418,
+        461.28000000000003,
+        936.7259514824799,
+        480.0
+      ],
+      "text": "THREE STORES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        401.35749865229104,
+        510.0,
+        1256.6983504043128,
+        581.28
+      ],
+      "text": "POST-DISPATCH BUILDING 511 MAIN STREET 807 MAIN STREET"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        256.3943935309973,
+        695.52,
+        723.280948787062,
+        781.92
+      ],
+      "text": "The Rice Men"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        488.95969811320765,
+        808.08,
+        1165.389153638814,
+        873.8399999999999
+      ],
+      "text": "ARE ESPECIALLY INVITED TO INSPECT OUR SHOWING OF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        473.74149865229117,
+        900.0,
+        1239.724204851752,
+        1411.92
+      ],
+      "text": "READY-FOR-WEAR-SUITS AS MADE BY LANROCK-NEW HAVEN, CONN. ORIGINATORS OF THE STRAIT HANGING LOOSE FITTING CLOTHES NOW SO POPULAR WITH COLLEGE MEN, AND FAMOUS AS TAILORS FOR STUDENTS OF YALE AND OTHER EASTERN COLLEGES FOR THE PAST TWENTY YEARS SUITS FOR COLLEGE MEN $35 to $65 READY TO WEAR OR MADE TO ORDER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        603.2912991913747,
+        1447.4399999999998,
+        1053.008603773585,
+        1554.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        654.6039460916442,
+        1773.84,
+        1003.4519029649596,
+        1873.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        622.2164959568734,
+        1931.28,
+        1033.8883018867925,
+        1959.3600000000001
+      ],
+      "text": "SUPPLIES AND TOOLS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.6804959568733,
+        1987.4399999999998,
+        1317.7662533692724,
+        2021.28
+      ],
+      "text": "For water, gas, steam and oil plumbers, steam fitters, mills and factories"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        245.0782964959569,
+        2103.84,
+        618.5094986522911,
+        2126.16
+      ],
+      "text": "McKINNEY and BROADWAY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1123.441552560647,
+        2098.08,
+        1412.977552560647,
+        2131.92
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.375><y_0.0711>Compliments of\nStRegis CANDLESING Houston<x_0.5781><y_0.1812><class_Caption>\n\n<x_0.4219><y_0.1922>THREE STORES<x_0.5342><y_0.2><class_Caption>\n\n<x_0.2598><y_0.2125>POST-DISPATCH BUILDING 511 MAIN STREET 807 MAIN STREET<x_0.6982><y_0.2422><class_Caption>\n\n<x_0.1855><y_0.2898>The Rice Men<x_0.4248><y_0.3258><class_Title>\n\n<x_0.3047><y_0.3367>ARE ESPECIALLY INVITED TO INSPECT OUR SHOWING OF<x_0.6514><y_0.3641><class_Text>\n\n<x_0.2969><y_0.375>READY-FOR-WEAR-SUITS AS MADE BY LANROCK-NEW HAVEN, CONN. ORIGINATORS OF THE STRAIT HANGING LOOSE FITTING CLOTHES NOW SO POPULAR WITH COLLEGE MEN, AND FAMOUS AS TAILORS FOR STUDENTS OF YALE AND OTHER EASTERN COLLEGES FOR THE PAST TWENTY YEARS SUITS FOR COLLEGE MEN $35 to $65 READY TO WEAR OR MADE TO ORDER<x_0.6895><y_0.5883><class_Text>\n\n<x_0.3633><y_0.6031><x_0.5938><y_0.6477><class_Picture>\n\n<x_0.3896><y_0.7391><x_0.5684><y_0.7805><class_Picture>\n\n<x_0.373><y_0.8047>SUPPLIES AND TOOLS<x_0.584><y_0.8164><class_Section-header>\n\n<x_0.2246><y_0.8281>For water, gas, steam and oil plumbers, steam fitters, mills and factories<x_0.7295><y_0.8422><class_Text>\n\n<x_0.1797><y_0.8766>McKINNEY and BROADWAY<x_0.3711><y_0.8859><class_Caption>\n\n<x_0.6299><y_0.8742>HOUSTON, TEXAS<x_0.7783><y_0.8883><class_Caption>",
+  "elapsed_sec": 1.347260981798172,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 373,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

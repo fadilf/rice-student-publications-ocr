@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        382.9731464968153,
+        451.92,
+        1336.9941605095544,
+        607.4399999999999
+      ],
+      "text": "# TWIXT THE DEVIL AND THE DEEP BLUE SEA"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        321.9329630573248,
+        630.0,
+        1384.773217834395,
+        1936.8000000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2715><y_0.1883># TWIXT THE DEVIL AND THE DEEP BLUE SEA<x_0.7607><y_0.2531><class_Title>\n\n<x_0.2402><y_0.2625><x_0.7852><y_0.807><class_Picture>",
+  "elapsed_sec": 2.2469434440135956,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 294,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 162,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1883,
+        2640
+      ],
+      "text": "Dorm life is a blend of the responsibilities of educating the freshmen as to their place in the world and the lazy pleasures of a warm sun bath, a late game of cards, or an impromptu get-together for a lively program of music. And some assume the almost impossible task of keeping the suit pressed so the roommate will always look nice.\n"
+    }
+  ],
+  "raw_text": "Dorm life is a blend of the responsibilities of educating the freshmen as to their place in the world and the lazy pleasures of a warm sun bath, a late game of cards, or an impromptu get-together for a lively program of music. And some assume the almost impossible task of keeping the suit pressed so the roommate will always look nice.\n",
+  "render_size": [
+    1883,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

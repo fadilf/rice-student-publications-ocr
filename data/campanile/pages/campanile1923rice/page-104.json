@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.38186666666667,
+        238.07999999999998,
+        1461.162808888889,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.7088355555555,
+        855.12,
+        750.5673244444445,
+        914.88
+      ],
+      "text": "MARGARET LYTTLETON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        470.65941333333336,
+        980.6400000000001,
+        748.8118044444444,
+        1038.72
+      ],
+      "text": "LILLIS ANITA MADDUX Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        503.03900444444446,
+        1106.1599999999999,
+        716.4322133333334,
+        1164.48
+      ],
+      "text": "MORGAN MARTIN Abilene, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.50748444444446,
+        1230.0,
+        805.9637333333334,
+        1290.0
+      ],
+      "text": "WILLIAM AUGUSTINE McKENNA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        434.3786666666666,
+        1355.52,
+        786.8480711111112,
+        1415.52
+      ],
+      "text": "DAVID HUBBARD McKINNEY League City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        445.8870755555555,
+        1481.28,
+        773.5841422222221,
+        1539.36
+      ],
+      "text": "BLANCHE VIOLET McLean Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        925.9242666666668,
+        856.8,
+        1335.5456,
+        916.8000000000001
+      ],
+      "text": "FREDERICK GRETTON McMaster Beaumont, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.35328,
+        978.72,
+        1304.9215288888888,
+        1040.6399999999999
+      ],
+      "text": "RAYMONO CLARKE MENSING Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        973.5183644444444,
+        1104.48,
+        1286.0009244444445,
+        1166.16
+      ],
+      "text": "Jacob WILLIAM METZLER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        996.3401244444443,
+        1228.0800000000002,
+        1266.8852622222223,
+        1288.08
+      ],
+      "text": "C. FRANKLYN Miller Gainesville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        975.4689422222222,
+        1353.8400000000001,
+        1284.0503466666667,
+        1413.84
+      ],
+      "text": "FRANCIS REEVES MILER Palestine, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.8122666666666,
+        1479.36,
+        1289.7070222222223,
+        1541.28
+      ],
+      "text": "HERMAN HUGHES MILLER Kempner, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        285.9396977777778,
+        1591.92,
+        1465.0639644444445,
+        2137.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.209><y_0.0992><x_0.8164><y_0.3211><class_Picture>\n\n<x_0.3076><y_0.3563>MARGARET LYTTLETON Houston, Texas<x_0.4521><y_0.3812><class_Caption>\n\n<x_0.3086><y_0.4086>LILLIS ANITA MADDUX Houston, Texas<x_0.4512><y_0.4328><class_Caption>\n\n<x_0.3252><y_0.4609>MORGAN MARTIN Abilene, Texas<x_0.4346><y_0.4852><class_Caption>\n\n<x_0.2793><y_0.5125>WILLIAM AUGUSTINE McKENNA Houston, Texas<x_0.4805><y_0.5375><class_Caption>\n\n<x_0.29><y_0.5648>DAVID HUBBARD McKINNEY League City, Texas<x_0.4707><y_0.5898><class_Caption>\n\n<x_0.2959><y_0.6172>BLANCHE VIOLET McLean Houston, Texas<x_0.4639><y_0.6414><class_Caption>\n\n<x_0.542><y_0.357>FREDERICK GRETTON McMaster Beaumont, Texas<x_0.752><y_0.382><class_Caption>\n\n<x_0.5576><y_0.4078>RAYMONO CLARKE MENSING Galveston, Texas<x_0.7363><y_0.4336><class_Caption>\n\n<x_0.5664><y_0.4602>Jacob WILLIAM METZLER Houston, Texas<x_0.7266><y_0.4859><class_Caption>\n\n<x_0.5781><y_0.5117>C. FRANKLYN Miller Gainesville, Texas<x_0.7168><y_0.5367><class_Caption>\n\n<x_0.5674><y_0.5641>FRANCIS REEVES MILER Palestine, Texas<x_0.7256><y_0.5891><class_Caption>\n\n<x_0.5645><y_0.6164>HERMAN HUGHES MILLER Kempner, Texas<x_0.7285><y_0.6422><class_Caption>\n\n<x_0.2139><y_0.6633><x_0.8184><y_0.8906><class_Picture>",
+  "elapsed_sec": 1.2418855726718903,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 104,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        341.1410488888889,
+        277.44,
+        1443.9977244444444,
+        371.28000000000003
+      ],
+      "text": "HISTORY REPEATS ITSELF"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        702.9732266666667,
+        2060.64,
+        1083.9210666666668,
+        2100.0
+      ],
+      "text": "IN EVOLUTION"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1156>HISTORY REPEATS ITSELF<x_0.8076><y_0.1547><class_Title>\n\n<x_0.4277><y_0.8586>IN EVOLUTION<x_0.623><y_0.875><class_Caption>",
+  "elapsed_sec": 1.4006578624248505,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 292,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

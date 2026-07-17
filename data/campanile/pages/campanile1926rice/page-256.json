@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        301.2901303370786,
+        99.36,
+        1434.409860674157,
+        178.08
+      ],
+      "text": "The 1926 Campeile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.22697528089884,
+        202.56,
+        1455.473015730337,
+        738.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        824.9435685393258,
+        746.16,
+        916.4122696629215,
+        778.0799999999999
+      ],
+      "text": "_Texas_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.17726741573034,
+        804.48,
+        851.662570786517,
+        999.36
+      ],
+      "text": "A brilliant Texas backfield bat- tered down a determined Rice de- fense in the second half of the game in the Memorial Stadium in Austin, October 24th, and won 27-6."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.17726741573034,
+        1001.2800000000001,
+        853.6128629213483,
+        1158.72
+      ],
+      "text": "The Owls, primed for a fierce and unequal fight, got off to a flashy start, scoring in the first quarter by fast and accurate playing."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.17726741573034,
+        1160.6399999999999,
+        853.6128629213483,
+        1434.48
+      ],
+      "text": "The day was sultry and oppres- sive, and Underwood and Herting were forced out of the game during the third quarter, completely pros- trated. It was in this third quarter that Texas was able to push over her winning touchdowns."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        891.6435595505617,
+        806.16,
+        1463.0791550561798,
+        1115.52
+      ],
+      "text": "It is no excuse or apology to say that it was due to the heat and lack of any reserves, adequate or not, that the weaker Rice team could not stand the gaff, and so lost. Consid- ering everything, Rice played a mar- velously aggressive game against Texas' team of stars."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        893.5938516853934,
+        1119.36,
+        1464.8344179775283,
+        1432.56
+      ],
+      "text": "The line play of both teams was relatively equal in point of view of sheer merit, and both lines played hard football during the whole game, despite the exhausting heat. Under- wood was easily the outstanding figure of both teams on offense and defense, with Pfannkuche, second."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        289.78340674157306,
+        1485.1200000000001,
+        1453.5227235955058,
+        2011.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.0414>The 1926 Campeile<x_0.8076><y_0.0742><class_Title>\n\n<x_0.2158><y_0.0844><x_0.8184><y_0.3078><class_Picture>\n\n<x_0.4951><y_0.3109>_Texas_<x_0.542><y_0.3242><class_Caption>\n\n<x_0.2168><y_0.3352>A brilliant Texas backfield bat- tered down a determined Rice de- fense in the second half of the game in the Memorial Stadium in Austin, October 24th, and won 27-6.<x_0.5088><y_0.4164><class_Text>\n\n<x_0.2168><y_0.4172>The Owls, primed for a fierce and unequal fight, got off to a flashy start, scoring in the first quarter by fast and accurate playing.<x_0.5098><y_0.4828><class_Text>\n\n<x_0.2168><y_0.4836>The day was sultry and oppres- sive, and Underwood and Herting were forced out of the game during the third quarter, completely pros- trated. It was in this third quarter that Texas was able to push over her winning touchdowns.<x_0.5098><y_0.5977><class_Text>\n\n<x_0.5293><y_0.3359>It is no excuse or apology to say that it was due to the heat and lack of any reserves, adequate or not, that the weaker Rice team could not stand the gaff, and so lost. Consid- ering everything, Rice played a mar- velously aggressive game against Texas' team of stars.<x_0.8223><y_0.4648><class_Text>\n\n<x_0.5303><y_0.4664>The line play of both teams was relatively equal in point of view of sheer merit, and both lines played hard football during the whole game, despite the exhausting heat. Under- wood was easily the outstanding figure of both teams on offense and defense, with Pfannkuche, second.<x_0.8232><y_0.5969><class_Text>\n\n<x_0.2207><y_0.6188><x_0.8174><y_0.8383><class_Picture>",
+  "elapsed_sec": 2.978682219982147,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

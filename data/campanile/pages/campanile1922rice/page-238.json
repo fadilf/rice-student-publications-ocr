@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.5738901098901,
+        316.8,
+        852.0786520146519,
+        1162.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        452.03598534798533,
+        1516.8,
+        714.960175824176,
+        1597.4399999999998
+      ],
+      "text": "BAKER, CLARENCE<br> Franklin, La."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.52436630036635,
+        1616.16,
+        842.5213186813186,
+        2096.16
+      ],
+      "text": "The elongated product of last year’s freshman team soon earned a berth on the Varsity five, and was one of the finds of the season. He managed to get the jump on opposing centers and nearly always presented his team with the advantage, while his proficiency at tossing goals was another asset to the team. The lengthy Louisiana is to be remembered especially for his playing in the first Baylor game."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1027.231413919414,
+        320.64,
+        1312.976175824176,
+        403.20000000000005
+      ],
+      "text": "SWARTZ, CHARLES<br> San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        910.9830329670328,
+        418.08,
+        1429.2245567765567,
+        900.0
+      ],
+      "text": "One of the speediest, shiftiest forwards on the hardwood floor, a quick thinker, skillful dribbler and excellent goal heaver, Charlie was always a source of trouble to his opponents. He rendered exceptional service as a free goal scorer, and his elusiveness and swiftness aided greatly in speeding up the team play. With two more years of basketball before him, he should attain all-Conference recognition."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        897.7197948717948,
+        1252.5600000000002,
+        1415.7662710622712,
+        2085.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2539><y_0.132><x_0.5264><y_0.4844><class_Picture>\n\n<x_0.3213><y_0.632>BAKER, CLARENCE<br> Franklin, La.<x_0.4561><y_0.6656><class_Section-header>\n\n<x_0.2549><y_0.6734>The elongated product of last year’s freshman team soon earned a berth on the Varsity five, and was one of the finds of the season. He managed to get the jump on opposing centers and nearly always presented his team with the advantage, while his proficiency at tossing goals was another asset to the team. The lengthy Louisiana is to be remembered especially for his playing in the first Baylor game.<x_0.5215><y_0.8734><class_Text>\n\n<x_0.6162><y_0.1336>SWARTZ, CHARLES<br> San Antonio, Texas<x_0.7627><y_0.168><class_Section-header>\n\n<x_0.5566><y_0.1742>One of the speediest, shiftiest forwards on the hardwood floor, a quick thinker, skillful dribbler and excellent goal heaver, Charlie was always a source of trouble to his opponents. He rendered exceptional service as a free goal scorer, and his elusiveness and swiftness aided greatly in speeding up the team play. With two more years of basketball before him, he should attain all-Conference recognition.<x_0.8223><y_0.375><class_Text>\n\n<x_0.5498><y_0.5219><x_0.8154><y_0.8688><class_Picture>",
+  "elapsed_sec": 1.73072350025177,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 238,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        203.83273556664292,
+        292.56,
+        866.9841767640769,
+        494.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        946.975965787598,
+        286.8,
+        1400.392838203849,
+        911.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        201.88171632216682,
+        888.72,
+        659.2006272273699,
+        1516.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        941.1229080541696,
+        1494.48,
+        1396.4907997148969,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.4514212401995,
+        616.8000000000001,
+        691.5875466856735,
+        684.48
+      ],
+      "text": "MARIAN EWING SMITH Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.83273556664292,
+        701.2800000000001,
+        826.9882822523165,
+        735.12
+      ],
+      "text": "Candidate for B.A. degree; Les Hiboux; Y.W.C.A."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        914.5890463292945,
+        1162.56,
+        1265.1872045616537,
+        1228.0800000000002
+      ],
+      "text": "RoBERT WILBUR SMITH Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        762.2144433357092,
+        1246.8,
+        1398.4418189593728,
+        1303.2
+      ],
+      "text": "Candidate for B. A. degree; Spanish Club '21-'22; Biology Assistant '23-'24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.28245188880965,
+        1715.52,
+        699.1965217391304,
+        1781.28
+      ],
+      "text": "JEAN ACHESON SPROULE Denison, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        196.22376051318605,
+        1800.0,
+        836.3531746258018,
+        1918.0800000000002
+      ],
+      "text": "Candidate for B.a. degree; P.A.L.S. '20-'24; Writing Club '20-\"24; Spanish Club ''22-'23; Les Hiboux '21-\"22; Woman's Council '21-’22; Dramatic Club '21.\"24; Co-ed Thresher Staff; Cap and Gown Committee; Vice President Student's Council."
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1219><x_0.5225><y_0.2062><class_Picture>\n\n<x_0.5635><y_0.1195><x_0.7959><y_0.3797><class_Picture>\n\n<x_0.1816><y_0.3703><x_0.416><y_0.632><class_Picture>\n\n<x_0.5605><y_0.6227><x_0.7939><y_0.8758><class_Picture>\n\n<x_0.2598><y_0.257>MARIAN EWING SMITH Houston, Texas<x_0.4326><y_0.2852><class_Caption>\n\n<x_0.1826><y_0.2922>Candidate for B.A. degree; Les Hiboux; Y.W.C.A.<x_0.502><y_0.3063><class_Caption>\n\n<x_0.5469><y_0.4844>RoBERT WILBUR SMITH Houston, Texas<x_0.7266><y_0.5117><class_Caption>\n\n<x_0.4688><y_0.5195>Candidate for B. A. degree; Spanish Club '21-'22; Biology Assistant '23-'24.<x_0.7949><y_0.543><class_Caption>\n\n<x_0.251><y_0.7148>JEAN ACHESON SPROULE Denison, Texas<x_0.4365><y_0.7422><class_Caption>\n\n<x_0.1787><y_0.75>Candidate for B.a. degree; P.A.L.S. '20-'24; Writing Club '20-\"24; Spanish Club ''22-'23; Les Hiboux '21-\"22; Woman's Council '21-’22; Dramatic Club '21.\"24; Co-ed Thresher Staff; Cap and Gown Committee; Vice President Student's Council.<x_0.5068><y_0.7992><class_Caption>",
+  "elapsed_sec": 1.3997585773468018,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 77,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

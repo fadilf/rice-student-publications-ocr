@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        674.5760449438203,
+        148.07999999999998,
+        1007.8809707865167,
+        178.08
+      ],
+      "text": "# **ATRY HOUSE**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.79073258426968,
+        213.84,
+        1506.7656988764045,
+        808.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.7717213483146,
+        834.48,
+        1470.6852943820224,
+        883.1999999999999
+      ],
+      "text": "Where the non-dormitory men eat and listen to the babble of feminine voices--the Autry House Cafeteria"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.84044044943826,
+        990.0,
+        693.4938786516855,
+        1468.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        230.68955505617978,
+        1492.56,
+        665.0196134831461,
+        1571.28
+      ],
+      "text": "Music, drinks, and newspapers make the boys’ lounge room popular...."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1043.961375280899,
+        991.92,
+        1512.6165752808986,
+        1460.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1032.6496808988763,
+        1500.0,
+        1464.8344179775283,
+        1550.64
+      ],
+      "text": "--While those who care not to lounge can merely drink"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.63984719101126,
+        1672.56,
+        506.85092134831456,
+        2077.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        419.2828044943821,
+        2210.64,
+        1266.8797662921347,
+        2236.8
+      ],
+      "text": "The famous Autry House Duo--Mr. Masterson and Mrs. Blake"
+    }
+  ],
+  "raw_text": "<x_0.418><y_0.0617># **ATRY HOUSE**<x_0.5889><y_0.0742><class_Title>\n\n<x_0.1602><y_0.0891><x_0.8447><y_0.3367><class_Picture>\n\n<x_0.1807><y_0.3477>Where the non-dormitory men eat and listen to the babble of feminine voices--the Autry House Cafeteria<x_0.8262><y_0.368><class_Text>\n\n<x_0.1592><y_0.4125><x_0.4277><y_0.6117><class_Picture>\n\n<x_0.1904><y_0.6219>Music, drinks, and newspapers make the boys’ lounge room popular....<x_0.4131><y_0.6547><class_Caption>\n\n<x_0.6074><y_0.4133><x_0.8477><y_0.6086><class_Picture>\n\n<x_0.6016><y_0.625>--While those who care not to lounge can merely drink<x_0.8232><y_0.6461><class_Caption>\n\n<x_0.1914><y_0.6969><x_0.332><y_0.8656><class_Picture>\n\n<x_0.2871><y_0.9211>The famous Autry House Duo--Mr. Masterson and Mrs. Blake<x_0.7217><y_0.932><class_Page-footer>",
+  "elapsed_sec": 1.2617522776126862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 164,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

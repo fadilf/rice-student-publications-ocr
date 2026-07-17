@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.25251674641146,
+        318.72,
+        581.87804784689,
+        466.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1058.024880382775,
+        316.8,
+        1402.8948516746411,
+        465.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        696.1844976076553,
+        371.28000000000003,
+        943.7184306220096,
+        423.84000000000003
+      ],
+      "text": "# You and I"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        231.35127272727274,
+        530.64,
+        1406.6010334928228,
+        838.08
+      ],
+      "text": "The Y.W.C.A. production of this year had before it the problem of reproducing the success of the last year's play, and the possibilities of \"You and I\" by Philip Barry showed an extremely good solution for this problem. If the selection of \"You and l\" was fortunate, the casting was more than fortunate. Under the direction of Mrs. C. F. Arrowood, director of the Y.W. productions of the two previous years, the play took on a smoothness rarely found in college performances. As a result, a large audience saw on the evening of March eighteenth a production of a quality above that of any presented before at Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.40065071770331,
+        845.52,
+        1408.5516555023924,
+        1271.28
+      ],
+      "text": "Zoe McBride in the role of Etta, combination of maid and model, who desired to become a lady, was the surprise of the play. Her relatively small part was a high light of the production. William Grace and Helen Clarke as Maitland and Nancy White took the leads with seeming ease. Both gave almost flawless interpretations. Miss Clarke's voice failed to carry at times but her grace and ease made her an outstanding member of the cast. Two newcomers to Rice dramatic circles, Sam Bennett and Nancy Forbes, made their debut in glory. Both had moments of dramatic force and delightful comedy which were done in splendid style. In direct contrast were Morgan Carson as G. T. Warren, soap manufacturer, and Patterson Lillard as Geoffrey Nichols, novelist. Each caught the subtleties of his part and gave a careful characterization. Their pantomime was exceptional."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.40065071770331,
+        1276.8000000000002,
+        1404.8454736842107,
+        1350.0
+      ],
+      "text": "The play in its entirety moved with a rapidity, a sparkle, and a power which give it a place of distinction in Rice dramatic history."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.30189473684212,
+        1496.1599999999999,
+        1400.9442296650718,
+        2081.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1328><x_0.3584><y_0.1945><class_Picture>\n\n<x_0.6025><y_0.132><x_0.7793><y_0.1938><class_Picture>\n\n<x_0.417><y_0.1547># You and I<x_0.5439><y_0.1766><class_Title>\n\n<x_0.1787><y_0.2211>The Y.W.C.A. production of this year had before it the problem of reproducing the success of the last year's play, and the possibilities of \"You and I\" by Philip Barry showed an extremely good solution for this problem. If the selection of \"You and l\" was fortunate, the casting was more than fortunate. Under the direction of Mrs. C. F. Arrowood, director of the Y.W. productions of the two previous years, the play took on a smoothness rarely found in college performances. As a result, a large audience saw on the evening of March eighteenth a production of a quality above that of any presented before at Rice.<x_0.7812><y_0.3492><class_Text>\n\n<x_0.1777><y_0.3523>Zoe McBride in the role of Etta, combination of maid and model, who desired to become a lady, was the surprise of the play. Her relatively small part was a high light of the production. William Grace and Helen Clarke as Maitland and Nancy White took the leads with seeming ease. Both gave almost flawless interpretations. Miss Clarke's voice failed to carry at times but her grace and ease made her an outstanding member of the cast. Two newcomers to Rice dramatic circles, Sam Bennett and Nancy Forbes, made their debut in glory. Both had moments of dramatic force and delightful comedy which were done in splendid style. In direct contrast were Morgan Carson as G. T. Warren, soap manufacturer, and Patterson Lillard as Geoffrey Nichols, novelist. Each caught the subtleties of his part and gave a careful characterization. Their pantomime was exceptional.<x_0.7822><y_0.5297><class_Text>\n\n<x_0.1777><y_0.532>The play in its entirety moved with a rapidity, a sparkle, and a power which give it a place of distinction in Rice dramatic history.<x_0.7803><y_0.5625><class_Text>\n\n<x_0.1797><y_0.6234><x_0.7783><y_0.8672><class_Picture>",
+  "elapsed_sec": 1.4994313716888428,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 177,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

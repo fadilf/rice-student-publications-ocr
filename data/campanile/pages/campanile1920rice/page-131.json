@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        284.06937376093293,
+        348.72,
+        868.7475498542275,
+        870.0
+      ],
+      "text": "On Our Guest Book"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.4213690962099,
+        1211.2800000000002,
+        1398.2342903790088,
+        2013.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.1453>On Our Guest Book<x_0.5332><y_0.3625><class_Title>\n\n<x_0.1982><y_0.5047><x_0.8047><y_0.8391><class_Picture>",
+  "elapsed_sec": 1.580243855714798,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 131,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

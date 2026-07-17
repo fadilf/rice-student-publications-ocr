@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        196.22376051318605,
+        292.56,
+        1388.8818246614399,
+        536.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        546.8219187455453,
+        631.92,
+        1044.1367241625087,
+        671.28
+      ],
+      "text": "# Baccalaureate Sermon"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        714.48,
+        1394.7348823948682,
+        909.36
+      ],
+      "text": "The inspiring strains of the music announced the Academic Procession headed by Dr. Lovett and Dr. Ames and composed of the Trustees of the Institute, the Faculty, and the graduating class in full academic regalia. It made a thrilling and inspiring sight as it wended its way to the Administration Building quad-rangle where the sermon was delivered."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        914.88,
+        1396.4907997148969,
+        1046.16
+      ],
+      "text": "The speaker was Dr. Edward Scribner Ames, Associate Professor of Philosophy in the University of Chicago. His subject, _Character Through a Cause_ was very apt and well delivered."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        1053.84,
+        1396.4907997148969,
+        1128.72
+      ],
+      "text": "_The Hundredth Psalm_ and _America_ were sung, and the services brought to a close by the benediction which was pronounced by Doctor Ames."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        544.8708995010692,
+        1230.0,
+        1049.7946799714896,
+        1284.48
+      ],
+      "text": "## Conferring of Degrees"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1314.48,
+        1398.4418189593728,
+        1584.48
+      ],
+      "text": "Monday morning, June the fourth, nineteen hundred and twenty-three witnessed the conferring of ninety-four coveted degrees--seventy-seven Bachelor of Art, sixteen Bachelor of Science, and one Bachelor of Science in Architecture --comprising the eighth annual Commencement of the William M. Rice Institute. Each graduate stepped forth, trembling with eagerness, to receive the long worked-for sheepskin, \"with all the rights, duties, and privileges appertaining thereunto.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1593.8400000000001,
+        1400.392838203849,
+        1788.7199999999998
+      ],
+      "text": "The Commencement address was delivered by Dr. Edgar Fahs Smith, Emeritus Professor of Chemistry in the University of Pennsylvania. _Some Objectives in a Collegiate Training_ was his very appropriate subject--a timely message which received added force from the clear and precise language in which the distinguished scientist delivered it."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.12579900213825,
+        1865.52,
+        1396.4907997148969,
+        2098.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.1219><x_0.79><y_0.2234><class_Picture>\n\n<x_0.3584><y_0.2633># Baccalaureate Sermon<x_0.6133><y_0.2797><class_Section-header>\n\n<x_0.1777><y_0.2977>The inspiring strains of the music announced the Academic Procession headed by Dr. Lovett and Dr. Ames and composed of the Trustees of the Institute, the Faculty, and the graduating class in full academic regalia. It made a thrilling and inspiring sight as it wended its way to the Administration Building quad-rangle where the sermon was delivered.<x_0.793><y_0.3789><class_Text>\n\n<x_0.1777><y_0.3812>The speaker was Dr. Edward Scribner Ames, Associate Professor of Philosophy in the University of Chicago. His subject, _Character Through a Cause_ was very apt and well delivered.<x_0.7939><y_0.4359><class_Text>\n\n<x_0.1777><y_0.4391>_The Hundredth Psalm_ and _America_ were sung, and the services brought to a close by the benediction which was pronounced by Doctor Ames.<x_0.7939><y_0.4703><class_Text>\n\n<x_0.3574><y_0.5125>## Conferring of Degrees<x_0.6162><y_0.5352><class_Section-header>\n\n<x_0.1797><y_0.5477>Monday morning, June the fourth, nineteen hundred and twenty-three witnessed the conferring of ninety-four coveted degrees--seventy-seven Bachelor of Art, sixteen Bachelor of Science, and one Bachelor of Science in Architecture --comprising the eighth annual Commencement of the William M. Rice Institute. Each graduate stepped forth, trembling with eagerness, to receive the long worked-for sheepskin, \"with all the rights, duties, and privileges appertaining thereunto.\"<x_0.7949><y_0.6602><class_Text>\n\n<x_0.1797><y_0.6641>The Commencement address was delivered by Dr. Edgar Fahs Smith, Emeritus Professor of Chemistry in the University of Pennsylvania. _Some Objectives in a Collegiate Training_ was his very appropriate subject--a timely message which received added force from the clear and precise language in which the distinguished scientist delivered it.<x_0.7959><y_0.7453><class_Text>\n\n<x_0.1807><y_0.7773><x_0.7939><y_0.8742><class_Picture>",
+  "elapsed_sec": 1.8957126140594482,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 131,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

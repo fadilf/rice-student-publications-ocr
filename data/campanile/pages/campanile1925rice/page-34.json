@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        667.4932084363636,
+        133.2,
+        1164.7554653090908,
+        183.84
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        534.2526743272728,
+        309.35999999999996,
+        1246.6896151272726,
+        346.79999999999995
+      ],
+      "text": "OFFICERS OF THE ADMINISTRATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        412.3268561454546,
+        463.2,
+        736.1618292363636,
+        939.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        414.0825879272728,
+        984.48,
+        737.9175610181818,
+        1050.0
+      ],
+      "text": "Edgar Odell Lovett _President_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1027.6133050181816,
+        474.47999999999996,
+        1359.0564491636364,
+        944.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        970.4544814545454,
+        986.16,
+        1440.9905989818183,
+        1051.92
+      ],
+      "text": "Robert Granville Caldwell _Dean_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        753.3289844363636,
+        1100.64,
+        1023.7116788363636,
+        1368.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        421.69075898181825,
+        1494.48,
+        747.4765451636364,
+        1946.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        391.25807476363644,
+        1993.2,
+        762.6928872727273,
+        2064.48
+      ],
+      "text": "Samuel Glenn McCann _Registrar_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1033.270662981818,
+        1485.1200000000001,
+        1355.1548229818181,
+        1948.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1025.6624919272726,
+        1995.1200000000001,
+        1383.831775418182,
+        2060.64
+      ],
+      "text": "John Thomas McCants _Bursar_"
+    }
+  ],
+  "raw_text": "<x_0.4287><y_0.0555># Campanile<x_0.6836><y_0.0766><class_Page-header>\n\n<x_0.3604><y_0.1289>OFFICERS OF THE ADMINISTRATION<x_0.7256><y_0.1445><class_Caption>\n\n<x_0.2979><y_0.193><x_0.4639><y_0.3914><class_Picture>\n\n<x_0.2988><y_0.4102>Edgar Odell Lovett _President_<x_0.4648><y_0.4375><class_Caption>\n\n<x_0.6133><y_0.1977><x_0.7832><y_0.3937><class_Picture>\n\n<x_0.584><y_0.4109>Robert Granville Caldwell _Dean_<x_0.8252><y_0.4383><class_Caption>\n\n<x_0.4727><y_0.4586><x_0.6113><y_0.5703><class_Picture>\n\n<x_0.3027><y_0.6227><x_0.4697><y_0.8109><class_Picture>\n\n<x_0.2871><y_0.8305>Samuel Glenn McCann _Registrar_<x_0.4775><y_0.8602><class_Caption>\n\n<x_0.6162><y_0.6188><x_0.7812><y_0.8117><class_Picture>\n\n<x_0.6123><y_0.8313>John Thomas McCants _Bursar_<x_0.7959><y_0.8586><class_Caption>",
+  "elapsed_sec": 2.7269762754440308,
+  "image_size": [
+    1612,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 34,
+  "render_size": [
+    1612,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.2540245243129,
+        691.92,
+        1380.4620425651867,
+        907.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.13191035940804,
+        935.52,
+        1350.0400417195208,
+        1059.3600000000001
+      ],
+      "text": "HEATH.--The secondary charge at right half was this young chap, Hal Heath, and he had a charge like a champagne bottle-he was hard to hold down. Heath showed up especially well in the Haskell game, scoring a pretty touchdown against the Redskins. He is a Freshman, and it is hoped that the Owls will see him do some more nice work in the years to come. Before he came here, Heath had some prep school football experience in Corpus Christi."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.13191035940804,
+        1329.36,
+        1351.9901699788581,
+        1453.2
+      ],
+      "text": "JARRELL.--A. J. Jarrell worked at quarterback, and played a considerable part in nearly every game. Though he was the midget of the squad, A. J. filled a large place; his 130 pounds belonged to a very swift and heady player. Jarrell was another of the fast Freshmen that Arbuckle trained for his backfield. Be- fore coming to Rice, Jarrell played quarter at Terrell School, on the team that took prep school honors last year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        275.90939647639175,
+        1565.52,
+        1382.4121708245243,
+        2086.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.2883><x_0.7812><y_0.3781><class_Picture>\n\n<x_0.2344><y_0.3898>HEATH.--The secondary charge at right half was this young chap, Hal Heath, and he had a charge like a champagne bottle-he was hard to hold down. Heath showed up especially well in the Haskell game, scoring a pretty touchdown against the Redskins. He is a Freshman, and it is hoped that the Owls will see him do some more nice work in the years to come. Before he came here, Heath had some prep school football experience in Corpus Christi.<x_0.7656><y_0.4414><class_Text>\n\n<x_0.2344><y_0.5539>JARRELL.--A. J. Jarrell worked at quarterback, and played a considerable part in nearly every game. Though he was the midget of the squad, A. J. filled a large place; his 130 pounds belonged to a very swift and heady player. Jarrell was another of the fast Freshmen that Arbuckle trained for his backfield. Be- fore coming to Rice, Jarrell played quarter at Terrell School, on the team that took prep school honors last year.<x_0.7666><y_0.6055><class_Text>\n\n<x_0.2148><y_0.6523><x_0.7822><y_0.8695><class_Picture>",
+  "elapsed_sec": 3.123220443725586,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 184,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

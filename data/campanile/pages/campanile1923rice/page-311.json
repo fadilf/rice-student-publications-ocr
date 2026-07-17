@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        442.6372320111343,
+        635.52,
+        1223.4244765483645,
+        757.4399999999999
+      ],
+      "text": "FUEL OIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        503.6727983298538,
+        941.28,
+        1156.7338577592207,
+        1021.9200000000001
+      ],
+      "text": "\"And that's all\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        435.03216144746,
+        1453.2,
+        1240.5846357689632,
+        1631.28
+      ],
+      "text": "HOUSTON OIL TERMINAL CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        661.6242638830897,
+        1685.52,
+        1000.7324102992344,
+        1728.72
+      ],
+      "text": "Chronicle Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        690.2895298538622,
+        1758.72,
+        964.4620737647878,
+        1796.1599999999999
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        162.8096356297843,
+        2377.44,
+        193.2299178844816,
+        2394.48
+      ],
+      "text": "21"
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.2648>FUEL OIL<x_0.6953><y_0.3156><class_Title>\n\n<x_0.3262><y_0.3922>\"And that's all\"<x_0.6611><y_0.4258><class_Text>\n\n<x_0.291><y_0.6055>HOUSTON OIL TERMINAL CO.<x_0.7041><y_0.6797><class_Caption>\n\n<x_0.4072><y_0.7023>Chronicle Building<x_0.5811><y_0.7203><class_Caption>\n\n<x_0.4219><y_0.7328>HOUSTON<x_0.5625><y_0.7484><class_Caption>\n\n<x_0.1514><y_0.9906>21<x_0.167><y_0.9977><class_Page-footer>",
+  "elapsed_sec": 1.443875789642334,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 311,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

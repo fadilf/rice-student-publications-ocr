@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        408.559382045929,
+        309.35999999999996,
+        1599.5572498260265,
+        1029.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        776.3560695894224,
+        1059.3600000000001,
+        1220.4437411273489,
+        1096.8
+      ],
+      "text": "_Slime Captain Jones in Action_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        808.7455922059846,
+        1316.16,
+        1208.9318023660403,
+        1346.1599999999999
+      ],
+      "text": "# FRESHMAN FOOTBALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        422.0224968684761,
+        1400.64,
+        1601.508425887265,
+        2025.12
+      ],
+      "text": "Unfortunately this year’s varsity squad in football was exceptionally small and the slimes of 1928 served the greater part of the season as the foreign team. The freshmen faced their trying job of learning a new set of plays every week and being pounded day after day by the varsity men, with admirable courage and persistence. Because they had to serve as the foreign team for their superiors the slime season was limited to two games. In the first game the Edinburg Junior College showed the frosh a few tricks, the score ending 25-0 for the Junior College crowd. After this game \"Peanut\" Schultz took over the directorship of the Green Owls and in their final game they ran wild, winning an easy victory over the Houston Junior College to the tune of 45-9. Outstanding on the freshman squad were Captain Jones, a plunging triple threat man; Ken Lee, the fastest man on the Rice football field this year: \"Rusty\" Russell, a very dependable quarterback; and Harry Norman, Theron Green, Jay Lamsden, Stringy Chambers, Scotty Sawyer and Fritz Hart."
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.1289><x_0.8877><y_0.4289><class_Picture>\n\n<x_0.4658><y_0.4414>_Slime Captain Jones in Action_<x_0.6934><y_0.457><class_Caption>\n\n<x_0.4824><y_0.5484># FRESHMAN FOOTBALL<x_0.6875><y_0.5609><class_Section-header>\n\n<x_0.2842><y_0.5836>Unfortunately this year’s varsity squad in football was exceptionally small and the slimes of 1928 served the greater part of the season as the foreign team. The freshmen faced their trying job of learning a new set of plays every week and being pounded day after day by the varsity men, with admirable courage and persistence. Because they had to serve as the foreign team for their superiors the slime season was limited to two games. In the first game the Edinburg Junior College showed the frosh a few tricks, the score ending 25-0 for the Junior College crowd. After this game \"Peanut\" Schultz took over the directorship of the Green Owls and in their final game they ran wild, winning an easy victory over the Houston Junior College to the tune of 45-9. Outstanding on the freshman squad were Captain Jones, a plunging triple threat man; Ken Lee, the fastest man on the Rice football field this year: \"Rusty\" Russell, a very dependable quarterback; and Harry Norman, Theron Green, Jay Lamsden, Stringy Chambers, Scotty Sawyer and Fritz Hart.<x_0.8887><y_0.8438><class_Text>",
+  "elapsed_sec": 1.826651692390442,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 304,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

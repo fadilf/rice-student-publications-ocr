@@ -1,0 +1,89 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.77005714285713,
+        297.0,
+        1538.4576,
+        1210.704
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        746.263542857143,
+        1251.888,
+        1004.0324571428572,
+        1270.632
+      ],
+      "text": "CAPTAIN C. H. SLOAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        297.6898285714285,
+        1049.9279999999999,
+        645.6027428571429,
+        1082.928
+      ],
+      "text": "Barr, Sloan (_Capt.)_, Appell"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1098.2544,
+        1029.072,
+        1356.0233142857144,
+        1060.224
+      ],
+      "text": "Beckenbach, Buhler"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        683.3773714285716,
+        1606.7040000000002,
+        1068.8502857142857,
+        1643.928
+      ],
+      "text": "Scores for the 1927 Season"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        593.2333714285713,
+        1693.2959999999998,
+        1202.9931428571429,
+        1994.5199999999998
+      ],
+      "text": "\\begin{tabular}{ccccc}\nRice & 4 & Texas A \\& M & 2 & \\\\\nRice &  4 & Baylor & 2 \\\\\nRice  & 2 & S. M. U. & 4 \\\\\nRice   & 6 & T. C. U. & O \\\\\nRice\n & 1 & Texas & 5 \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1621><y_0.1125><x_0.7793><y_0.4586><class_Picture>\n\n<x_0.4102><y_0.4742>CAPTAIN C. H. SLOAN<x_0.5303><y_0.4813><class_Caption>\n\n<x_0.2012><y_0.3977>Barr, Sloan (_Capt.)_, Appell<x_0.3633><y_0.4102><class_Caption>\n\n<x_0.5742><y_0.3898>Beckenbach, Buhler<x_0.6943><y_0.4016><class_Caption>\n\n<x_0.3809><y_0.6086>Scores for the 1927 Season<x_0.5605><y_0.6227><class_Section-header>\n\n<x_0.3389><y_0.6414>\\begin{tabular}{ccccc}\nRice & 4 & Texas A \\& M & 2 & \\\\\nRice &  4 & Baylor & 2 \\\\\nRice  & 2 & S. M. U. & 4 \\\\\nRice   & 6 & T. C. U. & O \\\\\nRice\n & 1 & Texas & 5 \\\\\n\\end{tabular}<x_0.623><y_0.7555><class_Table>",
+  "elapsed_sec": 3.776061773300171,
+  "image_size": [
+    1878,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 227,
+  "render_size": [
+    1878,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

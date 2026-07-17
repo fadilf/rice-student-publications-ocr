@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        768.5525741626794,
+        240.0,
+        844.8218947368422,
+        286.8
+      ],
+      "text": "'27"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        227.6450909090909,
+        339.36,
+        1398.9936076555025,
+        817.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        252.41799043062198,
+        888.72,
+        661.8535502392344,
+        990.0
+      ],
+      "text": "JAMES GREENWOOD, Jr. _Houston_ Candidate for B.A. Degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        254.1735502392345,
+        1378.0800000000002,
+        701.8413014354068,
+        1477.44
+      ],
+      "text": "CLARA MALINDA HARBECK _Dayton_ Candidate for B. A. Degree; Y.W.C.A."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        880.9084019138757,
+        905.5200000000001,
+        1347.6922488038279,
+        1006.8
+      ],
+      "text": "CATHERINE CAROLINE HARBECK _Dayton<br> Candidate for B. A . Degree; Y. W.C.A."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        890.4664497607655,
+        1271.28,
+        1370.5145263157895,
+        1331.28
+      ],
+      "text": "JOHN BLYTHE HALTON HENDERSON _Galveston_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        854.1848803827751,
+        1342.56,
+        1400.9442296650718,
+        1475.52
+      ],
+      "text": "Candidate for B.S. in C.E.; Engineering So- ciety '25-'27; Student Chapter A.S.C.E. '26-'27, Secretary-Treasurer '26; Drum Major of Band '26-’27; Track '26; Rice-Galveston Club '25-’27, Secretary-Treasurer '28, President '27."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        229.40065071770331,
+        1554.48,
+        1398.9936076555025,
+        2028.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4541><y_0.1>'27<x_0.4932><y_0.1195><class_Caption>\n\n<x_0.1768><y_0.1414><x_0.7773><y_0.3406><class_Picture>\n\n<x_0.1895><y_0.3703>JAMES GREENWOOD, Jr. _Houston_ Candidate for B.A. Degree.<x_0.3994><y_0.4125><class_Caption>\n\n<x_0.1904><y_0.5742>CLARA MALINDA HARBECK _Dayton_ Candidate for B. A. Degree; Y.W.C.A.<x_0.4199><y_0.6156><class_Caption>\n\n<x_0.5117><y_0.3773>CATHERINE CAROLINE HARBECK _Dayton<br> Candidate for B. A . Degree; Y. W.C.A.<x_0.751><y_0.4195><class_Caption>\n\n<x_0.5166><y_0.5297>JOHN BLYTHE HALTON HENDERSON _Galveston_<x_0.7627><y_0.5547><class_Caption>\n\n<x_0.498><y_0.5594>Candidate for B.S. in C.E.; Engineering So- ciety '25-'27; Student Chapter A.S.C.E. '26-'27, Secretary-Treasurer '26; Drum Major of Band '26-’27; Track '26; Rice-Galveston Club '25-’27, Secretary-Treasurer '28, President '27.<x_0.7783><y_0.6148><class_Caption>\n\n<x_0.1777><y_0.6477><x_0.7773><y_0.8453><class_Picture>",
+  "elapsed_sec": 1.2853939235210419,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 69,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

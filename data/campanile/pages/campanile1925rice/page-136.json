@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        705.1484975124378,
+        136.8,
+        1198.3549043354656,
+        183.84
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        364.2529660270078,
+        380.64,
+        1064.9610007107322,
+        931.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        611.733760909737,
+        956.16,
+        811.8246163468373,
+        982.56
+      ],
+      "text": "_The Duchesses_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1126.0023630419332,
+        363.84000000000003,
+        1533.5948463397299,
+        785.52
+      ],
+      "text": "man, Miss Martha Scott of the House of Sophomore, Miss Allie May Autry of the House of Junior, and Miss Leola Studdert of the House of Senior. Princess Mercedes of the House of Romero accompanied Her Majesty. These Royal personages were attended by a group of Maids of Honor."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1126.0023630419332,
+        796.8000000000001,
+        1533.5948463397299,
+        984.48
+      ],
+      "text": "Dancing by various groups of dancers closed the festivities. Miss Fitch and Miss Marguerite Smith gave solo dances. The Elizabeth"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.3027627576403,
+        993.84,
+        1531.6446430703622,
+        1066.8
+      ],
+      "text": "Baldwin Literary Society entertained the Court with a reception in the Commons at the close of the regular program."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.3027627576403,
+        1074.48,
+        1535.545049609097,
+        1301.28
+      ],
+      "text": "A part of the program was the award of the College Woman’s Club cup to the best all round girl of Rice. Miss Sybilmarie Denniston received this honor. It was an honor quite worthily bestowed for Miss Denniston’s activities covered all phases of the school life. As member of the Dramatic Club, President of the Writing Club and the P.A.L.S., Associate editor of the _Thresher_ and the _Cam- panile_, and as a student, Miss Denniston served Rice faithfully and well."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.3027627576403,
+        1308.72,
+        1531.6446430703622,
+        1381.9199999999998
+      ],
+      "text": "The Woman’s Council, of which Miss Anna Marie DuPerier was President, presented the May Fete."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        369.90855550817344,
+        1426.8000000000002,
+        1524.0388503198296,
+        2023.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        653.6631312011372,
+        2043.8400000000001,
+        1247.8900673773987,
+        2077.44
+      ],
+      "text": "_Sophomore and Freshman Maids of Honor_"
+    }
+  ],
+  "raw_text": "<x_0.4385><y_0.057># Campanile<x_0.6914><y_0.0766><class_Title>\n\n<x_0.2637><y_0.1586><x_0.623><y_0.3883><class_Picture>\n\n<x_0.3906><y_0.3984>_The Duchesses_<x_0.4932><y_0.4094><class_Caption>\n\n<x_0.6543><y_0.1516>man, Miss Martha Scott of the House of Sophomore, Miss Allie May Autry of the House of Junior, and Miss Leola Studdert of the House of Senior. Princess Mercedes of the House of Romero accompanied Her Majesty. These Royal personages were attended by a group of Maids of Honor.<x_0.8633><y_0.3273><class_Text>\n\n<x_0.6543><y_0.332>Dancing by various groups of dancers closed the festivities. Miss Fitch and Miss Marguerite Smith gave solo dances. The Elizabeth<x_0.8633><y_0.4102><class_Text>\n\n<x_0.2627><y_0.4141>Baldwin Literary Society entertained the Court with a reception in the Commons at the close of the regular program.<x_0.8623><y_0.4445><class_Text>\n\n<x_0.2627><y_0.4477>A part of the program was the award of the College Woman’s Club cup to the best all round girl of Rice. Miss Sybilmarie Denniston received this honor. It was an honor quite worthily bestowed for Miss Denniston’s activities covered all phases of the school life. As member of the Dramatic Club, President of the Writing Club and the P.A.L.S., Associate editor of the _Thresher_ and the _Cam- panile_, and as a student, Miss Denniston served Rice faithfully and well.<x_0.8643><y_0.5422><class_Text>\n\n<x_0.2627><y_0.5453>The Woman’s Council, of which Miss Anna Marie DuPerier was President, presented the May Fete.<x_0.8623><y_0.5758><class_Text>\n\n<x_0.2666><y_0.5945><x_0.8584><y_0.843><class_Picture>\n\n<x_0.4121><y_0.8516>_Sophomore and Freshman Maids of Honor_<x_0.7168><y_0.8656><class_Caption>",
+  "elapsed_sec": 2.689867317676544,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 136,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

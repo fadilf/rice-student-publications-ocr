@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        219.32182390670553,
+        260.64,
+        1335.4369679300291,
+        592.5600000000001
+      ],
+      "text": "B. Deutser\nFurniture Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        508.7355708454811,
+        826.8,
+        1042.1227661807577,
+        866.16
+      ],
+      "text": "808 PRAIRIE AVENUE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        253.64582623906705,
+        1125.12,
+        1291.5568513119533,
+        1260.0
+      ],
+      "text": "The Always Busy Store"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        638.2306705539357,
+        1545.1200000000001,
+        903.0715521865889,
+        1681.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.29024373177845,
+        1987.4399999999998,
+        1162.0617516034984,
+        2118.7200000000003
+      ],
+      "text": "Wholesalers and Retailers of the Very Best of Furniture"
+    }
+  ],
+  "raw_text": "<x_0.2002><y_0.1086>B. Deutser\nFurniture Company<x_0.7725><y_0.2469><class_Title>\n\n<x_0.3486><y_0.3445>808 PRAIRIE AVENUE<x_0.6221><y_0.3609><class_Text>\n\n<x_0.2178><y_0.4688>The Always Busy Store<x_0.75><y_0.525><class_Text>\n\n<x_0.415><y_0.6438><x_0.5508><y_0.7008><class_Picture>\n\n<x_0.2812><y_0.8281>Wholesalers and Retailers of the Very Best of Furniture<x_0.6836><y_0.8828><class_Caption>",
+  "elapsed_sec": 1.3649353086948395,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 315,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

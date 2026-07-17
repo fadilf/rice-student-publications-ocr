@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        664.9369600000001,
+        483.84000000000003,
+        1101.0861511111111,
+        549.36
+      ],
+      "text": "Texas 68<sup>2</sup>, Rice 48<sup>1</sup>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        682.1020444444443,
+        588.72,
+        1476.3773155555557,
+        905.5200000000001
+      ],
+      "text": "On April 8 the Owls met the Longhorns in the annual dual track meet, \"- and the same day were all the fountains of the great deep broken up, and the windows of heaven were opened. And rain was upon the earth- to the great detriment of the white breeches of the officials and the Rice track squad."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        684.0526222222222,
+        907.4399999999999,
+        1472.6712177777777,
+        1125.12
+      ],
+      "text": "The Longhorns were a much better balanced team than the Owls, for although Rice took seven first places, they were able to fill in with enough second places to put the score in their favor when added to some firsts."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.98912,
+        1136.16,
+        1468.7700622222221,
+        1308.72
+      ],
+      "text": "The half-mile was the sensation of the meet. Coleman, after trailing the field finished with such a sprint that he was well ahead of his nearest competitor. It was one of the prettiest finishes seen on Rice field."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        285.9396977777778,
+        1318.0800000000002,
+        1465.0639644444445,
+        1404.48
+      ],
+      "text": "Stinnet, for Texas, provided a complete surprise when he won out in both the hundred and two-twenty over the pair we had always considered unbeatable."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        341.1410488888889,
+        624.48,
+        604.0789333333333,
+        909.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.17731555555554,
+        1121.28,
+        548.6825244444445,
+        1143.8400000000001
+      ],
+      "text": "LES COLEMAN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        278.33244444444443,
+        1528.0800000000002,
+        1463.1133866666667,
+        2096.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4082><y_0.2016>Texas 68<sup>2</sup>, Rice 48<sup>1</sup><x_0.6318><y_0.2289><class_Title>\n\n<x_0.417><y_0.2453>On April 8 the Owls met the Longhorns in the annual dual track meet, \"- and the same day were all the fountains of the great deep broken up, and the windows of heaven were opened. And rain was upon the earth- to the great detriment of the white breeches of the officials and the Rice track squad.<x_0.8242><y_0.3773><class_Text>\n\n<x_0.418><y_0.3781>The Longhorns were a much better balanced team than the Owls, for although Rice took seven first places, they were able to fill in with enough second places to put the score in their favor when added to some firsts.<x_0.8223><y_0.4688><class_Text>\n\n<x_0.2129><y_0.4734>The half-mile was the sensation of the meet. Coleman, after trailing the field finished with such a sprint that he was well ahead of his nearest competitor. It was one of the prettiest finishes seen on Rice field.<x_0.8203><y_0.5453><class_Text>\n\n<x_0.2139><y_0.5492>Stinnet, for Texas, provided a complete surprise when he won out in both the hundred and two-twenty over the pair we had always considered unbeatable.<x_0.8184><y_0.5852><class_Text>\n\n<x_0.2422><y_0.2602><x_0.377><y_0.3789><class_Picture>\n\n<x_0.2617><y_0.4672>LES COLEMAN<x_0.3486><y_0.4766><class_Caption>\n\n<x_0.21><y_0.6367><x_0.8174><y_0.8734><class_Picture>",
+  "elapsed_sec": 1.6295271515846252,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 260,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

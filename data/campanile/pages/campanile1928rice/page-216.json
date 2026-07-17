@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.29051428571427,
+        281.28,
+        1468.800342857143,
+        806.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        783.0740571428571,
+        836.16,
+        956.3101714285714,
+        864.48
+      ],
+      "text": "_Hank at Bat_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.1430857142857,
+        954.48,
+        1470.7512000000002,
+        1306.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        779.1723428571429,
+        1333.2,
+        965.8693714285714,
+        1368.72
+      ],
+      "text": "_Warning Up_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.84971428571424,
+        1458.72,
+        1472.702057142857,
+        2006.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        826.7732571428571,
+        2032.56,
+        937.3868571428571,
+        2058.72
+      ],
+      "text": "_Practice_"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1172><x_0.8154><y_0.3359><class_Picture>\n\n<x_0.4639><y_0.3484>_Hank at Bat_<x_0.5527><y_0.3602><class_Caption>\n\n<x_0.2061><y_0.3977><x_0.8164><y_0.5445><class_Picture>\n\n<x_0.4619><y_0.5555>_Warning Up_<x_0.5576><y_0.5703><class_Caption>\n\n<x_0.208><y_0.6078><x_0.8174><y_0.8359><class_Picture>\n\n<x_0.4863><y_0.8469>_Practice_<x_0.543><y_0.8578><class_Caption>",
+  "elapsed_sec": 1.8901644051074982,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 216,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

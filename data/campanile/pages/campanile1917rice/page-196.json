@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.14600757894738,
+        176.16000000000003,
+        710.2301136842106,
+        1108.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        994.3334164210524,
+        316.8,
+        1383.0241987368422,
+        727.4399999999999
+      ],
+      "text": "_Houston’s Largest and Best Store for Men and Boys_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        780.8656875789475,
+        905.5200000000001,
+        1548.6860833684211,
+        1038.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        925.6491014736841,
+        1048.08,
+        1403.9026694736845,
+        1093.2
+      ],
+      "text": "CORNER MAIN AND PRESTON AVENUE FORMERLY THE \"KIAM\" BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        262.6113111578947,
+        1342.56,
+        1472.5869844210526,
+        1486.8000000000002
+      ],
+      "text": "COLLEGE SHOES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        533.0558012631578,
+        1608.72,
+        1203.898627368421,
+        1841.28
+      ],
+      "text": "Our stock at all times represents all that is new and up-to-the minute in YOUNG MEN'S FOOTWEAR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        264.3674442105263,
+        1942.56,
+        1470.6357254736843,
+        2045.52
+      ],
+      "text": "TUFFLY & SCOGGINS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        611.3012850526316,
+        2090.64,
+        1118.0432336842105,
+        2199.36
+      ],
+      "text": "SHOE Co."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        165.24348968421057,
+        2233.2,
+        1565.8571621052633,
+        2259.36
+      ],
+      "text": "GROUND FLOOR RICE HOTEL 524 Main Street"
+    }
+  ],
+  "raw_text": "<x_0.1582><y_0.0734><x_0.4355><y_0.4617><class_Picture>\n\n<x_0.5811><y_0.132>_Houston’s Largest and Best Store for Men and Boys_<x_0.7803><y_0.3031><class_Caption>\n\n<x_0.4717><y_0.3773><x_0.8652><y_0.4328><class_Picture>\n\n<x_0.5459><y_0.4367>CORNER MAIN AND PRESTON AVENUE FORMERLY THE \"KIAM\" BUILDING<x_0.791><y_0.4555><class_Caption>\n\n<x_0.2061><y_0.5594>COLLEGE SHOES<x_0.8262><y_0.6195><class_Caption>\n\n<x_0.3447><y_0.6703>Our stock at all times represents all that is new and up-to-the minute in YOUNG MEN'S FOOTWEAR<x_0.6885><y_0.7672><class_Caption>\n\n<x_0.207><y_0.8094>TUFFLY & SCOGGINS<x_0.8252><y_0.8523><class_Caption>\n\n<x_0.3848><y_0.8711>SHOE Co.<x_0.6445><y_0.9164><class_Caption>\n\n<x_0.1562><y_0.9305>GROUND FLOOR RICE HOTEL 524 Main Street<x_0.874><y_0.9414><class_Page-footer>",
+  "elapsed_sec": 5.00995072722435,
+  "image_size": [
+    1671,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 196,
+  "render_size": [
+    1671,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

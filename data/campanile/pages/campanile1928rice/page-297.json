@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        213.42377142857143,
+        343.2,
+        1417.4928,
+        579.36
+      ],
+      "text": "# Contact with Year\nBook Men Enjoyed"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        731.5714285714286,
+        650.64,
+        1411.6402285714287,
+        926.1600000000001
+      ],
+      "text": "From year to year this bank has\nserved the management of the\nRice Institute year book as the\ndepository for _Campanile_ funds."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        733.5222857142858,
+        963.84,
+        1413.5910857142858,
+        1166.16
+      ],
+      "text": "The contact with a portion of the\nRice student body in a business\nway has been most favorable."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        729.6205714285713,
+        1205.52,
+        1419.2485714285713,
+        1700.64
+      ],
+      "text": "May we have the pleasure to con-\ntinue such relationship, for--if\nwe merit your good will while\nyou are in college we shall more\nthan likely retain that good will\nafter you become a part of the\nwork-a-day world."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        575.3077714285715,
+        1771.9199999999998,
+        1051.7070857142858,
+        2013.84
+      ],
+      "text": "THE GUARANY NATIONAL NBANK"
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.143># Contact with Year\nBook Men Enjoyed<x_0.7891><y_0.2414><class_Title>\n\n<x_0.4375><y_0.2711>From year to year this bank has\nserved the management of the\nRice Institute year book as the\ndepository for _Campanile_ funds.<x_0.7861><y_0.3859><class_Text>\n\n<x_0.4385><y_0.4016>The contact with a portion of the\nRice student body in a business\nway has been most favorable.<x_0.7871><y_0.4859><class_Text>\n\n<x_0.4365><y_0.5023>May we have the pleasure to con-\ntinue such relationship, for--if\nwe merit your good will while\nyou are in college we shall more\nthan likely retain that good will\nafter you become a part of the\nwork-a-day world.<x_0.79><y_0.7086><class_Text>\n\n<x_0.3574><y_0.7383>THE GUARANY NATIONAL NBANK<x_0.6016><y_0.8391><class_Caption>",
+  "elapsed_sec": 1.9819980561733246,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 297,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

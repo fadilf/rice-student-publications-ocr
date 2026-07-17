@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.52948571428573,
+        185.51999999999998,
+        1221.2365714285716,
+        1046.16
+      ],
+      "text": "# Kolkotyn<x_0.875><class_Title>\n\n<x_0.3057><y_0.2695>"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        565.7485714285714,
+        1274.88,
+        834.3816,
+        1454.8799999999999
+      ],
+      "text": "DRINK **Coca-Cola** IN BOTTLES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        716.3547428571429,
+        1593.8400000000001,
+        841.9899428571429,
+        1760.64
+      ],
+      "text": "KEEP A **CASE IN YOUR HOME**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        967.8202285714285,
+        1218.72,
+        1512.6946285714284,
+        1372.56
+      ],
+      "text": "Gowns - Hoods<br> Caps - for All Degrees"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        962.1627428571428,
+        1460.64,
+        1211.6773714285714,
+        1492.56
+      ],
+      "text": "_We Guarantee:_"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1044.098742857143,
+        1535.52,
+        1249.7190857142857,
+        1590.0
+      ],
+      "text": "SELECTIVE MATERIALS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1042.1478857142858,
+        1616.16,
+        1247.7682285714286,
+        1670.64
+      ],
+      "text": "CORRECTNESS IN DETAIL"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1044.098742857143,
+        1695.1200000000001,
+        1232.551542857143,
+        1751.28
+      ],
+      "text": "REASONABLE PRICES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1042.1478857142858,
+        1777.44,
+        1304.928342857143,
+        1831.9199999999998
+      ],
+      "text": "SUPERIOR WORKMANSHIP"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        963.9185142857142,
+        1897.4399999999998,
+        1373.5985142857144,
+        1925.52
+      ],
+      "text": "Full Information Sent on Request."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        965.8693714285714,
+        1963.1999999999998,
+        1518.3521142857144,
+        1993.2
+      ],
+      "text": "_An Old and Reliable Firm, Established in 1832_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        967.8202285714285,
+        2040.0,
+        1516.4012571428573,
+        2094.48
+      ],
+      "text": "Cotrell & Leonard"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.7905142857142,
+        2116.8,
+        1358.3818285714285,
+        2143.2
+      ],
+      "text": "_College Department_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1095.4062857142856,
+        2163.8399999999997,
+        1390.766057142857,
+        2190.0
+      ],
+      "text": "ALBANY, NEW YORK"
+    }
+  ],
+  "raw_text": "<x_0.1494><y_0.0773># Kolkotyn<x_0.875><class_Title>\n\n<x_0.3057><y_0.2695><x_0.6885><y_0.4359><class_Picture>\n\n<x_0.3525><y_0.5312>DRINK **Coca-Cola** IN BOTTLES<x_0.4902><y_0.6062><class_Caption>\n\n<x_0.4297><y_0.6641>KEEP A **CASE IN YOUR HOME**<x_0.4941><y_0.7336><class_Caption>\n\n<x_0.5586><y_0.5078>Gowns - Hoods<br> Caps - for All Degrees<x_0.8379><y_0.5719><class_Section-header>\n\n<x_0.5557><y_0.6086>_We Guarantee:_<x_0.6836><y_0.6219><class_Text>\n\n<x_0.5977><y_0.6398>SELECTIVE MATERIALS<x_0.7031><y_0.6625><class_List-item>\n\n<x_0.5967><y_0.6734>CORRECTNESS IN DETAIL<x_0.7021><y_0.6961><class_List-item>\n\n<x_0.5977><y_0.7063>REASONABLE PRICES<x_0.6943><y_0.7297><class_List-item>\n\n<x_0.5967><y_0.7406>SUPERIOR WORKMANSHIP<x_0.7314><y_0.7633><class_List-item>\n\n<x_0.5566><y_0.7906>Full Information Sent on Request.<x_0.7666><y_0.8023><class_Text>\n\n<x_0.5576><y_0.818>_An Old and Reliable Firm, Established in 1832_<x_0.8408><y_0.8305><class_Text>\n\n<x_0.5586><y_0.85>Cotrell & Leonard<x_0.8398><y_0.8727><class_Text>\n\n<x_0.6406><y_0.882>_College Department_<x_0.7588><y_0.893><class_Text>\n\n<x_0.624><y_0.9016>ALBANY, NEW YORK<x_0.7754><y_0.9125><class_Text>",
+  "elapsed_sec": 2.058279514312744,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

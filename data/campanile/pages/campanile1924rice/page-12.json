@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        444.4265304797048,
+        639.36,
+        555.0687763837637,
+        721.9200000000001
+      ],
+      "text": "60"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        476.81914568265677,
+        868.08,
+        1187.7004540221403,
+        1655.52
+      ],
+      "text": "Ahose whole-hearted interest in, and whose wairing efforts for, the success of every undertak ing of the university, have won for him the love and respect of all Rice students, this book is ~respectfully dedicated."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        425.3031793357934,
+        1683.84,
+        1166.6257405166054,
+        1884.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3203><y_0.2664>60<x_0.377><y_0.3008><class_Caption>\n\n<x_0.3369><y_0.3617>Ahose whole-hearted interest in, and whose wairing efforts for, the success of every undertak ing of the university, have won for him the love and respect of all Rice students, this book is ~respectfully dedicated.<x_0.7012><y_0.6898><class_Text>\n\n<x_0.3105><y_0.7016><x_0.6904><y_0.7852><class_Picture>",
+  "elapsed_sec": 0.9343647360801697,
+  "image_size": [
+    1589,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 12,
+  "render_size": [
+    1589,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

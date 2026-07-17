@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        151.88720914285716,
+        290.64,
+        1321.3744594285713,
+        1220.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        426.31492114285714,
+        1492.56,
+        1407.1940708571428,
+        1604.8799999999999
+      ],
+      "text": "_The Administration Building_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        532.8092571428571,
+        1646.1599999999999,
+        1430.0142857142857,
+        1822.56
+      ],
+      "text": "_Dear to the heart of every Rice student in the memory of classes and the companionship of the cloisters._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        28.22895085714283,
+        1863.84,
+        344.3962011428572,
+        2285.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.1211><x_0.7568><y_0.5086><class_Picture>\n\n<x_0.2979><y_0.6219>_The Administration Building_<x_0.8008><y_0.6687><class_Title>\n\n<x_0.3525><y_0.6859>_Dear to the heart of every Rice student in the memory of classes and the companionship of the cloisters._<x_0.8125><y_0.7594><class_Text>\n\n<x_0.0938><y_0.7766><x_0.2559><y_0.9523><class_Picture>",
+  "elapsed_sec": 0.8542744517326355,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 22,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

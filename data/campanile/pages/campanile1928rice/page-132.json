@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        308.6256,
+        258.72,
+        1505.0862857142856,
+        873.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        645.9288,
+        905.5200000000001,
+        1164.0764571428572,
+        922.5600000000001
+      ],
+      "text": "LOUNGE AT THE COHEN HOUSE"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        403.8274285714286,
+        988.08,
+        1409.884457142857,
+        1020.0
+      ],
+      "text": "THE ROBERT AND AGNES COHEN HOUSE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        310.5764571428572,
+        1063.2,
+        1507.037142857143,
+        1410.0
+      ],
+      "text": "Rice has long been in need of a place of home-like atmosphere for its professors, which the Dormitories cannot possibly give, and it was to remedy this defect that the Cohen House was built. Here the professors may engage in social intercourse with each other or may invite their friends to dine or visit. The Cohen House was given to Rice by George S. Cohen in honor of his father and mother, Robert and Agnes Cohen, and was designed for the use and comfort of the faculty of Rice. Besides the building a fund of twenty-five thousand dollars was given to be used for the necessary upkeep and future enlargement of the Cohen House. The house was given on March the twenty-second, nineteen twenty- seven."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        312.52731428571434,
+        1421.28,
+        1508.7929142857145,
+        1655.52
+      ],
+      "text": "In its design an attempt was made to follow the semi-Italian architecture of the Renaissance period. It is a three-storied brick building trimmed in stone. The walls are of dull, gray colored plaster, and the floors are of artificial stone over the entire house. It is well furnished in every respect. Oak woodwork, comfortable chairs, soft rugs, a large fireplace, steam heat, electric fans, everything tends to make the place more inviting. A substantial and lasting gift, rather than economy was the purpose of the donor."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        312.52731428571434,
+        1661.2800000000002,
+        1507.037142857143,
+        1814.8799999999999
+      ],
+      "text": "On the ground floor there is a spacious and cozy parlor, very beautifully furnished. The parlor overlooks an Italian terrace in the center of which is a fountain and goldfish pool. On the other side of the long hall is an oak paneled reception room and behind this a secluded gaming room. At the far end of the hall is the dining room and modern kitchen."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        312.52731428571434,
+        1818.72,
+        1507.037142857143,
+        1886.16
+      ],
+      "text": "On the second floor is the ladies’ room, a comfortable and enticing library and a billiard room."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        344.9115428571429,
+        1899.36,
+        1186.9014857142856,
+        1935.1200000000001
+      ],
+      "text": "In the basement are found lockers, a gymnasium and showers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        342.9606857142858,
+        1938.7199999999998,
+        1044.098742857143,
+        1974.48
+      ],
+      "text": "The House is under the management of the faculty."
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.1078><x_0.834><y_0.3641><class_Picture>\n\n<x_0.3936><y_0.3773>LOUNGE AT THE COHEN HOUSE<x_0.6592><y_0.3844><class_Caption>\n\n<x_0.2695><y_0.4117>THE ROBERT AND AGNES COHEN HOUSE<x_0.7852><y_0.425><class_Title>\n\n<x_0.2217><y_0.443>Rice has long been in need of a place of home-like atmosphere for its professors, which the Dormitories cannot possibly give, and it was to remedy this defect that the Cohen House was built. Here the professors may engage in social intercourse with each other or may invite their friends to dine or visit. The Cohen House was given to Rice by George S. Cohen in honor of his father and mother, Robert and Agnes Cohen, and was designed for the use and comfort of the faculty of Rice. Besides the building a fund of twenty-five thousand dollars was given to be used for the necessary upkeep and future enlargement of the Cohen House. The house was given on March the twenty-second, nineteen twenty- seven.<x_0.835><y_0.5875><class_Text>\n\n<x_0.2227><y_0.5922>In its design an attempt was made to follow the semi-Italian architecture of the Renaissance period. It is a three-storied brick building trimmed in stone. The walls are of dull, gray colored plaster, and the floors are of artificial stone over the entire house. It is well furnished in every respect. Oak woodwork, comfortable chairs, soft rugs, a large fireplace, steam heat, electric fans, everything tends to make the place more inviting. A substantial and lasting gift, rather than economy was the purpose of the donor.<x_0.8359><y_0.6898><class_Text>\n\n<x_0.2227><y_0.6922>On the ground floor there is a spacious and cozy parlor, very beautifully furnished. The parlor overlooks an Italian terrace in the center of which is a fountain and goldfish pool. On the other side of the long hall is an oak paneled reception room and behind this a secluded gaming room. At the far end of the hall is the dining room and modern kitchen.<x_0.835><y_0.7562><class_Text>\n\n<x_0.2227><y_0.7578>On the second floor is the ladies’ room, a comfortable and enticing library and a billiard room.<x_0.835><y_0.7859><class_Text>\n\n<x_0.2393><y_0.7914>In the basement are found lockers, a gymnasium and showers.<x_0.6709><y_0.8063><class_Text>\n\n<x_0.2383><y_0.8078>The House is under the management of the faculty.<x_0.5977><y_0.8227><class_Text>",
+  "elapsed_sec": 1.8802109062671661,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 132,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

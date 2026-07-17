@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        188.61478545972918,
+        241.92000000000002,
+        1383.223868852459,
+        365.52
+      ],
+      "text": "# Freshmen, 9"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        203.83273556664292,
+        555.12,
+        531.6039686386315,
+        614.88
+      ],
+      "text": "White, Addlean Estella Ennis, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        213.3927298645759,
+        654.48,
+        522.0439743406986,
+        714.48
+      ],
+      "text": "Whitehead, Margie M. Lake Charles, Louisiana"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        203.83273556664292,
+        787.44,
+        535.3109052031361,
+        847.44
+      ],
+      "text": "Whiteley, Rachel Sabra Hillsboro, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        200.12579900213825,
+        960.0,
+        541.1639629365645,
+        1020.0
+      ],
+      "text": "Wiley, Richard McCaleb McKinney, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        272.5086129722024,
+        1061.28,
+        468.7811489665005,
+        1119.36
+      ],
+      "text": "Wilson, Ralph Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        201.88171632216682,
+        1194.48,
+        542.9198802565929,
+        1252.5600000000002
+      ],
+      "text": "Williams, John Campbell Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        217.2947683535281,
+        1366.8,
+        527.7019301496794,
+        1426.8000000000002
+      ],
+      "text": "WINstead, Mary Grace Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        285.7755438346401,
+        1470.0,
+        472.48808553100497,
+        1526.16
+      ],
+      "text": "Wood, Willa Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        226.65966072701355,
+        1601.28,
+        520.0929550962223,
+        1659.3600000000001
+      ],
+      "text": "Wolf, Edwin Madison Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        243.8286300784034,
+        1773.84,
+        506.82602423378466,
+        1831.9199999999998
+      ],
+      "text": "WRight, James Ross Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        221.00170491803277,
+        1873.1999999999998,
+        533.5549878831076,
+        1933.2
+      ],
+      "text": "Wyndelts, Anna Marie Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1008># Freshmen, 9<x_0.7871><y_0.1523><class_Title>\n\n<x_0.1826><y_0.2313>White, Addlean Estella Ennis, Texas<x_0.3506><y_0.2562><class_List-item>\n\n<x_0.1875><y_0.2727>Whitehead, Margie M. Lake Charles, Louisiana<x_0.3457><y_0.2977><class_List-item>\n\n<x_0.1826><y_0.3281>Whiteley, Rachel Sabra Hillsboro, Texas<x_0.3525><y_0.3531><class_List-item>\n\n<x_0.1807><y_0.4>Wiley, Richard McCaleb McKinney, Texas<x_0.3555><y_0.425><class_List-item>\n\n<x_0.2178><y_0.4422>Wilson, Ralph Houston, Texas<x_0.3184><y_0.4664><class_List-item>\n\n<x_0.1816><y_0.4977>Williams, John Campbell Houston, Texas<x_0.3564><y_0.5219><class_List-item>\n\n<x_0.1895><y_0.5695>WINstead, Mary Grace Houston, Texas<x_0.3486><y_0.5945><class_List-item>\n\n<x_0.2246><y_0.6125>Wood, Willa Houston, Texas<x_0.3203><y_0.6359><class_List-item>\n\n<x_0.1943><y_0.6672>Wolf, Edwin Madison Houston, Texas<x_0.3447><y_0.6914><class_List-item>\n\n<x_0.2031><y_0.7391>WRight, James Ross Houston, Texas<x_0.3379><y_0.7633><class_List-item>\n\n<x_0.1914><y_0.7805>Wyndelts, Anna Marie Houston, Texas<x_0.3516><y_0.8055><class_List-item>",
+  "elapsed_sec": 1.8197056651115417,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 125,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        233.88633744855966,
+        431.3582,
+        1262.3479012345679,
+        1118.2374
+      ],
+      "text": "Ansh Marie Leland.\nSiflember to, 1917.\nPici Institute\nVonathan, Perfor."
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1781>Ansh Marie Leland.\nSiflember to, 1917.\nPici Institute\nVonathan, Perfor.<x_0.7031><y_0.4617><class_Text>",
+  "elapsed_sec": 1.1193428039550781,
+  "image_size": [
+    1725,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.46",
+  "page": 3,
+  "render_size": [
+    1725,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.46",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

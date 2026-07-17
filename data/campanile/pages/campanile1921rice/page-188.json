@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        1398.0343439490448,
+        1020.0,
+        1432.357258598726,
+        1423.1999999999998
+      ],
+      "text": "ST. PAULS RICE CLASS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.58181910828023,
+        399.35999999999996,
+        1388.4785324840764,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.792><y_0.425>ST. PAULS RICE CLASS<x_0.8096><y_0.593><class_Title>\n\n<x_0.2031><y_0.1664><x_0.7871><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.5674493312835693,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 188,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

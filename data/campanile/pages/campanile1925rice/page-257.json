@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        449.8668895522387,
+        118.08,
+        945.023499644634,
+        166.8
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        427.0495113006396,
+        412.56,
+        939.3679101634684,
+        461.28000000000003
+      ],
+      "text": "1925 BASKETBALL SQUAD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        89.85936602700781,
+        513.84,
+        1270.707445628998,
+        1216.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.14127761194032,
+        1245.1200000000001,
+        1158.3757373134329,
+        1297.4399999999998
+      ],
+      "text": "_Top Row:_ Smiley, Bloxsom, Metzler, Coach Nicholson, Calhoun, Bob Morris<br> _Bottom Row:_ R. Morris, Hopkins, Prafka, Ray (C), Underwood, Calvin, Fitch"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        529.8252235963042,
+        1408.08,
+        834.6419945984363,
+        1436.16
+      ],
+      "text": "SEASON RECORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        478.53487761194026,
+        1466.16,
+        785.1068315565032,
+        1869.3600000000001
+      ],
+      "text": "Rice 17; Texas A. & M. 35<br> Rice 11; Oklahoma A. & M . 25<br> Rice  14; Oklahoma A. \\& M. 20<br> Rice   7; Baylor 14<br> Rice 21; Texas A. \\&M. 29<br> Rice 33; S. M. U. 30<br> Rice 9; Arkansas 37<br> Rice 82; S. M.U. 23<br> Rice 71; T. C. U. 29<tbc>"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        480.290060554371,
+        1876.8000000000002,
+        787.0570348258708,
+        1906.8
+      ],
+      "text": "Rice 16; Texas U. 20<tbc>"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        480.290060554371,
+        1914.48,
+        783.1566282871357,
+        2006.1599999999999
+      ],
+      "text": "Rice 12; T. C.U. 26<br> Rice 44; Baylor 16<br> Rice  | 13; Texas U. \\&8"
+    }
+  ],
+  "raw_text": "<x_0.3076><y_0.0492># COMPANIES<x_0.5615><y_0.0695><class_Title>\n\n<x_0.2959><y_0.1719>1925 BASKETBALL SQUAD<x_0.5586><y_0.1922><class_Caption>\n\n<x_0.123><y_0.2141><x_0.7285><y_0.507><class_Picture>\n\n<x_0.1816><y_0.5188>_Top Row:_ Smiley, Bloxsom, Metzler, Coach Nicholson, Calhoun, Bob Morris<br> _Bottom Row:_ R. Morris, Hopkins, Prafka, Ray (C), Underwood, Calvin, Fitch<x_0.6709><y_0.5406><class_Caption>\n\n<x_0.3486><y_0.5867>SEASON RECORD<x_0.5049><y_0.5984><class_Section-header>\n\n<x_0.3223><y_0.6109>Rice 17; Texas A. & M. 35<br> Rice 11; Oklahoma A. & M . 25<br> Rice  14; Oklahoma A. \\& M. 20<br> Rice   7; Baylor 14<br> Rice 21; Texas A. \\&M. 29<br> Rice 33; S. M. U. 30<br> Rice 9; Arkansas 37<br> Rice 82; S. M.U. 23<br> Rice 71; T. C. U. 29<tbc><x_0.4795><y_0.7789><class_Text>\n\n<x_0.3232><y_0.782>Rice 16; Texas U. 20<tbc><x_0.4805><y_0.7945><class_List-item>\n\n<x_0.3232><y_0.7977>Rice 12; T. C.U. 26<br> Rice 44; Baylor 16<br> Rice  | 13; Texas U. \\&8<x_0.4785><y_0.8359><class_List-item>",
+  "elapsed_sec": 3.3109081983566284,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 257,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

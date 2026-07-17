@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        279.97790894996473,
+        91.92,
+        1385.194747850599,
+        166.8
+      ],
+      "text": "The 1925 Champsmile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        243.68371190979562,
+        181.92000000000002,
+        1417.5863430584918,
+        1454.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.92754108527134,
+        1533.84,
+        1411.9275704016914,
+        2011.92
+      ],
+      "text": "\" Your old men have dreamed this dream and your young men have seen this vision. The age of romance has not gone, it is only beginning; Greater words than the ear of man has heard are waiting to be spoken, Finer arts than the eyes of man have seen are sleeping to be awakened- Science exploring the scope of the world, Poetry breathing the hope of the world, Music to measure and lead the onward march of men! Come, ye honored and welcome guests from the elder nations, Princes of science and arts and letters, Look on the walls that embody the generous dream of one of the old men of Texas, Enter these halls of learning that rise in the land of the pioneer's log-cabin, Read the confessions of faith that are carved on the stones around you: Faith in the worth of the smallest fact and the laws that govern the starbeams— Faith in the beauty of truth and the truth of perfect beauty, Faith in the God who creates the souls of men by knowledge and love and worship. This is the faith of the New Democracy Proud and humble, patiently pressing forward, Praising her heroes of old and training her future leaders, Seeking her crown in a nobler race of men and women After the pioneers, sweetness and light!\" --Henry Van Dyke."
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.0383>The 1925 Champsmile<x_0.7832><y_0.0695><class_Title>\n\n<x_0.1982><y_0.0758><x_0.7998><y_0.6062><class_Picture>\n\n<x_0.1973><y_0.6391>\" Your old men have dreamed this dream and your young men have seen this vision. The age of romance has not gone, it is only beginning; Greater words than the ear of man has heard are waiting to be spoken, Finer arts than the eyes of man have seen are sleeping to be awakened- Science exploring the scope of the world, Poetry breathing the hope of the world, Music to measure and lead the onward march of men! Come, ye honored and welcome guests from the elder nations, Princes of science and arts and letters, Look on the walls that embody the generous dream of one of the old men of Texas, Enter these halls of learning that rise in the land of the pioneer's log-cabin, Read the confessions of faith that are carved on the stones around you: Faith in the worth of the smallest fact and the laws that govern the starbeams— Faith in the beauty of truth and the truth of perfect beauty, Faith in the God who creates the souls of men by knowledge and love and worship. This is the faith of the New Democracy Proud and humble, patiently pressing forward, Praising her heroes of old and training her future leaders, Seeking her crown in a nobler race of men and women After the pioneers, sweetness and light!\" --Henry Van Dyke.<x_0.7969><y_0.8383><class_Text>",
+  "elapsed_sec": 2.694907784461975,
+  "image_size": [
+    1664,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 44,
+  "render_size": [
+    1664,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

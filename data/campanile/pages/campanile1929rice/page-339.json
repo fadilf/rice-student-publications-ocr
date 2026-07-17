@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        269.6356464857342,
+        241.92000000000002,
+        705.9186137787057,
+        573.84
+      ],
+      "text": "_Shades of the Past._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        725.0401391788448,
+        643.2,
+        1174.5911036882394,
+        1213.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        863.9638747390399,
+        1245.1200000000001,
+        957.425208072373,
+        1344.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        662.017152400835,
+        1310.64,
+        1317.6123089770356,
+        1505.52
+      ],
+      "text": "FTEN in the evening familiar figures appear on the screen of memory ... become vivid as a close-up."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        660.0659763395963,
+        1552.5600000000002,
+        1319.36836743215,
+        1766.16
+      ],
+      "text": "Friends ... far away now ... don’t lose them ... they’re precious. Call them by \"Long Distance\" now and revive the old friendship."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.9524676409186,
+        1809.3600000000001,
+        465.72884064022264,
+        1899.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        759.1857202505219,
+        1858.08,
+        1218.49256506611,
+        1944.48
+      ],
+      "text": "SOUTHWESTERN BELL TELEPHONE COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        240.95335838552538,
+        2040.0,
+        1357.6114182324288,
+        2073.84
+      ],
+      "text": "YOU CAN TELEPHONE 100 MILES for 70 CENTS"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1008>_Shades of the Past._<x_0.4297><y_0.2391><class_Caption>\n\n<x_0.4395><y_0.268><x_0.6699><y_0.5055><class_Picture>\n\n<x_0.5107><y_0.5188><x_0.5586><y_0.5602><class_Picture>\n\n<x_0.4072><y_0.5461>FTEN in the evening familiar figures appear on the screen of memory ... become vivid as a close-up.<x_0.7432><y_0.6273><class_Text>\n\n<x_0.4062><y_0.6469>Friends ... far away now ... don’t lose them ... they’re precious. Call them by \"Long Distance\" now and revive the old friendship.<x_0.7441><y_0.7359><class_Text>\n\n<x_0.2119><y_0.7539><x_0.3066><y_0.7914><class_Picture>\n\n<x_0.457><y_0.7742>SOUTHWESTERN BELL TELEPHONE COMPANY<x_0.6924><y_0.8102><class_Caption>\n\n<x_0.1914><y_0.85>YOU CAN TELEPHONE 100 MILES for 70 CENTS<x_0.7637><y_0.8641><class_Caption>",
+  "elapsed_sec": 2.043832302093506,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 339,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

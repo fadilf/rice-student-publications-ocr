@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        702.9782204081633,
+        633.84,
+        901.121324781341,
+        930.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        712.5343346938776,
+        939.36,
+        891.565210495627,
+        997.44
+      ],
+      "text": "JOHN DEERE\nHE GAVE TO THE WORLD\nTHE STEEL PLOW"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        417.46492827988334,
+        1102.56,
+        1196.3857539358603,
+        1295.52
+      ],
+      "text": "# JOHN DEERE **PLOW CO.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.6374670553936,
+        1361.2800000000002,
+        948.7068734693878,
+        1396.8
+      ],
+      "text": "DALLAS, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        744.9081096209911,
+        1438.08,
+        866.7973224489796,
+        1556.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        392.6970402332362,
+        1680.0,
+        1221.1536419825072,
+        1886.16
+      ],
+      "text": "Farm Implements, Wagons, Buggies \nTractors, Engines and \nFeed Mills"
+    }
+  ],
+  "raw_text": "<x_0.4482><y_0.2641><x_0.5498><y_0.3875><class_Picture>\n\n<x_0.4531><y_0.3914>JOHN DEERE\nHE GAVE TO THE WORLD\nTHE STEEL PLOW<x_0.5449><y_0.4156><class_Caption>\n\n<x_0.3018><y_0.4594># JOHN DEERE **PLOW CO.**<x_0.7012><y_0.5398><class_Title>\n\n<x_0.4229><y_0.5672>DALLAS, TEXAS<x_0.5742><y_0.582><class_Text>\n\n<x_0.4697><y_0.5992><x_0.5322><y_0.6484><class_Picture>\n\n<x_0.2891><y_0.7>Farm Implements, Wagons, Buggies \nTractors, Engines and \nFeed Mills<x_0.7139><y_0.7859><class_Text>",
+  "elapsed_sec": 1.109137773513794,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 309,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

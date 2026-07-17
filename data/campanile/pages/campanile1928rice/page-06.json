@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        677.0462521008404,
+        794.88,
+        1115.163468907563,
+        830.6400000000001
+      ],
+      "text": "# Herbert Stevenfon McConnell"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        833.0986890756303,
+        851.2800000000001,
+        962.8172773109243,
+        877.4399999999999
+      ],
+      "text": "_The Editor_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        758.9737815126051,
+        913.2,
+        976.0817344537816,
+        954.48
+      ],
+      "text": "J T Billups"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        760.7293714285714,
+        967.44,
+        1036.9421848739496,
+        999.36
+      ],
+      "text": "_The Bufinefs Manager_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        650.3222722689076,
+        1141.92,
+        1179.9252302521008,
+        1393.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.418><y_0.3312># Herbert Stevenfon McConnell<x_0.6426><y_0.3461><class_Text>\n\n<x_0.498><y_0.3547>_The Editor_<x_0.5645><y_0.3656><class_Text>\n\n<x_0.46><y_0.3805>J T Billups<x_0.5713><y_0.3977><class_Text>\n\n<x_0.4609><y_0.4031>_The Bufinefs Manager_<x_0.6025><y_0.4164><class_Text>\n\n<x_0.4043><y_0.4758><x_0.6758><y_0.5805><class_Picture>",
+  "elapsed_sec": 1.667741060256958,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.58",
+  "page": 6,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.58",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

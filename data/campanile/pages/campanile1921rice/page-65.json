@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        218.39057595307915,
+        371.28000000000003,
+        1391.9234041055718,
+        958.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        267.93800586510264,
+        1050.0,
+        542.3995565982405,
+        1070.64
+      ],
+      "text": "VOLNEY JAMES ROSE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        334.6514744868035,
+        1091.28,
+        473.7354017595309,
+        1113.84
+      ],
+      "text": "Edna, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        226.19332082111436,
+        1132.56,
+        580.437937829912,
+        1233.84
+      ],
+      "text": "Candidate for B. A. degree; Chairman Hall Committee '21; Congressional Club; Business Club; Woodrow Wilson Club; Idlers."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        662.3667589442815,
+        1205.52,
+        961.4069560117302,
+        1226.16
+      ],
+      "text": "HELEN MARIE RONEY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        725.1788551319647,
+        1248.72,
+        898.5948598240468,
+        1267.44
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        633.6916715542521,
+        1288.08,
+        988.1313571847508,
+        1389.36
+      ],
+      "text": "Candidate for B.A. degree; Tennis Club '17-'21; P.A.L.S. '19-'21; Students' Council '19- '20; Les Hiboux '19-\"21; Class Vice President '19-’20."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1041.3850909090909,
+        1303.2,
+        1393.8740903225805,
+        1323.84
+      ],
+      "text": "CHARLES FREDERICK ROOS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1132.8722744868037,
+        1344.48,
+        1306.2882791788854,
+        1364.8799999999999
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1043.3357771260996,
+        1385.52,
+        1395.8247765395895,
+        1526.16
+      ],
+      "text": "Candidate for B.4. degree; Honors in Mathematics; Engineering Society; Assistant in English '19-20; Assistant in Physics '18-'19; Assistant in Mechanics '19-*21: Teaching Assistant in Mathematics '21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        216.6349583577712,
+        1616.16,
+        1388.217100293255,
+        2070.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2021><y_0.1547><x_0.8037><y_0.3992><class_Picture>\n\n<x_0.2275><y_0.4375>VOLNEY JAMES ROSE<x_0.3682><y_0.4461><class_Caption>\n\n<x_0.2617><y_0.4547>Edna, Texas<x_0.333><y_0.4641><class_Caption>\n\n<x_0.2061><y_0.4719>Candidate for B. A. degree; Chairman Hall Committee '21; Congressional Club; Business Club; Woodrow Wilson Club; Idlers.<x_0.3877><y_0.5141><class_Caption>\n\n<x_0.4297><y_0.5023>HELEN MARIE RONEY<x_0.583><y_0.5109><class_Caption>\n\n<x_0.4619><y_0.5203>Houston, Texas<x_0.5508><y_0.5281><class_Caption>\n\n<x_0.415><y_0.5367>Candidate for B.A. degree; Tennis Club '17-'21; P.A.L.S. '19-'21; Students' Council '19- '20; Les Hiboux '19-\"21; Class Vice President '19-’20.<x_0.5967><y_0.5789><class_Caption>\n\n<x_0.624><y_0.543>CHARLES FREDERICK ROOS<x_0.8047><y_0.5516><class_Caption>\n\n<x_0.6709><y_0.5602>Houston, Texas<x_0.7598><y_0.5687><class_Caption>\n\n<x_0.625><y_0.5773>Candidate for B.4. degree; Honors in Mathematics; Engineering Society; Assistant in English '19-20; Assistant in Physics '18-'19; Assistant in Mechanics '19-*21: Teaching Assistant in Mathematics '21.<x_0.8057><y_0.6359><class_Caption>\n\n<x_0.2012><y_0.6734><x_0.8018><y_0.8625><class_Picture>",
+  "elapsed_sec": 1.2042342126369476,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 65,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

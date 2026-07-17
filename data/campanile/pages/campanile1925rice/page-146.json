@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        699.2978877043355,
+        142.56,
+        1192.6993148543,
+        189.35999999999999
+      ],
+      "text": "# CHAPANIE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        649.9577449893391,
+        390.0,
+        1221.1722825870647,
+        427.44
+      ],
+      "text": "THE Y. W. C. A. WEDDING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.64717327647475,
+        468.72,
+        1527.9392568585645,
+        579.36
+      ],
+      "text": "On Friday, October 17, a delightful compliment to the new girls of Rice was given by the Y. W. C, A. in their annual wedding. “Miss New Girl,” Jessamine Lewis, was married to “Mr. Old Man,” Miss Hazel Cannan."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        354.6969700071073,
+        586.8,
+        1525.9890535891968,
+        817.44
+      ],
+      "text": "The rooms were a bower of coral vines and ferns. Preceding the ceremony, Miss Mary Louise Hamburger sang the bridal solo, At Dawning, while the bridal march was rendered by Miss Louie Lee Berry with violin obligato by Miss Etheldra Fraley. “Reverend” Dorothy West performed the ceremony. The bride, who entered with her “father,” Miss Katherine Wood wore a lovely white gown. Miss Ellen Ross, the maid of honor, was gowned in a frock of sunburst shade."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        352.7467667377398,
+        823.2,
+        1529.694439800995,
+        1093.2
+      ],
+      "text": "Bridesmaids were Misses Mary Jo Inkly, Matilda Hood, Louise Bowser, Catherine Fondren, Martha Smith, and Margie Thiel. Little Janet Caldwell, daughter of Dean and Mrs. Caldwell, was the flower girl and Master Humphrey, son of Mr. and Mrs. H. K. Humphrey, served as ring bearer. The groom was attended by Miss Ethel Mackenzie, best man, and Misses Mary Trammell, Beatrice Harrison, Flora Streetman, Virginia Kinard, Geraldine Jennings, and Audrey Black as groomsmen."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        352.7467667377398,
+        1098.72,
+        1527.9392568585645,
+        1171.92
+      ],
+      "text": "A reception followed during which punch was served with the wedding cake, an embossed confection with the numeral “28” worked out in green."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        352.7467667377398,
+        1177.44,
+        1525.9890535891968,
+        1246.8
+      ],
+      "text": "Miss Harriet Joekel, of the Y Social Committee, was in charge of this entertainment."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        347.0911772565743,
+        1306.8,
+        1527.9392568585645,
+        1940.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4355><y_0.0594># CHAPANIE<x_0.6885><y_0.0789><class_Title>\n\n<x_0.4102><y_0.1625>THE Y. W. C. A. WEDDING<x_0.7031><y_0.1781><class_Section-header>\n\n<x_0.2598><y_0.1953>On Friday, October 17, a delightful compliment to the new girls of Rice was given by the Y. W. C, A. in their annual wedding. “Miss New Girl,” Jessamine Lewis, was married to “Mr. Old Man,” Miss Hazel Cannan.<x_0.8604><y_0.2414><class_Text>\n\n<x_0.2588><y_0.2445>The rooms were a bower of coral vines and ferns. Preceding the ceremony, Miss Mary Louise Hamburger sang the bridal solo, At Dawning, while the bridal march was rendered by Miss Louie Lee Berry with violin obligato by Miss Etheldra Fraley. “Reverend” Dorothy West performed the ceremony. The bride, who entered with her “father,” Miss Katherine Wood wore a lovely white gown. Miss Ellen Ross, the maid of honor, was gowned in a frock of sunburst shade.<x_0.8594><y_0.3406><class_Text>\n\n<x_0.2578><y_0.343>Bridesmaids were Misses Mary Jo Inkly, Matilda Hood, Louise Bowser, Catherine Fondren, Martha Smith, and Margie Thiel. Little Janet Caldwell, daughter of Dean and Mrs. Caldwell, was the flower girl and Master Humphrey, son of Mr. and Mrs. H. K. Humphrey, served as ring bearer. The groom was attended by Miss Ethel Mackenzie, best man, and Misses Mary Trammell, Beatrice Harrison, Flora Streetman, Virginia Kinard, Geraldine Jennings, and Audrey Black as groomsmen.<x_0.8613><y_0.4555><class_Text>\n\n<x_0.2578><y_0.4578>A reception followed during which punch was served with the wedding cake, an embossed confection with the numeral “28” worked out in green.<x_0.8604><y_0.4883><class_Text>\n\n<x_0.2578><y_0.4906>Miss Harriet Joekel, of the Y Social Committee, was in charge of this entertainment.<x_0.8594><y_0.5195><class_Text>\n\n<x_0.2549><y_0.5445><x_0.8604><y_0.8086><class_Picture>",
+  "elapsed_sec": 3.2168215811252594,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 146,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

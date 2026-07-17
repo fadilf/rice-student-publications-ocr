@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        579.6381885790172,
+        268.08,
+        1396.7605258964143,
+        894.4799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        518.792802124834,
+        967.44,
+        1489.9787782204517,
+        1063.2
+      ],
+      "text": "_To those who enter here_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        880.5498273572377,
+        1123.2,
+        1491.928950863214,
+        1359.3600000000001
+      ],
+      "text": "Each succeeding year brings to The Rein Company a broader and fuller appreciation of what Rice _means_ to those who daily pass between its vine clad gates and hasten down the corridors of its stately buildings, to take their places in a bustling, busy world."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1118.6659070385126,
+        1376.16,
+        1267.2690624169986,
+        1417.44
+      ],
+      "text": "_To You_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        894.0060185922977,
+        1438.08,
+        1488.0286055776894,
+        1556.1599999999999
+      ],
+      "text": "To you, the memory of those four short years will be the most cherished, the _most colorful_, of all your after life."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1131.9270810092962,
+        1571.28,
+        1257.7132164674638,
+        1612.5600000000002
+      ],
+      "text": "_To Us_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        895.7611739707835,
+        1636.8000000000002,
+        1488.0286055776894,
+        1929.36
+      ],
+      "text": "To us, the interpretation and preservation of those memories, through printer's ink and subtle art treatment has been-and will be-one of our most important and pleasant duties--a duty growing more important and more pleasant with each succeeding year."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        524.4483027888446,
+        1966.8,
+        1394.810353253652,
+        2013.84
+      ],
+      "text": "THE REIN COMPANY, HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        661.5454395750332,
+        2043.8400000000001,
+        1255.7630438247013,
+        2086.8
+      ],
+      "text": "Advertising, Typography, Printing"
+    }
+  ],
+  "raw_text": "<x_0.3447><y_0.1117><x_0.7637><y_0.3727><class_Picture>\n\n<x_0.3135><y_0.4031>_To those who enter here_<x_0.8115><y_0.443><class_Title>\n\n<x_0.499><y_0.468>Each succeeding year brings to The Rein Company a broader and fuller appreciation of what Rice _means_ to those who daily pass between its vine clad gates and hasten down the corridors of its stately buildings, to take their places in a bustling, busy world.<x_0.8125><y_0.5664><class_Text>\n\n<x_0.6211><y_0.5734>_To You_<x_0.6973><y_0.5906><class_Section-header>\n\n<x_0.5059><y_0.5992>To you, the memory of those four short years will be the most cherished, the _most colorful_, of all your after life.<x_0.8105><y_0.6484><class_Text>\n\n<x_0.6279><y_0.6547>_To Us_<x_0.6924><y_0.6719><class_Section-header>\n\n<x_0.5068><y_0.682>To us, the interpretation and preservation of those memories, through printer's ink and subtle art treatment has been-and will be-one of our most important and pleasant duties--a duty growing more important and more pleasant with each succeeding year.<x_0.8105><y_0.8039><class_Text>\n\n<x_0.3164><y_0.8195>THE REIN COMPANY, HOUSTON<x_0.7627><y_0.8391><class_Caption>\n\n<x_0.3867><y_0.8516>Advertising, Typography, Printing<x_0.6914><y_0.8695><class_Caption>",
+  "elapsed_sec": 1.1413108110427856,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 418,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

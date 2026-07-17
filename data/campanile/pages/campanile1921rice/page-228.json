@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.1376305732484,
+        380.64,
+        693.4395108280255,
+        1074.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.087796178344,
+        1110.0,
+        857.0584050955413,
+        1408.08
+      ],
+      "text": "WILLIAMS-\"Punk\" started off what promised to be his greatest year playing left tackle and assisting Kennedy in backing up the line. He was developing into a star of the first magnitude when a Tulane linesman nipped his career in the bnd by the broken leg route. The Florida lad had been mixing things up in fine style both offensively and defensively before his injury and his loss was incalculable. He will chase the elusive pigskin for his fourth year in 1021."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.64360764331207,
+        1447.4399999999998,
+        588.7156178343948,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        691.48934522293,
+        500.64000000000004,
+        1365.6615949044585,
+        768.7199999999999
+      ],
+      "text": "UNDERWOOD-\"Heavy\" deserved his name, but he handled his 256 pounds with the case and grace of a fragile debutante, and was a veritable juggernaut to opposing linesmen. It was a familiar sight to see him brush a handful of his opponents to one side and smother a fleet backfield man before he was well under way. Unanimous choice for All-Conference guard, none better deserved selection. One of the brightest spots in the outlook for next fall is the prospect of his return for his fourth letter."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        866.6142165605096,
+        892.5600000000001,
+        1354.1556178343947,
+        1586.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        691.48934522293,
+        1710.0,
+        1363.711429299363,
+        1951.92
+      ],
+      "text": "DUGGAN-\"Giant\" played at guard and tackle and was good at both positions. He is never satisfied with his playing lut everyone else is. He talks to his opponent in a way which doesn't encourage him, and always \"comes through smiling\" from the drug- gling mass of writhing arms, legs and torsos. He's as hard boiled on the gridiron as he is in the Mess Hall; and will return to garner his fourth \"R\" and urdying fame in '21."
+    }
+  ],
+  "raw_text": "<x_0.208><y_0.1586><x_0.4307><y_0.4477><class_Picture>\n\n<x_0.209><y_0.4625>WILLIAMS-\"Punk\" started off what promised to be his greatest year playing left tackle and assisting Kennedy in backing up the line. He was developing into a star of the first magnitude when a Tulane linesman nipped his career in the bnd by the broken leg route. The Florida lad had been mixing things up in fine style both offensively and defensively before his injury and his loss was incalculable. He will chase the elusive pigskin for his fourth year in 1021.<x_0.5146><y_0.5867><class_Text>\n\n<x_0.2139><y_0.6031><x_0.377><y_0.8695><class_Picture>\n\n<x_0.4297><y_0.2086>UNDERWOOD-\"Heavy\" deserved his name, but he handled his 256 pounds with the case and grace of a fragile debutante, and was a veritable juggernaut to opposing linesmen. It was a familiar sight to see him brush a handful of his opponents to one side and smother a fleet backfield man before he was well under way. Unanimous choice for All-Conference guard, none better deserved selection. One of the brightest spots in the outlook for next fall is the prospect of his return for his fourth letter.<x_0.7754><y_0.3203><class_Text>\n\n<x_0.5195><y_0.3719><x_0.7695><y_0.6609><class_Picture>\n\n<x_0.4297><y_0.7125>DUGGAN-\"Giant\" played at guard and tackle and was good at both positions. He is never satisfied with his playing lut everyone else is. He talks to his opponent in a way which doesn't encourage him, and always \"comes through smiling\" from the drug- gling mass of writhing arms, legs and torsos. He's as hard boiled on the gridiron as he is in the Mess Hall; and will return to garner his fourth \"R\" and urdying fame in '21.<x_0.7744><y_0.8133><class_Text>",
+  "elapsed_sec": 1.4039899706840515,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 228,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

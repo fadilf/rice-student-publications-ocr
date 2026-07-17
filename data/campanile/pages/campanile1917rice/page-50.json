@@ -1,0 +1,69 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        331.91666570188136,
+        436.8,
+        1295.6905354558612,
+        1036.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        960.3885151953689,
+        1417.44,
+        1341.5287988422576,
+        1530.0
+      ],
+      "text": "WM. PERRY H. MCFADDIN, JR. B-A. BEAMONT, TEXAS Honor Council '16-'17."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.705018813314,
+        1754.8799999999999,
+        1280.4761331403763,
+        1828.0800000000002
+      ],
+      "text": "HELEN MACMASTER B-A. HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        962.33907959479,
+        1845.1200000000001,
+        1354.7926367583214,
+        1920.0
+      ],
+      "text": "Elizabeth Baldwin Literary Society; Les Hiboux, Hiking Club, Vice-Presi- dent '16-’17."
+    }
+  ],
+  "raw_text": "<x_0.2549><y_0.182><x_0.749><y_0.432><class_Picture>\n\n<x_0.5771><y_0.5906>WM. PERRY H. MCFADDIN, JR. B-A. BEAMONT, TEXAS Honor Council '16-'17.<x_0.7725><y_0.6375><class_Text>\n\n<x_0.6152><y_0.7312>HELEN MACMASTER B-A. HOUSTON, TEXAS<x_0.7412><y_0.7617><class_Text>\n\n<x_0.5781><y_0.7688>Elizabeth Baldwin Literary Society; Les Hiboux, Hiking Club, Vice-Presi- dent '16-’17.<x_0.7793><y_0.8><class_Text>",
+  "elapsed_sec": 2.1255993843078613,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 50,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

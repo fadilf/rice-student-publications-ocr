@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        643.9779428571428,
+        494.88,
+        927.8276571428571,
+        532.56
+      ],
+      "text": "ESTABLISHED 1895"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        409.68000000000006,
+        631.92,
+        1164.0764571428572,
+        815.52
+      ],
+      "text": "HOUSTON DRUG COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.9065142857143,
+        911.28,
+        807.8499428571429,
+        950.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        767.8573714285716,
+        1132.56,
+        809.6057142857143,
+        1171.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.9065142857143,
+        1421.28,
+        807.8499428571429,
+        1458.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.9065142857143,
+        1708.08,
+        809.6057142857143,
+        1747.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        548.7761142857142,
+        1235.52,
+        1024.9803428571427,
+        1355.52
+      ],
+      "text": "Importers and Jobbers Druggists’ Sundries"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        567.6994285714285,
+        1522.56,
+        1015.4211428571427,
+        1640.6399999999999
+      ],
+      "text": "Manufacturers of I-X-L Preparations"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        546.8252571428571,
+        1809.3600000000001,
+        1034.5395428571428,
+        1856.1599999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.3926><y_0.2062>ESTABLISHED 1895<x_0.5381><y_0.2219><class_Caption>\n\n<x_0.2725><y_0.2633>HOUSTON DRUG COMPANY<x_0.6592><y_0.3398><class_Title>\n\n<x_0.4551><y_0.3797><x_0.4766><y_0.3961><class_Picture>\n\n<x_0.4561><y_0.4719><x_0.4775><y_0.4883><class_Picture>\n\n<x_0.4551><y_0.5922><x_0.4766><y_0.6078><class_Picture>\n\n<x_0.4551><y_0.7117><x_0.4775><y_0.7281><class_Picture>\n\n<x_0.3438><y_0.5148>Importers and Jobbers Druggists’ Sundries<x_0.5879><y_0.5648><class_Text>\n\n<x_0.3535><y_0.6344>Manufacturers of I-X-L Preparations<x_0.583><y_0.6836><class_Text>\n\n<x_0.3428><y_0.7539>HOUSTON, TEXAS<x_0.5928><y_0.7734><class_Text>",
+  "elapsed_sec": 1.712572991847992,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 317,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

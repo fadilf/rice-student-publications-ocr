@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        689.9369120113718,
+        118.08,
+        1181.1931155650318,
+        166.8
+      ],
+      "text": "# CHAMPANLE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        977.3968739161335,
+        298.08,
+        1365.8773651741294,
+        344.88
+      ],
+      "text": "**BAYLOR 17, RICE 9**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        832.6917913290689,
+        376.8,
+        1516.4330575692966,
+        526.8
+      ],
+      "text": "In the Thanksgiving melee, the Baylor Bears, after a bad scare, came from behind and won the game and likewise clinched the Conference championship."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        830.7415880597016,
+        534.48,
+        1518.383260838664,
+        800.64
+      ],
+      "text": "Seven members of the Rice Varsity played their last game for the Gray and Blue, and gave their utmost in fight and courage. This so inspired their fighting teammates that the Bears were forced to expend their mightiest efforts to win the encounter. Those who played their last game for Rice were Captain Smith, Wilford,"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        457.4726823027719,
+        301.92,
+        775.5508355366028,
+        723.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        484.1904670931059,
+        746.16,
+        672.7751232409382,
+        802.56
+      ],
+      "text": "JOE HEYCK Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.1409739872068,
+        845.52,
+        1524.0388503198296,
+        1301.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.19077071783937,
+        1342.56,
+        920.2559181236674,
+        1374.48
+      ],
+      "text": "Hale, Ray, Morgan, Nash, and Heflin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.19077071783937,
+        1380.0,
+        1514.482854299929,
+        2040.0
+      ],
+      "text": "The first quarter was furiously fought with the punting of Wilford and Pittman, the great returns of punts by Coffey, the sensational quarter, as features. Twice in this period he returned punts for 30 and 35 yards and gave Baylor the chance to put over the initial touchdown of the contest. Early in the first quarter things looked bad when Woods fumbled and lost the ball on the 35 yard line. The Bears were unable to gain on three thrusts through the line and Jones, Baylor halfback, attempted a placement kick which fell short. After an exchange of punts, Coffey erturned to the Rice 25 yard line and finally"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        878.3265478322671,
+        1548.72,
+        1520.1384437810948,
+        2043.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4307><y_0.0492># CHAMPANLE<x_0.6826><y_0.0695><class_Title>\n\n<x_0.5781><y_0.1242>**BAYLOR 17, RICE 9**<x_0.7773><y_0.1437><class_Section-header>\n\n<x_0.5039><y_0.157>In the Thanksgiving melee, the Baylor Bears, after a bad scare, came from behind and won the game and likewise clinched the Conference championship.<x_0.8545><y_0.2195><class_Text>\n\n<x_0.5029><y_0.2227>Seven members of the Rice Varsity played their last game for the Gray and Blue, and gave their utmost in fight and courage. This so inspired their fighting teammates that the Bears were forced to expend their mightiest efforts to win the encounter. Those who played their last game for Rice were Captain Smith, Wilford,<x_0.8555><y_0.3336><class_Text>\n\n<x_0.3115><y_0.1258><x_0.4746><y_0.3016><class_Picture>\n\n<x_0.3252><y_0.3109>JOE HEYCK Houston, Texas<x_0.4219><y_0.3344><class_Caption>\n\n<x_0.2539><y_0.3523><x_0.8584><y_0.5422><class_Picture>\n\n<x_0.2529><y_0.5594>Hale, Ray, Morgan, Nash, and Heflin.<x_0.5488><y_0.5727><class_Text>\n\n<x_0.2529><y_0.575>The first quarter was furiously fought with the punting of Wilford and Pittman, the great returns of punts by Coffey, the sensational quarter, as features. Twice in this period he returned punts for 30 and 35 yards and gave Baylor the chance to put over the initial touchdown of the contest. Early in the first quarter things looked bad when Woods fumbled and lost the ball on the 35 yard line. The Bears were unable to gain on three thrusts through the line and Jones, Baylor halfback, attempted a placement kick which fell short. After an exchange of punts, Coffey erturned to the Rice 25 yard line and finally<x_0.8535><y_0.85><class_Text>\n\n<x_0.5273><y_0.6453><x_0.8564><y_0.8516><class_Picture>",
+  "elapsed_sec": 2.0909639298915863,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 244,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

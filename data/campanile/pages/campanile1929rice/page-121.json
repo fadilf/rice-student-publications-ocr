@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        618.6653578732106,
+        268.08,
+        1308.3349420586233,
+        2026.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        79.41592910702113,
+        344.88,
+        531.0665903203818,
+        1966.8
+      ],
+      "text": "# Eugenia Adams Pittsburg Reuben Albauph San Antonio Mary Mozelle Addis Houston Margaret Allerton Houston Earl Amerman Dan Armstrong Houston Weldon Thomas Baker Electric Richard Berry Baldry Fort Worth Eleanor Barnes Houston Horace Jack Barnes Little Rock, Arkansas William Earl Barry Hudson Ruby Frances Bartine Houston N. Packard Barton, Jr. Mercedes Elizabeth Dale Matt Houston William M. Batt Houston"
+    }
+  ],
+  "raw_text": "<x_0.376><y_0.1117><x_0.7295><y_0.8445><class_Picture>\n\n<x_0.0996><y_0.1437># Eugenia Adams Pittsburg Reuben Albauph San Antonio Mary Mozelle Addis Houston Margaret Allerton Houston Earl Amerman Dan Armstrong Houston Weldon Thomas Baker Electric Richard Berry Baldry Fort Worth Eleanor Barnes Houston Horace Jack Barnes Little Rock, Arkansas William Earl Barry Hudson Ruby Frances Bartine Houston N. Packard Barton, Jr. Mercedes Elizabeth Dale Matt Houston William M. Batt Houston<x_0.3311><y_0.8195><class_Caption>",
+  "elapsed_sec": 1.5718010067939758,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 121,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

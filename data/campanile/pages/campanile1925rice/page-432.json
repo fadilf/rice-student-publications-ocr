@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        282.344428713575,
+        211.92000000000002,
+        1383.039153944563,
+        264.48
+      ],
+      "text": "Whenever You Visit the Good City of Galveston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        636.5013424307036,
+        333.84000000000003,
+        1034.5378297086,
+        361.91999999999996
+      ],
+      "text": "BE SURE TO COME IN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        499.40205259417206,
+        436.8,
+        1169.8819366027008,
+        504.48
+      ],
+      "text": "SAM J. WILLIAMS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        522.2194308457711,
+        530.64,
+        1148.8197412935324,
+        562.56
+      ],
+      "text": "The House of Kuppenheimer Good Clothes"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        586.9661793887705,
+        725.52,
+        1064.9610007107322,
+        817.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        659.3187206823027,
+        845.52,
+        1009.7702481876332,
+        877.4399999999999
+      ],
+      "text": "GALVESTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.9791852167733,
+        939.36,
+        1345.0101901918977,
+        1117.44
+      ],
+      "text": "Galveston's leading style, quality and value shop. Always featuring correct apparel for dressy young men and women. Garments for you, in styles for you at prices you like to pay."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        594.5719721393035,
+        1391.28,
+        1086.0231960199005,
+        1441.92
+      ],
+      "text": "DANCING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.89585330490405,
+        1640.6399999999999,
+        1192.6993148543,
+        1749.36
+      ],
+      "text": "Garden of Tokio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        665.1693304904052,
+        1777.44,
+        1017.3760409381664,
+        1803.8400000000001
+      ],
+      "text": "GALVESTON BEACH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        748.8330507462687,
+        1966.8,
+        929.8119141435677,
+        1993.2
+      ],
+      "text": "MUSIC BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        476.58467434257284,
+        2021.28,
+        1211.6162865671643,
+        2088.72
+      ],
+      "text": "The Tokio Royal Orchestra"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        217.59768017057567,
+        2278.08,
+        288.00001819474056,
+        2311.92
+      ],
+      "text": "[96]"
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.0883>Whenever You Visit the Good City of Galveston<x_0.7861><y_0.1102><class_Text>\n\n<x_0.4033><y_0.1391>BE SURE TO COME IN<x_0.6074><y_0.1508><class_Text>\n\n<x_0.333><y_0.182>SAM J. WILLIAMS<x_0.6768><y_0.2102><class_Text>\n\n<x_0.3447><y_0.2211>The House of Kuppenheimer Good Clothes<x_0.666><y_0.2344><class_Text>\n\n<x_0.3779><y_0.3023><x_0.623><y_0.3406><class_Picture>\n\n<x_0.415><y_0.3523>GALVESTON, TEXAS<x_0.5947><y_0.3656><class_Caption>\n\n<x_0.2451><y_0.3914>Galveston's leading style, quality and value shop. Always featuring correct apparel for dressy young men and women. Garments for you, in styles for you at prices you like to pay.<x_0.7666><y_0.4656><class_Text>\n\n<x_0.3818><y_0.5797>DANCING<x_0.6338><y_0.6008><class_Caption>\n\n<x_0.3271><y_0.6836>Garden of Tokio<x_0.6885><y_0.7289><class_Caption>\n\n<x_0.418><y_0.7406>GALVESTON BEACH<x_0.5986><y_0.7516><class_Caption>\n\n<x_0.4609><y_0.8195>MUSIC BY<x_0.5537><y_0.8305><class_Caption>\n\n<x_0.3213><y_0.8422>The Tokio Royal Orchestra<x_0.6982><y_0.8703><class_Caption>\n\n<x_0.1885><y_0.9492>[96]<x_0.2246><y_0.9633><class_Page-footer>",
+  "elapsed_sec": 5.913760095834732,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 432,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.92084494382019,
+        292.56,
+        1337.2853123595505,
+        1636.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        289.78340674157306,
+        1745.52,
+        1249.7171955056178,
+        1912.5600000000002
+      ],
+      "text": "Publicabions"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1219><x_0.7578><y_0.682><class_Picture>\n\n<x_0.2207><y_0.7273>Publicabions<x_0.7129><y_0.7969><class_Caption>",
+  "elapsed_sec": 2.31210520863533,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 225,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

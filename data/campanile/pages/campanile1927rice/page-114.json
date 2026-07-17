@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        835.6025602172438,
+        240.0,
+        915.5909159538356,
+        284.88
+      ],
+      "text": "'29"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.4130509164969,
+        341.28,
+        1471.8026286490156,
+        819.3599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        290.70627345553294,
+        952.56,
+        1428.1016733197555,
+        1447.4399999999998
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**George Montgomery Fort Worth** & **Ernest M. NAPIER Gulfport, Miss.** & **LEONA PELLY** & **Harry E. RAWLINS Lancaster** & \\\\\nAnna B. Moreno Houston & Edwin P. Neilan Houston & Richard Peterson Arlington & Robert Reeves Sherman & \\\\\nJulia E. Motheral Houston & Felix Paquin Galveston & Raymond Pitts Hubbard & Rachel Rich Houston & \\\\\nMILDRED L. Muery Brenham & Curtis R. Patterson Frost & Raymond H. Powers Crockett & Elbeth Richardson Houston & \\\\MENTON J. Murray Mercedes & Albert O. Peckham Port Arthur & Ellen N. Rainey Houston & Clyde Reinhardt Houston & \\\\\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.0216993890021,
+        1563.84,
+        1475.7044996605568,
+        2034.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4854><y_0.1>'29<x_0.5264><y_0.1187><class_Caption>\n\n<x_0.208><y_0.1422><x_0.8115><y_0.3414><class_Picture>\n\n<x_0.2061><y_0.3969>\\begin{tabular}{ccccc}\n**George Montgomery Fort Worth** & **Ernest M. NAPIER Gulfport, Miss.** & **LEONA PELLY** & **Harry E. RAWLINS Lancaster** & \\\\\nAnna B. Moreno Houston & Edwin P. Neilan Houston & Richard Peterson Arlington & Robert Reeves Sherman & \\\\\nJulia E. Motheral Houston & Felix Paquin Galveston & Raymond Pitts Hubbard & Rachel Rich Houston & \\\\\nMILDRED L. Muery Brenham & Curtis R. Patterson Frost & Raymond H. Powers Crockett & Elbeth Richardson Houston & \\\\MENTON J. Murray Mercedes & Albert O. Peckham Port Arthur & Ellen N. Rainey Houston & Clyde Reinhardt Houston & \\\\\\end{tabular}<x_0.7891><y_0.6031><class_Table>\n\n<x_0.2119><y_0.6516><x_0.8135><y_0.8477><class_Picture>",
+  "elapsed_sec": 1.0866867899894714,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 114,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

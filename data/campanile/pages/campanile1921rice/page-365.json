@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        382.9731464968153,
+        328.08,
+        1226.6147872611464,
+        451.92
+      ],
+      "text": "SWENEY'S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        674.3278878980892,
+        478.08,
+        933.309880254777,
+        498.72
+      ],
+      "text": "ESTABLISHED 1875"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        539.1814114649682,
+        663.84,
+        1083.862664968153,
+        755.5200000000001
+      ],
+      "text": "QUALITY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        472.4857477707006,
+        781.92,
+        1139.0523515923567,
+        819.3599999999999
+      ],
+      "text": "MAXIMUM ASSORTMENTS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        769.4959694267515,
+        952.56,
+        826.6358216560509,
+        1008.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        367.76185477707,
+        1149.36,
+        1232.2702675159235,
+        1205.52
+      ],
+      "text": "DIAMONDS JEWELRY"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        546.7870573248408,
+        1269.3600000000001,
+        1051.4899159235667,
+        1329.36
+      ],
+      "text": "SILVERWARE"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        207.65325859872613,
+        1383.84,
+        1388.4785324840764,
+        1432.56
+      ],
+      "text": "WATCHES: CLOCKS: LEATHER GOODS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        424.9017070063694,
+        1483.2,
+        1171.4251006369425,
+        1530.0
+      ],
+      "text": "FINE CHINA: NOVELTIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        763.8404891719745,
+        1668.72,
+        822.9305070063693,
+        1723.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        312.57216815286625,
+        1863.84,
+        1274.198828025478,
+        1955.52
+      ],
+      "text": "J. J. Sweeney Jewelry Co."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        398.1844382165605,
+        1998.72,
+        632.399327388535,
+        2026.8000000000002
+      ],
+      "text": "419 Main Street"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        923.7540687898089,
+        1996.8,
+        1186.6363923566878,
+        2025.12
+      ],
+      "text": "Cor. Preston Ave."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        636.2996585987261,
+        2090.64,
+        950.4713375796179,
+        2133.84
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2715><y_0.1367>SWENEY'S<x_0.7041><y_0.1883><class_Title>\n\n<x_0.4209><y_0.1992>ESTABLISHED 1875<x_0.5537><y_0.2078><class_Caption>\n\n<x_0.3516><y_0.2766>QUALITY<x_0.6309><y_0.3148><class_Section-header>\n\n<x_0.3174><y_0.3258>MAXIMUM ASSORTMENTS<x_0.6592><y_0.3414><class_Text>\n\n<x_0.4697><y_0.3969><x_0.499><y_0.4203><class_Picture>\n\n<x_0.2637><y_0.4789>DIAMONDS JEWELRY<x_0.707><y_0.5023><class_List-item>\n\n<x_0.3555><y_0.5289>SILVERWARE<x_0.6143><y_0.5539><class_List-item>\n\n<x_0.1816><y_0.5766>WATCHES: CLOCKS: LEATHER GOODS<x_0.7871><y_0.5969><class_List-item>\n\n<x_0.293><y_0.618>FINE CHINA: NOVELTIES<x_0.6758><y_0.6375><class_List-item>\n\n<x_0.4668><y_0.6953><x_0.4971><y_0.718><class_Picture>\n\n<x_0.2354><y_0.7766>J. J. Sweeney Jewelry Co.<x_0.7285><y_0.8148><class_List-item>\n\n<x_0.2793><y_0.8328>419 Main Street<x_0.3994><y_0.8445><class_List-item>\n\n<x_0.5488><y_0.832>Cor. Preston Ave.<x_0.6836><y_0.8438><class_List-item>\n\n<x_0.4014><y_0.8711>Houston, Texas<x_0.5625><y_0.8891><class_List-item>",
+  "elapsed_sec": 1.4214517772197723,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 365,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        385.1670738060782,
+        1820.64,
+        1120.5298523878437,
+        1923.84
+      ],
+      "text": "# ORGANIZATIONS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1040.5567120115775,
+        1993.2,
+        1206.1596295224313,
+        2017.44
+      ],
+      "text": "Michael"
+    }
+  ],
+  "raw_text": "<x_0.2822><y_0.7586># ORGANIZATIONS<x_0.6592><y_0.8016><class_Text>\n\n<x_0.6182><y_0.8305>Michael<x_0.7031><y_0.8406><class_Caption>",
+  "elapsed_sec": 1.50942662358284,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

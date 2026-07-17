@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        230.68955505617978,
+        76.8,
+        1342.941159550562,
+        148.07999999999998
+      ],
+      "text": "# Rice Institute"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.26499775280902,
+        193.20000000000002,
+        762.1441617977528,
+        759.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        798.2245662921348,
+        191.27999999999997,
+        1371.6104539325843,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.6269573033708,
+        785.52,
+        579.2067595505617,
+        800.64
+      ],
+      "text": "**LYLE CASHION**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.3932584269663,
+        783.84,
+        1228.6540404494383,
+        802.56
+      ],
+      "text": "**BIOLOGY EXPERIMENTS**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.55944269662922,
+        843.84,
+        765.8497168539325,
+        1001.2800000000001
+      ],
+      "text": "Lyle Cashion, of Texarkana, had the entire show in his charge, and under him were the following man- agers:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.31470561797755,
+        1003.1999999999999,
+        767.8000089887639,
+        1353.8400000000001
+      ],
+      "text": "Donald Vines Henderson, Biology; Maurice Ewing, Physics; Frank H. Payne, Civil Engineering; John S. Robertson, Electrical Engineering; Franklin K. Davis, Chemistry; Clar- ence Krause, Mechanical Engineer- ing; Ripley Hanrick, Radio; Joe G. Pasternack, Biological-Chemistry; Clarence Alfred Johnson, Architect-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        806.0257348314607,
+        845.52,
+        1375.316008988764,
+        999.36
+      ],
+      "text": "ture; Julius Lyman Edward Erick- son, Organic Chemistry; Malcolm M. Harless, Personnel and Finance; and Jack Bridgwater, Publicity."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.7809977528091,
+        1005.12,
+        1377.2663011235957,
+        1269.3600000000001
+      ],
+      "text": "The Engineering Society, the sponsor for the show, is presided over by John S. Robertson. K. K. Krea- mer is vice president; E. H. Austin, secretary; W. F. Black, treasurer; and R. M. Garrison, executive com- mitteeman."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.7809977528091,
+        1278.72,
+        1375.316008988764,
+        1355.52
+      ],
+      "text": "Approximately twenty thousand people visited the show."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.82142921348316,
+        1381.9199999999998,
+        1373.5607460674157,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        653.5128898876403,
+        1985.52,
+        922.0681168539327,
+        2000.64
+      ],
+      "text": "TELEPHONE EXCHANGE"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.032># Rice Institute<x_0.7607><y_0.0617><class_Title>\n\n<x_0.1748><y_0.0805><x_0.4629><y_0.3164><class_Picture>\n\n<x_0.4814><y_0.0797><x_0.7754><y_0.3156><class_Picture>\n\n<x_0.2842><y_0.3273>**LYLE CASHION**<x_0.3691><y_0.3336><class_Caption>\n\n<x_0.5625><y_0.3266>**BIOLOGY EXPERIMENTS**<x_0.7021><y_0.3344><class_Caption>\n\n<x_0.1729><y_0.3516>Lyle Cashion, of Texarkana, had the entire show in his charge, and under him were the following man- agers:<x_0.4648><y_0.4172><class_Text>\n\n<x_0.1738><y_0.418>Donald Vines Henderson, Biology; Maurice Ewing, Physics; Frank H. Payne, Civil Engineering; John S. Robertson, Electrical Engineering; Franklin K. Davis, Chemistry; Clar- ence Krause, Mechanical Engineer- ing; Ripley Hanrick, Radio; Joe G. Pasternack, Biological-Chemistry; Clarence Alfred Johnson, Architect-<x_0.4658><y_0.5641><class_Text>\n\n<x_0.4854><y_0.3523>ture; Julius Lyman Edward Erick- son, Organic Chemistry; Malcolm M. Harless, Personnel and Finance; and Jack Bridgwater, Publicity.<x_0.7773><y_0.4164><class_Text>\n\n<x_0.4863><y_0.4188>The Engineering Society, the sponsor for the show, is presided over by John S. Robertson. K. K. Krea- mer is vice president; E. H. Austin, secretary; W. F. Black, treasurer; and R. M. Garrison, executive com- mitteeman.<x_0.7783><y_0.5289><class_Text>\n\n<x_0.4863><y_0.5328>Approximately twenty thousand people visited the show.<x_0.7773><y_0.5648><class_Text>\n\n<x_0.1797><y_0.5758><x_0.7764><y_0.8156><class_Picture>\n\n<x_0.4072><y_0.8273>TELEPHONE EXCHANGE<x_0.5449><y_0.8336><class_Caption>",
+  "elapsed_sec": 1.9932179152965546,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

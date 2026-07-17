@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        676.4805094527363,
+        133.2,
+        1171.6371195451316,
+        178.08
+      ],
+      "text": "# CAPTAIN HARVEY SMITH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        626.9453464108032,
+        427.44,
+        1211.6162865671643,
+        1258.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        771.8454493248047,
+        1280.6399999999999,
+        1072.7618137882018,
+        1303.2
+      ],
+      "text": "CAPTAIN HARVEY SMITH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        331.87959175550816,
+        1389.36,
+        1506.877061549396,
+        1813.1999999999998
+      ],
+      "text": "To Captain Harvey Smith of Temple goes the glory and honor of being the first to pilot an eleven at Rice under John W. Heisman. Captain of a team that made history when they swamped Texas, that fought every minute in every game, that was never overpowered and came through for a real successful year. \"Cap\" will always be remembered for his powerful line plunging in which he never failed when that old yard was needed, and for his defensive strength in backing up the line. Under the teaching of Coach Heisman, Rice looks forward to better and greater seasons, but the team of 1924 more than came up to expectations, because, under the fight displayed by the captain, there was that constant drive that goes to make a fighting team. For this one quality the team of 1 924 will be long remembered."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        329.92938848614074,
+        1816.8,
+        1504.9268582800285,
+        2047.4399999999998
+      ],
+      "text": "A twenty-yard pass from Wilford to Smith, a twenty-yard run for the first touchdown against Texas, brought to the stands the realization that we were beating Texas, the team that Rice is always so anxious to defeat. This was but one of Smith's little incidents of glory that showed the fight and determination that characterizes him. Coach Heisman will have to look long to find another fullback as consistent as Captain Smith."
+    }
+  ],
+  "raw_text": "<x_0.4238><y_0.0555># CAPTAIN HARVEY SMITH<x_0.6777><y_0.0742><class_Title>\n\n<x_0.3984><y_0.1781><x_0.6982><y_0.5242><class_Picture>\n\n<x_0.4727><y_0.5336>CAPTAIN HARVEY SMITH<x_0.627><y_0.543><class_Caption>\n\n<x_0.2471><y_0.5789>To Captain Harvey Smith of Temple goes the glory and honor of being the first to pilot an eleven at Rice under John W. Heisman. Captain of a team that made history when they swamped Texas, that fought every minute in every game, that was never overpowered and came through for a real successful year. \"Cap\" will always be remembered for his powerful line plunging in which he never failed when that old yard was needed, and for his defensive strength in backing up the line. Under the teaching of Coach Heisman, Rice looks forward to better and greater seasons, but the team of 1924 more than came up to expectations, because, under the fight displayed by the captain, there was that constant drive that goes to make a fighting team. For this one quality the team of 1 924 will be long remembered.<x_0.8496><y_0.7555><class_Text>\n\n<x_0.2461><y_0.757>A twenty-yard pass from Wilford to Smith, a twenty-yard run for the first touchdown against Texas, brought to the stands the realization that we were beating Texas, the team that Rice is always so anxious to defeat. This was but one of Smith's little incidents of glory that showed the fight and determination that characterizes him. Coach Heisman will have to look long to find another fullback as consistent as Captain Smith.<x_0.8486><y_0.8531><class_Text>",
+  "elapsed_sec": 10.460141271352768,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 230,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

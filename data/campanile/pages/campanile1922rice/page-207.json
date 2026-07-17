@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        166.2912234432235,
+        313.2,
+        648.2538901098901,
+        1117.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        252.11217582417578,
+        1260.0,
+        594.8108424908424,
+        1291.92
+      ],
+      "text": "KENNEDY, \"STINKIN\" <sup>\\*</sup>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        316.8679853479853,
+        1306.8,
+        530.0550329670331,
+        1336.8000000000002
+      ],
+      "text": "Sabinal, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        168.24169963369965,
+        1361.2800000000002,
+        678.6813186813187,
+        2075.52
+      ],
+      "text": "This hard-hitting, powerfully- plunging fullback was the main stay of the 1921 team and acted as captain after Dyer was hurt. There was not a game he did not star in. Except for his punting, which he performed crediably en o u g h , \"Stinkin' \" excelled in every branch of backfield play--his low, diving drive through the line was good for four yards any time; he was one of the greatest \"backers-up\" the Rice line ever had, and his tackles were sure and stunning; he was swift and sure with his passing, quick of thought and lightning of action. This was his fourth year of Rice sports."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        819.7007472527473,
+        316.8,
+        1200.6287472527472,
+        348.72
+      ],
+      "text": "ALEXANDER, \"BIG ALECK\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        920.5403663003664,
+        365.52,
+        1097.6436043956044,
+        397.44
+      ],
+      "text": "Decatur, Ga."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        754.9449377289378,
+        416.15999999999997,
+        1261.4836043956043,
+        890.64
+      ],
+      "text": "A husky tackle with a smash like a Texas steer and a natural love for man-sized football. The big Georgian was no sylph on his feet, but he played with his head up all the time and led the charges downfield after a kick-off or punt. He favored stopping punts as quickly as possible, too--usually with his chest. A mighty big gap is left in the line now that \"Aleck's\" fourth year of athletics is over."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        787.3228424908424,
+        1269.3600000000001,
+        1257.7776996336997,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1305><x_0.4219><y_0.4656><class_Picture>\n\n<x_0.2188><y_0.525>KENNEDY, \"STINKIN\" <sup>\\*</sup><x_0.3945><y_0.5383><class_Section-header>\n\n<x_0.252><y_0.5445>Sabinal, Texas<x_0.3613><y_0.557><class_Text>\n\n<x_0.1758><y_0.5672>This hard-hitting, powerfully- plunging fullback was the main stay of the 1921 team and acted as captain after Dyer was hurt. There was not a game he did not star in. Except for his punting, which he performed crediably en o u g h , \"Stinkin' \" excelled in every branch of backfield play--his low, diving drive through the line was good for four yards any time; he was one of the greatest \"backers-up\" the Rice line ever had, and his tackles were sure and stunning; he was swift and sure with his passing, quick of thought and lightning of action. This was his fourth year of Rice sports.<x_0.4375><y_0.8648><class_Text>\n\n<x_0.5098><y_0.132>ALEXANDER, \"BIG ALECK\"<x_0.7051><y_0.1453><class_Section-header>\n\n<x_0.5615><y_0.1523>Decatur, Ga.<x_0.6523><y_0.1656><class_Text>\n\n<x_0.4766><y_0.1734>A husky tackle with a smash like a Texas steer and a natural love for man-sized football. The big Georgian was no sylph on his feet, but he played with his head up all the time and led the charges downfield after a kick-off or punt. He favored stopping punts as quickly as possible, too--usually with his chest. A mighty big gap is left in the line now that \"Aleck's\" fourth year of athletics is over.<x_0.7363><y_0.3711><class_Text>\n\n<x_0.4932><y_0.5289><x_0.7344><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.211907684803009,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 207,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

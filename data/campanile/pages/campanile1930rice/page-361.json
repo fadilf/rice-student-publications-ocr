@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        417.1504551724138,
+        283.2,
+        1280.2270896551724,
+        393.84
+      ],
+      "text": "# A'Arcp Confections"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        615.3615448275863,
+        446.16,
+        1078.3092965517242,
+        483.84000000000003
+      ],
+      "text": "Where quality reigns supreme"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        367.7927724137931,
+        609.36,
+        685.7889103448275,
+        813.84
+      ],
+      "text": "_Store No. 1_<br> 1016 MAIN STREET<br> between Met.—Loew<br> Phone Fairfax 3850"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        998.3225379310345,
+        611.28,
+        1320.2204689655173,
+        823.2
+      ],
+      "text": "_Store No. 2_<br> 3200 MAIN STREET Cor. Main and Elgin<br> Phone Hadley 8121"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        644.039724137931,
+        950.64,
+        1045.9244137931034,
+        988.08
+      ],
+      "text": "_Free quick delivery service_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        409.5419586206896,
+        1076.16,
+        1276.5203862068965,
+        1113.84
+      ],
+      "text": "Catering to Candies and Ice Cream for Special Parties"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        401.9334620689656,
+        1295.52,
+        1284.1288827586206,
+        1325.52
+      ],
+      "text": "YOUNG MEN WHO KNOW—TRADE HERE TOO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        680.1313103448277,
+        1376.16,
+        1025.0498206896552,
+        1816.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        622.9700413793104,
+        1854.48,
+        1068.7499034482757,
+        1880.6399999999999
+      ],
+      "text": "HOUSTON’S BEST SHOP FOR MEN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.6541241379311,
+        1948.08,
+        750.5586758620689,
+        2070.0
+      ],
+      "text": "BARRINGER TAILORS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        758.1671724137932,
+        1938.7199999999998,
+        916.3848827586207,
+        2118.7200000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        927.895172413793,
+        1961.2800000000002,
+        1221.3100137931035,
+        2064.48
+      ],
+      "text": "NORTON CO. CLOTHIERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.7265655172414,
+        2130.0,
+        922.0424827586207,
+        2158.08
+      ],
+      "text": "506 MAIN"
+    }
+  ],
+  "raw_text": "<x_0.2607><y_0.118># A'Arcp Confections<x_0.7031><y_0.1641><class_Title>\n\n<x_0.3623><y_0.1859>Where quality reigns supreme<x_0.5996><y_0.2016><class_Text>\n\n<x_0.2354><y_0.2539>_Store No. 1_<br> 1016 MAIN STREET<br> between Met.—Loew<br> Phone Fairfax 3850<x_0.3984><y_0.3391><class_Text>\n\n<x_0.5586><y_0.2547>_Store No. 2_<br> 3200 MAIN STREET Cor. Main and Elgin<br> Phone Hadley 8121<x_0.7236><y_0.343><class_Text>\n\n<x_0.377><y_0.3961>_Free quick delivery service_<x_0.583><y_0.4117><class_Text>\n\n<x_0.2568><y_0.4484>Catering to Candies and Ice Cream for Special Parties<x_0.7012><y_0.4641><class_Text>\n\n<x_0.2529><y_0.5398>YOUNG MEN WHO KNOW—TRADE HERE TOO.<x_0.7051><y_0.5523><class_Text>\n\n<x_0.3955><y_0.5734><x_0.5723><y_0.757><class_Picture>\n\n<x_0.3662><y_0.7727>HOUSTON’S BEST SHOP FOR MEN<x_0.5947><y_0.7836><class_Caption>\n\n<x_0.2871><y_0.8117>BARRINGER TAILORS<x_0.4316><y_0.8625><class_Caption>\n\n<x_0.4355><y_0.8078><x_0.5166><y_0.8828><class_Picture>\n\n<x_0.5225><y_0.8172>NORTON CO. CLOTHIERS<x_0.6729><y_0.8602><class_Caption>\n\n<x_0.4404><y_0.8875>506 MAIN<x_0.5195><y_0.8992><class_Caption>",
+  "elapsed_sec": 1.2312982678413391,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 361,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        161.43053841642228,
+        358.08,
+        1336.7189841642228,
+        941.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        233.8009970674487,
+        999.36,
+        431.79564809384163,
+        1020.0
+      ],
+      "text": "# INEZ GOODMAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        245.1149771260997,
+        1040.6399999999999,
+        420.4816680351907,
+        1061.28
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        155.57847976539585,
+        1080.0,
+        506.1167929618769,
+        1181.28
+      ],
+      "text": "Candidate for B. A. degree; Les Hiboux '18-'21; Y.W.C.A. '20-'21; Woman's Council '19-'21; P.A.L.S. '20+'21; Tennis Club '21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        572.8302615835777,
+        1201.92,
+        921.4178885630498,
+        1222.56
+      ],
+      "text": "# NORMA RUTH GREENHILL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        660.4160727272728,
+        1243.2,
+        835.7827636363636,
+        1263.84
+      ],
+      "text": "**Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        574.7809478005865,
+        1282.56,
+        923.3685747800587,
+        1340.6399999999999
+      ],
+      "text": "Candidate for B.A. degree; E.B.L.S.'19-'31; Y.W,C.A.'17-'21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        999.4453372434019,
+        1376.16,
+        1302.3869067448682,
+        1398.72
+      ],
+      "text": "# HANNA MARIE HARDER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1064.208119648094,
+        1417.44,
+        1239.574810557185,
+        1419.3600000000001
+      ],
+      "text": "**Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        976.6223085043988,
+        1438.08,
+        1325.2099354838708,
+        1498.08
+      ],
+      "text": "Candidate for B. Ae. degree; Tennis Club \"17; Y.W. C.A '20-\"21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        167.0875284457478,
+        1573.1999999999998,
+        1331.0619941348973,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1729><y_0.1492><x_0.7754><y_0.3922><class_Picture>\n\n<x_0.21><y_0.4164># INEZ GOODMAN<x_0.3115><y_0.425><class_Section-header>\n\n<x_0.2158><y_0.4336>**Houston, Texas**<x_0.3057><y_0.4422><class_Section-header>\n\n<x_0.1699><y_0.45>Candidate for B. A. degree; Les Hiboux '18-'21; Y.W.C.A. '20-'21; Woman's Council '19-'21; P.A.L.S. '20+'21; Tennis Club '21.<x_0.3496><y_0.4922><class_Text>\n\n<x_0.3838><y_0.5008># NORMA RUTH GREENHILL<x_0.5625><y_0.5094><class_Section-header>\n\n<x_0.4287><y_0.518>**Houston, Texas<x_0.5186><y_0.5266><class_Section-header>\n\n<x_0.3848><y_0.5344>Candidate for B.A. degree; E.B.L.S.'19-'31; Y.W,C.A.'17-'21.<x_0.5635><y_0.5586><class_Text>\n\n<x_0.6025><y_0.5734># HANNA MARIE HARDER<x_0.7578><y_0.5828><class_Section-header>\n\n<x_0.6357><y_0.5906>**Houston, Texas<x_0.7256><y_0.5914><class_Section-header>\n\n<x_0.5908><y_0.5992>Candidate for B. Ae. degree; Tennis Club \"17; Y.W. C.A '20-\"21.<x_0.7695><y_0.6242><class_Text>\n\n<x_0.1758><y_0.6555><x_0.7725><y_0.843><class_Picture>",
+  "elapsed_sec": 1.1912886798381805,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 56,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

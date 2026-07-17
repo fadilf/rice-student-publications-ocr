@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.9545681528663,
+        440.64000000000004,
+        1297.0157656050956,
+        1323.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        529.6256000000001,
+        1348.08,
+        1041.9341044585988,
+        1396.8
+      ],
+      "text": "Issie:-I heard you had a fire last Toosday!<br> Ikie:-S-s-s-h! Next Toosday!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        245.87650445859867,
+        1483.2,
+        779.0517808917198,
+        1884.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        798.1634038216562,
+        1481.28,
+        1340.8944917197455,
+        1921.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        253.48215031847135,
+        1897.4399999999998,
+        767.7408203821656,
+        1978.0800000000002
+      ],
+      "text": "Dizzy McFarland, the boy Lochinvar, an<sup>-</sup> nounces the naive discovery that \"Women are always monotonous in groups of more than one.\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        817.0800101910827,
+        1933.2,
+        1320.027719745223,
+        1991.28
+      ],
+      "text": "And when she threatened to call her aunt nothing happened! It often does."
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1836><x_0.7402><y_0.5516><class_Picture>\n\n<x_0.3467><y_0.5617>Issie:-I heard you had a fire last Toosday!<br> Ikie:-S-s-s-h! Next Toosday!<x_0.6094><y_0.582><class_Caption>\n\n<x_0.2012><y_0.618><x_0.4746><y_0.7852><class_Picture>\n\n<x_0.4844><y_0.6172><x_0.7627><y_0.8008><class_Picture>\n\n<x_0.2051><y_0.7906>Dizzy McFarland, the boy Lochinvar, an<sup>-</sup> nounces the naive discovery that \"Women are always monotonous in groups of more than one.\"<x_0.4688><y_0.8242><class_Caption>\n\n<x_0.4941><y_0.8055>And when she threatened to call her aunt nothing happened! It often does.<x_0.752><y_0.8297><class_Caption>",
+  "elapsed_sec": 1.8499397933483124,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 281,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

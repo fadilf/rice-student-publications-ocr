@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        334.6315471698113,
+        208.07999999999998,
+        1218.6528517520214,
+        1554.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        427.891795148248,
+        1604.8799999999999,
+        1133.001703504043,
+        1689.36
+      ],
+      "text": "_RIVER OAKS_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        508.08,
+        1726.8000000000002,
+        1054.7645498652291,
+        1770.0
+      ],
+      "text": "_\"Distinctive Through the Years\"_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        197.47264690026955,
+        1803.8400000000001,
+        1367.3229541778976,
+        1980.0
+      ],
+      "text": "In River Oaks all outdoors is yours ... in River Oaks you live where you play ... golf, tennis, swimming, hiking, riding, ... beguiling, recreating, ... all yours, and almost at your door. Plan now to make your future home in this delightful country club community."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        372.67704582210246,
+        2019.3600000000001,
+        1195.825552560647,
+        2062.56
+      ],
+      "text": "_RIVER OAKs CORPORATION_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        652.848,
+        2083.2,
+        917.6056495956873,
+        2105.52
+      ],
+      "text": "HUGH POTTER, _President_"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        380.28614555256064,
+        2124.48,
+        1188.2164528301887,
+        2145.12
+      ],
+      "text": "FAIRFAX 2106 FANNIN AT CAPITOL"
+    }
+  ],
+  "raw_text": "<x_0.2256><y_0.0867><x_0.6787><y_0.6477><class_Picture>\n\n<x_0.2734><y_0.6687>_RIVER OAKS_<x_0.6348><y_0.7039><class_Title>\n\n<x_0.3145><y_0.7195>_\"Distinctive Through the Years\"_<x_0.5947><y_0.7375><class_Text>\n\n<x_0.1553><y_0.7516>In River Oaks all outdoors is yours ... in River Oaks you live where you play ... golf, tennis, swimming, hiking, riding, ... beguiling, recreating, ... all yours, and almost at your door. Plan now to make your future home in this delightful country club community.<x_0.7549><y_0.825><class_Text>\n\n<x_0.2451><y_0.8414>_RIVER OAKs CORPORATION_<x_0.667><y_0.8594><class_Text>\n\n<x_0.3887><y_0.868>HUGH POTTER, _President_<x_0.5244><y_0.8773><class_Text>\n\n<x_0.249><y_0.8852>FAIRFAX 2106 FANNIN AT CAPITOL<x_0.6631><y_0.8938><class_Page-footer>",
+  "elapsed_sec": 3.375766485929489,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 319,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        185.4058901098901,
+        433.2,
+        1341.4531282051282,
+        508.08
+      ],
+      "text": "# **FIELDS-LUTMAN LUMBER CO.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        459.6428424908425,
+        693.84,
+        1074.823032967033,
+        778.0799999999999
+      ],
+      "text": "\"_Own Your Home\"_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        522.4481758241758,
+        984.48,
+        1000.5098901098901,
+        1012.56
+      ],
+      "text": "6400 HARRISBURG BOULEVARD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        625.4333186813187,
+        1051.92,
+        899.670271062271,
+        1081.9199999999998
+      ],
+      "text": "Wayside 1458--1456"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        151.07750915750918,
+        1269.3600000000001,
+        673.0249377289377,
+        1481.28
+      ],
+      "text": "INVESTMENT SERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        135.86379487179494,
+        1623.84,
+        686.2881758241758,
+        1813.1999999999998
+      ],
+      "text": "We transact a general investment business, and execute orders for the purchase or sale of securities in all the principal financial markets."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        149.12703296703296,
+        2081.2799999999997,
+        669.1239853479854,
+        2148.72
+      ],
+      "text": "NEUHAUS & CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        227.34112820512823,
+        2169.36,
+        594.8108424908424,
+        2199.36
+      ],
+      "text": "Union National Bank Bldg."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        939.6550329670331,
+        1218.72,
+        1288.2051282051282,
+        1614.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        882.5060805860807,
+        1702.5600000000002,
+        1352.9609377289378,
+        1865.52
+      ],
+      "text": "Surprisingly Good!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        880.5556043956045,
+        1921.9199999999998,
+        1354.911413919414,
+        2083.2
+      ],
+      "text": "These candies in the Sampler and other packages of Whiman Soid only by"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        905.3266520146519,
+        2118.7200000000003,
+        1330.140366300366,
+        2152.56
+      ],
+      "text": "ANDERSON DRUG CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        846.2272234432234,
+        2163.8399999999997,
+        1396.846652014652,
+        2190.0
+      ],
+      "text": "801 MAIN<br> HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1805># **FIELDS-LUTMAN LUMBER CO.**<x_0.7773><y_0.2117><class_Title>\n\n<x_0.3252><y_0.2891>\"_Own Your Home\"_<x_0.6406><y_0.3242><class_Text>\n\n<x_0.3574><y_0.4102>6400 HARRISBURG BOULEVARD<x_0.6025><y_0.4219><class_Text>\n\n<x_0.4102><y_0.4383>Wayside 1458--1456<x_0.5508><y_0.4508><class_Text>\n\n<x_0.167><y_0.5289>INVESTMENT SERVICE<x_0.4346><y_0.6172><class_Section-header>\n\n<x_0.1592><y_0.6766>We transact a general investment business, and execute orders for the purchase or sale of securities in all the principal financial markets.<x_0.4414><y_0.7555><class_Text>\n\n<x_0.166><y_0.8672>NEUHAUS & CO.<x_0.4326><y_0.8953><class_Caption>\n\n<x_0.2061><y_0.9039>Union National Bank Bldg.<x_0.3945><y_0.9164><class_Caption>\n\n<x_0.5713><y_0.5078><x_0.75><y_0.6727><class_Picture>\n\n<x_0.542><y_0.7094>Surprisingly Good!<x_0.7832><y_0.7773><class_Section-header>\n\n<x_0.541><y_0.8008>These candies in the Sampler and other packages of Whiman Soid only by<x_0.7842><y_0.868><class_Text>\n\n<x_0.5537><y_0.8828>ANDERSON DRUG CO.<x_0.7715><y_0.8969><class_Text>\n\n<x_0.5234><y_0.9016>801 MAIN<br> HOUSTON, TEXAS<x_0.8057><y_0.9125><class_Text>",
+  "elapsed_sec": 1.5456710457801819,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 329,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

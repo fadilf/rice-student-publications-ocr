@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        664.7720764331209,
+        322.56,
+        1430.4070929936304,
+        2111.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        240.0260076433121,
+        534.48,
+        634.3494929936305,
+        592.5600000000001
+      ],
+      "text": "**MATHEWS, MILDRED ALLEEN Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.27085859872616,
+        701.2800000000001,
+        535.2810802547772,
+        757.4399999999999
+      ],
+      "text": "**MATOT. NEVA ANGELA Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.29908789808917,
+        806.16,
+        638.0548076433121,
+        860.64
+      ],
+      "text": "**MERRITT, HARRY WARNER Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        253.48215031847135,
+        954.48,
+        624.7936815286625,
+        1008.72
+      ],
+      "text": "**MEYNIER, MAURICE JOSEPH Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.97617324840763,
+        1080.0,
+        626.743847133758,
+        1134.48
+      ],
+      "text": "**MICZANKO, ALFA ELIZABETH Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        365.8116891719745,
+        1186.8,
+        640.0049732484076,
+        1239.36
+      ],
+      "text": "**MILLER, GUINEVERE Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.9329630573248,
+        1320.0,
+        561.998349044586,
+        1372.56
+      ],
+      "text": "**MILLER, MILDRED Waco, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.92633885350315,
+        1485.1200000000001,
+        630.4491617834394,
+        1537.4399999999998
+      ],
+      "text": "**MELLICAN, ALMA ELIZABETTH Beaumont, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        415.34589554140126,
+        1591.92,
+        643.9053044585988,
+        1642.56
+      ],
+      "text": "**MILS, MARIE Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.87650445859867,
+        1837.4399999999998,
+        489.6472050955413,
+        1890.0
+      ],
+      "text": "**MITCHELL, BEN H. Dallas, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        346.7000662420382,
+        1942.56,
+        647.6106191082802,
+        1995.1200000000001
+      ],
+      "text": "**MORESI, PAUL Jeanerette, Louisiana**"
+    }
+  ],
+  "raw_text": "<x_0.416><y_0.1344><x_0.8086><y_0.8797><class_Picture>\n\n<x_0.1982><y_0.2227>**MATHEWS, MILDRED ALLEEN Houston, Texas**<x_0.4004><y_0.2469><class_Text>\n\n<x_0.1973><y_0.2922>**MATOT. NEVA ANGELA Houston, Texas**<x_0.3496><y_0.3156><class_Text>\n\n<x_0.2168><y_0.3359>**MERRITT, HARRY WARNER Houston, Texas**<x_0.4023><y_0.3586><class_Text>\n\n<x_0.2051><y_0.3977>**MEYNIER, MAURICE JOSEPH Houston, Texas**<x_0.3955><y_0.4203><class_Text>\n\n<x_0.1992><y_0.45>**MICZANKO, ALFA ELIZABETH Houston, Texas**<x_0.3965><y_0.4727><class_Text>\n\n<x_0.2627><y_0.4945>**MILLER, GUINEVERE Houston, Texas**<x_0.4033><y_0.5164><class_Text>\n\n<x_0.2402><y_0.55>**MILLER, MILDRED Waco, Texas**<x_0.3633><y_0.5719><class_Text>\n\n<x_0.2002><y_0.6188>**MELLICAN, ALMA ELIZABETTH Beaumont, Texas**<x_0.3984><y_0.6406><class_Text>\n\n<x_0.2881><y_0.6633>**MILS, MARIE Houston, Texas**<x_0.4053><y_0.6844><class_Text>\n\n<x_0.2012><y_0.7656>**MITCHELL, BEN H. Dallas, Texas**<x_0.3262><y_0.7875><class_Text>\n\n<x_0.2529><y_0.8094>**MORESI, PAUL Jeanerette, Louisiana**<x_0.4072><y_0.8313><class_Text>",
+  "elapsed_sec": 1.1153846085071564,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 123,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

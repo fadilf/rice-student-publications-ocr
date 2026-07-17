@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        112.36937142857141,
+        120.0,
+        1015.4211428571427,
+        150.0
+      ],
+      "text": "12 JUDGIN’ LIFE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.52948571428573,
+        301.92,
+        1489.8696,
+        434.88
+      ],
+      "text": "THIS IS THE PRES.!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        257.1229714285714,
+        1006.8,
+        803.9482285714287,
+        1126.8
+      ],
+      "text": "MAKING TWO HEADS GROW WHERE ONE GREEN BEFORS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.42377142857143,
+        1494.48,
+        1478.359542857143,
+        1571.28
+      ],
+      "text": "50-0-0 SWET"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.90628571428573,
+        1874.88,
+        594.4261714285715,
+        1966.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        329.4997714285714,
+        1981.9199999999998,
+        662.9012571428572,
+        2034.48
+      ],
+      "text": "FROM THE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        222.98297142857143,
+        2058.72,
+        522.0493714285714,
+        2122.56
+      ],
+      "text": "SHOWS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1247.7682285714286,
+        2143.2,
+        1592.6797714285715,
+        2190.0
+      ],
+      "text": "C. (NOTE CHIN)"
+    }
+  ],
+  "raw_text": "<x_0.1201><y_0.05>12 JUDGIN’ LIFE<x_0.583><y_0.0625><class_Page-header>\n\n<x_0.1494><y_0.1258>THIS IS THE PRES.!<x_0.8262><y_0.1812><class_Caption>\n\n<x_0.1943><y_0.4195>MAKING TWO HEADS GROW WHERE ONE GREEN BEFORS<x_0.4746><y_0.4695><class_Caption>\n\n<x_0.1719><y_0.6227>50-0-0 SWET<x_0.8203><y_0.6547><class_Caption>\n\n<x_0.1865><y_0.7812><x_0.3672><y_0.8195><class_Picture>\n\n<x_0.2314><y_0.8258>FROM THE<x_0.4023><y_0.8477><class_Caption>\n\n<x_0.1768><y_0.8578>SHOWS<x_0.3301><y_0.8844><class_Caption>\n\n<x_0.7021><y_0.893>C. (NOTE CHIN)<x_0.8789><y_0.9125><class_Caption>",
+  "elapsed_sec": 5.674541682004929,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

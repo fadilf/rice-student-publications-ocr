@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        603.9754696629213,
+        142.56,
+        1011.5865258426966,
+        174.48
+      ],
+      "text": "# MORE RICE FIGHT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        148.77728539325844,
+        215.52,
+        1466.7847101123598,
+        774.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.045393258427,
+        808.08,
+        1308.8110471910113,
+        830.6400000000001
+      ],
+      "text": "Several hundred Rice men welcome the team on its return from L. S. U."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        147.0220224719101,
+        993.84,
+        670.6754606741572,
+        1479.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        190.70856629213483,
+        1507.44,
+        617.4324853932584,
+        1556.1599999999999
+      ],
+      "text": "The long line parades through the Union Station"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1002.0300943820225,
+        1115.52,
+        1481.9969887640448,
+        1663.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1038.3055280898877,
+        1689.36,
+        1432.4595685393258,
+        1790.6399999999999
+      ],
+      "text": "Sammy reappears at the A. & M. game to remind the gang that \"Rice Fight Never Dies\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        152.67786966292135,
+        1681.9199999999998,
+        668.7251685393258,
+        2169.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        196.55944269662922,
+        2197.44,
+        626.9889168539327,
+        2248.08
+      ],
+      "text": "Yells and cheers serve as a warm greeting to the team"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        901.1999910112361,
+        1861.92,
+        1480.2417258426967,
+        2165.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        933.574840449438,
+        2191.92,
+        1443.9662921348315,
+        2266.8
+      ],
+      "text": "An early morning parade wakes Houston before the milk man makes his rounds"
+    }
+  ],
+  "raw_text": "<x_0.3818><y_0.0594># MORE RICE FIGHT<x_0.5908><y_0.0727><class_Title>\n\n<x_0.1484><y_0.0898><x_0.8242><y_0.3227><class_Picture>\n\n<x_0.2275><y_0.3367>Several hundred Rice men welcome the team on its return from L. S. U.<x_0.7432><y_0.3461><class_Text>\n\n<x_0.1475><y_0.4141><x_0.416><y_0.6164><class_Picture>\n\n<x_0.1699><y_0.6281>The long line parades through the Union Station<x_0.3887><y_0.6484><class_Caption>\n\n<x_0.5859><y_0.4648><x_0.832><y_0.693><class_Picture>\n\n<x_0.6045><y_0.7039>Sammy reappears at the A. & M. game to remind the gang that \"Rice Fight Never Dies\"<x_0.8066><y_0.7461><class_Caption>\n\n<x_0.1504><y_0.7008><x_0.415><y_0.9039><class_Picture>\n\n<x_0.1729><y_0.9156>Yells and cheers serve as a warm greeting to the team<x_0.3936><y_0.9367><class_Caption>\n\n<x_0.5342><y_0.7758><x_0.8311><y_0.9023><class_Picture>\n\n<x_0.5508><y_0.9133>An early morning parade wakes Houston before the milk man makes his rounds<x_0.8125><y_0.9445><class_Caption>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 154,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        233.8009970674487,
+        466.8,
+        548.0565466275659,
+        513.84
+      ],
+      "text": "FINCHER, ANNIE SOPHIA Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.56754721407628,
+        674.88,
+        473.7354017595309,
+        723.8399999999999
+      ],
+      "text": "FISCHL, GLADYS<br> Ardmore, Oklahoma"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.56754721407628,
+        781.92,
+        588.0456140762464,
+        830.6400000000001
+      ],
+      "text": "FITZGERALD, WILLIAM JAME<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        197.51823343108506,
+        1027.44,
+        519.3814592375367,
+        1076.16
+      ],
+      "text": "FLAXMAN, THEODORE A. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        250.96703577712606,
+        1136.16,
+        589.9963002932551,
+        1183.2
+      ],
+      "text": "FRANCISCO, GEORGE C. Jr. Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        199.46891964809384,
+        1374.48,
+        527.1842041055718,
+        1421.28
+      ],
+      "text": "FULMER, HARRY WILBUR Billings, Montana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.5073008797654,
+        1481.28,
+        591.946986510264,
+        1528.0800000000002
+      ],
+      "text": "FRIEDENTIAL, GENEVIEVE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        199.46891964809384,
+        1818.72,
+        540.4488703812317,
+        1865.52
+      ],
+      "text": "GOODWIN, JAMES BUFORD Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.24263460410558,
+        1927.44,
+        593.7026041055718,
+        1974.48
+      ],
+      "text": "GIDDINGS, HAROLD DEWITT<br> Breham, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        616.5256328445748,
+        320.64,
+        1363.4433853372434,
+        2079.3599999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.21><y_0.1945>FINCHER, ANNIE SOPHIA Houston, Texas<x_0.3711><y_0.2141><class_Text>\n\n<x_0.1904><y_0.2812>FISCHL, GLADYS<br> Ardmore, Oklahoma<x_0.333><y_0.3016><class_Text>\n\n<x_0.1904><y_0.3258>FITZGERALD, WILLIAM JAME<br> Houston, Texas<x_0.3916><y_0.3461><class_Text>\n\n<x_0.1914><y_0.4281>FLAXMAN, THEODORE A. Houston, Texas<x_0.3564><y_0.4484><class_Text>\n\n<x_0.2188><y_0.4734>FRANCISCO, GEORGE C. Jr. Dallas, Texas<x_0.3926><y_0.493><class_Text>\n\n<x_0.1924><y_0.5727>FULMER, HARRY WILBUR Billings, Montana<x_0.3604><y_0.5922><class_Text>\n\n<x_0.2119><y_0.6172>FRIEDENTIAL, GENEVIEVE Houston, Texas<x_0.3936><y_0.6367><class_Text>\n\n<x_0.1924><y_0.7578>GOODWIN, JAMES BUFORD Houston, Texas<x_0.3672><y_0.7773><class_Text>\n\n<x_0.2051><y_0.8031>GIDDINGS, HAROLD DEWITT<br> Breham, Texas<x_0.3945><y_0.8227><class_Text>\n\n<x_0.4062><y_0.1336><x_0.7891><y_0.8664><class_Picture>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 99,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

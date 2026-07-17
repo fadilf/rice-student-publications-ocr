@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        113.34644398051493,
+        279.36,
+        1298.4907835768963,
+        1121.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        279.0012915796799,
+        1160.6399999999999,
+        378.1210354906054,
+        1183.2
+      ],
+      "text": "AUSTIN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1018.3019011830202,
+        1158.72,
+        1168.9326931106473,
+        1181.28
+      ],
+      "text": "DICKINSON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        549.6294112734864,
+        1331.28,
+        848.7447014613779,
+        1359.3600000000001
+      ],
+      "text": "THE TCU SERIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        119.00485455810713,
+        1410.0,
+        1292.8323729993042,
+        1580.6399999999999
+      ],
+      "text": "Beating the Horned Frogs was the most consistent thing the Owls did. The Blue and Grey turned in four victories in four attempts-a record-breaking performance for any modern Owl team. \"Diddly\" was the most outstanding performer of the series, winning three of the four games."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        117.0536784968685,
+        1591.92,
+        1290.8811969380656,
+        1809.3600000000001
+      ],
+      "text": "At Fort Worth, the Owls started in on the Frogs by winning a twelve-inning, 10-8 victory. The next day the Owls were again \"right.\" and TCU took the short end of a 7-3 score. Ables’ relief pitching in the first game and his splendid performance in the second game, coupled with terrific hitting by Tolle, Barnes, Grant, Furman, and Allnoch, gave Rice enthusiasts something to crow over."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        120.95603061934584,
+        1820.64,
+        1292.8323729993042,
+        2038.08
+      ],
+      "text": "In Houston, Captain Tolle pitched a 6-5 win over the luckless Frogs, although the hard-working Ables was called upon to stop a determined rally in the ninth. \"Diddy\" started the last game and was hit hard. Poor support and base hits gave the Purple and White a large lead, but a pinch hitter for Ables started a nine run rally, and Keith held the Frogs in check the remainder of the game."
+    }
+  ],
+  "raw_text": "<x_0.126><y_0.1164><x_0.7334><y_0.4672><class_Picture>\n\n<x_0.2109><y_0.4836>AUSTIN<x_0.2617><y_0.493><class_Caption>\n\n<x_0.5898><y_0.4828>DICKINSON<x_0.667><y_0.4922><class_Caption>\n\n<x_0.3496><y_0.5547>THE TCU SERIES<x_0.5029><y_0.5664><class_Section-header>\n\n<x_0.1289><y_0.5875>Beating the Horned Frogs was the most consistent thing the Owls did. The Blue and Grey turned in four victories in four attempts-a record-breaking performance for any modern Owl team. \"Diddly\" was the most outstanding performer of the series, winning three of the four games.<x_0.7305><y_0.6586><class_Text>\n\n<x_0.1279><y_0.6633>At Fort Worth, the Owls started in on the Frogs by winning a twelve-inning, 10-8 victory. The next day the Owls were again \"right.\" and TCU took the short end of a 7-3 score. Ables’ relief pitching in the first game and his splendid performance in the second game, coupled with terrific hitting by Tolle, Barnes, Grant, Furman, and Allnoch, gave Rice enthusiasts something to crow over.<x_0.7295><y_0.7539><class_Text>\n\n<x_0.1299><y_0.7586>In Houston, Captain Tolle pitched a 6-5 win over the luckless Frogs, although the hard-working Ables was called upon to stop a determined rally in the ninth. \"Diddy\" started the last game and was hit hard. Poor support and base hits gave the Purple and White a large lead, but a pinch hitter for Ables started a nine run rally, and Keith held the Frogs in check the remainder of the game.<x_0.7305><y_0.8492><class_Text>",
+  "elapsed_sec": 2.0445621609687805,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 251,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

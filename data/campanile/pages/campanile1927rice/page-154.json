@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        1075.5676274270197,
+        944.88,
+        1397.4719858791582,
+        1260.0
+      ],
+      "text": "A fast game on the courts, or a stroll that leads by the Art Museum or through Hermann Park, and another spring afternoon has passed."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        323.09180285132385,
+        855.12,
+        881.2544510522744,
+        1336.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        311.58128336727765,
+        1458.72,
+        1487.0199255940256,
+        2004.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.6084><y_0.3937>A fast game on the courts, or a stroll that leads by the Art Museum or through Hermann Park, and another spring afternoon has passed.<x_0.7734><y_0.525><class_Text>\n\n<x_0.2227><y_0.3563><x_0.5088><y_0.557><class_Picture>\n\n<x_0.2168><y_0.6078><x_0.8193><y_0.8352><class_Picture>",
+  "elapsed_sec": 1.2787851095199585,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 154,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

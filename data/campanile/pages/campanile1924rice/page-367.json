@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        300.9934939415538,
+        243.84,
+        1306.9390163934427,
+        331.92
+      ],
+      "text": "HOTEL BRAZOS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        406.8,
+        1396.4907997148969,
+        641.28
+      ],
+      "text": "THE note of genuine hospitality that exists between Hotel Brazos and its guests disproves the old theory that a man can have but one home. The Hotel Brazos is exquisitely appointed and favorable in price."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        665.52,
+        1402.343857448325,
+        781.92
+      ],
+      "text": "Brazos Court is known throughout the Southasone of the most beautiful outdoor dining places in the country."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.83273556664292,
+        806.16,
+        1398.4418189593728,
+        922.5600000000001
+      ],
+      "text": "We cordially invite all Rice students to make the Brazos their headquarters."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        861.1311190306486,
+        974.88,
+        1278.4541354240912,
+        1005.12
+      ],
+      "text": "HOTEL BRAzos"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        880.2511076265146,
+        1025.52,
+        1253.6761910192445,
+        1063.2
+      ],
+      "text": "HOWARD D. HUDSON,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.8028909479688,
+        1070.64,
+        1179.342357804704,
+        1083.84
+      ],
+      "text": "MANAGING DIRECTOR"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        655.4936906628653,
+        1308.72,
+        945.0249465431219,
+        1331.28
+      ],
+      "text": "COMPLIMENTS OF"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        205.78375481111902,
+        1543.2,
+        1394.7348823948682,
+        1595.52
+      ],
+      "text": "IMPERIAL SUGAR COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        607.6937191732003,
+        1700.64,
+        988.9228795438345,
+        1740.0
+      ],
+      "text": "\"First in Texas\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        624.8626885245901,
+        1908.72,
+        975.4608467569492,
+        1931.28
+      ],
+      "text": "MANUFACTURERS OF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.06039629365637,
+        1998.72,
+        1234.5562024233784,
+        2176.8
+      ],
+      "text": "IMPERIAL Brand Pure Cane Sugar,<br> A Texas-made Product made by Texas men, Standing unequalled in quality."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1371.71285531005,
+        2338.08,
+        1442.3397519600858,
+        2371.92
+      ],
+      "text": "[ 49]"
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1016>HOTEL BRAZOS<x_0.748><y_0.1383><class_Title>\n\n<x_0.1797><y_0.1695>THE note of genuine hospitality that exists between Hotel Brazos and its guests disproves the old theory that a man can have but one home. The Hotel Brazos is exquisitely appointed and favorable in price.<x_0.7939><y_0.2672><class_Text>\n\n<x_0.1807><y_0.2773>Brazos Court is known throughout the Southasone of the most beautiful outdoor dining places in the country.<x_0.7969><y_0.3258><class_Text>\n\n<x_0.1826><y_0.3359>We cordially invite all Rice students to make the Brazos their headquarters.<x_0.7949><y_0.3844><class_Text>\n\n<x_0.5195><y_0.4062>HOTEL BRAzos<x_0.7334><y_0.4188><class_Caption>\n\n<x_0.5293><y_0.4273>HOWARD D. HUDSON,<x_0.7207><y_0.443><class_Caption>\n\n<x_0.5752><y_0.4461>MANAGING DIRECTOR<x_0.6826><y_0.4516><class_Caption>\n\n<x_0.4141><y_0.5453>COMPLIMENTS OF<x_0.5625><y_0.5547><class_Section-header>\n\n<x_0.1836><y_0.643>IMPERIAL SUGAR COMPANY<x_0.793><y_0.6648><class_Section-header>\n\n<x_0.3896><y_0.7086>\"First in Texas\"<x_0.585><y_0.725><class_Text>\n\n<x_0.3984><y_0.7953>MANUFACTURERS OF<x_0.5781><y_0.8047><class_Section-header>\n\n<x_0.2637><y_0.8328>IMPERIAL Brand Pure Cane Sugar,<br> A Texas-made Product made by Texas men, Standing unequalled in quality.<x_0.7109><y_0.907><class_Text>\n\n<x_0.7812><y_0.9742>[ 49]<x_0.8174><y_0.9883><class_Page-footer>",
+  "elapsed_sec": 1.8003033101558685,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 367,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

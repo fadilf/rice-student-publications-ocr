@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        265.953706077348,
+        303.84,
+        574.6482298342542,
+        346.79999999999995
+      ],
+      "text": "_GET YOUR_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        264.00241325966846,
+        380.64,
+        829.8773303867404,
+        425.52000000000004
+      ],
+      "text": "_CLOTHING AT THE_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        437.4723447513813,
+        457.44,
+        620.3084817679558,
+        500.64000000000004
+      ],
+      "text": "_STORE_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        206.82953370165743,
+        581.28,
+        862.268791160221,
+        733.1999999999999
+      ],
+      "text": "Where Everything’s\nNew"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        262.0511204419889,
+        845.52,
+        803.3397480662983,
+        892.5600000000001
+      ],
+      "text": "\"Ask the Rice Men\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        932.9055911602211,
+        243.84,
+        1481.6091314917128,
+        920.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        378.3481723756906,
+        1001.2800000000001,
+        1317.70053480663,
+        1089.3600000000001
+      ],
+      "text": "GREEN & BRIDGES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        624.2110674033148,
+        1087.44,
+        1102.4729370165746,
+        1115.52
+      ],
+      "text": "312 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        970.9558011049724,
+        1453.2,
+        1409.2161679558012,
+        1490.6399999999999
+      ],
+      "text": "COMPLIMENTS OF"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1045.3000574585635,
+        1655.52,
+        1334.8719116022098,
+        1908.72
+      ],
+      "text": "Houston\nDrug\nCo."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.8310364640884,
+        1331.28,
+        770.9482872928178,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1266>_GET YOUR_<x_0.3594><y_0.1445><class_Caption>\n\n<x_0.2002><y_0.1586>_CLOTHING AT THE_<x_0.4902><y_0.1773><class_Caption>\n\n<x_0.2891><y_0.1906>_STORE_<x_0.3828><y_0.2086><class_Caption>\n\n<x_0.1709><y_0.2422>Where Everything’s\nNew<x_0.5068><y_0.3055><class_Caption>\n\n<x_0.1992><y_0.3523>\"Ask the Rice Men\"<x_0.4766><y_0.3719><class_Caption>\n\n<x_0.543><y_0.1016><x_0.8242><y_0.3836><class_Picture>\n\n<x_0.2588><y_0.4172>GREEN & BRIDGES<x_0.7402><y_0.4539><class_Caption>\n\n<x_0.3848><y_0.4531>312 MAIN STREET<x_0.6299><y_0.4648><class_Caption>\n\n<x_0.5625><y_0.6055>COMPLIMENTS OF<x_0.7871><y_0.6211><class_Caption>\n\n<x_0.6006><y_0.6898>Houston\nDrug\nCo.<x_0.749><y_0.7953><class_Caption>\n\n<x_0.1914><y_0.5547><x_0.46><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.3356443345546722,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 280,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

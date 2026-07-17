@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        670.3059052410902,
+        719.0918,
+        1077.8184587002097,
+        752.9998
+      ],
+      "text": "THE SEASON'S SCORES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        389.57503508036336,
+        832.6836,
+        1273.8969626834382,
+        913.8206
+      ],
+      "text": "January 18-19—At Houston.....Rice 33, Southwestern 14.<br> Rice 54, Southwestern 19."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        387.60637540181693,
+        966.8624,
+        1200.859688609364,
+        1006.5832
+      ],
+      "text": "January 24-25—At College Station.....Rice 18, A. & M. 14.<tbc>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        904.7732729559748,
+        1012.396,
+        1198.8910289308176,
+        1044.6086
+      ],
+      "text": "Rice 21, A. &M. 25."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        387.60637540181693,
+        1101.2834,
+        1335.319144654088,
+        1182.6626
+      ],
+      "text": "February 1-2—At Houston.....Rrice 16, Texas University 28.<br> Rice  25, Texas University 32."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        385.63771572327045,
+        1235.7044,
+        1173.8890510132776,
+        1315.1460000000002
+      ],
+      "text": "February 13-14—At Houston.....RICE 53, Baylor 20.<br> Rice   52, Baylor 21."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        383.66905604472396,
+        1369.8832,
+        1202.8283482879106,
+        1449.3248
+      ],
+      "text": "February 18-18—At Houston.....RCE 23, S. M. U. 32.<br> Rice \t35, S. M.U. 30."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.8972623340321,
+        1504.3042,
+        1331.5786912648496,
+        1583.7458000000001
+      ],
+      "text": "February 25-26—At Austin.....Rice 40, Texas University 36.<br> Rice\t31, Texas University 27."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.8972623340321,
+        1657.6168,
+        1193.1819158630328,
+        1737.0584
+      ],
+      "text": "March 1-2— At Houston.....Rice 27, A. & m. 26.<br> Rice 29, A. &m. 21."
+    }
+  ],
+  "raw_text": "<x_0.4102><y_0.2969>THE SEASON'S SCORES<x_0.6172><y_0.3109><class_Section-header>\n\n<x_0.2676><y_0.3438>January 18-19—At Houston.....Rice 33, Southwestern 14.<br> Rice 54, Southwestern 19.<x_0.7168><y_0.3773><class_Text>\n\n<x_0.2666><y_0.3992>January 24-25—At College Station.....Rice 18, A. & M. 14.<tbc><x_0.6797><y_0.4156><class_Text>\n\n<x_0.5293><y_0.418>Rice 21, A. &M. 25.<x_0.6787><y_0.4313><class_Text>\n\n<x_0.2666><y_0.4547>February 1-2—At Houston.....Rrice 16, Texas University 28.<br> Rice  25, Texas University 32.<x_0.748><y_0.4883><class_Text>\n\n<x_0.2656><y_0.5102>February 13-14—At Houston.....RICE 53, Baylor 20.<br> Rice   52, Baylor 21.<x_0.666><y_0.543><class_Text>\n\n<x_0.2646><y_0.5656>February 18-18—At Houston.....RCE 23, S. M. U. 32.<br> Rice \t35, S. M.U. 30.<x_0.6807><y_0.5984><class_Text>\n\n<x_0.2637><y_0.6211>February 25-26—At Austin.....Rice 40, Texas University 36.<br> Rice\t31, Texas University 27.<x_0.7461><y_0.6539><class_Text>\n\n<x_0.2637><y_0.6844>March 1-2— At Houston.....Rice 27, A. & m. 26.<br> Rice 29, A. &m. 21.<x_0.6758><y_0.7172><class_Text>",
+  "elapsed_sec": 7.277554035186768,
+  "image_size": [
+    1693,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 196,
+  "render_size": [
+    1693,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.72",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

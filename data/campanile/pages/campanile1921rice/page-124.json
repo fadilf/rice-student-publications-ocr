@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.50375541401274,
+        343.2,
+        961.9773146496817,
+        2100.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.7228127388535,
+        543.84,
+        1369.3669095541402,
+        592.5600000000001
+      ],
+      "text": "MORGAN, EDINA REBECCA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1001.95570955414,
+        708.72,
+        1340.8944917197455,
+        757.4399999999999
+      ],
+      "text": "MORRIS, MILDRED LOUISE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1157.9689579617834,
+        815.52,
+        1396.0841783439494,
+        862.56
+      ],
+      "text": "MORRISON, LEONA Simpson, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1039.9839388535033,
+        980.6400000000001,
+        1358.0559490445858,
+        1027.44
+      ],
+      "text": "MUCKELROY, ARNOLD A. Nacogdoches, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.0055439490446,
+        1106.1599999999999,
+        1360.0061146496816,
+        1153.2
+      ],
+      "text": "MUTERSBAUGH, WALTER G. Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1091.4683108280253,
+        1211.2800000000002,
+        1394.1340127388535,
+        1258.08
+      ],
+      "text": "NEWMAN, ROBERT LEE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1051.4899159235667,
+        1336.8000000000002,
+        1344.599806369427,
+        1383.84
+      ],
+      "text": "OWEN, MARTHA IRMA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        998.0553783439491,
+        1501.92,
+        1333.2888458598725,
+        1548.72
+      ],
+      "text": "PAYNE, FRANCES GORDON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1053.2450649681527,
+        1608.72,
+        1396.0841783439494,
+        1655.52
+      ],
+      "text": "PEDDIE, THOMAS HOLMAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.0055439490446,
+        1850.64,
+        1327.6333656050956,
+        1899.36
+      ],
+      "text": "PENIX, HENRY BENNETT Mineral Wells, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1141.002517197452,
+        1955.52,
+        1396.0841783439494,
+        2004.48
+      ],
+      "text": "PERKINS, MYRTLE Rosenberg, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.143><x_0.5684><y_0.875><class_Picture>\n\n<x_0.6016><y_0.2266>MORGAN, EDINA REBECCA Houston, Texas<x_0.7773><y_0.2469><class_Caption>\n\n<x_0.5889><y_0.2953>MORRIS, MILDRED LOUISE Houston, Texas<x_0.7627><y_0.3156><class_Caption>\n\n<x_0.6689><y_0.3398>MORRISON, LEONA Simpson, Texas<x_0.791><y_0.3594><class_Caption>\n\n<x_0.6084><y_0.4086>MUCKELROY, ARNOLD A. Nacogdoches, Texas<x_0.7715><y_0.4281><class_Caption>\n\n<x_0.5879><y_0.4609>MUTERSBAUGH, WALTER G. Lake Charles, Louisiana<x_0.7725><y_0.4805><class_Caption>\n\n<x_0.6348><y_0.5047>NEWMAN, ROBERT LEE Houston, Texas<x_0.79><y_0.5242><class_Caption>\n\n<x_0.6143><y_0.557>OWEN, MARTHA IRMA Houston, Texas<x_0.7646><y_0.5766><class_Caption>\n\n<x_0.5869><y_0.6258>PAYNE, FRANCES GORDON Houston, Texas<x_0.7588><y_0.6453><class_Caption>\n\n<x_0.6152><y_0.6703>PEDDIE, THOMAS HOLMAN Houston, Texas<x_0.791><y_0.6898><class_Caption>\n\n<x_0.5879><y_0.7711>PENIX, HENRY BENNETT Mineral Wells, Texas<x_0.7559><y_0.7914><class_Caption>\n\n<x_0.6602><y_0.8148>PERKINS, MYRTLE Rosenberg, Texas<x_0.791><y_0.8352><class_Caption>",
+  "elapsed_sec": 1.1153846085071564,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 124,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

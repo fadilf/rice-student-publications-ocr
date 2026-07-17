@@ -1,0 +1,79 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        291.28063377345376,
+        94.77600000000001,
+        1587.9604391938844,
+        169.22400000000002
+      ],
+      "text": "The 1926 Campanile"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        785.7135455177206,
+        445.632,
+        1185.764469770674,
+        495.0
+      ],
+      "text": "REQUIESCAT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        513.292808895066,
+        536.184,
+        1372.168895066018,
+        752.928
+      ],
+      "text": "The curtain drops slowly, sadly, on an eventful year, and sleep, beautiful sleep.... even he who knits up the ravelled sleeve of care...sleep unsolicited, comes over us."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        511.36226824183467,
+        785.928,
+        1376.458985406532,
+        1181.9279999999999
+      ],
+      "text": "\"To sleep...perchance to dream...aye, there's the rub\"...\"When is the Campanile coming out?\"...Gray hairs...circled eyes, heavy lids...Ah, come sleep...nice pretty...soothing...beautiful...sweet...sleep... Amen."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        364.64117859624747,
+        1301.52,
+        1518.8899847116054,
+        2008.776
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.0359>The 1926 Campanile<x_0.8076><y_0.0641><class_Title>\n\n<x_0.4336><y_0.1688>REQUIESCAT<x_0.6201><y_0.1875><class_Section-header>\n\n<x_0.3066><y_0.2031>The curtain drops slowly, sadly, on an eventful year, and sleep, beautiful sleep.... even he who knits up the ravelled sleeve of care...sleep unsolicited, comes over us.<x_0.707><y_0.2852><class_Text>\n\n<x_0.3057><y_0.2977>\"To sleep...perchance to dream...aye, there's the rub\"...\"When is the Campanile coming out?\"...Gray hairs...circled eyes, heavy lids...Ah, come sleep...nice pretty...soothing...beautiful...sweet...sleep... Amen.<x_0.709><y_0.4477><class_Text>\n\n<x_0.2373><y_0.493><x_0.7754><y_0.7609><class_Picture>",
+  "elapsed_sec": 3.4620630741119385,
+  "image_size": [
+    1855,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 344,
+  "render_size": [
+    1855,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        869.7439315682282,
+        236.16,
+        944.0745743380855,
+        283.2
+      ],
+      "text": "'27"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        323.09180285132385,
+        318.72,
+        1498.530445078072,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        401.1292230821453,
+        901.9200000000001,
+        795.4132887983707,
+        928.0799999999999
+      ],
+      "text": "FLIZABETH DANA GOMPERTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        540.2309246435846,
+        937.44,
+        650.6538742701969,
+        961.92
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        351.5754612355737,
+        973.2,
+        873.6458025797691,
+        1021.9200000000001
+      ],
+      "text": "Candidate for B.A. Degree; Y.W.C.A.; Cranmer Club."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1115.561805295316,
+        905.5200000000001,
+        1344.2114465716224,
+        930.0
+      ],
+      "text": "HAZEL GOODWIN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1172.7242156143925,
+        939.36,
+        1283.1471652410048,
+        963.84
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        957.5360293279023,
+        976.8,
+        1506.1390935505772,
+        1025.52
+      ],
+      "text": "Candidate for B. A. Degree; P.A.L.S. '24-'27; Y.W. C.A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        429.6128814663951,
+        1374.48,
+        766.9296304141208,
+        1400.64
+      ],
+      "text": "FRANK EDMOND GORDON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        538.279989137814,
+        1410.0,
+        646.9470968092328,
+        1432.56
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.62452572980317,
+        1445.52,
+        667.8221067209776,
+        1473.84
+      ],
+      "text": "Candidate for B.a. Degree."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1047.08396904277,
+        1351.92,
+        1405.0806343516633,
+        1378.0800000000002
+      ],
+      "text": "HAZEL CATHERINE GREEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1170.7732801086217,
+        1385.52,
+        1279.4403877800407,
+        1411.92
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        953.6341583163612,
+        1423.1999999999998,
+        1504.1881580448064,
+        1471.9199999999998
+      ],
+      "text": "Candidate for B. a. Degree; Y. W.C.A. '24+'27; Glee Club."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        321.1408673455533,
+        1563.84,
+        1500.4813805838426,
+        2034.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.5029><y_0.0984>'27<x_0.541><y_0.118><class_Caption>\n\n<x_0.2227><y_0.1328><x_0.8252><y_0.3383><class_Picture>\n\n<x_0.2627><y_0.3758>FLIZABETH DANA GOMPERTS<x_0.4648><y_0.3867><class_Section-header>\n\n<x_0.334><y_0.3906>_Houston_<x_0.3906><y_0.4008><class_Text>\n\n<x_0.2373><y_0.4055>Candidate for B.A. Degree; Y.W.C.A.; Cranmer Club.<x_0.5049><y_0.4258><class_Text>\n\n<x_0.6289><y_0.3773>HAZEL GOODWIN<x_0.7461><y_0.3875><class_Section-header>\n\n<x_0.6582><y_0.3914>_Houston_<x_0.7148><y_0.4016><class_Text>\n\n<x_0.5479><y_0.407>Candidate for B. A. Degree; P.A.L.S. '24-'27; Y.W. C.A.<x_0.8291><y_0.4273><class_Text>\n\n<x_0.2773><y_0.5727>FRANK EDMOND GORDON<x_0.4502><y_0.5836><class_Section-header>\n\n<x_0.333><y_0.5875>_Houston_<x_0.3887><y_0.5969><class_Text>\n\n<x_0.2363><y_0.6023>Candidate for B.a. Degree.<x_0.3994><y_0.6141><class_Text>\n\n<x_0.5938><y_0.5633>HAZEL CATHERINE GREEN<x_0.7773><y_0.5742><class_Section-header>\n\n<x_0.6572><y_0.5773>_Houston_<x_0.7129><y_0.5883><class_Text>\n\n<x_0.5459><y_0.593>Candidate for B. a. Degree; Y. W.C.A. '24+'27; Glee Club.<x_0.8281><y_0.6133><class_Text>\n\n<x_0.2217><y_0.6516><x_0.8262><y_0.8477><class_Picture>",
+  "elapsed_sec": 1.2853939235210419,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 68,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

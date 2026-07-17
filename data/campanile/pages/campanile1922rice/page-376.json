@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        225.39065201465206,
+        335.52000000000004,
+        1394.8961758241758,
+        650.64
+      ],
+      "text": "# Classy Shoes for College Men"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.3944615384615,
+        1535.52,
+        1261.4836043956043,
+        1710.0
+      ],
+      "text": "**BOSTONIANS**<br> Famous Shoes for Men."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.44017582417584,
+        1904.8799999999999,
+        1396.846652014652,
+        2077.44
+      ],
+      "text": "TUFFLY & SCOGGING SHOE COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        341.44398534798535,
+        2079.3599999999997,
+        604.3681758241758,
+        2113.2
+      ],
+      "text": "524 Main St."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        749.0935091575093,
+        2081.2799999999997,
+        1263.4340805860804,
+        2114.88
+      ],
+      "text": "Ground Floor, Rice Hotel"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1265.3845567765568,
+        1995.1200000000001,
+        1392.9456996336996,
+        2100.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1398># Classy Shoes for College Men<x_0.8047><y_0.2711><class_Title>\n\n<x_0.2656><y_0.6398>**BOSTONIANS**<br> Famous Shoes for Men.<x_0.7363><y_0.7125><class_Text>\n\n<x_0.2041><y_0.7937>TUFFLY & SCOGGING SHOE COMPANY<x_0.8057><y_0.8656><class_Text>\n\n<x_0.2646><y_0.8664>524 Main St.<x_0.3994><y_0.8805><class_Text>\n\n<x_0.4736><y_0.8672>Ground Floor, Rice Hotel<x_0.7373><y_0.8812><class_Text>\n\n<x_0.7383><y_0.8313><x_0.8037><y_0.875><class_Picture>",
+  "elapsed_sec": 1.4213359355926514,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 376,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

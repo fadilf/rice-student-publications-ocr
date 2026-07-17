@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        331.7146876404495,
+        76.8,
+        1455.473015730337,
+        151.92
+      ],
+      "text": "The 1926 Campaigns"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.94597752808994,
+        221.28,
+        1474.3908494382022,
+        701.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        680.2318921348315,
+        729.36,
+        1108.7110741573033,
+        746.16
+      ],
+      "text": "HOCHULI CHARGES THE PIRATE LINE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        312.6018247191011,
+        843.84,
+        1480.2417258426967,
+        1321.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        703.0503101123595,
+        1348.08,
+        1093.498795505618,
+        1364.8799999999999
+      ],
+      "text": "TEXAS AGGIES GAIN AROUND END"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        316.50240898876405,
+        1441.92,
+        1481.9969887640448,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        697.3944629213483,
+        1989.36,
+        1089.7932404494381,
+        2004.48
+      ],
+      "text": "UNDERWOOD NAILS BAYLOR BACK"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.032>The 1926 Campaigns<x_0.8184><y_0.0633><class_Title>\n\n<x_0.2295><y_0.0922><x_0.8281><y_0.2922><class_Picture>\n\n<x_0.4209><y_0.3039>HOCHULI CHARGES THE PIRATE LINE<x_0.6406><y_0.3109><class_Caption>\n\n<x_0.2324><y_0.3516><x_0.8311><y_0.5508><class_Picture>\n\n<x_0.4326><y_0.5617>TEXAS AGGIES GAIN AROUND END<x_0.6328><y_0.5687><class_Caption>\n\n<x_0.2344><y_0.6008><x_0.832><y_0.8156><class_Picture>\n\n<x_0.4297><y_0.8289>UNDERWOOD NAILS BAYLOR BACK<x_0.6309><y_0.8352><class_Caption>",
+  "elapsed_sec": 1.7346858978271484,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 264,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

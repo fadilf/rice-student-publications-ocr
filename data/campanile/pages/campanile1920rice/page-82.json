@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        251.69559883381925,
+        361.91999999999996,
+        855.4860034985422,
+        2105.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1085.807860058309,
+        566.16,
+        1398.2342903790088,
+        584.88
+      ],
+      "text": "MARIDN RANDALL RANDLETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1142.94952303207,
+        592.5600000000001,
+        1299.16273819242,
+        611.28
+      ],
+      "text": "Lancaster, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        927.8394402332362,
+        808.08,
+        1196.3857539358603,
+        825.12
+      ],
+      "text": "GEORGE DEWEY REEVES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        986.9313306122449,
+        834.48,
+        1106.8703160349855,
+        851.2800000000001
+      ],
+      "text": "Jonah, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1085.807860058309,
+        1031.28,
+        1321.9803988338192,
+        1048.08
+      ],
+      "text": "HELEN MARIE RONEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1144.8997504373176,
+        1057.44,
+        1287.6563965014577,
+        1074.48
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        927.8394402332362,
+        1273.1999999999998,
+        1226.8093014577262,
+        1290.0
+      ],
+      "text": "CHARLES FREDERICK RODS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        988.6865352769679,
+        1297.4399999999998,
+        1129.687976676385,
+        1316.16
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1084.0526553935858,
+        1494.48,
+        1314.3745119533528,
+        1513.1999999999998
+      ],
+      "text": "VOLNEY JAMES ROSE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1142.94952303207,
+        1520.64,
+        1261.1333037900874,
+        1539.36
+      ],
+      "text": "Edna, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1508><x_0.5264><y_0.8773><class_Picture>\n\n<x_0.6445><y_0.2359>MARIDN RANDALL RANDLETT<x_0.8047><y_0.2437><class_Section-header>\n\n<x_0.6738><y_0.2469>Lancaster, Texas<x_0.7539><y_0.2547><class_Text>\n\n<x_0.5635><y_0.3367>GEORGE DEWEY REEVES<x_0.7012><y_0.3438><class_Section-header>\n\n<x_0.5938><y_0.3477>Jonah, Texas<x_0.6553><y_0.3547><class_Text>\n\n<x_0.6445><y_0.4297>HELEN MARIE RONEY<x_0.7656><y_0.4367><class_Section-header>\n\n<x_0.6748><y_0.4406>Houston, Texas<x_0.748><y_0.4477><class_Text>\n\n<x_0.5635><y_0.5305>CHARLES FREDERICK RODS<x_0.7168><y_0.5375><class_Section-header>\n\n<x_0.5947><y_0.5406>Houston, Texas<x_0.667><y_0.5484><class_Text>\n\n<x_0.6436><y_0.6227>VOLNEY JAMES ROSE<x_0.7617><y_0.6305><class_Section-header>\n\n<x_0.6738><y_0.6336>Edna, Texas<x_0.7344><y_0.6414><class_Text>",
+  "elapsed_sec": 1.0024262070655823,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 82,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

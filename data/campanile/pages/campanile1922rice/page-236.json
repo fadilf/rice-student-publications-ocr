@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.7533186813187,
+        311.28000000000003,
+        838.6203663003663,
+        1170.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        408.15027106227114,
+        1436.16,
+        713.0096996336996,
+        1516.8
+      ],
+      "text": "ALEXANDER, MILLER DECatur, Ga."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.45922344322344,
+        1535.52,
+        825.3571282051283,
+        2088.72
+      ],
+      "text": "The towering guard served as a stumbling block in the path of many fleet footed opponents. Advancing dribblers bade goodbye to the ball when they saw him firmly planted before his own goal with his eyes fixed on the sphere. Alexander had been previously used as a center, but his real ability came out in the new position and his tenacity was rewarded by a successful year. A three-letter man, Aleck’s absence from the court next season will be a loss to the team."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1044.3956043956043,
+        320.64,
+        1251.926271062271,
+        405.12
+      ],
+      "text": "WILLIIS, NOEL Hydro, Okla."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        890.1129377289378,
+        418.08,
+        1410.10989010989,
+        1102.56
+      ],
+      "text": "Captain elect, one of the strong- est, most dependable defensive men in the Conference, Willis set the pace for hard fighting and brilliant playing. One of his notable feats of the season was the holding of Keen, the tall center from A. & M., to one goal per game. He was a valuable man at the forward posi- tion, and started the season as cen- ter, giving a remarkable all-around performance. His driving tactics and dependability mark him as a conscientious leader, and in his steadiness and surety he will form the bulwark of a fighting team in '23."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        894.0138901098902,
+        1263.84,
+        1390.9952234432235,
+        2081.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1297><x_0.5195><y_0.4875><class_Picture>\n\n<x_0.2988><y_0.5984>ALEXANDER, MILLER DECatur, Ga.<x_0.4551><y_0.632><class_Section-header>\n\n<x_0.2441><y_0.6398>The towering guard served as a stumbling block in the path of many fleet footed opponents. Advancing dribblers bade goodbye to the ball when they saw him firmly planted before his own goal with his eyes fixed on the sphere. Alexander had been previously used as a center, but his real ability came out in the new position and his tenacity was rewarded by a successful year. A three-letter man, Aleck’s absence from the court next season will be a loss to the team.<x_0.5127><y_0.8703><class_Text>\n\n<x_0.625><y_0.1336>WILLIIS, NOEL Hydro, Okla.<x_0.7314><y_0.1688><class_Section-header>\n\n<x_0.5459><y_0.1742>Captain elect, one of the strong- est, most dependable defensive men in the Conference, Willis set the pace for hard fighting and brilliant playing. One of his notable feats of the season was the holding of Keen, the tall center from A. & M., to one goal per game. He was a valuable man at the forward posi- tion, and started the season as cen- ter, giving a remarkable all-around performance. His driving tactics and dependability mark him as a conscientious leader, and in his steadiness and surety he will form the bulwark of a fighting team in '23.<x_0.8125><y_0.4594><class_Text>\n\n<x_0.5479><y_0.5266><x_0.8027><y_0.8672><class_Picture>",
+  "elapsed_sec": 1.73072350025177,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 236,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

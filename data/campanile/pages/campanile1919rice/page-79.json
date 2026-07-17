@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        195.6211525423729,
+        254.88,
+        1468.085242937853,
+        474.47999999999996
+      ],
+      "text": "SOLGORAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        119.34743502824857,
+        133.2,
+        1546.309694915254,
+        2255.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1062>SOLGORAS<x_0.8271><y_0.1977><class_Caption>\n\n<x_0.1357><y_0.0555><x_0.8672><y_0.9398><class_Picture>",
+  "elapsed_sec": 1.343493640422821,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

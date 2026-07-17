@@ -1,0 +1,128 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.51462857142857,
+        258.72,
+        1447.9261714285713,
+        862.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        384.90411428571423,
+        894.4799999999999,
+        462.93840000000006,
+        909.36
+      ],
+      "text": "OWENS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        662.9012571428572,
+        896.16,
+        781.1231999999999,
+        911.28
+      ],
+      "text": "MCCARTHY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        965.8693714285714,
+        894.4799999999999,
+        1030.6378285714284,
+        907.4399999999999
+      ],
+      "text": "WARD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1236.4532571428572,
+        894.4799999999999,
+        1343.1651428571429,
+        909.36
+      ],
+      "text": "STOPPELL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        535.3152,
+        1140.0,
+        1152.5664000000002,
+        1166.16
+      ],
+      "text": "OFFICERS OF THE FRESHMAN CLASS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        411.43577142857134,
+        1218.72,
+        1293.6133714285713,
+        1250.64
+      ],
+      "text": "JOE Owens.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.68000000000006,
+        1276.8000000000002,
+        1295.5642285714287,
+        1306.8
+      ],
+      "text": "MARGARET McCARTY.....I've-President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        411.43577142857134,
+        1336.8000000000002,
+        1291.6625142857145,
+        1370.64
+      ],
+      "text": "CHARLES WARD.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        413.38662857142856,
+        1396.8,
+        1293.6133714285713,
+        1430.6399999999999
+      ],
+      "text": "JOE STOPPEL.....Treasurer"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1078><x_0.8047><y_0.3594><class_Picture>\n\n<x_0.2598><y_0.3727>OWENS<x_0.2998><y_0.3789><class_Caption>\n\n<x_0.4023><y_0.3734>MCCARTHY<x_0.4629><y_0.3797><class_Caption>\n\n<x_0.5576><y_0.3727>WARD<x_0.5908><y_0.3781><class_Caption>\n\n<x_0.6963><y_0.3727>STOPPELL<x_0.751><y_0.3789><class_Caption>\n\n<x_0.3369><y_0.475>OFFICERS OF THE FRESHMAN CLASS<x_0.6533><y_0.4859><class_Section-header>\n\n<x_0.2734><y_0.5078>JOE Owens.....President<x_0.7256><y_0.5211><class_List-item>\n\n<x_0.2725><y_0.532>MARGARET McCARTY.....I've-President<x_0.7266><y_0.5445><class_List-item>\n\n<x_0.2734><y_0.557>CHARLES WARD.....Secretary<x_0.7246><y_0.5711><class_List-item>\n\n<x_0.2744><y_0.582>JOE STOPPEL.....Treasurer<x_0.7256><y_0.5961><class_List-item>",
+  "elapsed_sec": 1.1786860823631287,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.60",
+  "page": 90,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

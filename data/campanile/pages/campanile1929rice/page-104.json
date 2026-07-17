@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        353.7229829584185,
+        268.08,
+        915.7988166325833,
+        2028.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        971.0114028629856,
+        326.15999999999997,
+        1218.7851997273347,
+        397.44
+      ],
+      "text": "RAYMOND STONE Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1171.1814151329243,
+        446.16,
+        1449.3904185412405,
+        519.36
+      ],
+      "text": "THEODORE STRONG Geneva, Ohio."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        972.9623776414451,
+        609.36,
+        1256.8292079072937,
+        680.6400000000001
+      ],
+      "text": "MARGARET STUART Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1173.1323899113836,
+        727.4399999999999,
+        1456.9992201772325,
+        798.7199999999999
+      ],
+      "text": "J. T. SWANSON, JR. Navasota"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        974.9133524199046,
+        892.5600000000001,
+        1329.2103721881392,
+        963.84
+      ],
+      "text": "OSCAR CICERO TALBERT Waco"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1174.8882672119973,
+        1012.56,
+        1441.781616905249,
+        1083.84
+      ],
+      "text": "JAMES U. TEAGUE West Columbia"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        974.9133524199046,
+        1177.44,
+        1216.834224948875,
+        1245.1200000000001
+      ],
+      "text": "MITTE TINSLEY Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1176.8392419904567,
+        1295.52,
+        1443.537494205862,
+        1364.8799999999999
+      ],
+      "text": "MARY E. TISDALE Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        974.9133524199046,
+        1460.64,
+        1243.5625794137695,
+        1530.0
+      ],
+      "text": "MARCARET TOLER Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1178.7902167689163,
+        1578.72,
+        1495.0432283571918,
+        1648.08
+      ],
+      "text": "THOMAS J. VAN ZANT Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        972.9623776414451,
+        1743.8400000000001,
+        1247.2694314928428,
+        1813.1999999999998
+      ],
+      "text": "CATHRYN WALKER Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1174.8882672119973,
+        1861.92,
+        1451.146295841854,
+        1929.36
+      ],
+      "text": "DOROTHY WALKER Houston"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.1117><x_0.5283><y_0.8453><class_Picture>\n\n<x_0.5566><y_0.1359>RAYMOND STONE Houston<x_0.6836><y_0.1656><class_Caption>\n\n<x_0.6592><y_0.1859>THEODORE STRONG Geneva, Ohio.<x_0.8018><y_0.2164><class_Caption>\n\n<x_0.5576><y_0.2539>MARGARET STUART Houston<x_0.7031><y_0.2836><class_Caption>\n\n<x_0.6602><y_0.3031>J. T. SWANSON, JR. Navasota<x_0.8057><y_0.3328><class_Caption>\n\n<x_0.5586><y_0.3719>OSCAR CICERO TALBERT Waco<x_0.7402><y_0.4016><class_Caption>\n\n<x_0.6611><y_0.4219>JAMES U. TEAGUE West Columbia<x_0.7979><y_0.4516><class_Caption>\n\n<x_0.5586><y_0.4906>MITTE TINSLEY Houston<x_0.6826><y_0.5188><class_Caption>\n\n<x_0.6621><y_0.5398>MARY E. TISDALE Houston<x_0.7988><y_0.5687><class_Caption>\n\n<x_0.5586><y_0.6086>MARCARET TOLER Houston<x_0.6963><y_0.6375><class_Caption>\n\n<x_0.6631><y_0.6578>THOMAS J. VAN ZANT Houston<x_0.8252><y_0.6867><class_Caption>\n\n<x_0.5576><y_0.7266>CATHRYN WALKER Houston<x_0.6982><y_0.7555><class_Caption>\n\n<x_0.6611><y_0.7758>DOROTHY WALKER Houston<x_0.8027><y_0.8039><class_Caption>",
+  "elapsed_sec": 1.4887397587299347,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 104,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

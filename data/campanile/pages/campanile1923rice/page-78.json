@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.6208359550562,
+        264.48,
+        1451.5724314606744,
+        791.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        459.263793258427,
+        864.48,
+        727.8190202247191,
+        930.0
+      ],
+      "text": "GORDON ROY BEALL<br> Trinity, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        444.05151460674165,
+        990.0,
+        760.1938696629212,
+        1053.84
+      ],
+      "text": "CHARLIE G. BECKENBACH Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        480.32694831460685,
+        1113.84,
+        750.6374382022473,
+        1177.44
+      ],
+      "text": "NORMA LEONE BEMUS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        489.6883505617978,
+        1235.52,
+        716.5073258426966,
+        1301.28
+      ],
+      "text": "LOUIE LEE Berry Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.1643775280899,
+        1361.2800000000002,
+        743.0312988764045,
+        1425.12
+      ],
+      "text": "MARY SEMMES BINYON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        451.6576539325843,
+        1485.1200000000001,
+        756.4883146067416,
+        1548.72
+      ],
+      "text": "GEORGE WESLEY Brown Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        977.2613842696632,
+        866.16,
+        1264.9294741573033,
+        931.92
+      ],
+      "text": "ROGER MILTON BROWN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        944.8865348314606,
+        988.08,
+        1291.6484764044944,
+        1055.52
+      ],
+      "text": "THEODORE ST. JOHN BROWN Texas City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.274831460674,
+        1111.92,
+        1238.2104719101123,
+        1179.36
+      ],
+      "text": "ELIZABETH BUHLER Victoria, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        931.6245483146067,
+        1237.4399999999998,
+        1302.9601707865168,
+        1303.2
+      ],
+      "text": "FOWARD Maxwell Campbell Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.817815730337,
+        1359.3600000000001,
+        1249.7171955056178,
+        1423.1999999999998
+      ],
+      "text": "HAZEL Bell CANNA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        927.9189932584271,
+        1483.2,
+        1314.4668943820222,
+        1546.8
+      ],
+      "text": "CHESTER LAWSON CANTERBURY Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.83311460674156,
+        1610.64,
+        1455.473015730337,
+        2145.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1102><x_0.8164><y_0.3297><class_Picture>\n\n<x_0.3076><y_0.3602>GORDON ROY BEALL<br> Trinity, Texas<x_0.4453><y_0.3875><class_Caption>\n\n<x_0.2998><y_0.4125>CHARLIE G. BECKENBACH Dallas, Texas<x_0.4619><y_0.4391><class_Caption>\n\n<x_0.3184><y_0.4641>NORMA LEONE BEMUS Houston, Texas<x_0.457><y_0.4906><class_Caption>\n\n<x_0.3232><y_0.5148>LOUIE LEE Berry Houston, Texas<x_0.4395><y_0.5422><class_Caption>\n\n<x_0.3096><y_0.5672>MARY SEMMES BINYON Houston, Texas<x_0.4531><y_0.5938><class_Caption>\n\n<x_0.3037><y_0.6188>GEORGE WESLEY Brown Houston, Texas<x_0.46><y_0.6453><class_Caption>\n\n<x_0.5732><y_0.3609>ROGER MILTON BROWN Houston, Texas<x_0.7207><y_0.3883><class_Caption>\n\n<x_0.5566><y_0.4117>THEODORE ST. JOHN BROWN Texas City, Texas<x_0.7344><y_0.4398><class_Caption>\n\n<x_0.585><y_0.4633>ELIZABETH BUHLER Victoria, Texas<x_0.707><y_0.4914><class_Caption>\n\n<x_0.5498><y_0.5156>FOWARD Maxwell Campbell Temple, Texas<x_0.7402><y_0.543><class_Caption>\n\n<x_0.5781><y_0.5664>HAZEL Bell CANNA Houston, Texas<x_0.7129><y_0.593><class_Caption>\n\n<x_0.5479><y_0.618>CHESTER LAWSON CANTERBURY Houston, Texas<x_0.7461><y_0.6445><class_Caption>\n\n<x_0.2197><y_0.6711><x_0.8184><y_0.8938><class_Picture>",
+  "elapsed_sec": 1.048909068107605,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 78,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

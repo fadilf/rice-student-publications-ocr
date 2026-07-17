@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        497.33230344827587,
+        318.72,
+        1457.3684965517243,
+        399.35999999999996
+      ],
+      "text": "INTERURBAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.447227586207,
+        468.72,
+        1116.3517793103447,
+        496.79999999999995
+      ],
+      "text": "TO AND FROM"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        573.4172689655172,
+        568.08,
+        1383.234427586207,
+        648.7199999999999
+      ],
+      "text": "GALVESTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        680.1313103448277,
+        764.88,
+        1272.6185931034483,
+        793.2
+      ],
+      "text": "EVERY HOUR - ON THE HOUR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        466.70322758620694,
+        941.28,
+        1487.997572413793,
+        973.2
+      ],
+      "text": "GALVESTON-HOUSTON ELECTRIC RAILWAY CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        756.4113655172414,
+        1012.56,
+        1200.2403310344828,
+        1044.48
+      ],
+      "text": "JEFF L. ALEXANDER, Manager"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        889.6576,
+        1072.56,
+        1065.0432,
+        1096.8
+      ],
+      "text": "Fairfax 7171"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        405.83525517241384,
+        1286.16,
+        1560.3758344827584,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        480.16441379310345,
+        1983.84,
+        1480.389075862069,
+        2017.44
+      ],
+      "text": "Fashion’s Path Leads To MUNN’S The Store Of Youth"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        611.6548413793104,
+        2051.28,
+        1367.8223448275862,
+        2176.8
+      ],
+      "text": "No Munncompany"
+    }
+  ],
+  "raw_text": "<x_0.3018><y_0.1328>INTERURBAN<x_0.7939><y_0.1664><class_Title>\n\n<x_0.4746><y_0.1953>TO AND FROM<x_0.6191><y_0.207><class_Text>\n\n<x_0.3408><y_0.2367>GALVESTON<x_0.7559><y_0.2703><class_Title>\n\n<x_0.3955><y_0.3187>EVERY HOUR - ON THE HOUR<x_0.6992><y_0.3305><class_Text>\n\n<x_0.2861><y_0.3922>GALVESTON-HOUSTON ELECTRIC RAILWAY CO.<x_0.8096><y_0.4055><class_Text>\n\n<x_0.4346><y_0.4219>JEFF L. ALEXANDER, Manager<x_0.6621><y_0.4352><class_Text>\n\n<x_0.5029><y_0.4469>Fairfax 7171<x_0.5928><y_0.457><class_Text>\n\n<x_0.2549><y_0.5359><x_0.8467><y_0.8156><class_Picture>\n\n<x_0.293><y_0.8266>Fashion’s Path Leads To MUNN’S The Store Of Youth<x_0.8057><y_0.8406><class_Caption>\n\n<x_0.3604><y_0.8547>No Munncompany<x_0.748><y_0.907><class_Caption>",
+  "elapsed_sec": 1.8269026279449463,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 334,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

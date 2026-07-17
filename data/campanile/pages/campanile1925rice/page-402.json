@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        653.6631312011372,
+        637.44,
+        1009.7702481876332,
+        671.28
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        432.7051007818053,
+        948.7199999999999,
+        1251.7904739161336,
+        1055.52
+      ],
+      "text": "John Henry Kirby"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        221.30306638237386,
+        2296.7999999999997,
+        291.90042473347546,
+        2326.8
+      ],
+      "text": "[66]"
+    }
+  ],
+  "raw_text": "<x_0.4121><y_0.2656>Compliments of<x_0.5947><y_0.2797><class_Title>\n\n<x_0.2988><y_0.3953>John Henry Kirby<x_0.7188><y_0.4398><class_Caption>\n\n<x_0.1904><y_0.957>[66]<x_0.2266><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 2.310500204563141,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 402,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

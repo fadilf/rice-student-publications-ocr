@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        248.21122344322345,
+        420.0,
+        1297.7624615384618,
+        470.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.2607472527472,
+        481.92,
+        1430.9799853479856,
+        1031.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.37541391941386,
+        1046.16,
+        802.5365567765567,
+        1183.2
+      ],
+      "text": "WHEN YOU WALK UP A BLOCK FROM EAGLE ST. AND CATCH A SWELL RIDE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        939.6550329670331,
+        1059.3600000000001,
+        1436.831413919414,
+        1188.72
+      ],
+      "text": "AND YOU HIGH-TONE A COUPLE OF BIRDS MAITING ON EAGLE ST."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        252.11217582417578,
+        1194.48,
+        459.6428424908425,
+        1295.52
+      ],
+      "text": "TURNING HERE!!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.838271062271,
+        1203.8400000000001,
+        1265.3845567765568,
+        1274.88
+      ],
+      "text": "HEY TED! WHATSA HURRY?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1276.6973186813186,
+        1216.8,
+        1421.6176996336997,
+        1363.1999999999998
+      ],
+      "text": "WHY DONCHA BUY Y'ACAR?"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.65389010989014,
+        1516.8,
+        640.647032967033,
+        1760.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        421.60855677655684,
+        1758.72,
+        648.2538901098901,
+        1790.6399999999999
+      ],
+      "text": "THEN YOU"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        452.03598534798533,
+        1798.08,
+        766.2576996336996,
+        1920.0
+      ],
+      "text": "UNEXPECTEDLY GET PUT OFF AT THE CIRCLE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        796.6851282051282,
+        1711.92,
+        1392.9456996336996,
+        1800.0
+      ],
+      "text": "AN WHILE YOU ARE WALKING THE REST OF THE WAY THE 2"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        832.9639853479853,
+        1807.44,
+        1400.5525567765567,
+        1942.56
+      ],
+      "text": "BIRDS YOU HIGH-TONED WHIZ BY AND GIVE YOU THE HORSE LAUGH-OH GEE! DOESN’T IT GRIPE YOUR SOUL !!"
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.175><x_0.7549><y_0.1961><class_Picture>\n\n<x_0.2158><y_0.2008><x_0.8232><y_0.4297><class_Picture>\n\n<x_0.2256><y_0.4359>WHEN YOU WALK UP A BLOCK FROM EAGLE ST. AND CATCH A SWELL RIDE<x_0.501><y_0.493><class_Text>\n\n<x_0.5713><y_0.4414>AND YOU HIGH-TONE A COUPLE OF BIRDS MAITING ON EAGLE ST.<x_0.8262><y_0.4953><class_Text>\n\n<x_0.2188><y_0.4977>TURNING HERE!!<x_0.3252><y_0.5398><class_Text>\n\n<x_0.6201><y_0.5016>HEY TED! WHATSA HURRY?<x_0.7383><y_0.5312><class_Text>\n\n<x_0.7441><y_0.507>WHY DONCHA BUY Y'ACAR?<x_0.8184><y_0.568><class_Text>\n\n<x_0.2119><y_0.632><x_0.418><y_0.7336><class_Picture>\n\n<x_0.3057><y_0.7328>THEN YOU<x_0.4219><y_0.7461><class_Text>\n\n<x_0.3213><y_0.7492>UNEXPECTEDLY GET PUT OFF AT THE CIRCLE<x_0.4824><y_0.8><class_Text>\n\n<x_0.498><y_0.7133>AN WHILE YOU ARE WALKING THE REST OF THE WAY THE 2<x_0.8037><y_0.75><class_Text>\n\n<x_0.5166><y_0.7531>BIRDS YOU HIGH-TONED WHIZ BY AND GIVE YOU THE HORSE LAUGH-OH GEE! DOESN’T IT GRIPE YOUR SOUL !!<x_0.8076><y_0.8094><class_Text>",
+  "elapsed_sec": 1.504521667957306,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 310,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

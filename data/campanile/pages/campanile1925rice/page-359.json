@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        345.1409739872068,
+        416.15999999999997,
+        1267.0020594171997,
+        618.7199999999999
+      ],
+      "text": "# Service Emblemized\nin Steel and Stone"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        389.0205475479744,
+        753.84,
+        1217.4668963752665,
+        911.28
+      ],
+      "text": "OU need scarcely be told that a great building does not of itself make a great bank."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        385.1201410092395,
+        930.0,
+        1221.1722825870647,
+        1558.08
+      ],
+      "text": "But when an institution starts humbly, and after 59 years acquires a notable banking home, it is fair to assume that service in generous measure has been rendered through the years. In viewing our new two million dollar quarters, we ask that you regard them rather as an evidence of our ability to serve you well than as a primary reason why you should do business with us."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        383.16993773987207,
+        1715.52,
+        1209.8611036247335,
+        2133.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1348.9105967306325,
+        2295.12,
+        1419.3129347547974,
+        2326.8
+      ],
+      "text": "[25]"
+    }
+  ],
+  "raw_text": "<x_0.2539><y_0.1734># Service Emblemized\nin Steel and Stone<x_0.7266><y_0.2578><class_Title>\n\n<x_0.2764><y_0.3141>OU need scarcely be told that a great building does not of itself make a great bank.<x_0.7012><y_0.3797><class_Text>\n\n<x_0.2744><y_0.3875>But when an institution starts humbly, and after 59 years acquires a notable banking home, it is fair to assume that service in generous measure has been rendered through the years. In viewing our new two million dollar quarters, we ask that you regard them rather as an evidence of our ability to serve you well than as a primary reason why you should do business with us.<x_0.7031><y_0.6492><class_Text>\n\n<x_0.2734><y_0.7148><x_0.6973><y_0.8891><class_Picture>\n\n<x_0.7686><y_0.9563>[25]<x_0.8047><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 2.8724244236946106,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 359,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

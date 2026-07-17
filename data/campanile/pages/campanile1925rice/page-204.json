@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        747.077867803838,
+        104.88000000000001,
+        1243.989660838664,
+        157.44000000000003
+      ],
+      "text": "# Campaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        390.7757304904051,
+        270.0,
+        1573.5740133617626,
+        1507.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        653.6631312011372,
+        1561.92,
+        1316.5372224591329,
+        1599.36
+      ],
+      "text": "## The Spring Term Production"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        394.6761370291401,
+        1642.56,
+        1567.9184238805972,
+        1831.9199999999998
+      ],
+      "text": "Inspired by the success of their winter bill, the dramatic club staged its third term play at the Scottish Rite Cathedral on the evening of May the nineteenth. For this ambitious undertaking, the play Shakespeare, a dramatization of the life of the great playwright was chosen. Rubenstein and Bax are the authors of this drama which is in five episodes. Julian Rhodes Meunch directed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        396.6263402985074,
+        1837.4399999999998,
+        1565.9682206112295,
+        2058.72
+      ],
+      "text": "Hymen Plenn effectively played the part of Shakespeare though it was a very difficult role. Mrs. John Clark Tidden, as the Dark Lady, took the leading feminine part. Others in the cast were: John Clark Tidden, H. O. Nicholas, Marjorie Lockman, Helen Clarke, Celeste Jones, Beatrice Harrison, J. I. Campbell, Jack Glenn, Chauncey Stewart, William McVey, Patterson Lillard, Robert Morris, and J. B. Earthman."
+    }
+  ],
+  "raw_text": "<x_0.46><y_0.0437># Campaile<x_0.7148><y_0.0656><class_Page-header>\n\n<x_0.2773><y_0.1125><x_0.8838><y_0.6281><class_Picture>\n\n<x_0.4121><y_0.6508>## The Spring Term Production<x_0.752><y_0.6664><class_Section-header>\n\n<x_0.2793><y_0.6844>Inspired by the success of their winter bill, the dramatic club staged its third term play at the Scottish Rite Cathedral on the evening of May the nineteenth. For this ambitious undertaking, the play Shakespeare, a dramatization of the life of the great playwright was chosen. Rubenstein and Bax are the authors of this drama which is in five episodes. Julian Rhodes Meunch directed.<x_0.8809><y_0.7633><class_Text>\n\n<x_0.2803><y_0.7656>Hymen Plenn effectively played the part of Shakespeare though it was a very difficult role. Mrs. John Clark Tidden, as the Dark Lady, took the leading feminine part. Others in the cast were: John Clark Tidden, H. O. Nicholas, Marjorie Lockman, Helen Clarke, Celeste Jones, Beatrice Harrison, J. I. Campbell, Jack Glenn, Chauncey Stewart, William McVey, Patterson Lillard, Robert Morris, and J. B. Earthman.<x_0.8799><y_0.8578><class_Text>",
+  "elapsed_sec": 2.5389180779457092,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 204,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

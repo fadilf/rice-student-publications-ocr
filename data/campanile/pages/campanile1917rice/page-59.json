@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        291.93009551374826,
+        405.12,
+        1255.703965267728,
+        1008.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.99296092619392,
+        1363.1999999999998,
+        627.0370593342981,
+        1438.08
+      ],
+      "text": "JAMES STEPHENS WATERS, Jr. <br>\nB.SC. IN E.E. <br> GALVESTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        244.33632416787265,
+        1453.2,
+        634.8393169319827,
+        1528.0800000000002
+      ],
+      "text": "Hall Committee. President '16-'17; Engineering Society, President '16; Track '14 '15, '16, Captain '14."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        244.33632416787265,
+        1713.84,
+        632.8887525325615,
+        1788.7199999999998
+      ],
+      "text": "HELEN CELESTINE WEINBERG B.A. HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        244.33632416787265,
+        1805.52,
+        636.5948248914617,
+        1906.8
+      ],
+      "text": "Class Secretary '16-’17; Elizabeth Baldwin Literary Society, Treasurer '15-'16; Tennis Club, President '15-’16, VicePresident '16-\"17; Choral Club."
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.1688><x_0.7285><y_0.4203><class_Picture>\n\n<x_0.2129><y_0.568>JAMES STEPHENS WATERS, Jr. <br>\nB.SC. IN E.E. <br> GALVESTON, TEXAS<x_0.4062><y_0.5992><class_Text>\n\n<x_0.21><y_0.6055>Hall Committee. President '16-'17; Engineering Society, President '16; Track '14 '15, '16, Captain '14.<x_0.4102><y_0.6367><class_Text>\n\n<x_0.21><y_0.7141>HELEN CELESTINE WEINBERG B.A. HOUSTON, TEXAS<x_0.4092><y_0.7453><class_Text>\n\n<x_0.21><y_0.7523>Class Secretary '16-’17; Elizabeth Baldwin Literary Society, Treasurer '15-'16; Tennis Club, President '15-’16, VicePresident '16-\"17; Choral Club.<x_0.4111><y_0.7945><class_Text>",
+  "elapsed_sec": 1.3163343369960785,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 59,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

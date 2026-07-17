@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        131.96284249084252,
+        309.35999999999996,
+        1312.976175824176,
+        780.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        512.8908424908424,
+        984.48,
+        937.7045567765567,
+        1016.16
+      ],
+      "text": "THE T. I. A. A. MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        135.86379487179494,
+        1050.0,
+        1311.0256996336998,
+        1385.52
+      ],
+      "text": "Rice had little difficulty in winning the T. I. A . A . meet, held this year at Waxahachie on May 6. The Owls finished third with 601/3 points not so far ahead of the hard fighting T. C. U. team with 441⁄2. Lindsey gathered in four first places and high point honors, dashing his 100 in 94/5 and carrying off the shot put, discus throw and quarter mile. McCorquodale annexed the pole vault, Goss won the 220, Dyer the broad jump and DePrato the javelin throw. T. C. U . had good men in Fowler on the hurdles and dashes, Parker in the high jump and Weams in the mile and half mile. Parker broke the T. I. . A . A. record with a spring of 5 feet 11 inches. Other schools entering were S. M. U., 20; Austin College, 91⁄2; Trinity, 6; Southwestern 55/6."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.91331868131869,
+        1582.56,
+        1309.0752234432236,
+        2051.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.1289><x_0.7627><y_0.325><class_Picture>\n\n<x_0.3525><y_0.4102>THE T. I. A. A. MEET<x_0.5703><y_0.4234><class_Section-header>\n\n<x_0.1592><y_0.4375>Rice had little difficulty in winning the T. I. A . A . meet, held this year at Waxahachie on May 6. The Owls finished third with 601/3 points not so far ahead of the hard fighting T. C. U. team with 441⁄2. Lindsey gathered in four first places and high point honors, dashing his 100 in 94/5 and carrying off the shot put, discus throw and quarter mile. McCorquodale annexed the pole vault, Goss won the 220, Dyer the broad jump and DePrato the javelin throw. T. C. U . had good men in Fowler on the hurdles and dashes, Parker in the high jump and Weams in the mile and half mile. Parker broke the T. I. . A . A. record with a spring of 5 feet 11 inches. Other schools entering were S. M. U., 20; Austin College, 91⁄2; Trinity, 6; Southwestern 55/6.<x_0.7617><y_0.5773><class_Text>\n\n<x_0.1582><y_0.6594><x_0.7607><y_0.8547><class_Picture>",
+  "elapsed_sec": 1.4643273651599884,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 265,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

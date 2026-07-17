@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        194.60915056179775,
+        91.92,
+        1310.5663101123596,
+        165.12
+      ],
+      "text": "# Rice Institute 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        167.89014831460673,
+        210.0,
+        1341.1858966292136,
+        733.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        501.19507415730334,
+        776.1600000000001,
+        996.3742471910111,
+        806.16
+      ],
+      "text": "THE WHITEHEADED BOY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        165.9398561797753,
+        828.72,
+        733.4748674157304,
+        1179.36
+      ],
+      "text": "The Y.W.C.A. play, _The White- headed Boy_, was deserving of the praise it received in the downtown papers and in the _Thresher_, where it was termed “undoubtedly the most successful production ever undertaken by the Rice Y.W.C..A., both in point of attendance and quality of the performance.”"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.98956404494385,
+        1183.2,
+        731.719604494382,
+        1454.8799999999999
+      ],
+      "text": "The play, a three-act comedy by Lennox Robinson, was well staged, carefully directed by Mrs. C. F. Arrowood, and sympathetically interpreted by the cast. The care with which the play was worked out is especially to be appreciated in view"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        771.700593258427,
+        830.6400000000001,
+        1339.235604494382,
+        976.8
+      ],
+      "text": "of its structural basis of delicate character delineation, familiar, unstrained situations, and emotional subtleties."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        769.7503011235954,
+        986.16,
+        1342.941159550562,
+        1447.4399999999998
+      ],
+      "text": "Jack Glenn was well cast in the title role, and Helen Clarke, as the mother of the “whiteheaded boy,” carried a heavy lead with her usual success. Bill Grace was good in the part of an irate father. The work of Chauncey Stewart and of Beatrice Harrison was outstanding. Others in the cast were Sarah Waller, Florence Brown, Donald McRoberts, Dorothy Seaman, Betty Moody, and Bernice Garrett."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.84044044943826,
+        1477.44,
+        1337.2853123595505,
+        2006.1599999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.0383># Rice Institute 20<x_0.7441><y_0.0688><class_Title>\n\n<x_0.1582><y_0.0875><x_0.7598><y_0.3055><class_Picture>\n\n<x_0.3291><y_0.3234>THE WHITEHEADED BOY<x_0.583><y_0.3359><class_Section-header>\n\n<x_0.1572><y_0.3453>The Y.W.C.A. play, _The White- headed Boy_, was deserving of the praise it received in the downtown papers and in the _Thresher_, where it was termed “undoubtedly the most successful production ever undertaken by the Rice Y.W.C..A., both in point of attendance and quality of the performance.”<x_0.4482><y_0.4914><class_Text>\n\n<x_0.1562><y_0.493>The play, a three-act comedy by Lennox Robinson, was well staged, carefully directed by Mrs. C. F. Arrowood, and sympathetically interpreted by the cast. The care with which the play was worked out is especially to be appreciated in view<x_0.4473><y_0.6062><class_Text>\n\n<x_0.4678><y_0.3461>of its structural basis of delicate character delineation, familiar, unstrained situations, and emotional subtleties.<x_0.7588><y_0.407><class_Text>\n\n<x_0.4668><y_0.4109>Jack Glenn was well cast in the title role, and Helen Clarke, as the mother of the “whiteheaded boy,” carried a heavy lead with her usual success. Bill Grace was good in the part of an irate father. The work of Chauncey Stewart and of Beatrice Harrison was outstanding. Others in the cast were Sarah Waller, Florence Brown, Donald McRoberts, Dorothy Seaman, Betty Moody, and Bernice Garrett.<x_0.7607><y_0.6031><class_Text>\n\n<x_0.1592><y_0.6156><x_0.7578><y_0.8359><class_Picture>",
+  "elapsed_sec": 1.7982785403728485,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 189,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

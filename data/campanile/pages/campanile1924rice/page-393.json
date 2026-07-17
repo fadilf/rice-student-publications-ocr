@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        209.4906913756237,
+        226.8,
+        1406.0507940128296,
+        586.8
+      ],
+      "text": "The INTERURBAN\nCOOL-CLEAN-COMPORTABLE\nSERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.73477405559512,
+        682.56,
+        1404.2948766928012,
+        735.12
+      ],
+      "text": "TRAIN EVERY HOUR ON THE HOUR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        510.53296079828937,
+        766.8000000000001,
+        1097.3995495367071,
+        834.48
+      ],
+      "text": "Apply to the Passenger Department for\nInformation and Rates"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        504.8750049893086,
+        920.64,
+        1114.5685188880968,
+        963.84
+      ],
+      "text": "Reduced Rates for Special Parties"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        358.15835780470417,
+        1031.28,
+        1246.0672159657877,
+        1111.92
+      ],
+      "text": "To GALVESTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        645.9336963649323,
+        1648.08,
+        969.8028909479688,
+        1702.5600000000002
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        420.98117747683534,
+        1749.36,
+        1200.4133656450463,
+        1820.64
+      ],
+      "text": "Anderson Clayton & Co."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1368.0059187455452,
+        2325.12,
+        1440.3887327156096,
+        2356.8
+      ],
+      "text": "[73]"
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.0945>The INTERURBAN\nCOOL-CLEAN-COMPORTABLE\nSERVICE<x_0.7988><y_0.2445><class_Title>\n\n<x_0.1846><y_0.2844>TRAIN EVERY HOUR ON THE HOUR<x_0.7979><y_0.3063><class_Text>\n\n<x_0.3398><y_0.3195>Apply to the Passenger Department for\nInformation and Rates<x_0.6406><y_0.3477><class_Text>\n\n<x_0.3369><y_0.3836>Reduced Rates for Special Parties<x_0.6494><y_0.4016><class_Text>\n\n<x_0.2617><y_0.4297>To GALVESTON<x_0.7168><y_0.4633><class_Title>\n\n<x_0.4092><y_0.6867>_Compliments of_<x_0.5752><y_0.7094><class_Text>\n\n<x_0.2939><y_0.7289>Anderson Clayton & Co.<x_0.6934><y_0.7586><class_Text>\n\n<x_0.7793><y_0.9688>[73]<x_0.8164><y_0.982><class_Page-footer>",
+  "elapsed_sec": 1.9828682243824005,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 393,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

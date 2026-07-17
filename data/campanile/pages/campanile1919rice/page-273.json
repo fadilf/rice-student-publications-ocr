@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        572.893197740113,
+        586.8,
+        1125.3411977401129,
+        735.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        435.7565649717514,
+        753.84,
+        1254.869966101695,
+        815.52
+      ],
+      "text": "\"Nothing But the Best\" SHOES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        458.5801581920904,
+        1295.52,
+        1216.635570621469,
+        1389.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        494.66874576271186,
+        1434.48,
+        1193.81197740113,
+        1494.48
+      ],
+      "text": "Stationers - Printers -- Engravers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        648.9718418079095,
+        1516.8,
+        1041.4596158192091,
+        1573.1999999999998
+      ],
+      "text": "Office Outfitters"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        616.5896497175141,
+        1612.5600000000002,
+        1068.1846779661014,
+        1655.52
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        306.0327231638418,
+        1792.56,
+        1382.448,
+        1886.16
+      ],
+      "text": "HOUSTON HAT CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        549.8745310734463,
+        1951.92,
+        1134.704723163842,
+        2062.56
+      ],
+      "text": "HEADQUARTERS FOR STETSON HATS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.17975141242937,
+        2131.92,
+        612.8832542372882,
+        2169.36
+      ],
+      "text": "Biggest Stock in Town"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1191.8612429378531,
+        2133.84,
+        1481.545310734463,
+        2161.92
+      ],
+      "text": "515 Main Street"
+    }
+  ],
+  "raw_text": "<x_0.3682><y_0.2445><x_0.6514><y_0.3063><class_Picture>\n\n<x_0.2979><y_0.3141>\"Nothing But the Best\" SHOES<x_0.7178><y_0.3398><class_Caption>\n\n<x_0.3096><y_0.5398><x_0.6982><y_0.5789><class_Picture>\n\n<x_0.3281><y_0.5977>Stationers - Printers -- Engravers<x_0.6865><y_0.6227><class_Caption>\n\n<x_0.4072><y_0.632>Office Outfitters<x_0.6084><y_0.6555><class_Caption>\n\n<x_0.3906><y_0.6719>HOUSTON, TEXAS<x_0.6221><y_0.6898><class_Caption>\n\n<x_0.2314><y_0.7469>HOUSTON HAT CO.<x_0.7832><y_0.7859><class_Caption>\n\n<x_0.3564><y_0.8133>HEADQUARTERS FOR STETSON HATS<x_0.6562><y_0.8594><class_Caption>\n\n<x_0.1797><y_0.8883>Biggest Stock in Town<x_0.3887><y_0.9039><class_Caption>\n\n<x_0.6855><y_0.8891>515 Main Street<x_0.834><y_0.9008><class_Caption>",
+  "elapsed_sec": 1.3356443345546722,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 273,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

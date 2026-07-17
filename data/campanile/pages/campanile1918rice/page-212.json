@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        496.8589282593376,
+        344.88,
+        689.3365874559549,
+        922.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1016.7631221987315,
+        343.2,
+        1243.3680259337561,
+        924.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        771.2419743481324,
+        1282.56,
+        969.1799926708949,
+        1876.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        104.68813530655392,
+        86.16,
+        1610.9672028188866,
+        210.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        102.73800704721634,
+        243.84,
+        1616.6225747709655,
+        2135.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.2540245243129,
+        2143.2,
+        1622.4729595489782,
+        2313.8399999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        346.5040394644115,
+        931.92,
+        847.2969764622973,
+        1068.72
+      ],
+      "text": "**JACKSON,** center field.--Hardy was a sure thing in center field, if he had ever made an error the Owls would have put on mourning. A big man, he was powerful with the bat, and long hits were his specialty. On the bases, he was a robber,--he took one base after another, whether he was entitled to them or not."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        883.569362085976,
+        933.84,
+        1384.362299083862,
+        1070.64
+      ],
+      "text": "**POTTS,** utility.--\"Freshman Jim\" could do anything hut pitch, and he was good at everything he tried. With the big stick, he won fame for himself by leading the batting order. Jim had plenty of power and a good baseball head. To say that he was as brilliant in this sport as he was in football is to say the most possible."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        620.6920727272727,
+        1897.4399999999998,
+        1119.7298942917548,
+        2030.6399999999999
+      ],
+      "text": "**VANCE,** second base.--A Freshman who had already won letters brilliantly in football and basketball, put on the baseball uniform and made good in that, too. He was a sure and fast fielder and covered a lot of ground around second. He was a mighty man with the stick, and knew how to run the bases after he was on."
+    }
+  ],
+  "raw_text": "<x_0.3281><y_0.1437><x_0.4268><y_0.3844><class_Picture>\n\n<x_0.5947><y_0.143><x_0.7109><y_0.3852><class_Picture>\n\n<x_0.4688><y_0.5344><x_0.5703><y_0.782><class_Picture>\n\n<x_0.127><y_0.0359><x_0.8994><y_0.0875><class_Picture>\n\n<x_0.126><y_0.1016><x_0.9023><y_0.8898><class_Picture>\n\n<x_0.2119><y_0.893><x_0.9053><y_0.9641><class_Picture>\n\n<x_0.251><y_0.3883>**JACKSON,** center field.--Hardy was a sure thing in center field, if he had ever made an error the Owls would have put on mourning. A big man, he was powerful with the bat, and long hits were his specialty. On the bases, he was a robber,--he took one base after another, whether he was entitled to them or not.<x_0.5078><y_0.4453><class_Caption>\n\n<x_0.5264><y_0.3891>**POTTS,** utility.--\"Freshman Jim\" could do anything hut pitch, and he was good at everything he tried. With the big stick, he won fame for himself by leading the batting order. Jim had plenty of power and a good baseball head. To say that he was as brilliant in this sport as he was in football is to say the most possible.<x_0.7832><y_0.4461><class_Caption>\n\n<x_0.3916><y_0.7906>**VANCE,** second base.--A Freshman who had already won letters brilliantly in football and basketball, put on the baseball uniform and made good in that, too. He was a sure and fast fielder and covered a lot of ground around second. He was a mighty man with the stick, and knew how to run the bases after he was on.<x_0.6475><y_0.8461><class_Caption>",
+  "elapsed_sec": 3.526440918445587,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 212,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

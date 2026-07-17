@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.1491983026874,
+        300.0,
+        1343.5156254596889,
+        1966.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        485.9895830268741,
+        2019.3600000000001,
+        1036.6012990099011,
+        2058.72
+      ],
+      "text": "BURSAR J. T. MCCANTS"
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.125><x_0.7637><y_0.8195><class_Picture>\n\n<x_0.3242><y_0.8414>BURSAR J. T. MCCANTS<x_0.6064><y_0.8578><class_Caption>",
+  "elapsed_sec": 0.9432874321937561,
+  "image_size": [
+    1658,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 13,
+  "render_size": [
+    1658,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

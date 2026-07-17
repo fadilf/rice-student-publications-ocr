@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        397.24256089074464,
+        275.52,
+        1570.8749617258175,
+        776.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        730.6985497564369,
+        806.16,
+        1254.5893221990257,
+        840.0
+      ],
+      "text": "_Saint Edward’s fails to complete pass_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        406.80332359081416,
+        870.0,
+        1569.1189032707025,
+        1380.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.4075657620041,
+        1410.0,
+        1350.0018315935977,
+        1443.8400000000001
+      ],
+      "text": "_Nigger Jack administers first aid during time out_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        399.1937369519834,
+        1471.9199999999998,
+        1567.167727209464,
+        2120.6400000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        835.4767042449547,
+        2152.56,
+        1134.5919944328461,
+        2184.48
+      ],
+      "text": "_Rice scores on Baylor_"
+    }
+  ],
+  "raw_text": "<x_0.2715><y_0.1148><x_0.873><y_0.3234><class_Picture>\n\n<x_0.4424><y_0.3359>_Saint Edward’s fails to complete pass_<x_0.7109><y_0.35><class_Caption>\n\n<x_0.2764><y_0.3625><x_0.8721><y_0.575><class_Picture>\n\n<x_0.4033><y_0.5875>_Nigger Jack administers first aid during time out_<x_0.7598><y_0.6016><class_Caption>\n\n<x_0.2725><y_0.6133><x_0.8711><y_0.8836><class_Picture>\n\n<x_0.4961><y_0.8969>_Rice scores on Baylor_<x_0.6494><y_0.9102><class_Caption>",
+  "elapsed_sec": 2.041997402906418,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 290,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

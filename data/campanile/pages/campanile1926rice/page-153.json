@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        535.5202157303371,
+        151.92,
+        1072.6306696629213,
+        187.44
+      ],
+      "text": "\"SMASH THOSE AGGIES\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        139.41588314606742,
+        217.44,
+        1459.178570786517,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        179.39687191011234,
+        832.56,
+        1434.409860674157,
+        890.64
+      ],
+      "text": "All of Rice gathers at Main and Lamar to form the great parade on the night before the Aggies come to town"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.17114606741572,
+        986.16,
+        640.2509033707864,
+        1456.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        965.9496898876405,
+        988.08,
+        1461.1288629213484,
+        1454.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        190.70856629213483,
+        1492.56,
+        621.1380404494381,
+        1548.72
+      ],
+      "text": "Signs on the court hedge an- nounce the pep rallies"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.274831460674,
+        1483.2,
+        1436.3601528089887,
+        1565.52
+      ],
+      "text": "In the Commons that night- Sammy makes his debut-Tears and cheers mark the final rally"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        145.07173033707863,
+        1646.1599999999999,
+        1464.8344179775283,
+        2176.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        183.10242696629211,
+        2197.44,
+        1432.4595685393258,
+        2261.28
+      ],
+      "text": "The big parade announces in no uncertain tones that Rice is out to win and that she will \"Fight Like Hell\""
+    }
+  ],
+  "raw_text": "<x_0.3467><y_0.0633>\"SMASH THOSE AGGIES\"<x_0.6221><y_0.0781><class_Title>\n\n<x_0.1436><y_0.0906><x_0.8203><y_0.3383><class_Picture>\n\n<x_0.1641><y_0.3469>All of Rice gathers at Main and Lamar to form the great parade on the night before the Aggies come to town<x_0.8076><y_0.3711><class_Text>\n\n<x_0.1445><y_0.4109><x_0.4004><y_0.607><class_Picture>\n\n<x_0.5674><y_0.4117><x_0.8213><y_0.6062><class_Picture>\n\n<x_0.1699><y_0.6219>Signs on the court hedge an- nounce the pep rallies<x_0.3906><y_0.6453><class_Caption>\n\n<x_0.585><y_0.618>In the Commons that night- Sammy makes his debut-Tears and cheers mark the final rally<x_0.8086><y_0.6523><class_Caption>\n\n<x_0.1465><y_0.6859><x_0.8232><y_0.907><class_Picture>\n\n<x_0.166><y_0.9156>The big parade announces in no uncertain tones that Rice is out to win and that she will \"Fight Like Hell\"<x_0.8066><y_0.9422><class_Text>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 153,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

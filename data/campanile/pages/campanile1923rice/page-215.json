@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.8459256784969,
+        382.55999999999995,
+        1238.6346176757133,
+        1783.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        625.5489291579679,
+        1828.0800000000002,
+        907.3265436325679,
+        1861.92
+      ],
+      "text": "P. H. Arbuckle"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        530.1930443980515,
+        1880.6399999999999,
+        1002.4874265831594,
+        1906.8
+      ],
+      "text": "Dean of Texas Football Coaches"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.89663131524003,
+        1929.36,
+        1160.6338939457203,
+        1996.8
+      ],
+      "text": "Head Coach at Rice since 1912, whose teams have been a credit to Rice and to himself."
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.1594><x_0.7031><y_0.743><class_Picture>\n\n<x_0.3887><y_0.7617>P. H. Arbuckle<x_0.5332><y_0.7758><class_Caption>\n\n<x_0.3398><y_0.7836>Dean of Texas Football Coaches<x_0.582><y_0.7945><class_Caption>\n\n<x_0.2617><y_0.8039>Head Coach at Rice since 1912, whose teams have been a credit to Rice and to himself.<x_0.6631><y_0.832><class_Caption>",
+  "elapsed_sec": 1.6830286085605621,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 215,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

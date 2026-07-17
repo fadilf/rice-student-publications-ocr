@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        367.92915218658885,
+        470.64,
+        1263.0835311953354,
+        526.8
+      ],
+      "text": "THE RICE ENGINEERING SHOW"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        341.21103673469383,
+        592.5600000000001,
+        1291.5568513119533,
+        1372.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.97748338192417,
+        1441.92,
+        1400.1845177842565,
+        1713.84
+      ],
+      "text": "Unique in the annals of Rice and of the Engineering Society was the exhibit given by the combined departments of Engineering on May 7. It has been estimated that in the eight hours that the continuous show went on, more people visited Rice Institute than there have in the past eight years. The display being non-technical in its appeal, the underclass engineers and the general public were thoroughly acquainted with the splendid equipment of the Rice laboratories and engine rooms."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.92771078717203,
+        1721.28,
+        1401.9397224489794,
+        2032.56
+      ],
+      "text": "There were all sorts of electrical apparatus, practical and experimental; there was an amplifier that would enable one to listen to the thunderous walking of a fly. In the basement were machines that crushed concrete and stretched steel bars with seemingly no effort. Air was turned into a remarkably cold liquid before the eyes of thousands of wonder-struck spectators. There was the demonstration of X-Rays and Cathode Rays; one student ran a model of the Brennan Mono-rail railway, while gyroscopes whirled around him; there was the Bucking Broncho, the wireless display and a host of electrical and magnetic stunts. Then"
+    }
+  ],
+  "raw_text": "<x_0.2764><y_0.1961>THE RICE ENGINEERING SHOW<x_0.7354><y_0.2195><class_Title>\n\n<x_0.2627><y_0.2469><x_0.75><y_0.5719><class_Picture>\n\n<x_0.2031><y_0.6008>Unique in the annals of Rice and of the Engineering Society was the exhibit given by the combined departments of Engineering on May 7. It has been estimated that in the eight hours that the continuous show went on, more people visited Rice Institute than there have in the past eight years. The display being non-technical in its appeal, the underclass engineers and the general public were thoroughly acquainted with the splendid equipment of the Rice laboratories and engine rooms.<x_0.8057><y_0.7141><class_Text>\n\n<x_0.2041><y_0.7172>There were all sorts of electrical apparatus, practical and experimental; there was an amplifier that would enable one to listen to the thunderous walking of a fly. In the basement were machines that crushed concrete and stretched steel bars with seemingly no effort. Air was turned into a remarkably cold liquid before the eyes of thousands of wonder-struck spectators. There was the demonstration of X-Rays and Cathode Rays; one student ran a model of the Brennan Mono-rail railway, while gyroscopes whirled around him; there was the Bucking Broncho, the wireless display and a host of electrical and magnetic stunts. Then<x_0.8066><y_0.8469><class_Text>",
+  "elapsed_sec": 1.580243855714798,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 129,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

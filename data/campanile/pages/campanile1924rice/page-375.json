@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        310.55348823948685,
+        198.72,
+        1306.9390163934427,
+        290.64
+      ],
+      "text": "Food Endironment Service"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        179.05479116179615,
+        337.44,
+        1436.681796151105,
+        1055.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        312.5045074839629,
+        1100.64,
+        1308.8900356379188,
+        1241.28
+      ],
+      "text": "DINE AT\nYE OLD COLLEGE INN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        436.39422950819676,
+        1310.64,
+        1168.0264461867425,
+        1383.84
+      ],
+      "text": "FAMOUS\nSTEAK AND CHICKEN DINNERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        447.7101411261582,
+        1477.44,
+        1164.1244076977903,
+        1563.84
+      ],
+      "text": "DINNER DANCES FOR\nCLUBS, FRATERNITIES AND SOCIETIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        535.3109052031361,
+        1584.48,
+        1087.8395552387742,
+        1664.8799999999999
+      ],
+      "text": "UP TO 200\nAT THE DANCING PAVILLION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        621.1557519600856,
+        1833.84,
+        981.3139044903776,
+        2068.08
+      ],
+      "text": "The cover for this annual was created by The DAVID J. MOLLOY CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        619.2047327156095,
+        2075.52,
+        983.0698218104062,
+        2128.08
+      ],
+      "text": "2857 N. Western Avenue Chicago, Illinois"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        836.3531746258018,
+        2131.92,
+        977.4118660014256,
+        2223.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1230.8492658588737,
+        1963.1999999999998,
+        1352.7879686386314,
+        2085.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.38862437633637,
+        1964.8799999999999,
+        377.27834640057023,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1371.71285531005,
+        2325.12,
+        1444.2907712045617,
+        2356.8
+      ],
+      "text": "[ 57]"
+    }
+  ],
+  "raw_text": "<x_0.2373><y_0.0828>Food Endironment Service<x_0.748><y_0.1211><class_Caption>\n\n<x_0.1699><y_0.1406><x_0.8145><y_0.4398><class_Picture>\n\n<x_0.2383><y_0.4586>DINE AT\nYE OLD COLLEGE INN<x_0.749><y_0.5172><class_Title>\n\n<x_0.3018><y_0.5461>FAMOUS\nSTEAK AND CHICKEN DINNERS<x_0.6768><y_0.5766><class_Text>\n\n<x_0.3076><y_0.6156>DINNER DANCES FOR\nCLUBS, FRATERNITIES AND SOCIETIES<x_0.6748><y_0.6516><class_Text>\n\n<x_0.3525><y_0.6602>UP TO 200\nAT THE DANCING PAVILLION<x_0.6357><y_0.6937><class_Text>\n\n<x_0.3965><y_0.7641>The cover for this annual was created by The DAVID J. MOLLOY CO.<x_0.5811><y_0.8617><class_Text>\n\n<x_0.3955><y_0.8648>2857 N. Western Avenue Chicago, Illinois<x_0.582><y_0.8867><class_Text>\n\n<x_0.5068><y_0.8883><x_0.5791><y_0.9266><class_Picture>\n\n<x_0.709><y_0.818><x_0.7715><y_0.8688><class_Picture>\n\n<x_0.208><y_0.8187><x_0.2715><y_0.8695><class_Picture>\n\n<x_0.7812><y_0.9688>[ 57]<x_0.8184><y_0.982><class_Page-footer>",
+  "elapsed_sec": 1.7237319350242615,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 375,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

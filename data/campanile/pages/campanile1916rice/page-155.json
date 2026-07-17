@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        144.19046768377257,
+        185.51999999999998,
+        1588.7632188626908,
+        446.16
+      ],
+      "text": "SALY-PORT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        66.13709736477112,
+        517.44,
+        1634.4244404993067,
+        2370.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1406><y_0.0773>SALY-PORT<x_0.8809><y_0.1859><class_Title>\n\n<x_0.1006><y_0.2156><x_0.9043><y_0.9875><class_Picture>",
+  "elapsed_sec": 2.362572342157364,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 155,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

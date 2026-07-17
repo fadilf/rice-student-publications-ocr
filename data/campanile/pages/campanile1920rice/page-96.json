@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        312.5426938775511,
+        371.28000000000003,
+        912.6276664723033,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1099.264429154519,
+        466.8,
+        1426.7076104956268,
+        508.08
+      ],
+      "text": "BERTHOLD BRACKEN McELROY<br> Bejton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        956.312760349854,
+        547.4399999999999,
+        1316.3247393586007,
+        588.72
+      ],
+      "text": "MALCOLM SCOTT McCORQUODALE Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1112.525975510204,
+        761.28,
+        1428.6578379008747,
+        802.56
+      ],
+      "text": "WILLIAM BEATTY MARSHALL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        958.262987755102,
+        841.92,
+        1230.7097562682216,
+        883.1999999999999
+      ],
+      "text": "HUGH RALEIGH McKEAN Mykawa, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1114.4762029154517,
+        1055.52,
+        1430.6080653061224,
+        1096.8
+      ],
+      "text": "JOHN SWEENEY MELLINGER Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        960.2132151603497,
+        1136.16,
+        1255.2826215743441,
+        1177.44
+      ],
+      "text": "BENJAMIN FOSTER MAYER Bartlesville, Oklahoma"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.4264303206996,
+        1351.92,
+        1381.072289212828,
+        1393.2
+      ],
+      "text": "JOHN NICHOLAS MEYER Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        962.1634425655976,
+        1430.6399999999999,
+        1234.4151883381924,
+        1471.9199999999998
+      ],
+      "text": "LOUIS ROCKWOOD MELZE Texarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1120.1318623906707,
+        1783.2,
+        1371.516174927114,
+        1826.16
+      ],
+      "text": "LUCILE MARIE MILLER Bellville, Texas"
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.1547><x_0.5557><y_0.8758><class_Picture>\n\n<x_0.6514><y_0.1945>BERTHOLD BRACKEN McELROY<br> Bejton, Texas<x_0.8193><y_0.2117><class_Text>\n\n<x_0.5781><y_0.2281>MALCOLM SCOTT McCORQUODALE Beaumont, Texas<x_0.7627><y_0.2453><class_Text>\n\n<x_0.6582><y_0.3172>WILLIAM BEATTY MARSHALL Houston, Texas<x_0.8203><y_0.3344><class_Text>\n\n<x_0.5791><y_0.3508>HUGH RALEIGH McKEAN Mykawa, Texas<x_0.7188><y_0.368><class_Text>\n\n<x_0.6592><y_0.4398>JOHN SWEENEY MELLINGER Houston, Texas<x_0.8213><y_0.457><class_Text>\n\n<x_0.5801><y_0.4734>BENJAMIN FOSTER MAYER Bartlesville, Oklahoma<x_0.7314><y_0.4906><class_Text>\n\n<x_0.6602><y_0.5633>JOHN NICHOLAS MEYER Dallas, Texas<x_0.7959><y_0.5805><class_Text>\n\n<x_0.5811><y_0.5961>LOUIS ROCKWOOD MELZE Texarkana, Texas<x_0.7207><y_0.6133><class_Text>\n\n<x_0.6621><y_0.743>LUCILE MARIE MILLER Bellville, Texas<x_0.791><y_0.7609><class_Text>",
+  "elapsed_sec": 1.07179594039917,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 96,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

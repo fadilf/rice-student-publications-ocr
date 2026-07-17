@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        722.3102862828713,
+        135.12,
+        1215.516693105899,
+        180.0
+      ],
+      "text": "# DAMPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        371.85875877754086,
+        290.64,
+        1541.2006390902632,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        804.2188235963041,
+        821.28,
+        1114.4961637526653,
+        858.72
+      ],
+      "text": "## PEP MEETINGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.90855550817344,
+        901.9200000000001,
+        1544.906025302061,
+        1132.56
+      ],
+      "text": "The echoes of the Pep meetings of the year 1924-25 will long ring through the rafters of the Physics Amph. where the student body yelled for their teams. It was here that Rice was taught her first lesson by its new Head Coach, John W. Heisman, who pointed out our big defect, the lack of tradition. It was here, also, that the student body showed that they were beginning right there to estab- lish those traditions. Yea Rice, Let's Go. Pull together."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        823.1357953091684,
+        1256.1599999999999,
+        1093.6289887704336,
+        1290.0
+      ],
+      "text": "## PEP PARADES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.90855550817344,
+        1335.1200000000001,
+        1546.8562285714286,
+        1524.48
+      ],
+      "text": "After those Pep meetings, Rice students showed their ability to the City of Houston to yell like Hell and then some. No doubt the traffic cops of the city wish that Pep Parades had never been invented for on the night before each game the streets became a solid mass of yelling Rice Rooters, which resulted in a block of traffic throughout the entire downtown district."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.80896204690833,
+        1586.16,
+        1543.1508423596304,
+        2118.7200000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4473><y_0.0563># DAMPANILE<x_0.7002><y_0.075><class_Title>\n\n<x_0.2676><y_0.1211><x_0.8672><y_0.3156><class_Picture>\n\n<x_0.4893><y_0.3422>## PEP MEETINGS<x_0.6484><y_0.3578><class_Section-header>\n\n<x_0.2666><y_0.3758>The echoes of the Pep meetings of the year 1924-25 will long ring through the rafters of the Physics Amph. where the student body yelled for their teams. It was here that Rice was taught her first lesson by its new Head Coach, John W. Heisman, who pointed out our big defect, the lack of tradition. It was here, also, that the student body showed that they were beginning right there to estab- lish those traditions. Yea Rice, Let's Go. Pull together.<x_0.8691><y_0.4719><class_Text>\n\n<x_0.499><y_0.5234>## PEP PARADES<x_0.6377><y_0.5375><class_Section-header>\n\n<x_0.2666><y_0.5563>After those Pep meetings, Rice students showed their ability to the City of Houston to yell like Hell and then some. No doubt the traffic cops of the city wish that Pep Parades had never been invented for on the night before each game the streets became a solid mass of yelling Rice Rooters, which resulted in a block of traffic throughout the entire downtown district.<x_0.8701><y_0.6352><class_Text>\n\n<x_0.2686><y_0.6609><x_0.8682><y_0.8828><class_Picture>",
+  "elapsed_sec": 3.6551201939582825,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 142,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

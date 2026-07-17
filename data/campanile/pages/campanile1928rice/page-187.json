@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.73874285714282,
+        268.08,
+        1419.2485714285713,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        649.6354285714286,
+        896.16,
+        984.9877714285714,
+        922.5600000000001
+      ],
+      "text": "_East Hall-Town Game_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        386.6598857142857,
+        1012.56,
+        1249.7190857142857,
+        1048.08
+      ],
+      "text": "NEW PLAN OF INTRA-MURALS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        1093.2,
+        1417.4928,
+        1205.52
+      ],
+      "text": "The announcement made in the middle of the year that a definite system of intra- mural athletics under the direction of F. D. Ashcraft would be created was received with amazement by the students."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        1211.2800000000002,
+        1417.4928,
+        1325.52
+      ],
+      "text": "In a few days the football season began and Town came out in first place with East Hall as runner-up. A very successful basketball tournament was held, from which East Hall emerged triumphant."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.73874285714282,
+        1333.2,
+        1417.4928,
+        1438.08
+      ],
+      "text": "Ted Eglin, representing Town, won the boys' tennis singles in a closely contested tourney. Other intra-mural sports engaged in were golf, soccer, boxing, baseball, and track."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        1451.28,
+        1415.5419428571429,
+        1604.8799999999999
+      ],
+      "text": "Ashcraft, who was appointed to fill the new and important post of director of intra- mural athletics, created a system of athletics similar to the Southwestern Conference. The four teams represented are West, South, East, and Town. It has been arranged so that each man, despite his inexperience, is able to participate in athletics."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        1610.64,
+        1415.5419428571429,
+        1685.52
+      ],
+      "text": "The prospects for next year are excellent and Coach Ashcraft promises to inaugurate a new game to take the place of soccer."
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1117><x_0.79><y_0.3617><class_Picture>\n\n<x_0.3955><y_0.3734>_East Hall-Town Game_<x_0.5674><y_0.3844><class_Caption>\n\n<x_0.2607><y_0.4219>NEW PLAN OF INTRA-MURALS<x_0.7031><y_0.4367><class_Section-header>\n\n<x_0.1768><y_0.4555>The announcement made in the middle of the year that a definite system of intra- mural athletics under the direction of F. D. Ashcraft would be created was received with amazement by the students.<x_0.7891><y_0.5023><class_Text>\n\n<x_0.1768><y_0.5047>In a few days the football season began and Town came out in first place with East Hall as runner-up. A very successful basketball tournament was held, from which East Hall emerged triumphant.<x_0.7891><y_0.5523><class_Text>\n\n<x_0.1777><y_0.5555>Ted Eglin, representing Town, won the boys' tennis singles in a closely contested tourney. Other intra-mural sports engaged in were golf, soccer, boxing, baseball, and track.<x_0.7891><y_0.5992><class_Text>\n\n<x_0.1768><y_0.6047>Ashcraft, who was appointed to fill the new and important post of director of intra- mural athletics, created a system of athletics similar to the Southwestern Conference. The four teams represented are West, South, East, and Town. It has been arranged so that each man, despite his inexperience, is able to participate in athletics.<x_0.7881><y_0.6687><class_Text>\n\n<x_0.1768><y_0.6711>The prospects for next year are excellent and Coach Ashcraft promises to inaugurate a new game to take the place of soccer.<x_0.7881><y_0.7023><class_Text>",
+  "elapsed_sec": 1.6034555733203888,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 187,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

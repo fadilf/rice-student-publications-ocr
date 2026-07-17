@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.61067997148965,
+        223.2,
+        1423.2197633642193,
+        566.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        546.8219187455453,
+        605.5200000000001,
+        1103.2526072701353,
+        648.7199999999999
+      ],
+      "text": "Rice 12, Southwestern 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.0686072701355,
+        673.2,
+        916.5400655737707,
+        705.12
+      ],
+      "text": "This is more like that old time Rice fight!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.90374340698497,
+        714.48,
+        1427.1218018531717,
+        1145.52
+      ],
+      "text": "Southwestern came to Houston confident of a win over the Owls because of their poor showing so far, especially did they lay claims to a victory because of the defeat handed Arbuckle's men by the San Marcos Normal aggregation. But the Owl eleven maintained a different view on the subject, they had a past record to uphold. When Rice consisted of only a freshman class, the gang from Southwestern defeated us 32 to 0, and the next year the old Owl team, composed of material from only a freshman and sophomore class, in true Rice style, came back and startled the natives by beating the Pirates to the tune of 53 to 14. Rice has, since then, played seven games with Southwestern, winning them all, and we did not intend to break any such record by a loss, even if we had only won one game to date."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.95272416250887,
+        1153.2,
+        1421.2687441197434,
+        1385.52
+      ],
+      "text": "So, consequently, when the Methodist athletes trotted into the fray, all confident in their cockiness, they were handed two touchdowns in the first quarter, which, of course, they couldn't digest very easily, but since that was their concern, not ours, we didn't worry about the condition of their digestive organs, reserving that rather unsatisfactory pastime for them exclusively, which privilege they exercised on a large scale before the day was over."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.95272416250887,
+        1393.2,
+        1419.512826799715,
+        1563.84
+      ],
+      "text": "Through the rough and rather shady playing of the visitors, we received our accustomed number of injuries. Two were especially disastrous, and, strangely enough, both ankles. Swartz received a twisted ankle early in the game, and retired for treatment, later summoning his \"guts\" to return and finish the game."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.00170491803277,
+        1601.28,
+        1415.6107883107627,
+        2064.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.093><x_0.8076><y_0.2359><class_Picture>\n\n<x_0.3584><y_0.2523>Rice 12, Southwestern 0<x_0.6436><y_0.2703><class_Title>\n\n<x_0.2227><y_0.2805>This is more like that old time Rice fight!<x_0.5479><y_0.2938><class_Text>\n\n<x_0.1934><y_0.2977>Southwestern came to Houston confident of a win over the Owls because of their poor showing so far, especially did they lay claims to a victory because of the defeat handed Arbuckle's men by the San Marcos Normal aggregation. But the Owl eleven maintained a different view on the subject, they had a past record to uphold. When Rice consisted of only a freshman class, the gang from Southwestern defeated us 32 to 0, and the next year the old Owl team, composed of material from only a freshman and sophomore class, in true Rice style, came back and startled the natives by beating the Pirates to the tune of 53 to 14. Rice has, since then, played seven games with Southwestern, winning them all, and we did not intend to break any such record by a loss, even if we had only won one game to date.<x_0.8096><y_0.4773><class_Text>\n\n<x_0.1924><y_0.4805>So, consequently, when the Methodist athletes trotted into the fray, all confident in their cockiness, they were handed two touchdowns in the first quarter, which, of course, they couldn't digest very easily, but since that was their concern, not ours, we didn't worry about the condition of their digestive organs, reserving that rather unsatisfactory pastime for them exclusively, which privilege they exercised on a large scale before the day was over.<x_0.8066><y_0.5773><class_Text>\n\n<x_0.1924><y_0.5805>Through the rough and rather shady playing of the visitors, we received our accustomed number of injuries. Two were especially disastrous, and, strangely enough, both ankles. Swartz received a twisted ankle early in the game, and retired for treatment, later summoning his \"guts\" to return and finish the game.<x_0.8057><y_0.6516><class_Text>\n\n<x_0.1914><y_0.6672><x_0.8037><y_0.8602><class_Picture>",
+  "elapsed_sec": 1.7791071236133575,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 236,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

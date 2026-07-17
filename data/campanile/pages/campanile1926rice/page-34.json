@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        304.75943058491896,
+        104.88000000000001,
+        1404.3174968287528,
+        181.92000000000002
+      ],
+      "text": "The 1926 Campeonile"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        546.7207441860464,
+        217.44,
+        1169.9662568005638,
+        249.36
+      ],
+      "text": "ADMINISTRATION OFFICES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.3191362931642,
+        275.52,
+        1448.0266373502468,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        501.0603027484143,
+        778.0799999999999,
+        624.9679109231854,
+        793.2
+      ],
+      "text": "REGISTRAR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1097.3778627202257,
+        780.0,
+        1185.186403946441,
+        794.88
+      ],
+      "text": "BURSAR"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        398.0316143763213,
+        841.92,
+        1299.5326376321352,
+        1426.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        786.9258869626498,
+        1449.36,
+        910.638365045807,
+        1462.5600000000002
+      ],
+      "text": "PRESIDENT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.7090627202255,
+        1507.44,
+        1425.1964166314306,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        464.7661057082453,
+        2010.0,
+        659.1156769556027,
+        2025.12
+      ],
+      "text": "DEAN OF WOMEN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1063.2300966878083,
+        2013.84,
+        1221.2854708949967,
+        2028.72
+      ],
+      "text": "DEAN OF MEN"
+    }
+  ],
+  "raw_text": "<x_0.2295><y_0.0437>The 1926 Campeonile<x_0.793><y_0.0758><class_Title>\n\n<x_0.3535><y_0.0906>ADMINISTRATION OFFICES<x_0.6729><y_0.1039><class_Section-header>\n\n<x_0.2139><y_0.1148><x_0.8154><y_0.3156><class_Picture>\n\n<x_0.3301><y_0.3242>REGISTRAR<x_0.3936><y_0.3305><class_Caption>\n\n<x_0.6357><y_0.325>BURSAR<x_0.6807><y_0.3312><class_Caption>\n\n<x_0.2773><y_0.3508><x_0.7393><y_0.5945><class_Picture>\n\n<x_0.4766><y_0.6039>PRESIDENT<x_0.54><y_0.6094><class_Caption>\n\n<x_0.21><y_0.6281><x_0.8037><y_0.8289><class_Picture>\n\n<x_0.3115><y_0.8375>DEAN OF WOMEN<x_0.4111><y_0.8438><class_Caption>\n\n<x_0.6182><y_0.8391>DEAN OF MEN<x_0.6992><y_0.8453><class_Caption>",
+  "elapsed_sec": 2.5657752752304077,
+  "image_size": [
+    1664,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 34,
+  "render_size": [
+    1664,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

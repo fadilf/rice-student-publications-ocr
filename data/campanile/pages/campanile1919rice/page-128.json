@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        778.558329281768,
+        496.79999999999995,
+        950.0769679558009,
+        525.12
+      ],
+      "text": "## R. O. T. C."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        345.95671160220996,
+        547.4399999999999,
+        1388.3373348066298,
+        969.3599999999999
+      ],
+      "text": "But for those who, following the injunction of President Wilson, continued their studies at Rice, rudimentary military training was provided through the establishment of a Reserve Officers' Training Corps unit. Under the leadership of Capt. T. M. Reagan, Commandant, four companies of cadets were organized and the dormitory men lived for the first time under strict military regulations. Later in the year, when it was feared that the academic standard of the men suffered from conflict with military demands, some of the most severe of these restrictions were abolished. However, drill and study of military tactics were continued throughout the year with unabated zeal. The final step taken by those in authority was the selection of forty-seven men to fill Rice's quota for the summer training camp at Fort Sheridan, Illinois."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        725.0929060773481,
+        1008.72,
+        1012.9085966850828,
+        1035.1200000000001
+      ],
+      "text": "## FORT SHERIDAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        351.6154607734807,
+        1059.3600000000001,
+        1390.0934983425416,
+        1582.56
+      ],
+      "text": "The watchword of the grand old fort on the shores of Lake Michigan was \"discipline, severe and unrelenting.\" An overlooked button, an unified shoe lace, meant freedom of the Post on Sunday instead of a coveted trip to Chicago. But no one can justly say that the strenuous training at Fort Sheridan was not made enjoyable under the intelligent leadership of competent and considerate officers. Second in command at the camp was Major J. B. Frazier, whom men in the Rice contingent remembered as our first commandant. After drilling all day, the cadets were frequently marched into the big gymnasium under the shadow of the well known Sheridan tower to listen to lectures. Given \"rest,\" the representatives of scores of schools from the entire southern and central portions of the United States immediately began to give college yells and songs. Several of the larger schools had sent over a hundred men each, yet above the din in the great assembly could be heard distinctly, \"Yea, Rice!\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        353.5667535911602,
+        1590.0,
+        1392.0447911602212,
+        1869.3600000000001
+      ],
+      "text": "At the end of the first month, cadets in high military standing were given an opportunity to return for two months of further training. Most of the Rice men accepted the offer, although they did not know at the time that a commission was in store for them. The record of the men who stayed and those others from Rice who were sent to swell their numbers was 100 per cent perfect. After a brief furlough, all of these officers were detailed to various schools in the country to act as instructors in the Students' Army Training Corps."
+    }
+  ],
+  "raw_text": "<x_0.4639><y_0.207>## R. O. T. C.<x_0.5518><y_0.2188><class_Section-header>\n\n<x_0.2422><y_0.2281>But for those who, following the injunction of President Wilson, continued their studies at Rice, rudimentary military training was provided through the establishment of a Reserve Officers' Training Corps unit. Under the leadership of Capt. T. M. Reagan, Commandant, four companies of cadets were organized and the dormitory men lived for the first time under strict military regulations. Later in the year, when it was feared that the academic standard of the men suffered from conflict with military demands, some of the most severe of these restrictions were abolished. However, drill and study of military tactics were continued throughout the year with unabated zeal. The final step taken by those in authority was the selection of forty-seven men to fill Rice's quota for the summer training camp at Fort Sheridan, Illinois.<x_0.7764><y_0.4039><class_Text>\n\n<x_0.4365><y_0.4203>## FORT SHERIDAN<x_0.584><y_0.4313><class_Section-header>\n\n<x_0.2451><y_0.4414>The watchword of the grand old fort on the shores of Lake Michigan was \"discipline, severe and unrelenting.\" An overlooked button, an unified shoe lace, meant freedom of the Post on Sunday instead of a coveted trip to Chicago. But no one can justly say that the strenuous training at Fort Sheridan was not made enjoyable under the intelligent leadership of competent and considerate officers. Second in command at the camp was Major J. B. Frazier, whom men in the Rice contingent remembered as our first commandant. After drilling all day, the cadets were frequently marched into the big gymnasium under the shadow of the well known Sheridan tower to listen to lectures. Given \"rest,\" the representatives of scores of schools from the entire southern and central portions of the United States immediately began to give college yells and songs. Several of the larger schools had sent over a hundred men each, yet above the din in the great assembly could be heard distinctly, \"Yea, Rice!\"<x_0.7773><y_0.6594><class_Text>\n\n<x_0.2461><y_0.6625>At the end of the first month, cadets in high military standing were given an opportunity to return for two months of further training. Most of the Rice men accepted the offer, although they did not know at the time that a commission was in store for them. The record of the men who stayed and those others from Rice who were sent to swell their numbers was 100 per cent perfect. After a brief furlough, all of these officers were detailed to various schools in the country to act as instructors in the Students' Army Training Corps.<x_0.7783><y_0.7789><class_Text>",
+  "elapsed_sec": 1.5585278570652008,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 128,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        601.3739209039547,
+        450.0,
+        1069.9403389830509,
+        498.72
+      ],
+      "text": "# FACULTY STARS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        311.88492655367236,
+        508.08,
+        1367.2322711864406,
+        596.16
+      ],
+      "text": "However much they may have deplored the necessity, members of the faculty rejoiced in the opportunity to serve. The good that these men whom we loaned for the duration of the war did for Allied forces is inestimable. Space limitations permit us to hint at the work of only seven of these gentlemen."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.98345762711864,
+        639.36,
+        753.7262824858757,
+        1230.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        309.9341920903954,
+        1383.84,
+        902.3722485875707,
+        1882.56
+      ],
+      "text": "It was with mingled pride and pleasure that the student body welcomed the return last March of Dr. Harold Albert Wilson, who had been in government service since the summer of 1917. During his absence our professor of Physics had been directing the work of several hundred men in an experimental laboratory of the United States Navy. His chosen specialty here was anti-submarine warfare service. Although the nature of his researches still are kept secret, Dr. Wilson is credited by men who were associated with him as being the inventor of the famous Sea Tube--the listening device which proved so deadly to submarines."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        778.5006101694916,
+        644.88,
+        1365.2815367231638,
+        1111.92
+      ],
+      "text": "Dr. Stockton Axson, professor of English literature at Rice, was among the first of our faculty to offer his services to the government. He was made National Secretary of the American Red Cross, and granted leave of absence from the Institute. The success of the Red Cross on the Western front is due to the energetic work of Dr. Axson perhaps more than to that of any other one man. Dr. Axson is at present in Geneva, Switzerland, taking a leading part in the organization of a world Red Cross. According to latest advices, Dr. Axson will return to our teaching staff next year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        915.6372429378532,
+        1271.28,
+        1359.6244067796608,
+        1884.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3828><y_0.1875># FACULTY STARS<x_0.623><y_0.2078><class_Section-header>\n\n<x_0.2344><y_0.2117>However much they may have deplored the necessity, members of the faculty rejoiced in the opportunity to serve. The good that these men whom we loaned for the duration of the war did for Allied forces is inestimable. Space limitations permit us to hint at the work of only seven of these gentlemen.<x_0.7754><y_0.2484><class_Text>\n\n<x_0.2324><y_0.2664><x_0.4609><y_0.5125><class_Picture>\n\n<x_0.2334><y_0.5766>It was with mingled pride and pleasure that the student body welcomed the return last March of Dr. Harold Albert Wilson, who had been in government service since the summer of 1917. During his absence our professor of Physics had been directing the work of several hundred men in an experimental laboratory of the United States Navy. His chosen specialty here was anti-submarine warfare service. Although the nature of his researches still are kept secret, Dr. Wilson is credited by men who were associated with him as being the inventor of the famous Sea Tube--the listening device which proved so deadly to submarines.<x_0.5371><y_0.7844><class_Text>\n\n<x_0.4736><y_0.2687>Dr. Stockton Axson, professor of English literature at Rice, was among the first of our faculty to offer his services to the government. He was made National Secretary of the American Red Cross, and granted leave of absence from the Institute. The success of the Red Cross on the Western front is due to the energetic work of Dr. Axson perhaps more than to that of any other one man. Dr. Axson is at present in Geneva, Switzerland, taking a leading part in the organization of a world Red Cross. According to latest advices, Dr. Axson will return to our teaching staff next year.<x_0.7744><y_0.4633><class_Text>\n\n<x_0.5439><y_0.5297><x_0.7715><y_0.7852><class_Picture>",
+  "elapsed_sec": 2.1299875378608704,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 135,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

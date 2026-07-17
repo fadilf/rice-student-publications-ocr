@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.20959533527696,
+        373.2,
+        798.3443405247813,
+        2118.7200000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1026.9109924198249,
+        579.36,
+        1320.0301714285713,
+        598.08
+      ],
+      "text": "JOSEPH CHAFFIN BENSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1087.7580874635566,
+        605.5200000000001,
+        1202.0414134110788,
+        626.1600000000001
+      ],
+      "text": "Mart, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        870.6977772594753,
+        821.28,
+        1192.4852991253645,
+        840.0
+      ],
+      "text": "FRANCIS HANCOCK BERLETH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        927.8394402332362,
+        847.44,
+        1074.496541107872,
+        866.16
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1024.9607650145772,
+        1063.2,
+        1240.070847813411,
+        1081.9199999999998
+      ],
+      "text": "GERTRUDE BOXLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1084.0526553935858,
+        1089.3600000000001,
+        1251.5771895043733,
+        1108.08
+      ],
+      "text": "Harrisburg, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        866.7973224489796,
+        1286.16,
+        1127.7377492711373,
+        1304.8799999999999
+      ],
+      "text": "JOHN JOSEPH BESHARA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        923.9389854227405,
+        1314.48,
+        1114.4762029154517,
+        1331.28
+      ],
+      "text": "Port Arthur, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1021.0603102040815,
+        1490.6399999999999,
+        1316.3247393586007,
+        1509.3600000000001
+      ],
+      "text": "CHESTER EAVES BRADLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1080.1522005830905,
+        1516.8,
+        1245.9215300291546,
+        1535.52
+      ],
+      "text": "Baileyville, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1555><x_0.4971><y_0.8828><class_Picture>\n\n<x_0.6143><y_0.2414>JOSEPH CHAFFIN BENSON<x_0.7646><y_0.2492><class_Section-header>\n\n<x_0.6455><y_0.2523>Mart, Texas<x_0.7041><y_0.2609><class_Text>\n\n<x_0.5342><y_0.3422>FRANCIS HANCOCK BERLETH<x_0.6992><y_0.35><class_Section-header>\n\n<x_0.5635><y_0.3531>Houston, Texas<x_0.6387><y_0.3609><class_Text>\n\n<x_0.6133><y_0.443>GERTRUDE BOXLEY<x_0.7236><y_0.4508><class_Section-header>\n\n<x_0.6436><y_0.4539>Harrisburg, Texas<x_0.7295><y_0.4617><class_Text>\n\n<x_0.5322><y_0.5359>JOHN JOSEPH BESHARA<x_0.666><y_0.5437><class_Section-header>\n\n<x_0.5615><y_0.5477>Port Arthur, Texas<x_0.6592><y_0.5547><class_Text>\n\n<x_0.6113><y_0.6211>CHESTER EAVES BRADLEY<x_0.7627><y_0.6289><class_Section-header>\n\n<x_0.6416><y_0.632>Baileyville, Texas<x_0.7266><y_0.6398><class_Text>",
+  "elapsed_sec": 1.1409987807273865,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 72,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

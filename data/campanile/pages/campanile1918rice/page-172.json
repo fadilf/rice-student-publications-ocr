@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        329.342910782241,
+        1050.0,
+        359.7649116279069,
+        1333.2
+      ],
+      "text": "\"C\" COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        407.3480411557435,
+        913.2,
+        426.4592980972516,
+        1456.8
+      ],
+      "text": "John Sherwood Ansley..... Captain"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        437.96505482734324,
+        517.44,
+        456.8812989429175,
+        1933.2
+      ],
+      "text": "Otto Hugo Eisenloir, _First Lieutenant_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        468.3870556730091,
+        785.52,
+        491.20355630725857,
+        1578.72
+      ],
+      "text": "Sergeants: C. L. Carson, F. W. FRALey, E. A. Cain, L. Bromberg, Ed. Robinson"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        502.70931303735034,
+        774.48,
+        523.5756854122621,
+        1601.28
+      ],
+      "text": "Corporals: Peterson, M. R., Peterson, J. P., Parker, Nussbaum, Elliott, Burton"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        544.442057787174,
+        330.0,
+        1224.4517818181819,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1254.8737826638478,
+        344.88,
+        1296.8015402396054,
+        2023.1999999999998
+      ],
+      "text": "LEFT TO RIGHT--STANDING: EISENLOHR. ROBINSON, KCCH, EASTERLING, FRALEY, RICH, MUTERSBAUGH, BROMBERG, YOUNG, WILLIAMS, BELL, GEISECKE, BRADLEY, HORWITS, ANSLEY, VILBIG, CORNEILSON, GOLDBERG, POWELL, THOMAS, WIER, BUSH, BESHARA, CARSON, CUNYUS, JAPOUR, CAIN, LANDRAM."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1304.4070404510219,
+        361.91999999999996,
+        1350.0400417195208,
+        2025.12
+      ],
+      "text": "KNEELING: STUNSTON, FITCH, TIDNWELL, ELLIOT, PARROTT, ROOS, UPSHAW, BURTON, BROWN, LOVETT, STUDER, NussBAUM, TIMPSON, POLLARD, KLOTZ, PARKER, AIMERAS, WEBB, PETERSON, J. R., ROSE, MCCALEB, ROBERTS, PETERSON (M. R.)."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        76.02124989429174,
+        71.28,
+        1605.3118308668074,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.4375>\"C\" COMPANY<x_0.2578><y_0.5555><class_Title>\n\n<x_0.2822><y_0.3805>John Sherwood Ansley..... Captain<x_0.292><y_0.607><class_Text>\n\n<x_0.2979><y_0.2156>Otto Hugo Eisenloir, _First Lieutenant_<x_0.3076><y_0.8055><class_Text>\n\n<x_0.3135><y_0.3273>Sergeants: C. L. Carson, F. W. FRALey, E. A. Cain, L. Bromberg, Ed. Robinson<x_0.3252><y_0.6578><class_Text>\n\n<x_0.3311><y_0.3227>Corporals: Peterson, M. R., Peterson, J. P., Parker, Nussbaum, Elliott, Burton<x_0.3418><y_0.6672><class_Text>\n\n<x_0.3525><y_0.1375><x_0.7012><y_0.8516><class_Picture>\n\n<x_0.7168><y_0.1437>LEFT TO RIGHT--STANDING: EISENLOHR. ROBINSON, KCCH, EASTERLING, FRALEY, RICH, MUTERSBAUGH, BROMBERG, YOUNG, WILLIAMS, BELL, GEISECKE, BRADLEY, HORWITS, ANSLEY, VILBIG, CORNEILSON, GOLDBERG, POWELL, THOMAS, WIER, BUSH, BESHARA, CARSON, CUNYUS, JAPOUR, CAIN, LANDRAM.<x_0.7383><y_0.843><class_Caption>\n\n<x_0.7422><y_0.1508>KNEELING: STUNSTON, FITCH, TIDNWELL, ELLIOT, PARROTT, ROOS, UPSHAW, BURTON, BROWN, LOVETT, STUDER, NussBAUM, TIMPSON, POLLARD, KLOTZ, PARKER, AIMERAS, WEBB, PETERSON, J. R., ROSE, MCCALEB, ROBERTS, PETERSON (M. R.).<x_0.7656><y_0.8438><class_Caption>\n\n<x_0.1123><y_0.0297><x_0.8965><y_0.9602><class_Picture>",
+  "elapsed_sec": 1.7974955141544342,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 172,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

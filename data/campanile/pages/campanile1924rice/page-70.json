@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.3927298645759,
+        247.44,
+        676.3695965787598,
+        881.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        746.8013913043478,
+        268.08,
+        1404.2948766928012,
+        470.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.8028909479688,
+        570.0,
+        1206.0713214540272,
+        637.44
+      ],
+      "text": "ALVA MADSEN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.87239914469,
+        654.48,
+        1406.0507940128296,
+        712.56
+      ],
+      "text": "Candidate for B.A. degree; Chemical Assistant '21 '22; Biology Assistant '22-'24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        952.6339215965787,
+        860.64,
+        1408.0018132573057,
+        1470.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        325.7714383464006,
+        1110.0,
+        748.752410548824,
+        1173.84
+      ],
+      "text": "MILDRED ALLEEN MATHEWS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.05068567355667,
+        1185.1200000000001,
+        548.7729379900214,
+        1222.56
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        222.95272416250887,
+        1456.8,
+        674.4185773342838,
+        2066.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        918.295982893799,
+        1749.36,
+        1255.6272102637204,
+        1814.8799999999999
+      ],
+      "text": "CORA HUNTON MAURY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        769.8234183891661,
+        1831.9199999999998,
+        1099.3505687811833,
+        1863.84
+      ],
+      "text": "Candidate for B. .A. degree."
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1031><x_0.4248><y_0.3672><class_Picture>\n\n<x_0.4609><y_0.1117><x_0.7979><y_0.1961><class_Picture>\n\n<x_0.5752><y_0.2375>ALVA MADSEN Houston, Texas<x_0.6963><y_0.2656><class_Caption>\n\n<x_0.4717><y_0.2727>Candidate for B.A. degree; Chemical Assistant '21 '22; Biology Assistant '22-'24.<x_0.7988><y_0.2969><class_Caption>\n\n<x_0.5664><y_0.3586><x_0.7998><y_0.6125><class_Picture>\n\n<x_0.2451><y_0.4625>MILDRED ALLEEN MATHEWS Houston, Texas<x_0.4619><y_0.4891><class_Caption>\n\n<x_0.1904><y_0.4938>Candidate for B. A. degree.<x_0.3594><y_0.5094><class_Caption>\n\n<x_0.1924><y_0.607><x_0.4238><y_0.8609><class_Picture>\n\n<x_0.5488><y_0.7289>CORA HUNTON MAURY Houston, Texas<x_0.7217><y_0.7562><class_Caption>\n\n<x_0.4727><y_0.7633>Candidate for B. .A. degree.<x_0.6416><y_0.7766><class_Caption>",
+  "elapsed_sec": 1.3241906762123108,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 70,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

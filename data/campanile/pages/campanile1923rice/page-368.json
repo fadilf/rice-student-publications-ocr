@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        261.16736,
+        120.0,
+        1480.278471111111,
+        943.2
+      ],
+      "text": "Copyright 1923 Hart Schaffner & Marx"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        493.48117333333334,
+        999.36,
+        1242.1129244444444,
+        1387.4399999999998
+      ],
+      "text": "College young men who want correct fashion and newest ideas in Clothing, Hats, Shoes and Furnishings always find them at this great store—"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        474.3655111111111,
+        1475.52,
+        1253.6213333333335,
+        1606.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        584.9632711111111,
+        1633.2,
+        1150.6308266666665,
+        1659.3600000000001
+      ],
+      "text": "ON MAIN STREET AT PRESTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        466.75825777777777,
+        1788.7199999999998,
+        1264.9346844444447,
+        1824.48
+      ],
+      "text": "THE GIFT SHOP OF HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        348.7483022222222,
+        1869.3600000000001,
+        1384.8952177777778,
+        1961.2800000000002
+      ],
+      "text": "A visit to our most attractive shop is interesting at all times Let us help you when in need of gifts for all occasions"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        472.6099911111111,
+        2011.92,
+        1251.6707555555554,
+        2085.12
+      ],
+      "text": "A. SCHWARTZ, Inc."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        577.3560177777779,
+        2109.36,
+        1156.48256,
+        2152.56
+      ],
+      "text": "China, Glassware and Gift Shop"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        278.33244444444443,
+        2212.56,
+        1453.5555555555557,
+        2240.64
+      ],
+      "text": "515 MAIN STREET HOUSTON, TEXAS OPPOSITE BENDER HOTEL"
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.05>Copyright 1923 Hart Schaffner & Marx<x_0.8262><y_0.393><class_Picture>\n\n<x_0.3203><y_0.4164>College young men who want correct fashion and newest ideas in Clothing, Hats, Shoes and Furnishings always find them at this great store—<x_0.7041><y_0.5781><class_Caption>\n\n<x_0.3105><y_0.6148><x_0.71><y_0.6695><class_Picture>\n\n<x_0.3672><y_0.6805>ON MAIN STREET AT PRESTON<x_0.6572><y_0.6914><class_Caption>\n\n<x_0.3066><y_0.7453>THE GIFT SHOP OF HOUSTON<x_0.7158><y_0.7602><class_Caption>\n\n<x_0.2461><y_0.7789>A visit to our most attractive shop is interesting at all times Let us help you when in need of gifts for all occasions<x_0.7773><y_0.8172><class_Caption>\n\n<x_0.3096><y_0.8383>A. SCHWARTZ, Inc.<x_0.709><y_0.8688><class_Caption>\n\n<x_0.3633><y_0.8789>China, Glassware and Gift Shop<x_0.6602><y_0.8969><class_Caption>\n\n<x_0.21><y_0.9219>515 MAIN STREET HOUSTON, TEXAS OPPOSITE BENDER HOTEL<x_0.8125><y_0.9336><class_Page-footer>",
+  "elapsed_sec": 1.3414472043514252,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 368,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

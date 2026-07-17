@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        168.10143266475643,
+        219.252,
+        1472.2614326647565,
+        1060.6860000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.1216045845273,
+        1465.3100000000002,
+        1435.6796561604585,
+        1618.254
+      ],
+      "text": "OOTT BAL"
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.0906><x_0.8291><y_0.4383><class_Picture>\n\n<x_0.4121><y_0.6055>OOTT BAL<x_0.8105><y_0.6687><class_Caption>",
+  "elapsed_sec": 0.95332932472229,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.67",
+  "page": 113,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.67",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

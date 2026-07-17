@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        233.3437717466945,
+        320.64,
+        1344.1483034098817,
+        397.44
+      ],
+      "text": "American Title Guaranty Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        534.4102379958246,
+        438.71999999999997,
+        1035.4722505219206,
+        483.84000000000003
+      ],
+      "text": "Third Floor Esperson Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        650.7003312456507,
+        525.12,
+        926.9868615170495,
+        562.56
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        517.2398886569242,
+        845.52,
+        1062.2033625608906,
+        946.8000000000001
+      ],
+      "text": "INSURES LAND TITLES IN ALL PARTS OF TEXAS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        265.73329436325685,
+        1299.36,
+        1308.0515462769658,
+        1374.48
+      ],
+      "text": "Harris County Abstract Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        553.5317633959638,
+        1396.8,
+        1020.2530772442589,
+        1430.6399999999999
+      ],
+      "text": "FRANK J. BREAKER, Manager"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        507.67912595685453,
+        1644.48,
+        1073.7153013221991,
+        1702.5600000000002
+      ],
+      "text": "Abstracts of Titles"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        681.1386778009742,
+        1978.0800000000002,
+        900.2557494780792,
+        2004.48
+      ],
+      "text": "FAIRFAX 5191"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1336>American Title Guaranty Company<x_0.7568><y_0.1656><class_Title>\n\n<x_0.3418><y_0.1828>Third Floor Esperson Building<x_0.5986><y_0.2016><class_Caption>\n\n<x_0.4014><y_0.2188>HOUSTON, TEXAS<x_0.543><y_0.2344><class_Caption>\n\n<x_0.333><y_0.3523>INSURES LAND TITLES IN ALL PARTS OF TEXAS<x_0.6123><y_0.3945><class_Title>\n\n<x_0.2041><y_0.5414>Harris County Abstract Company<x_0.7383><y_0.5727><class_Title>\n\n<x_0.3516><y_0.582>FRANK J. BREAKER, Manager<x_0.5908><y_0.5961><class_Caption>\n\n<x_0.3281><y_0.6852>Abstracts of Titles<x_0.6182><y_0.7094><class_Title>\n\n<x_0.417><y_0.8242>FAIRFAX 5191<x_0.5293><y_0.8352><class_Caption>",
+  "elapsed_sec": 2.070344924926758,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 361,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

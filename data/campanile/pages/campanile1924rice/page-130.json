@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        583.1108766928011,
+        249.36,
+        1089.7905744832503,
+        300.0
+      ],
+      "text": "Commencement 1923"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        800.2593186029936,
+        330.0,
+        1444.2907712045617,
+        817.44
+      ],
+      "text": "Sunday, June the third, nineteen hundred and twenty-three, dawned clear, and hot. In the soul of each member of the class of twenty-three there was strange stirring, each was just beginning to realize why the graduation exercises are called Commence- ment. It meant the opening of a new era in life, an era scarcely thought about, hitherto. They were about to leave, forever, the life of an undergraduate at Rice, and begin the seemingly endless task of facing the world."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.8776108339273,
+        828.72,
+        1440.3887327156096,
+        1181.28
+      ],
+      "text": "They prepared for the Academic Procession with not unmixed sentiments. The thought of graduation thrilled them! The knowledge that they would soon receive tangible evidence of success in this, their hardest task yet undertaken, inspired them. They were secure in the thought that from these halls of learning they were fitted to cope with problems in the business world, from these beautiful architectural monuments, to the unintended eye merely cold mountains of marble, while to the class of twenty- three, teeming with life, and warm with the memories of happy days and hard work. _Au revoir_ but not good-bye, for each would leave a bit of himself with Rice and take away a bit of Rice with him."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.12169351389872,
+        1211.2800000000002,
+        1438.4377134711335,
+        2101.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.377><y_0.1039>Commencement 1923<x_0.6367><y_0.125><class_Title>\n\n<x_0.4883><y_0.1375>Sunday, June the third, nineteen hundred and twenty-three, dawned clear, and hot. In the soul of each member of the class of twenty-three there was strange stirring, each was just beginning to realize why the graduation exercises are called Commence- ment. It meant the opening of a new era in life, an era scarcely thought about, hitherto. They were about to leave, forever, the life of an undergraduate at Rice, and begin the seemingly endless task of facing the world.<x_0.8184><y_0.3406><class_Text>\n\n<x_0.2021><y_0.3453>They prepared for the Academic Procession with not unmixed sentiments. The thought of graduation thrilled them! The knowledge that they would soon receive tangible evidence of success in this, their hardest task yet undertaken, inspired them. They were secure in the thought that from these halls of learning they were fitted to cope with problems in the business world, from these beautiful architectural monuments, to the unintended eye merely cold mountains of marble, while to the class of twenty- three, teeming with life, and warm with the memories of happy days and hard work. _Au revoir_ but not good-bye, for each would leave a bit of himself with Rice and take away a bit of Rice with him.<x_0.8164><y_0.4922><class_Text>\n\n<x_0.2012><y_0.5047><x_0.8154><y_0.8758><class_Picture>",
+  "elapsed_sec": 1.8957126140594482,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 130,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

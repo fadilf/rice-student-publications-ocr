@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        229.41793602225314,
+        91.92,
+        1332.6950653685674,
+        166.8
+      ],
+      "text": "629 Rice Institute 20"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        231.36891237830324,
+        241.92000000000002,
+        1237.292321557719,
+        330.0
+      ],
+      "text": "EVERYONE HAS IDEALS - SO WE PRESENT --"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.49346536856746,
+        335.52000000000004,
+        1384.0057435326844,
+        1980.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.0383>629 Rice Institute 20<x_0.751><y_0.0695><class_Title>\n\n<x_0.1865><y_0.1008>EVERYONE HAS IDEALS - SO WE PRESENT --<x_0.7021><y_0.1375><class_Text>\n\n<x_0.1758><y_0.1398><x_0.7773><y_0.825><class_Picture>",
+  "elapsed_sec": 2.5692299902439117,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 331,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

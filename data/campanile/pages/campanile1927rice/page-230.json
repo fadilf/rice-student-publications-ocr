@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        746.0546205023761,
+        279.36,
+        1014.5033460964019,
+        401.28
+      ],
+      "text": "Southwest\nRelays"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.4130509164969,
+        260.64,
+        643.0452257976917,
+        408.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1119.463676306857,
+        258.72,
+        1466.144915682281,
+        406.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.70627345553294,
+        472.56,
+        1471.8026286490156,
+        665.52
+      ],
+      "text": "More than a thousand athletes, from all parts of the country and from Mexico as well, competed in a colorful spectacle at the third annual Rice Relays. The outstanding performance of the day was that of the Iowa State College team which broke the world’s inter-collegiate record in the university medley relay. The old record was lowered six- tenths of a second by the new mark of 7:34."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.46211541072637,
+        671.28,
+        1469.8516931432453,
+        744.4799999999999
+      ],
+      "text": "Fifteen Rice Relay records were broken and two others equalled as additional features of the meet. Seven of the new records were in the university class."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.70627345553294,
+        750.0,
+        1469.8516931432453,
+        864.48
+      ],
+      "text": "White, crack pole vaulter of Illinois, made a new national inter-collegiate Record when he skimmed over the bar at a height of 13 feet, 31⁄2 inches. He had little trouble winning this event with a vault of 12 feet, 81⁄2 inches, previous to setting the record."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.46211541072637,
+        868.08,
+        1469.8516931432453,
+        976.8
+      ],
+      "text": "The four-mile relay was one of the hardest-fought races of the day. Three of the four entries were closely bunched until the last lap when Rue of Illinois forged into the lead to win the race over Brunson of Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.7553379497624,
+        984.48,
+        1469.8516931432453,
+        1173.84
+      ],
+      "text": "Michigan State runners lowered the record set at last year's relays considerably in the 440-yard university relay. Notre Dame and Kansas University finished third and fourth respectively in this race. Other new Rice Relay marks were made by Cockrell of Texas in the 100-yard dash and by Kennedy of the Texas Aggies in the 220-yard low hurdles."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.4130509164969,
+        1548.72,
+        1468.0958511880513,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        700.2076361167684,
+        2070.0,
+        1125.1213892735911,
+        2088.72
+      ],
+      "text": "BRUNSON GETS LEAD IN 4-MILE RELAY"
+    }
+  ],
+  "raw_text": "<x_0.4395><y_0.1164>Southwest\nRelays<x_0.5771><y_0.1672><class_Title>\n\n<x_0.208><y_0.1086><x_0.3867><y_0.1703><class_Picture>\n\n<x_0.6309><y_0.1078><x_0.8086><y_0.1695><class_Picture>\n\n<x_0.2061><y_0.1969>More than a thousand athletes, from all parts of the country and from Mexico as well, competed in a colorful spectacle at the third annual Rice Relays. The outstanding performance of the day was that of the Iowa State College team which broke the world’s inter-collegiate record in the university medley relay. The old record was lowered six- tenths of a second by the new mark of 7:34.<x_0.8115><y_0.2773><class_Text>\n\n<x_0.207><y_0.2797>Fifteen Rice Relay records were broken and two others equalled as additional features of the meet. Seven of the new records were in the university class.<x_0.8105><y_0.3102><class_Text>\n\n<x_0.2061><y_0.3125>White, crack pole vaulter of Illinois, made a new national inter-collegiate Record when he skimmed over the bar at a height of 13 feet, 31⁄2 inches. He had little trouble winning this event with a vault of 12 feet, 81⁄2 inches, previous to setting the record.<x_0.8105><y_0.3602><class_Text>\n\n<x_0.207><y_0.3617>The four-mile relay was one of the hardest-fought races of the day. Three of the four entries were closely bunched until the last lap when Rue of Illinois forged into the lead to win the race over Brunson of Rice.<x_0.8105><y_0.407><class_Text>\n\n<x_0.2051><y_0.4102>Michigan State runners lowered the record set at last year's relays considerably in the 440-yard university relay. Notre Dame and Kansas University finished third and fourth respectively in this race. Other new Rice Relay marks were made by Cockrell of Texas in the 100-yard dash and by Kennedy of the Texas Aggies in the 220-yard low hurdles.<x_0.8105><y_0.4891><class_Text>\n\n<x_0.208><y_0.6453><x_0.8096><y_0.8516><class_Picture>\n\n<x_0.416><y_0.8625>BRUNSON GETS LEAD IN 4-MILE RELAY<x_0.6338><y_0.8703><class_Page-footer>",
+  "elapsed_sec": 2.152135580778122,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 230,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

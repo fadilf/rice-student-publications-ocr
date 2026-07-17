@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        214.09511148225465,
+        461.28000000000003,
+        808.2656244954767,
+        774.48
+      ],
+      "text": "Leonard Hilty, King of the P. T. division of athletics and line coach for both the Regular and Slime squads, has done good service. He is an all-American tackle, and his knowledge of linework has been a great help in developing out of a light squad a line that was able to hold heavier opponents."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        254.07048239387615,
+        1441.92,
+        585.5735582463466,
+        1893.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        317.05606680584555,
+        1957.44,
+        536.043098677801,
+        1983.84
+      ],
+      "text": "BOB COUNTRYMAN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        994.8823560194849,
+        390.0,
+        1364.410784690327,
+        851.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1097.843311343076,
+        909.36,
+        1244.4846719554628,
+        935.52
+      ],
+      "text": "L. F. HILTY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        796.9555195546278,
+        1522.56,
+        1389.1760144746,
+        1788.7199999999998
+      ],
+      "text": "Bob Countryman has had the baseball team for nearly two years now. He is an experienced man, having played big league ball, and is manager and player in an Eastern league. While he has yet to turn out a championship team, he has put some good ones on the field."
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1922>Leonard Hilty, King of the P. T. division of athletics and line coach for both the Regular and Slime squads, has done good service. He is an all-American tackle, and his knowledge of linework has been a great help in developing out of a light squad a line that was able to hold heavier opponents.<x_0.4824><y_0.3227><class_Text>\n\n<x_0.1982><y_0.6008><x_0.3682><y_0.7891><class_Picture>\n\n<x_0.2305><y_0.8156>BOB COUNTRYMAN<x_0.3428><y_0.8266><class_Caption>\n\n<x_0.5781><y_0.1625><x_0.7676><y_0.3547><class_Picture>\n\n<x_0.6309><y_0.3789>L. F. HILTY<x_0.7061><y_0.3898><class_Section-header>\n\n<x_0.4766><y_0.6344>Bob Countryman has had the baseball team for nearly two years now. He is an experienced man, having played big league ball, and is manager and player in an Eastern league. While he has yet to turn out a championship team, he has put some good ones on the field.<x_0.7803><y_0.7453><class_Text>",
+  "elapsed_sec": 1.8132421374320984,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 219,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

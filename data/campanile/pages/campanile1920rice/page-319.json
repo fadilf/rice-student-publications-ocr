@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        457.44459008746355,
+        478.08,
+        1274.3948501457726,
+        712.56
+      ],
+      "text": "Compare\nThe Houston Post"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        396.40247230320705,
+        1048.08,
+        1203.9916408163265,
+        1447.4399999999998
+      ],
+      "text": "with other daily newspapers and\nthen decide for yourself. It's dif-\nferent. You'll like it. It's clean,\neasy to read and really worth\nreading"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        731.6465632653061,
+        1695.1200000000001,
+        866.7973224489796,
+        1961.2800000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3223><y_0.1992>Compare\nThe Houston Post<x_0.7412><y_0.2969><class_Text>\n\n<x_0.291><y_0.4367>with other daily newspapers and\nthen decide for yourself. It's dif-\nferent. You'll like it. It's clean,\neasy to read and really worth\nreading<x_0.7051><y_0.6031><class_Text>\n\n<x_0.4629><y_0.7063><x_0.5322><y_0.8172><class_Picture>",
+  "elapsed_sec": 1.3649353086948395,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 319,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

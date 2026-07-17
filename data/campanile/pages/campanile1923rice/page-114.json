@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.0879644444445,
+        223.2,
+        1459.2122311111114,
+        2105.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        687.75872,
+        2141.28,
+        1059.3437866666668,
+        2182.56
+      ],
+      "text": "William Marsh Rice"
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.093><x_0.8154><y_0.8773><class_Picture>\n\n<x_0.4199><y_0.8922>William Marsh Rice<x_0.6104><y_0.9094><class_Caption>",
+  "elapsed_sec": 2.1350516080856323,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 114,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

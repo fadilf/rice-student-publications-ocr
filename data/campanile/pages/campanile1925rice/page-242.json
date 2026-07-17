@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        689.9369120113718,
+        127.44,
+        1183.1433188343995,
+        174.48
+      ],
+      "text": "# APPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        349.04138052594175,
+        337.44,
+        779.4512420753376,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.3232921108742,
+        763.2,
+        670.8249199715707,
+        815.52
+      ],
+      "text": "JACK HOPKINS<br> Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.6419945984363,
+        339.36,
+        1520.1384437810948,
+        605.5200000000001
+      ],
+      "text": "The Aggie line, reputed to be the best in the conference, consistently failed to check the onrushes of the Rice backs, who time and again ripped off neat gains through the Aggie forwards. On the other hand, the Rice line spilled play after play that was directed through the line."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        836.5921978678039,
+        613.2,
+        1518.383260838664,
+        841.92
+      ],
+      "text": "At the end of the first half, the A. & M. team had been unable to puncture the Owl goal line. The score stood 6 to o with Rice still on the long end of the score. The third quarter was hard fought throughout, but it looked like our game from every angle as the"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.1409739872068,
+        879.36,
+        1516.4330575692966,
+        1338.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        347.0911772565743,
+        1380.0,
+        1417.36273148543,
+        1413.84
+      ],
+      "text": "team continued to plow through the A. &M. line for yard after yard."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        347.0911772565743,
+        1417.44,
+        901.3389464108031,
+        2036.16
+      ],
+      "text": "Then it seemed as if everything went wrong. The last period opened with the Aggies attempting the forward passing game as a last resort. The Owls were fully capable of stopping this game for they had been coached hard on all Aggie passes. They did stop the passes but the trouble came from the penalties which Rice received. Time and again they were given 15-yard penalties and as a result the team was put on the defense with the Aggies well in our territory. These penalties also had an affect in that the morale of the team was not as stern as before. Therefore the Aggies completed a"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        985.0026666666665,
+        1473.84,
+        1506.877061549396,
+        2111.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4307><y_0.0531># APPANILE<x_0.6836><y_0.0727><class_Title>\n\n<x_0.2559><y_0.1406><x_0.4766><y_0.3133><class_Picture>\n\n<x_0.3145><y_0.318>JACK HOPKINS<br> Galveston, Texas<x_0.4209><y_0.3398><class_Caption>\n\n<x_0.5049><y_0.1414>The Aggie line, reputed to be the best in the conference, consistently failed to check the onrushes of the Rice backs, who time and again ripped off neat gains through the Aggie forwards. On the other hand, the Rice line spilled play after play that was directed through the line.<x_0.8564><y_0.2523><class_Text>\n\n<x_0.5059><y_0.2555>At the end of the first half, the A. & M. team had been unable to puncture the Owl goal line. The score stood 6 to o with Rice still on the long end of the score. The third quarter was hard fought throughout, but it looked like our game from every angle as the<x_0.8555><y_0.3508><class_Text>\n\n<x_0.2539><y_0.3664><x_0.8545><y_0.5578><class_Picture>\n\n<x_0.2549><y_0.575>team continued to plow through the A. &M. line for yard after yard.<x_0.8037><y_0.5891><class_Text>\n\n<x_0.2549><y_0.5906>Then it seemed as if everything went wrong. The last period opened with the Aggies attempting the forward passing game as a last resort. The Owls were fully capable of stopping this game for they had been coached hard on all Aggie passes. They did stop the passes but the trouble came from the penalties which Rice received. Time and again they were given 15-yard penalties and as a result the team was put on the defense with the Aggies well in our territory. These penalties also had an affect in that the morale of the team was not as stern as before. Therefore the Aggies completed a<x_0.5391><y_0.8484><class_Text>\n\n<x_0.582><y_0.6141><x_0.8496><y_0.8797><class_Picture>",
+  "elapsed_sec": 2.0909639298915863,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 242,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

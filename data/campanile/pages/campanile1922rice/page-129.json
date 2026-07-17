@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        115.75424908958483,
+        301.92,
+        1305.8508061179898,
+        834.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        570.8886689002185,
+        860.64,
+        848.9613692643845,
+        886.8
+      ],
+      "text": "_\"Miss Civilization\"_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        121.40930400582668,
+        933.84,
+        1304.0957890750183,
+        1237.4399999999998
+      ],
+      "text": "It was decided that the first bill should consist of three one-act plays. Under the careful direction of Mr. Lawrence, and employing a very capable cast, \"The Very Naked Boy\" afforded comedy of a high order. Miss Marjorie North was seen as \"The Girl,\" Lawrence Humason as \"The Youth,\" and Dale Shepherd as \"The Boy.\" \"The Rising of the Moon,\" with parts played by Mr. Tidden, Stayton Nunn, Joe Benson, and Reginald Bickford, furnished the audience one continuous thrill. The actors were coached by Dr. Slaughter. Appearing in the play, \"Miss Civilization,\" directed by Mr. Tidden. were Miss Jean Sproule, Tom Rather, H. C. Nicholas, R. N. Lawrence, and Stayton Nunn."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        123.35932294246176,
+        1273.1999999999998,
+        1300.195751201748,
+        2056.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        509.85307618353977,
+        2090.64,
+        860.2714790968682,
+        2124.48
+      ],
+      "text": "_\"The Very Naked Roy\"_"
+    }
+  ],
+  "raw_text": "<x_0.1465><y_0.1258><x_0.7568><y_0.3477><class_Picture>\n\n<x_0.3799><y_0.3586>_\"Miss Civilization\"_<x_0.5225><y_0.3695><class_Caption>\n\n<x_0.1494><y_0.3891>It was decided that the first bill should consist of three one-act plays. Under the careful direction of Mr. Lawrence, and employing a very capable cast, \"The Very Naked Boy\" afforded comedy of a high order. Miss Marjorie North was seen as \"The Girl,\" Lawrence Humason as \"The Youth,\" and Dale Shepherd as \"The Boy.\" \"The Rising of the Moon,\" with parts played by Mr. Tidden, Stayton Nunn, Joe Benson, and Reginald Bickford, furnished the audience one continuous thrill. The actors were coached by Dr. Slaughter. Appearing in the play, \"Miss Civilization,\" directed by Mr. Tidden. were Miss Jean Sproule, Tom Rather, H. C. Nicholas, R. N. Lawrence, and Stayton Nunn.<x_0.7559><y_0.5156><class_Text>\n\n<x_0.1504><y_0.5305><x_0.7539><y_0.857><class_Picture>\n\n<x_0.3486><y_0.8711>_\"The Very Naked Roy\"_<x_0.5283><y_0.8852><class_Caption>",
+  "elapsed_sec": 1.808471143245697,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 129,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        359.4828474576271,
+        1545.1200000000001,
+        1319.634350282486,
+        1807.44
+      ],
+      "text": "**Star Emgraving Co. Houston, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        355.58137853107337,
+        1809.3600000000001,
+        1325.2914802259888,
+        2028.72
+      ],
+      "text": "Makers of Printing Plates for School Annvals and all Advertising and Commercial Purposes."
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.6438>**Star Emgraving Co. Houston, Texas.**<x_0.751><y_0.7531><class_Title>\n\n<x_0.2568><y_0.7539>Makers of Printing Plates for School Annvals and all Advertising and Commercial Purposes.<x_0.7539><y_0.8453><class_Text>",
+  "elapsed_sec": 1.3705289363861084,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 287,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

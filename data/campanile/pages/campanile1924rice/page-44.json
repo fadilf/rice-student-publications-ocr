@@ -1,0 +1,100 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        546.8219187455453,
+        667.44,
+        1118.470557377049,
+        780.0
+      ],
+      "text": "Candidates for Advanced Degrees"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        440.10116607270135,
+        886.8,
+        1234.5562024233784,
+        916.8000000000001
+      ],
+      "text": "BACHELOR OF SCIENCE IN ARCHITECTURE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.6080741268709,
+        948.7199999999999,
+        1185.000313613685,
+        982.56
+      ],
+      "text": "ERNEST LEONARD SHULT, B.S. in Architecture"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        678.3206158232359,
+        1108.08,
+        992.6298161083392,
+        1136.16
+      ],
+      "text": "MASTER OF ARTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        592.4757690662865,
+        1168.0800000000002,
+        1087.8395552387742,
+        1479.36
+      ],
+      "text": "HANS FREDRICH ANDER, M.A.<br> ALBERT BRANN BELANGER, M.A<br> EDWARD ERIC DUNLAY, M.A. CHARLES FREDRICK ROOS, M.A. KENNETH THORPE ROWE, M.A. JAMES SILAS WATT, M.A. GEORGE GUION WILLIAMS, M.A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        613.5467769066286,
+        1601.28,
+        1065.0126300784034,
+        1627.44
+      ],
+      "text": "DOCTOR OF PHILOSOPHY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        594.4267883107626,
+        1666.8,
+        994.5808353528154,
+        1700.64
+      ],
+      "text": "ARISTOTLE MICHAL, Ph.D."
+    }
+  ],
+  "raw_text": "<x_0.3584><y_0.2781>Candidates for Advanced Degrees<x_0.6514><y_0.325><class_Title>\n\n<x_0.3037><y_0.3695>BACHELOR OF SCIENCE IN ARCHITECTURE<x_0.7109><y_0.382><class_Section-header>\n\n<x_0.3301><y_0.3953>ERNEST LEONARD SHULT, B.S. in Architecture<x_0.6855><y_0.4094><class_Text>\n\n<x_0.4258><y_0.4617>MASTER OF ARTS<x_0.5869><y_0.4734><class_Section-header>\n\n<x_0.3818><y_0.4867>HANS FREDRICH ANDER, M.A.<br> ALBERT BRANN BELANGER, M.A<br> EDWARD ERIC DUNLAY, M.A. CHARLES FREDRICK ROOS, M.A. KENNETH THORPE ROWE, M.A. JAMES SILAS WATT, M.A. GEORGE GUION WILLIAMS, M.A.<x_0.6357><y_0.6164><class_Text>\n\n<x_0.3926><y_0.6672>DOCTOR OF PHILOSOPHY<x_0.624><y_0.6781><class_Section-header>\n\n<x_0.3828><y_0.6945>ARISTOTLE MICHAL, Ph.D.<x_0.5879><y_0.7086><class_Text>",
+  "elapsed_sec": 3.81030535697937,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 44,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.71",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

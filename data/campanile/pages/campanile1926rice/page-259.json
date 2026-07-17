@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        225.03370786516854,
+        82.56,
+        1364.0043146067412,
+        161.28
+      ],
+      "text": "# Rice Housing 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.92084494382019,
+        200.64,
+        1375.316008988764,
+        723.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        670.6754606741572,
+        738.72,
+        924.018408988764,
+        770.64
+      ],
+      "text": "_Texas A. & M._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.21528988764047,
+        796.8000000000001,
+        769.7503011235954,
+        1104.48
+      ],
+      "text": "The old, old story of a smaller, desperately fighting team holding a larger, more powerful one to a small score, was re-enacted November 14th, when Rice surprised Southwestern fans by holding the powerful fight ing Aggies to a 17-0 score, on Rice Field."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.26499775280902,
+        1110.0,
+        767.8000089887639,
+        1426.8000000000002
+      ],
+      "text": "Wilson, Kishi, and Hunt, aided by the greatest line A. & M, has ever had, were unable to do more than score a field goal during the first half; but this same combination came back in the second period, and made two touchdowns, one in the third, and one in the fourth quarter."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.7809977528091,
+        794.88,
+        1379.216593258427,
+        1072.56
+      ],
+      "text": "The Owls staged a game fight, but had many lapses into poor football. Only Underwood played a consistently effective game, though Hert ing, Joseph, and Heyck all showed flashes of vigorous football against their superior opponents."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        809.7312898876404,
+        1074.48,
+        1377.2663011235957,
+        1301.28
+      ],
+      "text": "To really understand the signifi cance of the score, one must consider that it was only ten days later that the same Aggie team soundly de feated the wonderful Texas machine 28-0."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.7809977528091,
+        1306.8,
+        1377.2663011235957,
+        1417.44
+      ],
+      "text": "Rice did the best they could a gainst a much better team, and this is all that could be asked."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.1655820224719,
+        1516.8,
+        1373.5607460674157,
+        2011.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0344># Rice Housing 20<x_0.7715><y_0.0672><class_Title>\n\n<x_0.1777><y_0.0836><x_0.7773><y_0.3016><class_Picture>\n\n<x_0.416><y_0.3078>_Texas A. & M._<x_0.5459><y_0.3211><class_Caption>\n\n<x_0.1758><y_0.332>The old, old story of a smaller, desperately fighting team holding a larger, more powerful one to a small score, was re-enacted November 14th, when Rice surprised Southwestern fans by holding the powerful fight ing Aggies to a 17-0 score, on Rice Field.<x_0.4668><y_0.4602><class_Text>\n\n<x_0.1748><y_0.4625>Wilson, Kishi, and Hunt, aided by the greatest line A. & M, has ever had, were unable to do more than score a field goal during the first half; but this same combination came back in the second period, and made two touchdowns, one in the third, and one in the fourth quarter.<x_0.4658><y_0.5945><class_Text>\n\n<x_0.4863><y_0.3312>The Owls staged a game fight, but had many lapses into poor football. Only Underwood played a consistently effective game, though Hert ing, Joseph, and Heyck all showed flashes of vigorous football against their superior opponents.<x_0.7793><y_0.4469><class_Text>\n\n<x_0.4873><y_0.4477>To really understand the signifi cance of the score, one must consider that it was only ten days later that the same Aggie team soundly de feated the wonderful Texas machine 28-0.<x_0.7783><y_0.5422><class_Text>\n\n<x_0.4863><y_0.5445>Rice did the best they could a gainst a much better team, and this is all that could be asked.<x_0.7783><y_0.5906><class_Text>\n\n<x_0.1768><y_0.632><x_0.7764><y_0.8383><class_Picture>",
+  "elapsed_sec": 1.7346858978271484,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 259,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

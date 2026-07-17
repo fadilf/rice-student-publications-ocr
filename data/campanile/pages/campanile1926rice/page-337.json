@@ -1,0 +1,59 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        249.4522529534399,
+        90.816,
+        1478.9921445448228,
+        177.408
+      ],
+      "text": "Rice Inside 20"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        255.67288394718557,
+        245.52,
+        1493.792956219597,
+        418.70399999999995
+      ],
+      "text": "OUR FAMILY ALBUM CLIPPED FROM THEIR FAVORITE SCRAP BOOKS."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.4308102849201,
+        449.59200000000004,
+        1508.3792633773453,
+        2153.184
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1836><y_0.0344>Rice Inside 20<x_0.7568><y_0.0672><class_Title>\n\n<x_0.1865><y_0.093>OUR FAMILY ALBUM CLIPPED FROM THEIR FAVORITE SCRAP BOOKS.<x_0.7637><y_0.1586><class_Section-header>\n\n<x_0.1738><y_0.1703><x_0.7705><y_0.8156><class_Picture>",
+  "elapsed_sec": 1.9744484424591064,
+  "image_size": [
+    1855,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 337,
+  "render_size": [
+    1855,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

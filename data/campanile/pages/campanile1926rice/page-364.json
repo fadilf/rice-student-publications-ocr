@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        721.0639777468707,
+        420.0,
+        1086.8720445062586,
+        1070.64
+      ],
+      "text": "Coal and Wood"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        311.35894297635605,
+        1357.44,
+        1481.1643660639777,
+        1456.8
+      ],
+      "text": "Central Wood & Coal Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        564.7907716272601,
+        1552.5600000000002,
+        823.8804317107093,
+        1599.36
+      ],
+      "text": "Preston 422"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        947.7674303198886,
+        1554.48,
+        1235.536442837274,
+        1590.0
+      ],
+      "text": "Preston 1166"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.30991933240614,
+        1783.2,
+        1483.115342420028,
+        1811.2800000000002
+      ],
+      "text": "JAS. P. HOUSTOUN GEO. A. TYLER LOUIS A. STEVESON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        753.4501852573018,
+        1848.72,
+        1058.3877897079278,
+        1912.5600000000002
+      ],
+      "text": "Insurance"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        475.2409568845619,
+        1980.0,
+        1323.135281223922,
+        2038.08
+      ],
+      "text": "HOUSTOUN & TYLER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        671.509178303199,
+        2058.72,
+        1126.867059805285,
+        2085.12
+      ],
+      "text": "608-612 Union National Bank Building"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        501.9693329624478,
+        2101.92,
+        1290.7490737134913,
+        2148.72
+      ],
+      "text": "Complete “Hartford” Service for Automobiles"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        608.6877396383866,
+        2154.48,
+        1193.5904511821975,
+        2190.0
+      ],
+      "text": "Private Branch Exchange: Preston 1692"
+    }
+  ],
+  "raw_text": "<x_0.4375><y_0.175>Coal and Wood<x_0.625><y_0.4461><class_Title>\n\n<x_0.2275><y_0.5656>Central Wood & Coal Co.<x_0.8271><y_0.607><class_Title>\n\n<x_0.3574><y_0.6469>Preston 422<x_0.4902><y_0.6664><class_Text>\n\n<x_0.5537><y_0.6477>Preston 1166<x_0.7012><y_0.6625><class_Text>\n\n<x_0.2285><y_0.743>JAS. P. HOUSTOUN GEO. A. TYLER LOUIS A. STEVESON<x_0.8281><y_0.7547><class_Text>\n\n<x_0.4541><y_0.7703>Insurance<x_0.6104><y_0.7969><class_Text>\n\n<x_0.3115><y_0.825>HOUSTOUN & TYLER<x_0.7461><y_0.8492><class_Text>\n\n<x_0.4121><y_0.8578>608-612 Union National Bank Building<x_0.6455><y_0.8688><class_Text>\n\n<x_0.3252><y_0.8758>Complete “Hartford” Service for Automobiles<x_0.7295><y_0.8953><class_Text>\n\n<x_0.3799><y_0.8977>Private Branch Exchange: Preston 1692<x_0.6797><y_0.9125><class_Text>",
+  "elapsed_sec": 1.8936786353588104,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 364,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.2901303370786,
+        217.44,
+        1464.8344179775283,
+        665.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        327.8141033707865,
+        80.64,
+        1438.3104449438201,
+        148.07999999999998
+      ],
+      "text": "The 1925 Champions"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        478.3766561797753,
+        712.56,
+        687.8380314606742,
+        748.0799999999999
+      ],
+      "text": "_Texas Aggies_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        297.3895460674157,
+        770.64,
+        864.9245573033706,
+        1121.28
+      ],
+      "text": "The new Rice team was thoroughly tried in the opening contest against the Aggies from College Station. Wood started the game but was relieved by Ables in the eighth. The Aggies started the game right with two runs in the first inning. It was necessary to play ten innings to give the victory to the Owls."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.33983820224717,
+        1125.12,
+        866.8748494382023,
+        1475.52
+      ],
+      "text": "A. and M. more than evened the score when the Owls met the Farmers on Kyle Field. The score itself was not so far against the Blue and Gray, but this game marked the first Conference loss for the men under Bedenk. The Aggies added a prize scalp to their belt when they won by a score of 5 to 4."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1070.6803775280898,
+        710.64,
+        1333.5797573033708,
+        750.0
+      ],
+      "text": "_Texas University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        903.1502831460675,
+        772.5600000000001,
+        1472.4405573033707,
+        1239.36
+      ],
+      "text": "The first victory against Texas was the sweetest that Wood could have hoped for. The Steers used three pitchers to stem the hitting Owls, but to no avail. Williamson, Clements, and Cox represented Tex- as, while Wood pitched the full nine innings for Rice. In the third inning, Hale and DaCamara each tapped Williamson for home runs. Hale repeated the feat in the eighth. The final score was 8 to 3."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        904.9055460674158,
+        1243.2,
+        1474.3908494382022,
+        1470.0
+      ],
+      "text": "This score was exactly reversed three weeks later in Houston, the Steers taking the game 8 to 3 . The twirling of Clements and the hitting of Williamson were the two main factors in the Texas win."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        303.045393258427,
+        1528.0800000000002,
+        1466.7847101123598,
+        1993.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.0906><x_0.8232><y_0.2773><class_Picture>\n\n<x_0.2402><y_0.0336>The 1925 Champions<x_0.8096><y_0.0617><class_Title>\n\n<x_0.3174><y_0.2969>_Texas Aggies_<x_0.4248><y_0.3117><class_Caption>\n\n<x_0.2246><y_0.3211>The new Rice team was thoroughly tried in the opening contest against the Aggies from College Station. Wood started the game but was relieved by Ables in the eighth. The Aggies started the game right with two runs in the first inning. It was necessary to play ten innings to give the victory to the Owls.<x_0.5156><y_0.4672><class_Text>\n\n<x_0.2256><y_0.4688>A. and M. more than evened the score when the Owls met the Farmers on Kyle Field. The score itself was not so far against the Blue and Gray, but this game marked the first Conference loss for the men under Bedenk. The Aggies added a prize scalp to their belt when they won by a score of 5 to 4.<x_0.5166><y_0.6148><class_Text>\n\n<x_0.6211><y_0.2961>_Texas University_<x_0.7559><y_0.3125><class_Caption>\n\n<x_0.5352><y_0.3219>The first victory against Texas was the sweetest that Wood could have hoped for. The Steers used three pitchers to stem the hitting Owls, but to no avail. Williamson, Clements, and Cox represented Tex- as, while Wood pitched the full nine innings for Rice. In the third inning, Hale and DaCamara each tapped Williamson for home runs. Hale repeated the feat in the eighth. The final score was 8 to 3.<x_0.8271><y_0.5164><class_Text>\n\n<x_0.5361><y_0.518>This score was exactly reversed three weeks later in Houston, the Steers taking the game 8 to 3 . The twirling of Clements and the hitting of Williamson were the two main factors in the Texas win.<x_0.8281><y_0.6125><class_Text>\n\n<x_0.2275><y_0.6367><x_0.8242><y_0.8305><class_Picture>",
+  "elapsed_sec": 2.4130915999412537,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

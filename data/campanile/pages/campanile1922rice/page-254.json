@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        318.62341391941396,
+        296.15999999999997,
+        791.0287472527473,
+        1126.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        914.8839853479852,
+        1233.84,
+        1362.518271062271,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.5738901098901,
+        1672.56,
+        831.0135091575089,
+        2066.16
+      ],
+      "text": "HARLAN-\"Nepos\" ran and won his last half mile for Rice in the S. M. U. meet. A crippled ankle received in baseball shut him out of the A. & M. and conference events, and he was sorely missed. Until this injury he had won three firsts in the half mile, besides lapping off his part of the regularly winning relay."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        865.3418901098902,
+        292.56,
+        1377.7319853479855,
+        881.2800000000001
+      ],
+      "text": "ALEXANDER-One of the most valuable and dependable men of the 1921 squad, the husky Aleck was elected captain for the ensuing sea- son. He was at home anywhere on the field; the shot put, high jump, discus throw and javelin cast were his specialties. Truly enough, Alexander was not a con- ference star but he pulled down high point place in the Baylor meet and added his quota of seconds when they were needed later. Injuries kept him out of important meets at the close of the season."
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1234><x_0.4951><y_0.4695><class_Picture>\n\n<x_0.5586><y_0.5141><x_0.7881><y_0.8594><class_Picture>\n\n<x_0.2539><y_0.6969>HARLAN-\"Nepos\" ran and won his last half mile for Rice in the S. M. U. meet. A crippled ankle received in baseball shut him out of the A. & M. and conference events, and he was sorely missed. Until this injury he had won three firsts in the half mile, besides lapping off his part of the regularly winning relay.<x_0.5156><y_0.8609><class_Text>\n\n<x_0.5332><y_0.1219>ALEXANDER-One of the most valuable and dependable men of the 1921 squad, the husky Aleck was elected captain for the ensuing sea- son. He was at home anywhere on the field; the shot put, high jump, discus throw and javelin cast were his specialties. Truly enough, Alexander was not a con- ference star but he pulled down high point place in the Baylor meet and added his quota of seconds when they were needed later. Injuries kept him out of important meets at the close of the season.<x_0.7959><y_0.3672><class_Text>",
+  "elapsed_sec": 1.405182272195816,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 254,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

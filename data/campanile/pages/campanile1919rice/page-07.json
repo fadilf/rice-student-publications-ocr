@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        238.9742790299572,
+        354.48,
+        1332.6353118402283,
+        506.16
+      ],
+      "text": "The Campanile"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        642.8776399429388,
+        703.1999999999999,
+        921.1221774607703,
+        744.4799999999999
+      ],
+      "text": "VOLUME 4"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        724.8290465049929,
+        841.92,
+        835.2683229671898,
+        879.36
+      ],
+      "text": "1919"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        612.4385460770328,
+        1143.8400000000001,
+        949.6100473609131,
+        1483.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.0231463623395,
+        1736.16,
+        1290.6839965763197,
+        1936.8000000000002
+      ],
+      "text": "THE YEARBOOK PUBLISHED BY THE STUDENTS OF THE WILLIAM MARSH RICE INSTITUTE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        558.9750094151212,
+        2025.12,
+        1006.7809095577745,
+        2066.16
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1477>The Campanile<x_0.7617><y_0.2109><class_Title>\n\n<x_0.4082><y_0.293>VOLUME 4<x_0.5508><y_0.3102><class_Caption>\n\n<x_0.4502><y_0.3508>1919<x_0.5068><y_0.3664><class_Caption>\n\n<x_0.3926><y_0.4766><x_0.5654><y_0.618><class_Picture>\n\n<x_0.2207><y_0.7234>THE YEARBOOK PUBLISHED BY THE STUDENTS OF THE WILLIAM MARSH RICE INSTITUTE<x_0.7402><y_0.807><class_Text>\n\n<x_0.3652><y_0.8438>HOUSTON, TEXAS<x_0.5947><y_0.8609><class_Text>",
+  "elapsed_sec": 1.361094743013382,
+  "image_size": [
+    1644,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 7,
+  "render_size": [
+    1644,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        537.2619244476122,
+        337.44,
+        1078.4746628652888,
+        388.08000000000004
+      ],
+      "text": "The Yell Leaders"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.4417106200998,
+        436.8,
+        1398.4418189593728,
+        1038.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.2947683535281,
+        1183.2,
+        560.088849607983,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.5957576621526,
+        1126.8,
+        1408.0018132573057,
+        1520.64
+      ],
+      "text": "Jack Glenn is the first real yell leader Rice has ever had, he was pep itself, all through the season. He made all the gang yell, and \"yell like hell,\" too, and, what was more, he had that knack about him that made all the students want to yell, that is what made him such a successful yell leader. The rooting section, under his supervision, was a highly organized noise machine. The reason? Jack's undying enthusiasm, his attractive personality, those regularly held yell practices, and his able assistant, Henry Penix."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        733.5344604419101,
+        1646.1599999999999,
+        1289.9651489665002,
+        1674.48
+      ],
+      "text": "ATHLETIC MANAGER SEWELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        613.5467769066286,
+        1706.1599999999999,
+        1409.9528325017818,
+        1980.0
+      ],
+      "text": "\"Piggy\" Sewell made a fine business manager, he was business-like in all his dealings and wouldn't take anything from anybody. The games were well advertized, and, as a rule, brought good crowds, despite our poor showing. The team enjoyed his reign in that capacity, even though he wouldn't take them to many shows on trips."
+    }
+  ],
+  "raw_text": "<x_0.3535><y_0.1406>The Yell Leaders<x_0.6309><y_0.1617><class_Title>\n\n<x_0.1865><y_0.182><x_0.7949><y_0.4328><class_Picture>\n\n<x_0.1895><y_0.493><x_0.3652><y_0.832><class_Picture>\n\n<x_0.3916><y_0.4695>Jack Glenn is the first real yell leader Rice has ever had, he was pep itself, all through the season. He made all the gang yell, and \"yell like hell,\" too, and, what was more, he had that knack about him that made all the students want to yell, that is what made him such a successful yell leader. The rooting section, under his supervision, was a highly organized noise machine. The reason? Jack's undying enthusiasm, his attractive personality, those regularly held yell practices, and his able assistant, Henry Penix.<x_0.7998><y_0.6336><class_Text>\n\n<x_0.4541><y_0.6859>ATHLETIC MANAGER SEWELL<x_0.7393><y_0.6977><class_Section-header>\n\n<x_0.3926><y_0.7109>\"Piggy\" Sewell made a fine business manager, he was business-like in all his dealings and wouldn't take anything from anybody. The games were well advertized, and, as a rule, brought good crowds, despite our poor showing. The team enjoyed his reign in that capacity, even though he wouldn't take them to many shows on trips.<x_0.8008><y_0.825><class_Text>",
+  "elapsed_sec": 2.594492793083191,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 214,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

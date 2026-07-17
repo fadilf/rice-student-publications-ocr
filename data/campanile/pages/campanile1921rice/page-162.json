@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        255.43231592356688,
+        442.56,
+        1352.4004687898089,
+        1985.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1378.9227210191082,
+        1046.16,
+        1398.0343439490448,
+        1417.44
+      ],
+      "text": "THE ENGINEERING SOCIETY"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1844><x_0.7686><y_0.8273><class_Picture>\n\n<x_0.7822><y_0.4359>THE ENGINEERING SOCIETY<x_0.792><y_0.5906><class_Caption>",
+  "elapsed_sec": 1.5373339653015137,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 162,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

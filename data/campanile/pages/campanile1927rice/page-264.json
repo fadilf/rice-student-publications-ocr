@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        315.4831543788187,
+        292.56,
+        724.9845170400544,
+        716.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1104.0512858112695,
+        283.2,
+        1389.8633374066528,
+        714.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        465.90028187372707,
+        718.08,
+        570.665518533605,
+        735.12
+      ],
+      "text": "# CABANISS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1224.2289129667345,
+        721.9200000000001,
+        1338.5537336048878,
+        736.8
+      ],
+      "text": "**CHITWOOD**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        814.5324567549219,
+        838.08,
+        955.5850938221319,
+        862.56
+      ],
+      "text": "_A. and M._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.0216993890021,
+        892.5600000000001,
+        1479.411277121521,
+        1040.6399999999999
+      ],
+      "text": "The Owls were severely defeated in their dual meet with A. and M., the score being 771⁄2 to 391⁄2. The Aggie team, noted for its prowess on the track, outclassed the Rice runners from start to finish and never relinquished the lead which they took early in the afternoon."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.0216993890021,
+        1051.92,
+        1481.3622126272912,
+        1166.16
+      ],
+      "text": "In the field events, however, Rice remained supreme. Fred Stancliff won the discus throw, while Emmette Goodrich demonstrated his ability to hurl primitive weapons by winning the javelin throw."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.07076388323156,
+        1171.92,
+        1479.411277121521,
+        1245.1200000000001
+      ],
+      "text": "Hooton pleasantly surprised the Owl supporters by winning his first victory in the high hurdles. His development has been rapid under Hjertberg's tutelage this season."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        303.97263489477257,
+        1514.8799999999999,
+        1483.3131481330618,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        707.8162845892737,
+        2075.52,
+        1079.4694984385608,
+        2090.64
+      ],
+      "text": "WEBB READY TO PASS THE BATON"
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1219><x_0.4287><y_0.2984><class_Picture>\n\n<x_0.623><y_0.118><x_0.7695><y_0.2977><class_Picture>\n\n<x_0.2959><y_0.2992># CABANISS<x_0.3496><y_0.3063><class_Caption>\n\n<x_0.6846><y_0.3008>**CHITWOOD**<x_0.7432><y_0.307><class_Caption>\n\n<x_0.4746><y_0.3492>_A. and M._<x_0.5469><y_0.3594><class_Section-header>\n\n<x_0.2119><y_0.3719>The Owls were severely defeated in their dual meet with A. and M., the score being 771⁄2 to 391⁄2. The Aggie team, noted for its prowess on the track, outclassed the Rice runners from start to finish and never relinquished the lead which they took early in the afternoon.<x_0.8154><y_0.4336><class_Text>\n\n<x_0.2119><y_0.4383>In the field events, however, Rice remained supreme. Fred Stancliff won the discus throw, while Emmette Goodrich demonstrated his ability to hurl primitive weapons by winning the javelin throw.<x_0.8164><y_0.4859><class_Text>\n\n<x_0.2109><y_0.4883>Hooton pleasantly surprised the Owl supporters by winning his first victory in the high hurdles. His development has been rapid under Hjertberg's tutelage this season.<x_0.8154><y_0.5188><class_Text>\n\n<x_0.2129><y_0.6312><x_0.8174><y_0.8539><class_Picture>\n\n<x_0.4199><y_0.8648>WEBB READY TO PASS THE BATON<x_0.6104><y_0.8711><class_Page-footer>",
+  "elapsed_sec": 1.1902114152908325,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 264,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

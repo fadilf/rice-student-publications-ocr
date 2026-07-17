@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        473.2765935483871,
+        374.88,
+        1193.3198107526882,
+        425.52000000000004
+      ],
+      "text": "TENNIS CHAMPIONS 1916"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        244.89885591397848,
+        472.56,
+        1419.9422967741934,
+        1179.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.87150107526884,
+        1220.64,
+        511.50207311827967,
+        1233.84
+      ],
+      "text": "STRATFORD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        791.3671913978495,
+        1218.72,
+        901.9480430107527,
+        1235.52
+      ],
+      "text": "WAGGAMAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1191.369531182796,
+        1216.8,
+        1261.774623655914,
+        1231.9199999999998
+      ],
+      "text": "HIRSCH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.34248602150532,
+        1284.48,
+        1421.892576344086,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        553.4330838709677,
+        2032.56,
+        621.8878967741935,
+        2047.4399999999998
+      ],
+      "text": "ILFREY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1033.3968860215055,
+        2034.48,
+        1134.2263397849463,
+        2045.52
+      ],
+      "text": "CHANDLER"
+    }
+  ],
+  "raw_text": "<x_0.3232><y_0.1562>TENNIS CHAMPIONS 1916<x_0.6924><y_0.1773><class_Title>\n\n<x_0.2061><y_0.1969><x_0.8086><y_0.4914><class_Picture>\n\n<x_0.2871><y_0.5086>STRATFORD<x_0.3428><y_0.5141><class_Caption>\n\n<x_0.4863><y_0.5078>WAGGAMAN<x_0.543><y_0.5148><class_Caption>\n\n<x_0.6914><y_0.507>HIRSCH<x_0.7275><y_0.5133><class_Caption>\n\n<x_0.2012><y_0.5352><x_0.8096><y_0.8305><class_Picture>\n\n<x_0.3643><y_0.8469>ILFREY<x_0.3994><y_0.8531><class_Caption>\n\n<x_0.6104><y_0.8477>CHANDLER<x_0.6621><y_0.8523><class_Caption>",
+  "elapsed_sec": 2.122571051120758,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 158,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

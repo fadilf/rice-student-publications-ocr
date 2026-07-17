@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        627.6764537230341,
+        457.44,
+        812.6479443284621,
+        480.0
+      ],
+      "text": "**BECKENBACH**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.9736729297147,
+        298.08,
+        1601.508425887265,
+        1312.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        843.0862908837856,
+        1364.8799999999999,
+        1178.4934558107168,
+        1391.28
+      ],
+      "text": "PRE-SEASON MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        423.9736729297147,
+        1423.1999999999998,
+        1599.5572498260265,
+        1535.52
+      ],
+      "text": "Rice opened the season early in April by engaging the Grinnell University team on the home courts. Against these strong opponents Rice succeeded in winning two out of the six matches, losing the others by close scores."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        835.4767042449547,
+        1567.44,
+        1186.1030424495477,
+        1593.8400000000001
+      ],
+      "text": "THE BAYLOR MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.72973138482956,
+        1625.52,
+        1597.6060737647879,
+        1698.72
+      ],
+      "text": "In the first Conference meet of the season, Rice gained an easy victory over Baylor on the Baylor courts, winning by the top-heavy score of five to two."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        852.6470535838552,
+        1732.56,
+        1180.4446318719554,
+        1756.8
+      ],
+      "text": "THE A. & M. MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.72973138482956,
+        1788.7199999999998,
+        1599.5572498260265,
+        1861.92
+      ],
+      "text": "Aggie-land was the scene of the next tennis victory. The Cadets yielded all four singles matches and the doubles matches were halted by rain."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        856.3542881002087,
+        1895.52,
+        1163.274282533055,
+        1921.9199999999998
+      ],
+      "text": "THE T.C.U. MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        422.0224968684761,
+        1953.8400000000001,
+        1599.5572498260265,
+        2058.72
+      ],
+      "text": "The concrete courts at T.C.U, proved no hazard to the Owls. The Frogs were overwhelmingly defeated, Rice winning all six matches to duplicate the feat of the 1927 Institute team."
+    }
+  ],
+  "raw_text": "<x_0.3896><y_0.1906>**BECKENBACH**<x_0.4844><y_0.2><class_Caption>\n\n<x_0.2852><y_0.1242><x_0.8887><y_0.5469><class_Picture>\n\n<x_0.5><y_0.5687>PRE-SEASON MEET<x_0.6719><y_0.5797><class_Section-header>\n\n<x_0.2852><y_0.593>Rice opened the season early in April by engaging the Grinnell University team on the home courts. Against these strong opponents Rice succeeded in winning two out of the six matches, losing the others by close scores.<x_0.8877><y_0.6398><class_Text>\n\n<x_0.4961><y_0.6531>THE BAYLOR MEET<x_0.6758><y_0.6641><class_Section-header>\n\n<x_0.2861><y_0.6773>In the first Conference meet of the season, Rice gained an easy victory over Baylor on the Baylor courts, winning by the top-heavy score of five to two.<x_0.8867><y_0.7078><class_Text>\n\n<x_0.5049><y_0.7219>THE A. & M. MEET<x_0.6729><y_0.732><class_Section-header>\n\n<x_0.2861><y_0.7453>Aggie-land was the scene of the next tennis victory. The Cadets yielded all four singles matches and the doubles matches were halted by rain.<x_0.8877><y_0.7758><class_Text>\n\n<x_0.5068><y_0.7898>THE T.C.U. MEET<x_0.6641><y_0.8008><class_Section-header>\n\n<x_0.2842><y_0.8141>The concrete courts at T.C.U, proved no hazard to the Owls. The Frogs were overwhelmingly defeated, Rice winning all six matches to duplicate the feat of the 1927 Institute team.<x_0.8877><y_0.8578><class_Text>",
+  "elapsed_sec": 2.0445621609687805,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

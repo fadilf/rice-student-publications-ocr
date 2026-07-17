@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        332.791356737072,
+        391.92,
+        1134.444141587764,
+        444.48
+      ],
+      "text": "# RICE-A. & M. FOOTBALL DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        142.46950852148584,
+        476.15999999999997,
+        1330.6160466132553,
+        635.52
+      ],
+      "text": "Following the Rice-A. &M. game on Armistice Day, a dance was held in the ball room of the Rice Hotel in the evening. Pep and enthusiasm added to the success of the affair, the Joy Spreaders were at their best and a large crowd thoroughly enjoyed the evening."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        471.82770691915505,
+        810.0,
+        1018.4180148579753,
+        856.8
+      ],
+      "text": "# IDLER DINNER DANCE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        144.2245255644574,
+        913.2,
+        389.9269115804808,
+        1203.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        283.2608757465404,
+        1233.84,
+        387.97689264384564,
+        1320.0
+      ],
+      "text": "1914 1921"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        416.64217101238165,
+        914.88,
+        1334.5160844865256,
+        1351.92
+      ],
+      "text": "The annual Idlers' Dinner Dance which was a beautiful and elaborate social event of the year was given at the University Club the evening of November 25, by the active members of the club, including among their guests the alumni of the club. Small tables were placed at intervals about the spacious hall decorated with evergreens. Attractive dance programs in purple and gold marked the places for about sixty guests, and at each of the ladies' places were beautiful corsages in the club colors and flowers, together with the favors-hand- some gold fountain pens, engraved and embossed with the Idlers \"I.\" A delicious six course dinner was served, while"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        146.1745445010925,
+        1357.44,
+        1332.5660655498907,
+        1434.48
+      ],
+      "text": "Peck's Bad Boys gave the music during dinner, and for dancing until the early morning hours."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        460.322595193008,
+        1608.72,
+        1008.8629220684633,
+        1655.52
+      ],
+      "text": "TATTLERS LUNCHEON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        148.12456343772757,
+        1695.1200000000001,
+        1328.861029570284,
+        1989.36
+      ],
+      "text": "The active and alumnae members of the Tattlers Club entertained the new pledges of the club with a luncheon at the University Club November 26. The long table seated about forty guests and was formed in the shape of the Tattlers \"T.\" Golden flowers were artistically arranged along the length of the table, and two large baskets filled with the same flowers, tied with gold tulle, together with gold balloons, marked each end of the table. The place cards were attractive in featuring the seal of the club in gold and white."
+    }
+  ],
+  "raw_text": "<x_0.2578><y_0.1633># RICE-A. & M. FOOTBALL DANCE<x_0.6689><y_0.1852><class_Title>\n\n<x_0.1602><y_0.1984>Following the Rice-A. &M. game on Armistice Day, a dance was held in the ball room of the Rice Hotel in the evening. Pep and enthusiasm added to the success of the affair, the Joy Spreaders were at their best and a large crowd thoroughly enjoyed the evening.<x_0.7695><y_0.2648><class_Text>\n\n<x_0.3291><y_0.3375># IDLER DINNER DANCE<x_0.6094><y_0.357><class_Section-header>\n\n<x_0.1611><y_0.3805><x_0.2871><y_0.5016><class_Picture>\n\n<x_0.2324><y_0.5141>1914 1921<x_0.2861><y_0.55><class_Caption>\n\n<x_0.3008><y_0.3812>The annual Idlers' Dinner Dance which was a beautiful and elaborate social event of the year was given at the University Club the evening of November 25, by the active members of the club, including among their guests the alumni of the club. Small tables were placed at intervals about the spacious hall decorated with evergreens. Attractive dance programs in purple and gold marked the places for about sixty guests, and at each of the ladies' places were beautiful corsages in the club colors and flowers, together with the favors-hand- some gold fountain pens, engraved and embossed with the Idlers \"I.\" A delicious six course dinner was served, while<x_0.7715><y_0.5633><class_Text>\n\n<x_0.1621><y_0.5656>Peck's Bad Boys gave the music during dinner, and for dancing until the early morning hours.<x_0.7705><y_0.5977><class_Text>\n\n<x_0.3232><y_0.6703>TATTLERS LUNCHEON<x_0.6045><y_0.6898><class_Section-header>\n\n<x_0.1631><y_0.7063>The active and alumnae members of the Tattlers Club entertained the new pledges of the club with a luncheon at the University Club November 26. The long table seated about forty guests and was formed in the shape of the Tattlers \"T.\" Golden flowers were artistically arranged along the length of the table, and two large baskets filled with the same flowers, tied with gold tulle, together with gold balloons, marked each end of the table. The place cards were attractive in featuring the seal of the club in gold and white.<x_0.7686><y_0.8289><class_Text>",
+  "elapsed_sec": 1.45619735121727,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

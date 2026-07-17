@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.62548804664726,
+        365.52,
+        514.5862530612245,
+        1038.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        586.9396897959183,
+        534.48,
+        1449.720293877551,
+        731.2800000000001
+      ],
+      "text": "**MATHEWSON-Coming down from \"The City\" to show the Houstonites some Dallas class, certainly succeeded in basketball. Just out of the navy, his weight and condition proved a valuable help to the defensive play of the team. A little more experience will make Matty a man to be feared on the court, and we look for him to open up in ’21.**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1198.140958600583,
+        841.92,
+        1417.3465189504373,
+        1541.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.80782740524774,
+        1070.64,
+        1137.2938635568512,
+        1301.28
+      ],
+      "text": "KENNEDY-Full back of ’17, hailing from West Texas, and fresh from the Marines, fought his way into a berth alongside of Lovett in the latter part of the season. His weight and scrap made him a man to be feated and the regularity with which he put the sphere thru the basket proved the undoing of Texas. His first experience in basketball looks good, and we expect great things of Kennedy in the future."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        289.72503323615166,
+        1325.52,
+        510.6857982507289,
+        2025.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        577.3835755102041,
+        1644.48,
+        1438.213952186589,
+        1841.28
+      ],
+      "text": "COLEMAN-A Corpus Christi product, displayed a brand of basketball rarely seen in first year men. His high school training taught him to shoot, and his college coaching, to fight, resulting in the slim, blonde, fighting, forward. His first venture into collegiate circles looks good, and Leslie's first \"R\" will not be his last."
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.1523><x_0.3516><y_0.4328><class_Picture>\n\n<x_0.3887><y_0.2227>**MATHEWSON-Coming down from \"The City\" to show the Houstonites some Dallas class, certainly succeeded in basketball. Just out of the navy, his weight and condition proved a valuable help to the defensive play of the team. A little more experience will make Matty a man to be feared on the court, and we look for him to open up in ’21.**<x_0.8311><y_0.3047><class_Text>\n\n<x_0.7021><y_0.3508><x_0.8145><y_0.6422><class_Picture>\n\n<x_0.2266><y_0.4461>KENNEDY-Full back of ’17, hailing from West Texas, and fresh from the Marines, fought his way into a berth alongside of Lovett in the latter part of the season. His weight and scrap made him a man to be feated and the regularity with which he put the sphere thru the basket proved the undoing of Texas. His first experience in basketball looks good, and we expect great things of Kennedy in the future.<x_0.6709><y_0.5422><class_Text>\n\n<x_0.2363><y_0.5523><x_0.3496><y_0.8438><class_Picture>\n\n<x_0.3838><y_0.6852>COLEMAN-A Corpus Christi product, displayed a brand of basketball rarely seen in first year men. His high school training taught him to shoot, and his college coaching, to fight, resulting in the slim, blonde, fighting, forward. His first venture into collegiate circles looks good, and Leslie's first \"R\" will not be his last.<x_0.8252><y_0.7672><class_Text>",
+  "elapsed_sec": 1.7867241501808167,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 162,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

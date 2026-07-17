@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        206.59151265646733,
+        320.64,
+        677.167009735744,
+        1042.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        869.7283760778861,
+        348.72,
+        1424.1958564673157,
+        420.0
+      ],
+      "text": "Wallis Drug Store"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        957.3272144645341,
+        446.16,
+        1338.3528968011128,
+        494.88
+      ],
+      "text": "3722 Main Street"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1022.0996294853963,
+        523.2,
+        1275.5314581363002,
+        573.84
+      ],
+      "text": "Hadley 220"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1130.7690125173854,
+        639.36,
+        1168.8130514603617,
+        660.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        936.4517674547985,
+        721.9200000000001,
+        1355.5214887343534,
+        806.16
+      ],
+      "text": "_Special Attention Shown Students_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1128.818036161335,
+        879.36,
+        1166.8620751043118,
+        900.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        623.9053552155772,
+        1303.2,
+        944.0605752433934,
+        1355.52
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        328.5275349095967,
+        1456.8,
+        1237.292321557719,
+        1518.72
+      ],
+      "text": "Schoenmann Produce Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        486.7517173852573,
+        1595.52,
+        1073.6054052851182,
+        1648.08
+      ],
+      "text": "_Fresh Fruits and Vegetables_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        488.7026937413075,
+        1798.08,
+        1067.7524762169678,
+        1927.44
+      ],
+      "text": "_Compliments and best wishes to the Campanile_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        343.7451504867872,
+        2032.56,
+        1225.9766586926287,
+        2096.16
+      ],
+      "text": "MYLES SALT CO., LTD."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        561.0839165507649,
+        2116.8,
+        1006.8820139082057,
+        2154.48
+      ],
+      "text": "NEW ORLEANS, LA"
+    }
+  ],
+  "raw_text": "<x_0.1738><y_0.1336><x_0.415><y_0.4344><class_Picture>\n\n<x_0.5137><y_0.1453>Wallis Drug Store<x_0.7979><y_0.175><class_Section-header>\n\n<x_0.5586><y_0.1859>3722 Main Street<x_0.7539><y_0.2062><class_Text>\n\n<x_0.5918><y_0.218>Hadley 220<x_0.7217><y_0.2391><class_Text>\n\n<x_0.6475><y_0.2664><x_0.667><y_0.275><class_Picture>\n\n<x_0.5479><y_0.3008>_Special Attention Shown Students_<x_0.7627><y_0.3359><class_Caption>\n\n<x_0.6465><y_0.3664><x_0.666><y_0.375><class_Picture>\n\n<x_0.3877><y_0.543>_Compliments of_<x_0.5518><y_0.5648><class_Caption>\n\n<x_0.2363><y_0.607>Schoenmann Produce Co.<x_0.7021><y_0.6328><class_Section-header>\n\n<x_0.3174><y_0.6648>_Fresh Fruits and Vegetables_<x_0.6182><y_0.6867><class_Text>\n\n<x_0.3184><y_0.7492>_Compliments and best wishes to the Campanile_<x_0.6152><y_0.8031><class_Caption>\n\n<x_0.2441><y_0.8469>MYLES SALT CO., LTD.<x_0.6963><y_0.8734><class_Section-header>\n\n<x_0.3555><y_0.882>NEW ORLEANS, LA<x_0.584><y_0.8977><class_Text>",
+  "elapsed_sec": 2.05116468667984,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 409,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

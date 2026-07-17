@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.5509600556715,
+        376.8,
+        1328.1404481558802,
+        1306.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        682.684459290188,
+        1372.56,
+        934.0417915100907,
+        1389.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.5502363256785,
+        1441.92,
+        1400.486119415449,
+        1552.5600000000002
+      ],
+      "text": "Vague memories of the Jew of Malta, Shylock, and Croesus floated across the minds of the _Dulcy_ cast as Tannie Lee Oliphint, Janice Thibodeaux, and Meriel Sherwood made their classic remarks."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.6002182324287,
+        1558.08,
+        1400.486119415449,
+        1704.48
+      ],
+      "text": "From Miss Oliphint came the original suggestion that, since the cast had worked faithfully for six weeks, the Y. W. C. A. had decided not to compel them to buy their books, but in case they wanted to keep them, they might be had at cost."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.65020013917888,
+        1713.84,
+        1402.4361375086987,
+        1865.52
+      ],
+      "text": "Janice remarks, as Mr. Forbes cuts a cigar in two in order to have a stub in his mouth after the lapse of thirty minutes during which Mr. Leach makes his speech, \"Yes, Alec, you can use half of it tonight and the other half tomorrow night.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.6002182324287,
+        1871.28,
+        1402.4361375086987,
+        2021.28
+      ],
+      "text": "Meriel, dear, remarked to two members of the cast, \"Now, Mr. J. I. Campbell and Mr. Robb Winsborough, we have bought these properties from Schwartz's on credit, and they cost two hundred dollars. If you break any of them, you can just pay for them yourselves.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.0806958942241,
+        2025.12,
+        676.8344050104383,
+        2060.64
+      ],
+      "text": "My God,--what gratitude!"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.157><x_0.749><y_0.5445><class_Picture>\n\n<x_0.418><y_0.5719><x_0.5469><y_0.5789><class_Picture>\n\n<x_0.1846><y_0.6008>Vague memories of the Jew of Malta, Shylock, and Croesus floated across the minds of the _Dulcy_ cast as Tannie Lee Oliphint, Janice Thibodeaux, and Meriel Sherwood made their classic remarks.<x_0.7861><y_0.6469><class_Text>\n\n<x_0.1836><y_0.6492>From Miss Oliphint came the original suggestion that, since the cast had worked faithfully for six weeks, the Y. W. C. A. had decided not to compel them to buy their books, but in case they wanted to keep them, they might be had at cost.<x_0.7861><y_0.7102><class_Text>\n\n<x_0.1826><y_0.7141>Janice remarks, as Mr. Forbes cuts a cigar in two in order to have a stub in his mouth after the lapse of thirty minutes during which Mr. Leach makes his speech, \"Yes, Alec, you can use half of it tonight and the other half tomorrow night.\"<x_0.7871><y_0.7773><class_Text>\n\n<x_0.1836><y_0.7797>Meriel, dear, remarked to two members of the cast, \"Now, Mr. J. I. Campbell and Mr. Robb Winsborough, we have bought these properties from Schwartz's on credit, and they cost two hundred dollars. If you break any of them, you can just pay for them yourselves.\"<x_0.7871><y_0.8422><class_Text>\n\n<x_0.21><y_0.8438>My God,--what gratitude!<x_0.415><y_0.8586><class_Text>",
+  "elapsed_sec": 1.4006578624248505,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 289,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

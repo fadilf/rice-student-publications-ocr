@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.66416506189822,
+        234.48,
+        1457.5083136176065,
+        1916.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        722.5128759284732,
+        1981.9199999999998,
+        931.9543988995873,
+        2025.12
+      ],
+      "text": "_Profs’ Tower_"
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.0977><x_0.8105><y_0.7984><class_Picture>\n\n<x_0.4336><y_0.8258>_Profs’ Tower_<x_0.541><y_0.8438><class_Caption>",
+  "elapsed_sec": 0.7247829437255859,
+  "image_size": [
+    1704,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 21,
+  "render_size": [
+    1704,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

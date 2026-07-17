@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        182.25444743935307,
+        166.8,
+        387.8952452830189,
+        191.27999999999997
+      ],
+      "text": "_Made in America_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        178.3523450134771,
+        378.71999999999997,
+        386.1392991913746,
+        440.64000000000004
+      ],
+      "text": "_For American Athletes_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        938.6770026954179,
+        764.88,
+        1506.4329056603774,
+        905.5200000000001
+      ],
+      "text": "## Touchdowns\nNext Fall-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        988.0385983827493,
+        939.36,
+        1458.8272560646897,
+        1468.0800000000002
+      ],
+      "text": "For Rice Institute will be made by your favorite stars equipped with the nationally famous Rawlings Football equipment developed with the personal assistance of your versatile coach"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1031.9372506738544,
+        1486.8000000000002,
+        1411.026501347709,
+        1541.28
+      ],
+      "text": "John W. Heisman"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.0385983827493,
+        1563.84,
+        1071.9338005390837,
+        1590.0
+      ],
+      "text": "_Sold by_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.0385983827493,
+        1595.52,
+        1454.925153638814,
+        1635.1200000000001
+      ],
+      "text": "**Texas Sporting Goods Co.**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.0385983827493,
+        1653.8400000000001,
+        1087.152,
+        1680.0
+      ],
+      "text": "_Made by_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.0385983827493,
+        1687.4399999999998,
+        1456.876204851752,
+        1721.28
+      ],
+      "text": "**Rawlings Mfg. Co. St.Louis,Mo.**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        666.1151482479785,
+        1814.8799999999999,
+        993.8917520215632,
+        1901.28
+      ],
+      "text": "_Specialists_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        506.128948787062,
+        1974.48,
+        1150.1709541778976,
+        2017.44
+      ],
+      "text": "Athletic Knitted Wear for Every Sport"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        492.6666954177897,
+        2126.16,
+        1169.0961509433962,
+        2195.52
+      ],
+      "text": "O’Shea Knitting Mills"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        323.1203450134771,
+        2220.0,
+        1332.9844528301885,
+        2248.08
+      ],
+      "text": "2414 Sacramento Ave. Chicago, Illinois"
+    }
+  ],
+  "raw_text": "<x_0.1475><y_0.0695>_Made in America_<x_0.2529><y_0.0797><class_Caption>\n\n<x_0.1455><y_0.1578>_For American Athletes_<x_0.252><y_0.1836><class_Caption>\n\n<x_0.5352><y_0.3187>## Touchdowns\nNext Fall-<x_0.8262><y_0.3773><class_Section-header>\n\n<x_0.5605><y_0.3914>For Rice Institute will be made by your favorite stars equipped with the nationally famous Rawlings Football equipment developed with the personal assistance of your versatile coach<x_0.8018><y_0.6117><class_Text>\n\n<x_0.583><y_0.6195>John W. Heisman<x_0.7773><y_0.6422><class_Text>\n\n<x_0.5605><y_0.6516>_Sold by_<x_0.6035><y_0.6625><class_Caption>\n\n<x_0.5605><y_0.6648>**Texas Sporting Goods Co.**<x_0.7998><y_0.6813><class_Caption>\n\n<x_0.5605><y_0.6891>_Made by_<x_0.6113><y_0.7><class_Caption>\n\n<x_0.5605><y_0.7031>**Rawlings Mfg. Co. St.Louis,Mo.**<x_0.8008><y_0.7172><class_Caption>\n\n<x_0.3955><y_0.7562>_Specialists_<x_0.5635><y_0.7922><class_Caption>\n\n<x_0.3135><y_0.8227>Athletic Knitted Wear for Every Sport<x_0.6436><y_0.8406><class_Caption>\n\n<x_0.3066><y_0.8859>O’Shea Knitting Mills<x_0.6533><y_0.9148><class_Caption>\n\n<x_0.2197><y_0.925>2414 Sacramento Ave. Chicago, Illinois<x_0.7373><y_0.9367><class_Page-footer>",
+  "elapsed_sec": 1.3518494963645935,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 405,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        264.89963791874555,
+        256.8,
+        1453.655663578047,
+        361.91999999999996
+      ],
+      "text": "# Freshmen 9"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.8354497505345,
+        506.16,
+        1430.8287384176763,
+        566.16
+      ],
+      "text": "GIRARDEY, HARRIETT R. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1126.079532430506,
+        605.5200000000001,
+        1432.7797576621526,
+        665.52
+      ],
+      "text": "GLOVER, ELDON GEORGE San Angelo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1150.857476835353,
+        705.12,
+        1408.0018132573057,
+        764.88
+      ],
+      "text": "GOOBOLD, NORMA E. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1120.2264746970777,
+        903.84,
+        1438.4377134711335,
+        963.84
+      ],
+      "text": "COMPERTS, ELIZABETH D. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1173.6844019957234,
+        1005.12,
+        1388.8818246614399,
+        1063.2
+      ],
+      "text": "Goodwin, Hazel Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.519538132573,
+        1104.48,
+        1444.2907712045617,
+        1164.48
+      ],
+      "text": "GRACE, WILLIAM JEFFRIES Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1126.079532430506,
+        1303.2,
+        1436.681796151105,
+        1363.1999999999998
+      ],
+      "text": "HARBECK, CATHERINE C. Dayton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1112.6174996436207,
+        1402.5600000000002,
+        1449.9487270135423,
+        1462.5600000000002
+      ],
+      "text": "HARBECK, CLARA MALINOA Dayton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1177.391338560228,
+        1503.8400000000001,
+        1383.223868852459,
+        1561.92
+      ],
+      "text": "Harris, Bertha Cuero, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1118.470557377049,
+        1721.28,
+        1442.3397519600858,
+        1781.28
+      ],
+      "text": "Helm, Shirley Maxwell Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1112.6174996436207,
+        1820.64,
+        1449.9487270135423,
+        1880.6399999999999
+      ],
+      "text": "Henderson, IREL MERWIN Elton, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1141.29748253742,
+        1920.0,
+        1419.512826799715,
+        1981.9199999999998
+      ],
+      "text": "Henderson, Mozelle San Angelo, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.107># Freshmen 9<x_0.8232><y_0.1508><class_Title>\n\n<x_0.6562><y_0.2109>GIRARDEY, HARRIETT R. Houston, Texas<x_0.8115><y_0.2359><class_Text>\n\n<x_0.6553><y_0.2523>GLOVER, ELDON GEORGE San Angelo, Texas<x_0.8125><y_0.2773><class_Text>\n\n<x_0.668><y_0.2938>GOOBOLD, NORMA E. Houston, Texas<x_0.7998><y_0.3187><class_Text>\n\n<x_0.6523><y_0.3766>COMPERTS, ELIZABETH D. Houston, Texas<x_0.8154><y_0.4016><class_Text>\n\n<x_0.6797><y_0.4188>Goodwin, Hazel Houston, Texas<x_0.79><y_0.443><class_Text>\n\n<x_0.6504><y_0.4602>GRACE, WILLIAM JEFFRIES Dallas, Texas<x_0.8184><y_0.4852><class_Text>\n\n<x_0.6553><y_0.543>HARBECK, CATHERINE C. Dayton, Texas<x_0.8145><y_0.568><class_Text>\n\n<x_0.6484><y_0.5844>HARBECK, CLARA MALINOA Dayton, Texas<x_0.8213><y_0.6094><class_Text>\n\n<x_0.6816><y_0.6266>Harris, Bertha Cuero, Texas<x_0.7871><y_0.6508><class_Text>\n\n<x_0.6514><y_0.7172>Helm, Shirley Maxwell Houston, Texas<x_0.8174><y_0.7422><class_Text>\n\n<x_0.6484><y_0.7586>Henderson, IREL MERWIN Elton, Louisiana<x_0.8213><y_0.7836><class_Text>\n\n<x_0.6631><y_0.8>Henderson, Mozelle San Angelo, Texas<x_0.8057><y_0.8258><class_Text>",
+  "elapsed_sec": 1.4112955927848816,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 116,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

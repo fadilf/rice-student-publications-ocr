@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        230.68955505617978,
+        63.839999999999996,
+        1339.235604494382,
+        142.56
+      ],
+      "text": "# 60 Rice Institute"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.26499775280902,
+        191.27999999999997,
+        1362.05402247191,
+        658.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        266.96498876404496,
+        705.12,
+        691.7386157303371,
+        742.5600000000001
+      ],
+      "text": "_Texas Christian University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.60915056179775,
+        763.2,
+        762.1441617977528,
+        1470.0
+      ],
+      "text": "Feeling was high at the first game with T. C. U. Rice was being touted for the Conference championship. Neither Rice nor T. C. U, had lost a game. The game proved to be one of the most closely contested ever seen by Rice fans. For twelve in- nings, it see-sawed back and forth, and finally ended in an 8 to 8 tie. After knocking Fox cold, Under- wood made a neat peg to the home plate in time to save the game in the eleventh. Ables relieved Wood after six innings. In the return game, Wood pitched a shut-out game against the Christians, cheating them out of a Conference championship and winning for Rice."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        948.7871191011236,
+        703.1999999999999,
+        1217.3423460674157,
+        740.64
+      ],
+      "text": "_Baylor University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        800.1748584269664,
+        761.28,
+        1369.6601617977526,
+        1468.0800000000002
+      ],
+      "text": "Wilford started in the first game against the Bruins, but he was soon replaced by Ables. This did not stop the hitting, so Wood took the mound for the last two innings. The day was lost when the Bears pounded Wood for two doubles, a triple, and a homer. The final score was 17 to 3 against Rice. Credit for the win was due to Red Gore's superb pitching for Baylor. Baylor managed to put over a second victory in the last game with the Owls. Wood pitched a good game up to the eighth inning and led the Bears all the way; how- ever, he allowed two hits at a critical time, and the score was tied. In the ninth Baylor scored. Score: 7 to 6."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.31470561797755,
+        1539.36,
+        1364.0043146067412,
+        1983.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.0266># 60 Rice Institute<x_0.7588><y_0.0594><class_Title>\n\n<x_0.1748><y_0.0797><x_0.7705><y_0.2742><class_Picture>\n\n<x_0.209><y_0.2938>_Texas Christian University_<x_0.4268><y_0.3094><class_Caption>\n\n<x_0.1719><y_0.318>Feeling was high at the first game with T. C. U. Rice was being touted for the Conference championship. Neither Rice nor T. C. U, had lost a game. The game proved to be one of the most closely contested ever seen by Rice fans. For twelve in- nings, it see-sawed back and forth, and finally ended in an 8 to 8 tie. After knocking Fox cold, Under- wood made a neat peg to the home plate in time to save the game in the eleventh. Ables relieved Wood after six innings. In the return game, Wood pitched a shut-out game against the Christians, cheating them out of a Conference championship and winning for Rice.<x_0.4629><y_0.6125><class_Text>\n\n<x_0.5586><y_0.293>_Baylor University_<x_0.6963><y_0.3086><class_Section-header>\n\n<x_0.4824><y_0.3172>Wilford started in the first game against the Bruins, but he was soon replaced by Ables. This did not stop the hitting, so Wood took the mound for the last two innings. The day was lost when the Bears pounded Wood for two doubles, a triple, and a homer. The final score was 17 to 3 against Rice. Credit for the win was due to Red Gore's superb pitching for Baylor. Baylor managed to put over a second victory in the last game with the Owls. Wood pitched a good game up to the eighth inning and led the Bears all the way; how- ever, he allowed two hits at a critical time, and the score was tied. In the ninth Baylor scored. Score: 7 to 6.<x_0.7744><y_0.6117><class_Text>\n\n<x_0.1738><y_0.6414><x_0.7715><y_0.8266><class_Picture>",
+  "elapsed_sec": 2.4130915999412537,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 277,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

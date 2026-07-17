@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        225.95799460916442,
+        320.64,
+        1285.3788032345012,
+        564.48
+      ],
+      "text": "# Contact with Year\nBook Men Enjoyed"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        732.8410997304583,
+        631.92,
+        1399.7104043126683,
+        900.0
+      ],
+      "text": "From year to year this bank has\nserved the management of the\nRice Institute year book as the\ndepository for _Campanile_ funds."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        734.7921509433961,
+        939.36,
+        1397.7593530997303,
+        1136.16
+      ],
+      "text": "The contact with a portion of the\nRice student body in a business\nway has been most favorable."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        736.5480970350404,
+        1173.84,
+        1403.4174016172506,
+        1657.44
+      ],
+      "text": "May we have the pleasure to con-\ntinue such relationship, for -- if\nwe merit your good will while\nyou are in college we shall more\nthan likely retain that good will\nafter you become a part of the\nwork-a-day world."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        578.512948787062,
+        1764.48,
+        1045.2043989218328,
+        2002.5600000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1336># Contact with Year\nBook Men Enjoyed<x_0.7129><y_0.2352><class_Title>\n\n<x_0.4297><y_0.2633>From year to year this bank has\nserved the management of the\nRice Institute year book as the\ndepository for _Campanile_ funds.<x_0.7715><y_0.375><class_Text>\n\n<x_0.4307><y_0.3914>The contact with a portion of the\nRice student body in a business\nway has been most favorable.<x_0.7705><y_0.4734><class_Text>\n\n<x_0.4316><y_0.4891>May we have the pleasure to con-\ntinue such relationship, for -- if\nwe merit your good will while\nyou are in college we shall more\nthan likely retain that good will\nafter you become a part of the\nwork-a-day world.<x_0.7734><y_0.6906><class_Text>\n\n<x_0.3506><y_0.7352><x_0.5898><y_0.8344><class_Picture>",
+  "elapsed_sec": 1.376419186592102,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 327,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

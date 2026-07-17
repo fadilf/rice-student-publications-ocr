@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.4906913756237,
+        283.2,
+        872.6421325730578,
+        487.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        950.6829023521026,
+        275.52,
+        1402.343857448325,
+        901.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.4417106200998,
+        888.72,
+        670.711640769779,
+        1514.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        941.1229080541696,
+        1475.52,
+        1404.2948766928012,
+        2088.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        340.98938845331435,
+        607.4399999999999,
+        720.2675295794725,
+        674.88
+      ],
+      "text": "Henry Palmer Melton Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.3927298645759,
+        693.84,
+        851.5711247327154,
+        772.5600000000001
+      ],
+      "text": "Candidate for B.A. degree; Rice-Central Club; Baseball '21-'24, Captain '23-'24; R Association Intra- mural Basketball '23-\"24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        887.8600826799715,
+        1117.44,
+        1280.4051546685673,
+        1183.2
+      ],
+      "text": "Harry Warner Merritt Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        763.9703606557376,
+        1201.92,
+        1400.392838203849,
+        1258.08
+      ],
+      "text": "Candidate for B.S. degree; Engineering Society '20- '24; Chemical Society '23-''24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.22936564504636,
+        1723.1999999999998,
+        678.3206158232359,
+        1790.6399999999999
+      ],
+      "text": "Guinevere Miller Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.4906913756237,
+        1807.44,
+        760.2634240912331,
+        1839.36
+      ],
+      "text": "Candidatefor B.A. degree: P.A.L.S. '22-'24."
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.118><x_0.5254><y_0.2031><class_Picture>\n\n<x_0.5654><y_0.1148><x_0.7969><y_0.3758><class_Picture>\n\n<x_0.1865><y_0.3703><x_0.4219><y_0.6312><class_Picture>\n\n<x_0.5605><y_0.6148><x_0.7979><y_0.8703><class_Picture>\n\n<x_0.2529><y_0.2531>Henry Palmer Melton Houston, Texas<x_0.4473><y_0.2812><class_Caption>\n\n<x_0.1875><y_0.2891>Candidate for B.A. degree; Rice-Central Club; Baseball '21-'24, Captain '23-'24; R Association Intra- mural Basketball '23-\"24.<x_0.5146><y_0.3219><class_Caption>\n\n<x_0.5332><y_0.4656>Harry Warner Merritt Houston, Texas<x_0.7344><y_0.493><class_Caption>\n\n<x_0.4697><y_0.5008>Candidate for B.S. degree; Engineering Society '20- '24; Chemical Society '23-''24.<x_0.7959><y_0.5242><class_Caption>\n\n<x_0.2725><y_0.718>Guinevere Miller Houston, Texas<x_0.4258><y_0.7461><class_Caption>\n\n<x_0.1855><y_0.7531>Candidatefor B.A. degree: P.A.L.S. '22-'24.<x_0.4678><y_0.7664><class_Caption>",
+  "elapsed_sec": 1.3241906762123108,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 71,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

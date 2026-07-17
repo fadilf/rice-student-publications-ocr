@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.25251674641146,
+        270.0,
+        583.8286698564593,
+        418.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        679.019023923445,
+        271.92,
+        959.1283444976075,
+        405.12
+      ],
+      "text": "# Rally Club Dance"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1056.2693205741627,
+        268.08,
+        1402.8948516746411,
+        414.47999999999996
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.40065071770331,
+        481.92,
+        1406.6010334928228,
+        673.2
+      ],
+      "text": "The second annual dance given by the Rally Club took place on the twenty-fifth of November at the Turnverein. To honor the football men and celebrate the closing of the season was the real purpose of the dance. The general high spirits which pre- dominated left no doubt that the honorees joyfully took advantage of the first legiti- mate opportunity to break training which this Thanksgiving evening afforded."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.6450909090909,
+        678.72,
+        1404.8454736842107,
+        986.16
+      ],
+      "text": "The same skill was shown in the decorations this year as last. An immense owl, measuring about eighteen feet from wing to wing, with lights gleaming from its eyes presided over the assembly from an advantageous position over the top of the stage. Letters reading \"Cross Country Champions\" were printed across the owl and honored the Rice track men who had gained the title. The entire ceiling was covered by a canopy of blue and grey streamers reaching from the balcony to the opposite end of the room, and, from this same balcony, were hanging the new football blankets. Goal posts were decorated in the colors of Rice and Baylor, Rice's Thanksgiving opponent."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.6450909090909,
+        991.92,
+        1400.9442296650718,
+        1063.2
+      ],
+      "text": "Lee's Owls played from nine until one-thirty, and lent an appropriate touch to the scene by wearing football helmets."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.69446889952155,
+        1070.64,
+        1398.9936076555025,
+        1141.92
+      ],
+      "text": "Punch was served throughout an evening which ended entirely too soon for most of the participants."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.69446889952155,
+        1147.44,
+        1397.23804784689,
+        1222.56
+      ],
+      "text": "Mr. Sug Robertson was chairman of the dance committee, and serving on it were Mr. K. K. Kreamer, Mr. Jake Radoff, and Mr. William Morgan."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        1451.28,
+        1393.336803827751,
+        2043.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1125><x_0.3594><y_0.1742><class_Picture>\n\n<x_0.4082><y_0.1133># Rally Club Dance<x_0.5518><y_0.1688><class_Section-header>\n\n<x_0.6016><y_0.1117><x_0.7793><y_0.1727><class_Picture>\n\n<x_0.1777><y_0.2008>The second annual dance given by the Rally Club took place on the twenty-fifth of November at the Turnverein. To honor the football men and celebrate the closing of the season was the real purpose of the dance. The general high spirits which pre- dominated left no doubt that the honorees joyfully took advantage of the first legiti- mate opportunity to break training which this Thanksgiving evening afforded.<x_0.7812><y_0.2805><class_Text>\n\n<x_0.1768><y_0.2828>The same skill was shown in the decorations this year as last. An immense owl, measuring about eighteen feet from wing to wing, with lights gleaming from its eyes presided over the assembly from an advantageous position over the top of the stage. Letters reading \"Cross Country Champions\" were printed across the owl and honored the Rice track men who had gained the title. The entire ceiling was covered by a canopy of blue and grey streamers reaching from the balcony to the opposite end of the room, and, from this same balcony, were hanging the new football blankets. Goal posts were decorated in the colors of Rice and Baylor, Rice's Thanksgiving opponent.<x_0.7803><y_0.4109><class_Text>\n\n<x_0.1768><y_0.4133>Lee's Owls played from nine until one-thirty, and lent an appropriate touch to the scene by wearing football helmets.<x_0.7783><y_0.443><class_Text>\n\n<x_0.1758><y_0.4461>Punch was served throughout an evening which ended entirely too soon for most of the participants.<x_0.7773><y_0.4758><class_Text>\n\n<x_0.1758><y_0.4781>Mr. Sug Robertson was chairman of the dance committee, and serving on it were Mr. K. K. Kreamer, Mr. Jake Radoff, and Mr. William Morgan.<x_0.7764><y_0.5094><class_Text>\n\n<x_0.1748><y_0.6047><x_0.7744><y_0.8516><class_Picture>",
+  "elapsed_sec": 1.2787851095199585,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 159,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

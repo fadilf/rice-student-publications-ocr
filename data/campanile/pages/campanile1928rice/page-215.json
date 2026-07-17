@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.52205714285714,
+        277.44,
+        1417.4928,
+        1104.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        687.6771428571428,
+        1138.08,
+        859.1574857142857,
+        1155.1200000000001
+      ],
+      "text": "KNIPPEL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        640.0762285714285,
+        1205.52,
+        988.6944000000001,
+        1233.84
+      ],
+      "text": "_Southern Methodist Series_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        213.42377142857143,
+        1256.1599999999999,
+        1419.2485714285713,
+        1453.2
+      ],
+      "text": "In the first encounter with the Southern Methodist team, the Owls again displayed fine form in winning a close game. The pitching of Captain Ables in this game was one of his best performances of the season. Equally as brilliant as Captain Ables’ mound work, was Tolle’s hitting. The Owl third baseman got two triples and a single out of four trips to the plate."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.47291428571427,
+        1456.8,
+        1415.5419428571429,
+        1614.48
+      ],
+      "text": "The ace of the Mustang pitching staff, Hume, was assigned the second game with the Owls. Not only did Hume allow the Owls but five scattered hits, but he captured the hit- ting honors of the game. His home run with two men on base scored enough runs to win the game for the Mustangs."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        573.3569142857142,
+        1621.9199999999998,
+        1413.5910857142858,
+        2075.52
+      ],
+      "text": "The Owls were staging a determined attempt to stay out of the cellar position, when they played Southern Methodist the second series in Dallas, but luck was apparently against the Owls. Good pitching by the Mustang hurlers, coupled with a few breaks of the game that turned against the Owls, was sufficient to give the Mustangs two wins, leav- ing the Owls with at least one win against each Conference school played."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1112.5738285714285,
+        1798.08,
+        1400.3252571428573,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.13040000000004,
+        1670.64,
+        533.3643428571428,
+        2064.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        304.9189714285714,
+        2101.92,
+        445.77085714285715,
+        2118.7200000000003
+      ],
+      "text": "UNDERWOOD"
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1156><x_0.7891><y_0.4602><class_Picture>\n\n<x_0.415><y_0.4742>KNIPPEL<x_0.5029><y_0.4813><class_Caption>\n\n<x_0.3906><y_0.5023>_Southern Methodist Series_<x_0.5693><y_0.5141><class_Section-header>\n\n<x_0.1719><y_0.5234>In the first encounter with the Southern Methodist team, the Owls again displayed fine form in winning a close game. The pitching of Captain Ables in this game was one of his best performances of the season. Equally as brilliant as Captain Ables’ mound work, was Tolle’s hitting. The Owl third baseman got two triples and a single out of four trips to the plate.<x_0.79><y_0.6055><class_Text>\n\n<x_0.1709><y_0.607>The ace of the Mustang pitching staff, Hume, was assigned the second game with the Owls. Not only did Hume allow the Owls but five scattered hits, but he captured the hit- ting honors of the game. His home run with two men on base scored enough runs to win the game for the Mustangs.<x_0.7881><y_0.6727><class_Text>\n\n<x_0.3564><y_0.6758>The Owls were staging a determined attempt to stay out of the cellar position, when they played Southern Methodist the second series in Dallas, but luck was apparently against the Owls. Good pitching by the Mustang hurlers, coupled with a few breaks of the game that turned against the Owls, was sufficient to give the Mustangs two wins, leav- ing the Owls with at least one win against each Conference school played.<x_0.7871><y_0.8648><class_Text>\n\n<x_0.6328><y_0.7492><x_0.7803><y_0.8617><class_Picture>\n\n<x_0.1738><y_0.6961><x_0.3359><y_0.8602><class_Picture>\n\n<x_0.2188><y_0.8758>UNDERWOOD<x_0.291><y_0.8828><class_Caption>",
+  "elapsed_sec": 1.8901644051074982,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 215,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

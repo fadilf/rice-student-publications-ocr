@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        284.85481976339594,
+        183.84,
+        1448.9264578983996,
+        378.71999999999997
+      ],
+      "text": "_To The Freshman_\nENGINEER AND ARCHITECT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        612.4572804453722,
+        436.8,
+        1189.8102769659013,
+        866.16
+      ],
+      "text": "We have Supplied INSTRUMENTS AND DRAFTING SUPPLIES At a Discount for the past ten years. Why not let us supply yours? KODAK FINISHING PICTURE FAMING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.46351565762006,
+        928.0799999999999,
+        1473.7063938761307,
+        1008.72
+      ],
+      "text": "Texas Blue Print & Supply Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        730.6985497564369,
+        1027.44,
+        1075.4713597773136,
+        1068.72
+      ],
+      "text": "1013 Capitol Avenue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        892.6461628392483,
+        1205.52,
+        1475.6575699373698,
+        1595.52
+      ],
+      "text": "When You Think of— Home Furnishings Think of— Hudson’s! Hudson Furniture CO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.95157689631174,
+        1239.36,
+        803.0871816283924,
+        1560.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        302.0251691022965,
+        1704.48,
+        1477.6087459986084,
+        2156.16
+      ],
+      "text": "1013 Post Dispatch Bldg. Preston 6489-6589 Houston A. S. KOEHLER Sand - Gravel Cement HIGHWAY MATERIALS and FLOOR COVERING Pits at Enos, Alleyton, Magenta and Cliffside HOUSTON PLANT: New MKT Team Track Capitol 1728"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.0766>_To The Freshman_\nENGINEER AND ARCHITECT<x_0.8105><y_0.1578><class_Title>\n\n<x_0.3818><y_0.182>We have Supplied INSTRUMENTS AND DRAFTING SUPPLIES At a Discount for the past ten years. Why not let us supply yours? KODAK FINISHING PICTURE FAMING<x_0.6777><y_0.3609><class_Text>\n\n<x_0.2383><y_0.3867>Texas Blue Print & Supply Company<x_0.8232><y_0.4203><class_Text>\n\n<x_0.4424><y_0.4281>1013 Capitol Avenue<x_0.6191><y_0.4453><class_Text>\n\n<x_0.5254><y_0.5023>When You Think of— Home Furnishings Think of— Hudson’s! Hudson Furniture CO.<x_0.8242><y_0.6648><class_Text>\n\n<x_0.2324><y_0.5164><x_0.4795><y_0.65><class_Picture>\n\n<x_0.2227><y_0.7102>1013 Post Dispatch Bldg. Preston 6489-6589 Houston A. S. KOEHLER Sand - Gravel Cement HIGHWAY MATERIALS and FLOOR COVERING Pits at Enos, Alleyton, Magenta and Cliffside HOUSTON PLANT: New MKT Team Track Capitol 1728<x_0.8252><y_0.8984><class_Page-footer>",
+  "elapsed_sec": 2.070344924926758,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 368,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

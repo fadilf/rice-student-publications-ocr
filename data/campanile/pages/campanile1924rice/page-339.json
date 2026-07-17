@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        -0.04877548111188936,
+        369.36,
+        1087.8395552387742,
+        1222.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1.9022437633642182,
+        1239.36,
+        196.22376051318605,
+        1261.92
+      ],
+      "text": "# BUILDING"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        3.8532630078403596,
+        1503.8400000000001,
+        1086.0836379187456,
+        1636.8000000000002
+      ],
+      "text": "# Construction Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        -1.9997947255880306,
+        1719.3600000000001,
+        659.2006272273699,
+        1805.52
+      ],
+      "text": "or and Builder"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        118.18299073414111,
+        1897.4399999999998,
+        579.2088382038489,
+        1953.8400000000001
+      ],
+      "text": "Phone Preston 5734"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        607.6937191732003,
+        2023.1999999999998,
+        1099.3505687811833,
+        2073.84
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1396.4907997148969,
+        2321.2799999999997,
+        1469.0687156094082,
+        2354.88
+      ],
+      "text": "[23]"
+    }
+  ],
+  "raw_text": "<x_0.0781><y_0.1539><x_0.6357><y_0.5094><class_Picture>\n\n<x_0.0791><y_0.5164># BUILDING<x_0.1787><y_0.5258><class_Caption>\n\n<x_0.0801><y_0.6266># Construction Co.<x_0.6348><y_0.682><class_Title>\n\n<x_0.0771><y_0.7164>or and Builder<x_0.416><y_0.7523><class_Text>\n\n<x_0.1387><y_0.7906>Phone Preston 5734<x_0.375><y_0.8141><class_Text>\n\n<x_0.3896><y_0.843>HOUSTON, TEXAS<x_0.6416><y_0.8641><class_Text>\n\n<x_0.7939><y_0.9672>[23]<x_0.8311><y_0.9812><class_Page-footer>",
+  "elapsed_sec": 2.0538729429244995,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 339,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

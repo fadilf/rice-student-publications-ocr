@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.69785806451614,
+        468.72,
+        852.4109419354838,
+        1171.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1010.3835870967742,
+        465.12,
+        1450.3666580645163,
+        1155.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        429.5903311827957,
+        1194.48,
+        589.5132559139785,
+        1209.3600000000001
+      ],
+      "text": "HE WHO DANCES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1094.2456086021505,
+        1200.0,
+        1256.118812903226,
+        1214.8799999999999
+      ],
+      "text": "ITS AN ILL WIND"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        288.5851182795699,
+        1477.44,
+        1442.7605677419356,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        730.5184688172043,
+        1985.52,
+        995.1714064516128,
+        2000.64
+      ],
+      "text": "THE ACADEMIC PROCESSION"
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.1953><x_0.5176><y_0.4883><class_Picture>\n\n<x_0.5986><y_0.1938><x_0.8242><y_0.4813><class_Picture>\n\n<x_0.3008><y_0.4977>HE WHO DANCES<x_0.3828><y_0.5039><class_Caption>\n\n<x_0.6416><y_0.5>ITS AN ILL WIND<x_0.7246><y_0.5062><class_Caption>\n\n<x_0.2285><y_0.6156><x_0.8203><y_0.8156><class_Picture>\n\n<x_0.4551><y_0.8273>THE ACADEMIC PROCESSION<x_0.5908><y_0.8336><class_Caption>",
+  "elapsed_sec": 1.9280340075492859,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 180,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        369.0414463276836,
+        530.64,
+        1262.4778305084744,
+        654.48
+      ],
+      "text": "SWEENEY'S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        706.1283615819209,
+        682.56,
+        932.8037062146892,
+        706.8
+      ],
+      "text": "ESTABLISHED 1875"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        447.0708248587571,
+        808.08,
+        1184.2533785310732,
+        924.48
+      ],
+      "text": "_Diamonds, Pearls and Platinum Jewelry_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        441.41369491525427,
+        943.2,
+        1188.1548474576268,
+        1207.44
+      ],
+      "text": "Gold Jewelry and Novelties Sterling Silverware and Novelties Royal Doulton Fine English Bone China"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        424.24723163841804,
+        1314.48,
+        1205.3213107344634,
+        1556.1599999999999
+      ],
+      "text": "Watches and Clocks—Rookwood Pottery Art Bronze Wares—Hand-Painted China Mark Cross Wares—Silver-Plated Wares Parisian Ivory Wares—Electroliers and Leather Goods"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        365.13997740112995,
+        1659.3600000000001,
+        1256.8207005649717,
+        1837.4399999999998
+      ],
+      "text": "J. J. SWEENEY JEWELRY CO. 419 Main Street, Corner Prairie Avenue HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2637><y_0.2211>SWEENEY'S<x_0.7217><y_0.2727><class_Title>\n\n<x_0.4365><y_0.2844>ESTABLISHED 1875<x_0.5527><y_0.2945><class_Caption>\n\n<x_0.3037><y_0.3367>_Diamonds, Pearls and Platinum Jewelry_<x_0.6816><y_0.3852><class_Text>\n\n<x_0.3008><y_0.393>Gold Jewelry and Novelties Sterling Silverware and Novelties Royal Doulton Fine English Bone China<x_0.6836><y_0.5031><class_Text>\n\n<x_0.292><y_0.5477>Watches and Clocks—Rookwood Pottery Art Bronze Wares—Hand-Painted China Mark Cross Wares—Silver-Plated Wares Parisian Ivory Wares—Electroliers and Leather Goods<x_0.6924><y_0.6484><class_Text>\n\n<x_0.2617><y_0.6914>J. J. SWEENEY JEWELRY CO. 419 Main Street, Corner Prairie Avenue HOUSTON, TEXAS<x_0.7188><y_0.7656><class_Text>",
+  "elapsed_sec": 2.0068129003047943,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 253,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        311.1620599589322,
+        501.354,
+        1493.0052468172485,
+        1337.6706
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        631.9621256673511,
+        1383.2042000000001,
+        1156.6572024640657,
+        1430.4332
+      ],
+      "text": "# WOMEN'S COUNCIL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        389.88600246406565,
+        1439.8790000000001,
+        510.92406406570836,
+        1468.2163999999998
+      ],
+      "text": "_Seniors:_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        457.19497330595476,
+        1474.0292000000002,
+        879.9425445585215,
+        1508.1794
+      ],
+      "text": "ROBBIE BAYER, President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        487.8973108829569,
+        1506.2418,
+        1127.922963449692,
+        1545.9625999999998
+      ],
+      "text": "MAY SPEER, _Vice-President and Secretary_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        387.91790390143734,
+        1544.0249999999999,
+        505.2165782340862,
+        1572.3624
+      ],
+      "text": "_Juniors:_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        455.22687474332645,
+        1578.1752,
+        714.6222652977414,
+        1608.4502
+      ],
+      "text": "DOROTHY LEE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        453.2587761806981,
+        1612.0832,
+        816.5697708418893,
+        1646.2333999999998
+      ],
+      "text": "JENNIE ROSE WOOD"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        389.88600246406565,
+        1650.1086,
+        543.5945002053388,
+        1678.446
+      ],
+      "text": "_Freshman:_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        455.22687474332645,
+        1684.0166000000002,
+        756.9363843942505,
+        1714.2916
+      ],
+      "text": "MARTHA FILSON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        964.5707827515399,
+        1551.5331999999999,
+        1148.981618069815,
+        1583.7458000000001
+      ],
+      "text": "_Sophomores:_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1029.9116550308006,
+        1585.6834,
+        1385.3502554414783,
+        1617.8960000000002
+      ],
+      "text": "CAROLINE GEMMER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1027.9435564681723,
+        1619.5913999999998,
+        1308.5944114989734,
+        1648.171
+      ],
+      "text": "INEZ GOODMAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        962.6026841889116,
+        1655.6792,
+        1223.9661733059547,
+        1689.8294
+      ],
+      "text": "_Member-at-Large:_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1031.879753593429,
+        1691.5248000000001,
+        1383.578966735113,
+        1721.7998
+      ],
+      "text": "PENDER TURNBULL"
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.207><x_0.8193><y_0.5523><class_Picture>\n\n<x_0.3818><y_0.5711># WOMEN'S COUNCIL<x_0.6484><y_0.5906><class_Title>\n\n<x_0.2588><y_0.5945>_Seniors:_<x_0.3203><y_0.6062><class_Section-header>\n\n<x_0.293><y_0.6086>ROBBIE BAYER, President<x_0.5078><y_0.6227><class_Text>\n\n<x_0.3086><y_0.6219>MAY SPEER, _Vice-President and Secretary_<x_0.6338><y_0.6383><class_Text>\n\n<x_0.2578><y_0.6375>_Juniors:_<x_0.3174><y_0.6492><class_Section-header>\n\n<x_0.292><y_0.6516>DOROTHY LEE<x_0.4238><y_0.6641><class_Text>\n\n<x_0.291><y_0.6656>JENNIE ROSE WOOD<x_0.4756><y_0.6797><class_Text>\n\n<x_0.2588><y_0.6813>_Freshman:_<x_0.3369><y_0.693><class_Section-header>\n\n<x_0.292><y_0.6953>MARTHA FILSON<x_0.4453><y_0.7078><class_Text>\n\n<x_0.5508><y_0.6406>_Sophomores:_<x_0.6445><y_0.6539><class_Section-header>\n\n<x_0.584><y_0.6547>CAROLINE GEMMER<x_0.7646><y_0.668><class_Text>\n\n<x_0.583><y_0.6687>INEZ GOODMAN<x_0.7256><y_0.6805><class_Text>\n\n<x_0.5498><y_0.6836>_Member-at-Large:_<x_0.6826><y_0.6977><class_Section-header>\n\n<x_0.585><y_0.6984>PENDER TURNBULL<x_0.7637><y_0.7109><class_Text>",
+  "elapsed_sec": 3.5622522830963135,
+  "image_size": [
+    1728,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 170,
+  "render_size": [
+    1728,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.71",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

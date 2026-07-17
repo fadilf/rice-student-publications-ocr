@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.7313142857143,
+        292.56,
+        1449.8770285714286,
+        1123.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        790.6824,
+        1145.52,
+        905.0026285714285,
+        1162.56
+      ],
+      "text": "REYNOLOS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        1072.581257142857,
+        928.0799999999999,
+        1278.3966857142857,
+        950.64
+      ],
+      "text": "A RECORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.0246857142857,
+        1211.2800000000002,
+        1453.5836571428572,
+        1284.48
+      ],
+      "text": "stepping off the fastest 440 yard dash ever run on the Rice cinder track, to cinch the mile relay for his team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.0246857142857,
+        1291.92,
+        1453.5836571428572,
+        1479.36
+      ],
+      "text": "This was the fastest Conference meet that has ever been held, and this may be attributed to the excellent condition of the track and to the weather conditions under which it was run. Coach Hjertberg introduced the idea of separate training tents for the competing schools. This, from the standpoint of the stands, added to the attractiveness of the meet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.0738285714285,
+        1488.7199999999998,
+        1451.6327999999999,
+        1604.8799999999999
+      ],
+      "text": "Rice’s showing in this meet, considering the difficulties under which Coach Hjertberg and the men worked, was excellent. Only five of the season’s fifteen letter men have been lost by graduation, the most serious loss being that of Captain Bill Smiley, and it is very"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.5937142857142,
+        1616.16,
+        1095.4062857142856,
+        2008.08
+      ],
+      "text": "likely that the team will come back stronger than ever during the 1928 season under the tutelage of Coach Rothgeb, who will probably release some of the football men from spring training, and thus materially add to Rice’s track resources. Had this been done in the 1927 season,it is probable that Rice might have placed even better than she did."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        262.9755428571429,
+        1651.92,
+        573.3569142857142,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1129.7413714285715,
+        1646.1599999999999,
+        1444.0244571428573,
+        2040.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.2756571428572,
+        2075.52,
+        470.5467428571429,
+        2092.56
+      ],
+      "text": "WEICHERT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1217.3348571428571,
+        2073.84,
+        1348.8226285714286,
+        2090.64
+      ],
+      "text": "YARBROUGH"
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1219><x_0.8057><y_0.468><class_Picture>\n\n<x_0.4678><y_0.4773>REYNOLOS<x_0.5264><y_0.4844><class_Caption>\n\n<x_0.6123><y_0.3867>A RECORD<x_0.7178><y_0.3961><class_Title>\n\n<x_0.1963><y_0.5047>stepping off the fastest 440 yard dash ever run on the Rice cinder track, to cinch the mile relay for his team.<x_0.8076><y_0.5352><class_Text>\n\n<x_0.1963><y_0.5383>This was the fastest Conference meet that has ever been held, and this may be attributed to the excellent condition of the track and to the weather conditions under which it was run. Coach Hjertberg introduced the idea of separate training tents for the competing schools. This, from the standpoint of the stands, added to the attractiveness of the meet.<x_0.8076><y_0.6164><class_Text>\n\n<x_0.1953><y_0.6203>Rice’s showing in this meet, considering the difficulties under which Coach Hjertberg and the men worked, was excellent. Only five of the season’s fifteen letter men have been lost by graduation, the most serious loss being that of Captain Bill Smiley, and it is very<x_0.8066><y_0.6687><class_Text>\n\n<x_0.376><y_0.6734>likely that the team will come back stronger than ever during the 1928 season under the tutelage of Coach Rothgeb, who will probably release some of the football men from spring training, and thus materially add to Rice’s track resources. Had this been done in the 1927 season,it is probable that Rice might have placed even better than she did.<x_0.624><y_0.8367><class_Text>\n\n<x_0.1973><y_0.6883><x_0.3564><y_0.8516><class_Picture>\n\n<x_0.6416><y_0.6859><x_0.8027><y_0.85><class_Picture>\n\n<x_0.2441><y_0.8648>WEICHERT<x_0.3037><y_0.8719><class_Caption>\n\n<x_0.6865><y_0.8641>YARBROUGH<x_0.7539><y_0.8711><class_Caption>",
+  "elapsed_sec": 1.6167535781860352,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 224,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

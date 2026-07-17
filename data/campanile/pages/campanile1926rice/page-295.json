@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        225.03370786516854,
+        86.16,
+        1333.5797573033708,
+        161.28
+      ],
+      "text": "# Rice Inside 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.21528988764047,
+        210.0,
+        1369.6601617977526,
+        746.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        545.0766471910113,
+        772.5600000000001,
+        1015.4871101123597,
+        787.44
+      ],
+      "text": "SOUTHWEST RELAYS—HASKELL IN FIRST"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        508.8012134831462,
+        832.56,
+        1055.4680988764044,
+        862.56
+      ],
+      "text": "INTERSCHOLASTIC RELAYS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.60915056179775,
+        877.4399999999999,
+        762.1441617977528,
+        1149.36
+      ],
+      "text": "Forest Avenue high school of Dallas won the eighth annual invi-tation meet, held at Rice Field April 23rd and 24th, winning four first and two second places in track and field events, also honors in the two relays."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.65885842696625,
+        1153.2,
+        760.1938696629212,
+        1230.0
+      ],
+      "text": "Smithville high school won second place, with Dayton high school third."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.65885842696625,
+        1231.9199999999998,
+        758.24357752809,
+        1426.8000000000002
+      ],
+      "text": "One first, four seconds, one of which was a tie, and two third places made the record of the Smithville team. The Dayton team made three first places."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        802.1251505617977,
+        879.36,
+        1367.7098696629214,
+        986.16
+      ],
+      "text": "The all around good work of the Forest Avenue team was the feature of the meet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        798.2245662921348,
+        995.52,
+        1371.6104539325843,
+        1190.6399999999999
+      ],
+      "text": "Individual stars were Bracey of Humble and Harbour of Dayton. Bracey won the 100 and 220 yard dashes, and Harbour, the broad jump and the 440 yard run."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        796.4693033707865,
+        1192.56,
+        1371.6104539325843,
+        1425.12
+      ],
+      "text": "A track made heavy by April showers slowed up the meet, although Forest Avenue came within two seconds of tying the national high school record in the half mile relay."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.31470561797755,
+        1456.8,
+        1362.05402247191,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        583.1073438202247,
+        2011.92,
+        986.817815730337,
+        2032.56
+      ],
+      "text": "SOUTHWEST RELAYS—BROAD JUMP"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0359># Rice Inside 20<x_0.7559><y_0.0672><class_Title>\n\n<x_0.1758><y_0.0875><x_0.7744><y_0.3109><class_Picture>\n\n<x_0.3516><y_0.3219>SOUTHWEST RELAYS—HASKELL IN FIRST<x_0.5928><y_0.3281><class_Caption>\n\n<x_0.333><y_0.3469>INTERSCHOLASTIC RELAYS<x_0.6133><y_0.3594><class_Section-header>\n\n<x_0.1719><y_0.3656>Forest Avenue high school of Dallas won the eighth annual invi-tation meet, held at Rice Field April 23rd and 24th, winning four first and two second places in track and field events, also honors in the two relays.<x_0.4629><y_0.4789><class_Text>\n\n<x_0.1709><y_0.4805>Smithville high school won second place, with Dayton high school third.<x_0.4619><y_0.5125><class_Text>\n\n<x_0.1709><y_0.5133>One first, four seconds, one of which was a tie, and two third places made the record of the Smithville team. The Dayton team made three first places.<x_0.4609><y_0.5945><class_Text>\n\n<x_0.4834><y_0.3664>The all around good work of the Forest Avenue team was the feature of the meet.<x_0.7734><y_0.4109><class_Text>\n\n<x_0.4814><y_0.4148>Individual stars were Bracey of Humble and Harbour of Dayton. Bracey won the 100 and 220 yard dashes, and Harbour, the broad jump and the 440 yard run.<x_0.7754><y_0.4961><class_Text>\n\n<x_0.4805><y_0.4969>A track made heavy by April showers slowed up the meet, although Forest Avenue came within two seconds of tying the national high school record in the half mile relay.<x_0.7754><y_0.5938><class_Text>\n\n<x_0.1738><y_0.607><x_0.7705><y_0.8289><class_Picture>\n\n<x_0.3711><y_0.8383>SOUTHWEST RELAYS—BROAD JUMP<x_0.5781><y_0.8469><class_Caption>",
+  "elapsed_sec": 2.3234050571918488,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 295,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

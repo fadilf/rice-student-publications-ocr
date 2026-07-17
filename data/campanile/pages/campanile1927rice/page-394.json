@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        440.59087915006637,
+        270.0,
+        1429.1333917662685,
+        530.64
+      ],
+      "text": "The UNION NATIONAL BANK OF HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        840.5712881806108,
+        673.2,
+        1027.2028100929617,
+        733.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        520.7429747675963,
+        896.16,
+        1347.2261407702522,
+        1014.48
+      ],
+      "text": "_Capital, Surplus and Undivided Profits Over Two Million Dollars_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.68362815405044,
+        1348.08,
+        1503.4349694555115,
+        1726.8000000000002
+      ],
+      "text": "The Oriental CLEANERS & DYERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        324.5556069057105,
+        1788.7199999999998,
+        659.5952669322709,
+        2036.16
+      ],
+      "text": "PRESTON 9207 2514"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        686.3126321381142,
+        1717.44,
+        1168.2002921646745,
+        2083.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        153.1354316069057,
+        1198.08,
+        1716.588839309429,
+        2227.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2734><y_0.1125>The UNION NATIONAL BANK OF HOUSTON, TEXAS<x_0.7803><y_0.2211><class_Title>\n\n<x_0.4785><y_0.2805><x_0.5742><y_0.3055><class_Picture>\n\n<x_0.3145><y_0.3734>_Capital, Surplus and Undivided Profits Over Two Million Dollars_<x_0.7383><y_0.4227><class_Caption>\n\n<x_0.2314><y_0.5617>The Oriental CLEANERS & DYERS<x_0.8184><y_0.7195><class_Caption>\n\n<x_0.2139><y_0.7453>PRESTON 9207 2514<x_0.3857><y_0.8484><class_Caption>\n\n<x_0.3994><y_0.7156><x_0.6465><y_0.868><class_Picture>\n\n<x_0.126><y_0.4992><x_0.9277><y_0.9281><class_Picture>",
+  "elapsed_sec": 1.1915079355239868,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 394,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

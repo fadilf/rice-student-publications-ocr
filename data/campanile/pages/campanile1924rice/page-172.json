@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.26863578047042,
+        254.88,
+        1432.7797576621526,
+        729.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        554.4308937990021,
+        766.8000000000001,
+        1112.6174996436207,
+        804.48
+      ],
+      "text": "Third Term Productions"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        836.16,
+        1438.4377134711335,
+        1366.8
+      ],
+      "text": "On May first and second, the Third Term Bill of plays was presented by the Rice Dramatic Club. A rather unusual group of three act plays was chosen. The first of these was Anton Tchekhoff's \"On the High Road\"-a typically Russian play laid in an inn. John C. Tidden made much out of the character of the dissipated Bortsov, driven half out of his mind by his wife's unfaithfulness, and Russell Duggan was very convincing as Merik, the tramp. The story of the drunkard, Bortsov, as told by Kusma, was made very interesting by Fred Shelton in this role. Agnes L. Tidden made a very beautiful and striking Marie Egorovsky-the run-away wife of Bortsov. J. I. Campbell, as Tihon, the innkeeper, was an interesting character. J. Tom Rather and Lady Jack Dies, asaged pilgrims, furnished atmosphere for the rest of the players. Stayton Nunn took the part of Marie's Coachman. This play was under the direction of Jean Sproule."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1374.48,
+        1434.7307769066288,
+        1445.52
+      ],
+      "text": "The second play on the program, \"Back to the Nursery Is the Cry,\" was composed of three short burlesques of an exceedingly humorous type."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1453.2,
+        1434.7307769066288,
+        1567.44
+      ],
+      "text": "The first of these, \"The Dead Duck,\" was a burlesque of the sordidness and mournful tone of Russian plays in general. It was the more effective for being presented immediately following the real Russian play."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.17067426942262,
+        1604.8799999999999,
+        1430.8287384176763,
+        2081.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1062><x_0.8125><y_0.3039><class_Picture>\n\n<x_0.3623><y_0.3195>Third Term Productions<x_0.6484><y_0.3352><class_Section-header>\n\n<x_0.1973><y_0.3484>On May first and second, the Third Term Bill of plays was presented by the Rice Dramatic Club. A rather unusual group of three act plays was chosen. The first of these was Anton Tchekhoff's \"On the High Road\"-a typically Russian play laid in an inn. John C. Tidden made much out of the character of the dissipated Bortsov, driven half out of his mind by his wife's unfaithfulness, and Russell Duggan was very convincing as Merik, the tramp. The story of the drunkard, Bortsov, as told by Kusma, was made very interesting by Fred Shelton in this role. Agnes L. Tidden made a very beautiful and striking Marie Egorovsky-the run-away wife of Bortsov. J. I. Campbell, as Tihon, the innkeeper, was an interesting character. J. Tom Rather and Lady Jack Dies, asaged pilgrims, furnished atmosphere for the rest of the players. Stayton Nunn took the part of Marie's Coachman. This play was under the direction of Jean Sproule.<x_0.8154><y_0.5695><class_Text>\n\n<x_0.1982><y_0.5727>The second play on the program, \"Back to the Nursery Is the Cry,\" was composed of three short burlesques of an exceedingly humorous type.<x_0.8135><y_0.6023><class_Text>\n\n<x_0.1982><y_0.6055>The first of these, \"The Dead Duck,\" was a burlesque of the sordidness and mournful tone of Russian plays in general. It was the more effective for being presented immediately following the real Russian play.<x_0.8135><y_0.6531><class_Text>\n\n<x_0.2002><y_0.6687><x_0.8115><y_0.8672><class_Picture>",
+  "elapsed_sec": 1.7916687428951263,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 172,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

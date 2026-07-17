@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.61478545972918,
+        324.47999999999996,
+        1392.783863150392,
+        920.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        712.6585545260158,
+        1018.08,
+        863.0821382751247,
+        1044.48
+      ],
+      "text": "RECORD"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        392.496296507484,
+        1078.08,
+        1004.1408296507484,
+        1111.92
+      ],
+      "text": "Oct. 6—La Porte High 0; Freshmen 26"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        392.496296507484,
+        1119.36,
+        1002.1898104062723,
+        1153.2
+      ],
+      "text": "Oct. 13—Heights High 10; Freshmen 7"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        394.4473157519601,
+        1158.72,
+        1194.560307911618,
+        1192.56
+      ],
+      "text": "Nov. 11—Sam Houston Sub Normals 0; Freshmen  62"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        394.4473157519601,
+        1200.0,
+        1126.079532430506,
+        1233.84
+      ],
+      "text": "Nov. 24—Houston Independents 0; Freshmen   39"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        725.9254853884534,
+        1297.4399999999998,
+        859.37520171062,
+        1348.08
+      ],
+      "text": "Squad"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        190.56580470420528,
+        1383.84,
+        1390.832843905916,
+        1910.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        1940.6399999999999,
+        1390.832843905916,
+        1993.2
+      ],
+      "text": "_Top Row:_ Coach Nicholas, Matthews, Underwood, Madden, Acton, Hopkins, Comstock, Drake, Terrill, Sauer, Davis, Coach McGee."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        1995.1200000000001,
+        1390.832843905916,
+        2041.92
+      ],
+      "text": "Second Row: Reinhart, Prafka, Williams, Duggan, W. O. Crane, Hart, O. M. Moore, Gray, Evans."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        2047.4399999999998,
+        1390.832843905916,
+        2075.52
+      ],
+      "text": "Bottom Row: Reynolds, McKenna, R. L. Crane, Hill, R. M. Moore, Harris, Wolf, Clapp, Hochuli."
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1352><x_0.792><y_0.3836><class_Picture>\n\n<x_0.4434><y_0.4242>RECORD<x_0.5205><y_0.4352><class_Title>\n\n<x_0.2793><y_0.4492>Oct. 6—La Porte High 0; Freshmen 26<x_0.5928><y_0.4633><class_List-item>\n\n<x_0.2793><y_0.4664>Oct. 13—Heights High 10; Freshmen 7<x_0.5918><y_0.4805><class_List-item>\n\n<x_0.2803><y_0.4828>Nov. 11—Sam Houston Sub Normals 0; Freshmen  62<x_0.6904><y_0.4969><class_List-item>\n\n<x_0.2803><y_0.5>Nov. 24—Houston Independents 0; Freshmen   39<x_0.6553><y_0.5141><class_List-item>\n\n<x_0.4502><y_0.5406>Squad<x_0.5186><y_0.5617><class_Caption>\n\n<x_0.1758><y_0.5766><x_0.791><y_0.7961><class_Picture>\n\n<x_0.1768><y_0.8086>_Top Row:_ Coach Nicholas, Matthews, Underwood, Madden, Acton, Hopkins, Comstock, Drake, Terrill, Sauer, Davis, Coach McGee.<x_0.791><y_0.8305><class_Text>\n\n<x_0.1768><y_0.8313>Second Row: Reinhart, Prafka, Williams, Duggan, W. O. Crane, Hart, O. M. Moore, Gray, Evans.<x_0.791><y_0.8508><class_Text>\n\n<x_0.1777><y_0.8531>Bottom Row: Reynolds, McKenna, R. L. Crane, Hill, R. M. Moore, Harris, Wolf, Clapp, Hochuli.<x_0.791><y_0.8648><class_Text>",
+  "elapsed_sec": 1.715425193309784,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 243,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

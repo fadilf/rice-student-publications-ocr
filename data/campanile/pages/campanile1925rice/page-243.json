@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        444.2113000710733,
+        129.36,
+        937.417706894101,
+        176.16000000000003
+      ],
+      "text": "# CHAMPARING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        91.80956929637529,
+        318.72,
+        779.4512420753376,
+        740.64
+      ],
+      "text": "weird pass for Dansby kicked goal and the score stood 7 to 6. The Owls came back, but the odds were too great. Several more penalties and the fire was taken out of the team. In the last minutes of play, Rice attempted a pass deep in her territory but it was intercepted with the result that A. & M. pushed over another touchdown. They failed to kick the goal for the point after touchdown and the game ended with the score 13 to 6 in favor of the Aggies."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        89.85936602700781,
+        748.0799999999999,
+        777.5010388059702,
+        821.28
+      ],
+      "text": "Perhaps the most outstanding feature of the Owl game was the playing of the Rice line."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        836.5921978678039,
+        311.28000000000003,
+        1270.707445628998,
+        720.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        931.7621174129354,
+        744.4799999999999,
+        1139.263745273632,
+        794.88
+      ],
+      "text": "SAM WILLIAMS Galveston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        89.85936602700781,
+        855.12,
+        1272.6576488983653,
+        1320.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        91.80956929637529,
+        1359.3600000000001,
+        1274.607852167733,
+        1548.72
+      ],
+      "text": "Time and again the line held the mad rushes of the powerful line plunging Farmers, and it was seldom that a gain was made through the line. Underwood at center, Heflin and Ray at guards, and Williams and Heyck at tackles all played a fine game for Coach Bedenk."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        722.3102862828713,
+        1556.1599999999999,
+        1278.313238379531,
+        2174.88
+      ],
+      "text": "A. & M. deserves due credit for having a fine looking aggregation, and a team of excellent players, but a game is hard to lose after giving the enemy a scare such as the Aggies experienced in this game. Rice gained more yardage than the Farmers, and completely outplayed them for three quarters, but through some unfortunate penalties at the critical time coupled with several enforced substitutions, the game was lost. Lots of hard luck- that's all -- forget it and wait for next year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        17.506824733475487,
+        1470.0,
+        792.7126243070363,
+        2109.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.0539># CHAMPARING<x_0.5576><y_0.0734><class_Title>\n\n<x_0.124><y_0.1328>weird pass for Dansby kicked goal and the score stood 7 to 6. The Owls came back, but the odds were too great. Several more penalties and the fire was taken out of the team. In the last minutes of play, Rice attempted a pass deep in her territory but it was intercepted with the result that A. & M. pushed over another touchdown. They failed to kick the goal for the point after touchdown and the game ended with the score 13 to 6 in favor of the Aggies.<x_0.4766><y_0.3086><class_Text>\n\n<x_0.123><y_0.3117>Perhaps the most outstanding feature of the Owl game was the playing of the Rice line.<x_0.4756><y_0.3422><class_Text>\n\n<x_0.5059><y_0.1297><x_0.7285><y_0.3><class_Picture>\n\n<x_0.5547><y_0.3102>SAM WILLIAMS Galveston, Texas<x_0.6611><y_0.3312><class_Caption>\n\n<x_0.123><y_0.3563><x_0.7295><y_0.55><class_Picture>\n\n<x_0.124><y_0.5664>Time and again the line held the mad rushes of the powerful line plunging Farmers, and it was seldom that a gain was made through the line. Underwood at center, Heflin and Ray at guards, and Williams and Heyck at tackles all played a fine game for Coach Bedenk.<x_0.7305><y_0.6453><class_Text>\n\n<x_0.4473><y_0.6484>A. & M. deserves due credit for having a fine looking aggregation, and a team of excellent players, but a game is hard to lose after giving the enemy a scare such as the Aggies experienced in this game. Rice gained more yardage than the Farmers, and completely outplayed them for three quarters, but through some unfortunate penalties at the critical time coupled with several enforced substitutions, the game was lost. Lots of hard luck- that's all -- forget it and wait for next year.<x_0.7324><y_0.9062><class_Text>\n\n<x_0.0859><y_0.6125><x_0.4834><y_0.8789><class_Picture>",
+  "elapsed_sec": 2.0909639298915863,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 243,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

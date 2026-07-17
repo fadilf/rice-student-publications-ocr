@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        401.9334620689656,
+        433.2,
+        1274.5694896551724,
+        532.56
+      ],
+      "text": "**CAMPANILE**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        577.3190620689655,
+        708.72,
+        1087.8686896551726,
+        830.6400000000001
+      ],
+      "text": "Printed and Bound by<br>\nThe Rein Company"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        760.1180689655172,
+        1064.8799999999999,
+        908.7763862068966,
+        1201.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        575.3681655172413,
+        1443.8400000000001,
+        1091.5753931034483,
+        1578.72
+      ],
+      "text": "Rein on your Printing<br>\nis like Sterling on Silver"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        461.0456275862069,
+        1936.8000000000002,
+        1205.8979310344826,
+        2015.52
+      ],
+      "text": "The Rein Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        461.0456275862069,
+        2054.88,
+        672.5228137931034,
+        2081.2799999999997
+      ],
+      "text": "Buffalo Drive"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        981.1546482758621,
+        2053.2000000000003,
+        1209.7997241379312,
+        2085.12
+      ],
+      "text": "Houston, TXAS"
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1805>**CAMPANILE**<x_0.7002><y_0.2219><class_Title>\n\n<x_0.3428><y_0.2953>Printed and Bound by<br>\nThe Rein Company<x_0.6045><y_0.3461><class_Caption>\n\n<x_0.4365><y_0.4437><x_0.5127><y_0.5008><class_Picture>\n\n<x_0.3418><y_0.6016>Rein on your Printing<br>\nis like Sterling on Silver<x_0.6064><y_0.6578><class_Caption>\n\n<x_0.2832><y_0.807>The Rein Company<x_0.665><y_0.8398><class_Caption>\n\n<x_0.2832><y_0.8562>Buffalo Drive<x_0.3916><y_0.8672><class_Caption>\n\n<x_0.5498><y_0.8555>Houston, TXAS<x_0.667><y_0.8688><class_Caption>",
+  "elapsed_sec": 1.5634450912475586,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 355,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

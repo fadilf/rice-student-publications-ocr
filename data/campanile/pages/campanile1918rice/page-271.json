@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        281.7597812544045,
+        307.44,
+        1397.623171247357,
+        466.8
+      ],
+      "text": "# Everything to Wear for Mother and the Girls"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.0481544749824,
+        510.0,
+        1351.9901699788581,
+        628.0799999999999
+      ],
+      "text": "THERE is a certainty of satisfaction at Levy’s which marks this store as distinctive among the mercantile institutions of this country."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.20355630725857,
+        656.16,
+        1188.179396194503,
+        851.2800000000001
+      ],
+      "text": "ABSOLUTE RELIABILITY OF SERVICE UNAFILING COURTESY OF ATTENDANTS STERLING QUALITY OF MERCHANDISE RECOGNIZED FAIRNESS OF PRICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.85952473572934,
+        885.12,
+        1401.5234277660325,
+        1001.2800000000001
+      ],
+      "text": "These, together with the disposition to correct every error, and adjust every reasonable complaint, have given this store the enviable reputation which it enjoys with the discriminating public."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.4151532064834,
+        1040.6399999999999,
+        1399.573299506695,
+        1155.1200000000001
+      ],
+      "text": "LEVY BROS. DRY GOODSCO. HOUSTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        860.5578486257926,
+        1263.84,
+        1403.4735560253703,
+        1402.5600000000002
+      ],
+      "text": "Peter Gengler Co. INCORPORATED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        870.1134770965468,
+        1498.08,
+        1315.7177843551797,
+        1591.92
+      ],
+      "text": "Galveston’s"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        999.6019935165609,
+        1670.64,
+        1321.5681691331924,
+        1747.4399999999998
+      ],
+      "text": "Greatest"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1104.323881042988,
+        1822.56,
+        1405.2286714587738,
+        1914.48
+      ],
+      "text": "Grocery"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.52641014799156,
+        1211.2800000000002,
+        822.5303475687103,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.1281># Everything to Wear for Mother and the Girls<x_0.79><y_0.1945><class_Title>\n\n<x_0.2441><y_0.2125>THERE is a certainty of satisfaction at Levy’s which marks this store as distinctive among the mercantile institutions of this country.<x_0.7666><y_0.2617><class_Caption>\n\n<x_0.3252><y_0.2734>ABSOLUTE RELIABILITY OF SERVICE UNAFILING COURTESY OF ATTENDANTS STERLING QUALITY OF MERCHANDISE RECOGNIZED FAIRNESS OF PRICE<x_0.6826><y_0.3547><class_Text>\n\n<x_0.2158><y_0.3688>These, together with the disposition to correct every error, and adjust every reasonable complaint, have given this store the enviable reputation which it enjoys with the discriminating public.<x_0.792><y_0.4172><class_Text>\n\n<x_0.2207><y_0.4336>LEVY BROS. DRY GOODSCO. HOUSTON<x_0.791><y_0.4813><class_Text>\n\n<x_0.5146><y_0.5266>Peter Gengler Co. INCORPORATED<x_0.793><y_0.5844><class_Text>\n\n<x_0.5195><y_0.6242>Galveston’s<x_0.748><y_0.6633><class_Text>\n\n<x_0.5859><y_0.6961>Greatest<x_0.751><y_0.7281><class_Text>\n\n<x_0.6396><y_0.7594>Grocery<x_0.7939><y_0.7977><class_Text>\n\n<x_0.2305><y_0.5047><x_0.4951><y_0.8648><class_Picture>",
+  "elapsed_sec": 2.542252093553543,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 271,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

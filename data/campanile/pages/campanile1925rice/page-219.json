@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        440.31089353233835,
+        120.0,
+        933.7123206823028,
+        174.48
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.14127761194032,
+        330.0,
+        1135.5583590618337,
+        1702.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        89.85936602700781,
+        1749.36,
+        1267.0020594171997,
+        2023.1999999999998
+      ],
+      "text": "O John W. Heisman, Athletic Director and the inspiration for a renewal of Rice's athletic ambitions, this, the Athletic Section of the Campanile, is dedicated. Coming to Rice with a reputation as one of the outstanding football authorities in America, a sincere belief in the University, an unfaltering confidence in the purest ethics of the game both on and off the field, and a fervent energy in fostering school spirit has won for him our highest regards."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1365.8773651741294,
+        121.92,
+        1550.7566351101634,
+        2244.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3027><y_0.05># Campanile<x_0.5557><y_0.0727><class_Title>\n\n<x_0.1816><y_0.1375><x_0.6592><y_0.7094><class_Picture>\n\n<x_0.123><y_0.7289>O John W. Heisman, Athletic Director and the inspiration for a renewal of Rice's athletic ambitions, this, the Athletic Section of the Campanile, is dedicated. Coming to Rice with a reputation as one of the outstanding football authorities in America, a sincere belief in the University, an unfaltering confidence in the purest ethics of the game both on and off the field, and a fervent energy in fostering school spirit has won for him our highest regards.<x_0.7266><y_0.843><class_Text>\n\n<x_0.7773><y_0.0508><x_0.8721><y_0.9352><class_Picture>",
+  "elapsed_sec": 3.9253232181072235,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 219,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

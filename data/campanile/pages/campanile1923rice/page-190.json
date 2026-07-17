@@ -1,0 +1,128 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        312.4675555555556,
+        391.92,
+        1560.25216,
+        1346.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        769.6829866666667,
+        1426.8000000000002,
+        1013.5052088888889,
+        1454.8799999999999
+      ],
+      "text": "COMMITTEES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        499.13784888888887,
+        1492.56,
+        1289.7070222222223,
+        1528.0800000000002
+      ],
+      "text": "Jessie B. Hutts ..... Undergraduate Representative"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        501.08842666666663,
+        1539.36,
+        1287.7564444444442,
+        1571.28
+      ],
+      "text": "Janice Thibodeaux..... Finance"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        503.03900444444446,
+        1586.16,
+        1286.0009244444445,
+        1618.0800000000002
+      ],
+      "text": "Katheryn Lee..... Program"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        499.13784888888887,
+        1631.28,
+        1286.0009244444445,
+        1663.1999999999998
+      ],
+      "text": "Marie Longino Davis..... Publicity"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        501.08842666666663,
+        1678.0800000000002,
+        1286.0009244444445,
+        1706.1599999999999
+      ],
+      "text": "Alice Gray Sears..... Social"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        501.08842666666663,
+        1723.1999999999998,
+        1287.7564444444442,
+        1753.2
+      ],
+      "text": "Genevieve Friedenthal..... Social Service"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        501.08842666666663,
+        1770.0,
+        1287.7564444444442,
+        1803.8400000000001
+      ],
+      "text": "Freda Jensen..... World Fellowship"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        501.08842666666663,
+        1814.8799999999999,
+        1287.7564444444442,
+        1845.1200000000001
+      ],
+      "text": "Louie Lee Berry.....Music"
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.1633><x_0.8672><y_0.5609><class_Picture>\n\n<x_0.4619><y_0.5945>COMMITTEES<x_0.5869><y_0.6062><class_Section-header>\n\n<x_0.3232><y_0.6219>Jessie B. Hutts ..... Undergraduate Representative<x_0.7285><y_0.6367><class_List-item>\n\n<x_0.3242><y_0.6414>Janice Thibodeaux..... Finance<x_0.7275><y_0.6547><class_List-item>\n\n<x_0.3252><y_0.6609>Katheryn Lee..... Program<x_0.7266><y_0.6742><class_List-item>\n\n<x_0.3232><y_0.6797>Marie Longino Davis..... Publicity<x_0.7266><y_0.693><class_List-item>\n\n<x_0.3242><y_0.6992>Alice Gray Sears..... Social<x_0.7266><y_0.7109><class_List-item>\n\n<x_0.3242><y_0.718>Genevieve Friedenthal..... Social Service<x_0.7275><y_0.7305><class_List-item>\n\n<x_0.3242><y_0.7375>Freda Jensen..... World Fellowship<x_0.7275><y_0.7516><class_List-item>\n\n<x_0.3242><y_0.7562>Louie Lee Berry.....Music<x_0.7275><y_0.7688><class_List-item>",
+  "elapsed_sec": 1.9660909175872803,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 190,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

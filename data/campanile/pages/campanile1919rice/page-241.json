@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        142.36610169491524,
+        241.92000000000002,
+        1424.3887909604518,
+        277.44
+      ],
+      "text": "Geo. L. Glass **Jas. H. Glass Geo. G. Glass Jno. T. Glass**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        527.0509378531073,
+        391.92,
+        1037.5581468926555,
+        423.84000000000003
+      ],
+      "text": "THE HOUSE THAT GROWS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        279.5027344632768,
+        513.84,
+        1285.3014237288137,
+        607.4399999999999
+      ],
+      "text": "**Gen. L. Glass & Sons**"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        424.24723163841804,
+        650.64,
+        1140.5569265536722,
+        693.84
+      ],
+      "text": "AUTOMOBILE ACCESSORIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        323.1991864406779,
+        781.92,
+        1245.3113672316383,
+        918.7199999999999
+      ],
+      "text": "Goodyear and Victor Tires, Tubes, Etc.\nSteam Vulcanizing"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        239.51267796610173,
+        997.44,
+        580.5010621468927,
+        1023.8399999999999
+      ],
+      "text": "900-902 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        909.9801129943503,
+        995.52,
+        1321.5850847457627,
+        1021.9200000000001
+      ],
+      "text": "PHONE PRESTON 1951-2501"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        481.40375141242936,
+        1066.8,
+        1085.351141242938,
+        1098.72
+      ],
+      "text": "HOUSTON AND HARRISBURG, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        319.492790960452,
+        1364.8799999999999,
+        1249.0177627118646,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1475><y_0.1008>Geo. L. Glass **Jas. H. Glass Geo. G. Glass Jno. T. Glass**<x_0.8047><y_0.1156><class_Page-header>\n\n<x_0.3447><y_0.1633>THE HOUSE THAT GROWS<x_0.6064><y_0.1766><class_Caption>\n\n<x_0.2178><y_0.2141>**Gen. L. Glass & Sons**<x_0.7334><y_0.2531><class_Caption>\n\n<x_0.292><y_0.2711>AUTOMOBILE ACCESSORIES<x_0.6592><y_0.2891><class_Title>\n\n<x_0.2402><y_0.3258>Goodyear and Victor Tires, Tubes, Etc.\nSteam Vulcanizing<x_0.7129><y_0.3828><class_Caption>\n\n<x_0.1973><y_0.4156>900-902 MAIN STREET<x_0.3721><y_0.4266><class_Caption>\n\n<x_0.541><y_0.4148>PHONE PRESTON 1951-2501<x_0.752><y_0.4258><class_Caption>\n\n<x_0.3213><y_0.4445>HOUSTON AND HARRISBURG, TEXAS<x_0.6309><y_0.4578><class_Caption>\n\n<x_0.2383><y_0.5687><x_0.7148><y_0.8656><class_Picture>",
+  "elapsed_sec": 2.4445533752441406,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 241,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

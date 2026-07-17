@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        363.28275937286986,
+        254.88,
+        917.7497914110429,
+        2008.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.5221540558964,
+        311.28000000000003,
+        1207.2744485344242,
+        382.55999999999995
+      ],
+      "text": "LENORE BLAND Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1182.497068847989,
+        431.28,
+        1487.4344267211998,
+        500.64000000000004
+      ],
+      "text": "HERBERT BOLLFRASS Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.4731288343559,
+        600.0,
+        1369.2053551465578,
+        671.28
+      ],
+      "text": "MARJORIE ADELE BOURNE Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1184.4480436264487,
+        720.0,
+        1460.706072256305,
+        789.36
+      ],
+      "text": "LA DELLE BRANDT Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.4731288343559,
+        890.64,
+        1367.449477845944,
+        960.0
+      ],
+      "text": "DOROTHY BRETSCHNEIDER Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1182.497068847989,
+        1008.72,
+        1483.5324771642806,
+        1083.84
+      ],
+      "text": "KATHARINE BROOKE Teague"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.4731288343559,
+        1179.36,
+        1247.2694314928428,
+        1246.8
+      ],
+      "text": "FLETCHER BROWN Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1182.497068847989,
+        1297.4399999999998,
+        1420.711089297887,
+        1366.8
+      ],
+      "text": "JOHN B. Brown Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.4731288343559,
+        1468.0800000000002,
+        1201.6166216768916,
+        1537.4399999999998
+      ],
+      "text": "MAUDE BRYAN Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1184.4480436264487,
+        1588.08,
+        1489.385401499659,
+        1655.52
+      ],
+      "text": "Robert E. CALVERT Houston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.4731288343559,
+        1756.8,
+        1209.2254233128833,
+        1826.16
+      ],
+      "text": "F. M. CANSECO Laredo"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1184.4480436264487,
+        1876.8000000000002,
+        1481.7765998636676,
+        1942.56
+      ],
+      "text": "DURELL CAROTHERS Houston"
+    }
+  ],
+  "raw_text": "<x_0.2451><y_0.1062><x_0.5293><y_0.8367><class_Picture>\n\n<x_0.5625><y_0.1297>LENORE BLAND Houston<x_0.6777><y_0.1594><class_Caption>\n\n<x_0.665><y_0.1797>HERBERT BOLLFRASS Houston<x_0.8213><y_0.2086><class_Caption>\n\n<x_0.5635><y_0.25>MARJORIE ADELE BOURNE Houston<x_0.7607><y_0.2797><class_Caption>\n\n<x_0.666><y_0.3>LA DELLE BRANDT Houston<x_0.8076><y_0.3289><class_Caption>\n\n<x_0.5635><y_0.3711>DOROTHY BRETSCHNEIDER Houston<x_0.7598><y_0.4><class_Caption>\n\n<x_0.665><y_0.4203>KATHARINE BROOKE Teague<x_0.8193><y_0.4516><class_Caption>\n\n<x_0.5635><y_0.4914>FLETCHER BROWN Houston<x_0.6982><y_0.5195><class_Caption>\n\n<x_0.665><y_0.5406>JOHN B. Brown Houston<x_0.7871><y_0.5695><class_Caption>\n\n<x_0.5635><y_0.6117>MAUDE BRYAN Houston<x_0.6748><y_0.6406><class_Caption>\n\n<x_0.666><y_0.6617>Robert E. CALVERT Houston<x_0.8223><y_0.6898><class_Caption>\n\n<x_0.5635><y_0.732>F. M. CANSECO Laredo<x_0.6787><y_0.7609><class_Caption>\n\n<x_0.666><y_0.782>DURELL CAROTHERS Houston<x_0.8184><y_0.8094><class_Caption>",
+  "elapsed_sec": 1.9517279863357544,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 96,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

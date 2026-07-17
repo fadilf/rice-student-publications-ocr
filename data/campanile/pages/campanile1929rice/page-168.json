@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 168,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "Saturday night dances were thoroughly enjoyed by the high-school set and by a few Rice students—especially after they were moved to the River Oaks Country Club. Committees for the Junior Prom were busy at the dorms long before the night of the dance, and many were the rehearsals necessary for the successful staging of Rice Nite.\n"
+    }
+  ],
+  "raw_text": "Saturday night dances were thoroughly enjoyed by the high-school set and by a few Rice students—especially after they were moved to the River Oaks Country Club. Committees for the Junior Prom were busy at the dorms long before the night of the dance, and many were the rehearsals necessary for the successful staging of Rice Nite.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

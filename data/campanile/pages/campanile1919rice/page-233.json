@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        439.46296045197744,
+        656.16,
+        1191.8612429378531,
+        780.0
+      ],
+      "text": "# Rice Students"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        296.66919774011296,
+        973.2,
+        1338.5564745762713,
+        1033.2
+      ],
+      "text": "ALWAYS PATRONIZE THE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        532.9031412429379,
+        1231.9199999999998,
+        1104.273265536723,
+        1396.8
+      ],
+      "text": "**Campanile**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        513.7859435028248,
+        1548.72,
+        1117.7333333333333,
+        1668.72
+      ],
+      "text": "Advertisers"
+    }
+  ],
+  "raw_text": "<x_0.2998><y_0.2734># Rice Students<x_0.6855><y_0.325><class_Title>\n\n<x_0.2266><y_0.4055>ALWAYS PATRONIZE THE<x_0.7607><y_0.4305><class_Text>\n\n<x_0.3477><y_0.5133>**Campanile**<x_0.6406><y_0.582><class_Text>\n\n<x_0.3379><y_0.6453>Advertisers<x_0.6475><y_0.6953><class_Text>",
+  "elapsed_sec": 1.6766673624515533,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 233,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

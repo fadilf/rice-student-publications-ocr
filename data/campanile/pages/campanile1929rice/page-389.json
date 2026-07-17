@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        269.6356464857342,
+        260.64,
+        1270.0036130828114,
+        343.2
+      ],
+      "text": "PHENIX DAIRY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        658.3099178844816,
+        414.47999999999996,
+        886.9877522616562,
+        470.64
+      ],
+      "text": "MILK"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        509.63030201809323,
+        630.0,
+        1012.6434906054279,
+        1730.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        252.4652971468337,
+        1903.2,
+        1275.6620236604035,
+        2045.52
+      ],
+      "text": "The One Food Containing Every Element Necessary for the Human Body"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1086>PHENIX DAIRY<x_0.7188><y_0.143><class_Title>\n\n<x_0.4053><y_0.1727>MILK<x_0.5225><y_0.1961><class_Caption>\n\n<x_0.3291><y_0.2625><x_0.5869><y_0.7211><class_Picture>\n\n<x_0.1973><y_0.793>The One Food Containing Every Element Necessary for the Human Body<x_0.7217><y_0.8523><class_Text>",
+  "elapsed_sec": 2.0674309730529785,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 389,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

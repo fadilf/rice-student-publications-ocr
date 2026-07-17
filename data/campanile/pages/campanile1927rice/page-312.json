@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        149.23508632138115,
+        88.08000000000001,
+        1211.8841593625498,
+        120.0
+      ],
+      "text": "1298 _THE SATURDAY EVENING BOAST_"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        151.18525896414343,
+        166.8,
+        1680.5106454183265,
+        455.52
+      ],
+      "text": "4 OUT OF 5 MEN IN JALE SHAVE WITH A- GULLET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1048.2646746347941,
+        581.28,
+        1682.4608180610887,
+        890.64
+      ],
+      "text": "Twenty-six hundred years ago, Moses said, \"The cat with the whiskers gets the milk,\" but that was twenty-six hundred years ago. Whiskers are no longer the thing. Nowadays, the man without whiskers can show the most neck."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.7909322709163,
+        493.2,
+        1690.0664913678618,
+        1904.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        227.4370092961487,
+        1805.52,
+        651.989593625498,
+        1893.8400000000001
+      ],
+      "text": "_Be Collegiate_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        318.70508897742366,
+        1921.9199999999998,
+        909.2173652058434,
+        1959.3600000000001
+      ],
+      "text": "RAH! RAH! RAH!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        912.9226932270916,
+        1996.8,
+        992.8797715803452,
+        2038.08
+      ],
+      "text": "_Use_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1017.6469641434263,
+        2077.44,
+        1535.8078353253652,
+        2184.48
+      ],
+      "text": "GULET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1093.8987144754317,
+        2212.56,
+        1471.0621035856573,
+        2283.84
+      ],
+      "text": "_Safety Razor_"
+    }
+  ],
+  "raw_text": "<x_0.124><y_0.0367>1298 _THE SATURDAY EVENING BOAST_<x_0.6689><y_0.05><class_Page-header>\n\n<x_0.125><y_0.0695>4 OUT OF 5 MEN IN JALE SHAVE WITH A- GULLET<x_0.9092><y_0.1898><class_Title>\n\n<x_0.585><y_0.2422>Twenty-six hundred years ago, Moses said, \"The cat with the whiskers gets the milk,\" but that was twenty-six hundred years ago. Whiskers are no longer the thing. Nowadays, the man without whiskers can show the most neck.<x_0.9102><y_0.3711><class_Text>\n\n<x_0.1289><y_0.2055><x_0.9141><y_0.7937><class_Picture>\n\n<x_0.1641><y_0.7523>_Be Collegiate_<x_0.3818><y_0.7891><class_Caption>\n\n<x_0.2109><y_0.8008>RAH! RAH! RAH!<x_0.5137><y_0.8164><class_Caption>\n\n<x_0.5156><y_0.832>_Use_<x_0.5566><y_0.8492><class_Caption>\n\n<x_0.5693><y_0.8656>GULET<x_0.835><y_0.9102><class_Caption>\n\n<x_0.6084><y_0.9219>_Safety Razor_<x_0.8018><y_0.9516><class_Caption>",
+  "elapsed_sec": 2.9293007254600525,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 312,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

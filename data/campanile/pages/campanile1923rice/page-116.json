@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        407.8508088888888,
+        560.64,
+        1343.1528533333333,
+        635.52
+      ],
+      "text": "The Rice Institute Coat of Arms"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        394.39182222222223,
+        682.56,
+        1344.9083733333332,
+        954.48
+      ],
+      "text": "We have been going to college here all these years (or all this year, as the case may be), and yet most of us probably have not the faintest idea as to how the well-known coat of arms of the Rice Institute came into existence. Accordingly, it may be well, since on anniversaries we are supposed to recall to memory the things of the past, to recall this anniversary year the origin of the Rice Institute shield."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        388.7351466666667,
+        980.6400000000001,
+        1346.858951111111,
+        1801.92
+      ],
+      "text": "This heraldic device was designed by Mr. Pierre de Chaignon la Rose, of Cambridge, Massachusetts, who produced it by an ingenious combination of the main elements of the arms of the several families bearing the names of Rice or Houston, for at the time of the foundation of the university, the city of Houston and the Rice Institute expected always to act in a mutually beneficial close co-operation with each other. The shields of some ten Rice armorial bearings were all divided by a chevron, and all carried three charges, these charges being either crows or ravens. There were about a half-dozen Houstons who bore arms, and curiously enough these arms were again always divided by chevrons, and again bore three birds as charges-- this time marlets. It was decided, then, to employ a double chevron for the Rice Institute shield, and since neither crow nor raven nor the martlet had any historical academic standing, the owls of Athena were chosen for charges, and in the remarkable form in which they appeared on a small silver coin of the middle of the fifth century before Christ. Add to this shield the ribbon bearing the words, \"Letters, Science, Art,\" standing for the things to the advancement of which the founder dedicated this university, and you have the coat of arms of the Rice Institute."
+    }
+  ],
+  "raw_text": "<x_0.2764><y_0.2336>The Rice Institute Coat of Arms<x_0.7559><y_0.2648><class_Title>\n\n<x_0.2695><y_0.2844>We have been going to college here all these years (or all this year, as the case may be), and yet most of us probably have not the faintest idea as to how the well-known coat of arms of the Rice Institute came into existence. Accordingly, it may be well, since on anniversaries we are supposed to recall to memory the things of the past, to recall this anniversary year the origin of the Rice Institute shield.<x_0.7568><y_0.3977><class_Text>\n\n<x_0.2666><y_0.4086>This heraldic device was designed by Mr. Pierre de Chaignon la Rose, of Cambridge, Massachusetts, who produced it by an ingenious combination of the main elements of the arms of the several families bearing the names of Rice or Houston, for at the time of the foundation of the university, the city of Houston and the Rice Institute expected always to act in a mutually beneficial close co-operation with each other. The shields of some ten Rice armorial bearings were all divided by a chevron, and all carried three charges, these charges being either crows or ravens. There were about a half-dozen Houstons who bore arms, and curiously enough these arms were again always divided by chevrons, and again bore three birds as charges-- this time marlets. It was decided, then, to employ a double chevron for the Rice Institute shield, and since neither crow nor raven nor the martlet had any historical academic standing, the owls of Athena were chosen for charges, and in the remarkable form in which they appeared on a small silver coin of the middle of the fifth century before Christ. Add to this shield the ribbon bearing the words, \"Letters, Science, Art,\" standing for the things to the advancement of which the founder dedicated this university, and you have the coat of arms of the Rice Institute.<x_0.7578><y_0.7508><class_Text>",
+  "elapsed_sec": 2.1350516080856323,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 116,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

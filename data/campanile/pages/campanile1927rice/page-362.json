@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        267.4155484727756,
+        148.07999999999998,
+        1575.7863745019922,
+        193.20000000000002
+      ],
+      "text": "TAKE A WEEKLY TRIP HOME OVER THE TELEPHONE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        313.049588313413,
+        258.72,
+        1543.413508632138,
+        948.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        349.32279946879146,
+        1003.1999999999999,
+        1497.5844515272247,
+        1111.92
+      ],
+      "text": "She Can \"Hardly Wait\"!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        463.6029163346614,
+        1170.0,
+        1390.9100079681277,
+        1440.0
+      ],
+      "text": "SAY WHAT YOU WILL half the battles of life are won, half the college tests are passed and half the big games are brought to a glorious victory through the faith and the interest of the people at Home your Mother and Dad!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        465.3580717131475,
+        1473.84,
+        1385.2545073041167,
+        1664.8799999999999
+      ],
+      "text": "\"I have been very busy\" is a favorite excuse for delay in writing them a letter, but there isn't a man in college who is too busy to telephone Home once each week."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        465.3580717131475,
+        1700.64,
+        1387.2046799468792,
+        1848.72
+      ],
+      "text": "Let the telephone connect you with Mother and Dad once every week of your college life It is a habit you will never regret."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        459.7025710491368,
+        1895.52,
+        1383.3043346613545,
+        1940.6399999999999
+      ],
+      "text": "SOUTINWESTERN BELL TELEPHONE COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        872.9441540504648,
+        1983.84,
+        989.174443559097,
+        2100.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.0617>TAKE A WEEKLY TRIP HOME OVER THE TELEPHONE<x_0.8555><y_0.0805><class_Caption>\n\n<x_0.208><y_0.1078><x_0.8389><y_0.3953><class_Picture>\n\n<x_0.2266><y_0.418>She Can \"Hardly Wait\"!<x_0.8154><y_0.4633><class_Section-header>\n\n<x_0.2852><y_0.4875>SAY WHAT YOU WILL half the battles of life are won, half the college tests are passed and half the big games are brought to a glorious victory through the faith and the interest of the people at Home your Mother and Dad!<x_0.7607><y_0.6><class_Text>\n\n<x_0.2861><y_0.6141>\"I have been very busy\" is a favorite excuse for delay in writing them a letter, but there isn't a man in college who is too busy to telephone Home once each week.<x_0.7578><y_0.6937><class_Text>\n\n<x_0.2861><y_0.7086>Let the telephone connect you with Mother and Dad once every week of your college life It is a habit you will never regret.<x_0.7588><y_0.7703><class_Text>\n\n<x_0.2832><y_0.7898>SOUTINWESTERN BELL TELEPHONE COMPANY<x_0.7568><y_0.8086><class_Caption>\n\n<x_0.4951><y_0.8266><x_0.5547><y_0.875><class_Picture>",
+  "elapsed_sec": 1.172588974237442,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 362,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

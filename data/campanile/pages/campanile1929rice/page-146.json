@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 146,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "Engineers'\n[illegible]\nFLYING START\n\nEveryone is glad to see academic activities resumed after a long summer vacation. The puzzle of the schedule of courses and the argument with the professors over the hours is a pleasure to be looked forward to, and some organizations start in on the first day to get off to a \"flying start.\"\n"
+    }
+  ],
+  "raw_text": "Engineers'\n[illegible]\nFLYING START\n\nEveryone is glad to see academic activities resumed after a long summer vacation. The puzzle of the schedule of courses and the argument with the professors over the hours is a pleasure to be looked forward to, and some organizations start in on the first day to get off to a \"flying start.\"\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        343.19077071783937,
+        494.88,
+        1227.022892395167,
+        1618.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        358.4023562189055,
+        1650.0,
+        1228.7780753375976,
+        1756.8
+      ],
+      "text": "Including Grand Canyon, Los Angeles,-rail or water to San Francisco, Salt Lake, Glenwood Springs, Royal Gorge, Colorado Springs, and Denver."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        358.4023562189055,
+        1792.56,
+        1225.0726891257996,
+        1882.56
+      ],
+      "text": "Shall be pleased to tell you all about many other interesting circle tours including the National Parks and the Canadian Rockies."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        590.8665859275053,
+        1899.36,
+        992.6084594171997,
+        1927.44
+      ],
+      "text": "Tickets and reservations"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.3525594882729,
+        1938.7199999999998,
+        628.8955496801706,
+        1970.64
+      ],
+      "text": "904 Texas Ave."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        872.6709583511016,
+        1940.6399999999999,
+        1223.1224858564321,
+        1972.56
+      ],
+      "text": "Phone Preston 602"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        729.9160790334043,
+        639.36,
+        1046.0440289978678,
+        806.16
+      ],
+      "text": "West this Summer?"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        845.9531735607677,
+        1036.8,
+        1093.6289887704336,
+        1228.0800000000002
+      ],
+      "text": "If so ask us"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        571.7545938877043,
+        1261.92,
+        1169.8819366027008,
+        1325.52
+      ],
+      "text": "about the famous"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        476.58467434257284,
+        1364.8799999999999,
+        1227.022892395167,
+        1633.2
+      ],
+      "text": "Santa Fe Loop Trip California"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1352.6159829424305,
+        2296.7999999999997,
+        1423.0183209665956,
+        2330.64
+      ],
+      "text": "[55]"
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.2062><x_0.7061><y_0.6742><class_Picture>\n\n<x_0.2607><y_0.6875>Including Grand Canyon, Los Angeles,-rail or water to San Francisco, Salt Lake, Glenwood Springs, Royal Gorge, Colorado Springs, and Denver.<x_0.707><y_0.732><class_Text>\n\n<x_0.2607><y_0.7469>Shall be pleased to tell you all about many other interesting circle tours including the National Parks and the Canadian Rockies.<x_0.7051><y_0.7844><class_Text>\n\n<x_0.3799><y_0.7914>Tickets and reservations<x_0.5859><y_0.8031><class_Caption>\n\n<x_0.2617><y_0.8078>904 Texas Ave.<x_0.3994><y_0.8211><class_Caption>\n\n<x_0.5244><y_0.8086>Phone Preston 602<x_0.7041><y_0.8219><class_Caption>\n\n<x_0.4512><y_0.2664>West this Summer?<x_0.6133><y_0.3359><class_Caption>\n\n<x_0.5107><y_0.432>If so ask us<x_0.6377><y_0.5117><class_Caption>\n\n<x_0.3701><y_0.5258>about the famous<x_0.6768><y_0.5523><class_Caption>\n\n<x_0.3213><y_0.5687>Santa Fe Loop Trip California<x_0.7061><y_0.6805><class_Title>\n\n<x_0.7705><y_0.957>[55]<x_0.8066><y_0.9711><class_Page-footer>",
+  "elapsed_sec": 2.510791838169098,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 391,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

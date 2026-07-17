@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        285.62980405310964,
+        368.87059999999997,
+        660.6594728162125,
+        465.50840000000005
+      ],
+      "text": "STOP"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        529.9404701607267,
+        605.5,
+        1097.1113235499652,
+        701.8956000000001
+      ],
+      "text": "LOOK AND"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        791.3784754716982,
+        842.1294,
+        1350.8715561146053,
+        938.525
+      ],
+      "text": "LOOSEN!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        318.3095547169811,
+        1108.7916,
+        1296.930280922432,
+        1265.9794000000002
+      ],
+      "text": "BUY LIBERTY BONDS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        689.401904122991,
+        1769.2710000000002,
+        902.8046132774284,
+        1814.5624
+      ],
+      "text": "AND NOTICE THE CAMPANILE ADS"
+    }
+  ],
+  "raw_text": "<x_0.2148><y_0.1523>STOP<x_0.4053><y_0.1922><class_Caption>\n\n<x_0.3389><y_0.25>LOOK AND<x_0.627><y_0.2898><class_Caption>\n\n<x_0.4717><y_0.3477>LOOSEN!<x_0.7559><y_0.3875><class_Caption>\n\n<x_0.2314><y_0.4578>BUY LIBERTY BONDS<x_0.7285><y_0.5227><class_Caption>\n\n<x_0.4199><y_0.7305>AND NOTICE THE CAMPANILE ADS<x_0.5283><y_0.7492><class_Caption>",
+  "elapsed_sec": 2.035536766052246,
+  "image_size": [
+    1693,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 243,
+  "render_size": [
+    1693,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.74",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

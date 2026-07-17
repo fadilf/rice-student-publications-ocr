@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        570.7021127348643,
+        174.48,
+        1273.710847599165,
+        371.28000000000003
+      ],
+      "text": "The FASHION\nBeul Wolfman\nAN INSTITUTION OF PARIS MODES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        568.7509366736256,
+        434.88,
+        1275.6620236604035,
+        592.5600000000001
+      ],
+      "text": "Not a matter of dollars but of sense\nThe fashion-wise woman is thrifty"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        343.7803368128045,
+        718.08,
+        1172.6399276270008,
+        1181.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        806.7944161447459,
+        948.7199999999999,
+        1178.4934558107168,
+        1408.08
+      ],
+      "text": "NOW SERVING COLLEGES SCHOOLS OFFICE BUILDINGS HOTELS INDUSTRIALS with NIBROC The perfect towel"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        673.5290911621435,
+        1503.8400000000001,
+        1500.437505915101,
+        1608.72
+      ],
+      "text": "HOUSTON PAPER © 814 COMMERCE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        328.56116353514267,
+        1786.8000000000002,
+        820.257530967293,
+        1899.36
+      ],
+      "text": "BON TON NEWS SERVICE<br> Suits Pressed while You Wait"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        452.46084342379964,
+        1950.0,
+        698.3090271398747,
+        2011.92
+      ],
+      "text": "25 cents"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        282.9036437021573,
+        2038.08,
+        867.8662268615171,
+        2070.0
+      ],
+      "text": "1001-A Main Street Preston 8837"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1170.8838691718859,
+        1798.08,
+        1460.438396659708,
+        1980.0
+      ],
+      "text": "Compliments of FRED E. CAMPBELL"
+    }
+  ],
+  "raw_text": "<x_0.3604><y_0.0727>The FASHION\nBeul Wolfman\nAN INSTITUTION OF PARIS MODES<x_0.7207><y_0.1547><class_Caption>\n\n<x_0.3594><y_0.1812>Not a matter of dollars but of sense\nThe fashion-wise woman is thrifty<x_0.7217><y_0.2469><class_Caption>\n\n<x_0.2441><y_0.2992><x_0.6689><y_0.4922><class_Picture>\n\n<x_0.4814><y_0.3953>NOW SERVING COLLEGES SCHOOLS OFFICE BUILDINGS HOTELS INDUSTRIALS with NIBROC The perfect towel<x_0.6719><y_0.5867><class_Caption>\n\n<x_0.4131><y_0.6266>HOUSTON PAPER © 814 COMMERCE<x_0.8369><y_0.6703><class_Caption>\n\n<x_0.2363><y_0.7445>BON TON NEWS SERVICE<br> Suits Pressed while You Wait<x_0.4883><y_0.7914><class_Caption>\n\n<x_0.2998><y_0.8125>25 cents<x_0.4258><y_0.8383><class_Caption>\n\n<x_0.2129><y_0.8492>1001-A Main Street Preston 8837<x_0.5127><y_0.8625><class_Caption>\n\n<x_0.668><y_0.7492>Compliments of FRED E. CAMPBELL<x_0.8164><y_0.825><class_Caption>",
+  "elapsed_sec": 2.0674309730529785,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 392,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

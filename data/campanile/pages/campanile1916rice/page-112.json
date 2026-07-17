@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        296.63950367800135,
+        20.64,
+        1456.5298376127687,
+        99.36
+      ],
+      "text": "IN COMPANIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        616.5016438584316,
+        1038.72,
+        1153.6359938931296,
+        1104.48
+      ],
+      "text": "# HERBERT NELSON ROE<br> Instructor in Physical Education; Coach of Track;<br> Assistant Coach of Football."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        311.8524591256072,
+        2098.08,
+        850.7421501734907,
+        2173.2
+      ],
+      "text": "ROBERT EMMETT CUMMINGS<br> Coach of Basketball; Assistant Coach of Football and Baseball."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1022.180455794587,
+        2100.0,
+        1363.1066881332408,
+        2152.56
+      ],
+      "text": "RALPH DUNNING LONGLEY<br> Assistant Manager."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        292.73874587092297,
+        202.56,
+        1136.4726595419847,
+        1033.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.6891247744622,
+        1329.36,
+        1452.6290798056905,
+        2085.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.0086>IN COMPANIES<x_0.8135><y_0.0414><class_Title>\n\n<x_0.3828><y_0.4328># HERBERT NELSON ROE<br> Instructor in Physical Education; Coach of Track;<br> Assistant Coach of Football.<x_0.6582><y_0.4602><class_Caption>\n\n<x_0.2266><y_0.8742>ROBERT EMMETT CUMMINGS<br> Coach of Basketball; Assistant Coach of Football and Baseball.<x_0.5029><y_0.9055><class_Caption>\n\n<x_0.5908><y_0.875>RALPH DUNNING LONGLEY<br> Assistant Manager.<x_0.7656><y_0.8969><class_Caption>\n\n<x_0.2168><y_0.0844><x_0.6494><y_0.4305><class_Picture>\n\n<x_0.2178><y_0.5539><x_0.8115><y_0.8688><class_Picture>",
+  "elapsed_sec": 1.7699195444583893,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 112,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

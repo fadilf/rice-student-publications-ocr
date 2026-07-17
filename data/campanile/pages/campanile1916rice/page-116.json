@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        646.9275547536432,
+        215.52,
+        1069.7697010409438,
+        264.48
+      ],
+      "text": "TRACK 1914"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        250.80559944482997,
+        322.56,
+        1462.1859364330328,
+        1211.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        287.08264705065926,
+        1235.52,
+        1427.8592677307424,
+        1284.48
+      ],
+      "text": "TOP: WATERS, BROWN, TOMFOHRDE, KALB, FENDLEY (CAPTAIN.) ATEN, ARBUCKLE (COACH) BOTTOM: CLYCE, SPILLER, ROTHROCK, GARNETT, LOKEY, FULWILER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.19912172102704,
+        1329.36,
+        1471.7427930603749,
+        1500.0
+      ],
+      "text": "1914 marked the beginning of track athletics at the Rice Institute. Very little was expected of the team as in their very nature, track and field work require long training by the individual men, before they can be successful in this sport."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.14950062456623,
+        1541.28,
+        1473.693171963914,
+        1803.8400000000001
+      ],
+      "text": "There were athletes at Rice from various high schools, and Coach Arbuckle thought these sufficient to furnish at least a beginning for the sport at the Institute. Only about a dozen men reported for regular work, but some of these were good men, and a schedule of meets was arranged; the Dallas Corn Exposition Meet, a dual meet with Baylor at Houston, and the regular T. I. A. A. Meet at Waco."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.09987952810545,
+        1845.1200000000001,
+        1471.7427930603749,
+        1925.52
+      ],
+      "text": "In the dual meet with Baylor, the men made some good records, and won an overwhelming victory by the score of 84 to 38."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.08540846634287,
+        1966.8,
+        1469.7924141568353,
+        2047.4399999999998
+      ],
+      "text": "The season’s record was a great encouragement to coach and students alike, as it showed the presence of some good track material in school."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        475.4892491325469,
+        2088.72,
+        1250.7648632893822,
+        2163.8399999999997
+      ],
+      "text": "Corn Exposition Meet--Rice Tied with Baylor<br> for fourth place."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        473.73390811936156,
+        2171.2799999999997,
+        1044.999888965996,
+        2206.8
+      ],
+      "text": "Baylor Meet--Rice 84, Baylor 38."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        471.78352921582234,
+        2216.16,
+        993.7049238029147,
+        2246.16
+      ],
+      "text": "T. I. A.A. Meet--Rice fourth."
+    }
+  ],
+  "raw_text": "<x_0.3984><y_0.0898>TRACK 1914<x_0.6152><y_0.1102><class_Title>\n\n<x_0.1953><y_0.1344><x_0.8164><y_0.5047><class_Picture>\n\n<x_0.2139><y_0.5148>TOP: WATERS, BROWN, TOMFOHRDE, KALB, FENDLEY (CAPTAIN.) ATEN, ARBUCKLE (COACH) BOTTOM: CLYCE, SPILLER, ROTHROCK, GARNETT, LOKEY, FULWILER<x_0.7988><y_0.5352><class_Caption>\n\n<x_0.1914><y_0.5539>1914 marked the beginning of track athletics at the Rice Institute. Very little was expected of the team as in their very nature, track and field work require long training by the individual men, before they can be successful in this sport.<x_0.8213><y_0.625><class_Text>\n\n<x_0.1924><y_0.6422>There were athletes at Rice from various high schools, and Coach Arbuckle thought these sufficient to furnish at least a beginning for the sport at the Institute. Only about a dozen men reported for regular work, but some of these were good men, and a schedule of meets was arranged; the Dallas Corn Exposition Meet, a dual meet with Baylor at Houston, and the regular T. I. A. A. Meet at Waco.<x_0.8223><y_0.7516><class_Text>\n\n<x_0.1934><y_0.7688>In the dual meet with Baylor, the men made some good records, and won an overwhelming victory by the score of 84 to 38.<x_0.8213><y_0.8023><class_Text>\n\n<x_0.1816><y_0.8195>The season’s record was a great encouragement to coach and students alike, as it showed the presence of some good track material in school.<x_0.8203><y_0.8531><class_Text>\n\n<x_0.3105><y_0.8703>Corn Exposition Meet--Rice Tied with Baylor<br> for fourth place.<x_0.708><y_0.9016><class_Text>\n\n<x_0.3096><y_0.9047>Baylor Meet--Rice 84, Baylor 38.<x_0.6025><y_0.9195><class_Text>\n\n<x_0.3086><y_0.9234>T. I. A.A. Meet--Rice fourth.<x_0.5762><y_0.9359><class_Text>",
+  "elapsed_sec": 2.3565196692943573,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 116,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

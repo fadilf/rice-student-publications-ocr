@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        470.6050206896552,
+        292.56,
+        1415.6193103448275,
+        1361.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        468.6541241379311,
+        1475.52,
+        1419.3260137931036,
+        1537.4399999999998
+      ],
+      "text": "FREESHMEN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        104.81191724137929,
+        1811.2800000000002,
+        240.00904827586203,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        106.76281379310343,
+        2066.16,
+        1413.6684137931034,
+        2143.2
+      ],
+      "text": "CANNUE 1920"
+    }
+  ],
+  "raw_text": "<x_0.2881><y_0.1219><x_0.7725><y_0.5672><class_Picture>\n\n<x_0.2871><y_0.6148>FREESHMEN<x_0.7744><y_0.6406><class_Title>\n\n<x_0.1006><y_0.7547><x_0.1699><y_0.8289><class_Picture>\n\n<x_0.1016><y_0.8609>CANNUE 1920<x_0.7715><y_0.893><class_Text>",
+  "elapsed_sec": 1.7147387862205505,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 117,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

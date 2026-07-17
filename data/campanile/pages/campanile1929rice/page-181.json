@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        97.56430027397258,
+        277.44,
+        1284.6810476712328,
+        864.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        587.3182509589042,
+        926.1600000000001,
+        796.8783079452054,
+        952.56
+      ],
+      "text": "RECEPTION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        105.17402301369863,
+        984.48,
+        1275.120113972603,
+        1207.44
+      ],
+      "text": "On an October afternoon the joint reception of the E.B.L.S., P.A.L.S. and the O.W.L.S. was held at the Autry House, in honor of the new girls. The large room was converted into a veritable garden of flowers, with the exquisitely decorated tea table holding a central position. This tea table was presided over by Mrs. Eugene Blake and Mrs. Sara Stratford, the receiving line being composed of the officers of the three clubs."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        518.6356252054794,
+        1260.0,
+        869.2682345205479,
+        1286.16
+      ],
+      "text": "O.W.L. S. ACTIVITIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        107.12523397260273,
+        1318.0800000000002,
+        1273.364024109589,
+        1462.5600000000002
+      ],
+      "text": "The annual Thanksgiving Alumnae breakfast of the O.W. L.S. was given at the Houston Club. Fall flowers and autumn leaves lent charm and grace to the long U-shaped table. Miss Patti Jean Alsup, president of the club, performed the duties of toastmistress."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.73495671232875,
+        1492.56,
+        1275.120113972603,
+        2056.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1113><y_0.1156><x_0.7197><y_0.3602><class_Picture>\n\n<x_0.3623><y_0.3859>RECEPTION<x_0.4697><y_0.3969><class_Section-header>\n\n<x_0.1152><y_0.4102>On an October afternoon the joint reception of the E.B.L.S., P.A.L.S. and the O.W.L.S. was held at the Autry House, in honor of the new girls. The large room was converted into a veritable garden of flowers, with the exquisitely decorated tea table holding a central position. This tea table was presided over by Mrs. Eugene Blake and Mrs. Sara Stratford, the receiving line being composed of the officers of the three clubs.<x_0.7148><y_0.5031><class_Text>\n\n<x_0.3271><y_0.525>O.W.L. S. ACTIVITIES<x_0.5068><y_0.5359><class_Section-header>\n\n<x_0.1162><y_0.5492>The annual Thanksgiving Alumnae breakfast of the O.W. L.S. was given at the Houston Club. Fall flowers and autumn leaves lent charm and grace to the long U-shaped table. Miss Patti Jean Alsup, president of the club, performed the duties of toastmistress.<x_0.7139><y_0.6094><class_Text>\n\n<x_0.1201><y_0.6219><x_0.7148><y_0.857><class_Picture>",
+  "elapsed_sec": 2.1256279945373535,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 181,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

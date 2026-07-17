@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.29238950437318,
+        339.36,
+        1453.4257259475216,
+        909.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        246.03993935860058,
+        1012.56,
+        527.8477994169097,
+        1033.2
+      ],
+      "text": "ESTELLE STREETMAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        297.330920116618,
+        1051.92,
+        476.3617959183673,
+        1074.48
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.6534810495627,
+        1093.2,
+        581.089007580175,
+        1134.48
+      ],
+      "text": "Candidate for B. A. degree; Tat- tlers Club."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        604.1016909620993,
+        1207.44,
+        1026.9109924198249,
+        1226.16
+      ],
+      "text": "WILLIAM MALCOLM STRATFORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        716.4347895043732,
+        1246.8,
+        895.4656653061227,
+        1267.44
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        621.0686693877551,
+        1286.16,
+        1011.5041959183674,
+        1329.36
+      ],
+      "text": "Candidate for B.Sc. degree in C.E.; Les Hiboux; Chemistry Assistant."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1023.0105376093294,
+        1425.12,
+        1474.4881819241982,
+        1443.8400000000001
+      ],
+      "text": "MRS. ALBERT LANGLEY TERRELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1160.1115241982507,
+        1464.48,
+        1339.1424,
+        1485.1200000000001
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1091.6585422740525,
+        1503.8400000000001,
+        1394.3338355685132,
+        1526.16
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        173.6865026239067,
+        1865.52,
+        1464.9320676384839,
+        2220.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1414><x_0.833><y_0.3789><class_Picture>\n\n<x_0.2139><y_0.4219>ESTELLE STREETMAN<x_0.3584><y_0.4305><class_Section-header>\n\n<x_0.2402><y_0.4383>Houston, Texas.<x_0.332><y_0.4477><class_Text>\n\n<x_0.1855><y_0.4555>Candidate for B. A. degree; Tat- tlers Club.<x_0.3857><y_0.4727><class_Text>\n\n<x_0.3975><y_0.5031>WILLIAM MALCOLM STRATFORD<x_0.6143><y_0.5109><class_Section-header>\n\n<x_0.4551><y_0.5195>Houston, Texas.<x_0.5469><y_0.5281><class_Text>\n\n<x_0.4062><y_0.5359>Candidate for B.Sc. degree in C.E.; Les Hiboux; Chemistry Assistant.<x_0.6064><y_0.5539><class_Text>\n\n<x_0.6123><y_0.5938>MRS. ALBERT LANGLEY TERRELL<x_0.8438><y_0.6016><class_Text>\n\n<x_0.6826><y_0.6102>Houston, Texas.<x_0.7744><y_0.6188><class_Text>\n\n<x_0.6475><y_0.6266>Candidate for B.A. degree.<x_0.8027><y_0.6359><class_Text>\n\n<x_0.1768><y_0.7773><x_0.8389><y_0.925><class_Picture>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 64,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

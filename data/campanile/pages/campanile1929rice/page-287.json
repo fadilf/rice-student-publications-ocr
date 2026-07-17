@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        90.51768406402226,
+        283.2,
+        1260.4428503827419,
+        817.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        260.07488378566455,
+        823.2,
+        372.46262491301326,
+        841.92
+      ],
+      "text": "HARDER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        622.0180431454419,
+        825.12,
+        755.4784857341684,
+        843.84
+      ],
+      "text": "KENNEDY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1024.1554293667364,
+        826.8,
+        1104.1536478775226,
+        840.0
+      ],
+      "text": "WARD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        96.17609464161448,
+        875.52,
+        1264.1500848990954,
+        1155.1200000000001
+      ],
+      "text": "after their game fight against Texas, and although warned repeatedly by the coaches that it would be no easy task to win over the Pirates, they entered the game apparently indifferent as to whether they won or lost. This fatal attitude the Pirates were quick to take advantage of, and did the conventional thing of winning over the Owls 14 to 6, for the benefit of the many Southwestern Alumni who, sensing a Pirate victory, had declared the day to be Home-coming Day for South- Western Ex-es."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        509.63030201809323,
+        1168.0800000000002,
+        835.4767042449547,
+        1194.48
+      ],
+      "text": "THE A. & M. GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        96.17609464161448,
+        1213.1999999999998,
+        1266.101260960334,
+        1561.92
+      ],
+      "text": "A weak defense against forward passes was not only largely responsible for the loss to Southwestern, but was also the cause of a decisive loss to the Aggies at College Station two weeks later. As the passing attack of the Owls developed and reached its climax in the T.C.U. game, the Rice defense against passes became worse, and opposing teams used the aerial game with marked success against the Owls. The Rice line was functioning poorly, and the secondary defense had the difficult task of breaking up both the elusive running attack of the Aggies and the unerring passes of their backs. This being next to impossible, the Aggies passed and ran their way to a 19 to 0 victory over the Owls."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        99.88332915796799,
+        1614.48,
+        1262.1989088378568,
+        2113.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        450.50966736256095,
+        2135.52,
+        925.0356854558107,
+        2169.36
+      ],
+      "text": "_A. & M. scores on a long end run_"
+    }
+  ],
+  "raw_text": "<x_0.1143><y_0.118><x_0.7139><y_0.3406><class_Picture>\n\n<x_0.2012><y_0.343>HARDER<x_0.2588><y_0.3508><class_Caption>\n\n<x_0.3867><y_0.3438>KENNEDY<x_0.4551><y_0.3516><class_Caption>\n\n<x_0.5928><y_0.3445>WARD<x_0.6338><y_0.35><class_Caption>\n\n<x_0.1172><y_0.3648>after their game fight against Texas, and although warned repeatedly by the coaches that it would be no easy task to win over the Pirates, they entered the game apparently indifferent as to whether they won or lost. This fatal attitude the Pirates were quick to take advantage of, and did the conventional thing of winning over the Owls 14 to 6, for the benefit of the many Southwestern Alumni who, sensing a Pirate victory, had declared the day to be Home-coming Day for South- Western Ex-es.<x_0.7158><y_0.4813><class_Text>\n\n<x_0.3291><y_0.4867>THE A. & M. GAME<x_0.4961><y_0.4977><class_Section-header>\n\n<x_0.1172><y_0.5055>A weak defense against forward passes was not only largely responsible for the loss to Southwestern, but was also the cause of a decisive loss to the Aggies at College Station two weeks later. As the passing attack of the Owls developed and reached its climax in the T.C.U. game, the Rice defense against passes became worse, and opposing teams used the aerial game with marked success against the Owls. The Rice line was functioning poorly, and the secondary defense had the difficult task of breaking up both the elusive running attack of the Aggies and the unerring passes of their backs. This being next to impossible, the Aggies passed and ran their way to a 19 to 0 victory over the Owls.<x_0.7168><y_0.6508><class_Text>\n\n<x_0.1191><y_0.6727><x_0.7148><y_0.8805><class_Picture>\n\n<x_0.2988><y_0.8898>_A. & M. scores on a long end run_<x_0.542><y_0.9039><class_Caption>",
+  "elapsed_sec": 1.7037435173988342,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 287,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

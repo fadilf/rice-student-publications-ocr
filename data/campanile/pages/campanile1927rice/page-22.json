@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        229.20675724982985,
+        254.88,
+        1511.1306085772633,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        726.4106368958476,
+        2017.44,
+        1011.9761448604492,
+        2066.16
+      ],
+      "text": "_Physics Building_"
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.1062><x_0.833><y_0.8156><class_Picture>\n\n<x_0.4307><y_0.8406>_Physics Building_<x_0.5771><y_0.8609><class_Caption>",
+  "elapsed_sec": 0.7247829437255859,
+  "image_size": [
+    1722,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 22,
+  "render_size": [
+    1722,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

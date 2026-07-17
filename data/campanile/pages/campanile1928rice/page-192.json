@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        251.4654857142857,
+        283.2,
+        1459.2411428571427,
+        875.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        550.5318857142856,
+        907.4399999999999,
+        1188.852342857143,
+        931.92
+      ],
+      "text": "THE FIELD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        758.2981714285714,
+        1141.92,
+        943.0443428571429,
+        1156.8
+      ],
+      "text": "COACH HEISMAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        659.1946285714286,
+        1245.1200000000001,
+        1038.2461714285714,
+        1280.6399999999999
+      ],
+      "text": "THE SEASON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.4654857142857,
+        1325.52,
+        1445.9753142857141,
+        1518.72
+      ],
+      "text": "Two victories, six defeats and one tie game was the sum total of Rice's effort on the gridiron for the season of 1927. For the first time in the history of Rice athletics the Owls feared the smaller schools on the schedule, and succeeded in defeating but one of them, Sam Houston. The other victory came at the close of the year when the Owls took Baylor University into camp."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.51462857142857,
+        1524.48,
+        1445.9753142857141,
+        1717.44
+      ],
+      "text": "Coach John Heisman's team just couldn't get going properly. Players themselves gave their best, but the going was hard and the eleven the coach had fashioned failed to weather the storm. The team showed power at times, but it was not sustained throughout the four quarters of play, and it was during these lapses that the opposition put over telling blows. Injuries, too, played an important role in the poor success of the team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.7588571428571,
+        1723.1999999999998,
+        1445.9753142857141,
+        1876.8000000000002
+      ],
+      "text": "Even though the Rice football team did experience her worst year, there was one compensating factor: the Blue and Gray line stamped itself as one of the strongest in the conference, its play against the four conference members being of highly meritorious quality."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.51462857142857,
+        1882.56,
+        1445.9753142857141,
+        1996.8
+      ],
+      "text": "Shattered by destructive offenses, the Owls always managed to put up a great show of fight, vain as it was, and for this indomitable courage the players are to be congratu-lated. The men could not forget that \"Rice Fight Never Dies.\""
+    }
+  ],
+  "raw_text": "<x_0.1914><y_0.118><x_0.8105><y_0.3648><class_Picture>\n\n<x_0.3447><y_0.3781>THE FIELD<x_0.6719><y_0.3883><class_Caption>\n\n<x_0.4512><y_0.4758>COACH HEISMAN<x_0.5459><y_0.482><class_Caption>\n\n<x_0.4004><y_0.5188>THE SEASON<x_0.5947><y_0.5336><class_Section-header>\n\n<x_0.1914><y_0.5523>Two victories, six defeats and one tie game was the sum total of Rice's effort on the gridiron for the season of 1927. For the first time in the history of Rice athletics the Owls feared the smaller schools on the schedule, and succeeded in defeating but one of them, Sam Houston. The other victory came at the close of the year when the Owls took Baylor University into camp.<x_0.8037><y_0.6328><class_Text>\n\n<x_0.1904><y_0.6352>Coach John Heisman's team just couldn't get going properly. Players themselves gave their best, but the going was hard and the eleven the coach had fashioned failed to weather the storm. The team showed power at times, but it was not sustained throughout the four quarters of play, and it was during these lapses that the opposition put over telling blows. Injuries, too, played an important role in the poor success of the team.<x_0.8037><y_0.7156><class_Text>\n\n<x_0.1895><y_0.718>Even though the Rice football team did experience her worst year, there was one compensating factor: the Blue and Gray line stamped itself as one of the strongest in the conference, its play against the four conference members being of highly meritorious quality.<x_0.8037><y_0.782><class_Text>\n\n<x_0.1904><y_0.7844>Shattered by destructive offenses, the Owls always managed to put up a great show of fight, vain as it was, and for this indomitable courage the players are to be congratu-lated. The men could not forget that \"Rice Fight Never Dies.\"<x_0.8037><y_0.832><class_Text>",
+  "elapsed_sec": 1.6034555733203888,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 192,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

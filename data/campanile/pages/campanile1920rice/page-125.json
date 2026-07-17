@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        263.2019405247814,
+        420.0,
+        1259.1830763848395,
+        474.47999999999996
+      ],
+      "text": "THE THANKSGIVING REUNION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.44170728862971,
+        525.12,
+        421.17036034985426,
+        772.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        426.8260198250729,
+        543.84,
+        1348.6985142857145,
+        678.72
+      ],
+      "text": "HE Rice book of tradition is beginning to pride the aristocracy of many used pages; toward the end of the 1910 section there has been added another closely written sheet on the first Com- memorative Reunion, held on Thanksgiving Day."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        623.0188967930028,
+        718.08,
+        1133.3934087463558,
+        751.9200000000001
+      ],
+      "text": "## THE REUNION SERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.7362752186589,
+        774.48,
+        1346.7482868804666,
+        1036.8
+      ],
+      "text": "To the conventional onlooker the day started when the academic procession swung slowly into the quadrangle at ten thirty, but a full hour before, excited groups had been hurrying away from public view to an unplanned reception in the cloisters of the Mechanical Laboratory. For graduates there were greetings and reminiscences; for seniors, talk about unfamiliar caps and gowns; for juniors and even sophs, gossip on the gorgeous garb of the faculty; for freshmen, display of purple arm bands--all this was the order of the hour before the sermon."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        169.78604781341113,
+        1040.6399999999999,
+        1346.7482868804666,
+        1271.28
+      ],
+      "text": "The academic procession was led by the faculty, followed by the alumni and by the student body ranged according to classes. The hymns and invocation were those that have become associated with the solemnity of commencement. Dr. Peter Grey Sears, Rector of Christ Episcopal Church, delivered the Thanks- giving sermon. It carried a tone of abiding remembrance of those of the Rice body who did not return: \"Greater love hath no man than this, that a man lay down his life for his friends.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        169.78604781341113,
+        1274.88,
+        1346.7482868804666,
+        1336.8000000000002
+      ],
+      "text": "After the benediction the alumni gathered in the Amphitheatre for a short business session."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.78604781341113,
+        1385.52,
+        1344.7980594752187,
+        1998.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        396.40247230320705,
+        2032.56,
+        1124.0323172011663,
+        2051.28
+      ],
+      "text": "SOME OF THE OLD GRADS WHO CAME BACK TO VISIT US"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        125.90593119533524,
+        2261.28,
+        145.01815976676383,
+        2278.08
+      ],
+      "text": "H"
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.175>THE THANKSGIVING REUNION<x_0.7334><y_0.1977><class_Title>\n\n<x_0.1777><y_0.2188><x_0.3037><y_0.3219><class_Picture>\n\n<x_0.3066><y_0.2266>HE Rice book of tradition is beginning to pride the aristocracy of many used pages; toward the end of the 1910 section there has been added another closely written sheet on the first Com- memorative Reunion, held on Thanksgiving Day.<x_0.7793><y_0.2828><class_Text>\n\n<x_0.4072><y_0.2992>## THE REUNION SERVICE<x_0.6689><y_0.3133><class_Section-header>\n\n<x_0.1758><y_0.3227>To the conventional onlooker the day started when the academic procession swung slowly into the quadrangle at ten thirty, but a full hour before, excited groups had been hurrying away from public view to an unplanned reception in the cloisters of the Mechanical Laboratory. For graduates there were greetings and reminiscences; for seniors, talk about unfamiliar caps and gowns; for juniors and even sophs, gossip on the gorgeous garb of the faculty; for freshmen, display of purple arm bands--all this was the order of the hour before the sermon.<x_0.7783><y_0.432><class_Text>\n\n<x_0.1748><y_0.4336>The academic procession was led by the faculty, followed by the alumni and by the student body ranged according to classes. The hymns and invocation were those that have become associated with the solemnity of commencement. Dr. Peter Grey Sears, Rector of Christ Episcopal Church, delivered the Thanks- giving sermon. It carried a tone of abiding remembrance of those of the Rice body who did not return: \"Greater love hath no man than this, that a man lay down his life for his friends.\"<x_0.7783><y_0.5297><class_Text>\n\n<x_0.1748><y_0.5312>After the benediction the alumni gathered in the Amphitheatre for a short business session.<x_0.7783><y_0.557><class_Text>\n\n<x_0.1748><y_0.5773><x_0.7773><y_0.8328><class_Picture>\n\n<x_0.291><y_0.8469>SOME OF THE OLD GRADS WHO CAME BACK TO VISIT US<x_0.6641><y_0.8547><class_Caption>\n\n<x_0.1523><y_0.9422>H<x_0.1621><y_0.9492><class_Page-footer>",
+  "elapsed_sec": 1.5419115126132965,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 125,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        309.06221350390905,
+        648.7199999999999,
+        1310.6866126510306,
+        1123.2
+      ],
+      "text": "CARTER INVESTMENT COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.733760909737,
+        1250.64,
+        1011.7204514570009,
+        1303.2
+      ],
+      "text": "1201 Capitol Ave."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        568.0492076759061,
+        1410.0,
+        1051.6996184790335,
+        1454.8799999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.6631312011372,
+        1584.48,
+        962.1852884150675,
+        1606.8
+      ],
+      "text": "PHONE PRESTON 796"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1362.1719789623312,
+        2289.36,
+        1432.5743169864961,
+        2321.2799999999997
+      ],
+      "text": "[13]"
+    }
+  ],
+  "raw_text": "<x_0.2354><y_0.2703>CARTER INVESTMENT COMPANY<x_0.749><y_0.468><class_Section-header>\n\n<x_0.3906><y_0.5211>1201 Capitol Ave.<x_0.5957><y_0.543><class_Text>\n\n<x_0.3682><y_0.5875>HOUSTON, TEXAS<x_0.6162><y_0.6062><class_Text>\n\n<x_0.4121><y_0.6602>PHONE PRESTON 796<x_0.5703><y_0.6695><class_Text>\n\n<x_0.7754><y_0.9539>[13]<x_0.8115><y_0.9672><class_Page-footer>",
+  "elapsed_sec": 2.6804131269454956,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 347,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

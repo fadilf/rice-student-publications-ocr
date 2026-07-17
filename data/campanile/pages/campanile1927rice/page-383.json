@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        231.81114824797845,
+        264.48,
+        1397.7593530997303,
+        568.08
+      ],
+      "text": "# Partners with the Community"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        753.7173477088949,
+        648.7199999999999,
+        871.951051212938,
+        706.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.0224474393532,
+        768.7199999999999,
+        1313.8641509433962,
+        1762.5600000000002
+      ],
+      "text": "Street cars passing to and fro on the streets, carrying hundreds of thousands of passengers each week are really partners with the public. They bring customers to the merchant and shop-keepers, patrons to the theatre; thereby stimulating business activities. They build and maintain real estate values and supply the people with safe, convenient and dependable service."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        780.4467493261456,
+        1805.52,
+        835.6614986522911,
+        1863.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        347.8986954177897,
+        1961.2800000000002,
+        1291.0368517520217,
+        2043.8400000000001
+      ],
+      "text": "Houston Electric Co."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        521.3471482479785,
+        2098.08,
+        1117.7835040431266,
+        2124.48
+      ],
+      "text": "JEFF L. ALEXANDER, Mgr. Preston 7300"
+    }
+  ],
+  "raw_text": "<x_0.1729><y_0.1102># Partners with the Community<x_0.7705><y_0.2367><class_Section-header>\n\n<x_0.4404><y_0.2703><x_0.501><y_0.2945><class_Picture>\n\n<x_0.2217><y_0.3203>Street cars passing to and fro on the streets, carrying hundreds of thousands of passengers each week are really partners with the public. They bring customers to the merchant and shop-keepers, patrons to the theatre; thereby stimulating business activities. They build and maintain real estate values and supply the people with safe, convenient and dependable service.<x_0.7275><y_0.7344><class_Text>\n\n<x_0.4541><y_0.7523><x_0.4824><y_0.7766><class_Picture>\n\n<x_0.2324><y_0.8172>Houston Electric Co.<x_0.7158><y_0.8516><class_Caption>\n\n<x_0.3213><y_0.8742>JEFF L. ALEXANDER, Mgr. Preston 7300<x_0.627><y_0.8852><class_Page-footer>",
+  "elapsed_sec": 1.3588096797466278,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 383,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

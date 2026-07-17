@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        665.8702898470096,
+        100.2708,
+        1036.9012105702363,
+        134.421
+      ],
+      "text": "Essay on Silence"
+    }
+  ],
+  "raw_text": "<x_0.4062><y_0.0414>Essay on Silence<x_0.5947><y_0.0555><class_Caption>",
+  "elapsed_sec": 0.8892323970794678,
+  "image_size": [
+    1701,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.06",
+  "page": 224,
+  "render_size": [
+    1701,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.05",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

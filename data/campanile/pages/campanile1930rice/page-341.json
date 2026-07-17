@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        539.0814896551724,
+        230.64000000000001,
+        1139.3723586206897,
+        581.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        687.7398068965517,
+        620.64,
+        986.812248275862,
+        654.48
+      ],
+      "text": "_The WARWICK_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        602.095448275862,
+        678.72,
+        1074.6025931034483,
+        789.36
+      ],
+      "text": "The South’s finest Apartment Hotel and the center of Houston’s College and Social Life."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        754.4604689655173,
+        804.48,
+        925.9442758620689,
+        830.6400000000001
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        615.3615448275863,
+        956.16,
+        1063.0923034482757,
+        1237.4399999999998
+      ],
+      "text": "WHERE GOOD FELLOWS GET TOGETHER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        158.0713931034483,
+        1366.8,
+        563.8578758620689,
+        1406.1599999999999
+      ],
+      "text": "_The SAM HOUSTON_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.92408275862067,
+        1430.6399999999999,
+        562.1020689655172,
+        1582.56
+      ],
+      "text": "200 Rooms 200 Baths Every Room with Fan and Running Ice Water, HOUSTON"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1133.5196689655174,
+        885.12,
+        1491.704275862069,
+        1318.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1148.7366620689656,
+        1372.56,
+        1478.4381793103448,
+        1408.08
+      ],
+      "text": "_The BEN MILAM_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1118.3026758620688,
+        1428.72,
+        1512.7739586206897,
+        1584.48
+      ],
+      "text": "250 Rooms 250 Baths Every modern convenience for your comfort. HOUSTON"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        684.0331034482759,
+        1514.8799999999999,
+        998.3225379310345,
+        1852.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        642.0888275862069,
+        1882.56,
+        1038.3159172413793,
+        2028.72
+      ],
+      "text": "BEAUMONT 250 Rooms  250 Baths Make this your home when in Beaumont."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        304.77881379310344,
+        2088.72,
+        464.94742068965525,
+        2191.92
+      ],
+      "text": "OPERATED FOR THE PUBLIC BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        541.0323862068966,
+        2092.56,
+        1379.3326344827587,
+        2193.84
+      ],
+      "text": "O'LEARY MICKELSON & HALL HOUSTON AND BEAUMNT"
+    }
+  ],
+  "raw_text": "<x_0.3232><y_0.0961><x_0.6309><y_0.2422><class_Picture>\n\n<x_0.3994><y_0.2586>_The WARWICK_<x_0.5527><y_0.2727><class_Section-header>\n\n<x_0.3555><y_0.2828>The South’s finest Apartment Hotel and the center of Houston’s College and Social Life.<x_0.5977><y_0.3289><class_Text>\n\n<x_0.4336><y_0.3352>HOUSTON<x_0.5215><y_0.3461><class_Text>\n\n<x_0.3623><y_0.3984>WHERE GOOD FELLOWS GET TOGETHER<x_0.5918><y_0.5156><class_Text>\n\n<x_0.1279><y_0.5695>_The SAM HOUSTON_<x_0.3359><y_0.5859><class_Section-header>\n\n<x_0.1309><y_0.5961>200 Rooms 200 Baths Every Room with Fan and Running Ice Water, HOUSTON<x_0.335><y_0.6594><class_Text>\n\n<x_0.6279><y_0.3688><x_0.8115><y_0.5492><class_Picture>\n\n<x_0.6357><y_0.5719>_The BEN MILAM_<x_0.8047><y_0.5867><class_Section-header>\n\n<x_0.6201><y_0.5953>250 Rooms 250 Baths Every modern convenience for your comfort. HOUSTON<x_0.8223><y_0.6602><class_Text>\n\n<x_0.3975><y_0.6312><x_0.5586><y_0.7719><class_Picture>\n\n<x_0.376><y_0.7844>BEAUMONT 250 Rooms  250 Baths Make this your home when in Beaumont.<x_0.5791><y_0.8453><class_Text>\n\n<x_0.2031><y_0.8703>OPERATED FOR THE PUBLIC BY<x_0.2852><y_0.9133><class_Caption>\n\n<x_0.3242><y_0.8719>O'LEARY MICKELSON & HALL HOUSTON AND BEAUMNT<x_0.7539><y_0.9141><class_Caption>",
+  "elapsed_sec": 1.505646973848343,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 341,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

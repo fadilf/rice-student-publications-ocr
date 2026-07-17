@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        324.82067983310156,
+        90.0,
+        1433.5605429763561,
+        157.44000000000003
+      ],
+      "text": "The 1526 Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        300.0432801112657,
+        196.8,
+        1073.6054052851182,
+        1038.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.9037730180807,
+        1053.84,
+        968.8379749652295,
+        1093.2
+      ],
+      "text": "_The Campanile comes out on time_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1153.595435883171,
+        210.0,
+        1465.946750486787,
+        763.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1155.546412239221,
+        823.2,
+        1464.1908717663423,
+        851.2800000000001
+      ],
+      "text": "BROTHERLY’ LOVE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1153.595435883171,
+        870.0,
+        1467.8977268428373,
+        961.92
+      ],
+      "text": "_Abercrombie:_ You are certainly a fortunate man."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1153.595435883171,
+        967.44,
+        1424.1958564673157,
+        995.52
+      ],
+      "text": "_Pye:_ How is that?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1153.595435883171,
+        999.36,
+        1467.8977268428373,
+        1125.12
+      ],
+      "text": "_Abercrombic:_ You are in love with yourself and haven't a competitor in the world!\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        298.0923037552156,
+        1170.0,
+        1452.6801112656467,
+        1987.4399999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.0375>The 1526 Campanile<x_0.8027><y_0.0656><class_Title>\n\n<x_0.2217><y_0.082><x_0.6182><y_0.4328><class_Picture>\n\n<x_0.2939><y_0.4391>_The Campanile comes out on time_<x_0.5645><y_0.4555><class_Caption>\n\n<x_0.6592><y_0.0875><x_0.8193><y_0.318><class_Picture>\n\n<x_0.6602><y_0.343>BROTHERLY’ LOVE<x_0.8184><y_0.3547><class_Section-header>\n\n<x_0.6592><y_0.3625>_Abercrombie:_ You are certainly a fortunate man.<x_0.8203><y_0.4008><class_Text>\n\n<x_0.6592><y_0.4031>_Pye:_ How is that?<x_0.7979><y_0.4148><class_Text>\n\n<x_0.6592><y_0.4164>_Abercrombic:_ You are in love with yourself and haven't a competitor in the world!\"<x_0.8203><y_0.4688><class_Text>\n\n<x_0.2207><y_0.4875><x_0.8125><y_0.8281><class_Picture>",
+  "elapsed_sec": 3.4923178255558014,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 340,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

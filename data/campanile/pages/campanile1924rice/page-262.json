@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        241.92000000000002,
+        445.75912188168206,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        843.9621496792589,
+        388.08000000000004,
+        1122.1774939415538,
+        459.35999999999996
+      ],
+      "text": "GOODWIN, BUFORD Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        504.8750049893086,
+        485.52000000000004,
+        1419.512826799715,
+        680.6400000000001
+      ],
+      "text": "\"Cap\" held down the \"hot corner\" along with \"Cholly\" Swartz, who alternated between third and short. Goodwin handled the third sack well, and while he was not a heavy hit- ter, he was a good baseball man. He graduates this year, so will not be back for the 1924 season."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        563.9908880969351,
+        997.44,
+        832.6462380612973,
+        1070.64
+      ],
+      "text": "MORGAN, GEORGE<br> Denison, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.95272416250887,
+        1096.8,
+        1139.3464632929438,
+        1291.92
+      ],
+      "text": "Morgan earned his laurels as a utility man, and made an all-around good \"jack of all trades\" on the diamond. George proved to be a good infielder at second, and was a fair hitter. With the experience gained in '23 he should prove to be a valuable man to the Owls next year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1211.729277263008,
+        845.52,
+        1390.832843905916,
+        1389.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.17067426942262,
+        1460.64,
+        428.78525445473986,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        800.2593186029936,
+        1635.1200000000001,
+        1118.470557377049,
+        1708.08
+      ],
+      "text": "WATERS, WILLIAM A. Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        501.168068424804,
+        1734.48,
+        1421.2687441197434,
+        1929.36
+      ],
+      "text": "This Owl baseballer proved to be quite a handy man at the keystone sack and although of small stature made the oppos- ing pitcher often wish that he had kept the sphere out of the groove. \"Stubby\" was so small that the pitchers found it difficult to pitch him a strike."
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1008><x_0.3066><y_0.3352><class_Picture>\n\n<x_0.5107><y_0.1617>GOODWIN, BUFORD Houston, Texas<x_0.6533><y_0.1914><class_Caption>\n\n<x_0.3369><y_0.2023>\"Cap\" held down the \"hot corner\" along with \"Cholly\" Swartz, who alternated between third and short. Goodwin handled the third sack well, and while he was not a heavy hit- ter, he was a good baseball man. He graduates this year, so will not be back for the 1924 season.<x_0.8057><y_0.2836><class_Text>\n\n<x_0.3672><y_0.4156>MORGAN, GEORGE<br> Denison, Texas<x_0.5049><y_0.4461><class_Caption>\n\n<x_0.1924><y_0.457>Morgan earned his laurels as a utility man, and made an all-around good \"jack of all trades\" on the diamond. George proved to be a good infielder at second, and was a fair hitter. With the experience gained in '23 he should prove to be a valuable man to the Owls next year.<x_0.6621><y_0.5383><class_Text>\n\n<x_0.6992><y_0.3523><x_0.791><y_0.5789><class_Picture>\n\n<x_0.2002><y_0.6086><x_0.2979><y_0.8594><class_Picture>\n\n<x_0.4883><y_0.6813>WATERS, WILLIAM A. Galveston, Texas<x_0.6514><y_0.7117><class_Caption>\n\n<x_0.335><y_0.7227>This Owl baseballer proved to be quite a handy man at the keystone sack and although of small stature made the oppos- ing pitcher often wish that he had kept the sphere out of the groove. \"Stubby\" was so small that the pitchers found it difficult to pitch him a strike.<x_0.8066><y_0.8039><class_Text>",
+  "elapsed_sec": 2.1548048853874207,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 262,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

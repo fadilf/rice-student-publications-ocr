@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.2530488888889,
+        367.44000000000005,
+        758.3696355555555,
+        971.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1017.4063644444444,
+        365.52,
+        1306.8721066666665,
+        421.92
+      ],
+      "text": "_Dramatics_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        842.0494222222222,
+        480.0,
+        1470.7206399999998,
+        646.8000000000001
+      ],
+      "text": "On November 23 and 24, the Dramatic club began its second season of active production. This bill was composed of three one-act plays, _Back of the Yards, Puritan and Pagan,_ and _My Last Duchess._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        844.0,
+        652.56,
+        1472.6712177777777,
+        817.44
+      ],
+      "text": "_Back of the Yards,_ by Kenneth Sawyer Goodman, is a dramatic episode in the lives of an Irish family living in the slums. Hyman Plenn, in the character of Michael O’Connor, did some excellent work."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        840.0988444444446,
+        825.12,
+        1474.4267377777778,
+        990.0
+      ],
+      "text": "M. H. Alexander’s portrayal of Sergeant Bennett was commendable, and E. R. Duggan, as Father Vincent, and Elizabeth Harrison, as Mrs. O’Connor, gave excellent support. Directing was by J. Tom Rather."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        295.49752888888884,
+        995.52,
+        1476.3773155555557,
+        1260.0
+      ],
+      "text": "_Puritan and Pagan, by Cassanova Jones, furnished the humorous note. An exceedingly clever prologue was ably delivered by John C. Tidden, and the play proper fulfilled all the expectations aroused by the prologue. The part of Mrs. Cabbolt-Smith was played with good insight by Rosalyn Zucht, and D. T. McLaughlin left nothing to be desired in his portrayal of I’an Dyke Cooke. Perhaps the most important member of the cast was H. Ernest Conklin--the Stranger in the audience who brings Mr. I’an Dyke cooke--and the play--to a humorous and timely end. Baldwin Maxwell and K. T. Rowe were directors._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.20362666666665,
+        1263.84,
+        1478.3278933333333,
+        1366.8
+      ],
+      "text": "_My Last Duchess,_ based on Browning’s poem of the same name, should Le of especial interest to Rice students, for it was written by Reginald N. Lawrence while an English instructor at Rice. He was one of those instrumental in organ-"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        304.86030222222223,
+        1458.72,
+        1465.0639644444445,
+        1964.8799999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1531><x_0.4561><y_0.4047><class_Picture>\n\n<x_0.5889><y_0.1523>_Dramatics_<x_0.7373><y_0.1758><class_Section-header>\n\n<x_0.499><y_0.2>On November 23 and 24, the Dramatic club began its second season of active production. This bill was composed of three one-act plays, _Back of the Yards, Puritan and Pagan,_ and _My Last Duchess._<x_0.8213><y_0.2695><class_Text>\n\n<x_0.5><y_0.2719>_Back of the Yards,_ by Kenneth Sawyer Goodman, is a dramatic episode in the lives of an Irish family living in the slums. Hyman Plenn, in the character of Michael O’Connor, did some excellent work.<x_0.8223><y_0.3406><class_Text>\n\n<x_0.498><y_0.3438>M. H. Alexander’s portrayal of Sergeant Bennett was commendable, and E. R. Duggan, as Father Vincent, and Elizabeth Harrison, as Mrs. O’Connor, gave excellent support. Directing was by J. Tom Rather.<x_0.8232><y_0.4125><class_Text>\n\n<x_0.2188><y_0.4148>_Puritan and Pagan, by Cassanova Jones, furnished the humorous note. An exceedingly clever prologue was ably delivered by John C. Tidden, and the play proper fulfilled all the expectations aroused by the prologue. The part of Mrs. Cabbolt-Smith was played with good insight by Rosalyn Zucht, and D. T. McLaughlin left nothing to be desired in his portrayal of I’an Dyke Cooke. Perhaps the most important member of the cast was H. Ernest Conklin--the Stranger in the audience who brings Mr. I’an Dyke cooke--and the play--to a humorous and timely end. Baldwin Maxwell and K. T. Rowe were directors._<x_0.8242><y_0.525><class_Text>\n\n<x_0.2207><y_0.5266>_My Last Duchess,_ based on Browning’s poem of the same name, should Le of especial interest to Rice students, for it was written by Reginald N. Lawrence while an English instructor at Rice. He was one of those instrumental in organ-<x_0.8252><y_0.5695><class_Text>\n\n<x_0.2236><y_0.6078><x_0.8184><y_0.8187><class_Picture>",
+  "elapsed_sec": 2.23628506064415,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 160,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

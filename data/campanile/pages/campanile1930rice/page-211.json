@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        462.9965241379311,
+        307.44,
+        1424.9836137931036,
+        1507.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        118.07801379310344,
+        1783.2,
+        264.7854344827586,
+        1985.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        120.02891034482758,
+        2073.84,
+        1423.2278068965516,
+        2148.72
+      ],
+      "text": "CAMPANUIC ISSUE"
+    }
+  ],
+  "raw_text": "<x_0.2842><y_0.1281><x_0.7773><y_0.6281><class_Picture>\n\n<x_0.1074><y_0.743><x_0.1826><y_0.8273><class_Picture>\n\n<x_0.1084><y_0.8641>CAMPANUIC ISSUE<x_0.7764><y_0.8953><class_Caption>",
+  "elapsed_sec": 2.0449155271053314,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 211,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

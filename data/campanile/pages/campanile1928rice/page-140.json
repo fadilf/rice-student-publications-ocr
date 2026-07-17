@@ -1,0 +1,98 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        291.4580571428572,
+        361.91999999999996,
+        659.1946285714286,
+        1336.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        901.1009142857142,
+        360.0,
+        1304.928342857143,
+        393.84
+      ],
+      "text": "PRE-MED DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        725.9139428571428,
+        429.36,
+        1487.918742857143,
+        1138.08
+      ],
+      "text": "This year a new organization put its name on the social calendar of Rice. On the night of February ninth the Pre-Medical Society gave its first annual dance. Upon this date, which marks the end of the first term, it has been customary in previous years for the Scullions to entertain. The party was given at the River Oaks Country Club. The hall was decorated with flowers and green shrubs. Skulls and bones were placed at the entrance, and the emblem of the society occupied a prominent place at the end of the ballroom. The floor was crowded with those who were more than willing to forget the bother of examinations and to make full use of the short vacation between terms. For some it was the last big Rice dance; for all it was a pleasant moonlit evening. The dance lasted from ten until two. Breakfast was served at twelve in the dining room of the Country Club. The dance was, indeed, an encouraging beginning for the Pre-Medical society."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        880.2267428571429,
+        1198.08,
+        1318.389257142857,
+        1231.9199999999998
+      ],
+      "text": "SOPHOMORE BALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        733.5222857142858,
+        1269.3600000000001,
+        1485.967885714286,
+        1381.9199999999998
+      ],
+      "text": "In honor of the football men of the class of '30 the Sophomores entertained at the River Oaks Community Club on the night of March thirtieth. Each sophomore"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.50720000000007,
+        1387.4399999999998,
+        1484.0170285714285,
+        1698.72
+      ],
+      "text": "member of the football team was represented by a caricature drawn by one of the stu- dents. Gus Cranz and Elmo Coons, Rice’s yell-leaders, were also honored. These carica- tures were hung about the room as decorations. The grand march began at ten o’clock and was led by Mr. Frank Powers, President, and Miss Bernice Ludeau, Vice President. The monotony of tuxedoes at formal dances was broken for the first time in the year by the appearance of white linen suits. The dance was also livened by the presence of many dancers who were here only for the Easter holidays. Lee’s Owls played during the whole evening."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.50720000000007,
+        1704.48,
+        1482.2612571428572,
+        1779.36
+      ],
+      "text": "The Sophomore Ball is usually the most popular of class dances. The entire school shows its appreciation of the class by a generous turnout."
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1508><x_0.4004><y_0.557><class_Picture>\n\n<x_0.5244><y_0.15>PRE-MED DANCE<x_0.7314><y_0.1641><class_Section-header>\n\n<x_0.4346><y_0.1789>This year a new organization put its name on the social calendar of Rice. On the night of February ninth the Pre-Medical Society gave its first annual dance. Upon this date, which marks the end of the first term, it has been customary in previous years for the Scullions to entertain. The party was given at the River Oaks Country Club. The hall was decorated with flowers and green shrubs. Skulls and bones were placed at the entrance, and the emblem of the society occupied a prominent place at the end of the ballroom. The floor was crowded with those who were more than willing to forget the bother of examinations and to make full use of the short vacation between terms. For some it was the last big Rice dance; for all it was a pleasant moonlit evening. The dance lasted from ten until two. Breakfast was served at twelve in the dining room of the Country Club. The dance was, indeed, an encouraging beginning for the Pre-Medical society.<x_0.8252><y_0.4742><class_Text>\n\n<x_0.5137><y_0.4992>SOPHOMORE BALL<x_0.7383><y_0.5133><class_Section-header>\n\n<x_0.4385><y_0.5289>In honor of the football men of the class of '30 the Sophomores entertained at the River Oaks Community Club on the night of March thirtieth. Each sophomore<x_0.8242><y_0.5758><class_Text>\n\n<x_0.2109><y_0.5781>member of the football team was represented by a caricature drawn by one of the stu- dents. Gus Cranz and Elmo Coons, Rice’s yell-leaders, were also honored. These carica- tures were hung about the room as decorations. The grand march began at ten o’clock and was led by Mr. Frank Powers, President, and Miss Bernice Ludeau, Vice President. The monotony of tuxedoes at formal dances was broken for the first time in the year by the appearance of white linen suits. The dance was also livened by the presence of many dancers who were here only for the Easter holidays. Lee’s Owls played during the whole evening.<x_0.8232><y_0.7078><class_Text>\n\n<x_0.2109><y_0.7102>The Sophomore Ball is usually the most popular of class dances. The entire school shows its appreciation of the class by a generous turnout.<x_0.8223><y_0.7414><class_Text>",
+  "elapsed_sec": 2.508245497941971,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.74",
+  "page": 140,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

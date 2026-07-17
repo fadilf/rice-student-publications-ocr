@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.13684222873903,
+        363.84000000000003,
+        1332.8176117302053,
+        948.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        184.2535671554252,
+        1036.8,
+        498.5091167155426,
+        1059.3600000000001
+      ],
+      "text": "## HENRY DAVIS TIMMONS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        252.72265337243405,
+        1078.08,
+        429.8449618768329,
+        1098.72
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        167.0875284457478,
+        1117.44,
+        515.6751554252198,
+        1200.0
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '17-'21; Basketball '18, '21, Captain- elect '20; Alpha Rho."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        668.0237489736071,
+        1113.84,
+        826.2244011730207,
+        1134.48
+      ],
+      "text": "# ROY TIPTON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        658.4653865102639,
+        1155.1200000000001,
+        829.9307049853371,
+        1177.44
+      ],
+      "text": "**Bartlett, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        570.8795753665689,
+        1196.16,
+        919.4672023460411,
+        1276.8000000000002
+      ],
+      "text": "Candidate for B. A. degree; Business Club '20-'21; Y. M. C. A. '20-\"21; Owl Literary So- ciety '17-\"18."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        972.9160046920821,
+        1185.1200000000001,
+        1323.454317888563,
+        1207.44
+      ],
+      "text": "# REGINALD BANKS UPSHAW"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1073.766482111437,
+        1226.16,
+        1224.3594580645163,
+        1246.8
+      ],
+      "text": "**Dallas, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        974.67162228739,
+        1265.52,
+        1325.2099354838708,
+        1488.7199999999998
+      ],
+      "text": "Candidate for B.A. degree; Owl Literary Society '17'18, Secretary '18; Y. M.C.A. '20\\(^{^\\prime}\\)'21; Congressional Club, Chap- lain '20; Writers' Club; Dallas Club, Secretary '19, President '20; Masonic Club; Business Club '21; Managing Editor Thresher '20-''21; Assistant in History; Manager of Co-opera- tive Store '21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.0382146627566,
+        1599.36,
+        1329.1113079178883,
+        2047.4399999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1516><x_0.7734><y_0.3953><class_Picture>\n\n<x_0.1846><y_0.432>## HENRY DAVIS TIMMONS<x_0.3457><y_0.4414><class_Section-header>\n\n<x_0.2197><y_0.4492>**Houston, Texas**<x_0.3105><y_0.4578><class_Section-header>\n\n<x_0.1758><y_0.4656>Candidate for B. S. degree; Engineering Society '17-'21; Basketball '18, '21, Captain- elect '20; Alpha Rho.<x_0.3545><y_0.5><class_Text>\n\n<x_0.4326><y_0.4641># ROY TIPTON<x_0.5137><y_0.4727><class_Section-header>\n\n<x_0.4277><y_0.4813>**Bartlett, Texas**<x_0.5156><y_0.4906><class_Section-header>\n\n<x_0.3828><y_0.4984>Candidate for B. A. degree; Business Club '20-'21; Y. M. C. A. '20-\"21; Owl Literary So- ciety '17-\"18.<x_0.5615><y_0.532><class_Text>\n\n<x_0.5889><y_0.4938># REGINALD BANKS UPSHAW<x_0.7686><y_0.5031><class_Section-header>\n\n<x_0.6406><y_0.5109>**Dallas, Texas**<x_0.7178><y_0.5195><class_Section-header>\n\n<x_0.5898><y_0.5273>Candidate for B.A. degree; Owl Literary Society '17'18, Secretary '18; Y. M.C.A. '20\\(^{^\\prime}\\)'21; Congressional Club, Chap- lain '20; Writers' Club; Dallas Club, Secretary '19, President '20; Masonic Club; Business Club '21; Managing Editor Thresher '20-''21; Assistant in History; Manager of Co-opera- tive Store '21.<x_0.7695><y_0.6203><class_Text>\n\n<x_0.1768><y_0.6664><x_0.7715><y_0.8531><class_Picture>",
+  "elapsed_sec": 1.2042342126369476,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 70,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

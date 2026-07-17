@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        94.63353237900475,
+        301.92,
+        350.0161308793456,
+        390.0
+      ],
+      "text": "**HERMON LLOYD Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.1682235855487,
+        423.84000000000003,
+        494.77845944103615,
+        502.56
+      ],
+      "text": "**John Logan Fort Worth**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        106.14428357191545,
+        590.64,
+        363.28275937286986,
+        665.52
+      ],
+      "text": "**MARGARET LONG Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.41234628493527,
+        708.72,
+        569.1105985003409,
+        783.84
+      ],
+      "text": "**BERNICE LUDEAU Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        104.19330879345604,
+        871.9200000000001,
+        344.35830402181324,
+        948.7199999999999
+      ],
+      "text": "**SANDERS LYLES Center**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.51039672801636,
+        990.0,
+        563.4527716428084,
+        1066.8
+      ],
+      "text": "**SARAH McNeill Brazoria**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        102.24233401499656,
+        1155.1200000000001,
+        483.2677082481254,
+        1230.0
+      ],
+      "text": "**JOSEPHINE MARCHBANKS San Benito**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.1191983640081,
+        1273.1999999999998,
+        601.4967798227676,
+        1348.08
+      ],
+      "text": "**PaULINE MEADOWS Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        109.85113565098841,
+        1438.08,
+        368.94058623040223,
+        1513.1999999999998
+      ],
+      "text": "**FRANK MENDELL Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        308.07017314246764,
+        1556.1599999999999,
+        643.4427375596455,
+        1631.28
+      ],
+      "text": "**CATHERINE MITCHELL Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        108.09525835037492,
+        1719.3600000000001,
+        374.7935105657805,
+        1796.1599999999999
+      ],
+      "text": "**RAYMOND MOERS Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        310.02114792092704,
+        1837.4399999999998,
+        521.5068139059305,
+        1914.48
+      ],
+      "text": "**ANN MORENO Houston**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        761.4767116564417,
+        253.2,
+        1313.9927689161555,
+        2002.5600000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1074><y_0.1258>**HERMON LLOYD Houston**<x_0.2383><y_0.1625><class_Text>\n\n<x_0.2148><y_0.1766>**John Logan Fort Worth**<x_0.3125><y_0.2094><class_Text>\n\n<x_0.1133><y_0.2461>**MARGARET LONG Houston**<x_0.2451><y_0.2773><class_Text>\n\n<x_0.2139><y_0.2953>**BERNICE LUDEAU Houston**<x_0.3506><y_0.3266><class_Text>\n\n<x_0.1123><y_0.3633>**SANDERS LYLES Center**<x_0.2354><y_0.3953><class_Text>\n\n<x_0.2119><y_0.4125>**SARAH McNeill Brazoria**<x_0.3477><y_0.4445><class_Text>\n\n<x_0.1113><y_0.4813>**JOSEPHINE MARCHBANKS San Benito**<x_0.3066><y_0.5125><class_Text>\n\n<x_0.2158><y_0.5305>**PaULINE MEADOWS Houston**<x_0.3672><y_0.5617><class_Text>\n\n<x_0.1152><y_0.5992>**FRANK MENDELL Houston**<x_0.248><y_0.6305><class_Text>\n\n<x_0.2168><y_0.6484>**CATHERINE MITCHELL Houston**<x_0.3887><y_0.6797><class_Text>\n\n<x_0.1143><y_0.7164>**RAYMOND MOERS Houston**<x_0.251><y_0.7484><class_Text>\n\n<x_0.2178><y_0.7656>**ANN MORENO Houston**<x_0.3262><y_0.7977><class_Text>\n\n<x_0.4492><y_0.1055><x_0.7324><y_0.8344><class_Picture>",
+  "elapsed_sec": 1.4887397587299347,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 101,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

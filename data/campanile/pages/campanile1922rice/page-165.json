@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        637.5088834782609,
+        386.15999999999997,
+        860.5058643478261,
+        425.52000000000004
+      ],
+      "text": "P. A. L. S."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        664.2373055072464,
+        530.64,
+        843.3372428985507,
+        556.8000000000001
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        401.2452405797102,
+        603.84,
+        1212.8528,
+        1014.48
+      ],
+      "text": "\\begin{tabular}{cc}\nMarcaret Blackwell & President\\\\\nMoselle Hilswick & Vice President\\\\\nMarvin Hirsch & Secretary\\\\\nFanny Black & Treasurer\\\\\nKatherine Lee & Program Chairman\\\\\nInez Goodman & Critic\\\\\nAlma Davidson & Reporter\\\\\nAma Jo Ford & Sergeant-at-Arms\\\\\nEleanor Taylor & Congressman-at-Large\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        662.2863257971014,
+        1093.2,
+        841.3862631884058,
+        1121.28
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        319.3040927536232,
+        1166.16,
+        681.4059269565217,
+        1921.9199999999998
+      ],
+      "text": "Bell, Bernice<br> Black, Fanny<br> Blackwell, Margaret<br> Colley, Merle<br> Davidson, Alma<br> Davis, Marie<br> Denniston, Sybilmarie<br> Ford, Ama Jo<br> Foster, Juanita<br> Goodman, Inez<br> Harrison, Elizabeth<br> Heisic, Doris<br> Hilswick, Moselle<br> Hirsch, Marvyn<br> Hurley, Pearl<br> Hurley. Roselle"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        873.7725263768117,
+        1168.0800000000002,
+        1211.0969182608694,
+        1920.0
+      ],
+      "text": "Hutts, Jessie B. Joekel, Harriet Kincannon, Kathryn King, Geane Kingsland, AIeen Lee, Katherine McCloy, Bessie Miller, Lucile Millican, Alma Newman, Helen Nicholas, Florence Reinhart, Vivienne Sherwood, Meriel Sproule, Jean Studdert, Leola Taylor, Eleanor"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        559.4696950724638,
+        1938.7199999999998,
+        883.3323269565219,
+        1968.72
+      ],
+      "text": "Turnbull, Margaret"
+    }
+  ],
+  "raw_text": "<x_0.4121><y_0.1609>P. A. L. S.<x_0.5264><y_0.1773><class_Title>\n\n<x_0.4258><y_0.2211>OFFICERS<x_0.5176><y_0.232><class_Section-header>\n\n<x_0.291><y_0.2516>\\begin{tabular}{cc}\nMarcaret Blackwell & President\\\\\nMoselle Hilswick & Vice President\\\\\nMarvin Hirsch & Secretary\\\\\nFanny Black & Treasurer\\\\\nKatherine Lee & Program Chairman\\\\\nInez Goodman & Critic\\\\\nAlma Davidson & Reporter\\\\\nAma Jo Ford & Sergeant-at-Arms\\\\\nEleanor Taylor & Congressman-at-Large\\\\\n\\end{tabular}<x_0.707><y_0.4227><class_Table>\n\n<x_0.4248><y_0.4555>MEMBERS<x_0.5166><y_0.4672><class_Section-header>\n\n<x_0.249><y_0.4859>Bell, Bernice<br> Black, Fanny<br> Blackwell, Margaret<br> Colley, Merle<br> Davidson, Alma<br> Davis, Marie<br> Denniston, Sybilmarie<br> Ford, Ama Jo<br> Foster, Juanita<br> Goodman, Inez<br> Harrison, Elizabeth<br> Heisic, Doris<br> Hilswick, Moselle<br> Hirsch, Marvyn<br> Hurley, Pearl<br> Hurley. Roselle<x_0.4346><y_0.8008><class_Text>\n\n<x_0.5332><y_0.4867>Hutts, Jessie B. Joekel, Harriet Kincannon, Kathryn King, Geane Kingsland, AIeen Lee, Katherine McCloy, Bessie Miller, Lucile Millican, Alma Newman, Helen Nicholas, Florence Reinhart, Vivienne Sherwood, Meriel Sproule, Jean Studdert, Leola Taylor, Eleanor<x_0.7061><y_0.8><class_Text>\n\n<x_0.3721><y_0.8078>Turnbull, Margaret<x_0.5381><y_0.8203><class_Text>",
+  "elapsed_sec": 1.1078141629695892,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 165,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

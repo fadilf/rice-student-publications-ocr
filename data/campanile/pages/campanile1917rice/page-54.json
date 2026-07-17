@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        335.6227380607814,
+        418.08,
+        1305.2483010130247,
+        1016.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1013.833979739508,
+        1374.48,
+        1303.2977366136038,
+        1395.1200000000001
+      ],
+      "text": "EDWARD S. ROTHROCK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1067.084387843705,
+        1404.48,
+        1253.7534008683067,
+        1447.4399999999998
+      ],
+      "text": "B.A. Mercedes, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        964.2896439942112,
+        1464.48,
+        1354.7926367583214,
+        1590.0
+      ],
+      "text": "Honor Council '15-'16; Owl Literary Society; Engineering Society; Young Meu's Christian Association, Vice-Presi- dent '16-'17, Secretary '14-'15; Track '11."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1008.1773429811867,
+        1777.44,
+        1309.1494298118669,
+        1845.1200000000001
+      ],
+      "text": "CLARENCE M. SANFORD B.A. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        964.2896439942112,
+        1861.92,
+        1356.7432011577425,
+        1912.5600000000002
+      ],
+      "text": "Architectural Society, Secretary-Treas-urer '16-’17; Campanile Art Editor."
+    }
+  ],
+  "raw_text": "<x_0.2568><y_0.1742><x_0.7539><y_0.4234><class_Picture>\n\n<x_0.6045><y_0.5727>EDWARD S. ROTHROCK<x_0.7529><y_0.5813><class_Section-header>\n\n<x_0.6318><y_0.5852>B.A. Mercedes, Texas<x_0.7275><y_0.6031><class_Text>\n\n<x_0.5791><y_0.6102>Honor Council '15-'16; Owl Literary Society; Engineering Society; Young Meu's Christian Association, Vice-Presi- dent '16-'17, Secretary '14-'15; Track '11.<x_0.7793><y_0.6625><class_Text>\n\n<x_0.6016><y_0.7406>CLARENCE M. SANFORD B.A. Houston, Texas<x_0.7559><y_0.7688><class_Text>\n\n<x_0.5791><y_0.7758>Architectural Society, Secretary-Treas-urer '16-’17; Campanile Art Editor.<x_0.7803><y_0.7969><class_Text>",
+  "elapsed_sec": 1.4302878081798553,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 54,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

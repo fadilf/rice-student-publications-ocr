@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.4838250728863,
+        408.72,
+        1409.545609329446,
+        1809.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        760.1198833819241,
+        1843.2,
+        897.4158927113704,
+        1863.84
+      ],
+      "text": "E. B. L. S."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.43405247813413,
+        1882.56,
+        1150.5554099125366,
+        1903.2
+      ],
+      "text": "Top Row: M. Campbell, M. C. Wier, K. Filson, M. Porter, F. Foote."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.43405247813413,
+        1904.8799999999999,
+        1411.4958367346937,
+        1942.56
+      ],
+      "text": "Second Row: A. Schirmer, G. Norvell, K. Gemmer, Mrs. Davidson, L. Foreman, L. Nicholson, K. Waugh."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.4838250728863,
+        1946.1599999999999,
+        1413.4460641399417,
+        1964.8799999999999
+      ],
+      "text": "Third Row: M. Mackenzie, T. L. Oliphint, A. Nemir, B. L. Hellman, V. Attwell, K. Dutton"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.4838250728863,
+        1966.8,
+        1348.6985142857145,
+        1987.4399999999998
+      ],
+      "text": "Fourth Row: G. Comfort, I. Brown, A. Breed, J. Pleasants, M. Schacklett, B. Downs."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.4838250728863,
+        1989.36,
+        1230.7097562682216,
+        2006.1599999999999
+      ],
+      "text": "Fifth Row: L. Moore, M. Mood, M. Eaton, M. Filson, L. Higgins, B. Smith."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.4838250728863,
+        2008.08,
+        1371.516174927114,
+        2026.8000000000002
+      ],
+      "text": "Sixth Row: R. Greenhill, V. Ricker, R. Laughlin, M. L. Jackson, G. Lane, M. L. Hogg."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.4838250728863,
+        2028.72,
+        1407.790404664723,
+        2047.4399999999998
+      ],
+      "text": "Bottom Row: H. South, R. Mickleborough, K. Lubbock, M. Mills, M. McPhillips, L. Zimmer."
+    }
+  ],
+  "raw_text": "<x_0.209><y_0.1703><x_0.8105><y_0.7539><class_Picture>\n\n<x_0.4775><y_0.768>E. B. L. S.<x_0.5479><y_0.7766><class_Caption>\n\n<x_0.21><y_0.7844>Top Row: M. Campbell, M. C. Wier, K. Filson, M. Porter, F. Foote.<x_0.6777><y_0.793><class_Text>\n\n<x_0.21><y_0.7937>Second Row: A. Schirmer, G. Norvell, K. Gemmer, Mrs. Davidson, L. Foreman, L. Nicholson, K. Waugh.<x_0.8115><y_0.8094><class_Text>\n\n<x_0.209><y_0.8109>Third Row: M. Mackenzie, T. L. Oliphint, A. Nemir, B. L. Hellman, V. Attwell, K. Dutton<x_0.8125><y_0.8187><class_Text>\n\n<x_0.209><y_0.8195>Fourth Row: G. Comfort, I. Brown, A. Breed, J. Pleasants, M. Schacklett, B. Downs.<x_0.7793><y_0.8281><class_Text>\n\n<x_0.209><y_0.8289>Fifth Row: L. Moore, M. Mood, M. Eaton, M. Filson, L. Higgins, B. Smith.<x_0.7188><y_0.8359><class_Text>\n\n<x_0.209><y_0.8367>Sixth Row: R. Greenhill, V. Ricker, R. Laughlin, M. L. Jackson, G. Lane, M. L. Hogg.<x_0.791><y_0.8445><class_Text>\n\n<x_0.209><y_0.8453>Bottom Row: H. South, R. Mickleborough, K. Lubbock, M. Mills, M. McPhillips, L. Zimmer.<x_0.8096><y_0.8531><class_Text>",
+  "elapsed_sec": 1.341391146183014,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 185,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

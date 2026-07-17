@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        703.1982942430703,
+        129.36,
+        1194.6495181236673,
+        176.16000000000003
+      ],
+      "text": "# CHAMPARILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        371.85875877754086,
+        300.0,
+        785.1068315565032,
+        703.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        436.60550732054014,
+        720.0,
+        712.7542902629708,
+        772.5600000000001
+      ],
+      "text": "\"GRANDADDY\" WOODS Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        905.0443326226014,
+        307.44,
+        1474.5036872778962,
+        348.72
+      ],
+      "text": "AUSTIN COLLEGE 6, RICE O"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        847.9033768301351,
+        388.08000000000004,
+        1533.5948463397299,
+        849.36
+      ],
+      "text": "A little rain, no frame of mind to play a hard game, remembrance of the Texas win the week before were the odds against us. The team was not in the frame of mind to play à hard team such as the Kangaroos were, and as a result did not have the punch to win. Not at all disgracefully beaten —in fact most anything would have won the game. A little better head work in signals, or if we had not fumbled on several occasions deep in our territory, and the game would have been ours. But —we were off our guard and the Kangaroos"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        362.3027627576403,
+        879.36,
+        1531.6446430703622,
+        1357.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        360.3525594882729,
+        1398.72,
+        1535.545049609097,
+        1754.8799999999999
+      ],
+      "text": "caught us at the right time. After recovering a fumble on our twenty-five yard line, they made a first down and then a pass was completed over the goal line for the only tally of the game. After this score, the Kangaroos were only looking forward to the end of the game. As a result they were on the defense for the remainder of the encounter, with the Owls always able to gain ground and make first downs but never able to put the ball over for the counter due to some errors at the critical time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        360.3525594882729,
+        1768.0800000000002,
+        1064.9610007107322,
+        1936.8000000000002
+      ],
+      "text": "The performance of \"Butter\" Allred, the Kangaroo quarterback added a comic element to the game as he played for the greater portion of the time in his bare feet. This innovation in college football brought down the stands."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        360.3525594882729,
+        1944.48,
+        1063.2058177683014,
+        2015.52
+      ],
+      "text": "After this game, we shall know that it takes a wish and a will to play football."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1095.579192039801,
+        1541.28,
+        1516.4330575692966,
+        2139.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4375><y_0.0539># CHAMPARILE<x_0.6895><y_0.0734><class_Page-header>\n\n<x_0.2676><y_0.125><x_0.4795><y_0.293><class_Picture>\n\n<x_0.3008><y_0.3>\"GRANDADDY\" WOODS Houston, Texas<x_0.4424><y_0.3219><class_Caption>\n\n<x_0.541><y_0.1281>AUSTIN COLLEGE 6, RICE O<x_0.833><y_0.1453><class_Section-header>\n\n<x_0.5117><y_0.1617>A little rain, no frame of mind to play a hard game, remembrance of the Texas win the week before were the odds against us. The team was not in the frame of mind to play à hard team such as the Kangaroos were, and as a result did not have the punch to win. Not at all disgracefully beaten —in fact most anything would have won the game. A little better head work in signals, or if we had not fumbled on several occasions deep in our territory, and the game would have been ours. But —we were off our guard and the Kangaroos<x_0.8633><y_0.3539><class_Text>\n\n<x_0.2627><y_0.3664><x_0.8623><y_0.5656><class_Picture>\n\n<x_0.2617><y_0.5828>caught us at the right time. After recovering a fumble on our twenty-five yard line, they made a first down and then a pass was completed over the goal line for the only tally of the game. After this score, the Kangaroos were only looking forward to the end of the game. As a result they were on the defense for the remainder of the encounter, with the Owls always able to gain ground and make first downs but never able to put the ball over for the counter due to some errors at the critical time.<x_0.8643><y_0.7312><class_Text>\n\n<x_0.2617><y_0.7367>The performance of \"Butter\" Allred, the Kangaroo quarterback added a comic element to the game as he played for the greater portion of the time in his bare feet. This innovation in college football brought down the stands.<x_0.623><y_0.807><class_Text>\n\n<x_0.2617><y_0.8102>After this game, we shall know that it takes a wish and a will to play football.<x_0.6221><y_0.8398><class_Text>\n\n<x_0.6387><y_0.6422><x_0.8545><y_0.8914><class_Picture>",
+  "elapsed_sec": 2.9854573011398315,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 240,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

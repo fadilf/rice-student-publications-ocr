@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        606.3555537848606,
+        217.44,
+        1253.812871181939,
+        1395.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        594.849535192563,
+        1460.64,
+        1265.3188897742364,
+        1486.8000000000002
+      ],
+      "text": "NIELS ESPERSON BUILDING-HOME OF"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        488.37010889774234,
+        1554.48,
+        1375.6986613545816,
+        1608.72
+      ],
+      "text": "GUARDIAN TRUST COMPANY"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        516.8426294820717,
+        1691.28,
+        1341.5706401062419,
+        1957.44
+      ],
+      "text": "\\begin{tabular}{cc}\nCapital & $ 600,000\\\\\nSurplus & 600,OOO\\\\\nUndivided Profits & 300,OOO\nTotal Resources & 5,750,OOO\\\\\\end{tabular}"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        524.4483027888446,
+        2023.1999999999998,
+        1333.7699495351926,
+        2094.48
+      ],
+      "text": "_Complete Banking and Trust Facilities_"
+    }
+  ],
+  "raw_text": "<x_0.3584><y_0.0906><x_0.6904><y_0.5813><class_Picture>\n\n<x_0.3525><y_0.6086>NIELS ESPERSON BUILDING-HOME OF<x_0.6963><y_0.6195><class_Caption>\n\n<x_0.2979><y_0.6477>GUARDIAN TRUST COMPANY<x_0.7529><y_0.6703><class_Title>\n\n<x_0.3125><y_0.7047>\\begin{tabular}{cc}\nCapital & $ 600,000\\\\\nSurplus & 600,OOO\\\\\nUndivided Profits & 300,OOO\nTotal Resources & 5,750,OOO\\\\\\end{tabular}<x_0.7354><y_0.8156><class_Table>\n\n<x_0.3164><y_0.843>_Complete Banking and Trust Facilities_<x_0.7314><y_0.8727><class_Text>",
+  "elapsed_sec": 1.0293377935886383,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 330,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

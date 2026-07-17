@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        465.0784750533049,
+        138.72,
+        960.2350851457,
+        189.35999999999999
+      ],
+      "text": "# COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        107.02115479744137,
+        315.12,
+        1282.2136449182658,
+        845.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        358.4023562189055,
+        931.92,
+        1030.8324434968017,
+        965.52
+      ],
+      "text": "RICE AND AGGIES DIVIDE SERIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        105.26597185501062,
+        1010.64,
+        1284.1638481876332,
+        1160.6399999999999
+      ],
+      "text": "In the first of a two game series, the Texas A. & M. College won by the one- sided score of 13 to 3. Wilford, Rice pitcher, was touched for five home runs by Kyle and Puckett. These two men brought in all but one of the Aggie's points. Loose fielding by the Owls contributed to the defeat."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        105.26597185501062,
+        1168.0800000000002,
+        1285.919031130064,
+        1389.36
+      ],
+      "text": "Saturday, however, the defeat was avenged in a 9 to 7 win by the Rice team. Bloxsom pitched a nice game and held the visitors except for several innings during the first of the game. During the fifth inning, the Owl heavy hitting line got up into action and drove Pitcher Graves out of the box. Hale's home run brought in three runs in this inning. Swartz also did some excellent hitting while Wilford made several sensational catches."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        108.9713580668088,
+        1438.08,
+        608.0283746979388,
+        1869.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        248.02085117270792,
+        1897.4399999999998,
+        436.60550732054014,
+        1948.08
+      ],
+      "text": "ROBERT RAY Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        811.8246163468373,
+        1441.92,
+        1276.3630351101635,
+        1865.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        952.6292923951671,
+        1893.8400000000001,
+        1141.2139485429993,
+        1946.1599999999999
+      ],
+      "text": "DAN BLOXSOM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        107.02115479744137,
+        1968.72,
+        577.41018336887,
+        2073.84
+      ],
+      "text": "Ray rounded out the outfield, and handles the short right pasture in good style. He hit well during the season and gathered in the high ones in the stands."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        813.5797992892678,
+        1964.8799999999999,
+        1280.2634416488984,
+        2071.92
+      ],
+      "text": "Bloxsom, an infielder by trade, was one of Rice's two tossers. He pitched three of four very creditable games and was a dangerous hitter in every game."
+    }
+  ],
+  "raw_text": "<x_0.3154><y_0.0578># COMPANY<x_0.5693><y_0.0789><class_Title>\n\n<x_0.1318><y_0.1313><x_0.7344><y_0.3523><class_Picture>\n\n<x_0.2607><y_0.3883>RICE AND AGGIES DIVIDE SERIES<x_0.6055><y_0.4023><class_Section-header>\n\n<x_0.1309><y_0.4211>In the first of a two game series, the Texas A. & M. College won by the one- sided score of 13 to 3. Wilford, Rice pitcher, was touched for five home runs by Kyle and Puckett. These two men brought in all but one of the Aggie's points. Loose fielding by the Owls contributed to the defeat.<x_0.7354><y_0.4836><class_Text>\n\n<x_0.1309><y_0.4867>Saturday, however, the defeat was avenged in a 9 to 7 win by the Rice team. Bloxsom pitched a nice game and held the visitors except for several innings during the first of the game. During the fifth inning, the Owl heavy hitting line got up into action and drove Pitcher Graves out of the box. Hale's home run brought in three runs in this inning. Swartz also did some excellent hitting while Wilford made several sensational catches.<x_0.7363><y_0.5789><class_Text>\n\n<x_0.1328><y_0.5992><x_0.3887><y_0.7789><class_Picture>\n\n<x_0.2041><y_0.7906>ROBERT RAY Houston, Texas<x_0.3008><y_0.8117><class_Caption>\n\n<x_0.4932><y_0.6008><x_0.7314><y_0.7773><class_Picture>\n\n<x_0.5654><y_0.7891>DAN BLOXSOM Houston, Texas<x_0.6621><y_0.8109><class_Caption>\n\n<x_0.1318><y_0.8203>Ray rounded out the outfield, and handles the short right pasture in good style. He hit well during the season and gathered in the high ones in the stands.<x_0.373><y_0.8641><class_Text>\n\n<x_0.4941><y_0.8187>Bloxsom, an infielder by trade, was one of Rice's two tossers. He pitched three of four very creditable games and was a dangerous hitter in every game.<x_0.7334><y_0.8633><class_Text>",
+  "elapsed_sec": 3.1882092356681824,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 271,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

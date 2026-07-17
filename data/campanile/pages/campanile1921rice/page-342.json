@@ -1,0 +1,88 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        505.0434423213022,
+        280.368,
+        1418.6625834394904,
+        952.776
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        316.655089596603,
+        1000.296,
+        1611.5568079263978,
+        1109.592
+      ],
+      "text": "Eganhouse Optical Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        714.6737619249824,
+        1136.52,
+        1215.4692234961076,
+        1171.368
+      ],
+      "text": "Film Developing and Kodaks"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        672.8335241330502,
+        1216.7759999999998,
+        1251.0870669497522,
+        1254.0
+      ],
+      "text": "713 Main Street, Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        469.4255988676575,
+        1746.888,
+        1452.3493389950459,
+        1845.8880000000001
+      ],
+      "text": "Houston Packing Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        549.2438986553433,
+        1936.7040000000002,
+        1368.454298089172,
+        2112.0
+      ],
+      "text": "Beef and Pork Products\nEdible Oils and Shortening"
+    }
+  ],
+  "raw_text": "<x_0.3105><y_0.1062><x_0.7363><y_0.3609><class_Picture>\n\n<x_0.2227><y_0.3789>Eganhouse Optical Company<x_0.8262><y_0.4203><class_Caption>\n\n<x_0.4082><y_0.4305>Film Developing and Kodaks<x_0.6416><y_0.4437><class_Caption>\n\n<x_0.3887><y_0.4609>713 Main Street, Houston, Texas<x_0.6582><y_0.475><class_Caption>\n\n<x_0.2939><y_0.6617>Houston Packing Co.<x_0.752><y_0.6992><class_Caption>\n\n<x_0.3311><y_0.7336>Beef and Pork Products\nEdible Oils and Shortening<x_0.7129><y_0.8><class_Caption>",
+  "elapsed_sec": 1.5316100120544434,
+  "image_size": [
+    1822,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 342,
+  "render_size": [
+    1822,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

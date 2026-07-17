@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        342.0541259668508,
+        489.36,
+        816.6085392265194,
+        1179.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        967.0532154696133,
+        727.4399999999999,
+        1268.1376972375692,
+        813.84
+      ],
+      "text": "**IRA SOUTH POET LAUREATE**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        860.5126276243095,
+        849.36,
+        1365.312079558011,
+        946.8000000000001
+      ],
+      "text": "(Born May 30, 1893; Died, a Ser-geant in the U. S. Marine Corps, at Portsmouth, Va., October 11, 1918.)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        530.7441414364641,
+        1500.0,
+        1148.1331889502765,
+        1830.0
+      ],
+      "text": "\"I feel the moving of a high desire<br> Within my heart ache yearning songs unsung<br> Astir with pregnant meaning proven true.<br> Elusive, urging minor chords arise<br> And strive to rouse my soul, begin my song;<br> But languor overcomes me. Sleep weighs down<br> And stifles as I sing. So drowsing out<br> The sultry day with lying in the sun,<br> Desire and vision slowly fade away.<br> Within my heart my yearning song unsung.\""
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.2039><x_0.4834><y_0.4914><class_Picture>\n\n<x_0.5605><y_0.3031>**IRA SOUTH POET LAUREATE**<x_0.7148><y_0.3391><class_Section-header>\n\n<x_0.5059><y_0.3539>(Born May 30, 1893; Died, a Ser-geant in the U. S. Marine Corps, at Portsmouth, Va., October 11, 1918.)<x_0.7646><y_0.3945><class_Text>\n\n<x_0.3369><y_0.625>\"I feel the moving of a high desire<br> Within my heart ache yearning songs unsung<br> Astir with pregnant meaning proven true.<br> Elusive, urging minor chords arise<br> And strive to rouse my soul, begin my song;<br> But languor overcomes me. Sleep weighs down<br> And stifles as I sing. So drowsing out<br> The sultry day with lying in the sun,<br> Desire and vision slowly fade away.<br> Within my heart my yearning song unsung.\"<x_0.6533><y_0.7625><class_Text>",
+  "elapsed_sec": 1.6727552115917206,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 138,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        559.1901739735559,
+        2105.52,
+        902.2069255393181,
+        2131.92
+      ],
+      "text": "KATRINA SMITH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        56.17698538622128,
+        181.92000000000002,
+        1418.4881113430758,
+        1989.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3545><y_0.8773>KATRINA SMITH<x_0.5303><y_0.8883><class_Caption>\n\n<x_0.0967><y_0.0758><x_0.7949><y_0.8289><class_Picture>",
+  "elapsed_sec": 0.9440220296382904,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 237,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

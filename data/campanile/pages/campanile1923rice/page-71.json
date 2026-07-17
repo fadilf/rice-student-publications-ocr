@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.7748302521008,
+        240.0,
+        1353.1434352941178,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.89434621848744,
+        935.52,
+        677.0462521008404,
+        997.44
+      ],
+      "text": "Jeff ERVIN MONTGOMERY<br> Welsh, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        387.37391596638656,
+        1059.3600000000001,
+        644.6653714285713,
+        1121.28
+      ],
+      "text": "Robert Craig Reed Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        370.20814789915966,
+        1183.2,
+        661.8311394957984,
+        1243.2
+      ],
+      "text": "Henry Bennett Penin Melissa, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        389.32457142857146,
+        1306.8,
+        640.7640605042016,
+        1366.8
+      ],
+      "text": "Vivienne Reinhart Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        857.8720134453783,
+        937.44,
+        1202.7478991596638,
+        999.36
+      ],
+      "text": "Mildred Alleen Mathews Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        876.9884369747898,
+        1061.28,
+        1179.9252302521008,
+        1119.36
+      ],
+      "text": "Henry Palmer MELton Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        869.380880672269,
+        1185.1200000000001,
+        1187.532786554622,
+        1245.1200000000001
+      ],
+      "text": "Harry Warner Merritt Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.6630722689075,
+        1308.72,
+        1151.2505949579831,
+        1364.8799999999999
+      ],
+      "text": "Guinevere Miller Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        671.1942857142857,
+        1443.8400000000001,
+        880.8897478991595,
+        1503.8400000000001
+      ],
+      "text": "Alma Millican Beaumont, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        187.43173109243702,
+        1593.8400000000001,
+        1355.0940907563024,
+        2128.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1641><y_0.1><x_0.7646><y_0.3242><class_Picture>\n\n<x_0.2549><y_0.3898>Jeff ERVIN MONTGOMERY<br> Welsh, Louisiana<x_0.418><y_0.4156><class_Caption>\n\n<x_0.2695><y_0.4414>Robert Craig Reed Houston, Texas<x_0.4014><y_0.4672><class_Caption>\n\n<x_0.2607><y_0.493>Henry Bennett Penin Melissa, Texas<x_0.4102><y_0.518><class_Caption>\n\n<x_0.2705><y_0.5445>Vivienne Reinhart Houston, Texas<x_0.3994><y_0.5695><class_Caption>\n\n<x_0.5107><y_0.3906>Mildred Alleen Mathews Houston, Texas<x_0.6875><y_0.4164><class_Caption>\n\n<x_0.5205><y_0.4422>Henry Palmer MELton Houston, Texas<x_0.6758><y_0.4664><class_Caption>\n\n<x_0.5166><y_0.4938>Harry Warner Merritt Houston, Texas<x_0.6797><y_0.5188><class_Caption>\n\n<x_0.5352><y_0.5453>Guinevere Miller Houston, Texas<x_0.6611><y_0.5687><class_Caption>\n\n<x_0.415><y_0.6016>Alma Millican Beaumont, Texas<x_0.5225><y_0.6266><class_Caption>\n\n<x_0.167><y_0.6641><x_0.7656><y_0.8867><class_Picture>",
+  "elapsed_sec": 1.0801096856594086,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 71,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

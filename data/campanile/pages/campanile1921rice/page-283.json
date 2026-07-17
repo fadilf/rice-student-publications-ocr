@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.39213248407648,
+        461.28000000000003,
+        1376.9725554140127,
+        1980.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        744.7288662420383,
+        1987.4399999999998,
+        1144.7078318471338,
+        2006.1599999999999
+      ],
+      "text": "Drawn by Charles Lowman Brown."
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1922><x_0.7812><y_0.825><class_Picture>\n\n<x_0.457><y_0.8281>Drawn by Charles Lowman Brown.<x_0.6621><y_0.8359><class_Caption>",
+  "elapsed_sec": 1.8499397933483124,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 283,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

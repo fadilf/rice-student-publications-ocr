@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        213.3927298645759,
+        260.64,
+        1404.2948766928012,
+        365.52
+      ],
+      "text": "Lcophomores ?"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.4417106200998,
+        395.52,
+        986.9718602993586,
+        2079.3599999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1074.5726243763365,
+        491.28,
+        1381.272849607983,
+        551.28
+      ],
+      "text": "McGREGOR, MILDRED L. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.9595438346398,
+        590.64,
+        1352.7879686386314,
+        650.64
+      ],
+      "text": "McINTIRE, CLARICE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1051.7456992159657,
+        690.0,
+        1409.9528325017818,
+        753.84
+      ],
+      "text": "McKinney, David HUBBARD League’City, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1087.8395552387742,
+        888.72,
+        1373.663874554526,
+        948.7199999999999
+      ],
+      "text": "MENSING, RAYMOND C. Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1120.2264746970777,
+        988.08,
+        1345.1789935851746,
+        1048.08
+      ],
+      "text": "MERRITT, LILLIAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1055.4526357804705,
+        1087.44,
+        1383.223868852459,
+        1149.36
+      ],
+      "text": "METZLER, DOROTHY JEAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1082.1815994297933,
+        1304.8799999999999,
+        1385.174888096935,
+        1364.8799999999999
+      ],
+      "text": "METZLER, Jacob W., Jr. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1097.3995495367071,
+        1404.48,
+        1369.9569379900215,
+        1464.48
+      ],
+      "text": "MILLER, C. FRANKLIN Gainesville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1070.8656878118318,
+        1505.52,
+        1398.4418189593728,
+        1565.52
+      ],
+      "text": "MILLER, Herman Hughes Kempner, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1086.0836379187456,
+        1740.0,
+        1387.1259073414112,
+        1801.92
+      ],
+      "text": "MILLER, Percy Vernon Carthage, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1086.0836379187456,
+        1839.36,
+        1385.174888096935,
+        1901.28
+      ],
+      "text": "MILLER, Robert Floyd Kempner, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1080.2305801853172,
+        1938.7199999999998,
+        1392.783863150392,
+        1998.72
+      ],
+      "text": "MOORE, John Lawrence Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1086>Lcophomores ?<x_0.7979><y_0.1523><class_Title>\n\n<x_0.1865><y_0.1648><x_0.584><y_0.8664><class_Picture>\n\n<x_0.6289><y_0.2047>McGREGOR, MILDRED L. Houston, Texas<x_0.7861><y_0.2297><class_Text>\n\n<x_0.6455><y_0.2461>McINTIRE, CLARICE Houston, Texas<x_0.7715><y_0.2711><class_Text>\n\n<x_0.6172><y_0.2875>McKinney, David HUBBARD League’City, Texas<x_0.8008><y_0.3141><class_Text>\n\n<x_0.6357><y_0.3703>MENSING, RAYMOND C. Galveston, Texas<x_0.7822><y_0.3953><class_Text>\n\n<x_0.6523><y_0.4117>MERRITT, LILLIAN Houston, Texas<x_0.7676><y_0.4367><class_Text>\n\n<x_0.6191><y_0.4531>METZLER, DOROTHY JEAN Houston, Texas<x_0.7871><y_0.4789><class_Text>\n\n<x_0.6328><y_0.5437>METZLER, Jacob W., Jr. Houston, Texas<x_0.7881><y_0.5687><class_Text>\n\n<x_0.6406><y_0.5852>MILLER, C. FRANKLIN Gainesville, Texas<x_0.7803><y_0.6102><class_Text>\n\n<x_0.627><y_0.6273>MILLER, Herman Hughes Kempner, Texas<x_0.7949><y_0.6523><class_Text>\n\n<x_0.6348><y_0.725>MILLER, Percy Vernon Carthage, Texas<x_0.7891><y_0.7508><class_Text>\n\n<x_0.6348><y_0.7664>MILLER, Robert Floyd Kempner, Texas<x_0.7881><y_0.7922><class_Text>\n\n<x_0.6318><y_0.8078>MOORE, John Lawrence Houston, Texas<x_0.792><y_0.8328><class_Text>",
+  "elapsed_sec": 1.4155532717704773,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 104,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        261.3091415730337,
+        234.48,
+        1207.7859146067417,
+        440.64000000000004
+      ],
+      "text": "The Back"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        377.35152359550557,
+        494.88,
+        1083.942364044944,
+        1423.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        666.9699056179776,
+        1494.48,
+        834.5,
+        1511.2800000000002
+      ],
+      "text": "COPYROTTED"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        665.0196134831461,
+        1573.1999999999998,
+        832.5497078651686,
+        1590.0
+      ],
+      "text": "PRINTED BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        484.0325033707865,
+        1618.0800000000002,
+        1017.4374022471911,
+        1651.92
+      ],
+      "text": "Rein, Snow, Hail, and Sweet Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        375.4012314606742,
+        1670.64,
+        1122.1680898876405,
+        1700.64
+      ],
+      "text": "\"Rein On Your Printing Is Like Limburger On Cheese\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        655.463182022472,
+        1749.36,
+        849.7122786516854,
+        1766.16
+      ],
+      "text": "ENGRAVED AT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        625.0386247191011,
+        1794.48,
+        876.4312808988763,
+        1828.0800000000002
+      ],
+      "text": "Fashion Parke"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        703.0503101123595,
+        1852.5600000000002,
+        802.1251505617977,
+        1869.3600000000001
+      ],
+      "text": "BY THE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        501.19507415730334,
+        1897.4399999999998,
+        984.8675235955055,
+        1921.9199999999998
+      ],
+      "text": "WESTHEIMER COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        375.4012314606742,
+        1942.56,
+        1105.0055191011236,
+        2013.84
+      ],
+      "text": "Engravers, Embalmers, Undertakers, Phrenologists, and\nMatrimonial Agents"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.0977>The Back<x_0.6914><y_0.1836><class_Title>\n\n<x_0.2656><y_0.2062><x_0.6279><y_0.593><class_Picture>\n\n<x_0.4141><y_0.6227>COPYROTTED<x_0.5><y_0.6297><class_Caption>\n\n<x_0.4131><y_0.6555>PRINTED BY<x_0.499><y_0.6625><class_Caption>\n\n<x_0.3203><y_0.6742>Rein, Snow, Hail, and Sweet Co.<x_0.5938><y_0.6883><class_Caption>\n\n<x_0.2646><y_0.6961>\"Rein On Your Printing Is Like Limburger On Cheese\"<x_0.6475><y_0.7086><class_Caption>\n\n<x_0.4082><y_0.7289>ENGRAVED AT<x_0.5078><y_0.7359><class_Caption>\n\n<x_0.3926><y_0.7477>Fashion Parke<x_0.5215><y_0.7617><class_Caption>\n\n<x_0.4326><y_0.7719>BY THE<x_0.4834><y_0.7789><class_Caption>\n\n<x_0.3291><y_0.7906>WESTHEIMER COMPANY<x_0.5771><y_0.8008><class_Caption>\n\n<x_0.2646><y_0.8094>Engravers, Embalmers, Undertakers, Phrenologists, and\nMatrimonial Agents<x_0.6387><y_0.8391><class_Caption>",
+  "elapsed_sec": 2.27692911028862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 301,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

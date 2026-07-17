@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.58337026239064,
+        292.56,
+        1540.990936443149,
+        1948.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        251.69559883381925,
+        1968.72,
+        720.140221574344,
+        1989.36
+      ],
+      "text": "# THE MECHANICAL LABORATORY"
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.1219><x_0.8779><y_0.8117><class_Picture>\n\n<x_0.2168><y_0.8203># THE MECHANICAL LABORATORY<x_0.457><y_0.8289><class_Caption>",
+  "elapsed_sec": 0.7738880813121796,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 24,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

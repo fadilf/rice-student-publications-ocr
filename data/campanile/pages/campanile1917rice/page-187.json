@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        561.0391741935484,
+        418.08,
+        1041.002976344086,
+        451.92
+      ],
+      "text": "SWEENEY'S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        349.62886881720425,
+        671.28,
+        1263.7249032258067,
+        845.52
+      ],
+      "text": "Diamonds, Pearls and Platinum\nJewelry"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        429.5903311827957,
+        939.36,
+        1179.86288172043,
+        1299.36
+      ],
+      "text": "Gold Jewelry and Novelties\nSterling Silver Novelties\nSteriling Silverware and Novelties\nRoyal Doulton Fine English\nBone China"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        421.9842408602151,
+        1400.64,
+        1183.763440860215,
+        1646.1599999999999
+      ],
+      "text": "Watches and Clocks—Rookwood Pottery\nArt Bronze Wares—Hand Painted China\nMark Cross Wares—Silver Plated Wares\nParisian Ivory Wares—Electroliers and\nLeather Goods"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        48.70073118279569,
+        1867.44,
+        1549.4408602150538,
+        2077.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        88.68146236559139,
+        2096.16,
+        423.9345204301075,
+        2130.0
+      ],
+      "text": "Phone PRESTON 2811"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.9152516129034,
+        2066.16,
+        1117.0638795698926,
+        2221.92
+      ],
+      "text": "419 Main Street\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1170.5015397849463,
+        2092.56,
+        1509.4601290322582,
+        2128.08
+      ],
+      "text": "Cor Prairie Ave."
+    }
+  ],
+  "raw_text": "<x_0.3682><y_0.1742>SWEENEY'S<x_0.6143><y_0.1883><class_Caption>\n\n<x_0.2598><y_0.2797>Diamonds, Pearls and Platinum\nJewelry<x_0.7285><y_0.3523><class_Caption>\n\n<x_0.3008><y_0.3914>Gold Jewelry and Novelties\nSterling Silver Novelties\nSteriling Silverware and Novelties\nRoyal Doulton Fine English\nBone China<x_0.6855><y_0.5414><class_Caption>\n\n<x_0.2969><y_0.5836>Watches and Clocks—Rookwood Pottery\nArt Bronze Wares—Hand Painted China\nMark Cross Wares—Silver Plated Wares\nParisian Ivory Wares—Electroliers and\nLeather Goods<x_0.6875><y_0.6859><class_Caption>\n\n<x_0.1055><y_0.7781><x_0.875><y_0.8656><class_Picture>\n\n<x_0.126><y_0.8734>Phone PRESTON 2811<x_0.2979><y_0.8875><class_Caption>\n\n<x_0.3184><y_0.8609>419 Main Street\nHouston<x_0.6533><y_0.9258><class_Caption>\n\n<x_0.6807><y_0.8719>Cor Prairie Ave.<x_0.8545><y_0.8867><class_Caption>",
+  "elapsed_sec": 3.336354583501816,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 187,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

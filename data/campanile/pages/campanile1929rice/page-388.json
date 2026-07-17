@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        538.3125901183021,
+        210.0,
+        1286.978844815588,
+        776.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        740.2593124565066,
+        819.3599999999999,
+        1064.1545386221294,
+        877.4399999999999
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.8024328462074,
+        946.8000000000001,
+        1355.66024217119,
+        1018.08
+      ],
+      "text": "Houston National Bank"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        410.51055810716764,
+        1226.16,
+        1393.7081753653442,
+        1361.2800000000002
+      ],
+      "text": "Hogan-Allnoch Dry Goods Co. WHOLESALE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.9009714683367,
+        1398.72,
+        1380.4401781489212,
+        1530.0
+      ],
+      "text": "\\(\\cdot\\) _Dry Goods, Notions, Men’s Furnishing Goods and Ladies’ Ready to Wear_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        315.29316631871956,
+        1582.56,
+        759.1857202505219,
+        1610.64
+      ],
+      "text": "Texas Avenue and Austin Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1203.273391788448,
+        1580.6399999999999,
+        1489.1206847599167,
+        1614.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        738.3081363952679,
+        1745.52,
+        1243.2725010438414,
+        1923.84
+      ],
+      "text": "_Compliments of<br> L. R. C. TOWLES_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        705.9186137787057,
+        1968.72,
+        1092.6417091162145,
+        2002.5600000000002
+      ],
+      "text": "COTTON BROKER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        391.5841503131524,
+        2073.84,
+        841.1351148225469,
+        2114.88
+      ],
+      "text": "Cotton Exchange Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1136.5431704940847,
+        2075.52,
+        1408.927348643006,
+        2113.2
+      ],
+      "text": "HOUSTON, TXAS"
+    }
+  ],
+  "raw_text": "<x_0.3438><y_0.0875><x_0.7275><y_0.3234><class_Picture>\n\n<x_0.4473><y_0.3414>_Compliments of_<x_0.6133><y_0.3656><class_Caption>\n\n<x_0.2969><y_0.3945>Houston National Bank<x_0.7627><y_0.4242><class_Caption>\n\n<x_0.2783><y_0.5109>Hogan-Allnoch Dry Goods Co. WHOLESALE<x_0.7822><y_0.5672><class_Title>\n\n<x_0.2744><y_0.5828>\\(\\cdot\\) _Dry Goods, Notions, Men’s Furnishing Goods and Ladies’ Ready to Wear_<x_0.7754><y_0.6375><class_Caption>\n\n<x_0.2295><y_0.6594>Texas Avenue and Austin Street<x_0.457><y_0.6711><class_Caption>\n\n<x_0.6846><y_0.6586>HOUSTON, TEXAS<x_0.8311><y_0.6727><class_Caption>\n\n<x_0.4463><y_0.7273>_Compliments of<br> L. R. C. TOWLES_<x_0.7051><y_0.8016><class_Caption>\n\n<x_0.4297><y_0.8203>COTTON BROKER<x_0.6279><y_0.8344><class_Caption>\n\n<x_0.2686><y_0.8641>Cotton Exchange Building<x_0.499><y_0.8812><class_Caption>\n\n<x_0.6504><y_0.8648>HOUSTON, TXAS<x_0.79><y_0.8805><class_Caption>",
+  "elapsed_sec": 2.0674309730529785,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 388,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

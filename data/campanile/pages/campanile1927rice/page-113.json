@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        751.3871004784689,
+        223.2,
+        829.607043062201,
+        268.08
+      ],
+      "text": "'29"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        214.1857990430622,
+        320.64,
+        1383.7787559808612,
+        794.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        216.13642105263156,
+        930.0,
+        1311.4106794258373,
+        1408.08
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**Parvin La Tour\nWelsh, La.** & **Ruth B. McCloy Houston** & **ELIZABETH MASTERSON Houston** & & **IRIS METZLER Houston**\\\\\nJ. Griffith Lawhon Houston & Edith M. McDonald Houston & Rose E. Matthaei Houston & Gerald Miller Houston & \\\\\nLOUISE LENOir Houston & Clarence McElREATH Fort Worth & Homer C. Matthies Ganada & Sam Mintz Houston & \\\\\\\\\nWilliam Lovejoy Houston & James C. McNeill Spur & Clara May Matthews Houston & Raymond Moers Houston & \\\\Charles R. McAfee Amarillo & Waldo F. McNeir Houston & Joe Maynor Texarkana & John Moorey Houston & \\\\\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        220.03766507177033,
+        1528.0800000000002,
+        1385.7293779904305,
+        1998.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4453><y_0.093>'29<x_0.4854><y_0.1117><class_Page-header>\n\n<x_0.1699><y_0.1336><x_0.7695><y_0.3312><class_Picture>\n\n<x_0.1709><y_0.3875>\\begin{tabular}{ccccc}\n**Parvin La Tour\nWelsh, La.** & **Ruth B. McCloy Houston** & **ELIZABETH MASTERSON Houston** & & **IRIS METZLER Houston**\\\\\nJ. Griffith Lawhon Houston & Edith M. McDonald Houston & Rose E. Matthaei Houston & Gerald Miller Houston & \\\\\nLOUISE LENOir Houston & Clarence McElREATH Fort Worth & Homer C. Matthies Ganada & Sam Mintz Houston & \\\\\\\\\nWilliam Lovejoy Houston & James C. McNeill Spur & Clara May Matthews Houston & Raymond Moers Houston & \\\\Charles R. McAfee Amarillo & Waldo F. McNeir Houston & Joe Maynor Texarkana & John Moorey Houston & \\\\\\end{tabular}<x_0.7324><y_0.5867><class_Table>\n\n<x_0.1729><y_0.6367><x_0.7705><y_0.8328><class_Picture>",
+  "elapsed_sec": 1.0866867899894714,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 113,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        331.5060965517241,
+        326.15999999999997,
+        864.8812137931035,
+        1520.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        329.55519999999996,
+        1537.4399999999998,
+        863.1254068965518,
+        1642.56
+      ],
+      "text": "One should take great care not to grow too wise for so great a pleasure as laughter. _—Addison._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        329.55519999999996,
+        1925.52,
+        861.1745103448276,
+        2028.72
+      ],
+      "text": "‘Ha’ ha!’ quoth he, ‘full plain I see, the Devil knows how to row!’ _—Coleridge_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        920.2866758620689,
+        313.2,
+        1491.704275862069,
+        360.0
+      ],
+      "text": "and now » » » » »"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1120.2535724137929,
+        433.2,
+        1625.1456000000003,
+        496.79999999999995
+      ],
+      "text": "THE BACK"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        922.0424827586207,
+        731.2800000000001,
+        1623.194703448276,
+        772.5600000000001
+      ],
+      "text": "« « FOREWORD »»"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        918.3357793103447,
+        858.72,
+        1632.7540965517242,
+        2023.1999999999998
+      ],
+      "text": "\" The time has come,’ the Walrus said, ‘to talk of many things...’ “—But it is much more fun to talk about people. The dirt we know, the dirt we want to know, and the dirt we just suspect. You would have to have a dump truck and a gas mask to cart away all the tripe that can be dug up around here in one short year, so we have tried to do the work for you (another reason for the lateness of our annual). Every available muck-heap has been carefully raked and hand picked. Our efforts are, of course, in vain, because another man’s personal prejudice is as good as our own. But really now, be reasonable. Come shed a tear for these departed days. Only, tear shedding is pretty sloppy business; let’s laugh instead. Laugh hard, laugh till it hurts. Laugh like you really meant it. We thought it was funny, and you’ll find it that way too—and futile. We did."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        333.45699310344827,
+        2083.2,
+        1621.2438068965519,
+        2163.8399999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1359><x_0.4902><y_0.6336><class_Picture>\n\n<x_0.2158><y_0.6406>One should take great care not to grow too wise for so great a pleasure as laughter. _—Addison._<x_0.4893><y_0.6844><class_Caption>\n\n<x_0.2158><y_0.8023>‘Ha’ ha!’ quoth he, ‘full plain I see, the Devil knows how to row!’ _—Coleridge_<x_0.4883><y_0.8453><class_Caption>\n\n<x_0.5186><y_0.1305>and now » » » » »<x_0.8115><y_0.15><class_Text>\n\n<x_0.6211><y_0.1805>THE BACK<x_0.8799><y_0.207><class_Section-header>\n\n<x_0.5195><y_0.3047>« « FOREWORD »»<x_0.8789><y_0.3219><class_Section-header>\n\n<x_0.5176><y_0.3578>\" The time has come,’ the Walrus said, ‘to talk of many things...’ “—But it is much more fun to talk about people. The dirt we know, the dirt we want to know, and the dirt we just suspect. You would have to have a dump truck and a gas mask to cart away all the tripe that can be dug up around here in one short year, so we have tried to do the work for you (another reason for the lateness of our annual). Every available muck-heap has been carefully raked and hand picked. Our efforts are, of course, in vain, because another man’s personal prejudice is as good as our own. But really now, be reasonable. Come shed a tear for these departed days. Only, tear shedding is pretty sloppy business; let’s laugh instead. Laugh hard, laugh till it hurts. Laugh like you really meant it. We thought it was funny, and you’ll find it that way too—and futile. We did.<x_0.8838><y_0.843><class_Text>\n\n<x_0.2178><y_0.868><x_0.8779><y_0.9016><class_Picture>",
+  "elapsed_sec": 2.1109559237957,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 280,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        485.9827955056179,
+        204.48,
+        1114.5619505617976,
+        286.8
+      ],
+      "text": "Book 1. University"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        705.000602247191,
+        346.79999999999995,
+        893.5938516853934,
+        382.55999999999995
+      ],
+      "text": "VIEWS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        518.3576449438201,
+        421.92,
+        1089.7932404494381,
+        461.28000000000003
+      ],
+      "text": "(with Apologies to Texas University)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.4772764044944,
+        566.16,
+        1390.7233168539326,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        432.544791011236,
+        1190.6399999999999,
+        1162.1490786516856,
+        1214.8799999999999
+      ],
+      "text": "ADMINISTRATION BUILDING, SHOWING CLOSTERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.68955505617978,
+        1385.52,
+        729.7693123595506,
+        1938.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        792.5687191011235,
+        1346.1599999999999,
+        1384.872440449438,
+        1942.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        341.2711191011236,
+        1978.0800000000002,
+        619.1877483146068,
+        2000.64
+      ],
+      "text": "THE CORNERSTONE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.8999820224719,
+        1981.9199999999998,
+        1230.6043325842697,
+        2002.5600000000002
+      ],
+      "text": "PHYSICS BUILDING"
+    }
+  ],
+  "raw_text": "<x_0.3213><y_0.0852>Book 1. University<x_0.6436><y_0.1195><class_Caption>\n\n<x_0.4336><y_0.1445>VIEWS<x_0.5303><y_0.1594><class_Section-header>\n\n<x_0.3379><y_0.1758>(with Apologies to Texas University)<x_0.6309><y_0.1922><class_Text>\n\n<x_0.1826><y_0.2359><x_0.7852><y_0.4789><class_Picture>\n\n<x_0.2939><y_0.4961>ADMINISTRATION BUILDING, SHOWING CLOSTERS<x_0.668><y_0.5062><class_Section-header>\n\n<x_0.1904><y_0.5773><x_0.4463><y_0.8078><class_Picture>\n\n<x_0.4785><y_0.5609><x_0.7822><y_0.8094><class_Picture>\n\n<x_0.2471><y_0.8242>THE CORNERSTONE<x_0.3896><y_0.8336><class_Caption>\n\n<x_0.5684><y_0.8258>PHYSICS BUILDING<x_0.7031><y_0.8344><class_Caption>",
+  "elapsed_sec": 3.40281480550766,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 305,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

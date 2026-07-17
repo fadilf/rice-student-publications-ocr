@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        273.7900662857143,
+        316.8,
+        1449.1286537142855,
+        1258.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        165.34528457142852,
+        1516.8,
+        894.8119817142857,
+        1616.16
+      ],
+      "text": "## A Turn In the Road"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.6909577142858,
+        1655.52,
+        1049.0922377142858,
+        1775.52
+      ],
+      "text": "Dominant with color and the beauty of nature’s prettiest effects."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1245.3070765714285,
+        1828.0800000000002,
+        1563.4247725714288,
+        2257.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.132><x_0.8223><y_0.5242><class_Picture>\n\n<x_0.1641><y_0.632>## A Turn In the Road<x_0.5381><y_0.6734><class_Section-header>\n\n<x_0.2217><y_0.6898>Dominant with color and the beauty of nature’s prettiest effects.<x_0.6172><y_0.7398><class_Text>\n\n<x_0.7178><y_0.7617><x_0.8809><y_0.9406><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 25,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

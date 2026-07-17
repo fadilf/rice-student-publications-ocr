@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        447.9166862828713,
+        108.72,
+        943.0732963752665,
+        157.44000000000003
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        459.4228855721393,
+        258.72,
+        966.0856949538025,
+        296.15999999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        124.18294356787491,
+        373.2,
+        600.4225819474058,
+        969.3599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        819.4304090973702,
+        376.8,
+        1293.524823880597,
+        967.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        118.52735408670927,
+        1318.0800000000002,
+        588.9163826581379,
+        1908.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        811.8246163468373,
+        1320.0,
+        1284.1638481876332,
+        1906.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1354.5661862117981,
+        112.55999999999999,
+        1541.2006390902632,
+        2242.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        168.0625171286425,
+        1005.12,
+        537.4310163468372,
+        1070.64
+      ],
+      "text": "**ERIC FELEN WILLIAMSON Goldthwaite, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        116.57715081734186,
+        1076.16,
+        451.81709282160625,
+        1104.48
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.0443326226014,
+        1006.8,
+        1213.5664898365317,
+        1074.48
+      ],
+      "text": "**ZALEME WILLIAMSONGoldthwaite,Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        827.0362018479034,
+        1078.08,
+        1297.425230419332,
+        1134.48
+      ],
+      "text": "Candidate for B. A. degree; Writing Club '24-'25; Tennis Club '25."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        185.22430589907606,
+        1946.1599999999999,
+        541.3314228855721,
+        2010.0
+      ],
+      "text": "**FLORENCE MAY WILSON Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        112.8717646055437,
+        2017.44,
+        581.3105899076048,
+        2071.92
+      ],
+      "text": "Candidate for B. .A. degree; Tennis Club \"24-'23; Les Hiboux '23-'25."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        845.9531735607677,
+        1944.48,
+        1272.6576488983653,
+        2008.08
+      ],
+      "text": "**WILLIAM DORIS WITHINGTON Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        821.185592039801,
+        2015.52,
+        1146.8695380241647,
+        2040.0
+      ],
+      "text": "Candidate for B.S. in C.E."
+    }
+  ],
+  "raw_text": "<x_0.3066><y_0.0453># Campanie<x_0.5605><y_0.0656><class_Title>\n\n<x_0.3125><y_0.1078><x_0.5723><y_0.1234><class_Picture>\n\n<x_0.1406><y_0.1555><x_0.3848><y_0.4039><class_Picture>\n\n<x_0.4971><y_0.157><x_0.7402><y_0.4031><class_Picture>\n\n<x_0.1377><y_0.5492><x_0.3789><y_0.7953><class_Picture>\n\n<x_0.4932><y_0.55><x_0.7354><y_0.7945><class_Picture>\n\n<x_0.7715><y_0.0469><x_0.8672><y_0.9344><class_Picture>\n\n<x_0.1631><y_0.4188>**ERIC FELEN WILLIAMSON Goldthwaite, Texas**<x_0.3525><y_0.4461><class_Caption>\n\n<x_0.1367><y_0.4484>Candidate for B.A. degree.<x_0.3086><y_0.4602><class_Caption>\n\n<x_0.541><y_0.4195>**ZALEME WILLIAMSONGoldthwaite,Texas**<x_0.6992><y_0.4477><class_Caption>\n\n<x_0.501><y_0.4492>Candidate for B. A. degree; Writing Club '24-'25; Tennis Club '25.<x_0.7422><y_0.4727><class_Caption>\n\n<x_0.1719><y_0.8109>**FLORENCE MAY WILSON Houston, Texas**<x_0.3545><y_0.8375><class_Caption>\n\n<x_0.1348><y_0.8406>Candidate for B. .A. degree; Tennis Club \"24-'23; Les Hiboux '23-'25.<x_0.375><y_0.8633><class_Caption>\n\n<x_0.5107><y_0.8102>**WILLIAM DORIS WITHINGTON Houston, Texas**<x_0.7295><y_0.8367><class_Caption>\n\n<x_0.498><y_0.8398>Candidate for B.S. in C.E.<x_0.665><y_0.85><class_Caption>",
+  "elapsed_sec": 1.9720498025417328,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 83,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

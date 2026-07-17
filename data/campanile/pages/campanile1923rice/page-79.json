@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.94059831932773,
+        245.52,
+        1370.3092033613445,
+        785.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.8827831932773,
+        845.52,
+        665.5373848739496,
+        905.5200000000001
+      ],
+      "text": "MARY WILMA CASTLE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        362.6005915966386,
+        969.3599999999999,
+        703.5751663865545,
+        1029.36
+      ],
+      "text": "RUTH ELIZABETH CATHCART Fort Worth, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        406.4903394957983,
+        1093.2,
+        659.8804840336135,
+        1153.2
+      ],
+      "text": "THOMAS GILES COBB Leonard, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        416.0485512605042,
+        1216.8,
+        650.3222722689076,
+        1276.8000000000002
+      ],
+      "text": "MARGARET COOPER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        334.12102184873953,
+        1340.6399999999999,
+        732.2498016806722,
+        1398.72
+      ],
+      "text": "ROBERT HERBERT COTTINGHAM Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        412.1472403361344,
+        1464.48,
+        654.0285176470587,
+        1522.56
+      ],
+      "text": "AARON BURKE CON Nacogdcches, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        871.3315361344537,
+        847.44,
+        1219.9136672268908,
+        907.4399999999999
+      ],
+      "text": "HarRY SHIRLEY DA CAMARA Laredo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        873.2821915966387,
+        971.28,
+        1217.963011764706,
+        1031.28
+      ],
+      "text": "GEORE REAVES DE POYSTER Fort Worth, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        951.3084100840335,
+        1091.28,
+        1139.936793277311,
+        1151.28
+      ],
+      "text": "CLARA DAVIS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        941.7501983193276,
+        1214.8799999999999,
+        1149.4950050420166,
+        1274.88
+      ],
+      "text": "DOROTHY DENNY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        897.860450420168,
+        1338.7199999999998,
+        1193.189687394958,
+        1400.64
+      ],
+      "text": "Charles Morse Dodge San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        876.9884369747898,
+        1462.5600000000002,
+        1214.2567663865545,
+        1520.64
+      ],
+      "text": "PAUL RAYMOND DROCTLhet Galveston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.69618823529416,
+        1599.36,
+        1366.6029579831932,
+        2126.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1729><y_0.1023><x_0.7734><y_0.3273><class_Picture>\n\n<x_0.2754><y_0.3523>MARY WILMA CASTLE Houston, Texas<x_0.4121><y_0.3773><class_Caption>\n\n<x_0.2568><y_0.4039>RUTH ELIZABETH CATHCART Fort Worth, Texas<x_0.4316><y_0.4289><class_Caption>\n\n<x_0.2793><y_0.4555>THOMAS GILES COBB Leonard, Texas<x_0.4092><y_0.4805><class_Caption>\n\n<x_0.2842><y_0.507>MARGARET COOPER Houston, Texas<x_0.4043><y_0.532><class_Caption>\n\n<x_0.2422><y_0.5586>ROBERT HERBERT COTTINGHAM Houston, Texas<x_0.4463><y_0.5828><class_Caption>\n\n<x_0.2822><y_0.6102>AARON BURKE CON Nacogdcches, Texas<x_0.4062><y_0.6344><class_Caption>\n\n<x_0.5176><y_0.3531>HarRY SHIRLEY DA CAMARA Laredo, Texas<x_0.6963><y_0.3781><class_Caption>\n\n<x_0.5186><y_0.4047>GEORE REAVES DE POYSTER Fort Worth, Texas<x_0.6953><y_0.4297><class_Caption>\n\n<x_0.5586><y_0.4547>CLARA DAVIS Houston, Texas<x_0.6553><y_0.4797><class_Caption>\n\n<x_0.5537><y_0.5062>DOROTHY DENNY Houston, Texas<x_0.6602><y_0.5312><class_Caption>\n\n<x_0.5312><y_0.5578>Charles Morse Dodge San Antonio, Texas<x_0.6826><y_0.5836><class_Caption>\n\n<x_0.5205><y_0.6094>PAUL RAYMOND DROCTLhet Galveston, Texas<x_0.6934><y_0.6336><class_Caption>\n\n<x_0.1738><y_0.6664><x_0.7715><y_0.8859><class_Picture>",
+  "elapsed_sec": 1.048909068107605,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

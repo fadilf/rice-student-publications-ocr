@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        194.39213248407648,
+        510.0,
+        565.7036636942676,
+        553.2
+      ],
+      "text": "DELHOMME, DANIEL LUCKE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.88615541401273,
+        667.44,
+        552.4425375796179,
+        710.64
+      ],
+      "text": "DENNISTON, ELINORE THAW Perth Amboy, New Jersey"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.05956687898086,
+        766.8000000000001,
+        580.9149554140128,
+        810.0
+      ],
+      "text": "DENNISTON, SYBIL MARIE Perth Amboy,New Jersey"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.81471592356687,
+        894.4799999999999,
+        537.2312458598726,
+        937.44
+      ],
+      "text": "DEUTSCHMAN, HANNAH San Antonio,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.13100636942676,
+        1055.52,
+        428.6070216560509,
+        1096.8
+      ],
+      "text": "DEWEY, CORINNE Palestine, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.37052738853504,
+        1151.28,
+        573.3093095541401,
+        1194.48
+      ],
+      "text": "DIGBY-ROBERTS, FRED. W Abilene, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.29908789808917,
+        1280.6399999999999,
+        489.6472050955413,
+        1320.0
+      ],
+      "text": "DIPPEL, ALFRED Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.83632101910828,
+        1438.08,
+        491.4023541401274,
+        1479.36
+      ],
+      "text": "DODDS, CLAF HERBERT Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.7216713375796,
+        1535.52,
+        582.8651210191083,
+        1578.72
+      ],
+      "text": "DOHERTY, RAYMOND Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.7864866242038,
+        1811.2800000000002,
+        497.252850955414,
+        1852.5600000000002
+      ],
+      "text": "DONIGAN, V. MESOG Corpus Christi, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.22764840764336,
+        1908.72,
+        577.2096407643312,
+        1950.0
+      ],
+      "text": "DORSEY, HENRY, JR Dallas, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        619.1382012738853,
+        284.88,
+        1380.8728866242036,
+        2060.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.2125>DELHOMME, DANIEL LUCKE Houston, Texas<x_0.3652><y_0.2305><class_Text>\n\n<x_0.1689><y_0.2781>DENNISTON, ELINORE THAW Perth Amboy, New Jersey<x_0.3584><y_0.2961><class_Text>\n\n<x_0.1895><y_0.3195>DENNISTON, SYBIL MARIE Perth Amboy,New Jersey<x_0.373><y_0.3375><class_Text>\n\n<x_0.1904><y_0.3727>DEUTSCHMAN, HANNAH San Antonio,Texas<x_0.3506><y_0.3906><class_Text>\n\n<x_0.168><y_0.4398>DEWEY, CORINNE Palestine, Texas<x_0.2949><y_0.457><class_Text>\n\n<x_0.1953><y_0.4797>DIGBY-ROBERTS, FRED. W Abilene, Texas<x_0.3691><y_0.4977><class_Text>\n\n<x_0.2168><y_0.5336>DIPPEL, ALFRED Houston, Texas<x_0.3262><y_0.55><class_Text>\n\n<x_0.1699><y_0.5992>DODDS, CLAF HERBERT Houston, Texas<x_0.3271><y_0.6164><class_Text>\n\n<x_0.2324><y_0.6398>DOHERTY, RAYMOND Houston, Texas<x_0.374><y_0.6578><class_Text>\n\n<x_0.1709><y_0.7547>DONIGAN, V. MESOG Corpus Christi, Texas<x_0.3301><y_0.7719><class_Text>\n\n<x_0.2383><y_0.7953>DORSEY, HENRY, JR Dallas, Texas<x_0.3711><y_0.8125><class_Text>\n\n<x_0.3926><y_0.1187><x_0.7832><y_0.8586><class_Picture>",
+  "elapsed_sec": 1.1039117872714996,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 115,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

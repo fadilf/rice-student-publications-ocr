@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        340.6536546863989,
+        1055.52,
+        371.2706683579985,
+        1363.1999999999998
+      ],
+      "text": "\"A\" COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        418.85379788583515,
+        1340.6399999999999,
+        436.0149265680056,
+        1451.28
+      ],
+      "text": "J. E. NAND"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        416.90366962649756,
+        976.8,
+        437.96505482734324,
+        1053.84
+      ],
+      "text": "_Captant:_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        451.2259269908387,
+        1640.6399999999999,
+        468.3870556730091,
+        1940.6399999999999
+      ],
+      "text": "T. D. Thomas, _First Lieutenant_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        447.32567047216355,
+        461.28000000000003,
+        466.4369274136716,
+        832.56
+      ],
+      "text": "E. B. Middleton, _Second Lieutenant_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        481.6479278365046,
+        843.84,
+        498.8090565186751,
+        1584.48
+      ],
+      "text": "_Sergaris:_ J. G. Morgan, H. L. Bell, E. H. Hefert, V. E. Doughtie"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        514.0200569415081,
+        819.3599999999999,
+        535.0814421423538,
+        1582.56
+      ],
+      "text": "_Corporals:_ B. P. Dunlap, R. E. Lillard, J. W. Moore, J. R. Davis, G. Pick"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        561.6031864693447,
+        326.15999999999997,
+        1249.2184107117687,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1273.985039605356,
+        367.44000000000005,
+        1313.9626689217757,
+        2011.92
+      ],
+      "text": "LEFT TO RIGHT--STANDING: THOMAS, IILLARD, MOLER, GREEN, DOUGHTIE, MILLER, DORMANT, BAILEY, PATTER, MOORE, THOMASON, NILAND, GARRISON, MOORE, MARKHAM, FRUIT, SKILES, BATY, RUSSO, FAUGHT, FISHER, VASTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1323.5182973925298,
+        397.44,
+        1348.0899134601832,
+        2000.64
+      ],
+      "text": "KNEELING: MIDDLETON, JUNGMAN, ROHINSON, COLEMAN, BELL, BOS, SAPER, GARBRECHT, KING, BRYAN, DUNLAP, SCHELLHARDT, BUSE, NELSON, DAVIS, ZAMA, DOWELL, ARROWOD, LASAY, PECK, STRATFORD, HEBERT."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        87.52700662438336,
+        65.52000000000001,
+        1622.4729595489782,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.4398>\"A\" COMPANY<x_0.2637><y_0.568><class_Title>\n\n<x_0.2881><y_0.5586>J. E. NAND<x_0.2969><y_0.6047><class_Text>\n\n<x_0.2871><y_0.407>_Captant:_<x_0.2979><y_0.4391><class_Caption>\n\n<x_0.3047><y_0.6836>T. D. Thomas, _First Lieutenant_<x_0.3135><y_0.8086><class_Text>\n\n<x_0.3027><y_0.1922>E. B. Middleton, _Second Lieutenant_<x_0.3125><y_0.3469><class_Caption>\n\n<x_0.3203><y_0.3516>_Sergaris:_ J. G. Morgan, H. L. Bell, E. H. Hefert, V. E. Doughtie<x_0.3291><y_0.6602><class_Text>\n\n<x_0.3369><y_0.3414>_Corporals:_ B. P. Dunlap, R. E. Lillard, J. W. Moore, J. R. Davis, G. Pick<x_0.3477><y_0.6594><class_Text>\n\n<x_0.3613><y_0.1359><x_0.7139><y_0.8539><class_Picture>\n\n<x_0.7266><y_0.1531>LEFT TO RIGHT--STANDING: THOMAS, IILLARD, MOLER, GREEN, DOUGHTIE, MILLER, DORMANT, BAILEY, PATTER, MOORE, THOMASON, NILAND, GARRISON, MOORE, MARKHAM, FRUIT, SKILES, BATY, RUSSO, FAUGHT, FISHER, VASTON<x_0.7471><y_0.8383><class_Caption>\n\n<x_0.752><y_0.1656>KNEELING: MIDDLETON, JUNGMAN, ROHINSON, COLEMAN, BELL, BOS, SAPER, GARBRECHT, KING, BRYAN, DUNLAP, SCHELLHARDT, BUSE, NELSON, DAVIS, ZAMA, DOWELL, ARROWOD, LASAY, PECK, STRATFORD, HEBERT.<x_0.7646><y_0.8336><class_Caption>\n\n<x_0.1182><y_0.0273><x_0.9053><y_0.9602><class_Picture>",
+  "elapsed_sec": 1.7974955141544342,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 170,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

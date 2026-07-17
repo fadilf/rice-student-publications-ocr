@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        223.61157083906465,
+        223.2,
+        1025.9662778541951,
+        284.88
+      ],
+      "text": "\"_Its Flavor Tells the Whole Story_\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        214.24556258596974,
+        337.44,
+        1502.2668225584594,
+        997.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        227.5140742778542,
+        1042.56,
+        1494.6569408528196,
+        1089.3600000000001
+      ],
+      "text": "Wm. D. CLEVELAND & SONS Houston"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        229.46532599724895,
+        1224.48,
+        675.3263438789546,
+        1475.52
+      ],
+      "text": "Anderson’s Pharmacy"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.2956313617607,
+        1492.56,
+        568.5928748280604,
+        1520.64
+      ],
+      "text": "808 MAIN STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        560.982993122421,
+        1730.6399999999999,
+        808.5968363136175,
+        1835.52
+      ],
+      "text": "We Are Headquarters for"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        229.46532599724895,
+        1867.44,
+        812.499339752407,
+        2199.36
+      ],
+      "text": "WHITMAN & NORRIS CANDIES OUR SODA FOUNTAIN IS THE MOST POPULAR The Owls Are Always Coming"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        917.2815570839065,
+        1288.08,
+        1483.144555708391,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        949.6723356258597,
+        2075.52,
+        1450.7537771664374,
+        2107.44
+      ],
+      "text": "HE REALLY WROTE THIS NOTE."
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.093>\"_Its Flavor Tells the Whole Story_\"<x_0.5889><y_0.1187><class_Caption>\n\n<x_0.1729><y_0.1406><x_0.833><y_0.4156><class_Picture>\n\n<x_0.1797><y_0.4344>Wm. D. CLEVELAND & SONS Houston<x_0.8291><y_0.4539><class_Caption>\n\n<x_0.1807><y_0.5102>Anderson’s Pharmacy<x_0.4092><y_0.6148><class_Title>\n\n<x_0.2129><y_0.6219>808 MAIN STREET<x_0.3545><y_0.6336><class_Text>\n\n<x_0.3506><y_0.7211>We Are Headquarters for<x_0.4775><y_0.7648><class_Text>\n\n<x_0.1807><y_0.7781>WHITMAN & NORRIS CANDIES OUR SODA FOUNTAIN IS THE MOST POPULAR The Owls Are Always Coming<x_0.4795><y_0.9164><class_Text>\n\n<x_0.5332><y_0.5367><x_0.8232><y_0.8484><class_Picture>\n\n<x_0.5498><y_0.8648>HE REALLY WROTE THIS NOTE.<x_0.8066><y_0.8781><class_Text>",
+  "elapsed_sec": 1.3705289363861084,
+  "image_size": [
+    1705,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 282,
+  "render_size": [
+    1705,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

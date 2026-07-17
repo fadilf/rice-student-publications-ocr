@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        198.29246369426752,
+        478.08,
+        598.0764127388535,
+        526.8
+      ],
+      "text": "TIDWELL, WILMER THURMOND\nMexia, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.04761273885345,
+        661.92,
+        579.1598063694267,
+        710.64
+      ],
+      "text": "TIERNEY, JOHN TAYLOR, JR.\nBeaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        350.60039745222934,
+        766.8000000000001,
+        600.026578343949,
+        815.52
+      ],
+      "text": "TISDALE, CLAYTON\nHandley, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.79311082802553,
+        907.4399999999999,
+        539.1814114649682,
+        956.16
+      ],
+      "text": "TURNER, FRANK RAY\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.94794394904457,
+        1040.6399999999999,
+        540.936560509554,
+        1089.3600000000001
+      ],
+      "text": "TURNER, HERBERT GOSS\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.24925350318466,
+        1145.52,
+        601.9767439490446,
+        1194.48
+      ],
+      "text": "TURNEY, BOBBY GRACE\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.66521273885348,
+        1312.5600000000002,
+        575.2594751592358,
+        1361.2800000000002
+      ],
+      "text": "UPCHURCH, JOSEPH JUDD\nMart, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.89810955414012,
+        1438.08,
+        561.998349044586,
+        1486.8000000000002
+      ],
+      "text": "WAGNER, CLYDE LEONARD\nRanger, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.42036178343952,
+        1545.1200000000001,
+        603.92690955414,
+        1591.92
+      ],
+      "text": "WARDEN, WILLIAM ANDRED\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.29908789808917,
+        1683.84,
+        535.2810802547772,
+        1732.56
+      ],
+      "text": "WELDON, EDWIN S.\nWichita Falls, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.65325859872613,
+        1816.8,
+        603.92690955414,
+        1865.52
+      ],
+      "text": "WATERMAN, ROBERT HAROLD\nTexarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.31766624203823,
+        1921.9199999999998,
+        605.682058598726,
+        1970.64
+      ],
+      "text": "WIER, ELISE\nHouston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        630.4491617834394,
+        292.56,
+        1399.9845095541402,
+        2083.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1768><y_0.1992>TIDWELL, WILMER THURMOND\nMexia, Texas<x_0.3818><y_0.2195><class_Text>\n\n<x_0.1777><y_0.2758>TIERNEY, JOHN TAYLOR, JR.\nBeaumont, Texas<x_0.3721><y_0.2961><class_Text>\n\n<x_0.2549><y_0.3195>TISDALE, CLAYTON\nHandley, Texas<x_0.3828><y_0.3398><class_Text>\n\n<x_0.2109><y_0.3781>TURNER, FRANK RAY\nHouston, Texas<x_0.3516><y_0.3984><class_Text>\n\n<x_0.1797><y_0.4336>TURNER, HERBERT GOSS\nHouston, Texas<x_0.3525><y_0.4539><class_Text>\n\n<x_0.2178><y_0.4773>TURNEY, BOBBY GRACE\nHouston, Texas<x_0.3838><y_0.4977><class_Text>\n\n<x_0.1934><y_0.5469>UPCHURCH, JOSEPH JUDD\nMart, Texas<x_0.3701><y_0.5672><class_Text>\n\n<x_0.1807><y_0.5992>WAGNER, CLYDE LEONARD\nRanger, Texas<x_0.3633><y_0.6195><class_Text>\n\n<x_0.1943><y_0.6438>WARDEN, WILLIAM ANDRED\nHouston, Texas<x_0.3848><y_0.6633><class_Text>\n\n<x_0.2168><y_0.7016>WELDON, EDWIN S.\nWichita Falls, Texas<x_0.3496><y_0.7219><class_Text>\n\n<x_0.1816><y_0.757>WATERMAN, ROBERT HAROLD\nTexarkana, Texas<x_0.3848><y_0.7773><class_Text>\n\n<x_0.2686><y_0.8008>WIER, ELISE\nHouston, Texas<x_0.3857><y_0.8211><class_Text>\n\n<x_0.3984><y_0.1219><x_0.793><y_0.868><class_Picture>",
+  "elapsed_sec": 1.710947424173355,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 129,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

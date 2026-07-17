@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        480.0970605844619,
+        166.8,
+        1196.5113271560942,
+        230.64000000000001
+      ],
+      "text": "McKONE TIRES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        600.0847441197434,
+        284.88,
+        1438.4377134711335,
+        635.52
+      ],
+      "text": "McKone Tires are first, last and always quality tires. If you use McKone tires you know that words can't express the wonderful quality of McKone tires. If you have never used McKone tires, you should give them a trial. We know you will recognize the super-value after they have run the first 8000 miles."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        640.0806386315039,
+        710.64,
+        1409.9528325017818,
+        866.16
+      ],
+      "text": "McKone Tires is indisputably the best"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        602.0357633642195,
+        913.2,
+        1434.7307769066288,
+        946.8000000000001
+      ],
+      "text": "Thousands of motorists will vouch for them."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        245.77964932287958,
+        1023.8399999999999,
+        1440.3887327156096,
+        1098.72
+      ],
+      "text": "E. L. Wilson Hardware Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        363.81631361368494,
+        1121.28,
+        760.2634240912331,
+        1153.2
+      ],
+      "text": "601 Washington Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1183.2443962936563,
+        1119.36,
+        1318.450029935852,
+        1147.44
+      ],
+      "text": "Houston"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        251.43760513186027,
+        1651.92,
+        1442.3397519600858,
+        1760.64
+      ],
+      "text": "MORNING GLORY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        611.5957576621526,
+        1788.7199999999998,
+        1080.2305801853172,
+        1828.0800000000002
+      ],
+      "text": "BUTTER & EGGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        520.0929550962223,
+        2107.44,
+        1171.7333827512473,
+        2139.36
+      ],
+      "text": "\"ARISTOCRATS OF THE DINING TABLE\""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        205.78375481111902,
+        2326.8,
+        278.1665687811832,
+        2360.64
+      ],
+      "text": "[58]"
+    }
+  ],
+  "raw_text": "<x_0.3242><y_0.0695>McKONE TIRES<x_0.6914><y_0.0961><class_Section-header>\n\n<x_0.3857><y_0.1187>McKone Tires are first, last and always quality tires. If you use McKone tires you know that words can't express the wonderful quality of McKone tires. If you have never used McKone tires, you should give them a trial. We know you will recognize the super-value after they have run the first 8000 miles.<x_0.8154><y_0.2648><class_Text>\n\n<x_0.4062><y_0.2961>McKone Tires is indisputably the best<x_0.8008><y_0.3609><class_Section-header>\n\n<x_0.3867><y_0.3805>Thousands of motorists will vouch for them.<x_0.8135><y_0.3945><class_Text>\n\n<x_0.2041><y_0.4266>E. L. Wilson Hardware Company<x_0.8164><y_0.4578><class_Caption>\n\n<x_0.2646><y_0.4672>601 Washington Avenue<x_0.4678><y_0.4805><class_Caption>\n\n<x_0.6846><y_0.4664>Houston<x_0.7539><y_0.4781><class_Caption>\n\n<x_0.207><y_0.6883>MORNING GLORY<x_0.8174><y_0.7336><class_Section-header>\n\n<x_0.3916><y_0.7453>BUTTER & EGGS<x_0.6318><y_0.7617><class_Section-header>\n\n<x_0.3447><y_0.8781>\"ARISTOCRATS OF THE DINING TABLE\"<x_0.6787><y_0.8914><class_Text>\n\n<x_0.1836><y_0.9695>[58]<x_0.2207><y_0.9836><class_Page-footer>",
+  "elapsed_sec": 1.7237319350242615,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 376,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

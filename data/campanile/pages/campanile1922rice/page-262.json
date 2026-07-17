@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.6043663003663,
+        354.48,
+        1417.7167472527474,
+        999.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        634.7956043956043,
+        1027.44,
+        1021.5750329670329,
+        1057.44
+      ],
+      "text": "LUCKY LOUISIANA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        242.55484249084247,
+        1083.84,
+        1421.6176996336997,
+        1419.3600000000001
+      ],
+      "text": "Rice put up a hard fight against the slightly superior L. S. U. team, but losses in the distances, hurdles and several of the field events were too much for the Grey and Blue defenders. Helm, touted as a demon in the dashes, was edged out by both Lindsey and Goss in the 100 and ran second to Goss in the 220. The entire meet abounded in interesting features-the sprinting of Johnson, L. S. U's one-armed quarter-miler; the work of Hull of Louisiana in the mile and two mile events; the pretty half-mile reeled off by \"Nepos\" Harlan of Rice. Alexander won the discus, and Lindsey the shot but the final score showed L. S. U, with 681/6 points, Rice with 485/6. This was another track meet which everyone enjoyed participating in."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        244.31027106227103,
+        1443.8400000000001,
+        1415.7662710622712,
+        2113.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2129><y_0.1477><x_0.8164><y_0.4164><class_Picture>\n\n<x_0.415><y_0.4281>LUCKY LOUISIANA<x_0.6133><y_0.4406><class_Caption>\n\n<x_0.2139><y_0.4516>Rice put up a hard fight against the slightly superior L. S. U. team, but losses in the distances, hurdles and several of the field events were too much for the Grey and Blue defenders. Helm, touted as a demon in the dashes, was edged out by both Lindsey and Goss in the 100 and ran second to Goss in the 220. The entire meet abounded in interesting features-the sprinting of Johnson, L. S. U's one-armed quarter-miler; the work of Hull of Louisiana in the mile and two mile events; the pretty half-mile reeled off by \"Nepos\" Harlan of Rice. Alexander won the discus, and Lindsey the shot but the final score showed L. S. U, with 681/6 points, Rice with 485/6. This was another track meet which everyone enjoyed participating in.<x_0.8184><y_0.5914><class_Text>\n\n<x_0.2148><y_0.6016><x_0.8154><y_0.8805><class_Picture>",
+  "elapsed_sec": 1.5782878696918488,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 262,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

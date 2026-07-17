@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        240.1892571428572,
+        318.72,
+        1409.545609329446,
+        442.56
+      ],
+      "text": "BURKHART’S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.26080932944603,
+        540.0,
+        1312.424284548105,
+        601.9200000000001
+      ],
+      "text": "\"We Treat Your Clothes White\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        527.8477994169097,
+        731.2800000000001,
+        1122.0820897959184,
+        770.64
+      ],
+      "text": "THE DAYLIGHT PLANT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.58337026239064,
+        901.9200000000001,
+        1419.1017236151606,
+        1554.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        299.2811475218659,
+        1678.0800000000002,
+        1354.354173760933,
+        1788.7199999999998
+      ],
+      "text": "Laundry and Dye Works"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        415.5147008746356,
+        1869.3600000000001,
+        1234.4151883381924,
+        1906.8
+      ],
+      "text": "AGENTS SOLICITED—SHIP TO US"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        609.7573504373178,
+        1935.1200000000001,
+        1049.7286530612246,
+        1972.56
+      ],
+      "text": "BY PARCEL POST"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        280.1689189504373,
+        2085.12,
+        1369.5659475218658,
+        2118.7200000000003
+      ],
+      "text": "HOUSTON, TEXAS 1700-02-04 CONGRESS AVE."
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.1328>BURKHART’S<x_0.8105><y_0.1844><class_Title>\n\n<x_0.2617><y_0.225>\"We Treat Your Clothes White\"<x_0.7607><y_0.2508><class_Caption>\n\n<x_0.3584><y_0.3047>THE DAYLIGHT PLANT<x_0.6631><y_0.3211><class_Text>\n\n<x_0.207><y_0.3758><x_0.8154><y_0.6477><class_Picture>\n\n<x_0.2412><y_0.6992>Laundry and Dye Works<x_0.7822><y_0.7453><class_Section-header>\n\n<x_0.3008><y_0.7789>AGENTS SOLICITED—SHIP TO US<x_0.7207><y_0.7945><class_Text>\n\n<x_0.4004><y_0.8063>BY PARCEL POST<x_0.626><y_0.8219><class_Text>\n\n<x_0.2314><y_0.8688>HOUSTON, TEXAS 1700-02-04 CONGRESS AVE.<x_0.79><y_0.8828><class_Page-footer>",
+  "elapsed_sec": 1.2726895809173584,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 296,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

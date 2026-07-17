@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        437.2416701461377,
+        286.8,
+        1616.7275991649267,
+        1323.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        597.2381071677105,
+        1357.44,
+        1403.2689380654142,
+        1462.5600000000002
+      ],
+      "text": "FIRST ROW: Alsup, Mobley, Lallier, Boone, Williams. SECOND BOW: Clay, McCloy, Berry, Berryman, Bethany, Blake, THIBD ROW: Dellinger, Flagg, Horlock, Jacobs, Jett, Kuhlman. FOURTH BOW: Peckham, Thornell, Tisdale, Waples, Westmoreland."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        719.1866109951287,
+        1511.2800000000002,
+        1342.392244954767,
+        1539.36
+      ],
+      "text": "# OWN WISTER LITERARY SOCIETY"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        608.7500459290188,
+        1558.08,
+        1448.9264578983996,
+        1826.16
+      ],
+      "text": "Patti Jean AlSUP.....President<br> Dorothy Mobley.....Vice-President<br> Charlline LALLIEB.....Secretary<br> Sherman Nethery Boone.....Treasurer<br> Helen Williams.....Corresponding Secretary<br> Noima Clay.....Parliamentarian<br> Ruth McCloy.....Sergeant-at-arms"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        938.3036826722337,
+        1878.72,
+        1117.4216450939457,
+        1904.8799999999999
+      ],
+      "text": "## MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        440.9489046624913,
+        1925.52,
+        1612.8252470424495,
+        2056.8
+      ],
+      "text": "Pati Jean Alsup, Josephine Anderson, Dorothy Bethany, Mary Hallie Berry, Lillie Blake, Noima Clay, Marie Coughlin, Grace Dellinger, Dorothy Flagg, Zeriida Grant, Lillian Horlock, Annie Oma Jacobs, Zelma Jett, Dorothy Kuhlman, Caroline Lallier, Ruth McCloy, Dorothy Mobley, Sherman Nethery Boone, Aileen Peckham, Ruth Sorrells, Eleanor Thornell, Mary E. Tisdale, Ruth Waples, Helen Williams, Jane Westmorland, Marcelle King, Marian Adkins, Josephine Berryman, Hazel Beid."
+    }
+  ],
+  "raw_text": "<x_0.292><y_0.1195><x_0.8965><y_0.5516><class_Picture>\n\n<x_0.374><y_0.5656>FIRST ROW: Alsup, Mobley, Lallier, Boone, Williams. SECOND BOW: Clay, McCloy, Berry, Berryman, Bethany, Blake, THIBD ROW: Dellinger, Flagg, Horlock, Jacobs, Jett, Kuhlman. FOURTH BOW: Peckham, Thornell, Tisdale, Waples, Westmoreland.<x_0.7871><y_0.6094><class_Caption>\n\n<x_0.4365><y_0.6297># OWN WISTER LITERARY SOCIETY<x_0.7559><y_0.6414><class_Section-header>\n\n<x_0.3799><y_0.6492>Patti Jean AlSUP.....President<br> Dorothy Mobley.....Vice-President<br> Charlline LALLIEB.....Secretary<br> Sherman Nethery Boone.....Treasurer<br> Helen Williams.....Corresponding Secretary<br> Noima Clay.....Parliamentarian<br> Ruth McCloy.....Sergeant-at-arms<x_0.8105><y_0.7609><class_List-item>\n\n<x_0.5488><y_0.7828>## MEMBERS<x_0.6406><y_0.7937><class_Section-header>\n\n<x_0.2939><y_0.8023>Pati Jean Alsup, Josephine Anderson, Dorothy Bethany, Mary Hallie Berry, Lillie Blake, Noima Clay, Marie Coughlin, Grace Dellinger, Dorothy Flagg, Zeriida Grant, Lillian Horlock, Annie Oma Jacobs, Zelma Jett, Dorothy Kuhlman, Caroline Lallier, Ruth McCloy, Dorothy Mobley, Sherman Nethery Boone, Aileen Peckham, Ruth Sorrells, Eleanor Thornell, Mary E. Tisdale, Ruth Waples, Helen Williams, Jane Westmorland, Marcelle King, Marian Adkins, Josephine Berryman, Hazel Beid.<x_0.8945><y_0.857><class_Text>",
+  "elapsed_sec": 2.4873673915863037,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 204,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

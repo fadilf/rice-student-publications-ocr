@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        352.5198857142857,
+        264.48,
+        1289.7116571428571,
+        840.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1329.7042285714285,
+        474.47999999999996,
+        1428.8077714285714,
+        504.48
+      ],
+      "text": "_Blazers_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.35977142857143,
+        841.92,
+        1463.142857142857,
+        1479.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        522.0493714285714,
+        1481.28,
+        1390.766057142857,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.2756571428572,
+        1668.72,
+        462.93840000000006,
+        1775.52
+      ],
+      "text": "Senior Grub Hounds"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        621.1529142857144,
+        2015.52,
+        1226.8940571428573,
+        2083.2
+      ],
+      "text": "_Blazers for Sale; His Honor the President; Grub and Just a Friendly Chat_"
+    }
+  ],
+  "raw_text": "<x_0.2432><y_0.1102><x_0.7236><y_0.35><class_Picture>\n\n<x_0.7441><y_0.1977>_Blazers_<x_0.7949><y_0.2102><class_Caption>\n\n<x_0.2139><y_0.3508><x_0.8125><y_0.6164><class_Picture>\n\n<x_0.3301><y_0.6172><x_0.7754><y_0.8289><class_Picture>\n\n<x_0.2441><y_0.6953>Senior Grub Hounds<x_0.2998><y_0.7398><class_Caption>\n\n<x_0.3809><y_0.8398>_Blazers for Sale; His Honor the President; Grub and Just a Friendly Chat_<x_0.6914><y_0.868><class_Caption>",
+  "elapsed_sec": 0.8793210685253143,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 114,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        483.8711172413793,
+        283.2,
+        1438.4447999999998,
+        1364.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        491.47961379310345,
+        1462.5600000000002,
+        1440.3956965517239,
+        1522.56
+      ],
+      "text": "# DRAMATICS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        127.63740689655172,
+        1798.08,
+        261.07873103448276,
+        1974.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        129.58830344827584,
+        2071.92,
+        1430.8363034482759,
+        2146.7999999999997
+      ],
+      "text": "CAMPANILE 1930"
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.118><x_0.7842><y_0.5687><class_Picture>\n\n<x_0.2988><y_0.6094># DRAMATICS<x_0.7852><y_0.6344><class_Title>\n\n<x_0.1123><y_0.7492><x_0.1807><y_0.8227><class_Picture>\n\n<x_0.1133><y_0.8633>CAMPANILE 1930<x_0.7803><y_0.8945><class_Caption>",
+  "elapsed_sec": 2.2597897946834564,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 169,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

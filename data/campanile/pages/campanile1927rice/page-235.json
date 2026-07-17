@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        218.087043062201,
+        309.35999999999996,
+        1391.3861818181817,
+        721.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        755.2883444976077,
+        841.92,
+        852.4293205741626,
+        877.4399999999999
+      ],
+      "text": "_Trinity_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        214.1857990430622,
+        900.0,
+        1393.336803827751,
+        1134.48
+      ],
+      "text": "Playing a steady and well co-ordinated game, the Trinity Tigers battled the Owls to a standstill October 9. The poor showing of the Owls against a team that had been much trampled by other conference contenders is hard to explain. Rice put over a touchdown without any trouble soon after the game began, but after that she was powerless. Whether it was overconfidence or inexperience no one can say, but a tie score with the Tigers was, to the say the least, disappointing."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        726.6142009569379,
+        1216.8,
+        884.8096459330144,
+        1243.2
+      ],
+      "text": "## St. Edwards"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        212.23517703349285,
+        1274.88,
+        1389.6306220095694,
+        1389.36
+      ],
+      "text": "Hochuli starred on the offense for Rice in the victory over St. Edwards. His good work was equalled by Underwood on defensive play. The Owls’ attack was noticeably stronger than it had appeared in the Trinity game."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        216.13642105263156,
+        1460.64,
+        1391.3861818181817,
+        2060.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        579.9274258373206,
+        2085.12,
+        1018.0371291866029,
+        2107.44
+      ],
+      "text": "**HOCHULI GAINS THROUGH ST. ED'S LINE**"
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1289><x_0.7734><y_0.3008><class_Picture>\n\n<x_0.4473><y_0.3508>_Trinity_<x_0.4971><y_0.3656><class_Section-header>\n\n<x_0.1699><y_0.375>Playing a steady and well co-ordinated game, the Trinity Tigers battled the Owls to a standstill October 9. The poor showing of the Owls against a team that had been much trampled by other conference contenders is hard to explain. Rice put over a touchdown without any trouble soon after the game began, but after that she was powerless. Whether it was overconfidence or inexperience no one can say, but a tie score with the Tigers was, to the say the least, disappointing.<x_0.7744><y_0.4727><class_Text>\n\n<x_0.4326><y_0.507>## St. Edwards<x_0.5137><y_0.518><class_Section-header>\n\n<x_0.1689><y_0.5312>Hochuli starred on the offense for Rice in the victory over St. Edwards. His good work was equalled by Underwood on defensive play. The Owls’ attack was noticeably stronger than it had appeared in the Trinity game.<x_0.7725><y_0.5789><class_Text>\n\n<x_0.1709><y_0.6086><x_0.7734><y_0.8586><class_Picture>\n\n<x_0.3574><y_0.8688>**HOCHULI GAINS THROUGH ST. ED'S LINE**<x_0.582><y_0.8781><class_Caption>",
+  "elapsed_sec": 1.3314719498157501,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 235,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

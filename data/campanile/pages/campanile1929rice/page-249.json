@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        113.34644398051493,
+        268.08,
+        1292.8323729993042,
+        1102.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        233.3437717466945,
+        1141.92,
+        387.68179819067507,
+        1160.6399999999999
+      ],
+      "text": "DA CAMARA"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1022.2042533054974,
+        1140.0,
+        1130.8847599164928,
+        1158.72
+      ],
+      "text": "BARNES"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        530.5078858733472,
+        1192.56,
+        871.5734613778704,
+        1218.72
+      ],
+      "text": "THE TEXAS SERIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        117.0536784968685,
+        1252.5600000000002,
+        1285.2227863604733,
+        1323.84
+      ],
+      "text": "Four games lost by one run is the record of this series. The Longhorns scored the winning run in the ninth inning three times, and in the tenth once."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        115.29762004175365,
+        1331.28,
+        1286.978844815588,
+        1518.72
+      ],
+      "text": "At Austin Cecil Keith made his debut in the Conference by holding the Steers runless for seven innings. Dobbs was performing a similar feat for Texas. In the last of the tenth, an error gave Texas the winning run of a 2-1 victory. The second game was an old-fashioned clubbing bout. A four-run rally gave the Owls a 9-8 lead in the ninth, only to have Texas win out in their half of the inning."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        117.0536784968685,
+        1526.16,
+        1288.9300208768268,
+        1599.36
+      ],
+      "text": "In Houston the ninth inning was again a jinx, and State won two that way-- the first 10-9; and the second, superbly pitched by Ables, 3-2."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        549.6294112734864,
+        1663.1999999999998,
+        850.6958775226166,
+        1689.36
+      ],
+      "text": "THE SMU SERIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        119.00485455810713,
+        1721.28,
+        1290.8811969380656,
+        1904.8799999999999
+      ],
+      "text": "Rice split the series with SMU with two gratifying victories over Redman Hume, the sensational pitching ace of ’27. Cecil Keith pitched both of the Owl victories. His first game was one of the best pitched in the Conference during the ’28 season. Through errors the Owls lost the second game, to which their hitting had entitled them."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        119.00485455810713,
+        1916.16,
+        1290.8811969380656,
+        2028.72
+      ],
+      "text": "In Dallas the Mustangs won the first game from Cliff Tolle, 9-4, by a seven-run rally in the eighth inning. Cecil Keith outpitched Hume in the last game, though Ables was needed to stop the Ponies in the ninth."
+    }
+  ],
+  "raw_text": "<x_0.126><y_0.1117><x_0.7305><y_0.4594><class_Picture>\n\n<x_0.1875><y_0.4758>DA CAMARA<x_0.2666><y_0.4836><class_Caption>\n\n<x_0.5918><y_0.475>BARNES<x_0.6475><y_0.4828><class_Caption>\n\n<x_0.3398><y_0.4969>THE TEXAS SERIES<x_0.5146><y_0.5078><class_Section-header>\n\n<x_0.1279><y_0.5219>Four games lost by one run is the record of this series. The Longhorns scored the winning run in the ninth inning three times, and in the tenth once.<x_0.7266><y_0.5516><class_Text>\n\n<x_0.127><y_0.5547>At Austin Cecil Keith made his debut in the Conference by holding the Steers runless for seven innings. Dobbs was performing a similar feat for Texas. In the last of the tenth, an error gave Texas the winning run of a 2-1 victory. The second game was an old-fashioned clubbing bout. A four-run rally gave the Owls a 9-8 lead in the ninth, only to have Texas win out in their half of the inning.<x_0.7275><y_0.6328><class_Text>\n\n<x_0.1279><y_0.6359>In Houston the ninth inning was again a jinx, and State won two that way-- the first 10-9; and the second, superbly pitched by Ables, 3-2.<x_0.7285><y_0.6664><class_Text>\n\n<x_0.3496><y_0.693>THE SMU SERIES<x_0.5039><y_0.7039><class_Section-header>\n\n<x_0.1289><y_0.7172>Rice split the series with SMU with two gratifying victories over Redman Hume, the sensational pitching ace of ’27. Cecil Keith pitched both of the Owl victories. His first game was one of the best pitched in the Conference during the ’28 season. Through errors the Owls lost the second game, to which their hitting had entitled them.<x_0.7295><y_0.7937><class_Text>\n\n<x_0.1289><y_0.7984>In Dallas the Mustangs won the first game from Cliff Tolle, 9-4, by a seven-run rally in the eighth inning. Cecil Keith outpitched Hume in the last game, though Ables was needed to stop the Ponies in the ninth.<x_0.7295><y_0.8453><class_Text>",
+  "elapsed_sec": 2.0445621609687805,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 249,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

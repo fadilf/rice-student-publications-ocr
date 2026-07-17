@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        510.5139770700637,
+        397.44,
+        1083.862664968153,
+        436.8
+      ],
+      "text": "ST. PAUL'S RICE CLASS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        361.91135796178344,
+        481.92,
+        649.5607847133758,
+        2021.28
+      ],
+      "text": "Emmett Alpha Paul Bushong H. Babcock Zuline Bennett Stella Bass John Beshara P. E. Boucher A. L. Brown Margaret Coghlan William Cason Cullinand Crossland C. L. Carson J. A. Dryden Ben Duggan C. Damiani Jim Dain C. Dowell E. De Prato Loretta Elliott Dell Forgy Ellen Farrar E. B. Godley Frank Goss Ruth Greenhill, Kathleen Gemmer Caroline Gemmer H. D. Giddings Marvyn Hirsch A. Heard Thomas Henry Ernest Heaner Rosalie Hemphill, Roselle Hurley Joy Harris Owen Heywood Jake Henry L. Johnson J. J. King Gene King Allie Kingsland Gessner Lane Brooks Leftwich C. Lawrence Marjorie Lewis J. V. Mills"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        994.3500636942674,
+        480.0,
+        1285.7048050955416,
+        2023.1999999999998
+      ],
+      "text": "Maurice Manley Mary McKenzie Dorothy Matthews C. McMichen R. McKean P. McKean Frances OrR Ray Oates Tannie Lef Olipint Dorothy Porter Myrtle Perkins A. H. Pollard Opal Porter Sara Porter K. T. Rowe Joe Ritter Noel Roach W. Rudersdorf Maude Stockard Mildred Stockard Dudley South Helen South Jean Sproule Walker Shipman Mary Shacklett Lalu Shands L. Scharnberg C. Stoner Bonnie Sammons W. Simpson Eleanor Taylor Roy Taylor H. D. Trussel C. Tadlock C. Tisdale M. Thielepape Banks Upshaw Alfred Uhl Florence Wilson Troy Whitehurst Don Walker Edward Warn J. Watt Norrie West Frank Brogniez Joe Benson"
+    }
+  ],
+  "raw_text": "<x_0.3369><y_0.1656>ST. PAUL'S RICE CLASS<x_0.6309><y_0.182><class_Title>\n\n<x_0.2607><y_0.2008>Emmett Alpha Paul Bushong H. Babcock Zuline Bennett Stella Bass John Beshara P. E. Boucher A. L. Brown Margaret Coghlan William Cason Cullinand Crossland C. L. Carson J. A. Dryden Ben Duggan C. Damiani Jim Dain C. Dowell E. De Prato Loretta Elliott Dell Forgy Ellen Farrar E. B. Godley Frank Goss Ruth Greenhill, Kathleen Gemmer Caroline Gemmer H. D. Giddings Marvyn Hirsch A. Heard Thomas Henry Ernest Heaner Rosalie Hemphill, Roselle Hurley Joy Harris Owen Heywood Jake Henry L. Johnson J. J. King Gene King Allie Kingsland Gessner Lane Brooks Leftwich C. Lawrence Marjorie Lewis J. V. Mills<x_0.4082><y_0.8422><class_Text>\n\n<x_0.585><y_0.2>Maurice Manley Mary McKenzie Dorothy Matthews C. McMichen R. McKean P. McKean Frances OrR Ray Oates Tannie Lef Olipint Dorothy Porter Myrtle Perkins A. H. Pollard Opal Porter Sara Porter K. T. Rowe Joe Ritter Noel Roach W. Rudersdorf Maude Stockard Mildred Stockard Dudley South Helen South Jean Sproule Walker Shipman Mary Shacklett Lalu Shands L. Scharnberg C. Stoner Bonnie Sammons W. Simpson Eleanor Taylor Roy Taylor H. D. Trussel C. Tadlock C. Tisdale M. Thielepape Banks Upshaw Alfred Uhl Florence Wilson Troy Whitehurst Don Walker Edward Warn J. Watt Norrie West Frank Brogniez Joe Benson<x_0.7344><y_0.843><class_Text>",
+  "elapsed_sec": 1.5674493312835693,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 189,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

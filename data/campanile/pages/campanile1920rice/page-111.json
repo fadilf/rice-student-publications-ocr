@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.97748338192417,
+        373.2,
+        823.1122285714287,
+        2130.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        908.7272116618076,
+        573.84,
+        1089.7083148688046,
+        613.2
+      ],
+      "text": "K. LEE<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1171.617865889213,
+        571.9200000000001,
+        1358.2546285714284,
+        614.88
+      ],
+      "text": "T. L. OLIPHINT<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1070.5960862973761,
+        712.56,
+        1243.9713026239067,
+        751.9200000000001
+      ],
+      "text": "J. B. LEFTWICH<br> Dixie, Okla."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        910.6774390670554,
+        870.0,
+        1091.6585422740525,
+        909.36
+      ],
+      "text": "M. LEONARD<br> Houston,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1167.717411078717,
+        868.08,
+        1360.2048559766763,
+        911.28
+      ],
+      "text": "A. LEVIN<br> Houston,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1072.546313702624,
+        1008.72,
+        1215.3029597667637,
+        1046.16
+      ],
+      "text": "H. J. LIEB<br> Houston, taxes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        908.7272116618076,
+        1164.48,
+        1148.8002052478132,
+        1205.52
+      ],
+      "text": "M. L. LICHTENSTEIN<br> Corpus Christi, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1173.5680932944606,
+        1166.16,
+        1361.9600606413994,
+        1207.44
+      ],
+      "text": "S. A. McCARTHY<br> Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1049.7286530612246,
+        1304.8799999999999,
+        1238.315643148688,
+        1344.48
+      ],
+      "text": "W. K. McCASKILL<br> Coleman, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        910.6774390670554,
+        1462.5600000000002,
+        1118.1816349854228,
+        1501.92
+      ],
+      "text": "E. H. McCOLOUGH<br> Houston, Txas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        908.7272116618076,
+        1893.8400000000001,
+        1122.0820897959184,
+        1935.1200000000001
+      ],
+      "text": "V. H. McFARLAND<br> Eagle Pass, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1169.667638483965,
+        1891.92,
+        1348.6985142857145,
+        1933.2
+      ],
+      "text": "G. A. McGEE<br> Abilene, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1555><x_0.5098><y_0.8875><class_Picture>\n\n<x_0.5537><y_0.2391>K. LEE<br> Houston, Texas<x_0.6465><y_0.2555><class_Text>\n\n<x_0.6885><y_0.2383>T. L. OLIPHINT<br> Houston, Texas<x_0.7842><y_0.2562><class_Text>\n\n<x_0.6367><y_0.2969>J. B. LEFTWICH<br> Dixie, Okla.<x_0.7256><y_0.3133><class_Text>\n\n<x_0.5547><y_0.3625>M. LEONARD<br> Houston,<x_0.6475><y_0.3789><class_Text>\n\n<x_0.6865><y_0.3617>A. LEVIN<br> Houston,Texas<x_0.7852><y_0.3797><class_Text>\n\n<x_0.6377><y_0.4203>H. J. LIEB<br> Houston, taxes<x_0.7109><y_0.4359><class_Text>\n\n<x_0.5537><y_0.4852>M. L. LICHTENSTEIN<br> Corpus Christi, Texas<x_0.6768><y_0.5023><class_Text>\n\n<x_0.6895><y_0.4859>S. A. McCARTHY<br> Galveston, Texas<x_0.7861><y_0.5031><class_Text>\n\n<x_0.626><y_0.5437>W. K. McCASKILL<br> Coleman, Texas<x_0.7227><y_0.5602><class_Text>\n\n<x_0.5547><y_0.6094>E. H. McCOLOUGH<br> Houston, Txas<x_0.6611><y_0.6258><class_Text>\n\n<x_0.5537><y_0.7891>V. H. McFARLAND<br> Eagle Pass, Texas<x_0.6631><y_0.8063><class_Text>\n\n<x_0.6875><y_0.7883>G. A. McGEE<br> Abilene, Texas<x_0.7793><y_0.8055><class_Text>",
+  "elapsed_sec": 1.0493001341819763,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 111,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

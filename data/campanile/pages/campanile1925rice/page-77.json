@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        430.94991783937456,
+        138.72,
+        927.8617108742003,
+        187.44
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.1491047619047,
+        298.08,
+        929.8119141435677,
+        331.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        89.85936602700781,
+        421.92,
+        562.1985978678039,
+        1012.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        790.7624210376688,
+        420.0,
+        1263.1016528784648,
+        1014.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        84.2037765458422,
+        1055.52,
+        482.2402638237384,
+        1119.36
+      ],
+      "text": "Jeremiah Schmidt New Braunfels, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        84.2037765458422,
+        1126.8,
+        556.5430083866382,
+        1201.92
+      ],
+      "text": "Candidate for B.A. degree; Architectural Society; Archi-Arts Ball Committee."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        840.297584079602,
+        1053.84,
+        1221.1722825870647,
+        1117.44
+      ],
+      "text": "Rodney Albert Schmidt Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        794.6628275764037,
+        1125.12,
+        1267.0020594171997,
+        1177.44
+      ],
+      "text": "Candidate for B. A. degree; Chemical Society."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        88.1041830845771,
+        1359.3600000000001,
+        558.4932116560057,
+        1948.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        788.8122177683013,
+        1364.8799999999999,
+        1259.3962666666666,
+        1955.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        97.66017910447762,
+        1987.4399999999998,
+        543.2816261549397,
+        2051.28
+      ],
+      "text": "Mildred Sophie Schweikart Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        82.25357327647477,
+        2056.8,
+        554.5928051172708,
+        2111.28
+      ],
+      "text": "Candidate for B.a. degree; Y.W.C.A. '21-'25; E.B.L.S. '21~'25."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        838.3473808102345,
+        1985.52,
+        1215.516693105899,
+        2049.36
+      ],
+      "text": "Harry Austine Shaffer Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        792.7126243070363,
+        2058.72,
+        1265.0518561478323,
+        2137.44
+      ],
+      "text": "Candidate for B. a. degree; Cramner Club '22-'25; e.B.L.s. '23-'25; y.w. C.A. ' 22-'2."
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.0578># COMPANIES<x_0.5527><y_0.0781><class_Caption>\n\n<x_0.2939><y_0.1242><x_0.5537><y_0.1383><class_Picture>\n\n<x_0.123><y_0.1758><x_0.3652><y_0.4219><class_Picture>\n\n<x_0.4824><y_0.175><x_0.7246><y_0.4227><class_Picture>\n\n<x_0.1201><y_0.4398>Jeremiah Schmidt New Braunfels, Texas<x_0.3242><y_0.4664><class_Caption>\n\n<x_0.1201><y_0.4695>Candidate for B.A. degree; Architectural Society; Archi-Arts Ball Committee.<x_0.3623><y_0.5008><class_Caption>\n\n<x_0.5078><y_0.4391>Rodney Albert Schmidt Houston, Texas<x_0.7031><y_0.4656><class_Caption>\n\n<x_0.4844><y_0.4688>Candidate for B. A. degree; Chemical Society.<x_0.7266><y_0.4906><class_Caption>\n\n<x_0.1221><y_0.5664><x_0.3633><y_0.8117><class_Picture>\n\n<x_0.4814><y_0.5687><x_0.7227><y_0.8148><class_Picture>\n\n<x_0.127><y_0.8281>Mildred Sophie Schweikart Houston, Texas<x_0.3555><y_0.8547><class_Caption>\n\n<x_0.1191><y_0.857>Candidate for B.a. degree; Y.W.C.A. '21-'25; E.B.L.S. '21~'25.<x_0.3613><y_0.8797><class_Caption>\n\n<x_0.5068><y_0.8273>Harry Austine Shaffer Houston, Texas<x_0.7002><y_0.8539><class_Caption>\n\n<x_0.4834><y_0.8578>Candidate for B. a. degree; Cramner Club '22-'25; e.B.L.s. '23-'25; y.w. C.A. ' 22-'2.<x_0.7256><y_0.8906><class_Caption>",
+  "elapsed_sec": 2.9788574874401093,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 77,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

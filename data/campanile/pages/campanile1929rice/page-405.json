@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        745.9177230340988,
+        433.2,
+        858.3054641614475,
+        596.16
+      ],
+      "text": "THE POLO CLUB."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        216.17342240779405,
+        208.07999999999998,
+        658.3099178844816,
+        800.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        944.1572108559498,
+        202.56,
+        1390.0009408489911,
+        802.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        580.06775782881,
+        860.64,
+        1022.2042533054974,
+        1449.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.8566012526096,
+        1511.2800000000002,
+        652.4563897007654,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        934.5964481558804,
+        1509.3600000000001,
+        1380.4401781489212,
+        2100.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        292.4644064022268,
+        1066.8,
+        479.1919554627696,
+        1094.8799999999999
+      ],
+      "text": "_The Members_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.56383576896312,
+        1125.12,
+        519.1910647181629,
+        1230.0
+      ],
+      "text": "Will Scott Richter\nJ. C. McNeill, III\nTom E. Daley"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1128.9335838552538,
+        1068.72,
+        1294.588431454419,
+        1102.56
+      ],
+      "text": "_The Pledges_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.105714683368,
+        1126.8,
+        1323.2707195546275,
+        1192.56
+      ],
+      "text": "J. Edwin Gragg\nLarry Hamilton"
+    }
+  ],
+  "raw_text": "<x_0.4502><y_0.1805>THE POLO CLUB.<x_0.5078><y_0.2484><class_Caption>\n\n<x_0.1787><y_0.0867><x_0.4053><y_0.3336><class_Picture>\n\n<x_0.5518><y_0.0844><x_0.7803><y_0.3344><class_Picture>\n\n<x_0.3652><y_0.3586><x_0.5918><y_0.6039><class_Picture>\n\n<x_0.1729><y_0.6297><x_0.4023><y_0.8758><class_Picture>\n\n<x_0.5469><y_0.6289><x_0.7754><y_0.875><class_Picture>\n\n<x_0.2178><y_0.4445>_The Members_<x_0.3135><y_0.4562><class_Caption>\n\n<x_0.1748><y_0.4688>Will Scott Richter\nJ. C. McNeill, III\nTom E. Daley<x_0.334><y_0.5125><class_Caption>\n\n<x_0.6465><y_0.4453>_The Pledges_<x_0.7314><y_0.4594><class_Caption>\n\n<x_0.6143><y_0.4695>J. Edwin Gragg\nLarry Hamilton<x_0.7461><y_0.4969><class_Caption>",
+  "elapsed_sec": 1.8642094433307648,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 405,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

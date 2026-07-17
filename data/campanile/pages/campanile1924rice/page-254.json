@@ -1,0 +1,119 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.37608553100503,
+        581.592,
+        511.2257208838204,
+        1105.632
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        561.4310796863863,
+        587.928,
+        1565.1091501069138,
+        668.184
+      ],
+      "text": "basketeers took one game from the Baylor Bears, one from the Texas Aggies and one from Arkansas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        559.500104347826,
+        674.52,
+        1567.2546782608695,
+        973.6320000000001
+      ],
+      "text": "If the true Rice spirit, which is admired and compli-mented by all of the colleges in the Conference, was ever demonstrated, it was during the basketball and football seasons. Especially was this spirit great when the students were all keyed up for a brilliant basketball season after a disastrous football melee, only to see one victory after another snatched from their hands."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        563.576607840342,
+        983.9279999999999,
+        1569.4002064148253,
+        1109.592
+      ],
+      "text": "There can be no albis, no apologies, or no \"if we had had that or that,\" for the Owl basketball squad did all they could do for \"Rice's Honor, and Glory,\" and the whole"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.5216136849608,
+        1115.928,
+        1236.1996841054881,
+        1173.48
+      ],
+      "text": "Institute is proud of the team and proud of the fact that they"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.5216136849608,
+        1181.9279999999999,
+        414.89150677120455,
+        1216.7759999999998
+      ],
+      "text": "go to Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.37608553100503,
+        1223.112,
+        1238.345212259444,
+        1388.112
+      ],
+      "text": "The past season has been a lesson in many respects. First, a person must not count chickens until they are hatched, and second, to have a winning team of any sort there must be a wealth of material to work with."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.37608553100503,
+        1398.408,
+        1240.2761875980043,
+        1608.816
+      ],
+      "text": "Therefore it is every student’s duty to sell Rice to industrious high school athletes. Then in later years it will be still greater joy to read of the success and the achievements of the different teams wearing the Gray and Blue jersey and the much honored \"R.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        634.808142551675,
+        1619.1119999999999,
+        1146.087501639344,
+        2008.776
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.2203><x_0.3164><y_0.4188><class_Picture>\n\n<x_0.3398><y_0.2227>basketeers took one game from the Baylor Bears, one from the Texas Aggies and one from Arkansas.<x_0.8076><y_0.2531><class_Text>\n\n<x_0.3389><y_0.2555>If the true Rice spirit, which is admired and compli-mented by all of the colleges in the Conference, was ever demonstrated, it was during the basketball and football seasons. Especially was this spirit great when the students were all keyed up for a brilliant basketball season after a disastrous football melee, only to see one victory after another snatched from their hands.<x_0.8086><y_0.3688><class_Text>\n\n<x_0.3408><y_0.3727>There can be no albis, no apologies, or no \"if we had had that or that,\" for the Owl basketball squad did all they could do for \"Rice's Honor, and Glory,\" and the whole<x_0.8096><y_0.4203><class_Text>\n\n<x_0.1865><y_0.4227>Institute is proud of the team and proud of the fact that they<x_0.6543><y_0.4445><class_Text>\n\n<x_0.1865><y_0.4477>go to Rice.<x_0.2715><y_0.4609><class_Text>\n\n<x_0.1855><y_0.4633>The past season has been a lesson in many respects. First, a person must not count chickens until they are hatched, and second, to have a winning team of any sort there must be a wealth of material to work with.<x_0.6553><y_0.5258><class_Text>\n\n<x_0.1855><y_0.5297>Therefore it is every student’s duty to sell Rice to industrious high school athletes. Then in later years it will be still greater joy to read of the success and the achievements of the different teams wearing the Gray and Blue jersey and the much honored \"R.\"<x_0.6562><y_0.6094><class_Text>\n\n<x_0.374><y_0.6133><x_0.6123><y_0.7609><class_Picture>",
+  "elapsed_sec": 6.13319730758667,
+  "image_size": [
+    1809,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 254,
+  "render_size": [
+    1809,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

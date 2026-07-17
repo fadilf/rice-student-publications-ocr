@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        270.0,
+        656.5066807875086,
+        420.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        804.9728727766462,
+        290.64,
+        982.117816700611,
+        412.56
+      ],
+      "text": "Co-ed Sports"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1134.680973251867,
+        268.08,
+        1481.3622126272912,
+        418.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        309.63034786150706,
+        480.0,
+        1485.2640836388325,
+        1074.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        713.6690911065853,
+        1104.48,
+        1071.6657564154787,
+        1121.28
+      ],
+      "text": "ASHCRAFT AND GIRLS TUMBERS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        814.5324567549219,
+        1207.44,
+        957.5360293279023,
+        1239.36
+      ],
+      "text": "_Gym Class_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        1265.52,
+        1483.3131481330618,
+        1535.52
+      ],
+      "text": "Continuing the class started last year under the direction of Coach Franklin D. Ashcraft, the girls gym class met early this year. Meetings were held in the Field House twice a week, on Tuesdays and Thursdays, and instruction was given by Coach Ashcraft in tumbling, indoor baseball, setting up exercises, and occasionally hurdling. The tumbling classes aroused by far the most interest among the girls, and the results attained were excellent. According to Coach Ashcraft the girls’ class far excelled the boys’ in both grace and aptitude."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        850.8198571622538,
+        1561.92,
+        940.3677968771216,
+        1588.08
+      ],
+      "text": "_Tennis_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        382.010055125594,
+        1713.84,
+        700.2076361167684,
+        2010.0
+      ],
+      "text": "_The Girls'Tennis team, one of the oldest and most popular of the girls’ clubs on the campus af- fords another outlet for feminine energies. Last year a tennis tourna- ment was held in April. Miss Mary Louise Fitch_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1088.8339888662592,
+        1700.64,
+        1408.9825053632044,
+        2028.72
+      ],
+      "text": "_was winner of the trophy offered the singles cham- pion and with Miss Courtney Booth, bore off the doubles cup as well. The tourney was held a- gain in April of this year. The trophies pre- sented were silver loving cups._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        734.5441010183299,
+        1644.48,
+        1054.692617515275,
+        2040.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        852.5756991174472,
+        2068.08,
+        930.808212898846,
+        2083.2
+      ],
+      "text": "ACTION"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1125><x_0.3936><y_0.175><class_Picture>\n\n<x_0.4697><y_0.1211>Co-ed Sports<x_0.5605><y_0.1719><class_Caption>\n\n<x_0.6387><y_0.1117><x_0.8164><y_0.1742><class_Picture>\n\n<x_0.2158><y_0.2><x_0.8184><y_0.4477><class_Picture>\n\n<x_0.4229><y_0.4602>ASHCRAFT AND GIRLS TUMBERS<x_0.6064><y_0.4672><class_Caption>\n\n<x_0.4746><y_0.5031>_Gym Class_<x_0.5479><y_0.5164><class_Section-header>\n\n<x_0.2129><y_0.5273>Continuing the class started last year under the direction of Coach Franklin D. Ashcraft, the girls gym class met early this year. Meetings were held in the Field House twice a week, on Tuesdays and Thursdays, and instruction was given by Coach Ashcraft in tumbling, indoor baseball, setting up exercises, and occasionally hurdling. The tumbling classes aroused by far the most interest among the girls, and the results attained were excellent. According to Coach Ashcraft the girls’ class far excelled the boys’ in both grace and aptitude.<x_0.8174><y_0.6398><class_Text>\n\n<x_0.4932><y_0.6508>_Tennis_<x_0.5391><y_0.6617><class_Section-header>\n\n<x_0.2529><y_0.7141>_The Girls'Tennis team, one of the oldest and most popular of the girls’ clubs on the campus af- fords another outlet for feminine energies. Last year a tennis tourna- ment was held in April. Miss Mary Louise Fitch_<x_0.416><y_0.8375><class_Text>\n\n<x_0.6152><y_0.7086>_was winner of the trophy offered the singles cham- pion and with Miss Courtney Booth, bore off the doubles cup as well. The tourney was held a- gain in April of this year. The trophies pre- sented were silver loving cups._<x_0.7793><y_0.8453><class_Text>\n\n<x_0.4336><y_0.6852><x_0.5977><y_0.85><class_Picture>\n\n<x_0.4941><y_0.8617>ACTION<x_0.5342><y_0.868><class_Page-footer>",
+  "elapsed_sec": 1.3845356702804565,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 282,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

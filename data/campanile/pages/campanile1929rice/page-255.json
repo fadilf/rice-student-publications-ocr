@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        96.17609464161448,
+        298.08,
+        1266.101260960334,
+        986.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        462.0216061238692,
+        1036.8,
+        947.8644453723033,
+        1066.8
+      ],
+      "text": "WILLIAM \"_BILL_\" SMILEY, _Coach_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        101.83450521920666,
+        1089.3600000000001,
+        1271.7596715379261,
+        1200.0
+      ],
+      "text": "The '28 tennis team was ably coached by \"Bill\" Smiley who, with football and track letters to his credit, has now added another laurel to his long list of accomplishments."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        99.88332915796799,
+        1207.44,
+        1273.710847599165,
+        1471.9199999999998
+      ],
+      "text": "Three letter men, Captain Barr, Sloan, and Beckenbach will be lost through graduation and their absence will he keenly felt, although they leave behind a fine precedent of sportsmanship and fighting spirit as a heritage to the '29 team. Barr played an unusual game, chopping and slicing his ground strokes almost exclusive- ly. His ability to bring his slices off hard to the corners and to keep his chops fast and low made a strong match-winning game out of what is usually a defensive type play."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        101.83450521920666,
+        1481.28,
+        1271.7596715379261,
+        1550.64
+      ],
+      "text": "Sloan displayed excellent form on forehand and backhand drives; his service was a hard American twist and his volleying was good, though at times erratic."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        101.83450521920666,
+        1558.08,
+        1275.6620236604035,
+        1708.08
+      ],
+      "text": "Beckenbach played a hard game, making apparently impossible returns. His ser vice was a tricky reverse twist admirably suited to doubles play. He looped his drives slightly, making them difficult to volley. His overhead strokes were especially reliable in the tension of a hard fought match."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        103.78568128044537,
+        1715.52,
+        1277.613199721642,
+        1901.28
+      ],
+      "text": "Morris Appell, captain-elect of the '29 Team, played in the number one position, a post he has filled in each of the two years he has been out for tennis. His ground strokes were almost flat drives, hit with little back swing, and accurate but not hard. His steadiness, his coolness, his strategy and his control will give confidence to a new team of men in '29, and he will make an ideal captain."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        103.78568128044537,
+        1910.64,
+        1279.3692581767573,
+        2053.2000000000003
+      ],
+      "text": "Longcope, Buhler, and Schwarz also saw some varsity service. The only one of this trio to return next year will be Schwarz, who should make a valnable man. He played an excellent overhead game; hampered only by inconsistency in his ground strokes."
+    }
+  ],
+  "raw_text": "<x_0.1172><y_0.1242><x_0.7168><y_0.4109><class_Picture>\n\n<x_0.3047><y_0.432>WILLIAM \"_BILL_\" SMILEY, _Coach_<x_0.5537><y_0.4445><class_Section-header>\n\n<x_0.1201><y_0.4539>The '28 tennis team was ably coached by \"Bill\" Smiley who, with football and track letters to his credit, has now added another laurel to his long list of accomplishments.<x_0.7197><y_0.5><class_Text>\n\n<x_0.1191><y_0.5031>Three letter men, Captain Barr, Sloan, and Beckenbach will be lost through graduation and their absence will he keenly felt, although they leave behind a fine precedent of sportsmanship and fighting spirit as a heritage to the '29 team. Barr played an unusual game, chopping and slicing his ground strokes almost exclusive- ly. His ability to bring his slices off hard to the corners and to keep his chops fast and low made a strong match-winning game out of what is usually a defensive type play.<x_0.7207><y_0.6133><class_Text>\n\n<x_0.1201><y_0.6172>Sloan displayed excellent form on forehand and backhand drives; his service was a hard American twist and his volleying was good, though at times erratic.<x_0.7197><y_0.6461><class_Text>\n\n<x_0.1201><y_0.6492>Beckenbach played a hard game, making apparently impossible returns. His ser vice was a tricky reverse twist admirably suited to doubles play. He looped his drives slightly, making them difficult to volley. His overhead strokes were especially reliable in the tension of a hard fought match.<x_0.7217><y_0.7117><class_Text>\n\n<x_0.1211><y_0.7148>Morris Appell, captain-elect of the '29 Team, played in the number one position, a post he has filled in each of the two years he has been out for tennis. His ground strokes were almost flat drives, hit with little back swing, and accurate but not hard. His steadiness, his coolness, his strategy and his control will give confidence to a new team of men in '29, and he will make an ideal captain.<x_0.7227><y_0.7922><class_Text>\n\n<x_0.1211><y_0.7961>Longcope, Buhler, and Schwarz also saw some varsity service. The only one of this trio to return next year will be Schwarz, who should make a valnable man. He played an excellent overhead game; hampered only by inconsistency in his ground strokes.<x_0.7236><y_0.8555><class_Text>",
+  "elapsed_sec": 2.0445621609687805,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 255,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

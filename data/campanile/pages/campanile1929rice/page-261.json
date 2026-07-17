@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        641.1395685455811,
+        1893.8400000000001,
+        915.4749227557412,
+        2019.3600000000001
+      ],
+      "text": "**TRACK**\n1928"
+    }
+  ],
+  "raw_text": "<x_0.3965><y_0.7891>**TRACK**\n1928<x_0.5371><y_0.8414><class_Text>",
+  "elapsed_sec": 2.289494812488556,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 261,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

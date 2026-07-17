@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        795.4132887983707,
+        279.36,
+        989.9215587236931,
+        405.12
+      ],
+      "text": "The Season"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        266.15999999999997,
+        652.6048097759674,
+        414.47999999999996
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1130.779102240326,
+        264.48,
+        1479.411277121521,
+        412.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        470.64,
+        1481.3622126272912,
+        1029.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        833.6516247114732,
+        1046.16,
+        949.7322873048201,
+        1066.8
+      ],
+      "text": "THE FIELD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        1175.52,
+        1483.3131481330618,
+        1291.92
+      ],
+      "text": "With a large squad working out faithfully and gaining much from consistent practice, the chances for a good showing in 1926 Conference track competition seemed splendid indeed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.0216993890021,
+        1295.52,
+        1485.2640836388325,
+        1410.0
+      ],
+      "text": "But when the February examinations had passed on, so had our fine track squad --that is, the greater bulk of it--and all the pains of the coach and the training of the men who failed in their class work went for naught."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        1413.84,
+        1485.2640836388325,
+        1490.6399999999999
+      ],
+      "text": "Nevertheless, there were a few men left who had worked as faithfully at their studies as they had at becoming better athletes, and it was up to this mere handful and the"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        734.5441010183299,
+        1629.36,
+        1050.7907465037338,
+        2047.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        831.7006892057027,
+        2073.84,
+        957.5360293279023,
+        2098.08
+      ],
+      "text": "HJERTBERG"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        378.30327766463,
+        1725.12,
+        700.2076361167684,
+        1955.52
+      ],
+      "text": "_Coach Ernie W. Hjert-berg is a man who firmly believes in the philosophy of actions speaking louder than words, and has always been loath to discuss the merits or de_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1085.1272114052952,
+        1723.1999999999998,
+        1407.0315698574339,
+        1953.8400000000001
+      ],
+      "text": "_merits of his squad. He has aroused more interest in track than ever before at Rice, and is rightfully regarded here and elsewhere as the \"Swedish Wonder Coach.\"_"
+    }
+  ],
+  "raw_text": "<x_0.4648><y_0.1164>The Season<x_0.5645><y_0.1688><class_Title>\n\n<x_0.2139><y_0.1109><x_0.3916><y_0.1727><class_Picture>\n\n<x_0.6367><y_0.1102><x_0.8154><y_0.1719><class_Picture>\n\n<x_0.2148><y_0.1961><x_0.8164><y_0.4289><class_Picture>\n\n<x_0.4844><y_0.4359>THE FIELD<x_0.5439><y_0.4445><class_Caption>\n\n<x_0.2129><y_0.4898>With a large squad working out faithfully and gaining much from consistent practice, the chances for a good showing in 1926 Conference track competition seemed splendid indeed.<x_0.8174><y_0.5383><class_Text>\n\n<x_0.2119><y_0.5398>But when the February examinations had passed on, so had our fine track squad --that is, the greater bulk of it--and all the pains of the coach and the training of the men who failed in their class work went for naught.<x_0.8184><y_0.5875><class_Text>\n\n<x_0.2129><y_0.5891>Nevertheless, there were a few men left who had worked as faithfully at their studies as they had at becoming better athletes, and it was up to this mere handful and the<x_0.8184><y_0.6211><class_Text>\n\n<x_0.4336><y_0.6789><x_0.5957><y_0.8531><class_Picture>\n\n<x_0.4834><y_0.8641>HJERTBERG<x_0.5479><y_0.8742><class_Caption>\n\n<x_0.251><y_0.7188>_Coach Ernie W. Hjert-berg is a man who firmly believes in the philosophy of actions speaking louder than words, and has always been loath to discuss the merits or de_<x_0.416><y_0.8148><class_Caption>\n\n<x_0.6133><y_0.718>_merits of his squad. He has aroused more interest in track than ever before at Rice, and is rightfully regarded here and elsewhere as the \"Swedish Wonder Coach.\"_<x_0.7783><y_0.8141><class_Caption>",
+  "elapsed_sec": 1.1902114152908325,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 260,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

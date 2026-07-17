@@ -1,0 +1,160 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        455.90828510938604,
+        525.624,
+        1235.6161750176427,
+        606.936
+      ],
+      "text": "Sophomore Class Officers"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        730.4976429075512,
+        709.06,
+        957.0928722653493,
+        737.374
+      ],
+      "text": "FIRST TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        346.34791813690896,
+        786.5,
+        832.3868172194777,
+        824.2520000000001
+      ],
+      "text": "John Allan Jameson, President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        482.6591107974594,
+        867.8119999999999,
+        1147.2991107974592,
+        905.564
+      ],
+      "text": "Mary Elizabeth Northup, Vice President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        617.2000282286521,
+        949.124,
+        1302.8866337332393,
+        988.812
+      ],
+      "text": "Walter Nelson Barnes, Secretary-Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        699.8128722653493,
+        1109.8120000000001,
+        966.7310374029641,
+        1138.126
+      ],
+      "text": "SECOND TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        342.4139731827805,
+        1187.252,
+        826.485899788285,
+        1223.31
+      ],
+      "text": "John Allan Jameson, _President_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        478.92186309103744,
+        1268.564,
+        995.645532815808,
+        1302.686
+      ],
+      "text": "Roy Limuel Webb, _Vice President_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        609.5288355681016,
+        1349.876,
+        1295.2154410726887,
+        1387.6280000000002
+      ],
+      "text": "Walter Nelson Barnes, _Secretary-Treasurer_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        711.2213126323219,
+        1510.5639999999999,
+        951.388652081863,
+        1537.184
+      ],
+      "text": "THIRD TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        336.7097529992943,
+        1588.004,
+        872.7097529992942,
+        1624.0620000000001
+      ],
+      "text": "Travis Houston Calvin, _President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        471.25067043048693,
+        1669.316,
+        1135.8906704304868,
+        1703.4379999999999
+      ],
+      "text": "Mary Elizabeth Northup,, _Vice President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        605.5948906139731,
+        1767.8100000000002,
+        1193.5229640084685,
+        1803.626
+      ],
+      "text": "MARGARET Lester, Secretary-Treasurerer"
+    }
+  ],
+  "raw_text": "<x_0.3057><y_0.2172>Sophomore Class Officers<x_0.7021><y_0.2508><class_Section-header>\n\n<x_0.4453><y_0.293>FIRST TERM<x_0.5605><y_0.3047><class_Section-header>\n\n<x_0.25><y_0.325>John Allan Jameson, President<x_0.4971><y_0.3406><class_Text>\n\n<x_0.3193><y_0.3586>Mary Elizabeth Northup, Vice President<x_0.6572><y_0.3742><class_Text>\n\n<x_0.3877><y_0.3922>Walter Nelson Barnes, Secretary-Treasurer<x_0.7363><y_0.4086><class_Text>\n\n<x_0.4297><y_0.4586>SECOND TERM<x_0.5654><y_0.4703><class_Section-header>\n\n<x_0.248><y_0.4906>John Allan Jameson, _President_<x_0.4941><y_0.5055><class_Text>\n\n<x_0.3174><y_0.5242>Roy Limuel Webb, _Vice President_<x_0.5801><y_0.5383><class_Text>\n\n<x_0.3838><y_0.5578>Walter Nelson Barnes, _Secretary-Treasurer_<x_0.7324><y_0.5734><class_Text>\n\n<x_0.4355><y_0.6242>THIRD TERM<x_0.5576><y_0.6352><class_Section-header>\n\n<x_0.2451><y_0.6562>Travis Houston Calvin, _President<x_0.5176><y_0.6711><class_Text>\n\n<x_0.3135><y_0.6898>Mary Elizabeth Northup,, _Vice President<x_0.6514><y_0.7039><class_Text>\n\n<x_0.3818><y_0.7305>MARGARET Lester, Secretary-Treasurerer<x_0.6807><y_0.7453><class_Text>",
+  "elapsed_sec": 4.93543553352356,
+  "image_size": [
+    1675,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 94,
+  "render_size": [
+    1675,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.74",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

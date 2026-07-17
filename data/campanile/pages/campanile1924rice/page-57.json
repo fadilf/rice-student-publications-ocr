@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.4906913756237,
+        264.48,
+        872.6421325730578,
+        466.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        948.9269850320742,
+        254.88,
+        1402.343857448325,
+        881.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.78375481111902,
+        855.12,
+        666.8096022808269,
+        1483.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        946.975965787598,
+        1458.72,
+        1404.2948766928012,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        318.1624632929437,
+        588.72,
+        737.4364989308625,
+        654.48
+      ],
+      "text": "# PAUL CASWALL CREEKMORE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.73477405559512,
+        674.88,
+        703.0985602280826,
+        703.1999999999999
+      ],
+      "text": "Candidate for B.A. degree; Les Hiboux."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        891.7621211689237,
+        1111.92,
+        1280.4051546685673,
+        1179.36
+      ],
+      "text": "BEVERLY SMITH DARNALL Franklin, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.87239914469,
+        1200.0,
+        1099.3505687811833,
+        1228.0800000000002
+      ],
+      "text": "Candidate for B.S. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.4514212401995,
+        1608.72,
+        701.1475409836065,
+        1676.16
+      ],
+      "text": "MARIE LONGINO DAVIS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.73477405559512,
+        1695.1200000000001,
+        847.8641881682112,
+        1884.48
+      ],
+      "text": "Candidate for B. A. degree; Class Vice-President '22-'23; P.A.L.S. '21-'24; Treasurer '23-'24; Y.W. C.A. '21 '24; Cabinet '22-\"24; Honor Council '22- '23; Assistant in English '22-''23; Sharpe Scholar '23-''24; Business Manager Co-ed Thresher; Senior Banquet Committee; Y. W. Play '24; May Fete '22-23; Queen '24."
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1102><x_0.5254><y_0.1945><class_Picture>\n\n<x_0.5645><y_0.1062><x_0.7969><y_0.3672><class_Picture>\n\n<x_0.1836><y_0.3563><x_0.4199><y_0.618><class_Picture>\n\n<x_0.5635><y_0.6078><x_0.7979><y_0.8617><class_Picture>\n\n<x_0.2412><y_0.2453># PAUL CASWALL CREEKMORE Houston, Texas<x_0.4561><y_0.2727><class_Caption>\n\n<x_0.1846><y_0.2812>Candidate for B.A. degree; Les Hiboux.<x_0.4385><y_0.293><class_Caption>\n\n<x_0.5352><y_0.4633>BEVERLY SMITH DARNALL Franklin, Louisiana<x_0.7344><y_0.4914><class_Caption>\n\n<x_0.4717><y_0.5>Candidate for B.S. degree.<x_0.6416><y_0.5117><class_Caption>\n\n<x_0.2598><y_0.6703>MARIE LONGINO DAVIS Houston, Texas<x_0.4375><y_0.6984><class_Caption>\n\n<x_0.1846><y_0.7063>Candidate for B. A. degree; Class Vice-President '22-'23; P.A.L.S. '21-'24; Treasurer '23-'24; Y.W. C.A. '21 '24; Cabinet '22-\"24; Honor Council '22- '23; Assistant in English '22-''23; Sharpe Scholar '23-''24; Business Manager Co-ed Thresher; Senior Banquet Committee; Y. W. Play '24; May Fete '22-23; Queen '24.<x_0.5127><y_0.7852><class_Caption>",
+  "elapsed_sec": 1.633929193019867,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 57,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

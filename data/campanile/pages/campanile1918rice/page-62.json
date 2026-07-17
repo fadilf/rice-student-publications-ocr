@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        767.8792140548137,
+        339.36,
+        1345.030188615601,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        308.92813492621224,
+        1260.0,
+        884.1286161630358,
+        2066.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        327.84792016865777,
+        530.64,
+        667.038709205903,
+        549.36
+      ],
+      "text": "# RALPH KINNAN ROTHROCK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        480.3764981026002,
+        555.12,
+        516.4606245959241,
+        568.08
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        409.76863977512295,
+        588.72,
+        586.873433591005,
+        609.36
+      ],
+      "text": "**Mercedes, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.0271482782853,
+        628.0799999999999,
+        693.5654184118061,
+        725.52
+      ],
+      "text": "Art Department, Campanile; Owl Literary Society, Treasurer '17, President '18; Architectural Society; Engineering Society."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.0271482782853,
+        781.92,
+        695.5159117357695,
+        956.16
+      ],
+      "text": "You have just seen the reason for his nickname, \"Riggy\"; far-famed for his beauty. A little slow at the comprehension of soft words of love, but very active in a thunder-storm. The best nature in the world, spread all over his face."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        975.6067530569221,
+        1462.5600000000002,
+        1314.6024927617707,
+        1481.28
+      ],
+      "text": "# ELSBETH THOMPSON ROWE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.940281658468,
+        1486.8000000000002,
+        1165.9749014757554,
+        1500.0
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1063.1839033028812,
+        1520.64,
+        1230.7312798313421,
+        1541.28
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        954.5414251581167,
+        1560.0,
+        1339.3737579761068,
+        1680.0
+      ],
+      "text": "Associate Editor, Campanile; Class Vice President '15, '17, president '16; Honor Council '14-'15; Thresher Staff '16-'17; Elizabeth Baldwin Literary Society, President '17-'18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        956.4919184820801,
+        1740.0,
+        1341.3242513000703,
+        1863.84
+      ],
+      "text": "\"Tommie\" to a few; mainstay of the triumfeminate conservatives. She would be a mother to us all, point out the evil of our ways, and lead us along the straight and narrow path."
+    }
+  ],
+  "raw_text": "<x_0.4658><y_0.1414><x_0.7617><y_0.4789><class_Picture>\n\n<x_0.2305><y_0.525><x_0.5254><y_0.8609><class_Picture>\n\n<x_0.2402><y_0.2211># RALPH KINNAN ROTHROCK<x_0.4141><y_0.2289><class_Section-header>\n\n<x_0.3184><y_0.2313>B.A.<x_0.3369><y_0.2367><class_Text>\n\n<x_0.2822><y_0.2453>**Mercedes, Texas**<x_0.373><y_0.2539><class_Text>\n\n<x_0.2285><y_0.2617>Art Department, Campanile; Owl Literary Society, Treasurer '17, President '18; Architectural Society; Engineering Society.<x_0.4277><y_0.3023><class_Text>\n\n<x_0.2285><y_0.3258>You have just seen the reason for his nickname, \"Riggy\"; far-famed for his beauty. A little slow at the comprehension of soft words of love, but very active in a thunder-storm. The best nature in the world, spread all over his face.<x_0.4287><y_0.3984><class_Text>\n\n<x_0.5723><y_0.6094># ELSBETH THOMPSON ROWE<x_0.7461><y_0.6172><class_Section-header>\n\n<x_0.6504><y_0.6195>B.A.<x_0.6699><y_0.625><class_Text>\n\n<x_0.6172><y_0.6336>**Houston, Texas**<x_0.7031><y_0.6422><class_Text>\n\n<x_0.5615><y_0.65>Associate Editor, Campanile; Class Vice President '15, '17, president '16; Honor Council '14-'15; Thresher Staff '16-'17; Elizabeth Baldwin Literary Society, President '17-'18.<x_0.7588><y_0.7><class_Text>\n\n<x_0.5625><y_0.725>\"Tommie\" to a few; mainstay of the triumfeminate conservatives. She would be a mother to us all, point out the evil of our ways, and lead us along the straight and narrow path.<x_0.7598><y_0.7766><class_Text>",
+  "elapsed_sec": 1.8496371507644653,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 62,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

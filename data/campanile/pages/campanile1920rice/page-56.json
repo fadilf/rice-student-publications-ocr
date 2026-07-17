@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.524501457726,
+        343.2,
+        1440.164179591837,
+        926.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        183.04759416909624,
+        1031.28,
+        554.5659148688046,
+        1051.92
+      ],
+      "text": "JOHN WILLIAM McFARLAND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.9571451895044,
+        1072.56,
+        472.6563638483965,
+        1093.2
+      ],
+      "text": "Brownwood, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.7362752186589,
+        1111.92,
+        562.1718017492711,
+        1214.8799999999999
+      ],
+      "text": "Candidate for B.Sc. in E.E.; Foot-ball '14-'17; Captain Football '17; Baseball '15-'16; Hall Committee '16-'17-'19-'20; Treasurer of Junior Class '16-’17; Engineering Society."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        644.0813527696794,
+        1209.3600000000001,
+        950.6571008746357,
+        1228.0800000000002
+      ],
+      "text": "REBA MICKLEBOROUGH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        710.5841072886298,
+        1248.72,
+        887.8597784256559,
+        1267.44
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        602.1514635568514,
+        1288.08,
+        992.5869900874636,
+        1389.36
+      ],
+      "text": "Candidate for B.A. degree; Class Secretary '17; Vice-President '17; Treasurer of Red Cross '18-'19; Tennis Club '16-\"17; E.B.L.S. '19-'30; Y.W.C.A. '16-20."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1032.5666518950438,
+        1425.12,
+        1424.952405830904,
+        1443.8400000000001
+      ],
+      "text": "ISBEL FRANKLIN MCILHENNY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.4264303206996,
+        1464.48,
+        1341.0926274052476,
+        1485.1200000000001
+      ],
+      "text": "San Antonio, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.5168793002915,
+        1503.8400000000001,
+        1423.0021784256562,
+        1546.8
+      ],
+      "text": "Candidate for B.Se. in E.E.. En-gineering Society '16- '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        166.08061574344023,
+        1880.6399999999999,
+        1441.9193842565596,
+        2227.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.143><x_0.8262><y_0.3859><class_Picture>\n\n<x_0.1816><y_0.4297>JOHN WILLIAM McFARLAND<x_0.3721><y_0.4383><class_Text>\n\n<x_0.2236><y_0.4469>Brownwood, Texas.<x_0.3301><y_0.4555><class_Text>\n\n<x_0.1758><y_0.4633>Candidate for B.Sc. in E.E.; Foot-ball '14-'17; Captain Football '17; Baseball '15-'16; Hall Committee '16-'17-'19-'20; Treasurer of Junior Class '16-’17; Engineering Society.<x_0.376><y_0.5062><class_Text>\n\n<x_0.418><y_0.5039>REBA MICKLEBOROUGH<x_0.5752><y_0.5117><class_Text>\n\n<x_0.4521><y_0.5203>Houston, Texas.<x_0.543><y_0.5281><class_Text>\n\n<x_0.3965><y_0.5367>Candidate for B.A. degree; Class Secretary '17; Vice-President '17; Treasurer of Red Cross '18-'19; Tennis Club '16-\"17; E.B.L.S. '19-'30; Y.W.C.A. '16-20.<x_0.5967><y_0.5789><class_Text>\n\n<x_0.6172><y_0.5938>ISBEL FRANKLIN MCILHENNY<x_0.8184><y_0.6016><class_Text>\n\n<x_0.6602><y_0.6102>San Antonio, Texas.<x_0.7754><y_0.6188><class_Text>\n\n<x_0.6182><y_0.6266>Candidate for B.Se. in E.E.. En-gineering Society '16- '20.<x_0.8174><y_0.6445><class_Text>\n\n<x_0.1729><y_0.7836><x_0.8271><y_0.9281><class_Picture>",
+  "elapsed_sec": 1.2494435906410217,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 56,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        684.0863022032694,
+        121.92,
+        1173.587322814499,
+        170.64
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1124.0521597725658,
+        350.64000000000004,
+        1236.3838680881308,
+        378.71999999999997
+      ],
+      "text": "FITCH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.8535800995026,
+        401.28,
+        1516.4330575692966,
+        866.16
+      ],
+      "text": "With the record of second high point man in the Conference behind him, Fitch was confidently expected to even outdo his work of the preceeding season. But somehow this did not occur. Even so, Fitch played a capable brand of basketball the entire season. Perhaps the best under-goal shot in the conference, and with this skill mixed speed and years of experience, Fitch proved to be one of the hardest forwards in the state to guard. With this season, ends an unusually good basket- ball career."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.6341674484719,
+        1593.8400000000001,
+        748.8330507462687,
+        1620.0
+      ],
+      "text": "CALVIN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        350.79656346837237,
+        1651.92,
+        1017.3760409381664,
+        2113.2
+      ],
+      "text": "Playing his second season at forward, Calvin displayed the same ability that won his letter last season, and with it combined the lessons of experience. An old head at the game, he easily offset his diminutive stature by fast floor work and an uncanny ability to shoot long shots. Especially brilliant was his work in the pre-season games in which his playing gave evidence of the quality it was to take before the close. He returns next year with the assurance of continued improvement."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.1409739872068,
+        352.56,
+        764.2396565742715,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        347.0911772565743,
+        954.48,
+        817.4802058280029,
+        1514.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        878.3265478322671,
+        1151.28,
+        983.247483724236,
+        1273.1999999999998
+      ],
+      "text": "R"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1059.3054112295663,
+        939.36,
+        1522.088647050462,
+        1522.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1122.1019565031984,
+        1574.88,
+        1520.1384437810948,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1228.7780753375976,
+        1996.8,
+        1417.36273148543,
+        2051.28
+      ],
+      "text": "Travis Calvin Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.4277><y_0.0508># COMPANIES<x_0.6787><y_0.0711><class_Title>\n\n<x_0.6533><y_0.1461>FITCH<x_0.7109><y_0.1578><class_Section-header>\n\n<x_0.5127><y_0.1672>With the record of second high point man in the Conference behind him, Fitch was confidently expected to even outdo his work of the preceeding season. But somehow this did not occur. Even so, Fitch played a capable brand of basketball the entire season. Perhaps the best under-goal shot in the conference, and with this skill mixed speed and years of experience, Fitch proved to be one of the hardest forwards in the state to guard. With this season, ends an unusually good basket- ball career.<x_0.8545><y_0.3609><class_Text>\n\n<x_0.3926><y_0.6641>CALVIN<x_0.4609><y_0.675><class_Section-header>\n\n<x_0.2568><y_0.6883>Playing his second season at forward, Calvin displayed the same ability that won his letter last season, and with it combined the lessons of experience. An old head at the game, he easily offset his diminutive stature by fast floor work and an uncanny ability to shoot long shots. Especially brilliant was his work in the pre-season games in which his playing gave evidence of the quality it was to take before the close. He returns next year with the assurance of continued improvement.<x_0.5986><y_0.8805><class_Text>\n\n<x_0.2539><y_0.1469><x_0.4688><y_0.3195><class_Picture>\n\n<x_0.2549><y_0.3977><x_0.4961><y_0.6312><class_Picture>\n\n<x_0.5273><y_0.4797>R<x_0.5811><y_0.5305><class_Caption>\n\n<x_0.6201><y_0.3914><x_0.8574><y_0.6344><class_Picture>\n\n<x_0.6523><y_0.6562><x_0.8564><y_0.8305><class_Picture>\n\n<x_0.707><y_0.832>Travis Calvin Houston, Texas<x_0.8037><y_0.8547><class_Caption>",
+  "elapsed_sec": 3.3109081983566284,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 260,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

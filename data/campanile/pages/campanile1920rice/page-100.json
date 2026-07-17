@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.56303206997086,
+        382.55999999999995,
+        901.121324781341,
+        2113.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1116.4264303206996,
+        491.28,
+        1344.7980594752187,
+        532.56
+      ],
+      "text": "DAISY LUGILLE VICK Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.262987755102,
+        571.9200000000001,
+        1312.424284548105,
+        611.28
+      ],
+      "text": "JOHN ARTHUR UNDERWOOD, JR. Honey Grove, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1114.4762029154517,
+        787.44,
+        1415.3962915451896,
+        828.72
+      ],
+      "text": "NONA MARGARET WALLACE Santa Anna, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.2132151603497,
+        868.08,
+        1171.617865889213,
+        907.4399999999999
+      ],
+      "text": "HILDA JOYCE WALL Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1112.525975510204,
+        1085.52,
+        1413.4460641399417,
+        1123.2
+      ],
+      "text": "CHARLES GALLOWAY WEBB Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.262987755102,
+        1164.48,
+        1205.9418682215742,
+        1201.92
+      ],
+      "text": "HALLY ROSALIE WEAR Brownwood, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1112.525975510204,
+        1387.4399999999998,
+        1392.5786309037899,
+        1425.12
+      ],
+      "text": "ALBERT EDMUND WILLIG Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.312760349854,
+        1466.16,
+        1245.9215300291546,
+        1505.52
+      ],
+      "text": "RDBERT PARKS WILLIAMS Leesburg, Florida"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1110.5757481049563,
+        1818.72,
+        1401.9397224489794,
+        1858.08
+      ],
+      "text": "KATE HOOPER WOODRUFF Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        954.3625329446063,
+        1899.36,
+        1285.9011918367346,
+        1938.7199999999998
+      ],
+      "text": "THADDEUS CARLTON ZIEGLER San Antonio, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.1594><x_0.5498><y_0.8805><class_Picture>\n\n<x_0.6602><y_0.2047>DAISY LUGILLE VICK Houston, Texas<x_0.7773><y_0.2219><class_Caption>\n\n<x_0.5791><y_0.2383>JOHN ARTHUR UNDERWOOD, JR. Honey Grove, Texas<x_0.7607><y_0.2547><class_Caption>\n\n<x_0.6592><y_0.3281>NONA MARGARET WALLACE Santa Anna, Texas<x_0.8135><y_0.3453><class_Caption>\n\n<x_0.5801><y_0.3617>HILDA JOYCE WALL Houston, Texas<x_0.6885><y_0.3781><class_Caption>\n\n<x_0.6582><y_0.4523>CHARLES GALLOWAY WEBB Dallas, Texas<x_0.8125><y_0.468><class_Caption>\n\n<x_0.5791><y_0.4852>HALLY ROSALIE WEAR Brownwood, Texas<x_0.7061><y_0.5008><class_Caption>\n\n<x_0.6582><y_0.5781>ALBERT EDMUND WILLIG Temple, Texas<x_0.8018><y_0.5938><class_Caption>\n\n<x_0.5781><y_0.6109>RDBERT PARKS WILLIAMS Leesburg, Florida<x_0.7266><y_0.6273><class_Caption>\n\n<x_0.6572><y_0.7578>KATE HOOPER WOODRUFF Houston, Texas<x_0.8066><y_0.7742><class_Caption>\n\n<x_0.5771><y_0.7914>THADDEUS CARLTON ZIEGLER San Antonio, Texas<x_0.7471><y_0.8078><class_Caption>",
+  "elapsed_sec": 1.0655317604541779,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 100,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        693.6422982231699,
+        151.92,
+        1188.798908315565,
+        198.72
+      ],
+      "text": "# CAPPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        674.7253265103056,
+        290.64,
+        1179.2429122956644,
+        328.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.1409739872068,
+        410.64,
+        813.5797992892678,
+        999.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1036.4880329779674,
+        408.72,
+        1506.877061549396,
+        1001.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        335.5849779673063,
+        1040.6399999999999,
+        804.2188235963041,
+        1104.48
+      ],
+      "text": "William Nottingham Powell Smithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        335.5849779673063,
+        1111.92,
+        661.2689239516702,
+        1140.0
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1042.1436224591328,
+        1042.56,
+        1417.36273148543,
+        1106.1599999999999
+      ],
+      "text": "John Lee Quillen Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1040.3884395167024,
+        1113.84,
+        1375.4333611940299,
+        1141.92
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        341.43558777540864,
+        1346.1599999999999,
+        809.8744130774699,
+        1933.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1032.5876264392325,
+        1342.56,
+        1501.22147206823,
+        1929.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        331.87959175550816,
+        1972.56,
+        727.9658757640369,
+        2036.16
+      ],
+      "text": "Lloyd Byrd Quinby Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        331.87959175550816,
+        2041.92,
+        802.2686203269368,
+        2096.16
+      ],
+      "text": "Candidate for B.S. in M.E.; Engineering Society."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1038.438236247335,
+        1974.48,
+        1440.1801097370292,
+        2038.08
+      ],
+      "text": "King Rhodes Ransom Port Arthur, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1038.438236247335,
+        2043.8400000000001,
+        1365.8773651741294,
+        2071.92
+      ],
+      "text": "Candidate for B.a. degree."
+    }
+  ],
+  "raw_text": "<x_0.4326><y_0.0633># CAPPANILE<x_0.6865><y_0.0828><class_Caption>\n\n<x_0.4229><y_0.1211><x_0.6816><y_0.1367><class_Picture>\n\n<x_0.2539><y_0.1711><x_0.4941><y_0.4164><class_Picture>\n\n<x_0.6084><y_0.1703><x_0.8496><y_0.4172><class_Picture>\n\n<x_0.249><y_0.4336>William Nottingham Powell Smithville, Texas<x_0.4893><y_0.4602><class_Caption>\n\n<x_0.249><y_0.4633>Candidate for B.A. degree.<x_0.416><y_0.475><class_Caption>\n\n<x_0.6113><y_0.4344>John Lee Quillen Temple, Texas<x_0.8037><y_0.4609><class_Caption>\n\n<x_0.6104><y_0.4641>Candidate for B. A. degree.<x_0.7822><y_0.4758><class_Caption>\n\n<x_0.252><y_0.5609><x_0.4922><y_0.8055><class_Picture>\n\n<x_0.6064><y_0.5594><x_0.8467><y_0.8039><class_Picture>\n\n<x_0.2471><y_0.8219>Lloyd Byrd Quinby Houston, Texas<x_0.4502><y_0.8484><class_Caption>\n\n<x_0.2471><y_0.8508>Candidate for B.S. in M.E.; Engineering Society.<x_0.4883><y_0.8734><class_Caption>\n\n<x_0.6094><y_0.8227>King Rhodes Ransom Port Arthur, Texas<x_0.8154><y_0.8492><class_Caption>\n\n<x_0.6094><y_0.8516>Candidate for B.a. degree.<x_0.7773><y_0.8633><class_Caption>",
+  "elapsed_sec": 2.9788574874401093,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 74,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

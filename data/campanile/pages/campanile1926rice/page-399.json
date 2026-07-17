@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        364.815695132128,
+        448.08,
+        1275.5314581363002,
+        525.12
+      ],
+      "text": "HENKE & PILLOT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        665.8513468706537,
+        560.64,
+        970.5938536856746,
+        592.5600000000001
+      ],
+      "text": "(INCORPORATED)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        656.2915627260082,
+        907.4399999999999,
+        976.4467827538249,
+        1012.56
+      ],
+      "text": "Grocers"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        641.0739471488179,
+        1042.56,
+        991.6643983310154,
+        1063.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        595.2260027816412,
+        1376.16,
+        1039.268221418637,
+        1417.44
+      ],
+      "text": "302 to 310 Milam Street"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        576.3015321279555,
+        1440.0,
+        1056.4368133518778,
+        1471.9199999999998
+      ],
+      "text": "2806 to 2816 Travis Street"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        442.85474937413073,
+        1758.72,
+        1204.906114047288,
+        1927.44
+      ],
+      "text": "\" Where you get the Most of the Best for the Price\""
+    }
+  ],
+  "raw_text": "<x_0.2549><y_0.1867>HENKE & PILLOT<x_0.7217><y_0.2188><class_Text>\n\n<x_0.4092><y_0.2336>(INCORPORATED)<x_0.5654><y_0.2469><class_Text>\n\n<x_0.4043><y_0.3781>Grocers<x_0.5684><y_0.4219><class_Text>\n\n<x_0.3965><y_0.4344><x_0.5762><y_0.443><class_Picture>\n\n<x_0.373><y_0.5734>302 to 310 Milam Street<x_0.6006><y_0.5906><class_Text>\n\n<x_0.3633><y_0.6>2806 to 2816 Travis Street<x_0.6094><y_0.6133><class_Text>\n\n<x_0.2949><y_0.7328>\" Where you get the Most of the Best for the Price\"<x_0.6855><y_0.8031><class_Text>",
+  "elapsed_sec": 1.432409405708313,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 399,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.72951590749824,
+        294.48,
+        1416.2954427470218,
+        2126.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        705.5984773651016,
+        2165.52,
+        981.8397353889279,
+        2182.56
+      ],
+      "text": "WILLIAM MARSH RICE"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1227><x_0.7969><y_0.8859><class_Picture>\n\n<x_0.4326><y_0.9023>WILLIAM MARSH RICE<x_0.5742><y_0.9094><class_Caption>",
+  "elapsed_sec": 1.2009738385677338,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 14,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

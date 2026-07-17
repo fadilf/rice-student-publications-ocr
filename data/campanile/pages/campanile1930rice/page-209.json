@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        144.80529655172413,
+        277.44,
+        1440.3956965517239,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        146.75619310344825,
+        1989.36,
+        464.94742068965525,
+        2011.92
+      ],
+      "text": "MARJORE DUNN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        142.8544,
+        2054.88,
+        1442.1515034482761,
+        2139.36
+      ],
+      "text": "CASH PRANUE ISEDO"
+    }
+  ],
+  "raw_text": "<x_0.1211><y_0.1156><x_0.7852><y_0.8211><class_Picture>\n\n<x_0.1221><y_0.8289>MARJORE DUNN<x_0.2852><y_0.8383><class_Caption>\n\n<x_0.1201><y_0.8562>CASH PRANUE ISEDO<x_0.7861><y_0.8914><class_Caption>",
+  "elapsed_sec": 2.0449155271053314,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 209,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

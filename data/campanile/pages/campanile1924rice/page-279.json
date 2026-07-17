@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.73477405559512,
+        264.48,
+        1398.4418189593728,
+        624.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        569.6488439059159,
+        680.6400000000001,
+        1051.7456992159657,
+        720.0
+      ],
+      "text": "Intra-Mural Athletics"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.73477405559512,
+        764.88,
+        1408.0018132573057,
+        1016.16
+      ],
+      "text": "Intra-Mural athletic contests were conducted with unusual success during this year by Physical Director Ashcraft. A great amount of interest was shown both in the basketball schedule and the track meets which were held from time to time throughout the academic year. Not only did these contests serve to promote interest among the students, but also gave uncertain athletes a chance to develop themselves for Varsity material."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.73477405559512,
+        1023.8399999999999,
+        1406.0507940128296,
+        1177.44
+      ],
+      "text": "A wealth of material turned out, and the first track meet was held in January. There was a lot of interest displayed, but the Sophomores did not have much trouble in winning the affair. The Freshmen took second, the Juniors third, and the dignified Seniors were forced to be content with the tail-end position."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        209.4906913756237,
+        1185.1200000000001,
+        1409.9528325017818,
+        1378.0800000000002
+      ],
+      "text": "Then basketball became the center of attraction. The Juniors led the contest throughout, and easily won, suffering only one defeat. The fight was between the Seniors, Sophomores, and Freshmen for the other three positions. They al played neck and neck during the whole schedule, the Sophs finally eliminating the Freshmen, and the Frosh, in the last battle defeating the Seniors."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        209.4906913756237,
+        1385.52,
+        1411.903851746258,
+        1580.6399999999999
+      ],
+      "text": "The second track meet was much more hotly contested than the first. It was held in February and the outcome was uncertain until the final event, when the Freshmen finally took the meet with 123.1 points. The Juniors took second with 102.7 points, the Sophs third with 49.1, and the Seniors again were undisputed occupants of the cellar position with 13 points."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.4417106200998,
+        1604.8799999999999,
+        1408.0018132573057,
+        2085.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1102><x_0.7949><y_0.2602><class_Picture>\n\n<x_0.3701><y_0.2836>Intra-Mural Athletics<x_0.6172><y_0.3><class_Section-header>\n\n<x_0.1846><y_0.3187>Intra-Mural athletic contests were conducted with unusual success during this year by Physical Director Ashcraft. A great amount of interest was shown both in the basketball schedule and the track meets which were held from time to time throughout the academic year. Not only did these contests serve to promote interest among the students, but also gave uncertain athletes a chance to develop themselves for Varsity material.<x_0.7998><y_0.4234><class_Text>\n\n<x_0.1846><y_0.4266>A wealth of material turned out, and the first track meet was held in January. There was a lot of interest displayed, but the Sophomores did not have much trouble in winning the affair. The Freshmen took second, the Juniors third, and the dignified Seniors were forced to be content with the tail-end position.<x_0.7988><y_0.4906><class_Text>\n\n<x_0.1855><y_0.4938>Then basketball became the center of attraction. The Juniors led the contest throughout, and easily won, suffering only one defeat. The fight was between the Seniors, Sophomores, and Freshmen for the other three positions. They al played neck and neck during the whole schedule, the Sophs finally eliminating the Freshmen, and the Frosh, in the last battle defeating the Seniors.<x_0.8008><y_0.5742><class_Text>\n\n<x_0.1855><y_0.5773>The second track meet was much more hotly contested than the first. It was held in February and the outcome was uncertain until the final event, when the Freshmen finally took the meet with 123.1 points. The Juniors took second with 102.7 points, the Sophs third with 49.1, and the Seniors again were undisputed occupants of the cellar position with 13 points.<x_0.8018><y_0.6586><class_Text>\n\n<x_0.1865><y_0.6687><x_0.7998><y_0.8688><class_Picture>",
+  "elapsed_sec": 1.8897568583488464,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 279,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

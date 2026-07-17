@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.90720668058452,
+        279.36,
+        1286.978844815588,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        452.46084342379964,
+        828.72,
+        942.2060347947112,
+        862.56
+      ],
+      "text": "_Murray catches pass against Texas_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        528.7518274182323,
+        907.4399999999999,
+        877.4269895615867,
+        933.84
+      ],
+      "text": "## THE BAYLOR GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        119.00485455810713,
+        965.52,
+        1290.8811969380656,
+        1430.6399999999999
+      ],
+      "text": "The annual Thanksgiving Day game with Baylor found the Owls giving freely but not thankfully. The Owls started the game very slowly, and the Bears scored two touchdowns on two spectacular runs of 60 and 65 yards, with not a Rice man touching the Baylor ball carrier on either play. The Bears scored one attempt at goal, giving them a 13-point lead that the Owls could not overcome. If the Rice defense had been more determined in these first few minutes of play, the large Home-coming Day crowd that filled the stands at Rice Field would probably have been rewarded with a Rice victory, since after the first four minutes of the game the Owls scored 14 points while the Bears scored only 12 points. Neither team showed a defense that compared with the spectacular offense flashed by both teams, and as a result it was an intensely exciting game, featuring a daring Owl passing game and a fast running attack by the Bears."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        120.95603061934584,
+        1436.16,
+        1288.9300208768268,
+        1541.28
+      ],
+      "text": "Murray, Knipple, Schoenfield, Allnoch, Hyde, Herting, Ables, Blackstone, McKinnon, and Payne closed their football careers at Rice in this game and left vacancies on the team that will be hard to fill in 1929."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        124.66326513569938,
+        1573.1999999999998,
+        1288.9300208768268,
+        2041.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        427.6809074460682,
+        2070.0,
+        985.9123785664581,
+        2103.84
+      ],
+      "text": "_Allnoch gains on end run against Texas_"
+    }
+  ],
+  "raw_text": "<x_0.1309><y_0.1164><x_0.7275><y_0.332><class_Picture>\n\n<x_0.2998><y_0.3453>_Murray catches pass against Texas_<x_0.5508><y_0.3594><class_Caption>\n\n<x_0.3389><y_0.3781>## THE BAYLOR GAME<x_0.5176><y_0.3891><class_Section-header>\n\n<x_0.1289><y_0.4023>The annual Thanksgiving Day game with Baylor found the Owls giving freely but not thankfully. The Owls started the game very slowly, and the Bears scored two touchdowns on two spectacular runs of 60 and 65 yards, with not a Rice man touching the Baylor ball carrier on either play. The Bears scored one attempt at goal, giving them a 13-point lead that the Owls could not overcome. If the Rice defense had been more determined in these first few minutes of play, the large Home-coming Day crowd that filled the stands at Rice Field would probably have been rewarded with a Rice victory, since after the first four minutes of the game the Owls scored 14 points while the Bears scored only 12 points. Neither team showed a defense that compared with the spectacular offense flashed by both teams, and as a result it was an intensely exciting game, featuring a daring Owl passing game and a fast running attack by the Bears.<x_0.7295><y_0.5961><class_Text>\n\n<x_0.1299><y_0.5984>Murray, Knipple, Schoenfield, Allnoch, Hyde, Herting, Ables, Blackstone, McKinnon, and Payne closed their football careers at Rice in this game and left vacancies on the team that will be hard to fill in 1929.<x_0.7285><y_0.6422><class_Text>\n\n<x_0.1318><y_0.6555><x_0.7285><y_0.8508><class_Picture>\n\n<x_0.2871><y_0.8625>_Allnoch gains on end run against Texas_<x_0.5732><y_0.8766><class_Caption>",
+  "elapsed_sec": 2.041997402906418,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 289,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

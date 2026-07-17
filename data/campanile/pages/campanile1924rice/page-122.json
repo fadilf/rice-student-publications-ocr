@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        257.29066286528865,
+        219.35999999999999,
+        1444.2907712045617,
+        326.15999999999997
+      ],
+      "text": "# Freshmen 9"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        358.08,
+        1032.6257106200999,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1135.639526728439,
+        526.8,
+        1402.343857448325,
+        586.8
+      ],
+      "text": "SIMONS, BRYAN ELMO<br> Bay City, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1120.2264746970777,
+        626.1600000000001,
+        1421.2687441197434,
+        684.48
+      ],
+      "text": "SIMPSON, IRENE PUNKIN<br> Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1166.0754269422664,
+        759.36,
+        1375.6148937990022,
+        817.44
+      ],
+      "text": "SIMMONS, Joe H.<br> Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1101.3015880256594,
+        930.0,
+        1451.8997462580185,
+        990.0
+      ],
+      "text": "SLOAN, CLARENCE HERBERT<br> Houston, TX"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1168.0264461867425,
+        1029.36,
+        1379.5169322879542,
+        1089.3600000000001
+      ],
+      "text": "SMITH, ANNIE JO<br> Houston, texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1133.688507483963,
+        1162.56,
+        1413.6597690662866,
+        1222.56
+      ],
+      "text": "SLOCUM, JOSEPH HOYT<br> Dallas, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1116.519538132573,
+        1335.1200000000001,
+        1432.7797576621526,
+        1395.1200000000001
+      ],
+      "text": "SMITH, LUCILE MELVILLE<br> Houston,Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1146.9554383464008,
+        1434.48,
+        1404.2948766928012,
+        1494.48
+      ],
+      "text": "SMITH, WILL RIVERS<br> Anderson, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1106.9595438346398,
+        1567.44,
+        1446.04668852459,
+        1627.44
+      ],
+      "text": "SPARKS, KENNETH SPEIGHT<br> Houston,TEXAS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1124.12851318603,
+        1756.8,
+        1430.8287384176763,
+        1816.8
+      ],
+      "text": "Stevenson, MARY Lynn<br> Houston, TEXAS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1126.079532430506,
+        1856.1599999999999,
+        1428.8777191732001,
+        1916.16
+      ],
+      "text": "Stewart, LOXLEY YORK<br> Houston, Txas"
+    }
+  ],
+  "raw_text": "<x_0.21><y_0.0914># Freshmen 9<x_0.8184><y_0.1359><class_Title>\n\n<x_0.1992><y_0.1492><x_0.6074><y_0.8562><class_Picture>\n\n<x_0.6602><y_0.2195>SIMONS, BRYAN ELMO<br> Bay City, Texas<x_0.7969><y_0.2445><class_List-item>\n\n<x_0.6523><y_0.2609>SIMPSON, IRENE PUNKIN<br> Houston, Texas<x_0.8066><y_0.2852><class_List-item>\n\n<x_0.6758><y_0.3164>SIMMONS, Joe H.<br> Houston, Texas<x_0.7832><y_0.3406><class_List-item>\n\n<x_0.6426><y_0.3875>SLOAN, CLARENCE HERBERT<br> Houston, TX<x_0.8223><y_0.4125><class_List-item>\n\n<x_0.6768><y_0.4289>SMITH, ANNIE JO<br> Houston, texas<x_0.7852><y_0.4539><class_List-item>\n\n<x_0.6592><y_0.4844>SLOCUM, JOSEPH HOYT<br> Dallas, Texas<x_0.8027><y_0.5094><class_List-item>\n\n<x_0.6504><y_0.5563>SMITH, LUCILE MELVILLE<br> Houston,Texas<x_0.8125><y_0.5813><class_List-item>\n\n<x_0.666><y_0.5977>SMITH, WILL RIVERS<br> Anderson, Texas<x_0.7979><y_0.6227><class_List-item>\n\n<x_0.6455><y_0.6531>SPARKS, KENNETH SPEIGHT<br> Houston,TEXAS<x_0.8193><y_0.6781><class_List-item>\n\n<x_0.6543><y_0.732>Stevenson, MARY Lynn<br> Houston, TEXAS<x_0.8115><y_0.757><class_List-item>\n\n<x_0.6553><y_0.7734>Stewart, LOXLEY YORK<br> Houston, Txas<x_0.8105><y_0.7984><class_List-item>",
+  "elapsed_sec": 1.8197056651115417,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 122,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

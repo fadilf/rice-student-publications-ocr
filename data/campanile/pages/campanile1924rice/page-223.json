@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        537.2619244476122,
+        365.52,
+        1051.7456992159657,
+        420.0
+      ],
+      "text": "The Letter Men"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.66526585887385,
+        566.16,
+        701.1475409836065,
+        639.36
+      ],
+      "text": "SWARTZ, \"_Cholly_\"<br> San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        665.52,
+        916.5400655737707,
+        1160.6399999999999
+      ],
+      "text": "Cholly proved a fine captain for the 1923 football team, able, and well liked by all the squad. He was the lightest man on the team, weighing between 135 and 140 the whole season, but every pound was a pound of guts. Cholly was side-stepper extraordinary, his ability to wiggle through a line and to evade tacklers in the open field won for him a place on the All-Conference eleven in 1922, and, together with his likable personality, the captaincy of the fighting Owls in ’23. Swartz gets the sheepskin, and Rice loses a splendid athlete, a three letter man."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        914.5890463292945,
+        1335.1200000000001,
+        1166.0754269422664,
+        1408.08
+      ],
+      "text": "SMITH, \"_Harvy_\"<br> Temple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        678.3206158232359,
+        1434.48,
+        1398.4418189593728,
+        2000.64
+      ],
+      "text": "Harvy, the captain-elect for 1924, won his prominent place in football annals, because of his sheer capacity to give fight and take punishment. When \"Old Harv\" hits that line, something is bound to give away, in fact, he has the habit of hitting the line harder than any fullback seen at Rice in many a day, a habit which brought him the nickname of \"the fighting fullback from Texas\" in the Little Rock sport pages. Harvy also backs up the line on defense in a manner that instills the utmost confidence. In our opinion, the letter-men made no mistake in their selection; he is a leader and will so prove himself next season."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1026.967754811119,
+        466.8,
+        1394.7348823948682,
+        1222.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        201.88171632216682,
+        1288.08,
+        556.3819130434782,
+        2058.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3535><y_0.1523>The Letter Men<x_0.6172><y_0.175><class_Title>\n\n<x_0.2881><y_0.2359>SWARTZ, \"_Cholly_\"<br> San Antonio, Texas<x_0.4375><y_0.2664><class_Caption>\n\n<x_0.1787><y_0.2773>Cholly proved a fine captain for the 1923 football team, able, and well liked by all the squad. He was the lightest man on the team, weighing between 135 and 140 the whole season, but every pound was a pound of guts. Cholly was side-stepper extraordinary, his ability to wiggle through a line and to evade tacklers in the open field won for him a place on the All-Conference eleven in 1922, and, together with his likable personality, the captaincy of the fighting Owls in ’23. Swartz gets the sheepskin, and Rice loses a splendid athlete, a three letter man.<x_0.5479><y_0.4836><class_Text>\n\n<x_0.5469><y_0.5563>SMITH, \"_Harvy_\"<br> Temple, Texas<x_0.6758><y_0.5867><class_Caption>\n\n<x_0.4258><y_0.5977>Harvy, the captain-elect for 1924, won his prominent place in football annals, because of his sheer capacity to give fight and take punishment. When \"Old Harv\" hits that line, something is bound to give away, in fact, he has the habit of hitting the line harder than any fullback seen at Rice in many a day, a habit which brought him the nickname of \"the fighting fullback from Texas\" in the Little Rock sport pages. Harvy also backs up the line on defense in a manner that instills the utmost confidence. In our opinion, the letter-men made no mistake in their selection; he is a leader and will so prove himself next season.<x_0.7949><y_0.8336><class_Text>\n\n<x_0.6045><y_0.1945><x_0.793><y_0.5094><class_Picture>\n\n<x_0.1816><y_0.5367><x_0.3633><y_0.8578><class_Picture>",
+  "elapsed_sec": 2.646448701620102,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 223,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

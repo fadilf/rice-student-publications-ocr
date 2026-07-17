@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        699.1872000000001,
+        633.84,
+        1082.1404571428573,
+        669.3599999999999
+      ],
+      "text": "SPRING BILLS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.06639999999993,
+        714.48,
+        1495.5270857142855,
+        860.64
+      ],
+      "text": "The further spring term activities of the club comprised a trip to Dallas to compete in The Little Theater Tournament there, the presentation of the regular bill of three one- act plays, and the production of a group of workshop plays, done by probationers under the direction of old members."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.06639999999993,
+        873.8399999999999,
+        1493.5762285714286,
+        1145.52
+      ],
+      "text": "The Dallas cast included the old stars, Maxine Jeanes, Mary Margaret Brown, and Bill Grace, the new members, Marjorie Nicks, who had appeared in Perpetual Passion, and Waldo McNeir, from _The Dover Road_, and William Hartman, director-player- author. Mr. Hartman's play, a one-act comedy, _It Was a Young Lady_, was first given in Dallas on the night of April 19, and was repeated in the regular spring bill, which was given the first week in May. The probation bill, directed by Mary Margaret Brown, Ruth Blackwell, and Waldo McHeir, was presented the following week."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        853.5,
+        1340.6399999999999,
+        950.6526857142856,
+        1524.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4209><y_0.2641>SPRING BILLS<x_0.6172><y_0.2789><class_Section-header>\n\n<x_0.2158><y_0.2977>The further spring term activities of the club comprised a trip to Dallas to compete in The Little Theater Tournament there, the presentation of the regular bill of three one- act plays, and the production of a group of workshop plays, done by probationers under the direction of old members.<x_0.8291><y_0.3586><class_Text>\n\n<x_0.2158><y_0.3641>The Dallas cast included the old stars, Maxine Jeanes, Mary Margaret Brown, and Bill Grace, the new members, Marjorie Nicks, who had appeared in Perpetual Passion, and Waldo McNeir, from _The Dover Road_, and William Hartman, director-player- author. Mr. Hartman's play, a one-act comedy, _It Was a Young Lady_, was first given in Dallas on the night of April 19, and was repeated in the regular spring bill, which was given the first week in May. The probation bill, directed by Mary Margaret Brown, Ruth Blackwell, and Waldo McHeir, was presented the following week.<x_0.8281><y_0.4773><class_Text>\n\n<x_0.5><y_0.5586><x_0.5498><y_0.6352><class_Picture>",
+  "elapsed_sec": 1.8351580798625946,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.64",
+  "page": 148,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

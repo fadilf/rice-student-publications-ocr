@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.7251911111111,
+        371.28000000000003,
+        1525.921991111111,
+        1301.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.7088355555555,
+        1329.36,
+        1251.6707555555554,
+        1383.84
+      ],
+      "text": "The Editors wish to thank Miss Stewart for her hearty response to the call for snapshots"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        386.7845688888889,
+        1541.28,
+        1331.6444444444444,
+        1633.2
+      ],
+      "text": "Quite unintentionally we heard \"Scatter\" Binyon remark the other day, upon the approach of George Red, \"There comes my man!\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        388.7351466666667,
+        1651.92,
+        1329.6938666666667,
+        1717.44
+      ],
+      "text": "Practically like a flash we recollected an ancient and hoary joke from within the dusty archives of our think tank."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        386.7845688888889,
+        1730.6399999999999,
+        1333.5950222222223,
+        1828.0800000000002
+      ],
+      "text": "A woman entered a Pullman car with a small poodle under her arm. After twenty minutes a bewhiskered old farmer leaned over the aisle and asked, \"Be that your dog, ma'am?\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        421.11473777777775,
+        1843.2,
+        527.8113422222222,
+        1869.3600000000001
+      ],
+      "text": "\"Yes.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        419.16416000000004,
+        1888.08,
+        1333.5950222222223,
+        1920.0
+      ],
+      "text": "Another twenty minutes. \"Be that your only dog, ma'am.\"\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        421.11473777777775,
+        1935.1200000000001,
+        529.7619199999999,
+        1959.3600000000001
+      ],
+      "text": "\"Yes.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        421.11473777777775,
+        1978.0800000000002,
+        1333.5950222222223,
+        2013.84
+      ],
+      "text": "Twenty minutes more. \"Lady, ain't you 'bout out o' dog?\""
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1547><x_0.8496><y_0.5422><class_Picture>\n\n<x_0.3076><y_0.5539>The Editors wish to thank Miss Stewart for her hearty response to the call for snapshots<x_0.709><y_0.5766><class_Caption>\n\n<x_0.2656><y_0.6422>Quite unintentionally we heard \"Scatter\" Binyon remark the other day, upon the approach of George Red, \"There comes my man!\"<x_0.75><y_0.6805><class_Text>\n\n<x_0.2666><y_0.6883>Practically like a flash we recollected an ancient and hoary joke from within the dusty archives of our think tank.<x_0.749><y_0.7156><class_Text>\n\n<x_0.2656><y_0.7211>A woman entered a Pullman car with a small poodle under her arm. After twenty minutes a bewhiskered old farmer leaned over the aisle and asked, \"Be that your dog, ma'am?\"<x_0.751><y_0.7617><class_Text>\n\n<x_0.2832><y_0.768>\"Yes.\"<x_0.3379><y_0.7789><class_Text>\n\n<x_0.2822><y_0.7867>Another twenty minutes. \"Be that your only dog, ma'am.\"\"<x_0.751><y_0.8><class_Text>\n\n<x_0.2832><y_0.8063>\"Yes.\"<x_0.3389><y_0.8164><class_Text>\n\n<x_0.2832><y_0.8242>Twenty minutes more. \"Lady, ain't you 'bout out o' dog?\"<x_0.751><y_0.8391><class_Text>",
+  "elapsed_sec": 1.6210336685180664,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 274,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

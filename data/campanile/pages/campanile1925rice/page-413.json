@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.6972736318408,
+        240.0,
+        362.3027627576403,
+        425.52000000000004
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1099.2845782515992,
+        277.44,
+        1371.7279749822317,
+        405.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        444.2113000710733,
+        444.48,
+        1148.8197412935324,
+        646.8000000000001
+      ],
+      "text": "Linked Together in Service"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        208.0416841506752,
+        723.8399999999999,
+        1384.9893572139304,
+        894.4799999999999
+      ],
+      "text": "The purpose of education is service, and we acquire an education in order to be able to render higher service. The great educational factors are:"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        327.9791852167733,
+        960.0,
+        1186.8487050461977,
+        1010.64
+      ],
+      "text": "The Church - Through its ministers"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        329.92938848614074,
+        1018.08,
+        1150.7699445628998,
+        1068.72
+      ],
+      "text": "The School - Through its teachers"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        329.92938848614074,
+        1076.16,
+        1219.2220793176973,
+        1128.72
+      ],
+      "text": "The Newspaper - Through its editors"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        209.99188742004264,
+        1194.48,
+        1383.039153944563,
+        1421.28
+      ],
+      "text": "These are not all the educational mediums, but they are the most unselfish, for the men and women engaged in these pursuits get their greatest reward through service."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        209.99188742004264,
+        1430.6399999999999,
+        1384.9893572139304,
+        1601.28
+      ],
+      "text": "In a more modest way the telephone is an educational factor and it is our greatest pleasure to serve adequately."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.4853845060412,
+        1708.08,
+        1259.3962666666666,
+        1837.4399999999998
+      ],
+      "text": "SOUTHWESTERN BELL TELEPHONE CO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1200.305107604833,
+        1893.8400000000001,
+        1388.8897637526652,
+        2143.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        225.20347292110873,
+        1897.4399999999998,
+        531.7754268656716,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1348.9105967306325,
+        2289.36,
+        1419.3129347547974,
+        2321.2799999999997
+      ],
+      "text": "[77]"
+    }
+  ],
+  "raw_text": "<x_0.1865><y_0.1><x_0.2627><y_0.1773><class_Picture>\n\n<x_0.6406><y_0.1156><x_0.7803><y_0.1688><class_Picture>\n\n<x_0.3047><y_0.1852>Linked Together in Service<x_0.666><y_0.2695><class_Title>\n\n<x_0.1836><y_0.3016>The purpose of education is service, and we acquire an education in order to be able to render higher service. The great educational factors are:<x_0.7871><y_0.3727><class_Text>\n\n<x_0.2451><y_0.4>The Church - Through its ministers<x_0.6855><y_0.4211><class_List-item>\n\n<x_0.2461><y_0.4242>The School - Through its teachers<x_0.667><y_0.4453><class_List-item>\n\n<x_0.2461><y_0.4484>The Newspaper - Through its editors<x_0.7021><y_0.4703><class_List-item>\n\n<x_0.1846><y_0.4977>These are not all the educational mediums, but they are the most unselfish, for the men and women engaged in these pursuits get their greatest reward through service.<x_0.7861><y_0.5922><class_Text>\n\n<x_0.1846><y_0.5961>In a more modest way the telephone is an educational factor and it is our greatest pleasure to serve adequately.<x_0.7871><y_0.6672><class_Text>\n\n<x_0.251><y_0.7117>SOUTHWESTERN BELL TELEPHONE CO.<x_0.7227><y_0.7656><class_Caption>\n\n<x_0.6924><y_0.7891><x_0.7891><y_0.893><class_Picture>\n\n<x_0.1924><y_0.7906><x_0.3496><y_0.8156><class_Picture>\n\n<x_0.7686><y_0.9539>[77]<x_0.8047><y_0.9672><class_Page-footer>",
+  "elapsed_sec": 3.3163082003593445,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 413,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

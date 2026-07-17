@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        251.6095288888889,
+        283.2,
+        1434.4398933333334,
+        555.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        432.6231466666667,
+        616.8000000000001,
+        1287.7564444444442,
+        691.92
+      ],
+      "text": "The French and Spanish Plays"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        262.92288,
+        736.8,
+        1443.9977244444444,
+        870.0
+      ],
+      "text": "The French and Spanish plays, although not given at the same time, are grouped together because they fall in the category of those things we all attend in hopes of boosting our grades, even though we are usually unable to figure out what they're all about."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.16736,
+        875.52,
+        1442.0471466666665,
+        1106.1599999999999
+      ],
+      "text": "The French play this year had to do with the difficulties presented foreigners by the English language, and particularly the misfortunes of a young French would-be interpreter who probably got his English in a university language course. English _As She Is Spoke_, literal translation of the French title which we are afraid to attempt, proved an enjoyable production, with Jean Sproul, Ray St. John, Paul Creekmore, Sallie Lee St. Louis, Guinevere Miller, J. H. Chillman, Prosper Pelmont, and Eugene Oberle in the cast."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.21678222222215,
+        1111.92,
+        1440.2916266666666,
+        1310.64
+      ],
+      "text": "Marionettes were introduced into university theatricals when the Spanish 310 section presented a one act play, El Amante Corte de Visto, at the Autry House. As the title indicates, it deals with the troubles of a young Spanish swain, who, although near-sighted, prefers to put up with the inconvenience rather than wear glasses and be considered a fop. The play was written by members of the class, and the puppets were made by Mr. Escher."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.21678222222215,
+        1316.16,
+        1440.2916266666666,
+        1548.72
+      ],
+      "text": "Dr. Glasscock’s 400 section gave the Spanish comedy, Ya Somos Tres. The action is rather complicated when three women claim the same husband in the presence of his uncle, upon whom he wishes to make a good impression. By brilliant diplomacy he escapes his predicament. Burt Hinkley was the husband, Joseph Gallegly the uncle, Thelma Wiedman, Rose Wade, and Anna Howe the wives. James Russell, as the real husband of one of the women, makes things more complicated."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.8734577777778,
+        1593.8400000000001,
+        1438.341048888889,
+        2120.6400000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1963><y_0.118><x_0.8027><y_0.2313><class_Picture>\n\n<x_0.2891><y_0.257>The French and Spanish Plays<x_0.7275><y_0.2883><class_Section-header>\n\n<x_0.2021><y_0.307>The French and Spanish plays, although not given at the same time, are grouped together because they fall in the category of those things we all attend in hopes of boosting our grades, even though we are usually unable to figure out what they're all about.<x_0.8076><y_0.3625><class_Text>\n\n<x_0.2012><y_0.3648>The French play this year had to do with the difficulties presented foreigners by the English language, and particularly the misfortunes of a young French would-be interpreter who probably got his English in a university language course. English _As She Is Spoke_, literal translation of the French title which we are afraid to attempt, proved an enjoyable production, with Jean Sproul, Ray St. John, Paul Creekmore, Sallie Lee St. Louis, Guinevere Miller, J. H. Chillman, Prosper Pelmont, and Eugene Oberle in the cast.<x_0.8066><y_0.4609><class_Text>\n\n<x_0.2002><y_0.4633>Marionettes were introduced into university theatricals when the Spanish 310 section presented a one act play, El Amante Corte de Visto, at the Autry House. As the title indicates, it deals with the troubles of a young Spanish swain, who, although near-sighted, prefers to put up with the inconvenience rather than wear glasses and be considered a fop. The play was written by members of the class, and the puppets were made by Mr. Escher.<x_0.8057><y_0.5461><class_Text>\n\n<x_0.2002><y_0.5484>Dr. Glasscock’s 400 section gave the Spanish comedy, Ya Somos Tres. The action is rather complicated when three women claim the same husband in the presence of his uncle, upon whom he wishes to make a good impression. By brilliant diplomacy he escapes his predicament. Burt Hinkley was the husband, Joseph Gallegly the uncle, Thelma Wiedman, Rose Wade, and Anna Howe the wives. James Russell, as the real husband of one of the women, makes things more complicated.<x_0.8057><y_0.6453><class_Text>\n\n<x_0.2031><y_0.6641><x_0.8047><y_0.8836><class_Picture>",
+  "elapsed_sec": 1.364001840353012,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 168,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

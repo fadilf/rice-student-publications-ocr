@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        629.2539635351426,
+        513.84,
+        960.5620375782881,
+        577.44
+      ],
+      "text": "Y.H.C.A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        633.1539997216422,
+        635.52,
+        954.9069851078635,
+        667.44
+      ],
+      "text": "ADVISORY BOARD"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        398.95682672233823,
+        693.84,
+        1160.6338939457203,
+        849.36
+      ],
+      "text": "\\begin{tabular}{cc}\nMrs. Mary L. Blake & Mrs. S. G. McCann\\\\\nMrs. A. L. Guerard & Mrs. J. H. POUND\\\\\nMrs. L. M. HOGSETT & Miss Laura Rice\\\\\nMrs. E. O. Lovett & Mrs. Sarah Siratford\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        699.8446185107864,
+        911.28,
+        874.9562432846207,
+        941.28
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        400.71184300626305,
+        969.3599999999999,
+        1189.104158107168,
+        1123.2
+      ],
+      "text": "\\begin{tabular{cc}\nTannjee Lee Oliphint & President\\\\\nEleanor Taylor & Vice President\\\\\nNaomi Bradshaw & Secretary\\\\\nElizabeth Buhler & Treaswer\\\\\n\\end{array}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        703.5496528879611,
+        1185.1200000000001,
+        884.5113319415449,
+        1214.8799999999999
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        397.00680862908837,
+        1245.1200000000001,
+        1185.3991237299929,
+        1861.92
+      ],
+      "text": "\\begin{tabularicient}\nGladys Bobb & Helen McCollough\\\\\nRuth Bobb & Eva Prather\\\\\nSybilmarie Denniston & Roberta Robinson\\\\\nMary Margaret Forbes & Dorothy Sherrod\\\\\nMary Louise Ford & Dorothy SorrelLS\\\\\nWillie May Garrison & Mildred Schweikart\\\\\nBeatrice Harrison & Elizabeth Strobel\\\\\nMoselle Henderson & Gretchen Steele\\\\\nMartha Frances Hill & Madeline Salter\\\\\nLuddye Kennerly & Flossie May Smith\\\\\nGeane King & Fleda Ray Smith\\\\\nHenen Livengood & Stella Scharnberg\\\\\nSarah Lane & Florence Wilson\\\\\nThelma Long & Cora Agnes Wilson\\\\\nSadie McLean & Marian Wolf\\\\\nDimple Moore & Katherine Wood\\\\\n\\end{ular}"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        667.4743181628393,
+        1867.44,
+        895.8214368823938,
+        1901.28
+      ],
+      "text": "Alice C. Dean"
+    }
+  ],
+  "raw_text": "<x_0.3906><y_0.2141>Y.H.C.A.<x_0.5605><y_0.2406><class_Title>\n\n<x_0.3926><y_0.2648>ADVISORY BOARD<x_0.5576><y_0.2781><class_Section-header>\n\n<x_0.2725><y_0.2891>\\begin{tabular}{cc}\nMrs. Mary L. Blake & Mrs. S. G. McCann\\\\\nMrs. A. L. Guerard & Mrs. J. H. POUND\\\\\nMrs. L. M. HOGSETT & Miss Laura Rice\\\\\nMrs. E. O. Lovett & Mrs. Sarah Siratford\\\\\n\\end{tabular}<x_0.6631><y_0.3539><class_Table>\n\n<x_0.4268><y_0.3797>OFFICERS<x_0.5166><y_0.3922><class_Section-header>\n\n<x_0.2734><y_0.4039>\\begin{tabular{cc}\nTannjee Lee Oliphint & President\\\\\nEleanor Taylor & Vice President\\\\\nNaomi Bradshaw & Secretary\\\\\nElizabeth Buhler & Treaswer\\\\\n\\end{array}<x_0.6777><y_0.468><class_Table>\n\n<x_0.4287><y_0.4938>MEMBERS<x_0.5215><y_0.5062><class_Section-header>\n\n<x_0.2715><y_0.5188>\\begin{tabularicient}\nGladys Bobb & Helen McCollough\\\\\nRuth Bobb & Eva Prather\\\\\nSybilmarie Denniston & Roberta Robinson\\\\\nMary Margaret Forbes & Dorothy Sherrod\\\\\nMary Louise Ford & Dorothy SorrelLS\\\\\nWillie May Garrison & Mildred Schweikart\\\\\nBeatrice Harrison & Elizabeth Strobel\\\\\nMoselle Henderson & Gretchen Steele\\\\\nMartha Frances Hill & Madeline Salter\\\\\nLuddye Kennerly & Flossie May Smith\\\\\nGeane King & Fleda Ray Smith\\\\\nHenen Livengood & Stella Scharnberg\\\\\nSarah Lane & Florence Wilson\\\\\nThelma Long & Cora Agnes Wilson\\\\\nSadie McLean & Marian Wolf\\\\\nDimple Moore & Katherine Wood\\\\\n\\end{ular}<x_0.6758><y_0.7758><class_Table>\n\n<x_0.4102><y_0.7781>Alice C. Dean<x_0.5273><y_0.7922><class_Text>",
+  "elapsed_sec": 9.601083278656006,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 191,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

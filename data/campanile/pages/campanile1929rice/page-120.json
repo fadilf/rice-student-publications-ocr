@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 120,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1892,
+        2640
+      ],
+      "text": "THE FRESHMAN\nCLASS OFFICERS\n\nFRED HART, President\n\nMARJORIE DUNN, Vice-President\n\nKENNETH LEE\nSecretary-Treasurer\n\n\nFARNSWORTH CALHOUN\nChairman Freshman Picnic\n\nCARMEN LEWIS\nAssistant\n\n\nThe Pictures\n\nLeft: Hart, Lee\n\nRight: Dunn, Lewis\n"
+    }
+  ],
+  "raw_text": "THE FRESHMAN\nCLASS OFFICERS\n\nFRED HART, President\n\nMARJORIE DUNN, Vice-President\n\nKENNETH LEE\nSecretary-Treasurer\n\n\nFARNSWORTH CALHOUN\nChairman Freshman Picnic\n\nCARMEN LEWIS\nAssistant\n\n\nThe Pictures\n\nLeft: Hart, Lee\n\nRight: Dunn, Lewis\n",
+  "render_size": [
+    1892,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.76",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

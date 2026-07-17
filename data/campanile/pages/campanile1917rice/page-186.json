@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        155.38102365591402,
+        230.64000000000001,
+        1473.184929032258,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        536.2706236559139,
+        1291.92,
+        1098.1461677419354,
+        2255.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        94.33727311827954,
+        2145.12,
+        456.3091612903225,
+        2229.3599999999997
+      ],
+      "text": "_Every Can Guaranteed_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1139.8821505376343,
+        2143.2,
+        1526.6225892473117,
+        2236.8
+      ],
+      "text": "_Houston Packing Company_"
+    }
+  ],
+  "raw_text": "<x_0.1602><y_0.0961><x_0.8359><y_0.4086><class_Picture>\n\n<x_0.3555><y_0.5383><x_0.6436><y_0.9398><class_Picture>\n\n<x_0.1289><y_0.8938>_Every Can Guaranteed_<x_0.3145><y_0.9289><class_Caption>\n\n<x_0.665><y_0.893>_Houston Packing Company_<x_0.8633><y_0.932><class_Caption>",
+  "elapsed_sec": 3.336354583501816,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 186,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.87793819241983,
+        680.6400000000001,
+        1400.1845177842565,
+        1848.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        640.1808979591837,
+        1873.1999999999998,
+        990.6367626822158,
+        1893.8400000000001
+      ],
+      "text": "THE CAMPANILE OF 1920"
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.2836><x_0.8057><y_0.7703><class_Picture>\n\n<x_0.416><y_0.7805>THE CAMPANILE OF 1920<x_0.5957><y_0.7891><class_Page-footer>",
+  "elapsed_sec": 1.5221345722675323,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 201,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

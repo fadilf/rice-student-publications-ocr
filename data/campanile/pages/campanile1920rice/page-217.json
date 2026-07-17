@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.66616443148692,
+        553.2,
+        809.6556594752187,
+        1025.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        257.3512583090379,
+        1038.72,
+        769.6759976676386,
+        1126.8
+      ],
+      "text": "Yam: \"Tomorrow, Buddy, I start my studious pursuits.\" Ole Lady: \" 'Pursuits' is a good word. They've got a six weeks' start on you.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        333.6051498542274,
+        1304.8799999999999,
+        583.0392349854227,
+        2010.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.76570962099123,
+        2023.1999999999998,
+        718.3850169096211,
+        2068.08
+      ],
+      "text": "\"They also serve who only stand and wait.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        948.7068734693878,
+        436.8,
+        1327.8310810495627,
+        1183.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        744.9081096209911,
+        1228.0800000000002,
+        1392.5786309037899,
+        1995.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        838.3240023323614,
+        2008.08,
+        1325.8808536443148,
+        2071.92
+      ],
+      "text": "THOSE SUNDAY NIGHT SUPPERS. Grub Hound: \"Get some more cheese, will you?\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        840.2742297376093,
+        2070.0,
+        1314.3745119533528,
+        2113.2
+      ],
+      "text": "Waiter: \"The cheese has run out.\" Hound: \"Why didn't you chase it?\""
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.2305><x_0.5029><y_0.4273><class_Picture>\n\n<x_0.2197><y_0.4328>Yam: \"Tomorrow, Buddy, I start my studious pursuits.\" Ole Lady: \" 'Pursuits' is a good word. They've got a six weeks' start on you.\"<x_0.4824><y_0.4695><class_Caption>\n\n<x_0.2588><y_0.5437><x_0.3867><y_0.8375><class_Picture>\n\n<x_0.1953><y_0.843>\"They also serve who only stand and wait.\"<x_0.4561><y_0.8617><class_Caption>\n\n<x_0.5742><y_0.182><x_0.7686><y_0.493><class_Picture>\n\n<x_0.4697><y_0.5117><x_0.8018><y_0.8313><class_Picture>\n\n<x_0.5176><y_0.8367>THOSE SUNDAY NIGHT SUPPERS. Grub Hound: \"Get some more cheese, will you?\"<x_0.7676><y_0.8633><class_Caption>\n\n<x_0.5186><y_0.8625>Waiter: \"The cheese has run out.\" Hound: \"Why didn't you chase it?\"<x_0.7617><y_0.8805><class_Caption>",
+  "elapsed_sec": 0.9470914602279663,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 217,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

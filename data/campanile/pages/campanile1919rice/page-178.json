@@ -1,0 +1,150 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        734.6542408839779,
+        669.3599999999999,
+        1047.251350276243,
+        723.8399999999999
+      ],
+      "text": "P. A. L. S."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        774.6557436464087,
+        738.72,
+        986.1758850828729,
+        776.1600000000001
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.0526232044199,
+        783.84,
+        772.7044508287293,
+        813.84
+      ],
+      "text": "_President:_ OSCIE SANDERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        387.9095071823204,
+        823.2,
+        988.1271779005525,
+        855.12
+      ],
+      "text": "_Vice-President:_ DOROTHY WILSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        509.86530828729275,
+        864.48,
+        959.4431734806628,
+        896.16
+      ],
+      "text": "_Secretary:_ DOROTHY IEE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        637.4798585635359,
+        901.9200000000001,
+        1182.4759425414366,
+        933.84
+      ],
+      "text": "_Treasurer:_ CAROLINE GEMMER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        755.5330740331491,
+        941.28,
+        1453.120256353591,
+        974.88
+      ],
+      "text": "_Representative-at-large:_ ROSELLE HURLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        864.2200839779006,
+        980.6400000000001,
+        1344.4332464088398,
+        1016.16
+      ],
+      "text": "_Critic:_ MARGUERITE JOHN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        753.7769104972376,
+        1046.16,
+        984.2245922651933,
+        1168.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        767.0457016574587,
+        1218.72,
+        980.5171359116022,
+        1254.48
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.27270718232046,
+        1282.56,
+        698.5553237569061,
+        1539.36
+      ],
+      "text": "MABFLLE ANDREWS HELEN BARBER PATRICIA BEAUMONT MARGARET BLACKWELL LILLIAN DAVENPORT CAPOLINE GEMMER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        934.6617546961326,
+        1284.48,
+        1264.4302408839778,
+        1541.28
+      ],
+      "text": "MARGARET HARREL ROSALEE HEMPHILLIDAWYNNE HOWARD GRACE HUBBELL ROSELLE HURLEV MARGUERITE John"
+    }
+  ],
+  "raw_text": "<x_0.4414><y_0.2789>P. A. L. S.<x_0.6016><y_0.3016><class_Section-header>\n\n<x_0.4619><y_0.3078>OFFICERS<x_0.5703><y_0.3234><class_Section-header>\n\n<x_0.2197><y_0.3266>_President:_ OSCIE SANDERS<x_0.4609><y_0.3391><class_Text>\n\n<x_0.2637><y_0.343>_Vice-President:_ DOROTHY WILSON<x_0.5713><y_0.3563><class_Text>\n\n<x_0.3262><y_0.3602>_Secretary:_ DOROTHY IEE<x_0.5566><y_0.3734><class_Text>\n\n<x_0.3916><y_0.3758>_Treasurer:_ CAROLINE GEMMER<x_0.6709><y_0.3891><class_Text>\n\n<x_0.4521><y_0.3922>_Representative-at-large:_ ROSELLE HURLEY<x_0.8096><y_0.4062><class_Text>\n\n<x_0.5078><y_0.4086>_Critic:_ MARGUERITE JOHN<x_0.7539><y_0.4234><class_Text>\n\n<x_0.4512><y_0.4359><x_0.5693><y_0.4867><class_Picture>\n\n<x_0.458><y_0.5078>MEMBERS<x_0.5674><y_0.5227><class_Section-header>\n\n<x_0.2275><y_0.5344>MABFLLE ANDREWS HELEN BARBER PATRICIA BEAUMONT MARGARET BLACKWELL LILLIAN DAVENPORT CAPOLINE GEMMER<x_0.4229><y_0.6414><class_Text>\n\n<x_0.5439><y_0.5352>MARGARET HARREL ROSALEE HEMPHILLIDAWYNNE HOWARD GRACE HUBBELL ROSELLE HURLEV MARGUERITE John<x_0.7129><y_0.6422><class_Text>",
+  "elapsed_sec": 4.484585762023926,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.64",
+  "page": 178,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.64",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

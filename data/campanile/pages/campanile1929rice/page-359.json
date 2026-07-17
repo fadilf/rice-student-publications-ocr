@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 359,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1685,
+        2400
+      ],
+      "text": "HENKE & PILLOT\n\n(INCORPORATED)\n\nGrocers\n\n302 to 310 Milam Street\n2806 to 2816 Travis Street\n3000 Washington Avenue\n\n\"Where you get the Most of\nthe Best for the Price\"\n"
+    }
+  ],
+  "raw_text": "HENKE & PILLOT\n\n(INCORPORATED)\n\nGrocers\n\n302 to 310 Milam Street\n2806 to 2816 Travis Street\n3000 Washington Avenue\n\n\"Where you get the Most of\nthe Best for the Price\"\n",
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

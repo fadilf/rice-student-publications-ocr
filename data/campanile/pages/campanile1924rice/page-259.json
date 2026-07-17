@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        539.2129436920883,
+        324.47999999999996,
+        1051.7456992159657,
+        378.71999999999997
+      ],
+      "text": "The Letter Men"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        836.3531746258018,
+        526.8,
+        1150.857476835353,
+        598.08
+      ],
+      "text": "MELTON, H. PALMER Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.2947683535281,
+        423.84000000000003,
+        472.48808553100497,
+        1168.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        592.4757690662865,
+        624.48,
+        1394.7348823948682,
+        1140.0
+      ],
+      "text": "Without \"Peg\" the 1923 baseball team would have been like a ship without a rudder. Captain Melton won the love of all Rice students and the recognition of all Texas when he performed the almost impossible and superhuman feat of pitching two full games, 18 in- nings, in a double-header against the Texas Aggies, winning both games. To our certain knowledge this has never before been accomplished in the Southwest- ern Conference, or any place that we ever heard of. In addition to having a dependable \"iron arm,\" Mel- ton was one of the hardest hitters on the club, and his departure from the Owl ranks this year will leave a vacancy that will be impossible to fill next season."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.37220242337844,
+        1426.8000000000002,
+        785.0413684960798,
+        1500.0
+      ],
+      "text": "HALE, WILLIAM LINDSEY Mayfield, Ky."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        1524.48,
+        998.28777191732,
+        1878.72
+      ],
+      "text": "Next to \"Peg\", Hale was the most outstanding man as was shown when his teammates elected him as Captain of the Owl team for 1924. Hale did all of the receiving for Rice and has been rated as being one of the best catchers and hitters that Rice ever boasted of. He has a thorough knowledge of the great American game and is always cool and deliberate and has a great faculty for working his pitchers and pepping up the whole squad."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1105.0085245901637,
+        1276.8000000000002,
+        1360.3969436920884,
+        2017.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3545><y_0.1352>The Letter Men<x_0.6172><y_0.1578><class_Title>\n\n<x_0.5068><y_0.2195>MELTON, H. PALMER Houston, Texas<x_0.668><y_0.2492><class_Caption>\n\n<x_0.1895><y_0.1766><x_0.3203><y_0.4867><class_Picture>\n\n<x_0.3818><y_0.2602>Without \"Peg\" the 1923 baseball team would have been like a ship without a rudder. Captain Melton won the love of all Rice students and the recognition of all Texas when he performed the almost impossible and superhuman feat of pitching two full games, 18 in- nings, in a double-header against the Texas Aggies, winning both games. To our certain knowledge this has never before been accomplished in the Southwest- ern Conference, or any place that we ever heard of. In addition to having a dependable \"iron arm,\" Mel- ton was one of the hardest hitters on the club, and his departure from the Owl ranks this year will leave a vacancy that will be impossible to fill next season.<x_0.793><y_0.475><class_Text>\n\n<x_0.29><y_0.5945>HALE, WILLIAM LINDSEY Mayfield, Ky.<x_0.4805><y_0.625><class_Caption>\n\n<x_0.1787><y_0.6352>Next to \"Peg\", Hale was the most outstanding man as was shown when his teammates elected him as Captain of the Owl team for 1924. Hale did all of the receiving for Rice and has been rated as being one of the best catchers and hitters that Rice ever boasted of. He has a thorough knowledge of the great American game and is always cool and deliberate and has a great faculty for working his pitchers and pepping up the whole squad.<x_0.5898><y_0.7828><class_Text>\n\n<x_0.6445><y_0.532><x_0.7754><y_0.8406><class_Picture>",
+  "elapsed_sec": 2.1548048853874207,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 259,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

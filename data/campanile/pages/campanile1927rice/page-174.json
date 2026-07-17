@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.0216993890021,
+        290.64,
+        650.6538742701969,
+        442.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        824.0920407331975,
+        307.44,
+        942.1236388323151,
+        423.84000000000003
+      ],
+      "text": "Big Kate"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1117.5127408010862,
+        288.72,
+        1466.144915682281,
+        436.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        296.3639864222675,
+        500.64000000000004,
+        1473.753564154786,
+        772.5600000000001
+      ],
+      "text": "Catherine the Great of Russia has been made the central character of many and varied types of dramatic and fictional writing and the one phase of that interesting queen’s life treated at greatest length is her constant pursuit of interesting and hand- some men. \"Big Kate\" is no exception to this rule and furthermore this play is written in the same humorous vein as is found in the majority of those with the same theme. But Nirdlinger has placed in this version an element of suspense which made the play one of the best curtain-raisers the dramatic Club has produced in several seasons."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        294.4130509164969,
+        776.1600000000001,
+        1475.7044996605568,
+        1245.1200000000001
+      ],
+      "text": "The credit the play deserves is a result of both the careful direction by Philip B. Gove and the performances of a well balanced cast. Rosa Pomerantz was admirably placed in the role of the central character, Big Kate, Queen of Russia, at the time of the action extremely interested in the speaking of English--due to the presence of a new and fascinating Maitre d'Anglais at the court. As Vaughn, the man in question, Hollis Clark made his first appearance an auspicious one. Another debut of note was that of Fay Etta Hutton as Princess Xenia, who was a deal more successful with the Maitre d' Anglais than the Queen. Edwin Wolf made the most of a small but important part in Khitroff, a brusque Russian officer, whose English vocabulary was slight but, to say the least, expressive. The remaining part that of Vlas, trusty servant of Catherine, was taken by Vaughn Albertson, who was seen more than heard--nevertheless with impressiveness."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        300.07076388323156,
+        1485.1200000000001,
+        1469.8516931432453,
+        2070.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1211><x_0.3906><y_0.1844><class_Picture>\n\n<x_0.4795><y_0.1281>Big Kate<x_0.54><y_0.1766><class_Caption>\n\n<x_0.6299><y_0.1203><x_0.8086><y_0.182><class_Picture>\n\n<x_0.209><y_0.2086>Catherine the Great of Russia has been made the central character of many and varied types of dramatic and fictional writing and the one phase of that interesting queen’s life treated at greatest length is her constant pursuit of interesting and hand- some men. \"Big Kate\" is no exception to this rule and furthermore this play is written in the same humorous vein as is found in the majority of those with the same theme. But Nirdlinger has placed in this version an element of suspense which made the play one of the best curtain-raisers the dramatic Club has produced in several seasons.<x_0.8125><y_0.3219><class_Text>\n\n<x_0.208><y_0.3234>The credit the play deserves is a result of both the careful direction by Philip B. Gove and the performances of a well balanced cast. Rosa Pomerantz was admirably placed in the role of the central character, Big Kate, Queen of Russia, at the time of the action extremely interested in the speaking of English--due to the presence of a new and fascinating Maitre d'Anglais at the court. As Vaughn, the man in question, Hollis Clark made his first appearance an auspicious one. Another debut of note was that of Fay Etta Hutton as Princess Xenia, who was a deal more successful with the Maitre d' Anglais than the Queen. Edwin Wolf made the most of a small but important part in Khitroff, a brusque Russian officer, whose English vocabulary was slight but, to say the least, expressive. The remaining part that of Vlas, trusty servant of Catherine, was taken by Vaughn Albertson, who was seen more than heard--nevertheless with impressiveness.<x_0.8135><y_0.5188><class_Text>\n\n<x_0.2109><y_0.6188><x_0.8105><y_0.8625><class_Picture>",
+  "elapsed_sec": 1.3570809960365295,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 174,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

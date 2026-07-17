@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        724.9659304589708,
+        412.56,
+        1056.4368133518778,
+        470.64
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        538.2574931849791,
+        553.2,
+        1246.8521057023643,
+        721.9200000000001
+      ],
+      "text": "# South Texas Cotton Oil Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        707.7973385257302,
+        823.2,
+        1090.7739972183588,
+        879.36
+      ],
+      "text": "Manufacturers of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        723.0149541029207,
+        961.92,
+        1065.9965974965228,
+        1023.8399999999999
+      ],
+      "text": "PLATO"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        783.8854164116829,
+        1078.08,
+        1002.9800611961057,
+        1325.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        785.8363927677331,
+        1346.1599999999999,
+        1006.8820139082057,
+        1376.16
+      ],
+      "text": "SALAD OIL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        852.5597841446453,
+        1462.5600000000002,
+        932.5498147426982,
+        1503.8400000000001
+      ],
+      "text": "and"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        620.0034025034771,
+        1618.0800000000002,
+        1174.470882892907,
+        1681.9199999999998
+      ],
+      "text": "PANCRUST"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        757.352137969402,
+        1728.72,
+        1004.9310375521558,
+        1948.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        755.4011616133519,
+        1976.16,
+        1026.0015821974966,
+        2008.08
+      ],
+      "text": "SHORTENING"
+    }
+  ],
+  "raw_text": "<x_0.4395><y_0.1719>_Compliments of_<x_0.6094><y_0.1961><class_Caption>\n\n<x_0.3438><y_0.2305># South Texas Cotton Oil Company<x_0.707><y_0.3008><class_Caption>\n\n<x_0.4307><y_0.343>Manufacturers of<x_0.627><y_0.3664><class_Caption>\n\n<x_0.4385><y_0.4008>PLATO<x_0.6143><y_0.4266><class_Caption>\n\n<x_0.4697><y_0.4492><x_0.582><y_0.5523><class_Picture>\n\n<x_0.4707><y_0.5609>SALAD OIL<x_0.584><y_0.5734><class_Caption>\n\n<x_0.5049><y_0.6094>and<x_0.5459><y_0.6266><class_Caption>\n\n<x_0.3857><y_0.6742>PANCRUST<x_0.6699><y_0.7008><class_Caption>\n\n<x_0.4561><y_0.7203><x_0.583><y_0.8117><class_Picture>\n\n<x_0.4551><y_0.8234>SHORTENING<x_0.5938><y_0.8367><class_Caption>",
+  "elapsed_sec": 1.7030484974384308,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 348,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        167.0875284457478,
+        354.48,
+        1325.2099354838708,
+        965.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        523.2828316715543,
+        1136.16,
+        955.7499659824047,
+        1156.8
+      ],
+      "text": "MERRITT, WILLIAM EDWARD, JR."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        654.7590826979473,
+        1162.56,
+        827.9800187683283,
+        1181.28
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        197.51823343108506,
+        1241.28,
+        574.7809478005865,
+        1260.0
+      ],
+      "text": "MELLINGER, JOHN SWEENNEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.01634956011728,
+        1267.44,
+        422.2372856304985,
+        1286.16
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        967.0639460410556,
+        1243.2,
+        1287.1715542521995,
+        1261.92
+      ],
+      "text": "MEYER, JOHN NICHOLAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1085.2755307917887,
+        1269.3600000000001,
+        1233.917820527859,
+        1288.08
+      ],
+      "text": "Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        197.51823343108506,
+        1346.1599999999999,
+        510.01816539589447,
+        1363.1999999999998
+      ],
+      "text": "MILLER, LUCILE MARIE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        250.96703577712606,
+        1372.56,
+        420.4816680351907,
+        1391.28
+      ],
+      "text": "Bellville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        932.9269372434019,
+        1348.08,
+        1285.2208680351905,
+        1364.8799999999999
+      ],
+      "text": "MOORE, LOUISE GILLESPIE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1060.5018158357773,
+        1374.48,
+        1231.9671343108505,
+        1393.2
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        159.4798521994135,
+        1580.6399999999999,
+        1317.6022592375366,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.1477><x_0.7695><y_0.4023><class_Picture>\n\n<x_0.3584><y_0.4734>MERRITT, WILLIAM EDWARD, JR.<x_0.5801><y_0.482><class_Text>\n\n<x_0.4258><y_0.4844>Houston, Texas<x_0.5146><y_0.4922><class_Text>\n\n<x_0.1914><y_0.5172>MELLINGER, JOHN SWEENNEY<x_0.3848><y_0.525><class_Text>\n\n<x_0.2178><y_0.5281>Houston, Texas<x_0.3066><y_0.5359><class_Text>\n\n<x_0.5859><y_0.518>MEYER, JOHN NICHOLAS<x_0.75><y_0.5258><class_Text>\n\n<x_0.6465><y_0.5289>Dallas, Texas<x_0.7227><y_0.5367><class_Text>\n\n<x_0.1914><y_0.5609>MILLER, LUCILE MARIE<x_0.3516><y_0.568><class_Text>\n\n<x_0.2188><y_0.5719>Bellville, Texas<x_0.3057><y_0.5797><class_Text>\n\n<x_0.5684><y_0.5617>MOORE, LOUISE GILLESPIE<x_0.749><y_0.5687><class_Text>\n\n<x_0.6338><y_0.5727>Houston, Texas<x_0.7217><y_0.5805><class_Text>\n\n<x_0.1719><y_0.6586><x_0.7656><y_0.8539><class_Picture>",
+  "elapsed_sec": 0.9686844050884247,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 86,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

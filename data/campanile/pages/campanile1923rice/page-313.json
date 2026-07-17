@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.62557105080026,
+        290.64,
+        1442.41150842032,
+        1078.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.8459256784969,
+        1166.16,
+        1153.0288233820459,
+        1535.52
+      ],
+      "text": "Among the many things for which this great jewelry store is famous, by no means the least in importance is the creation of the official ring of the RICE GRADUATE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        690.2895298538622,
+        1548.72,
+        762.6352011134309,
+        1691.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        400.71184300626305,
+        1756.8,
+        1059.6229567153791,
+        1923.84
+      ],
+      "text": "Jewels, Platinum, and Gold Jewelry Watches, Silver, Crystal, China and Art Waters"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        492.16769157967985,
+        2017.44,
+        964.4620737647878,
+        2212.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1211><x_0.8076><y_0.4492><class_Picture>\n\n<x_0.2227><y_0.4859>Among the many things for which this great jewelry store is famous, by no means the least in importance is the creation of the official ring of the RICE GRADUATE<x_0.6592><y_0.6398><class_Text>\n\n<x_0.4219><y_0.6453><x_0.459><y_0.7047><class_Picture>\n\n<x_0.2734><y_0.732>Jewels, Platinum, and Gold Jewelry Watches, Silver, Crystal, China and Art Waters<x_0.6113><y_0.8016><class_Text>\n\n<x_0.3203><y_0.8406><x_0.5625><y_0.9219><class_Picture>",
+  "elapsed_sec": 1.486309677362442,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 313,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

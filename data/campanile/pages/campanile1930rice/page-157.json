@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        140.90350344827584,
+        296.15999999999997,
+        1436.493903448276,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        142.8544,
+        2011.92,
+        1434.5430068965518,
+        2036.16
+      ],
+      "text": "Initiations: Engineers brought dogs; the OWLS wore bathing suits; but look at the Architects! Now if the OWLS..."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        125.68651034482755,
+        2070.0,
+        1428.8854068965516,
+        2143.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1191><y_0.1234><x_0.7832><y_0.8289><class_Picture>\n\n<x_0.1201><y_0.8383>Initiations: Engineers brought dogs; the OWLS wore bathing suits; but look at the Architects! Now if the OWLS...<x_0.7822><y_0.8484><class_Text>\n\n<x_0.1113><y_0.8625><x_0.7793><y_0.893><class_Picture>",
+  "elapsed_sec": 0.835116058588028,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 157,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

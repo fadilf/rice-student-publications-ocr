@@ -1,0 +1,138 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        699.5917103064066,
+        294.888,
+        1104.1221615598886,
+        367.224
+      ],
+      "text": "_Texas 29, Rice 0_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        253.21328133704736,
+        408.408,
+        1118.7153025069638,
+        849.816
+      ],
+      "text": "Another story that runs somewhat like the pre- ceding one; a light, fighting team against a heavy, aggressive one. The University eleven made good use of its twenty-pound man-for-man advantage in weight and ploughed through the Owls for three touchdowns. Swenson made the fourth in the last quarter, when he intercepted a forward pass and ran twenty yards across the line."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        255.35933147632312,
+        878.592,
+        1116.7838573816155,
+        1095.0720000000001
+      ],
+      "text": "Charlie Swartz was the outstanding player of the game, and his work this day, without a doubt, made certain his selection as All-Southwestern half-back. The manner in which he caught passes and side-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        684.9985693593314,
+        1111.704,
+        1546.4230952646237,
+        1324.2240000000002
+      ],
+      "text": "stepped for long gains was a delight to witness. Bill Simpson can hardly be given less credit, for he was the only Rice man who was able to make headway through the heavy Texas line."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        682.8525192200557,
+        1371.4799999999998,
+        1548.3545403899723,
+        1639.704
+      ],
+      "text": "Getting the jump on the Longhorns, the Owls kept the ball in Texas territory for the first half of the first quarter, threatening to score, but when the Long- horns started, they marched down the field steadily by means of line bucks."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        680.7064690807799,
+        1672.7040000000002,
+        1542.1309949860724,
+        1769.592
+      ],
+      "text": "At the opening of the second half the Owls came within ten yards of scoring by good use of forward"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        257.5053816155989,
+        1843.776,
+        1531.615349303621,
+        2336.928
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1246.6198908077993,
+        495.0,
+        1508.6526128133703,
+        967.296
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1244.4738406685237,
+        1006.3679999999999,
+        1456.2889894150417,
+        1033.296
+      ],
+      "text": "\"Bill\" SIMPSON"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        290.98376378830085,
+        1185.888,
+        619.9732501392758,
+        1701.4799999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        372.7482740947075,
+        1738.704,
+        515.2460033426185,
+        1767.48
+      ],
+      "text": "R. H. RAV"
+    }
+  ],
+  "raw_text": "<x_0.3945><y_0.1117>_Texas 29, Rice 0_<x_0.583><y_0.1391><class_Title>\n\n<x_0.1865><y_0.1547>Another story that runs somewhat like the pre- ceding one; a light, fighting team against a heavy, aggressive one. The University eleven made good use of its twenty-pound man-for-man advantage in weight and ploughed through the Owls for three touchdowns. Swenson made the fourth in the last quarter, when he intercepted a forward pass and ran twenty yards across the line.<x_0.5898><y_0.3219><class_Text>\n\n<x_0.1875><y_0.3328>Charlie Swartz was the outstanding player of the game, and his work this day, without a doubt, made certain his selection as All-Southwestern half-back. The manner in which he caught passes and side-<x_0.5889><y_0.4148><class_Text>\n\n<x_0.3877><y_0.4211>stepped for long gains was a delight to witness. Bill Simpson can hardly be given less credit, for he was the only Rice man who was able to make headway through the heavy Texas line.<x_0.7891><y_0.5016><class_Text>\n\n<x_0.3867><y_0.5195>Getting the jump on the Longhorns, the Owls kept the ball in Texas territory for the first half of the first quarter, threatening to score, but when the Long- horns started, they marched down the field steadily by means of line bucks.<x_0.79><y_0.6211><class_Text>\n\n<x_0.3857><y_0.6336>At the opening of the second half the Owls came within ten yards of scoring by good use of forward<x_0.7871><y_0.6703><class_Text>\n\n<x_0.1885><y_0.6984><x_0.7822><y_0.8852><class_Picture>\n\n<x_0.6494><y_0.1875><x_0.7715><y_0.3664><class_Picture>\n\n<x_0.6484><y_0.3812>\"Bill\" SIMPSON<x_0.7471><y_0.3914><class_Caption>\n\n<x_0.2041><y_0.4492><x_0.3574><y_0.6445><class_Picture>\n\n<x_0.2422><y_0.6586>R. H. RAV<x_0.3086><y_0.6695><class_Caption>",
+  "elapsed_sec": 4.10860276222229,
+  "image_size": [
+    1852,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 233,
+  "render_size": [
+    1852,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.67",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

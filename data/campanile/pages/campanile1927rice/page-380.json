@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        392.4681713909031,
+        365.2376,
+        836.660740936058,
+        459.6956
+      ],
+      "text": "Sakowitz Broy"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        342.4571285431773,
+        480.52479999999997,
+        888.4438286090968,
+        675.4957999999999
+      ],
+      "text": "Cater to the particular clothing requirements of college men -- and are recognized center for university styles in"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        457.83693605800914,
+        711.5836,
+        763.4162214897824,
+        785.2124
+      ],
+      "text": "SUITS-HATS-SHOES AND FURNISHINGS"
+    }
+  ],
+  "raw_text": "<x_0.2432><y_0.1508>Sakowitz Broy<x_0.4688><y_0.1898><class_Title>\n\n<x_0.2178><y_0.1984>Cater to the particular clothing requirements of college men -- and are recognized center for university styles in<x_0.4951><y_0.2789><class_Text>\n\n<x_0.2764><y_0.2938>SUITS-HATS-SHOES AND FURNISHINGS<x_0.4316><y_0.3242><class_Caption>",
+  "elapsed_sec": 1.2904057502746582,
+  "image_size": [
+    1795,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.32",
+  "page": 380,
+  "render_size": [
+    1795,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.32",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

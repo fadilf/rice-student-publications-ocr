@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        182.9568296507484,
+        268.08,
+        1392.783863150392,
+        663.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        487.7060356379187,
+        714.48,
+        1086.0836379187456,
+        751.9200000000001
+      ],
+      "text": "# Rice Wins T. I. A. A. Meet"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.66376621525308,
+        794.88,
+        1385.174888096935,
+        911.28
+      ],
+      "text": "The Rice Owl tracksters won the T. I. A . meet in an easy manner, taking first place with a score of 33 points. Their nearest opponent was T. C. U. with 24 points."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.66376621525308,
+        916.8000000000001,
+        1383.223868852459,
+        1064.8799999999999
+      ],
+      "text": "Coach Arbuckle did not take his entire squad up to the meet but selected the men that he thought would be capable of placing. His judgment turned out to be right and the Owls journeyed back to Houston with the T. I.A.A. meet tucked under their feathers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.90784889522453,
+        1076.16,
+        1387.1259073414112,
+        1271.28
+      ],
+      "text": "Fred Stancliff, the wizard with the shot and discus took first place in both of those events, while Captain Hinkley added another feather to his cap by taking first place in the broad jump. Silas Watt, that smooth cinder man of 440 fame, brought back home the first honors of that contest, while Coleman finished third in the mile and Thomas won second place in the javelin throw."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.66376621525308,
+        1276.8000000000002,
+        1383.223868852459,
+        1351.92
+      ],
+      "text": "Medals for winning places in this meet were awarded to the Owl track men at the end of the season by J. H. Hughes, president of the Student Association."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.61478545972918,
+        1381.9199999999998,
+        1388.8818246614399,
+        2070.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1117><x_0.792><y_0.2766><class_Picture>\n\n<x_0.3281><y_0.2977># Rice Wins T. I. A. A. Meet<x_0.6348><y_0.3133><class_Title>\n\n<x_0.1738><y_0.3312>The Rice Owl tracksters won the T. I. A . meet in an easy manner, taking first place with a score of 33 points. Their nearest opponent was T. C. U. with 24 points.<x_0.7881><y_0.3797><class_Text>\n\n<x_0.1738><y_0.382>Coach Arbuckle did not take his entire squad up to the meet but selected the men that he thought would be capable of placing. His judgment turned out to be right and the Owls journeyed back to Houston with the T. I.A.A. meet tucked under their feathers.<x_0.7871><y_0.4437><class_Text>\n\n<x_0.1729><y_0.4484>Fred Stancliff, the wizard with the shot and discus took first place in both of those events, while Captain Hinkley added another feather to his cap by taking first place in the broad jump. Silas Watt, that smooth cinder man of 440 fame, brought back home the first honors of that contest, while Coleman finished third in the mile and Thomas won second place in the javelin throw.<x_0.7891><y_0.5297><class_Text>\n\n<x_0.1738><y_0.532>Medals for winning places in this meet were awarded to the Owl track men at the end of the season by J. H. Hughes, president of the Student Association.<x_0.7871><y_0.5633><class_Text>\n\n<x_0.1748><y_0.5758><x_0.79><y_0.8625><class_Picture>",
+  "elapsed_sec": 1.8897568583488464,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 275,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

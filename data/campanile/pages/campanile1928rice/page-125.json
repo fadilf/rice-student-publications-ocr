@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        239.9554285714286,
+        275.52,
+        830.6749714285714,
+        1031.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.17737142857146,
+        1063.2,
+        649.6354285714286,
+        1083.84
+      ],
+      "text": "MISS MARJORIE LOCKMAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        369.68742857142854,
+        1115.52,
+        569.6502857142856,
+        1149.36
+      ],
+      "text": "_May Queen ’27_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        1166.16,
+        689.6279999999999,
+        1880.6399999999999
+      ],
+      "text": "Upon Miss Susie Fondren the student body of Rice chote to shower the highest honor and greatest tribute that can be paid to one of its co-eds. By the general will Miss Fondren was named to be Queen of the May in 1927. Up- on this \"maddest, merriest day\" Rice pays homage to its beautiful and popular, but there is a much deeper and affectionate feeling portrayed by a student body in its choice of a queen than to be merely the fairest of the fair. Appreciation could be no more appropriately shown by a college to its parting favor- ite than in this way."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.73874285714282,
+        1884.48,
+        628.7612571428571,
+        2118.7200000000003
+      ],
+      "text": "Miss Fondren was also prominent in various other school activities. She was president of the Elizabeth Baldwin Literary Society in 1925."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        990.6452571428571,
+        279.36,
+        1304.928342857143,
+        315.12
+      ],
+      "text": "_All-College Queen ’27_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        895.4434285714285,
+        333.84000000000003,
+        1440.3178285714284,
+        766.8000000000001
+      ],
+      "text": "Rice is most proud, and with just cause, of the beauty of its co-eds.. Miss Marjorie Lockman has not only carried this reputation far afield but has estab- lished its supremacy among the colleges of America. As the Princess from Rice to the Dallas Fair Miss Lockman was proclaimed All-College Queen and reigned supreme at the Grand Ball which opened the social calendar for the Fair and for Dallas society."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        708.7464,
+        791.28,
+        1474.6529142857146,
+        2184.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1080.1896,
+        2120.6400000000003,
+        1325.9976,
+        2137.44
+      ],
+      "text": "MISS SUSIE FONDREN"
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1148><x_0.4883><y_0.4297><class_Picture>\n\n<x_0.2461><y_0.443>MISS MARJORIE LOCKMAN<x_0.3955><y_0.4516><class_Caption>\n\n<x_0.252><y_0.4648>_May Queen ’27_<x_0.3545><y_0.4789><class_Section-header>\n\n<x_0.1768><y_0.4859>Upon Miss Susie Fondren the student body of Rice chote to shower the highest honor and greatest tribute that can be paid to one of its co-eds. By the general will Miss Fondren was named to be Queen of the May in 1927. Up- on this \"maddest, merriest day\" Rice pays homage to its beautiful and popular, but there is a much deeper and affectionate feeling portrayed by a student body in its choice of a queen than to be merely the fairest of the fair. Appreciation could be no more appropriately shown by a college to its parting favor- ite than in this way.<x_0.416><y_0.7836><class_Text>\n\n<x_0.1777><y_0.7852>Miss Fondren was also prominent in various other school activities. She was president of the Elizabeth Baldwin Literary Society in 1925.<x_0.3848><y_0.8828><class_Text>\n\n<x_0.5703><y_0.1164>_All-College Queen ’27_<x_0.7314><y_0.1313><class_Section-header>\n\n<x_0.5215><y_0.1391>Rice is most proud, and with just cause, of the beauty of its co-eds.. Miss Marjorie Lockman has not only carried this reputation far afield but has estab- lished its supremacy among the colleges of America. As the Princess from Rice to the Dallas Fair Miss Lockman was proclaimed All-College Queen and reigned supreme at the Grand Ball which opened the social calendar for the Fair and for Dallas society.<x_0.8008><y_0.3195><class_Text>\n\n<x_0.4258><y_0.3297><x_0.8184><y_0.9102><class_Picture>\n\n<x_0.6162><y_0.8836>MISS SUSIE FONDREN<x_0.7422><y_0.8906><class_Caption>",
+  "elapsed_sec": 1.9107607901096344,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 125,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        578.8772991028295,
+        575.225,
+        1059.344265010352,
+        650.7914
+      ],
+      "text": "The Autry House"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        334.8055917184265,
+        692.4498,
+        1286.29158647343,
+        1246.8456
+      ],
+      "text": "The Autry House has been called 'The Fireside of Rice,' and it is all of that. There is hardly a phase of Rice activities that it does not touch. If we want to loaf, we go over to the Autry House, where there are lots of comfortable chairs, and newspapers and magazines, and our wants in the line of refreshment are taken care of at the canteen. When we get tired of the mess hall grub and crave home cooking, we go over to The Autry House and Polly fixes us up. If we want to have a banquet, and get something to eat with it, without having to hock the Old Lady's watch to do so, we go over and talk to Mrs. Blake. If we hold a meeting of any sort, the Autry House is the handiest place. If we give a dance or a play, we use the Autry House. We can't seem to get along without it, but if it were not for Dr. Masterson and Mrs. Blake there wouldn't be an Autry House."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        330.86895127674256,
+        1245.1502,
+        1276.6468173913042,
+        1527.071
+      ],
+      "text": "Episcopal services are held there on Sundays by Dr. Master- son, but they are open to all Rice. Bible classes are conducted where real discussion is fostered, and words are not minced. It's mighty nice sometimes, to be able to talk things over with Dr. Masterson, for he does not hand out sugary pap that other men in his position sometimes do. He has put many students in the way of getting jobs that have helped pay their way."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        328.9006310559006,
+        1525.1334000000002,
+        1272.7101769496203,
+        1803.179
+      ],
+      "text": "Something new was introduced this year with the inauguration of open house every Sunday evening for Rice students. The girls were kind enough to provide refreshments, usually there was a musical program, and we could all go over and have a fine time chattering with our friends. The Autry House has thus become not only the 'Fireside of Rice,’ but the front parlor as well."
+    }
+  ],
+  "raw_text": "<x_0.3584><y_0.2375>The Autry House<x_0.6025><y_0.2687><class_Title>\n\n<x_0.2344><y_0.2859>The Autry House has been called 'The Fireside of Rice,' and it is all of that. There is hardly a phase of Rice activities that it does not touch. If we want to loaf, we go over to the Autry House, where there are lots of comfortable chairs, and newspapers and magazines, and our wants in the line of refreshment are taken care of at the canteen. When we get tired of the mess hall grub and crave home cooking, we go over to The Autry House and Polly fixes us up. If we want to have a banquet, and get something to eat with it, without having to hock the Old Lady's watch to do so, we go over and talk to Mrs. Blake. If we hold a meeting of any sort, the Autry House is the handiest place. If we give a dance or a play, we use the Autry House. We can't seem to get along without it, but if it were not for Dr. Masterson and Mrs. Blake there wouldn't be an Autry House.<x_0.7178><y_0.5148><class_Text>\n\n<x_0.2324><y_0.5141>Episcopal services are held there on Sundays by Dr. Master- son, but they are open to all Rice. Bible classes are conducted where real discussion is fostered, and words are not minced. It's mighty nice sometimes, to be able to talk things over with Dr. Masterson, for he does not hand out sugary pap that other men in his position sometimes do. He has put many students in the way of getting jobs that have helped pay their way.<x_0.7129><y_0.6305><class_Text>\n\n<x_0.2314><y_0.6297>Something new was introduced this year with the inauguration of open house every Sunday evening for Rice students. The girls were kind enough to provide refreshments, usually there was a musical program, and we could all go over and have a fine time chattering with our friends. The Autry House has thus become not only the 'Fireside of Rice,’ but the front parlor as well.<x_0.7109><y_0.7445><class_Text>",
+  "elapsed_sec": 8.64251184463501,
+  "image_size": [
+    1714,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.74",
+  "page": 159,
+  "render_size": [
+    1714,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.74",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.44005901183024,
+        264.48,
+        1392.8810488517745,
+        776.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.89663131524003,
+        860.64,
+        699.8446185107864,
+        920.64
+      ],
+      "text": "MARTHA CAMPBELL SCOTT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.5017018789144,
+        986.16,
+        693.994564231037,
+        1046.16
+      ],
+      "text": "DOROTHY ETHEL SEAMAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        370.29156075156567,
+        1111.92,
+        705.4996709812109,
+        1170.0
+      ],
+      "text": "FRANCES EUGENIA SELLER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        433.08214335421013,
+        1235.52,
+        644.4641046624913,
+        1295.52
+      ],
+      "text": "PaULINE Sewell Mexia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        406.5618972860125,
+        1359.3600000000001,
+        673.1293706332638,
+        1419.3600000000001
+      ],
+      "text": "EDGAR SMITH SHERRAR Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        423.72205650661107,
+        1485.1200000000001,
+        657.9192295059152,
+        1543.2
+      ],
+      "text": "DOROTHY SHERROD Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        909.2765617258177,
+        862.56,
+        1204.3142992345163,
+        922.5600000000001
+      ],
+      "text": "CAREY OLINTHUS SMITH Bay City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        974.0171624217119,
+        988.08,
+        1137.818682254697,
+        1048.08
+      ],
+      "text": "JACK SMITH Celina, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        920.5866666666667,
+        1110.0,
+        1191.0541762004177,
+        1171.92
+      ],
+      "text": "WILLIAM CECIL SMIth Fentress, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        924.4867028531663,
+        1237.4399999999998,
+        1189.104158107168,
+        1293.8400000000001
+      ],
+      "text": "MICHAEL SPAMPINATO Mart, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        941.6468620737646,
+        1361.2800000000002,
+        1170.1889826026445,
+        1417.44
+      ],
+      "text": "GRETCHEN STEELE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        911.2265798190675,
+        1486.8000000000002,
+        1200.6092648573415,
+        1541.28
+      ],
+      "text": "ROBERT LEE STONEHAM Navasota, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.39007710508005,
+        1604.8799999999999,
+        1394.8310669450243,
+        2135.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1102><x_0.7822><y_0.3234><class_Picture>\n\n<x_0.2617><y_0.3586>MARTHA CAMPBELL SCOTT Houston, Texas<x_0.4268><y_0.3836><class_Caption>\n\n<x_0.2656><y_0.4109>DOROTHY ETHEL SEAMAN Houston, Texas<x_0.4238><y_0.4359><class_Caption>\n\n<x_0.2578><y_0.4633>FRANCES EUGENIA SELLER Houston, Texas<x_0.4297><y_0.4875><class_Caption>\n\n<x_0.29><y_0.5148>PaULINE Sewell Mexia, Texas<x_0.3984><y_0.5398><class_Caption>\n\n<x_0.2764><y_0.5664>EDGAR SMITH SHERRAR Houston, Texas<x_0.4131><y_0.5914><class_Caption>\n\n<x_0.2852><y_0.6188>DOROTHY SHERROD Houston, Texas<x_0.4053><y_0.643><class_Caption>\n\n<x_0.5342><y_0.3594>CAREY OLINTHUS SMITH Bay City, Texas<x_0.6855><y_0.3844><class_Caption>\n\n<x_0.5674><y_0.4117>JACK SMITH Celina, Texas<x_0.6514><y_0.4367><class_Caption>\n\n<x_0.54><y_0.4625>WILLIAM CECIL SMIth Fentress, Texas<x_0.6787><y_0.4883><class_Caption>\n\n<x_0.542><y_0.5156>MICHAEL SPAMPINATO Mart, Texas<x_0.6777><y_0.5391><class_Caption>\n\n<x_0.5508><y_0.5672>GRETCHEN STEELE Houston, Texas<x_0.668><y_0.5906><class_Caption>\n\n<x_0.5352><y_0.6195>ROBERT LEE STONEHAM Navasota, Texas<x_0.6836><y_0.6422><class_Caption>\n\n<x_0.1758><y_0.6687><x_0.7832><y_0.8898><class_Picture>",
+  "elapsed_sec": 1.078770250082016,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 109,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

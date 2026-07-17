@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        278.24925350318466,
+        258.72,
+        1348.5001375796178,
+        373.2
+      ],
+      "text": "Teolin Pilot Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.3057121019108,
+        603.84,
+        1285.7048050955416,
+        697.44
+      ],
+      "text": "Books : Fine Stationery"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        636.2996585987261,
+        757.4399999999999,
+        1015.2168356687898,
+        847.44
+      ],
+      "text": "Engraving"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        280.19941910828027,
+        961.92,
+        1350.4503031847134,
+        1016.16
+      ],
+      "text": "409 Main Street Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        177.23067515923566,
+        1280.6399999999999,
+        733.417905732484,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        801.8687184713375,
+        1284.48,
+        1468.4353222929935,
+        1376.16
+      ],
+      "text": "**Decide Now**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        860.9587363057324,
+        1451.28,
+        1409.5403210191082,
+        1530.0
+      ],
+      "text": "_upon something you want to do a few years hence. Then work toward that goal!_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1093.2234598726116,
+        1571.28,
+        1177.0805808917198,
+        1601.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        800.1135694267515,
+        1648.08,
+        1470.3854878980892,
+        1790.6399999999999
+      ],
+      "text": "Many people daily reach goals towards which they have been striving, and make new decisions to reach goals farther on."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        801.8687184713375,
+        1837.4399999999998,
+        1472.3356535031846,
+        1981.9199999999998
+      ],
+      "text": "They make their progress because of their success in saving and banking regularly a part of their income."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        803.8188840764332,
+        2023.1999999999998,
+        1470.3854878980892,
+        2053.2000000000003
+      ],
+      "text": "The best time to start an account is now."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        179.18084076433124,
+        2100.0,
+        1468.4353222929935,
+        2163.8399999999997
+      ],
+      "text": "# The National Bank of Commerce"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        657.1664305732485,
+        2184.48,
+        988.4995668789809,
+        2218.08
+      ],
+      "text": "HOUSTON,TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.1078>Teolin Pilot Company<x_0.7666><y_0.1555><class_Caption>\n\n<x_0.2568><y_0.2516>Books : Fine Stationery<x_0.7344><y_0.2906><class_Caption>\n\n<x_0.4014><y_0.3156>Engraving<x_0.5957><y_0.3531><class_Caption>\n\n<x_0.2188><y_0.4008>409 Main Street Houston, Texas<x_0.7676><y_0.4234><class_Caption>\n\n<x_0.166><y_0.5336><x_0.4512><y_0.8594><class_Picture>\n\n<x_0.4863><y_0.5352>**Decide Now**<x_0.8281><y_0.5734><class_Section-header>\n\n<x_0.5166><y_0.6047>_upon something you want to do a few years hence. Then work toward that goal!_<x_0.7979><y_0.6375><class_Text>\n\n<x_0.6357><y_0.6547><x_0.6787><y_0.6672><class_Picture>\n\n<x_0.4854><y_0.6867>Many people daily reach goals towards which they have been striving, and make new decisions to reach goals farther on.<x_0.8291><y_0.7461><class_Text>\n\n<x_0.4863><y_0.7656>They make their progress because of their success in saving and banking regularly a part of their income.<x_0.8301><y_0.8258><class_Text>\n\n<x_0.4873><y_0.843>The best time to start an account is now.<x_0.8291><y_0.8555><class_Text>\n\n<x_0.167><y_0.875># The National Bank of Commerce<x_0.8281><y_0.9016><class_Caption>\n\n<x_0.4121><y_0.9102>HOUSTON,TEXAS<x_0.582><y_0.9242><class_Caption>",
+  "elapsed_sec": 1.506900131702423,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 360,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

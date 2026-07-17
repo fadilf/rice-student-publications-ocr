@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        99.224050955414,
+        172.56,
+        1483.6466140127388,
+        648.7199999999999
+      ],
+      "text": "# RICE BOSTERS IN THE BUSINESS WORLD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.81471592356687,
+        690.0,
+        1378.9227210191082,
+        2295.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.126><y_0.0719># RICE BOSTERS IN THE BUSINESS WORLD<x_0.8359><y_0.2703><class_Title>\n\n<x_0.1904><y_0.2875><x_0.7822><y_0.9563><class_Picture>",
+  "elapsed_sec": 7.519841492176056,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 317,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

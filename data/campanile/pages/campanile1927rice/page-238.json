@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        309.63034786150706,
+        281.28,
+        768.8805659198914,
+        697.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        505.89445974202306,
+        705.12,
+        585.8828154786152,
+        725.52
+      ],
+      "text": "JOSEPH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1067.9589789545146,
+        294.48,
+        1481.3622126272912,
+        693.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1222.277977460964,
+        706.8,
+        1313.7768526816023,
+        721.9200000000001
+      ],
+      "text": "KNIPPEL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        692.5989876442635,
+        815.52,
+        1092.7358598778005,
+        847.44
+      ],
+      "text": "_Southern Methodist University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        871.9200000000001,
+        1483.3131481330618,
+        1025.52
+      ],
+      "text": "In the most spectacular game of the season, Rice went down in glorious defeat before the S. M. U. Mustangs November 6. There were few that hoped the Owls might be able to give the powerful invaders any sort of battle, touted as they were as the coming conference champions."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.0216993890021,
+        1029.36,
+        1483.3131481330618,
+        1254.48
+      ],
+      "text": "Throughout the first half, the Owls matched the attack of the Mustangs. In fact the Owl play in this period was conceded to be the strongest. With a score imminent on two occasions, the Owls were deprived of a touchdown first by an unfortunate fumble and again when the timekeeper's heartbreaking whistle ended the half with the ball on the enemy's one-yard line. As the Owls weakened in the second half, the visitors scored two more touchdowns."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        1454.8799999999999,
+        1479.411277121521,
+        2041.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        667.8221067209776,
+        2070.0,
+        1115.561805295316,
+        2086.8
+      ],
+      "text": "**COMSTOCK REACHES S. M. U SECONDARY**"
+    }
+  ],
+  "raw_text": "<x_0.2158><y_0.1172><x_0.4512><y_0.2906><class_Picture>\n\n<x_0.3164><y_0.2938>JOSEPH<x_0.3574><y_0.3023><class_Caption>\n\n<x_0.6045><y_0.1227><x_0.8164><y_0.2891><class_Picture>\n\n<x_0.6836><y_0.2945>KNIPPEL<x_0.7305><y_0.3008><class_Caption>\n\n<x_0.4121><y_0.3398>_Southern Methodist University_<x_0.6172><y_0.3531><class_Section-header>\n\n<x_0.2129><y_0.3633>In the most spectacular game of the season, Rice went down in glorious defeat before the S. M. U. Mustangs November 6. There were few that hoped the Owls might be able to give the powerful invaders any sort of battle, touted as they were as the coming conference champions.<x_0.8174><y_0.4273><class_Text>\n\n<x_0.2119><y_0.4289>Throughout the first half, the Owls matched the attack of the Mustangs. In fact the Owl play in this period was conceded to be the strongest. With a score imminent on two occasions, the Owls were deprived of a touchdown first by an unfortunate fumble and again when the timekeeper's heartbreaking whistle ended the half with the ball on the enemy's one-yard line. As the Owls weakened in the second half, the visitors scored two more touchdowns.<x_0.8174><y_0.5227><class_Text>\n\n<x_0.2139><y_0.6062><x_0.8154><y_0.8508><class_Picture>\n\n<x_0.3994><y_0.8625>**COMSTOCK REACHES S. M. U SECONDARY**<x_0.6289><y_0.8695><class_Caption>",
+  "elapsed_sec": 1.3314719498157501,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 238,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        420.02832600834495,
+        226.8,
+        1361.1793201668984,
+        296.15999999999997
+      ],
+      "text": "Hogan-Allnoch Dry Goods Co."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        740.1835460361613,
+        343.2,
+        1037.317245062587,
+        374.88
+      ],
+      "text": "WHOLESALE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        412.41951821974965,
+        436.8,
+        1372.6900806675937,
+        545.52
+      ],
+      "text": "_Dry Goods, Notions, Men’s Furnishing Goods and Ladies’ Ready to Wear_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        265.7060962447845,
+        600.0,
+        686.7267938803896,
+        628.0799999999999
+      ],
+      "text": "Texas Avenue and Austin St."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1208.808066759388,
+        598.08,
+        1517.452526286509,
+        631.92
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        486.7517173852573,
+        819.3599999999999,
+        1294.4559287899863,
+        886.8
+      ],
+      "text": "Levy Bros. Dry Goods Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        540.0133719054242,
+        973.2,
+        1237.292321557719,
+        1076.16
+      ],
+      "text": "\"For Over a Third of a Century An Institution of Service\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        191.37389707927676,
+        1284.48,
+        1591.7847254520168,
+        2158.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2832><y_0.0945>Hogan-Allnoch Dry Goods Co.<x_0.7656><y_0.1234><class_Title>\n\n<x_0.4473><y_0.143>WHOLESALE<x_0.5996><y_0.1562><class_Section-header>\n\n<x_0.2793><y_0.182>_Dry Goods, Notions, Men’s Furnishing Goods and Ladies’ Ready to Wear_<x_0.7715><y_0.2273><class_Caption>\n\n<x_0.2041><y_0.25>Texas Avenue and Austin St.<x_0.4199><y_0.2617><class_Caption>\n\n<x_0.6875><y_0.2492>HOUSTON, TEXAS<x_0.8457><y_0.2633><class_Caption>\n\n<x_0.3174><y_0.3414>Levy Bros. Dry Goods Co.<x_0.7314><y_0.3695><class_Caption>\n\n<x_0.3447><y_0.4055>\"For Over a Third of a Century An Institution of Service\"<x_0.7021><y_0.4484><class_Caption>\n\n<x_0.166><y_0.5352><x_0.8838><y_0.8992><class_Picture>",
+  "elapsed_sec": 1.8936786353588104,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 366,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

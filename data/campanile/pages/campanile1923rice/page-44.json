@@ -1,0 +1,59 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        593.2741981728743,
+        600.072,
+        1339.360697118763,
+        635.184
+      ],
+      "text": "FRESHMAN SCHOLARSHIP LIST (Continued)"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        484.4833281799016,
+        662.1120000000001,
+        1454.5888966971188,
+        1600.368
+      ],
+      "text": "\\begin{tabular}{cc}\nSAM SHANNON EMIISON ..... Houston, Texas & \\\\\nANDRE C. FALLIGANT ..... Houston, Texas\nMARCELLUS T. FLAXMAN ..... Houston, Texas JOHNXIE LOUISE FOLSE ..... Houston, Texas VIRGIL M. GRIFFIN ..... Houston, Texas Jesse Boone HUTTS ..... Houston, Texas Robert V. LogSDon ..... Port Arthur, Texas Thelma Long ... Beaumont, Texas John Waller Martin ..... Houston, Texas Morgan Whitsit Mathews Bunkie, Louisiana ROBERT TOWNES Morris ..... Houston, Texas Charles H. Parsons Helena, Arkansas Charles W. SCAMman Houston, Texas Ennis Burford Sigler Bellville, Texas J. T. SUGS Denison, Texas Marion I. Wilford Mayfield, Kentucky Florence May Wilson Houston, Texas Vivian Merlin Wolf Houston, Texas Henry Barnes Woods Appleby, Texas & 2019\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.1508981026002,
+        1672.7040000000002,
+        1175.852525650035,
+        2089.296
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3486><y_0.2273>FRESHMAN SCHOLARSHIP LIST (Continued)<x_0.6963><y_0.2406><class_Section-header>\n\n<x_0.2979><y_0.2508>\\begin{tabular}{cc}\nSAM SHANNON EMIISON ..... Houston, Texas & \\\\\nANDRE C. FALLIGANT ..... Houston, Texas\nMARCELLUS T. FLAXMAN ..... Houston, Texas JOHNXIE LOUISE FOLSE ..... Houston, Texas VIRGIL M. GRIFFIN ..... Houston, Texas Jesse Boone HUTTS ..... Houston, Texas Robert V. LogSDon ..... Port Arthur, Texas Thelma Long ... Beaumont, Texas John Waller Martin ..... Houston, Texas Morgan Whitsit Mathews Bunkie, Louisiana ROBERT TOWNES Morris ..... Houston, Texas Charles H. Parsons Helena, Arkansas Charles W. SCAMman Houston, Texas Ennis Burford Sigler Bellville, Texas J. T. SUGS Denison, Texas Marion I. Wilford Mayfield, Kentucky Florence May Wilson Houston, Texas Vivian Merlin Wolf Houston, Texas Henry Barnes Woods Appleby, Texas & 2019\\\\\n\\end{tabular}<x_0.75><y_0.6062><class_Table>\n\n<x_0.4287><y_0.6336><x_0.6201><y_0.7914><class_Picture>",
+  "elapsed_sec": 3.5129945278167725,
+  "image_size": [
+    1835,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 44,
+  "render_size": [
+    1835,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

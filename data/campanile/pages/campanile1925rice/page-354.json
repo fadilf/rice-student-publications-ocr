@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        425.09930803127213,
+        380.64,
+        1238.3340713574983,
+        455.52
+      ],
+      "text": "A TRUST FUND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        651.7129279317697,
+        515.52,
+        1021.2764474769012,
+        568.08
+      ],
+      "text": "_Under a Will_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.9791852167733,
+        673.2,
+        1343.0599869225302,
+        821.28
+      ],
+      "text": "Is a super-insurance of your home, your property, your life insurance."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        326.02898194740584,
+        849.36,
+        1345.0101901918977,
+        1214.8799999999999
+      ],
+      "text": "It insures preservation of these things for which you have striven so that they will not be lost in speculation or through unsound advice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        324.2737990049751,
+        1261.92,
+        1346.960393461265,
+        1563.84
+      ],
+      "text": "A trust fund is easy to create, and flexible enough to meet all conditions. Let us give you full particulars."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        758.389046766169,
+        1668.72,
+        914.6003286425018,
+        1822.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        175.6683098791756,
+        1942.56,
+        1423.0183209665956,
+        2028.72
+      ],
+      "text": "Guardian Trust Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        179.3736960909737,
+        2040.0,
+        680.3809159914712,
+        2096.16
+      ],
+      "text": "Main and Franklin"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1070.8116105188344,
+        2041.92,
+        1424.968524235963,
+        2086.8
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        217.59768017057567,
+        2296.7999999999997,
+        286.04981492537314,
+        2326.8
+      ],
+      "text": "[ 20]"
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.1586>A TRUST FUND<x_0.7119><y_0.1898><class_Title>\n\n<x_0.4111><y_0.2148>_Under a Will_<x_0.6006><y_0.2367><class_Text>\n\n<x_0.2451><y_0.2805>Is a super-insurance of your home, your property, your life insurance.<x_0.7656><y_0.3422><class_Text>\n\n<x_0.2441><y_0.3539>It insures preservation of these things for which you have striven so that they will not be lost in speculation or through unsound advice.<x_0.7666><y_0.5062><class_Text>\n\n<x_0.2432><y_0.5258>A trust fund is easy to create, and flexible enough to meet all conditions. Let us give you full particulars.<x_0.7676><y_0.6516><class_Text>\n\n<x_0.4658><y_0.6953><x_0.5459><y_0.7594><class_Picture>\n\n<x_0.167><y_0.8094>Guardian Trust Company<x_0.8066><y_0.8453><class_Caption>\n\n<x_0.1689><y_0.85>Main and Franklin<x_0.4258><y_0.8734><class_Caption>\n\n<x_0.626><y_0.8508>Houston, Texas<x_0.8076><y_0.8695><class_Caption>\n\n<x_0.1885><y_0.957>[ 20]<x_0.2236><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 2.8724244236946106,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 354,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

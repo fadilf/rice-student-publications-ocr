@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        339.09442038216565,
+        843.84,
+        1321.782868789809,
+        997.44
+      ],
+      "text": "Van Dyck Studio"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        590.4707668789808,
+        1035.1200000000001,
+        1078.0121681528663,
+        1096.8
+      ],
+      "text": "Photographs of Merit"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        342.9947515923567,
+        1993.2,
+        476.1910624203822,
+        2043.8400000000001
+      ],
+      "text": "Dallas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        695.1946598726114,
+        1995.1200000000001,
+        940.9155261146498,
+        2045.52
+      ],
+      "text": "Fort Worth"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1148.6081630573249,
+        1996.8,
+        1321.782868789809,
+        2047.4399999999998
+      ],
+      "text": "Houston"
+    }
+  ],
+  "raw_text": "<x_0.249><y_0.3516>Van Dyck Studio<x_0.7529><y_0.4156><class_Title>\n\n<x_0.3779><y_0.4313>Photographs of Merit<x_0.6279><y_0.457><class_Caption>\n\n<x_0.251><y_0.8305>Dallas<x_0.3193><y_0.8516><class_Caption>\n\n<x_0.4316><y_0.8313>Fort Worth<x_0.5576><y_0.8523><class_Caption>\n\n<x_0.6641><y_0.832>Houston<x_0.7529><y_0.8531><class_Caption>",
+  "elapsed_sec": 7.519841492176056,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 320,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.16091361981063,
+        204.48,
+        1033.6281625637291,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1153.5543271667882,
+        455.52,
+        1359.2813249817916,
+        519.36
+      ],
+      "text": "Heisig, Dorris Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1085.1086624908958,
+        556.8000000000001,
+        1429.677008594319,
+        620.64
+      ],
+      "text": "Henderson, Joseph Calvin Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1073.603550764749,
+        658.08,
+        1441.1821203204663,
+        721.9200000000001
+      ],
+      "text": "Hickey, Charles Middleton Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1086.8636795338673,
+        879.36,
+        1427.7269896576838,
+        941.28
+      ],
+      "text": "Holt, Elizabeth Victoria New Braunfels, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1115.5289579024034,
+        980.6400000000001,
+        1401.2067321194465,
+        1044.48
+      ],
+      "text": "Hurley, Clara Pearl Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1100.3188101966496,
+        1080.0,
+        1416.4168798252003,
+        1143.8400000000001
+      ],
+      "text": "James, Gillian Janette Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1094.4687533867443,
+        1301.28,
+        1420.121915804807,
+        1363.1999999999998
+      ],
+      "text": "Jantzen, Marius Julian Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1113.5789389657682,
+        1400.64,
+        1399.2567131828114,
+        1464.48
+      ],
+      "text": "Jashke, Lilie Ellen Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1136.3941605243992,
+        1503.8400000000001,
+        1380.1465276037873,
+        1567.44
+      ],
+      "text": "Kennerly, Luddye Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1096.4187723233795,
+        1764.48,
+        1422.0719347414422,
+        1828.0800000000002
+      ],
+      "text": "Kelsey, Joseph Kathalo Salamanca, New York"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1134.444141587764,
+        1865.52,
+        1378.1965086671523,
+        1929.36
+      ],
+      "text": "King, Lloyd Allen Idabel, Oklahoma"
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.0852><x_0.6172><y_0.8695><class_Picture>\n\n<x_0.6787><y_0.1898>Heisig, Dorris Houston, Texas<x_0.7842><y_0.2164><class_Caption>\n\n<x_0.6436><y_0.232>Henderson, Joseph Calvin Houston, Texas<x_0.8203><y_0.2586><class_Caption>\n\n<x_0.6377><y_0.2742>Hickey, Charles Middleton Houston, Texas<x_0.8262><y_0.3008><class_Caption>\n\n<x_0.6445><y_0.3664>Holt, Elizabeth Victoria New Braunfels, Texas<x_0.8193><y_0.3922><class_Caption>\n\n<x_0.6592><y_0.4086>Hurley, Clara Pearl Houston, Texas<x_0.8057><y_0.4352><class_Caption>\n\n<x_0.6514><y_0.45>James, Gillian Janette Houston, Texas<x_0.8135><y_0.4766><class_Caption>\n\n<x_0.6484><y_0.5422>Jantzen, Marius Julian Houston, Texas<x_0.8154><y_0.568><class_Caption>\n\n<x_0.6582><y_0.5836>Jashke, Lilie Ellen Houston, Texas<x_0.8047><y_0.6102><class_Caption>\n\n<x_0.6699><y_0.6266>Kennerly, Luddye Houston, Texas<x_0.7949><y_0.6531><class_Caption>\n\n<x_0.6494><y_0.7352>Kelsey, Joseph Kathalo Salamanca, New York<x_0.8164><y_0.7617><class_Caption>\n\n<x_0.6689><y_0.7773>King, Lloyd Allen Idabel, Oklahoma<x_0.7939><y_0.8039><class_Caption>",
+  "elapsed_sec": 0.9965973198413849,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 88,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

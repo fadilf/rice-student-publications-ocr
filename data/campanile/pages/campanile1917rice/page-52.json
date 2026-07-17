@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        352.78770477568736,
+        423.84000000000003,
+        1316.7566309696092,
+        1031.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1021.4411808972504,
+        1357.44,
+        1301.5422286541243,
+        1378.0800000000002
+      ],
+      "text": "JOHN EMMET NILAND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1099.4637568740955,
+        1387.4399999999998,
+        1225.2751606367583,
+        1402.5600000000002
+      ],
+      "text": "B.SC. IN E. E."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1067.084387843705,
+        1411.92,
+        1261.3606020260493,
+        1430.6399999999999
+      ],
+      "text": "GALVESTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        968.1907727930534,
+        1449.36,
+        1362.3998379160637,
+        1653.8400000000001
+      ],
+      "text": "Honor Council '14-'15; Hall Committee Secretary '13-'14; Riceonian Literary Society, President '13-’14, '14-’15, '15- ’16; Engineering Society; Assistant in Mathematics '16-’17; Assistant in Physics '16-'17; Thresher Staff; Manager Senior German; Associate Editor Campanile."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1030.9989464544137,
+        1775.52,
+        1299.5916642547033,
+        1794.48
+      ],
+      "text": "THOMAS B. PATTILLO"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1103.3648856729376,
+        1803.8400000000001,
+        1227.2257250361793,
+        1820.64
+      ],
+      "text": "B.SC. IN M.E."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1074.6915890014473,
+        1830.0,
+        1255.703965267728,
+        1848.72
+      ],
+      "text": "STAMFORD, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        969.9462807525325,
+        1867.44,
+        1364.3504023154846,
+        1966.8
+      ],
+      "text": "Honor Council \"14-'19; Class President '13\"'14; Riceanian Literary Society, Secretary '14-\"15; Engineering Society, Secretary '25-'16, Treasurer '16-\"17."
+    }
+  ],
+  "raw_text": "<x_0.2656><y_0.1766><x_0.7598><y_0.4297><class_Picture>\n\n<x_0.6084><y_0.5656>JOHN EMMET NILAND<x_0.752><y_0.5742><class_Section-header>\n\n<x_0.6484><y_0.5781>B.SC. IN E. E.<x_0.7129><y_0.5844><class_Text>\n\n<x_0.6318><y_0.5883>GALVESTON, TEXAS<x_0.7314><y_0.5961><class_Text>\n\n<x_0.5811><y_0.6039>Honor Council '14-'15; Hall Committee Secretary '13-'14; Riceonian Literary Society, President '13-’14, '14-’15, '15- ’16; Engineering Society; Assistant in Mathematics '16-’17; Assistant in Physics '16-'17; Thresher Staff; Manager Senior German; Associate Editor Campanile.<x_0.7832><y_0.6891><class_Text>\n\n<x_0.6133><y_0.7398>THOMAS B. PATTILLO<x_0.751><y_0.7477><class_Section-header>\n\n<x_0.6504><y_0.7516>B.SC. IN M.E.<x_0.7139><y_0.7586><class_Text>\n\n<x_0.6357><y_0.7625>STAMFORD, TEXAS<x_0.7285><y_0.7703><class_Text>\n\n<x_0.582><y_0.7781>Honor Council \"14-'19; Class President '13\"'14; Riceanian Literary Society, Secretary '14-\"15; Engineering Society, Secretary '25-'16, Treasurer '16-\"17.<x_0.7842><y_0.8195><class_Text>",
+  "elapsed_sec": 1.4302878081798553,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 52,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

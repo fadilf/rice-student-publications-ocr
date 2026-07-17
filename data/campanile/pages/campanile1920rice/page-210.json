@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        539.3541411078717,
+        390.0,
+        1207.6970728862973,
+        444.48
+      ],
+      "text": "THE FRESHMAN BOAT RIDE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.1689189504373,
+        474.47999999999996,
+        1459.0813854227406,
+        907.4399999999999
+      ],
+      "text": "The good ship Nicholaus, filled to the railing, steamed away from the dock at three o'clock May day when the Fish gave their annual boat ride. The music of Calvin's orchestra helped to speed the minutes along the channel. Once at San Jacinto the crowd danced through the late afternoon hours. At six the eats were in evidence. This was one of the most enjoyable features of the trip. Moonlight strolls and more dancing occupied the time from then on. At the rising of the moon the crowded boat pulled away from the battle- ground; no end of fun was had on the trip back. Mr. and Mrs. Hal Draper were chaperones."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.51325947521866,
+        564.48,
+        607.8071230320699,
+        896.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        499.37447930029157,
+        960.0,
+        1236.36541574344,
+        1012.56
+      ],
+      "text": "THE SOPHOMORE BREAKDOWN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.4634868804665,
+        1044.48,
+        1457.3261807580175,
+        1636.8000000000002
+      ],
+      "text": "The last Sophomore dance was a true \"Breakdown\" of formality--the men appearing in their newly acquired overalls, and the girls in keeping with the spirit of the evening, wore ginghams of all col- ors. This novel affair occurred on May 12th in the Commons, where a very rural atmosphere prevailed. Hay and twigs lined the walls and the lights were shadowed by leafy boughs. In the corners there were all sorts of farming implements - rakes, hoes, pitch- forks and so on. These touching reminders of former days made several of the men feel a great deal more at home than they had in quite a while. The refreshments and pro- grams also carried out the rural tone. It was altogether a rollicking, good and different dance."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        981.0806483965014,
+        1151.28,
+        1447.7700664723031,
+        1569.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        647.7867848396502,
+        1768.0800000000002,
+        1066.890654227405,
+        2060.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3643><y_0.1625>THE FRESHMAN BOAT RIDE<x_0.707><y_0.1852><class_Section-header>\n\n<x_0.2314><y_0.1977>The good ship Nicholaus, filled to the railing, steamed away from the dock at three o'clock May day when the Fish gave their annual boat ride. The music of Calvin's orchestra helped to speed the minutes along the channel. Once at San Jacinto the crowd danced through the late afternoon hours. At six the eats were in evidence. This was one of the most enjoyable features of the trip. Moonlight strolls and more dancing occupied the time from then on. At the rising of the moon the crowded boat pulled away from the battle- ground; no end of fun was had on the trip back. Mr. and Mrs. Hal Draper were chaperones.<x_0.8359><y_0.3781><class_Text>\n\n<x_0.2285><y_0.2352><x_0.3994><y_0.3734><class_Picture>\n\n<x_0.3438><y_0.4>THE SOPHOMORE BREAKDOWN<x_0.7217><y_0.4219><class_Section-header>\n\n<x_0.2295><y_0.4352>The last Sophomore dance was a true \"Breakdown\" of formality--the men appearing in their newly acquired overalls, and the girls in keeping with the spirit of the evening, wore ginghams of all col- ors. This novel affair occurred on May 12th in the Commons, where a very rural atmosphere prevailed. Hay and twigs lined the walls and the lights were shadowed by leafy boughs. In the corners there were all sorts of farming implements - rakes, hoes, pitch- forks and so on. These touching reminders of former days made several of the men feel a great deal more at home than they had in quite a while. The refreshments and pro- grams also carried out the rural tone. It was altogether a rollicking, good and different dance.<x_0.835><y_0.682><class_Text>\n\n<x_0.5908><y_0.4797><x_0.8301><y_0.6539><class_Picture>\n\n<x_0.4199><y_0.7367><x_0.6348><y_0.8586><class_Picture>",
+  "elapsed_sec": 1.445770412683487,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 210,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        148.91861457725943,
+        346.79999999999995,
+        1426.7076104956268,
+        920.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        253.64582623906705,
+        1023.8399999999999,
+        447.8884758017492,
+        1050.0
+      ],
+      "text": "DOROTHY LEE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        259.3014857142857,
+        1064.8799999999999,
+        445.9382483965015,
+        1091.28
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        152.6240466472303,
+        1104.48,
+        550.6654600583091,
+        1231.9199999999998
+      ],
+      "text": "Candidate for B.A. degree; Tennis Club '16-'20; E.B.L.S. '17-'19; Wom- an's Council '18-'19; P.A.L.S.'19- '20, Secretary '19; Y.W.C.A. '16-’20; Cabinet '17-’20. President '19-’20; Choral Club '16'17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        583.0392349854227,
+        1188.72,
+        979.1304209912537,
+        1213.1999999999998
+      ],
+      "text": "LUCIUS MIRABEAU LAMAR III"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        664.9487860058309,
+        1228.0800000000002,
+        897.4158927113704,
+        1254.48
+      ],
+      "text": "San Antonio, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        583.0392349854227,
+        1267.44,
+        983.0308758017492,
+        1456.8
+      ],
+      "text": "Candidate for degree of B.A. with honors in Mathematics and Economics; Class President '16; Editor Thresher '19; Honor Council '19- \"20; Student Assistant in Depart ment of Romauce Languages '19-'20; Les Hiboux '15-'19; Congressional Club '19-\"20; Racquet Club Vice- President '18-\"19; Idlers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1084.0526553935858,
+        1391.28,
+        1343.0428548104956,
+        1417.44
+      ],
+      "text": "ADELAIE LOVETT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1120.1318623906707,
+        1432.56,
+        1306.7686250728864,
+        1458.72
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1013.4544233236153,
+        1470.0,
+        1411.4958367346937,
+        1558.08
+      ],
+      "text": "Candidate for B. A. degree; Y.W. C. A. '16'20; The French Club; Les Hiboux; E.B. L.S. ' 16-'17; Writing Club '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.78604781341113,
+        1873.1999999999998,
+        1440.164179591837,
+        2231.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1641><y_0.1445><x_0.8193><y_0.3836><class_Picture>\n\n<x_0.2178><y_0.4266>DOROTHY LEE<x_0.3174><y_0.4375><class_Section-header>\n\n<x_0.2207><y_0.4437>Houston, Texas.<x_0.3164><y_0.4547><class_Section-header>\n\n<x_0.166><y_0.4602>Candidate for B.A. degree; Tennis Club '16-'20; E.B.L.S. '17-'19; Wom- an's Council '18-'19; P.A.L.S.'19- '20, Secretary '19; Y.W.C.A. '16-’20; Cabinet '17-’20. President '19-’20; Choral Club '16'17.<x_0.3701><y_0.5133><class_Text>\n\n<x_0.3867><y_0.4953>LUCIUS MIRABEAU LAMAR III<x_0.5898><y_0.5055><class_Section-header>\n\n<x_0.4287><y_0.5117>San Antonio, Texas.<x_0.5479><y_0.5227><class_Section-header>\n\n<x_0.3867><y_0.5281>Candidate for degree of B.A. with honors in Mathematics and Economics; Class President '16; Editor Thresher '19; Honor Council '19- \"20; Student Assistant in Depart ment of Romauce Languages '19-'20; Les Hiboux '15-'19; Congressional Club '19-\"20; Racquet Club Vice- President '18-\"19; Idlers.<x_0.5918><y_0.607><class_Text>\n\n<x_0.6436><y_0.5797>ADELAIE LOVETT<x_0.7764><y_0.5906><class_Section-header>\n\n<x_0.6621><y_0.5969>Houston, Texas.<x_0.7578><y_0.6078><class_Section-header>\n\n<x_0.6074><y_0.6125>Candidate for B. A. degree; Y.W. C. A. '16'20; The French Club; Les Hiboux; E.B. L.S. ' 16-'17; Writing Club '20.<x_0.8115><y_0.6492><class_Text>\n\n<x_0.1748><y_0.7805><x_0.8262><y_0.9297><class_Picture>",
+  "elapsed_sec": 1.2494435906410217,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 54,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

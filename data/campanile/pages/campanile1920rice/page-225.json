@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.97748338192417,
+        498.72,
+        821.1620011661807,
+        1020.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        943.0512139941691,
+        418.08,
+        1375.4166297376094,
+        1081.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        939.1507591836735,
+        1113.84,
+        1365.860515451895,
+        1155.1200000000001
+      ],
+      "text": "Our Own Comic Supplement"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        381.19069854227405,
+        1265.52,
+        1291.5568513119533,
+        2092.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.2078><x_0.5088><y_0.425><class_Picture>\n\n<x_0.5713><y_0.1742><x_0.793><y_0.4508><class_Picture>\n\n<x_0.5693><y_0.4641>Our Own Comic Supplement<x_0.7881><y_0.4813><class_Caption>\n\n<x_0.2832><y_0.5273><x_0.75><y_0.8719><class_Picture>",
+  "elapsed_sec": 1.0130691230297089,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 225,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

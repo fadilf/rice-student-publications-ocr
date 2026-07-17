@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.91852425068117,
+        281.9208,
+        1443.423335149864,
+        894.929
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        628.0954136239783,
+        1133.496,
+        1037.6298441416893,
+        1175.1544000000001
+      ],
+      "text": "GIRLS’ SPORTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.23975367847416,
+        1209.0624,
+        1424.1279629427793,
+        1332.1000000000001
+      ],
+      "text": "Betty Moody won the girls' tennis singles title from Catherine Wilson in the annual tournament. Almost fifty entries were received to make this the biggest meet held yet at Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.46772970027249,
+        1328.2248,
+        1422.1590474114441,
+        1536.5167999999999
+      ],
+      "text": "The Girls' Gym Class was composed of beginners almost entirely, but under the direction of F. D. Ashcraft the members became expert tumblers. Over sixty were enrolled in the course with an average attendance of half that number. The class met three times a week. Coach Ashcraft reported that his expectations had been more than fulfilled and that girls' athletics were assured for Rice throughout the future."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.49881416893734,
+        1528.7664,
+        1418.4181079019074,
+        1617.8960000000002
+      ],
+      "text": "Another tournament which Ashcraft intends to start is that of women's golf. It is an entirely new scheme at Rice but it will probably succeed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.49881416893734,
+        1608.4502,
+        1420.3870234332426,
+        1699.2752
+      ],
+      "text": "The girls are fortunate in having as interested and as good an instructor as Coach Ash- craft. To Miss Stratford must go a great deal of credit for her work with the gym class."
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1164><x_0.792><y_0.3695><class_Picture>\n\n<x_0.3779><y_0.468>GIRLS’ SPORTS<x_0.5859><y_0.4852><class_Section-header>\n\n<x_0.1738><y_0.4992>Betty Moody won the girls' tennis singles title from Catherine Wilson in the annual tournament. Almost fifty entries were received to make this the biggest meet held yet at Rice.<x_0.7822><y_0.55><class_Text>\n\n<x_0.1729><y_0.5484>The Girls' Gym Class was composed of beginners almost entirely, but under the direction of F. D. Ashcraft the members became expert tumblers. Over sixty were enrolled in the course with an average attendance of half that number. The class met three times a week. Coach Ashcraft reported that his expectations had been more than fulfilled and that girls' athletics were assured for Rice throughout the future.<x_0.7812><y_0.6344><class_Text>\n\n<x_0.1719><y_0.6312>Another tournament which Ashcraft intends to start is that of women's golf. It is an entirely new scheme at Rice but it will probably succeed.<x_0.7793><y_0.668><class_Text>\n\n<x_0.1719><y_0.6641>The girls are fortunate in having as interested and as good an instructor as Coach Ash- craft. To Miss Stratford must go a great deal of credit for her work with the gym class.<x_0.7803><y_0.7016><class_Text>",
+  "elapsed_sec": 5.221815347671509,
+  "image_size": [
+    1737,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 235,
+  "render_size": [
+    1737,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.70",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

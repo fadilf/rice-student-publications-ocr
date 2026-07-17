@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        478.53487761194026,
+        322.56,
+        1143.1641518123668,
+        390.0
+      ],
+      "text": "A Message to Mother"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        337.5351812366738,
+        434.88,
+        1278.313238379531,
+        825.12
+      ],
+      "text": "We all soil our clothes, especially those red blooded kids-that's natural, yet we like to keep them looking their best -that's natural too-you can do it, easily and cheaply, by sending all your wearing apparel to be cleaned, dyed or washed to the"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        326.02898194740584,
+        946.8000000000001,
+        1282.2136449182658,
+        1025.52
+      ],
+      "text": "MODEL LAUNDRY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        588.9163826581379,
+        1466.16,
+        1021.2764474769012,
+        1498.08
+      ],
+      "text": "COMPLIMENTS OF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.00001819474056,
+        1606.8,
+        1240.2842746268657,
+        1764.48
+      ],
+      "text": "TEXAS PORTLAND CEMENT COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        295.6058109452736,
+        2038.08,
+        1230.728278606965,
+        2088.72
+      ],
+      "text": "DALLAS and HOUSTON"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1335.4541941719972,
+        2291.28,
+        1406.0515525230987,
+        2323.2
+      ],
+      "text": "[85]"
+    }
+  ],
+  "raw_text": "<x_0.3223><y_0.1344>A Message to Mother<x_0.6631><y_0.1625><class_Title>\n\n<x_0.25><y_0.1812>We all soil our clothes, especially those red blooded kids-that's natural, yet we like to keep them looking their best -that's natural too-you can do it, easily and cheaply, by sending all your wearing apparel to be cleaned, dyed or washed to the<x_0.7324><y_0.3438><class_Text>\n\n<x_0.2441><y_0.3945>MODEL LAUNDRY<x_0.7344><y_0.4273><class_Section-header>\n\n<x_0.3789><y_0.6109>COMPLIMENTS OF<x_0.6006><y_0.6242><class_Section-header>\n\n<x_0.2246><y_0.6695>TEXAS PORTLAND CEMENT COMPANY<x_0.7129><y_0.7352><class_Text>\n\n<x_0.2285><y_0.8492>DALLAS and HOUSTON<x_0.708><y_0.8703><class_Text>\n\n<x_0.7617><y_0.9547>[85]<x_0.7979><y_0.968><class_Page-footer>",
+  "elapsed_sec": 2.968634933233261,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 421,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

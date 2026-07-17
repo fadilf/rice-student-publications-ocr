@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        291.3154097251586,
+        296.15999999999997,
+        1407.1787997181113,
+        405.12
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        666.3250739957716,
+        489.36,
+        1031.9741226215644,
+        515.52
+      ],
+      "text": "IS THE PRODUCT OF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        498.8090565186751,
+        620.64,
+        1192.0796527131781,
+        764.88
+      ],
+      "text": "The Hercules Printing and\nBook Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        405.39791289640596,
+        892.5600000000001,
+        1289.196040028189,
+        1031.28
+      ],
+      "text": "You Are the Judge of the: Class of Work We Do :"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        293.07052515856236,
+        1235.52,
+        1405.2286714587738,
+        1509.3600000000001
+      ],
+      "text": "_The_\nHercules Printing and\nBook Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        483.59805609584214,
+        1620.0,
+        1212.9460250880902,
+        1666.8
+      ],
+      "text": "Printers and Publishers"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        576.8141868921775,
+        1725.12,
+        1113.8795095137418,
+        1800.0
+      ],
+      "text": "CORNER FRANKLIN AND TRAVIS\nHOUSTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.6875388301621,
+        1980.0,
+        1365.2510421423538,
+        2064.48
+      ],
+      "text": "We operate the most Complete Printing Plant in Texas, and can handle anything from an Engraved Visiting Card to a City Directory"
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.1234>THE CAMPANILE<x_0.7949><y_0.1688><class_Title>\n\n<x_0.415><y_0.2039>IS THE PRODUCT OF<x_0.6025><y_0.2148><class_Text>\n\n<x_0.3291><y_0.2586>The Hercules Printing and\nBook Company<x_0.6846><y_0.3187><class_Text>\n\n<x_0.2812><y_0.3719>You Are the Judge of the: Class of Work We Do :<x_0.7344><y_0.4297><class_Text>\n\n<x_0.2236><y_0.5148>_The_\nHercules Printing and\nBook Company<x_0.7939><y_0.6289><class_Text>\n\n<x_0.3213><y_0.675>Printers and Publishers<x_0.6953><y_0.6945><class_Text>\n\n<x_0.3691><y_0.7188>CORNER FRANKLIN AND TRAVIS\nHOUSTON<x_0.6445><y_0.75><class_Text>\n\n<x_0.2393><y_0.825>We operate the most Complete Printing Plant in Texas, and can handle anything from an Engraved Visiting Card to a City Directory<x_0.7734><y_0.8602><class_Text>",
+  "elapsed_sec": 1.8968282341957092,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 291,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

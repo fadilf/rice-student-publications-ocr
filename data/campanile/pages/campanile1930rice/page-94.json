@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        377.56760187290973,
+        292.56,
+        807.9441166555183,
+        360.0
+      ],
+      "text": "Scott Lee Hild Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.51765404682277,
+        382.55999999999995,
+        809.8941688294314,
+        450.0
+      ],
+      "text": "Jacob H. Hess, Jr., Fort Worth"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.51765404682277,
+        474.47999999999996,
+        807.9441166555183,
+        540.0
+      ],
+      "text": "Fay HillARD Dallas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.4677062207358,
+        611.28,
+        807.9441166555183,
+        676.8
+      ],
+      "text": "Mark Cartwright Hopkins Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.51765404682277,
+        701.2800000000001,
+        807.9441166555183,
+        766.8000000000001
+      ],
+      "text": "James Grabel Buckaby Austin"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.51765404682277,
+        793.2,
+        809.8941688294314,
+        856.8
+      ],
+      "text": "John Tom Hurt Waco"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        846.1651392642141,
+        286.8,
+        1594.5951636120399,
+        954.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        318.67602622073576,
+        973.2,
+        802.2889653511705,
+        1968.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        848.1151914381271,
+        1064.8799999999999,
+        1508.7928679598663,
+        1111.92
+      ],
+      "text": "Para Lee Ingram Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        848.1151914381271,
+        1214.8799999999999,
+        1508.7928679598663,
+        1261.92
+      ],
+      "text": "Katharine Margaret Jackson Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.8702383946488,
+        1410.0,
+        1510.7429201337793,
+        1454.8799999999999
+      ],
+      "text": "Russell Lee Jacobs Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        848.1151914381271,
+        1560.0,
+        1510.7429201337793,
+        1604.8799999999999
+      ],
+      "text": "Janeva Louise Jacobs Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        848.1151914381271,
+        1754.8799999999999,
+        1510.7429201337793,
+        1800.0
+      ],
+      "text": "Zelma Pauline Jeff Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.8702383946488,
+        1903.2,
+        1510.7429201337793,
+        1950.0
+      ],
+      "text": "Jessie Jones"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        331.9363810033445,
+        2032.56,
+        1598.3002627424748,
+        2111.28
+      ],
+      "text": "Helic Institute"
+    }
+  ],
+  "raw_text": "<x_0.2441><y_0.1219>Scott Lee Hild Houston<x_0.4648><y_0.15><class_Text>\n\n<x_0.2451><y_0.1594>Jacob H. Hess, Jr., Fort Worth<x_0.4658><y_0.1875><class_Text>\n\n<x_0.2451><y_0.1977>Fay HillARD Dallas<x_0.4648><y_0.225><class_Text>\n\n<x_0.2461><y_0.2547>Mark Cartwright Hopkins Houston<x_0.4648><y_0.282><class_Text>\n\n<x_0.2451><y_0.2922>James Grabel Buckaby Austin<x_0.4648><y_0.3195><class_Text>\n\n<x_0.2451><y_0.3305>John Tom Hurt Waco<x_0.4658><y_0.357><class_Text>\n\n<x_0.4844><y_0.1195><x_0.8682><y_0.3977><class_Picture>\n\n<x_0.2139><y_0.4055><x_0.4619><y_0.8203><class_Picture>\n\n<x_0.4854><y_0.4437>Para Lee Ingram Houston<x_0.8242><y_0.4633><class_Text>\n\n<x_0.4854><y_0.5062>Katharine Margaret Jackson Houston<x_0.8242><y_0.5258><class_Text>\n\n<x_0.4863><y_0.5875>Russell Lee Jacobs Houston<x_0.8252><y_0.6062><class_Text>\n\n<x_0.4854><y_0.65>Janeva Louise Jacobs Houston<x_0.8252><y_0.6687><class_Text>\n\n<x_0.4854><y_0.7312>Zelma Pauline Jeff Houston<x_0.8252><y_0.75><class_Text>\n\n<x_0.4863><y_0.793>Jessie Jones<x_0.8252><y_0.8125><class_Text>\n\n<x_0.2207><y_0.8469>Helic Institute<x_0.8701><y_0.8797><class_Caption>",
+  "elapsed_sec": 1.3771796524524689,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 94,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

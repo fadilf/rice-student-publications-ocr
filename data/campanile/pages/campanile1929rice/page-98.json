@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        353.7229829584185,
+        262.56,
+        921.4566434901159,
+        2017.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.3045507839128,
+        316.8,
+        1207.2744485344242,
+        390.0
+      ],
+      "text": "MARY DELANEY \nAngleton"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1169.2304403544647,
+        433.2,
+        1445.4884689843216,
+        508.08
+      ],
+      "text": "GRACE DELLINGER \nTaylor"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        971.0114028629856,
+        598.08,
+        1201.6166216768916,
+        665.52
+      ],
+      "text": "ELDA DIEDRICH \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1171.1814151329243,
+        716.16,
+        1441.781616905249,
+        789.36
+      ],
+      "text": "EDMOND K. DOAK \nTaylor"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        972.9623776414451,
+        881.2800000000001,
+        1222.4920518064077,
+        948.7199999999999
+      ],
+      "text": "MARIE EDWARDS \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1174.8882672119973,
+        999.36,
+        1395.9337096114518,
+        1066.8
+      ],
+      "text": "FRANCES EGAN \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        974.9133524199046,
+        1164.48,
+        1256.8292079072937,
+        1231.9199999999998
+      ],
+      "text": "VIRGINIA EMERSON \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1176.8392419904567,
+        1282.56,
+        1407.4444608043627,
+        1350.0
+      ],
+      "text": "NORMAN FAUST \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        978.6202044989776,
+        1447.4399999999998,
+        1209.2254233128833,
+        1514.8799999999999
+      ],
+      "text": "LOUISE FELDER \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1178.7902167689163,
+        1563.84,
+        1525.4784349011588,
+        1633.2
+      ],
+      "text": "FRANCIS ALAN FISCHER \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        980.5711792774368,
+        1730.6399999999999,
+        1203.567596455351,
+        1798.08
+      ],
+      "text": "NANCY FORBES \nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1182.497068847989,
+        1846.8,
+        1382.6670811179276,
+        1914.48
+      ],
+      "text": "LYNN FOSTER \nHouston"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.1094><x_0.5312><y_0.8406><class_Picture>\n\n<x_0.5547><y_0.132>MARY DELANEY \nAngleton<x_0.6777><y_0.1625><class_Caption>\n\n<x_0.6582><y_0.1805>GRACE DELLINGER \nTaylor<x_0.7998><y_0.2117><class_Caption>\n\n<x_0.5566><y_0.2492>ELDA DIEDRICH \nHouston<x_0.6748><y_0.2773><class_Caption>\n\n<x_0.6592><y_0.2984>EDMOND K. DOAK \nTaylor<x_0.7979><y_0.3289><class_Caption>\n\n<x_0.5576><y_0.3672>MARIE EDWARDS \nHouston<x_0.6855><y_0.3953><class_Caption>\n\n<x_0.6611><y_0.4164>FRANCES EGAN \nHouston<x_0.7744><y_0.4445><class_Caption>\n\n<x_0.5586><y_0.4852>VIRGINIA EMERSON \nHouston<x_0.7031><y_0.5133><class_Caption>\n\n<x_0.6621><y_0.5344>NORMAN FAUST \nHouston<x_0.7803><y_0.5625><class_Caption>\n\n<x_0.5605><y_0.6031>LOUISE FELDER \nHouston<x_0.6787><y_0.6312><class_Caption>\n\n<x_0.6631><y_0.6516>FRANCIS ALAN FISCHER \nHouston<x_0.8408><y_0.6805><class_Caption>\n\n<x_0.5615><y_0.7211>NANCY FORBES \nHouston<x_0.6758><y_0.7492><class_Caption>\n\n<x_0.665><y_0.7695>LYNN FOSTER \nHouston<x_0.7676><y_0.7977><class_Caption>",
+  "elapsed_sec": 1.4887397587299347,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 98,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

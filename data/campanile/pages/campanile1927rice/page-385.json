@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        692.8445498652292,
+        245.52,
+        942.3840000000001,
+        283.2
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        298.3419946091644,
+        324.47999999999996,
+        1325.3753530997305,
+        376.8
+      ],
+      "text": "J. C. LEONARD COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        677.6263504043126,
+        414.47999999999996,
+        955.6511482479784,
+        457.44
+      ],
+      "text": "Mortgage Loans"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        231.81114824797845,
+        556.8000000000001,
+        553.7345983827493,
+        594.48
+      ],
+      "text": "Niels Esperson Bldg."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1151.9269002695416,
+        558.72,
+        1397.7593530997303,
+        592.5600000000001
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.94764420485177,
+        757.4399999999999,
+        1285.3788032345012,
+        1001.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        488.95969811320765,
+        1018.08,
+        1153.8779514824796,
+        1050.0
+      ],
+      "text": "AN INSTITUTION OF PARIS MODES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        229.86009703504044,
+        1110.0,
+        530.9072991913746,
+        1149.36
+      ],
+      "text": "913-15-17 Main St."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1146.2688517520216,
+        1111.92,
+        1399.7104043126683,
+        1147.44
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        241.17619407008084,
+        1524.48,
+        1380.5901024258762,
+        1740.0
+      ],
+      "text": "THE FARRAR LUMBER CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        229.86009703504044,
+        2107.44,
+        656.5549973045821,
+        2156.16
+      ],
+      "text": "2401 Texas Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        963.4553530997306,
+        2109.36,
+        1390.1502533692721,
+        2158.08
+      ],
+      "text": "Phone Preston 0486"
+    }
+  ],
+  "raw_text": "<x_0.4092><y_0.1023>Compliments of<x_0.5371><y_0.118><class_Caption>\n\n<x_0.207><y_0.1352>J. C. LEONARD COMPANY<x_0.7334><y_0.157><class_Caption>\n\n<x_0.4014><y_0.1727>Mortgage Loans<x_0.5439><y_0.1906><class_Caption>\n\n<x_0.1729><y_0.232>Niels Esperson Bldg.<x_0.3379><y_0.2477><class_Caption>\n\n<x_0.6445><y_0.2328>Houston, Texas<x_0.7705><y_0.2469><class_Caption>\n\n<x_0.2314><y_0.3156><x_0.7129><y_0.4172><class_Picture>\n\n<x_0.3047><y_0.4242>AN INSTITUTION OF PARIS MODES<x_0.6455><y_0.4375><class_Caption>\n\n<x_0.1719><y_0.4625>913-15-17 Main St.<x_0.3262><y_0.4789><class_Caption>\n\n<x_0.6416><y_0.4633>Houston, Texas<x_0.7715><y_0.4781><class_Caption>\n\n<x_0.1777><y_0.6352>THE FARRAR LUMBER CO.<x_0.7617><y_0.725><class_Caption>\n\n<x_0.1719><y_0.8781>2401 Texas Avenue<x_0.3906><y_0.8984><class_Caption>\n\n<x_0.5479><y_0.8789>Phone Preston 0486<x_0.7666><y_0.8992><class_Caption>",
+  "elapsed_sec": 1.2044738233089447,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 385,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

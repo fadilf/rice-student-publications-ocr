@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        249.7453714285714,
+        600.0,
+        1116.4264303206996,
+        830.6400000000001
+      ],
+      "text": "DELLA VALLE-All state guard in '18, and mainstay of the defense that year, returned from France in time to pilot the Owls squad of '20. With all the fight and head work that had won him a place in the basketball ball annals of Texas, Del went back on the court to garner his third \"R\" in basketball. Del leaves us this year, and we regret the loss of a clean, hard-fighting, cool and heady player."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        268.8576,
+        905.5200000000001,
+        468.75590903790084,
+        1606.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        550.6654600583091,
+        1155.1200000000001,
+        1419.1017236151606,
+        1366.8
+      ],
+      "text": "LOVETT-Playing his second year of Varsity ball lived up to all expectations. Hitting the ring was his job, and being good at it, his specialty. Slender and light, Doc deserves lots of credit for the points he rolled up against the heavy guards that tried to do him up in the early part of every game. Lovett has won two \"R\"s and he promises to annex another as captain-elect and star forward on the aggregation of '21."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        242.13948454810497,
+        1672.56,
+        1104.9200886297378,
+        1899.36
+      ],
+      "text": "BROWN-Guard and captain of '19, swung into the old stride that made his name in '18 and '19 and added to it in '20. Playing regularly at guard, his speed and shooting ability switched him to forward, where he rolled up the points in fine style. This makes Van's third \"R\"in his favorite sport, and his additional weight and experience singles him out as the backbone of the next year's squad."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1177.2735253644316,
+        410.64,
+        1398.2342903790088,
+        1111.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1158.1612967930027,
+        1381.9199999999998,
+        1392.5786309037899,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2158><y_0.25>DELLA VALLE-All state guard in '18, and mainstay of the defense that year, returned from France in time to pilot the Owls squad of '20. With all the fight and head work that had won him a place in the basketball ball annals of Texas, Del went back on the court to garner his third \"R\" in basketball. Del leaves us this year, and we regret the loss of a clean, hard-fighting, cool and heady player.<x_0.6602><y_0.3461><class_Text>\n\n<x_0.2256><y_0.3773><x_0.3281><y_0.6695><class_Picture>\n\n<x_0.3701><y_0.4813>LOVETT-Playing his second year of Varsity ball lived up to all expectations. Hitting the ring was his job, and being good at it, his specialty. Slender and light, Doc deserves lots of credit for the points he rolled up against the heavy guards that tried to do him up in the early part of every game. Lovett has won two \"R\"s and he promises to annex another as captain-elect and star forward on the aggregation of '21.<x_0.8154><y_0.5695><class_Text>\n\n<x_0.2119><y_0.6969>BROWN-Guard and captain of '19, swung into the old stride that made his name in '18 and '19 and added to it in '20. Playing regularly at guard, his speed and shooting ability switched him to forward, where he rolled up the points in fine style. This makes Van's third \"R\"in his favorite sport, and his additional weight and experience singles him out as the backbone of the next year's squad.<x_0.6543><y_0.7914><class_Text>\n\n<x_0.6914><y_0.1711><x_0.8047><y_0.4633><class_Picture>\n\n<x_0.6816><y_0.5758><x_0.8018><y_0.8594><class_Picture>",
+  "elapsed_sec": 1.7867241501808167,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 161,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

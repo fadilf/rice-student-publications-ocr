@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.13684222873903,
+        360.0,
+        1323.454317888563,
+        973.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        553.7135366568915,
+        1156.8,
+        929.025564809384,
+        1175.52
+      ],
+      "text": "POLLARD, ALBERT HMRRISON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        660.4160727272728,
+        1181.28,
+        822.323028739003,
+        1201.92
+      ],
+      "text": "Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        199.46891964809384,
+        1269.3600000000001,
+        439.4033243401759,
+        1288.08
+      ],
+      "text": "PLEASANTS, JULIA"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        252.72265337243405,
+        1295.52,
+        424.1879718475073,
+        1314.48
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        892.9378697947216,
+        1267.44,
+        1289.1222404692082,
+        1286.16
+      ],
+      "text": "RANDALL, LA BAUME ELLIOTT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1087.2262170087977,
+        1293.8400000000001,
+        1237.624124340176,
+        1312.5600000000002
+      ],
+      "text": "Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        199.46891964809384,
+        1374.48,
+        492.85212668621705,
+        1391.28
+      ],
+      "text": "REMMEL, MARIE ROSE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        250.96703577712606,
+        1398.72,
+        422.2372856304985,
+        1419.3600000000001
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        949.8979073313782,
+        1372.56,
+        1291.072926686217,
+        1389.36
+      ],
+      "text": "ROWE, KENNETH THORPE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.1588058651027,
+        1396.8,
+        1235.6734381231672,
+        1417.44
+      ],
+      "text": "McAllen, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        163.18615601173025,
+        1593.8400000000001,
+        1325.2099354838708,
+        2066.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.15><x_0.7686><y_0.4055><class_Picture>\n\n<x_0.374><y_0.482>POLLARD, ALBERT HMRRISON<x_0.5664><y_0.4898><class_Caption>\n\n<x_0.4287><y_0.4922>Temple, Texas<x_0.5117><y_0.5008><class_Caption>\n\n<x_0.1924><y_0.5289>PLEASANTS, JULIA<x_0.3154><y_0.5367><class_Caption>\n\n<x_0.2197><y_0.5398>Houston, Texas<x_0.3076><y_0.5477><class_Caption>\n\n<x_0.5479><y_0.5281>RANDALL, LA BAUME ELLIOTT<x_0.751><y_0.5359><class_Caption>\n\n<x_0.6475><y_0.5391>Dallas, Texas<x_0.7246><y_0.5469><class_Caption>\n\n<x_0.1924><y_0.5727>REMMEL, MARIE ROSE<x_0.3428><y_0.5797><class_Caption>\n\n<x_0.2188><y_0.5828>Houston, Texas<x_0.3066><y_0.5914><class_Caption>\n\n<x_0.5771><y_0.5719>ROWE, KENNETH THORPE<x_0.752><y_0.5789><class_Caption>\n\n<x_0.6367><y_0.582>McAllen, Texas<x_0.7236><y_0.5906><class_Caption>\n\n<x_0.1738><y_0.6641><x_0.7695><y_0.8609><class_Picture>",
+  "elapsed_sec": 0.9686844050884247,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 88,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

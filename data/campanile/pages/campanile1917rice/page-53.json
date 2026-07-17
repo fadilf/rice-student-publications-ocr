@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.42176555716355,
+        384.48,
+        1230.9317973950797,
+        990.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.7651287988422,
+        1350.0,
+        573.7866512301013,
+        1370.64
+      ],
+      "text": "JESSE NEWTON RAYZOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.2299392185239,
+        1380.0,
+        505.32184081041976,
+        1423.1999999999998
+      ],
+      "text": "B.A. DENTON, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.92686541244575,
+        1440.0,
+        619.4298581765556,
+        1541.28
+      ],
+      "text": "Owl Literary Society, President '17; Inter-Society Debate '17; Shotwell Medal '16; Athletic Editor of Thresher '17; Business Manager of Campanile."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        404.28260492040516,
+        1618.0800000000002,
+        442.31861070911725,
+        1636.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.81456439942116,
+        1713.84,
+        571.8360868306802,
+        1732.56
+      ],
+      "text": "ROBERT MILTON RILEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        331.91666570188136,
+        1743.8400000000001,
+        512.9290419681622,
+        1786.8000000000002
+      ],
+      "text": "B.A. Emporia, Kansas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.17135745296667,
+        1803.8400000000001,
+        617.6743502170766,
+        1904.8799999999999
+      ],
+      "text": "Riceonian Literary Society, Vice-President '14-'15, Secretary '15-'16, Critic '16-'17; Goethe Verein; Glee Club; San Antonio Club, Vice-President'15-' 16."
+    }
+  ],
+  "raw_text": "<x_0.2285><y_0.1602><x_0.7158><y_0.4125><class_Picture>\n\n<x_0.2256><y_0.5625>JESSE NEWTON RAYZOR<x_0.3789><y_0.5711><class_Text>\n\n<x_0.2607><y_0.575>B.A. DENTON, Texas<x_0.3438><y_0.593><class_Text>\n\n<x_0.2021><y_0.6>Owl Literary Society, President '17; Inter-Society Debate '17; Shotwell Medal '16; Athletic Editor of Thresher '17; Business Manager of Campanile.<x_0.4023><y_0.6422><class_Text>\n\n<x_0.292><y_0.6742><x_0.3115><y_0.682><class_Picture>\n\n<x_0.2246><y_0.7141>ROBERT MILTON RILEY<x_0.3779><y_0.7219><class_Text>\n\n<x_0.2549><y_0.7266>B.A. Emporia, Kansas<x_0.3477><y_0.7445><class_Text>\n\n<x_0.2012><y_0.7516>Riceonian Literary Society, Vice-President '14-'15, Secretary '15-'16, Critic '16-'17; Goethe Verein; Glee Club; San Antonio Club, Vice-President'15-' 16.<x_0.4014><y_0.7937><class_Text>",
+  "elapsed_sec": 1.4302878081798553,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 53,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        609.7835576403696,
+        390.0,
+        943.0732963752665,
+        558.72
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        381.4147547974414,
+        913.2,
+        1112.7409808102345,
+        1336.8000000000002
+      ],
+      "text": "JONES\nLUMBER COMPANY"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1314.5870191897654,
+        2289.36,
+        1402.151145984364,
+        2321.2799999999997
+      ],
+      "text": "[ 107 ]"
+    }
+  ],
+  "raw_text": "<x_0.3896><y_0.1625>Compliments of<x_0.5605><y_0.2328><class_Caption>\n\n<x_0.2725><y_0.3805>JONES\nLUMBER COMPANY<x_0.6475><y_0.557><class_Caption>\n\n<x_0.751><y_0.9539>[ 107 ]<x_0.7959><y_0.9672><class_Page-footer>",
+  "elapsed_sec": 1.748653531074524,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 443,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

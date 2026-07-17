@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.0738285714285,
+        283.2,
+        1350.773485714286,
+        1608.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.1155428571428,
+        1773.84,
+        1324.0467428571428,
+        1884.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.118><x_0.7549><y_0.6703><class_Picture>\n\n<x_0.2148><y_0.7391><x_0.7412><y_0.7852><class_Picture>",
+  "elapsed_sec": 1.666208654642105,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 21,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

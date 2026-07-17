@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        457.69236630036625,
+        260.64,
+        1219.5483663003663,
+        322.56
+      ],
+      "text": "SPRING TRAINING SQUAD 1921"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.86760439560442,
+        339.36,
+        1434.8809377289379,
+        813.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.55865201465195,
+        830.6400000000001,
+        1332.0908424908425,
+        883.1999999999999
+      ],
+      "text": "_Top Row_--Willis, Klotz, Bowling, McKean, Duggan, Tadlock, Coach Hilty, Chambers, Thomas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.1007472527473,
+        885.12,
+        1280.598271062271,
+        913.2
+      ],
+      "text": "_Bottom Row_--Karcher, Roberts, Penix, Swartz, Lawrence, Simpson"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.8759853479854,
+        967.44,
+        1084.3803663003662,
+        999.36
+      ],
+      "text": "PRE-SEASON TRAINING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.719032967033,
+        1033.2,
+        872.9487472527472,
+        1425.12
+      ],
+      "text": "Football aspirants were called out in April for a series of work-outs under Coach Leonard Hilty, all-American tackle, recently appointed a member of the Rice coaching staff. Hilty was to specialize in the line, but he drilled the \"spring fever\" squad in all the fundamentals of the game, besides shearing off many a pound of extra weight with the bucking sled."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.719032967033,
+        1434.48,
+        1444.438271062271,
+        1627.44
+      ],
+      "text": "Spring training in this case was more like summer training. April proved none too cool a month, and no necessity arose for heavy padding or extra clothes. A fair-sized squad stuck it through, however; a quantity of good football knowledge was absorbed and a profitable time was had by all. Much of the training consisted of blackboard lectures on the fine points of the game."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.03179487179483,
+        1779.36,
+        735.830271062271,
+        2025.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        973.9834139194138,
+        1145.52,
+        1438.5868424908426,
+        1387.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.9144615384615,
+        1636.8000000000002,
+        1442.4877948717947,
+        2028.72
+      ],
+      "text": "The response to the September training call was one of the nicest in point of numbers that Rice football has experienced. All the spring squad reported; the old letter men were back in full numbers; and there was a promising array of new material from the old freshman team. Yerges and Hilty conducted an intensive training campaign which showed its results in the first game."
+    }
+  ],
+  "raw_text": "<x_0.3242><y_0.1086>SPRING TRAINING SQUAD 1921<x_0.7148><y_0.1344><class_Title>\n\n<x_0.2197><y_0.1414><x_0.8252><y_0.3391><class_Picture>\n\n<x_0.2744><y_0.3461>_Top Row_--Willis, Klotz, Bowling, McKean, Duggan, Tadlock, Coach Hilty, Chambers, Thomas<x_0.7725><y_0.368><class_Caption>\n\n<x_0.2998><y_0.3688>_Bottom Row_--Karcher, Roberts, Penix, Swartz, Lawrence, Simpson<x_0.7461><y_0.3805><class_Caption>\n\n<x_0.4053><y_0.4031>PRE-SEASON TRAINING<x_0.6455><y_0.4164><class_Section-header>\n\n<x_0.2227><y_0.4305>Football aspirants were called out in April for a series of work-outs under Coach Leonard Hilty, all-American tackle, recently appointed a member of the Rice coaching staff. Hilty was to specialize in the line, but he drilled the \"spring fever\" squad in all the fundamentals of the game, besides shearing off many a pound of extra weight with the bucking sled.<x_0.5371><y_0.5938><class_Text>\n\n<x_0.2227><y_0.5977>Spring training in this case was more like summer training. April proved none too cool a month, and no necessity arose for heavy padding or extra clothes. A fair-sized squad stuck it through, however; a quantity of good football knowledge was absorbed and a profitable time was had by all. Much of the training consisted of blackboard lectures on the fine points of the game.<x_0.8301><y_0.6781><class_Text>\n\n<x_0.2285><y_0.7414><x_0.4668><y_0.8438><class_Picture>\n\n<x_0.5889><y_0.4773><x_0.8271><y_0.5781><class_Picture>\n\n<x_0.5176><y_0.682>The response to the September training call was one of the nicest in point of numbers that Rice football has experienced. All the spring squad reported; the old letter men were back in full numbers; and there was a promising array of new material from the old freshman team. Yerges and Hilty conducted an intensive training campaign which showed its results in the first game.<x_0.8291><y_0.8453><class_Text>",
+  "elapsed_sec": 1.8922700583934784,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 212,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

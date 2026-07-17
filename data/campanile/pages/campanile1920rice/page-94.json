@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        343.16126413994164,
+        393.84,
+        952.6073282798835,
+        2116.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1167.717411078717,
+        523.2,
+        1371.516174927114,
+        562.56
+      ],
+      "text": "MARVIN HIRSCH<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1009.7489912536442,
+        600.0,
+        1283.950964431487,
+        641.28
+      ],
+      "text": "LEON MERRITT HINKLEY<br> Brownsville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1165.7671836734694,
+        817.44,
+        1401.9397224489794,
+        858.72
+      ],
+      "text": "MARIE EDINA HOGAN<br> Houston, **Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1007.7987638483966,
+        894.4799999999999,
+        1285.9011918367346,
+        935.52
+      ],
+      "text": "OAN LITTLETON HOOGES Austin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1164.011979008746,
+        1111.92,
+        1392.5786309037899,
+        1173.84
+      ],
+      "text": "LAWRENCE WILFRED HUMASON<br> Houston,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1005.8485364431488,
+        1209.3600000000001,
+        1276.3450775510205,
+        1250.64
+      ],
+      "text": "JAMES HEARNE HUGHES Sherman, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1162.0617516034984,
+        1426.8000000000002,
+        1363.9102880466473,
+        1468.0800000000002
+      ],
+      "text": "HELEN MAR HUNT<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1002.1431043731778,
+        1505.52,
+        1207.6970728862973,
+        1546.8
+      ],
+      "text": "JASON HUMBER Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1158.1612967930027,
+        1860.0,
+        1373.4664023323617,
+        1920.0
+      ],
+      "text": "STEWART MARQUIS JAMERSON Edna, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2637><y_0.1641><x_0.5762><y_0.882><class_Picture>\n\n<x_0.6865><y_0.218>MARVIN HIRSCH<br> Houston, Texas<x_0.791><y_0.2344><class_Text>\n\n<x_0.6055><y_0.25>LEON MERRITT HINKLEY<br> Brownsville, Texas<x_0.7461><y_0.2672><class_Text>\n\n<x_0.6855><y_0.3406>MARIE EDINA HOGAN<br> Houston, **Texas**<x_0.8066><y_0.3578><class_Text>\n\n<x_0.6045><y_0.3727>OAN LITTLETON HOOGES Austin, Texas<x_0.7471><y_0.3898><class_Text>\n\n<x_0.6846><y_0.4633>LAWRENCE WILFRED HUMASON<br> Houston,<x_0.8018><y_0.4891><class_Text>\n\n<x_0.6035><y_0.5039>JAMES HEARNE HUGHES Sherman, Texas<x_0.7422><y_0.5211><class_Text>\n\n<x_0.6836><y_0.5945>HELEN MAR HUNT<br> Houston, Texas<x_0.7871><y_0.6117><class_Text>\n\n<x_0.6016><y_0.6273>JASON HUMBER Houston, Texas<x_0.707><y_0.6445><class_Text>\n\n<x_0.6816><y_0.775>STEWART MARQUIS JAMERSON Edna, Texas<x_0.792><y_0.8><class_Text>",
+  "elapsed_sec": 1.07179594039917,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 94,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

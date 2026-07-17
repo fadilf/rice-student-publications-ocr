@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        310.787489212828,
+        376.8,
+        857.2412081632654,
+        2092.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        965.8688746355684,
+        566.16,
+        1127.7377492711373,
+        603.84
+      ],
+      "text": "L. A. KING<br> Idabel, Okla."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1228.7595288629739,
+        568.08,
+        1415.3962915451896,
+        605.5200000000001
+      ],
+      "text": "R. G. KING<br{Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1120.1318623906707,
+        705.12,
+        1278.2953049562682,
+        740.64
+      ],
+      "text": "A. KINGSLAND Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        967.8191020408163,
+        860.64,
+        1165.7671836734694,
+        898.0799999999999
+      ],
+      "text": "R. A. KINNEAR Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1230.7097562682216,
+        862.56,
+        1417.3465189504373,
+        900.0
+      ],
+      "text": "M. KOCHAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.8703160349855,
+        999.36,
+        1283.950964431487,
+        1036.8
+      ],
+      "text": "W. B. LA BAUVE Edna, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        965.8688746355684,
+        1156.8,
+        1148.8002052478132,
+        1194.48
+      ],
+      "text": "C. S. LANDRAM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1222.9088466472303,
+        1158.72,
+        1386.7279486880466,
+        1196.16
+      ],
+      "text": "F. W. LANGE Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1131.6382040816327,
+        1295.52,
+        1274.3948501457726,
+        1331.28
+      ],
+      "text": "L. LORD Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        967.8191020408163,
+        1451.28,
+        1146.8499778425655,
+        1488.7199999999998
+      ],
+      "text": "D. A. LAWSHAE Bellaire, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        969.7693294460641,
+        1882.56,
+        1150.5554099125366,
+        1920.0
+      ],
+      "text": "C. M. LAY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1226.8093014577262,
+        1884.48,
+        1419.1017236151606,
+        1921.9199999999998
+      ],
+      "text": "W. E. LAY Houston,Texas"
+    }
+  ],
+  "raw_text": "<x_0.2471><y_0.157><x_0.5273><y_0.8719><class_Picture>\n\n<x_0.583><y_0.2359>L. A. KING<br> Idabel, Okla.<x_0.666><y_0.2516><class_Text>\n\n<x_0.7178><y_0.2367>R. G. KING<br{Houston, Texas<x_0.8135><y_0.2523><class_Text>\n\n<x_0.6621><y_0.2938>A. KINGSLAND Houston, Texas<x_0.7432><y_0.3086><class_Text>\n\n<x_0.584><y_0.3586>R. A. KINNEAR Beaumont, Texas<x_0.6855><y_0.3742><class_Text>\n\n<x_0.7188><y_0.3594>M. KOCHAN Houston, Texas<x_0.8145><y_0.375><class_Text>\n\n<x_0.6553><y_0.4164>W. B. LA BAUVE Edna, Texas<x_0.7461><y_0.432><class_Text>\n\n<x_0.583><y_0.482>C. S. LANDRAM Houston, Texas<x_0.6768><y_0.4977><class_Text>\n\n<x_0.7148><y_0.4828>F. W. LANGE Dallas, Texas<x_0.7988><y_0.4984><class_Text>\n\n<x_0.668><y_0.5398>L. LORD Houston, Texas<x_0.7412><y_0.5547><class_Text>\n\n<x_0.584><y_0.6047>D. A. LAWSHAE Bellaire, Texas<x_0.6758><y_0.6203><class_Text>\n\n<x_0.585><y_0.7844>C. M. LAY Houston, Texas<x_0.6777><y_0.8><class_Text>\n\n<x_0.7168><y_0.7852>W. E. LAY Houston,Texas<x_0.8154><y_0.8008><class_Text>",
+  "elapsed_sec": 1.0493001341819763,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 110,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

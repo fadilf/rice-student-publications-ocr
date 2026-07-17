@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        885.9090634354953,
+        579.36,
+        1179.342357804704,
+        650.64
+      ],
+      "text": "SWARTZ, CHARLIE<br> San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        634.4226828225231,
+        678.72,
+        1430.8287384176763,
+        911.28
+      ],
+      "text": "Swift, fighting, now here, now there, is a good way to describe Swartz's playing. He had unusual endurance, was better on the defense than on the offense but once Charlie got right there was no stopping him. Swartz has served his last year for the Owl basketeers and his brilliant work will be missed next year."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        499.217049180328,
+        1376.16,
+        748.752410548824,
+        1449.36
+      ],
+      "text": "McKEAN, JAMES Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.21965502494652,
+        1477.44,
+        1032.6257106200999,
+        1790.6399999999999
+      ],
+      "text": "\"Mac's\" ferocious fighting spirit won for him the name of \"Battleaxe.\" McKean was a faithful servant of the Owl quintet, he was dependable, not a flashy, sensational player but always there with the goods. Mac's favorite position was at standing guard, and he was used at that position to good advantage. McKean will also be lost to Rice for next year, as he graduates this year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1047.8436607270135,
+        1196.16,
+        1425.1707826086954,
+        1959.3600000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.5322><y_0.2414>SWARTZ, CHARLIE<br> San Antonio, Texas<x_0.6826><y_0.2711><class_Section-header>\n\n<x_0.4033><y_0.2828>Swift, fighting, now here, now there, is a good way to describe Swartz's playing. He had unusual endurance, was better on the defense than on the offense but once Charlie got right there was no stopping him. Swartz has served his last year for the Owl basketeers and his brilliant work will be missed next year.<x_0.8115><y_0.3797><class_Text>\n\n<x_0.334><y_0.5734>McKEAN, JAMES Houston, Texas<x_0.4619><y_0.6039><class_Section-header>\n\n<x_0.1992><y_0.6156>\"Mac's\" ferocious fighting spirit won for him the name of \"Battleaxe.\" McKean was a faithful servant of the Owl quintet, he was dependable, not a flashy, sensational player but always there with the goods. Mac's favorite position was at standing guard, and he was used at that position to good advantage. McKean will also be lost to Rice for next year, as he graduates this year.<x_0.6074><y_0.7461><class_Text>\n\n<x_0.6152><y_0.4984><x_0.8086><y_0.8164><class_Picture>",
+  "elapsed_sec": 2.1805530786514282,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 250,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

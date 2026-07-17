@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.343749109052,
+        270.0,
+        672.6626600142552,
+        896.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        743.0944547398433,
+        281.28,
+        1402.343857448325,
+        485.52000000000004
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        906.9800712758375,
+        586.8,
+        1265.1872045616537,
+        613.2
+      ],
+      "text": "DAVID WALTER SEWELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.9718602993586,
+        618.7199999999999,
+        1185.000313613685,
+        650.64
+      ],
+      "text": "Mexia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.87239914469,
+        671.28,
+        1404.2948766928012,
+        727.4399999999999
+      ],
+      "text": "Candidate for B.A. degree; Assistant Business Man-\nager Athletics '22-'23; Business Manager '23-'24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        948.9269850320742,
+        894.4799999999999,
+        1400.392838203849,
+        1501.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.1093770491803,
+        1128.72,
+        695.4895851746259,
+        1155.1200000000001
+      ],
+      "text": "RYBURN CASS SHANER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        407.7142466143978,
+        1162.56,
+        645.9336963649323,
+        1194.48
+      ],
+      "text": "Joplin, Missouri"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.4906913756237,
+        1213.1999999999998,
+        535.3109052031361,
+        1243.2
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.05068567355667,
+        1449.36,
+        674.4185773342838,
+        2056.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        891.7621211689237,
+        1691.28,
+        1270.8451603706346,
+        1719.3600000000001
+      ],
+      "text": "Walter Rudolph Shult"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        952.6339215965787,
+        1725.12,
+        1209.778258018532,
+        1758.72
+      ],
+      "text": "El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        762.2144433357092,
+        1777.44,
+        1087.8395552387742,
+        1805.52
+      ],
+      "text": "Candidate for B. .A. degree."
+    }
+  ],
+  "raw_text": "<x_0.1885><y_0.1125><x_0.4229><y_0.3734><class_Picture>\n\n<x_0.459><y_0.1172><x_0.7969><y_0.2023><class_Picture>\n\n<x_0.543><y_0.2445>DAVID WALTER SEWELL<x_0.7266><y_0.2555><class_Caption>\n\n<x_0.584><y_0.2578>Mexia, Texas<x_0.6855><y_0.2711><class_Caption>\n\n<x_0.4717><y_0.2797>Candidate for B.A. degree; Assistant Business Man-\nager Athletics '22-'23; Business Manager '23-'24.<x_0.7979><y_0.3031><class_Caption>\n\n<x_0.5645><y_0.3727><x_0.7959><y_0.6258><class_Picture>\n\n<x_0.2627><y_0.4703>RYBURN CASS SHANER<x_0.4346><y_0.4813><class_Caption>\n\n<x_0.2871><y_0.4844>Joplin, Missouri<x_0.4092><y_0.4977><class_Caption>\n\n<x_0.1855><y_0.5055>Candidate for B. A. degree.<x_0.3525><y_0.518><class_Caption>\n\n<x_0.1904><y_0.6039><x_0.4238><y_0.857><class_Picture>\n\n<x_0.5352><y_0.7047>Walter Rudolph Shult<x_0.7295><y_0.7164><class_Caption>\n\n<x_0.5664><y_0.7188>El Campo, Texas<x_0.6982><y_0.7328><class_Caption>\n\n<x_0.4688><y_0.7406>Candidate for B. .A. degree.<x_0.6357><y_0.7523><class_Caption>",
+  "elapsed_sec": 1.3997585773468018,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 76,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

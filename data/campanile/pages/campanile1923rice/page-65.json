@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        193.08863193277307,
+        254.88,
+        1355.0940907563024,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        336.0716773109244,
+        892.5600000000001,
+        699.8689210084034,
+        954.48
+      ],
+      "text": "William Thomas Alexander Cade, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.5890285714285,
+        1029.36,
+        629.4502588235295,
+        1089.3600000000001
+      ],
+      "text": "Emmet Alpha, Jr. Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.8827831932773,
+        1166.16,
+        635.1071596638656,
+        1226.16
+      ],
+      "text": "Clarence Baker Franklin, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        396.93212773109235,
+        1303.2,
+        633.1565042016807,
+        1363.1999999999998
+      ],
+      "text": "Sam Leon Bishkin Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        896.1048605042017,
+        894.4799999999999,
+        1162.759462184874,
+        956.16
+      ],
+      "text": "James Polk Boatner Timpson, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        913.2706285714286,
+        1031.28,
+        1145.593694117647,
+        1091.28
+      ],
+      "text": "Ann Bridgewater Danbury, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        901.7617613445378,
+        1168.0800000000002,
+        1153.2012504201682,
+        1228.0800000000002
+      ],
+      "text": "Arthur Lee Brown Tyler, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        892.2035495798318,
+        1304.8799999999999,
+        1164.710117647059,
+        1364.8799999999999
+      ],
+      "text": "De La Motta Brown Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        640.7640605042016,
+        1434.48,
+        909.3693176470589,
+        1492.56
+      ],
+      "text": "Reuben Alec Brown Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        185.48107563025206,
+        1595.52,
+        1357.0447462184875,
+        2111.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1062><x_0.7656><y_0.3242><class_Picture>\n\n<x_0.2432><y_0.3719>William Thomas Alexander Cade, Louisiana<x_0.4297><y_0.3977><class_Caption>\n\n<x_0.2773><y_0.4289>Emmet Alpha, Jr. Houston, Texas<x_0.3936><y_0.4539><class_Caption>\n\n<x_0.2754><y_0.4859>Clarence Baker Franklin, Louisiana<x_0.3965><y_0.5109><class_Caption>\n\n<x_0.2744><y_0.543>Sam Leon Bishkin Houston, Texas<x_0.3955><y_0.568><class_Caption>\n\n<x_0.5303><y_0.3727>James Polk Boatner Timpson, Texas<x_0.667><y_0.3984><class_Caption>\n\n<x_0.5391><y_0.4297>Ann Bridgewater Danbury, Texas<x_0.6582><y_0.4547><class_Caption>\n\n<x_0.5332><y_0.4867>Arthur Lee Brown Tyler, Texas<x_0.6621><y_0.5117><class_Caption>\n\n<x_0.5283><y_0.5437>De La Motta Brown Houston, Texas<x_0.668><y_0.5687><class_Caption>\n\n<x_0.3994><y_0.5977>Reuben Alec Brown Houston, Texas<x_0.5371><y_0.6219><class_Caption>\n\n<x_0.166><y_0.6648><x_0.7666><y_0.8797><class_Picture>",
+  "elapsed_sec": 1.0801096856594086,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 65,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

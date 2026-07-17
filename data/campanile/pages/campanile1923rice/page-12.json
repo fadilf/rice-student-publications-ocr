@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        680.2003555555556,
+        870.0,
+        1068.8026666666667,
+        1451.28
+      ],
+      "text": "BOOKS 1-University 2-Deadennial 3-Campus 4-Vanity Fair 5-Sports ~~ 6-The RhaK~"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        817.342637037037,
+        1500.0,
+        929.7095703703704,
+        1678.0800000000002
+      ],
+      "text": "N"
+    }
+  ],
+  "raw_text": "<x_0.4268><y_0.3625>BOOKS 1-University 2-Deadennial 3-Campus 4-Vanity Fair 5-Sports ~~ 6-The RhaK~<x_0.626><y_0.6047><class_Caption>\n\n<x_0.4971><y_0.625>N<x_0.5547><y_0.6992><class_Caption>",
+  "elapsed_sec": 0.8486229479312897,
+  "image_size": [
+    1646,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 12,
+  "render_size": [
+    1646,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

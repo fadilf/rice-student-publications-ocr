@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        238.29569438202248,
+        99.36,
+        1341.1858966292136,
+        166.8
+      ],
+      "text": "# Rice Unshitube 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        329.764395505618,
+        277.44,
+        1264.9294741573033,
+        1680.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.8711370786517,
+        1721.28,
+        440.34595955056176,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        442.10122247191015,
+        1723.1999999999998,
+        1382.9221483146066,
+        1783.2
+      ],
+      "text": "O Coach Joe Bedenk this section of The Campanile is affec- tionately and respectfully dedicated."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        457.3135011235955,
+        1781.28,
+        1381.1668853932586,
+        1996.8
+      ],
+      "text": "His unflagging loyalty and energy, his entire willingness, and his very earnestness have won our sincere respect. Moreover, his clear understanding of the problems that confront him at Rice, and his never failing spirit of good fellowship, have gained him our deep and lasting regard."
+    }
+  ],
+  "raw_text": "<x_0.1943><y_0.0414># Rice Unshitube 20<x_0.7598><y_0.0695><class_Title>\n\n<x_0.2412><y_0.1156><x_0.7207><y_0.7><class_Picture>\n\n<x_0.1787><y_0.7172><x_0.2979><y_0.8156><class_Picture>\n\n<x_0.2988><y_0.718>O Coach Joe Bedenk this section of The Campanile is affec- tionately and respectfully dedicated.<x_0.7812><y_0.743><class_Text>\n\n<x_0.3066><y_0.7422>His unflagging loyalty and energy, his entire willingness, and his very earnestness have won our sincere respect. Moreover, his clear understanding of the problems that confront him at Rice, and his never failing spirit of good fellowship, have gained him our deep and lasting regard.<x_0.7803><y_0.832><class_Text>",
+  "elapsed_sec": 2.22085502743721,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 243,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

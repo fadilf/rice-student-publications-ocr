@@ -1,0 +1,100 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        607.785031111111,
+        618.7199999999999,
+        1139.3174755555556,
+        676.8
+      ],
+      "text": "_The Scullions' Ball_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        706.8743822222223,
+        740.64,
+        1459.2122311111114,
+        1248.72
+      ],
+      "text": "A splash of color, a riot of sound, and the ruie jostling of a typical Apache mob, characterized the cleverly staged dance given by the Scullions’ Club in the Mess Hall Saturday evening, April the four-teenth. Mr. Graves McGee and Miss Martha Scott led the Grand March at nine o'clock, and the long line of guests apparelled in Apache cos- tume of brilliant and risque design contrasted strikingly with the scullery motif in house decorations. Strings of kitchen utensils, white aprons, and menu cards ornamented the walls, while among the guests were numbered bar maids, cut-throats, and light fingered gentry of all kinds."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.38186666666667,
+        1260.0,
+        1457.456711111111,
+        1413.84
+      ],
+      "text": "Above the jazz of Jack Sharpe's Apache orches- tra, the noise of shrill police whistles, or the explosion of a revolver sounded at intervals, as order was preserved among the dancers by an efficient committee of bouncers that hesitated not at all in the performance of its impressive duties."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.38186666666667,
+        1423.1999999999998,
+        1457.456711111111,
+        1576.8000000000002
+      ],
+      "text": "Of the many cabaret features provided, the most enjoyable was the intricate and elaborate rendition of an original interpretation of the Valentino Glide by Graves McGee and \"Miss\" Sottie Cecil. The bouncers threw them both out when it became too rough."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.33244444444443,
+        1588.08,
+        1455.5061333333333,
+        1663.1999999999998
+      ],
+      "text": "At ten o'clock a vocal quartet announced the presence of iced punch, which proved a delightful refreshment during the remainder of the evening."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.33244444444443,
+        1672.56,
+        1457.456711111111,
+        1788.7199999999998
+      ],
+      "text": "The entire affair was excellently planned and successfully carried out, and although it was a Saturday dance and necessarily short, it was one of the most enjoyable of the season."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.03854222222225,
+        736.8,
+        581.0621155555556,
+        1205.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3789><y_0.2578>_The Scullions' Ball_<x_0.6514><y_0.282><class_Section-header>\n\n<x_0.4297><y_0.3086>A splash of color, a riot of sound, and the ruie jostling of a typical Apache mob, characterized the cleverly staged dance given by the Scullions’ Club in the Mess Hall Saturday evening, April the four-teenth. Mr. Graves McGee and Miss Martha Scott led the Grand March at nine o'clock, and the long line of guests apparelled in Apache cos- tume of brilliant and risque design contrasted strikingly with the scullery motif in house decorations. Strings of kitchen utensils, white aprons, and menu cards ornamented the walls, while among the guests were numbered bar maids, cut-throats, and light fingered gentry of all kinds.<x_0.8154><y_0.5203><class_Text>\n\n<x_0.209><y_0.525>Above the jazz of Jack Sharpe's Apache orches- tra, the noise of shrill police whistles, or the explosion of a revolver sounded at intervals, as order was preserved among the dancers by an efficient committee of bouncers that hesitated not at all in the performance of its impressive duties.<x_0.8145><y_0.5891><class_Text>\n\n<x_0.209><y_0.593>Of the many cabaret features provided, the most enjoyable was the intricate and elaborate rendition of an original interpretation of the Valentino Glide by Graves McGee and \"Miss\" Sottie Cecil. The bouncers threw them both out when it became too rough.<x_0.8145><y_0.657><class_Text>\n\n<x_0.21><y_0.6617>At ten o'clock a vocal quartet announced the presence of iced punch, which proved a delightful refreshment during the remainder of the evening.<x_0.8135><y_0.693><class_Text>\n\n<x_0.21><y_0.6969>The entire affair was excellently planned and successfully carried out, and although it was a Saturday dance and necessarily short, it was one of the most enjoyable of the season.<x_0.8145><y_0.7453><class_Text>\n\n<x_0.2119><y_0.307><x_0.3652><y_0.5023><class_Picture>",
+  "elapsed_sec": 10.252460241317749,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 180,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.74",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

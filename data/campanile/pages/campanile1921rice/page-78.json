@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        176.64589090909092,
+        356.16,
+        1349.9836504398827,
+        984.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        576.5365653958944,
+        1155.1200000000001,
+        932.9269372434019,
+        1201.92
+      ],
+      "text": "DAMIANI, CAESAR ANDREW<br> Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.73358592375365,
+        1286.16,
+        502.41048914956014,
+        1333.2
+      ],
+      "text": "DA’N, JAMES WARREN Smithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        995.7390334310851,
+        1288.08,
+        1304.337592961877,
+        1314.48
+      ],
+      "text": "DARGAN, ALFRED NEAL Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        214.68427214076243,
+        1398.72,
+        534.7918803519061,
+        1445.52
+      ],
+      "text": "DAVIS, JAMES LUDWELL Livingston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        999.4453372434019,
+        1400.64,
+        1302.3869067448682,
+        1447.4399999999998
+      ],
+      "text": "DAVIS, WILLIAM OWN Gainesville, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        167.0875284457478,
+        1597.4399999999998,
+        1344.3266604105572,
+        2064.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1484><x_0.7822><y_0.4102><class_Picture>\n\n<x_0.3857><y_0.4813>DAMIANI, CAESAR ANDREW<br> Dallas, Texas<x_0.5684><y_0.5008><class_Caption>\n\n<x_0.1992><y_0.5359>DA’N, JAMES WARREN Smithville, Texas<x_0.3477><y_0.5555><class_Caption>\n\n<x_0.6006><y_0.5367>DARGAN, ALFRED NEAL Houston, Texas<x_0.7588><y_0.5477><class_Caption>\n\n<x_0.2002><y_0.5828>DAVIS, JAMES LUDWELL Livingston, Texas<x_0.3643><y_0.6023><class_Caption>\n\n<x_0.6025><y_0.5836>DAVIS, WILLIAM OWN Gainesville, Texas<x_0.7578><y_0.6031><class_Caption>\n\n<x_0.1758><y_0.6656><x_0.7793><y_0.8602><class_Picture>",
+  "elapsed_sec": 0.9570624828338623,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 78,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        733.2846974930363,
+        451.704,
+        1037.1653972144845,
+        534.072
+      ],
+      "text": "E.B.L.S."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        785.6483208913648,
+        585.8159999999999,
+        980.5096735376044,
+        616.704
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        456.44422952646244,
+        647.592,
+        1326.2383509749304,
+        812.5920000000001
+      ],
+      "text": "\\begin{tabular}{cc}\nJanice Thibodeaux & President\\\\\nMary Shacklett & Vice President\\\\\nDorothy Bradshaw & Secretary\\\\\nMary Killingsworth & Treasurer\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        787.579766016713,
+        886.776,
+        988.8792690807799,
+        915.8159999999999
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        454.51278440111423,
+        950.928,
+        1278.1668278551533,
+        2019.0720000000001
+      ],
+      "text": "\\begin{tabular{cc}\nAllie May Autry & Pauline Jordan\\\\\nLoucie Lee Berry & Luddye Kennerly\\\\\nDorothy S. Bradshaw & Mary Killingsworth\\\\\nNaomi Bradshaw & Marie Logan\\\\\nCora Bryan & Thelma Long\\\\\nElizabeth Buhler & Mary MacKenzie\\\\\nMary Castle & Gertrude McKean\\\\\nMargaret Cooper & Mary Northruf\\\\\nRuth Cathcart & Tannie Lee Oliphint\\\\\nWeldon Davis & Eunice Oliver\\\\\nDorothy Denny & Roberta Robinson\\\\\nAnna Marie du Perier & Eleanor Rogers\\\\\nMary Fall & Mercedes Romero\\\\\nAndree Falligant & Mary Shacklett\\\\\nGladys Fischl & Mildred Schweikart\\\\\nMary Freeman & Alice Gray Sears\\\\\nCamille Girardey & Austine Shaffer\\\\\nNell Harris & Gretchen Steele\\\\\nLela Harris & Sally Lee St. Louis\\\\\nBeatrice Harrison & Janice Thibodeaux\\\\\nMary Louise Hamburger & Mary Trammell\\\\\nKathleen Houseman & Dorothy West\\\\\nMary Louse Howze & Cora Agnes Wilson\\\\\nMartha Frances Hill & Marion Wolf\\\\\nMolly Jackson & Vivian Wolf\\\\\n\\end{array}}})"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        751.9553337047353,
+        2025.408,
+        1045.5349927576601,
+        2056.2960000000003
+      ],
+      "text": "Katherine Wood"
+    }
+  ],
+  "raw_text": "<x_0.4102><y_0.1711>E.B.L.S.<x_0.5518><y_0.2023><class_Section-header>\n\n<x_0.4346><y_0.2219>OFFICERS<x_0.5254><y_0.2336><class_Section-header>\n\n<x_0.2812><y_0.2453>\\begin{tabular}{cc}\nJanice Thibodeaux & President\\\\\nMary Shacklett & Vice President\\\\\nDorothy Bradshaw & Secretary\\\\\nMary Killingsworth & Treasurer\\\\\n\\end{tabular}<x_0.6865><y_0.3078><class_Table>\n\n<x_0.4355><y_0.3359>MEMBERS<x_0.5293><y_0.3469><class_Section-header>\n\n<x_0.2803><y_0.3602>\\begin{tabular{cc}\nAllie May Autry & Pauline Jordan\\\\\nLoucie Lee Berry & Luddye Kennerly\\\\\nDorothy S. Bradshaw & Mary Killingsworth\\\\\nNaomi Bradshaw & Marie Logan\\\\\nCora Bryan & Thelma Long\\\\\nElizabeth Buhler & Mary MacKenzie\\\\\nMary Castle & Gertrude McKean\\\\\nMargaret Cooper & Mary Northruf\\\\\nRuth Cathcart & Tannie Lee Oliphint\\\\\nWeldon Davis & Eunice Oliver\\\\\nDorothy Denny & Roberta Robinson\\\\\nAnna Marie du Perier & Eleanor Rogers\\\\\nMary Fall & Mercedes Romero\\\\\nAndree Falligant & Mary Shacklett\\\\\nGladys Fischl & Mildred Schweikart\\\\\nMary Freeman & Alice Gray Sears\\\\\nCamille Girardey & Austine Shaffer\\\\\nNell Harris & Gretchen Steele\\\\\nLela Harris & Sally Lee St. Louis\\\\\nBeatrice Harrison & Janice Thibodeaux\\\\\nMary Louise Hamburger & Mary Trammell\\\\\nKathleen Houseman & Dorothy West\\\\\nMary Louse Howze & Cora Agnes Wilson\\\\\nMartha Frances Hill & Marion Wolf\\\\\nMolly Jackson & Vivian Wolf\\\\\n\\end{array}}})<x_0.6641><y_0.7648><class_Text>\n\n<x_0.4189><y_0.7672>Katherine Wood<x_0.5557><y_0.7789><class_Text>",
+  "elapsed_sec": 5.4105119705200195,
+  "image_size": [
+    1852,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 195,
+  "render_size": [
+    1852,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

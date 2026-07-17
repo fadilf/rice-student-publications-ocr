@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        798.290742857143,
+        191.27999999999997,
+        1423.150285714286,
+        217.44
+      ],
+      "text": "TAKE A WEEKLY TRIP HOME"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        821.1157714285714,
+        232.56,
+        1404.0318857142856,
+        254.88
+      ],
+      "text": "# OVER THE TELEPHONE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.8202285714285,
+        457.44,
+        1282.1033142857143,
+        626.1600000000001
+      ],
+      "text": "_Since the advent of the telephone there have been fewer and fewer cases of acute lonesomeness in college dormitories._"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        428.60331428571436,
+        870.0,
+        1308.8300571428572,
+        1096.8
+      ],
+      "text": "# Take Your Place in the Family Circle"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        341.00982857142856,
+        1179.36,
+        1224.9432000000002,
+        1312.5600000000002
+      ],
+      "text": "THAT UNDERCURRENT OF LONESOMENESS! How often it is noticed, even in the active life of the most blase and sophisticated College Man!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        339.05897142857145,
+        1338.7199999999998,
+        1226.8940571428573,
+        1704.48
+      ],
+      "text": "The best known man on the campus will tell you that he experiences a frequent desire to join the old circle back home. He will also tell you that he _does_ join it every week - - over the telephone. Because the man who is good fellow enough to be popular at College is just the type of man who is thoughtful enough to keep in constant personal touch with the people at Home."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        342.9606857142858,
+        1730.6399999999999,
+        1228.8449142857144,
+        1865.52
+      ],
+      "text": "Take your place in the family circle. Make a telephone date with Mother and Dad for a certain day at a certain hour every week of your College Life."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        308.6256,
+        1933.2,
+        1259.2782857142854,
+        1974.48
+      ],
+      "text": "SOUTHWESTERN BELL TELEPHONE COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        727.6697142857143,
+        1998.72,
+        843.9408000000001,
+        2114.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4717><y_0.0797>TAKE A WEEKLY TRIP HOME<x_0.792><y_0.0906><class_Caption>\n\n<x_0.4834><y_0.0969># OVER THE TELEPHONE<x_0.7822><y_0.1062><class_Caption>\n\n<x_0.5586><y_0.1906>_Since the advent of the telephone there have been fewer and fewer cases of acute lonesomeness in college dormitories._<x_0.7197><y_0.2609><class_Caption>\n\n<x_0.2822><y_0.3625># Take Your Place in the Family Circle<x_0.7334><y_0.457><class_Title>\n\n<x_0.2373><y_0.4914>THAT UNDERCURRENT OF LONESOMENESS! How often it is noticed, even in the active life of the most blase and sophisticated College Man!<x_0.6904><y_0.5469><class_Text>\n\n<x_0.2363><y_0.5578>The best known man on the campus will tell you that he experiences a frequent desire to join the old circle back home. He will also tell you that he _does_ join it every week - - over the telephone. Because the man who is good fellow enough to be popular at College is just the type of man who is thoughtful enough to keep in constant personal touch with the people at Home.<x_0.6914><y_0.7102><class_Text>\n\n<x_0.2383><y_0.7211>Take your place in the family circle. Make a telephone date with Mother and Dad for a certain day at a certain hour every week of your College Life.<x_0.6924><y_0.7773><class_Text>\n\n<x_0.2207><y_0.8055>SOUTHWESTERN BELL TELEPHONE COMPANY<x_0.708><y_0.8227><class_Caption>\n\n<x_0.4355><y_0.8328><x_0.4951><y_0.8812><class_Picture>",
+  "elapsed_sec": 1.5551307499408722,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 349,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        138.65587512195123,
+        200.64,
+        1675.779295888502,
+        335.52000000000004
+      ],
+      "text": "There Is a Texaco Product"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        411.1290915679442,
+        549.36,
+        1203.3883651567944,
+        721.9200000000001
+      ],
+      "text": "Ask for _Texaco When You Buy Oil_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        489.14576055749126,
+        764.88,
+        1390.0432457142856,
+        1014.48
+      ],
+      "text": "WHETHER you buy Texaco Products in Europe, China, Australia, or in Houston, Texas, you will always find in them the high quality that has made Texaco Oils and Greases successful all over the world."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.09617728223,
+        1046.16,
+        1391.9936624390243,
+        1250.64
+      ],
+      "text": "Whether you require light oil for a domestic sewing machine or a heavy lubricant for the huge equipment of an iron and steel mill, we can supply you."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        487.39038550522656,
+        1274.88,
+        1390.0432457142856,
+        1533.84
+      ],
+      "text": "Oil buyers in all parts of the world have come to recognize the Texaco trade-mark, red star and green T, as positive assurance of quality and service in every product bearing it."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.09617728223,
+        1558.08,
+        1388.2878706620209,
+        1659.3600000000001
+      ],
+      "text": "Our dealers in your town can supply you with a Texaco Product for every purpose."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.09617728223,
+        1683.84,
+        1388.2878706620209,
+        1783.2
+      ],
+      "text": "Call on the Texaco dealer when you need oil or grease."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        146.45754202090592,
+        2010.0,
+        386.35879916376314,
+        2253.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        940.6672323344947,
+        2045.52,
+        1681.6305460627177,
+        2139.36
+      ],
+      "text": "THE TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1146.2411551219511,
+        2197.44,
+        1681.6305460627177,
+        2238.72
+      ],
+      "text": "HOUSTON, TEXAS. DISTRICT"
+    }
+  ],
+  "raw_text": "<x_0.1396><y_0.0836>There Is a Texaco Product<x_0.9277><y_0.1398><class_Title>\n\n<x_0.2793><y_0.2289>Ask for _Texaco When You Buy Oil_<x_0.6855><y_0.3008><class_Section-header>\n\n<x_0.3193><y_0.3187>WHETHER you buy Texaco Products in Europe, China, Australia, or in Houston, Texas, you will always find in them the high quality that has made Texaco Oils and Greases successful all over the world.<x_0.7812><y_0.4227><class_Text>\n\n<x_0.3203><y_0.4359>Whether you require light oil for a domestic sewing machine or a heavy lubricant for the huge equipment of an iron and steel mill, we can supply you.<x_0.7822><y_0.5211><class_Text>\n\n<x_0.3184><y_0.5312>Oil buyers in all parts of the world have come to recognize the Texaco trade-mark, red star and green T, as positive assurance of quality and service in every product bearing it.<x_0.7812><y_0.6391><class_Text>\n\n<x_0.3203><y_0.6492>Our dealers in your town can supply you with a Texaco Product for every purpose.<x_0.7803><y_0.6914><class_Text>\n\n<x_0.3203><y_0.7016>Call on the Texaco dealer when you need oil or grease.<x_0.7803><y_0.743><class_Text>\n\n<x_0.1436><y_0.8375><x_0.2666><y_0.9391><class_Picture>\n\n<x_0.5508><y_0.8523>THE TEXAS<x_0.9307><y_0.8914><class_Caption>\n\n<x_0.6562><y_0.9156>HOUSTON, TEXAS. DISTRICT<x_0.9307><y_0.9328><class_Caption>",
+  "elapsed_sec": 1.9280340075492859,
+  "image_size": [
+    1682,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 184,
+  "render_size": [
+    1682,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

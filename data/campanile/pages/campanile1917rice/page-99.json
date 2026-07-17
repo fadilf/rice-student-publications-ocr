@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        396.6754037626628,
+        541.92,
+        1110.9720868306802,
+        592.5600000000001
+      ],
+      "text": "GIRLS CHORAL CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        170.01982054992766,
+        661.92,
+        1335.677105643994,
+        1250.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        425.1536439942113,
+        1291.92,
+        1061.4277510853838,
+        1348.08
+      ],
+      "text": "TOP ROW: WINSTON, LEE, HIRSCH, MOORE, DAUGHERTY MIDDLE ROW: ROWE, SNODDY, GROSS, PENMAN, RICKETTS, ELIS BOTTOM ROW: GRUNEWALD, MCALLISTER, BERAUD, PEARSON"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        735.683496382055,
+        1488.7199999999998,
+        770.0134298118668,
+        1518.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        619.4298581765556,
+        1640.6399999999999,
+        880.4153748191029,
+        1680.0
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.97038494934878,
+        1725.12,
+        556.6216845151954,
+        1754.8799999999999
+      ],
+      "text": "_President, Louise Beraud_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        400.3814761215629,
+        1770.0,
+        968.1907727930534,
+        1798.08
+      ],
+      "text": "_Vice-President, Ottis Amelia Pearson_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        564.2288856729378,
+        1814.8799999999999,
+        1316.7566309696092,
+        1846.8
+      ],
+      "text": "Secretary-Treasurer, Florence Betsey McAllister"
+    }
+  ],
+  "raw_text": "<x_0.2881><y_0.2258>GIRLS CHORAL CLUB<x_0.6543><y_0.2469><class_Title>\n\n<x_0.1719><y_0.2758><x_0.7695><y_0.5211><class_Picture>\n\n<x_0.3027><y_0.5383>TOP ROW: WINSTON, LEE, HIRSCH, MOORE, DAUGHERTY MIDDLE ROW: ROWE, SNODDY, GROSS, PENMAN, RICKETTS, ELIS BOTTOM ROW: GRUNEWALD, MCALLISTER, BERAUD, PEARSON<x_0.6289><y_0.5617><class_Caption>\n\n<x_0.4619><y_0.6203><x_0.4795><y_0.6328><class_Picture>\n\n<x_0.4023><y_0.6836>OFFICERS<x_0.5361><y_0.7><class_Section-header>\n\n<x_0.1729><y_0.7188>_President, Louise Beraud_<x_0.3701><y_0.7312><class_Text>\n\n<x_0.29><y_0.7375>_Vice-President, Ottis Amelia Pearson_<x_0.5811><y_0.7492><class_Text>\n\n<x_0.374><y_0.7562>Secretary-Treasurer, Florence Betsey McAllister<x_0.7598><y_0.7695><class_Text>",
+  "elapsed_sec": 2.176657348871231,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 99,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        219.94516576200417,
+        268.08,
+        1006.387462769659,
+        661.92
+      ],
+      "text": "The teams see-sawed up and down the field for the rest of the first quarter. With the opening of the second quarter, things began to look up. After an exchange of punts, Wilford made twenty yards on two successive plays, and McGee carried the ball to Arizona's five yard line. Wilford went over on a fake line buck. Swartz kicked goal."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.70018204592904,
+        701.2800000000001,
+        1008.3374808629088,
+        858.72
+      ],
+      "text": "There was a chance to score in the third quarter-- the last time either goal was threatened. Rice re- covered a blocked punt on Arizona's twenty-yard"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        615.9938405010438,
+        873.8399999999999,
+        1402.4361375086987,
+        1145.52
+      ],
+      "text": "line. McGee made first down on the next three plays, and Wilford carried the ball to the two-yard line. McGee fumbled and Hobbs recovered for Arizona to carry it out to the ten-yard line, where a punt put them out of danger."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        617.9438585942936,
+        1200.0,
+        1404.3861556019485,
+        1410.0
+      ],
+      "text": "By the fourth quarter, the game had slackened considerably. Rice was content with two touch- downs, and Arizona lacked the punch to start an offensive."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1067.2280272790535,
+        298.08,
+        1379.6209258176755,
+        774.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1130.213611691023,
+        810.0,
+        1303.3752183716074,
+        836.16
+      ],
+      "text": "GEO, MORGAN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.7611011830202,
+        950.64,
+        532.1430624913013,
+        1378.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        332.26620793319415,
+        1402.5600000000002,
+        475.00753235908144,
+        1428.72
+      ],
+      "text": "M. L. HALE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.46541183020182,
+        1608.72,
+        1394.8310669450243,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1117>The teams see-sawed up and down the field for the rest of the first quarter. With the opening of the second quarter, things began to look up. After an exchange of punts, Wilford made twenty yards on two successive plays, and McGee carried the ball to Arizona's five yard line. Wilford went over on a fake line buck. Swartz kicked goal.<x_0.584><y_0.2758><class_Text>\n\n<x_0.1816><y_0.2922>There was a chance to score in the third quarter-- the last time either goal was threatened. Rice re- covered a blocked punt on Arizona's twenty-yard<x_0.585><y_0.3578><class_Text>\n\n<x_0.3838><y_0.3641>line. McGee made first down on the next three plays, and Wilford carried the ball to the two-yard line. McGee fumbled and Hobbs recovered for Arizona to carry it out to the ten-yard line, where a punt put them out of danger.<x_0.7871><y_0.4773><class_Text>\n\n<x_0.3848><y_0.5>By the fourth quarter, the game had slackened considerably. Rice was content with two touch- downs, and Arizona lacked the punch to start an offensive.<x_0.7881><y_0.5875><class_Text>\n\n<x_0.6152><y_0.1242><x_0.7754><y_0.3227><class_Picture>\n\n<x_0.6475><y_0.3375>GEO, MORGAN<x_0.7363><y_0.3484><class_Caption>\n\n<x_0.2324><y_0.3961><x_0.3408><y_0.5742><class_Picture>\n\n<x_0.2383><y_0.5844>M. L. HALE<x_0.3115><y_0.5953><class_Caption>\n\n<x_0.1943><y_0.6703><x_0.7832><y_0.8891><class_Picture>",
+  "elapsed_sec": 1.2374350130558014,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 239,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

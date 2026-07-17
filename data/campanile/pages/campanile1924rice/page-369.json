@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        243.8286300784034,
+        305.52,
+        1364.1038802565931,
+        388.08000000000004
+      ],
+      "text": "W.T.CARTER & BRO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        640.0806386315039,
+        523.2,
+        958.2918774055595,
+        568.08
+      ],
+      "text": "Manufacturers of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        602.0357633642195,
+        633.84,
+        998.28777191732,
+        669.3599999999999
+      ],
+      "text": "YELLOW PINE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        771.5793357091948,
+        733.1999999999999,
+        832.6462380612973,
+        763.2
+      ],
+      "text": "and"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        499.217049180328,
+        813.84,
+        1099.3505687811833,
+        851.2800000000001
+      ],
+      "text": "HARDWOOD LUMBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        647.8847156094084,
+        991.92,
+        948.9269850320742,
+        1027.44
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        260.99759942979335,
+        1380.0,
+        1345.1789935851746,
+        1488.7199999999998
+      ],
+      "text": "Harris-Hahlo Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        556.3819130434782,
+        1524.48,
+        1046.0877434069848,
+        1556.1599999999999
+      ],
+      "text": "\"HEART OF HOUSTON\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        482.048079828938,
+        1685.52,
+        1131.7374882394868,
+        1747.4399999999998
+      ],
+      "text": "Houston's Newest Big Store"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        264.89963791874555,
+        1865.52,
+        1343.2279743406984,
+        1951.92
+      ],
+      "text": "Six Floors, Mezzanine and Basement Devoted Exclusively to\nSupplying the Wants of Women and Children"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        655.4936906628653,
+        2077.44,
+        956.5359600855311,
+        2105.52
+      ],
+      "text": "MAIN AT TEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1371.71285531005,
+        2330.64,
+        1440.3887327156096,
+        2364.48
+      ],
+      "text": "[ 51 ]"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1273>W.T.CARTER & BRO.<x_0.7773><y_0.1617><class_Caption>\n\n<x_0.4062><y_0.218>Manufacturers of<x_0.5693><y_0.2367><class_Caption>\n\n<x_0.3867><y_0.2641>YELLOW PINE<x_0.5898><y_0.2789><class_Caption>\n\n<x_0.4736><y_0.3055>and<x_0.5049><y_0.318><class_Caption>\n\n<x_0.334><y_0.3391>HARDWOOD LUMBER<x_0.6416><y_0.3547><class_Caption>\n\n<x_0.4102><y_0.4133>HOUSTON, TEXAS<x_0.5645><y_0.4281><class_Caption>\n\n<x_0.2119><y_0.575>Harris-Hahlo Company<x_0.7676><y_0.6203><class_Caption>\n\n<x_0.3633><y_0.6352>\"HEART OF HOUSTON\"<x_0.6143><y_0.6484><class_Caption>\n\n<x_0.3252><y_0.7023>Houston's Newest Big Store<x_0.6582><y_0.7281><class_Caption>\n\n<x_0.2139><y_0.7773>Six Floors, Mezzanine and Basement Devoted Exclusively to\nSupplying the Wants of Women and Children<x_0.7666><y_0.8133><class_Caption>\n\n<x_0.4141><y_0.8656>MAIN AT TEXAS<x_0.5684><y_0.8773><class_Caption>\n\n<x_0.7812><y_0.9711>[ 51 ]<x_0.8164><y_0.9852><class_Page-footer>",
+  "elapsed_sec": 1.7237319350242615,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 369,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

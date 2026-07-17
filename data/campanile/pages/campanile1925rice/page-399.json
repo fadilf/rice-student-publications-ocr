@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        131.78873631840796,
+        315.12,
+        297.5560142146411,
+        425.52000000000004
+      ],
+      "text": "Try"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        322.3235957356077,
+        243.84,
+        1200.305107604833,
+        476.15999999999997
+      ],
+      "text": "Hammersmith's\nHOUSTON - GALVESTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        805.9740065387349,
+        496.79999999999995,
+        1388.8897637526652,
+        532.56
+      ],
+      "text": "SHOES AND HOSIERY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        651.7129279317697,
+        830.6400000000001,
+        918.5007351812368,
+        858.72
+      ],
+      "text": "COMPLIMENTS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        234.75946894100926,
+        931.92,
+        1335.4541941719972,
+        1016.16
+      ],
+      "text": "Gribble Stamp and Stencil Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        626.9453464108032,
+        1044.48,
+        948.9239061833689,
+        1083.84
+      ],
+      "text": "214 Fannin Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        657.5635377398721,
+        1350.0,
+        916.5505319118694,
+        1402.5600000000002
+      ],
+      "text": "Compliments"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        270.83822942430703,
+        1530.0,
+        1310.6866126510306,
+        1777.44
+      ],
+      "text": "THE SECOND NATIONAL BANK BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        476.58467434257284,
+        1880.6399999999999,
+        1110.7907775408669,
+        1931.28
+      ],
+      "text": "Formerly the Carter Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        642.1569319118692,
+        2060.64,
+        945.023499644634,
+        2094.48
+      ],
+      "text": "HOUSTON,TEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1343.0599869225302,
+        2295.12,
+        1413.6573452736318,
+        2326.8
+      ],
+      "text": "[63]"
+    }
+  ],
+  "raw_text": "<x_0.1445><y_0.1313>Try<x_0.2295><y_0.1773><class_Caption>\n\n<x_0.2422><y_0.1016>Hammersmith's\nHOUSTON - GALVESTON<x_0.6924><y_0.1984><class_Caption>\n\n<x_0.4902><y_0.207>SHOES AND HOSIERY<x_0.7891><y_0.2219><class_Caption>\n\n<x_0.4111><y_0.3461>COMPLIMENTS<x_0.5479><y_0.3578><class_Caption>\n\n<x_0.1973><y_0.3883>Gribble Stamp and Stencil Co.<x_0.7617><y_0.4234><class_Title>\n\n<x_0.3984><y_0.4352>214 Fannin Street<x_0.5635><y_0.4516><class_Caption>\n\n<x_0.4141><y_0.5625>Compliments<x_0.5469><y_0.5844><class_Caption>\n\n<x_0.2158><y_0.6375>THE SECOND NATIONAL BANK BUILDING<x_0.749><y_0.7406><class_Title>\n\n<x_0.3213><y_0.7836>Formerly the Carter Building<x_0.6465><y_0.8047><class_Caption>\n\n<x_0.4062><y_0.8586>HOUSTON,TEXAS<x_0.5615><y_0.8727><class_Caption>\n\n<x_0.7656><y_0.9563>[63]<x_0.8018><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 2.231602430343628,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 399,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

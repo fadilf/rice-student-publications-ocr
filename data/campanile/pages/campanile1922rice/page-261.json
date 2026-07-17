@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.94760439560437,
+        298.08,
+        1351.0104615384616,
+        841.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        583.4980805860805,
+        1005.12,
+        943.3609377289379,
+        1035.1200000000001
+      ],
+      "text": "TEXAS TRIUMPHS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        173.89808058608062,
+        1063.2,
+        1349.0599853479853,
+        1456.8
+      ],
+      "text": "To Austin the Owls pilgrimaged in hopes of a victory in the Longhorn cor-\nral. With the dashes, shot put, broad jump and pole vault sewed up fortune seemed for a time in fair way of appeasing this meritorious desire, but Texas forged ahead winner in the end. Dowell's absence was sorely felt in the quarter and relay. Having jumped from the pan of probation he shortly landed in the fire of an injured leg. Loss of the half mile also hurt, but McGee's victory in the 120-yard high hurdles and Lindsey's place in the discus throw were wel-come surprises. The Owl chieftain was high point man, incidentally, carving 14 notches on his belt. The meet as a whole, though held under adverse con-ditions, was cleanly fought and lost by a margin of only fifteen points."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.94760439560437,
+        1584.48,
+        1351.0104615384616,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1242><x_0.7822><y_0.3508><class_Picture>\n\n<x_0.3887><y_0.4188>TEXAS TRIUMPHS<x_0.5732><y_0.4313><class_Section-header>\n\n<x_0.1787><y_0.443>To Austin the Owls pilgrimaged in hopes of a victory in the Longhorn cor-\nral. With the dashes, shot put, broad jump and pole vault sewed up fortune seemed for a time in fair way of appeasing this meritorious desire, but Texas forged ahead winner in the end. Dowell's absence was sorely felt in the quarter and relay. Having jumped from the pan of probation he shortly landed in the fire of an injured leg. Loss of the half mile also hurt, but McGee's victory in the 120-yard high hurdles and Lindsey's place in the discus throw were wel-come surprises. The Owl chieftain was high point man, incidentally, carving 14 notches on his belt. The meet as a whole, though held under adverse con-ditions, was cleanly fought and lost by a margin of only fifteen points.<x_0.7812><y_0.607><class_Text>\n\n<x_0.1777><y_0.6602><x_0.7822><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.5782878696918488,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 261,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

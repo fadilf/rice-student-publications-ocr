@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        282.17726741573034,
+        86.16,
+        1388.7730247191012,
+        157.44000000000003
+      ],
+      "text": "The 1926 Campoile"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        714.5570337078652,
+        204.48,
+        954.4429662921348,
+        236.16
+      ],
+      "text": "EXHIBITS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        247.8521258426966,
+        277.44,
+        1419.1975820224718,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        786.9128719101125,
+        826.8,
+        885.9877123595505,
+        840.0
+      ],
+      "text": "BIOLOGY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        245.9018337078652,
+        879.36,
+        1415.492026966292,
+        1385.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        764.0944539325842,
+        1417.44,
+        895.3491146067415,
+        1430.6399999999999
+      ],
+      "text": "MECHANICS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.06440449438196,
+        1466.16,
+        1403.9853033707866,
+        1966.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        762.1441617977528,
+        1993.2,
+        889.6932674157302,
+        2006.1599999999999
+      ],
+      "text": "CHEMISTRY"
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.0359>The 1926 Campoile<x_0.7842><y_0.0656><class_Caption>\n\n<x_0.4385><y_0.0852>EXHIBITS<x_0.5615><y_0.0984><class_Title>\n\n<x_0.1992><y_0.1156><x_0.7998><y_0.332><class_Picture>\n\n<x_0.4756><y_0.3445>BIOLOGY<x_0.5264><y_0.35><class_Caption>\n\n<x_0.1982><y_0.3664><x_0.7979><y_0.5773><class_Picture>\n\n<x_0.4639><y_0.5906>MECHANICS<x_0.5312><y_0.5961><class_Caption>\n\n<x_0.207><y_0.6109><x_0.792><y_0.8195><class_Picture>\n\n<x_0.4629><y_0.8305>CHEMISTRY<x_0.5283><y_0.8359><class_Caption>",
+  "elapsed_sec": 1.9932179152965546,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 142,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

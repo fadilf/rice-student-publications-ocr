@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        309.06221350390905,
+        328.08,
+        1072.7618137882018,
+        684.48
+      ],
+      "text": "Who's your photographer?"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        364.2529660270078,
+        1413.84,
+        1190.7491115849325,
+        1702.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        461.3730888415067,
+        1747.4399999999998,
+        1024.9818336886995,
+        1807.44
+      ],
+      "text": "1014 CAPITOL AVENUE PRESTON 1356"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        130.03355337597725,
+        1912.5600000000002,
+        430.94991783937456,
+        2017.44
+      ],
+      "text": "PORTRAITS HOME PORTRAITURE GRAFLEX PHOTOGRAPHY AERIAL PHOTOGRAPHY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1120.3467735607676,
+        1910.64,
+        1367.8275684434968,
+        2025.12
+      ],
+      "text": "COMMERCIAL VIEWS TECHNICAL AND ARCHITECTURAL WORK LANTERN SLIDES CATALOGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.8300986496091,
+        2152.56,
+        1365.8773651741294,
+        2173.2
+      ],
+      "text": "ALL PHOTOS FOR THE CAMPANILE DONE IN OUR STUDIO"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1316.5372224591329,
+        2293.2,
+        1402.151145984364,
+        2325.12
+      ],
+      "text": "[ 109]"
+    }
+  ],
+  "raw_text": "<x_0.2354><y_0.1367>Who's your photographer?<x_0.627><y_0.2852><class_Title>\n\n<x_0.2637><y_0.5891><x_0.6875><y_0.7094><class_Picture>\n\n<x_0.3135><y_0.7281>1014 CAPITOL AVENUE PRESTON 1356<x_0.6025><y_0.7531><class_Text>\n\n<x_0.1436><y_0.7969>PORTRAITS HOME PORTRAITURE GRAFLEX PHOTOGRAPHY AERIAL PHOTOGRAPHY<x_0.2979><y_0.8406><class_Caption>\n\n<x_0.6514><y_0.7961>COMMERCIAL VIEWS TECHNICAL AND ARCHITECTURAL WORK LANTERN SLIDES CATALOGS<x_0.7783><y_0.8438><class_Caption>\n\n<x_0.1758><y_0.8969>ALL PHOTOS FOR THE CAMPANILE DONE IN OUR STUDIO<x_0.7773><y_0.9055><class_Text>\n\n<x_0.752><y_0.9555>[ 109]<x_0.7959><y_0.9688><class_Page-footer>",
+  "elapsed_sec": 1.748653531074524,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 445,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

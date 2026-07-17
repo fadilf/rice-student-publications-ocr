@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        727.9658757640369,
+        133.2,
+        1225.0726891257996,
+        183.84
+      ],
+      "text": "doppanle"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        390.7757304904051,
+        309.35999999999996,
+        1546.8562285714286,
+        491.28
+      ],
+      "text": "THE STUDENTS OF RICE MAKE A MOVING PICTURE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        375.56414498933907,
+        496.79999999999995,
+        1550.7566351101634,
+        2143.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4502><y_0.0555>doppanle<x_0.7051><y_0.0766><class_Caption>\n\n<x_0.2773><y_0.1289>THE STUDENTS OF RICE MAKE A MOVING PICTURE<x_0.8701><y_0.2047><class_Title>\n\n<x_0.2695><y_0.207><x_0.8721><y_0.893><class_Picture>",
+  "elapsed_sec": 5.329843461513519,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 326,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

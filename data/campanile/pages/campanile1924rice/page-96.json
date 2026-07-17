@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        236.21965502494652,
+        241.92000000000002,
+        1425.1707826086954,
+        346.79999999999995
+      ],
+      "text": "Lcophomores 9"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.61067997148965,
+        373.2,
+        1017.4077605131861,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1129.7864689950106,
+        540.0,
+        1385.174888096935,
+        598.08
+      ],
+      "text": "BENTON, FRED FOX<br> Pine Bluff, Arkansas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1080.2305801853172,
+        639.36,
+        1434.7307769066288,
+        697.44
+      ],
+      "text": "BLONDEAC, ERNEST Eugene Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1122.1774939415538,
+        772.5600000000001,
+        1394.7348823948682,
+        830.6400000000001
+      ],
+      "text": " BLAIR, LYMAN Curtis Clarksville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.8354497505345,
+        958.08,
+        1392.783863150392,
+        1016.16
+      ],
+      "text": "BOBB, CLARA GLADYS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1162.1733884533144,
+        1057.44,
+        1362.3479629365643,
+        1115.52
+      ],
+      "text": "BONLEY, KATIE Palestine, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1114.5685188880968,
+        1190.6399999999999,
+        1411.903851746258,
+        1248.72
+      ],
+      "text": "BOBB, Ruth Marjorie Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1103.2526072701353,
+        1366.8,
+        1398.4418189593728,
+        1428.72
+      ],
+      "text": "BRIDGES, HUGH FRANK McComb, Mississippi"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1124.12851318603,
+        1468.0800000000002,
+        1387.1259073414112,
+        1528.0800000000002
+      ],
+      "text": "CALHOUN, CALVIN A. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1118.470557377049,
+        1601.28,
+        1415.6107883107627,
+        1661.2800000000002
+      ],
+      "text": "BULL, ClyOE Ferguson Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1089.7905744832503,
+        1779.36,
+        1446.04668852459,
+        1839.36
+      ],
+      "text": "CARTER, Louian Clarkson Marlin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1089.7905744832503,
+        1878.72,
+        1447.9977077690662,
+        1938.7199999999998
+      ],
+      "text": "CASTELLANOS, Leopoldo J. Beaumont, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1008>Lcophomores 9<x_0.8086><y_0.1445><class_Title>\n\n<x_0.1953><y_0.1555><x_0.5996><y_0.8617><class_Picture>\n\n<x_0.6572><y_0.225>BENTON, FRED FOX<br> Pine Bluff, Arkansas<x_0.7881><y_0.2492><class_Text>\n\n<x_0.6318><y_0.2664>BLONDEAC, ERNEST Eugene Houston, Texas<x_0.8135><y_0.2906><class_Text>\n\n<x_0.6533><y_0.3219> BLAIR, LYMAN Curtis Clarksville, Texas<x_0.793><y_0.3461><class_Text>\n\n<x_0.6562><y_0.3992>BOBB, CLARA GLADYS Houston, Texas<x_0.792><y_0.4234><class_Text>\n\n<x_0.6738><y_0.4406>BONLEY, KATIE Palestine, Texas<x_0.7764><y_0.4648><class_Text>\n\n<x_0.6494><y_0.4961>BOBB, Ruth Marjorie Houston, Texas<x_0.8018><y_0.5203><class_Text>\n\n<x_0.6436><y_0.5695>BRIDGES, HUGH FRANK McComb, Mississippi<x_0.7949><y_0.5953><class_Text>\n\n<x_0.6543><y_0.6117>CALHOUN, CALVIN A. Houston, Texas<x_0.7891><y_0.6367><class_Text>\n\n<x_0.6514><y_0.6672>BULL, ClyOE Ferguson Houston, Texas<x_0.8037><y_0.6922><class_Text>\n\n<x_0.6367><y_0.7414>CARTER, Louian Clarkson Marlin, Texas<x_0.8193><y_0.7664><class_Text>\n\n<x_0.6367><y_0.7828>CASTELLANOS, Leopoldo J. Beaumont, Texas<x_0.8203><y_0.8078><class_Text>",
+  "elapsed_sec": 2.488439440727234,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 96,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

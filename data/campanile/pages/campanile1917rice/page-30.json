@@ -1,0 +1,48 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        672.944234257285,
+        647.592,
+        1081.6318589907603,
+        959.1120000000001
+      ],
+      "text": "IF WE PROPERLY: OBSERVED CELESTIAL PHENOMEN A.W.E. MAYDEMONSTRAL THE LAVS VICH- REGULATE THEM."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        553.6632267235253,
+        530.112,
+        1242.7470328358208,
+        2120.184
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3906><y_0.2453>IF WE PROPERLY: OBSERVED CELESTIAL PHENOMEN A.W.E. MAYDEMONSTRAL THE LAVS VICH- REGULATE THEM.<x_0.5811><y_0.3633><class_Caption>\n\n<x_0.335><y_0.2008><x_0.6562><y_0.8031><class_Picture>",
+  "elapsed_sec": 1.7480475902557373,
+  "image_size": [
+    1814,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 30,
+  "render_size": [
+    1814,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.36",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

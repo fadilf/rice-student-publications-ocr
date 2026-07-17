@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        179.3736960909737,
+        232.56,
+        1390.644946695096,
+        268.08
+      ],
+      "text": "PHONE PRESTON 3267 STALL 21 CITY MARKET"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        181.32389936034113,
+        365.52,
+        1388.8897637526652,
+        423.84000000000003
+      ],
+      "text": "MAGNOLIA FISH & OYSTER CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        548.9372156361052,
+        463.2,
+        1021.2764474769012,
+        493.2
+      ],
+      "text": "JULIUS GENITEMPO & SON, Props."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        413.78812906894103,
+        584.88,
+        1154.475330774698,
+        673.2
+      ],
+      "text": "_Sea Foods of all Kinds_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        590.8665859275053,
+        691.92,
+        975.446670646766,
+        716.16
+      ],
+      "text": "WHOLESALE AND RETAIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        670.8249199715707,
+        780.0,
+        903.0941293532339,
+        821.28
+      ],
+      "text": "_Free Delivery_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.618513148543,
+        931.92,
+        609.7835576403696,
+        1005.12
+      ],
+      "text": "Owners<br> CORPUS FISH COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.85906240227433,
+        1021.9200000000001,
+        592.8167891968728,
+        1091.28
+      ],
+      "text": "Operating Eight Boats<br> COPUS CHRISTI, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1110.7907775408669,
+        984.48,
+        1392.5951499644634,
+        1023.8399999999999
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.7389395877754,
+        1295.52,
+        1181.1931155650318,
+        1526.16
+      ],
+      "text": "THE GULF GRANITE CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        343.19077071783937,
+        1560.0,
+        787.0570348258708,
+        1614.48
+      ],
+      "text": "HOUSTON TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.74707036247338,
+        1674.48,
+        750.7832540156361,
+        1955.52
+      ],
+      "text": "Memorials of Distinction"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.281929779673,
+        2145.12,
+        884.1771576403696,
+        2214.48
+      ],
+      "text": "2614 Washington Ave."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1320.242608670931,
+        2291.28,
+        1386.9395604832978,
+        2326.8
+      ],
+      "text": "91"
+    }
+  ],
+  "raw_text": "<x_0.1689><y_0.0969>PHONE PRESTON 3267 STALL 21 CITY MARKET<x_0.79><y_0.1117><class_Page-header>\n\n<x_0.1699><y_0.1523>MAGNOLIA FISH & OYSTER CO.<x_0.7891><y_0.1766><class_Title>\n\n<x_0.3584><y_0.193>JULIUS GENITEMPO & SON, Props.<x_0.6006><y_0.2055><class_Caption>\n\n<x_0.2891><y_0.2437>_Sea Foods of all Kinds_<x_0.6689><y_0.2805><class_Section-header>\n\n<x_0.3799><y_0.2883>WHOLESALE AND RETAIL<x_0.5771><y_0.2984><class_Text>\n\n<x_0.4209><y_0.325>_Free Delivery_<x_0.54><y_0.3422><class_Text>\n\n<x_0.168><y_0.3883>Owners<br> CORPUS FISH COMPANY<x_0.3896><y_0.4188><class_Text>\n\n<x_0.1953><y_0.4258>Operating Eight Boats<br> COPUS CHRISTI, TEXAS<x_0.3809><y_0.4547><class_Text>\n\n<x_0.6465><y_0.4102>Houston, Texas<x_0.791><y_0.4266><class_Text>\n\n<x_0.1455><y_0.5398>THE GULF GRANITE CO.<x_0.6826><y_0.6359><class_Caption>\n\n<x_0.2529><y_0.65>HOUSTON TEXAS<x_0.4805><y_0.6727><class_Caption>\n\n<x_0.1855><y_0.6977>Memorials of Distinction<x_0.4619><y_0.8148><class_Caption>\n\n<x_0.2832><y_0.8938>2614 Washington Ave.<x_0.5303><y_0.9227><class_Caption>\n\n<x_0.7539><y_0.9547>91<x_0.7881><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 5.913760095834732,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 427,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

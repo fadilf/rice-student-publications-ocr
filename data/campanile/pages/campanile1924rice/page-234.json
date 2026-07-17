@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.90374340698497,
+        298.08,
+        1423.2197633642193,
+        628.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        560.088849607983,
+        673.2,
+        1084.1326186742695,
+        720.0
+      ],
+      "text": "Rice 6, San Marcos 19"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        742.5600000000001,
+        1427.1218018531717,
+        1214.8799999999999
+      ],
+      "text": "The less said about this game the better. San Marcos surprised us, that was all. They exhibited unexpected strength and fight, they out-weighed and out-fought us, they showed that fight that later gave them a high position in the T. I. A. A. race, and placed their two tackles, as unanimous selection, on the mythical All T. I. A A. team. We hadn't prepared for them, we were point- ing toward the Texas game, so, consequently, we didn't know what to expect. They caught us napping and slipped over two touchdowns, but when we did wake up to what was going on, we marched down the field for a touchdown, Smith carrying the ball over. That last touchdown they made, we will grant them, but the first two they stole. Just the same, when the game was over they knew they had been in a football game. They worked hard for a well deserved victory. Congratulations, San Marcos, you had a good team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1222.56,
+        1425.1707826086954,
+        1335.1200000000001
+      ],
+      "text": "The \"THRESHER\" gives a very concise but accurate account of the game. It says: \"A team from Southwest Texas Normal Saturday afternoon showed unexpected fight and football ability and defeated a crippled Owl eleven, 19 to 6."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1342.56,
+        1427.1218018531717,
+        1413.84
+      ],
+      "text": "\"Two of the visiting team's touchdowns were made on forward passes, one of which was intercepted. The third was made on a line buck."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1421.28,
+        1427.1218018531717,
+        1494.48
+      ],
+      "text": "\"The Rice score was made by Harvey Smith after he and Swartz had made a steady advance from midfield."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.56169921596575,
+        1501.92,
+        1427.1218018531717,
+        1574.88
+      ],
+      "text": "\"The Rice playing, as a whole, was not up to the standard set in former games. The Owl band and the rooting section were in evidence at the game.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.65966072701355,
+        1621.9199999999998,
+        1423.2197633642193,
+        2085.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1934><y_0.1242><x_0.8076><y_0.2617><class_Picture>\n\n<x_0.3652><y_0.2805>Rice 6, San Marcos 19<x_0.6338><y_0.3><class_Title>\n\n<x_0.1953><y_0.3094>The less said about this game the better. San Marcos surprised us, that was all. They exhibited unexpected strength and fight, they out-weighed and out-fought us, they showed that fight that later gave them a high position in the T. I. A. A. race, and placed their two tackles, as unanimous selection, on the mythical All T. I. A A. team. We hadn't prepared for them, we were point- ing toward the Texas game, so, consequently, we didn't know what to expect. They caught us napping and slipped over two touchdowns, but when we did wake up to what was going on, we marched down the field for a touchdown, Smith carrying the ball over. That last touchdown they made, we will grant them, but the first two they stole. Just the same, when the game was over they knew they had been in a football game. They worked hard for a well deserved victory. Congratulations, San Marcos, you had a good team.<x_0.8096><y_0.5062><class_Text>\n\n<x_0.1973><y_0.5094>The \"THRESHER\" gives a very concise but accurate account of the game. It says: \"A team from Southwest Texas Normal Saturday afternoon showed unexpected fight and football ability and defeated a crippled Owl eleven, 19 to 6.<x_0.8086><y_0.5563><class_Text>\n\n<x_0.1973><y_0.5594>\"Two of the visiting team's touchdowns were made on forward passes, one of which was intercepted. The third was made on a line buck.<x_0.8096><y_0.5891><class_Text>\n\n<x_0.1973><y_0.5922>\"The Rice score was made by Harvey Smith after he and Swartz had made a steady advance from midfield.<x_0.8096><y_0.6227><class_Text>\n\n<x_0.1963><y_0.6258>\"The Rice playing, as a whole, was not up to the standard set in former games. The Owl band and the rooting section were in evidence at the game.\"<x_0.8096><y_0.6562><class_Text>\n\n<x_0.1943><y_0.6758><x_0.8076><y_0.8688><class_Picture>",
+  "elapsed_sec": 1.7791071236133575,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 234,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

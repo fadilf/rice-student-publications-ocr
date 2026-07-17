@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        647.6106191082802,
+        433.2,
+        1003.710858598726,
+        470.64
+      ],
+      "text": "THE MAY FETE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.3489222929936,
+        558.72,
+        986.7444178343949,
+        1503.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        544.836891719745,
+        1537.4399999999998,
+        729.517574522293,
+        1565.52
+      ],
+      "text": "THE QUEEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1020.872315923567,
+        624.48,
+        1378.9227210191082,
+        920.64
+      ],
+      "text": "Festive with quaint booths, picturesquely garb- ed peddlars, ribbon twined Maypole, and laughing crowd, the campus present- ed a gay picture for the annual ceremony of cent- nries--the crowning of the May queen."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1019.117166878981,
+        941.28,
+        1376.9725554140127,
+        1374.48
+      ],
+      "text": "The green shrubbery made a pretty setting for the white dias whereupon royalty sat enthroned und- er high overarching boughs of oak and pine. Miss Rosalie Hemphill was the beautiful Queen O' the May, robed in shimmering white satin with fairy pearl trimmings, attended by the daintiest of flower girls and train bearers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1017.1670012738854,
+        1395.1200000000001,
+        1375.217406369427,
+        1659.3600000000001
+      ],
+      "text": "His Majesty the King was Mr. Parks Williams, who with dignity and case, commanded woodland court of lovely young maids of honor and princes, duche esses and noble dukes, graceful dancing maidens, entertained the assembled court and scattered showers of flowers in the path of the royal procession."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.39875668789807,
+        1672.56,
+        1373.2672407643313,
+        1764.48
+      ],
+      "text": "The crowds of students, ex-students and guests were merry with the joy of springtime, and the charm of informal good fellowship was with us at our first Mayday gathering."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.64360764331207,
+        1779.36,
+        1375.217406369427,
+        1972.56
+      ],
+      "text": "Following the crowning of the queen and the maypole dancing was an inter- mission for rest and refreshment. In the coolness of late afternoon, with its setting sun, the little booths made delightful retreats. The girl peddlars called their wares; the trees whispered together in the light breeze, and high above all, soft white puffs of clouds sailed slowly across the blue sky and seemed to look down with languid curiosity on the life and color of the scene below."
+    }
+  ],
+  "raw_text": "<x_0.4072><y_0.1805>THE MAY FETE<x_0.5898><y_0.1961><class_Title>\n\n<x_0.2158><y_0.2328><x_0.5811><y_0.6266><class_Picture>\n\n<x_0.3545><y_0.6406>THE QUEEN<x_0.4492><y_0.6523><class_Caption>\n\n<x_0.5986><y_0.2602>Festive with quaint booths, picturesquely garb- ed peddlars, ribbon twined Maypole, and laughing crowd, the campus present- ed a gay picture for the annual ceremony of cent- nries--the crowning of the May queen.<x_0.7822><y_0.3836><class_Text>\n\n<x_0.5977><y_0.3922>The green shrubbery made a pretty setting for the white dias whereupon royalty sat enthroned und- er high overarching boughs of oak and pine. Miss Rosalie Hemphill was the beautiful Queen O' the May, robed in shimmering white satin with fairy pearl trimmings, attended by the daintiest of flower girls and train bearers.<x_0.7812><y_0.5727><class_Text>\n\n<x_0.5967><y_0.5813>His Majesty the King was Mr. Parks Williams, who with dignity and case, commanded woodland court of lovely young maids of honor and princes, duche esses and noble dukes, graceful dancing maidens, entertained the assembled court and scattered showers of flowers in the path of the royal procession.<x_0.7803><y_0.6914><class_Text>\n\n<x_0.2148><y_0.6969>The crowds of students, ex-students and guests were merry with the joy of springtime, and the charm of informal good fellowship was with us at our first Mayday gathering.<x_0.7793><y_0.7352><class_Text>\n\n<x_0.2139><y_0.7414>Following the crowning of the queen and the maypole dancing was an inter- mission for rest and refreshment. In the coolness of late afternoon, with its setting sun, the little booths made delightful retreats. The girl peddlars called their wares; the trees whispered together in the light breeze, and high above all, soft white puffs of clouds sailed slowly across the blue sky and seemed to look down with languid curiosity on the life and color of the scene below.<x_0.7803><y_0.8219><class_Text>",
+  "elapsed_sec": 2.4286354780197144,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

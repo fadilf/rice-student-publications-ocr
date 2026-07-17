@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        216.04512957550455,
+        309.35999999999996,
+        1372.0158552540013,
+        828.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        210.39007710508005,
+        873.8399999999999,
+        1389.1760144746,
+        1074.48
+      ],
+      "text": "Lord Dunsany's fantasy, _The Tents of the Arabs_, under the direction of D. T. McLaughlin, lent a touch of the bizarre to the program with its colorful costuming and pleasing setting. The play seemed a bit too much for the princi- pals, handicapped as they were by limited facilities. The pompous Chamberlain, Harris Masterson, and H. B. Penix as a Notable, gave, perhaps, some of the best bits of the performance."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        208.44005901183024,
+        1076.16,
+        1387.2259963813501,
+        1211.2800000000002
+      ],
+      "text": "The third part of the bill, _The Dreamy Kid_ by Eugene O'Neill, was one of the high points of the season's work, with Margaret Blackwell's portrayal of the dying negro mammy the outstanding feature. She was in character through- out the play, the querulous tones of the old negress being delivered most effectively."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        208.44005901183024,
+        1214.8799999999999,
+        1385.2759782881003,
+        1348.08
+      ],
+      "text": "Scarcely less credit should be given Ben Mitchell in his interpretation of the _Dreamy_, the young buck held at the bedside of his dying mammy by the fear of a curse, in spite of the fact that the police are after him and the pleadings of his ‘gal’, _Irene_, that he save himself."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        208.44005901183024,
+        1351.92,
+        1381.5709439109253,
+        1419.3600000000001
+      ],
+      "text": "Eleanor Taylor was a convincing _Cecly Ann_, nurse of the old woman, and Sybilmarie Denniston made an excellent _Irene_."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.9205366736256,
+        1423.1999999999998,
+        1215.8194059846905,
+        1458.72
+      ],
+      "text": "Credit is due John C. Tidden and Tom Rather for their direction."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        206.4900409185804,
+        1514.8799999999999,
+        1383.3259601948505,
+        2040.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.1289><x_0.7715><y_0.3453><class_Picture>\n\n<x_0.1758><y_0.3641>Lord Dunsany's fantasy, _The Tents of the Arabs_, under the direction of D. T. McLaughlin, lent a touch of the bizarre to the program with its colorful costuming and pleasing setting. The play seemed a bit too much for the princi- pals, handicapped as they were by limited facilities. The pompous Chamberlain, Harris Masterson, and H. B. Penix as a Notable, gave, perhaps, some of the best bits of the performance.<x_0.7803><y_0.4477><class_Text>\n\n<x_0.1748><y_0.4484>The third part of the bill, _The Dreamy Kid_ by Eugene O'Neill, was one of the high points of the season's work, with Margaret Blackwell's portrayal of the dying negro mammy the outstanding feature. She was in character through- out the play, the querulous tones of the old negress being delivered most effectively.<x_0.7793><y_0.5047><class_Text>\n\n<x_0.1748><y_0.5062>Scarcely less credit should be given Ben Mitchell in his interpretation of the _Dreamy_, the young buck held at the bedside of his dying mammy by the fear of a curse, in spite of the fact that the police are after him and the pleadings of his ‘gal’, _Irene_, that he save himself.<x_0.7783><y_0.5617><class_Text>\n\n<x_0.1748><y_0.5633>Eleanor Taylor was a convincing _Cecly Ann_, nurse of the old woman, and Sybilmarie Denniston made an excellent _Irene_.<x_0.7764><y_0.5914><class_Text>\n\n<x_0.2012><y_0.593>Credit is due John C. Tidden and Tom Rather for their direction.<x_0.6914><y_0.6078><class_Text>\n\n<x_0.1738><y_0.6312><x_0.7773><y_0.85><class_Picture>",
+  "elapsed_sec": 1.364001840353012,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 163,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

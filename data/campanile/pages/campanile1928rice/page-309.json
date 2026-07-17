@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        101.0544,
+        1293.8400000000001,
+        323.8422857142857,
+        1595.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        106.71188571428571,
+        1612.5600000000002,
+        320.1356571428571,
+        1719.3600000000001
+      ],
+      "text": "The crude oil in the tube on the extreme left is dark in color. Texaco refining re- moves all the dark residues (as in the middle tube), leaving the clear, golden Texaco Motor Oil in the last"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        131.4877714285714,
+        1732.56,
+        295.35977142857143,
+        1809.3600000000001
+      ],
+      "text": "_Buy motor oil by name_ --TEXACO _Watch the color_ --GOLDEN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.2710857142857,
+        1916.16,
+        331.4506285714286,
+        2131.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        415.3374857142857,
+        1304.8799999999999,
+        1324.0467428571428,
+        1368.72
+      ],
+      "text": "# LINE CARS DESERVE FINE OIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        371.4432,
+        1410.0,
+        762.0047999999999,
+        1616.16
+      ],
+      "text": "People who know their way about in the world, and whose lives prove it, have very simple solutions for motoring problems. They instinctively trust the leadership built by quality."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        373.39405714285715,
+        1625.52,
+        760.0539428571429,
+        1760.64
+      ],
+      "text": "The clean, clear, golden Texaco is as natural a motor oil for them as the good lines of the cars they drive or the"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        805.8990857142858,
+        1411.92,
+        1196.4606857142858,
+        1610.64
+      ],
+      "text": "clothes they wear. By itself they might not give more than a passing thought to the color, but with a world-known name shining through it--they are content."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        803.9482285714287,
+        1623.84,
+        1194.5098285714284,
+        1756.8
+      ],
+      "text": "On the Road, or on the Avenue, they naturally roll up to the Texaco Red Star and Green T for lubrication service."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        407.72914285714285,
+        1771.9199999999998,
+        1087.7979428571427,
+        1822.56
+      ],
+      "text": "THE TEXAS COMPANY, 17 Battery Place, New York City _Texaco Petroleum Products_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.07165714285713,
+        1839.36,
+        1164.0764571428572,
+        2058.72
+      ],
+      "text": "CLEAN, CLEAR, GOLDEN TEXACO MOTOR OIL"
+    }
+  ],
+  "raw_text": "<x_0.1143><y_0.5391><x_0.2285><y_0.6648><class_Picture>\n\n<x_0.1172><y_0.6719>The crude oil in the tube on the extreme left is dark in color. Texaco refining re- moves all the dark residues (as in the middle tube), leaving the clear, golden Texaco Motor Oil in the last<x_0.2266><y_0.7164><class_Caption>\n\n<x_0.1299><y_0.7219>_Buy motor oil by name_ --TEXACO _Watch the color_ --GOLDEN<x_0.2139><y_0.7539><class_Caption>\n\n<x_0.1221><y_0.7984><x_0.2324><y_0.8883><class_Picture>\n\n<x_0.2754><y_0.5437># LINE CARS DESERVE FINE OIL<x_0.7412><y_0.5703><class_Title>\n\n<x_0.2529><y_0.5875>People who know their way about in the world, and whose lives prove it, have very simple solutions for motoring problems. They instinctively trust the leadership built by quality.<x_0.4531><y_0.6734><class_Text>\n\n<x_0.2539><y_0.6773>The clean, clear, golden Texaco is as natural a motor oil for them as the good lines of the cars they drive or the<x_0.4521><y_0.7336><class_Text>\n\n<x_0.4756><y_0.5883>clothes they wear. By itself they might not give more than a passing thought to the color, but with a world-known name shining through it--they are content.<x_0.6758><y_0.6711><class_Text>\n\n<x_0.4746><y_0.6766>On the Road, or on the Avenue, they naturally roll up to the Texaco Red Star and Green T for lubrication service.<x_0.6748><y_0.732><class_Text>\n\n<x_0.2715><y_0.7383>THE TEXAS COMPANY, 17 Battery Place, New York City _Texaco Petroleum Products_<x_0.6201><y_0.7594><class_Caption>\n\n<x_0.2686><y_0.7664>CLEAN, CLEAR, GOLDEN TEXACO MOTOR OIL<x_0.6592><y_0.8578><class_Caption>",
+  "elapsed_sec": 2.0138054192066193,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 309,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

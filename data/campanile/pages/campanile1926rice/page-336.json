@@ -1,0 +1,149 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        343.5916879393522,
+        96.3956,
+        1456.2427765678844,
+        179.7124
+      ],
+      "text": "The 1925 Chapsule"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        362.68032529290144,
+        242.20000000000002,
+        1421.607723225362,
+        331.08739999999995
+      ],
+      "text": "OUR FAMILY ALBUM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        345.55958869745,
+        329.14979999999997,
+        1454.2748758097864,
+        386.06679999999994
+      ],
+      "text": "CLIPPED FROM THEIR FAVORITE SCRAP BOOKS."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        426.2435197794624,
+        1180.725,
+        821.9883622329427,
+        1339.6082000000001
+      ],
+      "text": "Edgar Odell Lovett, before the days of Drake, Tulane and Baylor. (They called him Eddie then.) Na- tives of his village usually referred to him as \"That thar hoy with the derby.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        722.2157937973811,
+        1733.1832,
+        870.2019308063406,
+        1899.8168
+      ],
+      "text": "This photo of young Noah Wade helped get him a job in McCant's office, years ago."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        966.2354878015162,
+        1765.3958,
+        1360.2092195727087,
+        1901.7544
+      ],
+      "text": "J. Horace Pound, who at the age of six mastered the velocipede, knowledge of which he now ap- plies in his daily bicycle rides to and from the Institute."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1025.8628807718812,
+        853.2706000000001,
+        1346.6307043418333,
+        982.1210000000001
+      ],
+      "text": "The pickanninnyhood of Dr. Jack Shelton is amply suggested above. The Niger had a standing resolution against watermelons from January to June."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        347.33069937973806,
+        450.24980000000005,
+        868.2340300482425,
+        1124.0502000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1029.6018922122673,
+        454.125,
+        1323.6062654720881,
+        819.3625999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        349.298600137836,
+        1400.1581999999999,
+        710.6051793246037,
+        1912.8955999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        914.2829077877326,
+        1038.7958,
+        1419.8366125430737,
+        1710.6586000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        341.62378718125433,
+        1928.1542000000002,
+        472.2923975189525,
+        1967.875
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.0398>The 1925 Chapsule<x_0.8037><y_0.0742><class_Page-header>\n\n<x_0.248><y_0.1>OUR FAMILY ALBUM<x_0.7861><y_0.1367><class_Title>\n\n<x_0.2393><y_0.1359>CLIPPED FROM THEIR FAVORITE SCRAP BOOKS.<x_0.8027><y_0.1594><class_Caption>\n\n<x_0.2803><y_0.4875>Edgar Odell Lovett, before the days of Drake, Tulane and Baylor. (They called him Eddie then.) Na- tives of his village usually referred to him as \"That thar hoy with the derby.\"<x_0.4814><y_0.5531><class_Text>\n\n<x_0.4307><y_0.7156>This photo of young Noah Wade helped get him a job in McCant's office, years ago.<x_0.5059><y_0.7844><class_Text>\n\n<x_0.5547><y_0.7289>J. Horace Pound, who at the age of six mastered the velocipede, knowledge of which he now ap- plies in his daily bicycle rides to and from the Institute.<x_0.7549><y_0.7852><class_Text>\n\n<x_0.585><y_0.3523>The pickanninnyhood of Dr. Jack Shelton is amply suggested above. The Niger had a standing resolution against watermelons from January to June.<x_0.748><y_0.4055><class_Text>\n\n<x_0.2402><y_0.1859><x_0.5049><y_0.4641><class_Picture>\n\n<x_0.5869><y_0.1875><x_0.7363><y_0.3383><class_Picture>\n\n<x_0.2412><y_0.5781><x_0.4248><y_0.7898><class_Picture>\n\n<x_0.5283><y_0.4289><x_0.7852><y_0.7063><class_Picture>\n\n<x_0.2373><y_0.7961><x_0.3037><y_0.8125><class_Picture>",
+  "elapsed_sec": 5.942644357681274,
+  "image_size": [
+    1716,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 336,
+  "render_size": [
+    1716,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

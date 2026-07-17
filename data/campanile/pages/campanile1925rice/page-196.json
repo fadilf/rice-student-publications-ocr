@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        689.9369120113718,
+        127.44,
+        1183.1433188343995,
+        176.16000000000003
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.4853845060412,
+        273.84,
+        1514.482854299929,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        337.5351812366738,
+        898.0799999999999,
+        1510.777468088131,
+        950.64
+      ],
+      "text": "_Top Row:_ Gragg, Campbell, Hoffman, Grace, Hooton, Harris, Spampinato, Lay, Wilbanks, Reinhart, Calhoun, Abrahams, Clark, Jenkins, Pace, Chatham."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.46455152807397,
+        952.56,
+        1468.8480977967306,
+        1003.1999999999999
+      ],
+      "text": "_Second Row:_ Jarrett, Fondren, Flower, Elam, Payne, Shapiro, Krause, Garrison, Tooley, Koehler, Barnes, Stack, Moore."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        337.5351812366738,
+        1001.2800000000001,
+        1512.5326510305615,
+        1057.44
+      ],
+      "text": "_Bottom Row:_ Ewing, Fields, Canon, Edwards, Strong, Kreimeyer, Tully, Russell, Stockton, Billups, Waterman."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        756.4388434968016,
+        1096.8,
+        1091.6787855010662,
+        1134.48
+      ],
+      "text": "The Rice Band"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        486.1406703624733,
+        1156.8,
+        1348.9105967306325,
+        1310.64
+      ],
+      "text": "\\begin{tabular}{cc}\nLEE CHATHAM & Director\\\\\nHANS ANDER & President\\\\\nWILLIAM GRACE & Vice President\\\\\nLOGAN WATERMAN & Secretary\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        501.3522558635395,
+        1335.1200000000001,
+        1259.3962666666666,
+        2073.84
+      ],
+      "text": "\\begin{tabular{ccc}\n**Cornets** & **Trombones** & **Saxophone**\\\\\nWaterman & EWING & TOOLEY\\\\\nKreimeyer & STRONG & KAUSE\\\\\nTULLY & CANON & GARRISON\\\\\nRussell & FIELDS & KOEHLER\\\\\nSTOCKTON & GRAGG & SHAPIRO\\\\\nClarinet & EDWARDS & SAVAGE\\\\\nGrace & MITCHELL & ELAM\\\\\nReINHart & MOORE & PAYNE\\\\\nLay & STACK & FLOWER\\\\\nDAVIDSON & BARNES & FONDREN\\\\\nSPAMPINATO & LOOBY & \\\\\nHOOTON & & Cymbals\\\\\nHarris & & JENKINS\\\\\nABRAHAMS & Bass Horn & \\\\\nBUHler & WILBANKS & Drums\\\\\nCLark & & PACE\\\\\nCalhoun & Piccolo & CAMPBELL\\\\\nJarrett & Yeatts & Hoffman\\\\\n\\end{array}}"
+    }
+  ],
+  "raw_text": "<x_0.4307><y_0.0531># Campanile<x_0.6836><y_0.0734><class_Title>\n\n<x_0.251><y_0.1141><x_0.8535><y_0.3617><class_Picture>\n\n<x_0.25><y_0.3742>_Top Row:_ Gragg, Campbell, Hoffman, Grace, Hooton, Harris, Spampinato, Lay, Wilbanks, Reinhart, Calhoun, Abrahams, Clark, Jenkins, Pace, Chatham.<x_0.8516><y_0.3961><class_Text>\n\n<x_0.2715><y_0.3969>_Second Row:_ Jarrett, Fondren, Flower, Elam, Payne, Shapiro, Krause, Garrison, Tooley, Koehler, Barnes, Stack, Moore.<x_0.8301><y_0.418><class_Text>\n\n<x_0.25><y_0.4172>_Bottom Row:_ Ewing, Fields, Canon, Edwards, Strong, Kreimeyer, Tully, Russell, Stockton, Billups, Waterman.<x_0.8525><y_0.4406><class_Text>\n\n<x_0.4648><y_0.457>The Rice Band<x_0.6367><y_0.4727><class_Section-header>\n\n<x_0.3262><y_0.482>\\begin{tabular}{cc}\nLEE CHATHAM & Director\\\\\nHANS ANDER & President\\\\\nWILLIAM GRACE & Vice President\\\\\nLOGAN WATERMAN & Secretary\\\\\n\\end{tabular}<x_0.7686><y_0.5461><class_Table>\n\n<x_0.334><y_0.5563>\\begin{tabular{ccc}\n**Cornets** & **Trombones** & **Saxophone**\\\\\nWaterman & EWING & TOOLEY\\\\\nKreimeyer & STRONG & KAUSE\\\\\nTULLY & CANON & GARRISON\\\\\nRussell & FIELDS & KOEHLER\\\\\nSTOCKTON & GRAGG & SHAPIRO\\\\\nClarinet & EDWARDS & SAVAGE\\\\\nGrace & MITCHELL & ELAM\\\\\nReINHart & MOORE & PAYNE\\\\\nLay & STACK & FLOWER\\\\\nDAVIDSON & BARNES & FONDREN\\\\\nSPAMPINATO & LOOBY & \\\\\nHOOTON & & Cymbals\\\\\nHarris & & JENKINS\\\\\nABRAHAMS & Bass Horn & \\\\\nBUHler & WILBANKS & Drums\\\\\nCLark & & PACE\\\\\nCalhoun & Piccolo & CAMPBELL\\\\\nJarrett & Yeatts & Hoffman\\\\\n\\end{array}}<x_0.7227><y_0.8641><class_Table>",
+  "elapsed_sec": 3.6424781680107117,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 196,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

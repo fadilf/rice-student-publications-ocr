@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        322.90275295755043,
+        178.08,
+        1205.0294502435631,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        330.51233959638137,
+        811.92,
+        1197.419863604732,
+        860.64
+      ],
+      "text": "A Nourishing Training - Food--For All Athletes"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        481.1431315240083,
+        873.8399999999999,
+        1048.9353653444678,
+        1036.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        673.5290911621435,
+        1040.6399999999999,
+        970.6932052887961,
+        1078.08
+      ],
+      "text": "# ICE CREAM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        442.90008072372996,
+        1106.1599999999999,
+        1085.0321224773834,
+        1134.48
+      ],
+      "text": "\"Nature Flavors It -- Houston Favors It\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        418.12014474599863,
+        1389.36,
+        1113.7144105775924,
+        1524.48
+      ],
+      "text": "HOUSTON'S NEWEST STYLE HEADQUARTERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        726.7961976339597,
+        1546.8,
+        803.0871816283924,
+        1574.88
+      ],
+      "text": "FOR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        519.1910647181629,
+        1604.8799999999999,
+        1010.6923145441892,
+        1781.28
+      ],
+      "text": "YOUNG MEN COHN'S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        570.7021127348643,
+        1813.1999999999998,
+        959.3763841336117,
+        1858.08
+      ],
+      "text": "MEN’S SHOP"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        623.9692192066806,
+        1891.92,
+        907.8653361169103,
+        1923.84
+      ],
+      "text": "1003 MAIN ST."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        517.2398886569242,
+        2114.88,
+        1014.5946666666665,
+        2154.48
+      ],
+      "text": "Loew's Theatre is opposite us"
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.0742><x_0.6855><y_0.3195><class_Picture>\n\n<x_0.2373><y_0.3383>A Nourishing Training - Food--For All Athletes<x_0.6816><y_0.3586><class_Caption>\n\n<x_0.3145><y_0.3641><x_0.6055><y_0.432><class_Picture>\n\n<x_0.4131><y_0.4336># ICE CREAM<x_0.5654><y_0.4492><class_Caption>\n\n<x_0.2949><y_0.4609>\"Nature Flavors It -- Houston Favors It\"<x_0.624><y_0.4727><class_Caption>\n\n<x_0.2822><y_0.5789>HOUSTON'S NEWEST STYLE HEADQUARTERS<x_0.6387><y_0.6352><class_Caption>\n\n<x_0.4404><y_0.6445>FOR<x_0.4795><y_0.6562><class_Caption>\n\n<x_0.334><y_0.6687>YOUNG MEN COHN'S<x_0.5859><y_0.7422><class_Caption>\n\n<x_0.3604><y_0.7555>MEN’S SHOP<x_0.5596><y_0.7742><class_Caption>\n\n<x_0.3877><y_0.7883>1003 MAIN ST.<x_0.5332><y_0.8016><class_Caption>\n\n<x_0.333><y_0.8812>Loew's Theatre is opposite us<x_0.5879><y_0.8977><class_Caption>",
+  "elapsed_sec": 2.0674309730529785,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 387,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

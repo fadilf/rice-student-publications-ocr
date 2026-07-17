@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        201.88171632216682,
+        273.84,
+        1402.343857448325,
+        680.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        757.4399999999999,
+        1404.2948766928012,
+        1267.44
+      ],
+      "text": "The serious note for the bill was given in the play by Allan Davis and Cornelia C. Vencill, \"On Vengeance Height,\" this play being directed by Jean Sproule. This is the story of a typical mountain feud. Margaret Blackwell carried a heavy lead, doing quite the best work of her many excellent characterizations, in the part of the old blind grandmother who is trying to protect her sixteen year old grandson, Clay, from the last of the Carnalts. George Red made an appealing figure as the youthful grandson who goes out to \"get his man\" or be shot himself, although he was not so convincing as in earlier productions. Ben Mitchell, in his characterization of Lem Carmalt, showed a careful interpretation of the dogged, unrelenting spirit of the mountaineer who has sworn to avenge the deaths of his family. Adele Roensch, in the part of Hope, the mountain girl who attends to the wants of the blind Gram, showed herself to be very promising new material."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1278.72,
+        1404.2948766928012,
+        1554.48
+      ],
+      "text": "The third play presented was an historical comedy-\"Holbein in Blackfriars,\" by Kenneth Sawyer Goodman and Thomas Wood Stevens. The cast for this play, which was directed by Guy Rall, Jr., was unusually large and composed to a great extent of new club members. Hymen Plenn as the artist, Holbein, displayed his versatility; the characterization of the peculiar artist was not an easy one-and it was exceedingly well done. The chief laughs of the play were drawn by the humorous interpretation of \"Moxon,\" the model, by Henry Penix."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.4906913756237,
+        1601.28,
+        1398.4418189593728,
+        2070.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1816><y_0.1141><x_0.7969><y_0.2836><class_Picture>\n\n<x_0.1807><y_0.3156>The serious note for the bill was given in the play by Allan Davis and Cornelia C. Vencill, \"On Vengeance Height,\" this play being directed by Jean Sproule. This is the story of a typical mountain feud. Margaret Blackwell carried a heavy lead, doing quite the best work of her many excellent characterizations, in the part of the old blind grandmother who is trying to protect her sixteen year old grandson, Clay, from the last of the Carnalts. George Red made an appealing figure as the youthful grandson who goes out to \"get his man\" or be shot himself, although he was not so convincing as in earlier productions. Ben Mitchell, in his characterization of Lem Carmalt, showed a careful interpretation of the dogged, unrelenting spirit of the mountaineer who has sworn to avenge the deaths of his family. Adele Roensch, in the part of Hope, the mountain girl who attends to the wants of the blind Gram, showed herself to be very promising new material.<x_0.7979><y_0.5281><class_Text>\n\n<x_0.1797><y_0.5328>The third play presented was an historical comedy-\"Holbein in Blackfriars,\" by Kenneth Sawyer Goodman and Thomas Wood Stevens. The cast for this play, which was directed by Guy Rall, Jr., was unusually large and composed to a great extent of new club members. Hymen Plenn as the artist, Holbein, displayed his versatility; the characterization of the peculiar artist was not an easy one-and it was exceedingly well done. The chief laughs of the play were drawn by the humorous interpretation of \"Moxon,\" the model, by Henry Penix.<x_0.7979><y_0.6477><class_Text>\n\n<x_0.1855><y_0.6672><x_0.7949><y_0.8625><class_Picture>",
+  "elapsed_sec": 1.7916687428951263,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 169,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

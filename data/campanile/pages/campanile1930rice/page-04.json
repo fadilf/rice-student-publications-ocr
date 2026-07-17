@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        783.4151472409151,
+        855.12,
+        1029.1989211305518,
+        1207.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        242.30071170928667,
+        2030.6399999999999,
+        1581.6272129205922,
+        2120.6400000000003
+      ],
+      "text": "THE HAVE INSTITIVE"
+    }
+  ],
+  "raw_text": "<x_0.4551><y_0.3563><x_0.5811><y_0.5031><class_Picture>\n\n<x_0.1777><y_0.8461>THE HAVE INSTITIVE<x_0.8643><y_0.8836><class_Section-header>",
+  "elapsed_sec": 1.1477496027946472,
+  "image_size": [
+    1742,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 4,
+  "render_size": [
+    1742,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

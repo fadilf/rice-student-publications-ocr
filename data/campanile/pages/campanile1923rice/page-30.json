@@ -1,0 +1,128 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.00180674157303,
+        630.0,
+        1264.9294741573033,
+        703.1999999999999
+      ],
+      "text": "Officers of the Administration"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.6208359550562,
+        757.4399999999999,
+        518.3576449438201,
+        1160.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        573.5509123595506,
+        753.84,
+        822.9932764044944,
+        1158.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        885.9877123595505,
+        750.0,
+        1129.774229213483,
+        1155.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1192.573635955056,
+        751.9200000000001,
+        1426.8037213483146,
+        1151.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        322.1582561797753,
+        1164.48,
+        485.9827955056179,
+        1213.1999999999998
+      ],
+      "text": "E. O. Lovett President"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        603.9754696629213,
+        1162.56,
+        806.0257348314607,
+        1211.2800000000002
+      ],
+      "text": "R. G. Caldwell Dean"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        924.018408988764,
+        1158.72,
+        1103.0552269662921,
+        1209.3600000000001
+      ],
+      "text": "S. G. McCann Registrar"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1221.0479011235957,
+        1156.8,
+        1405.935595505618,
+        1205.52
+      ],
+      "text": "J. T. McCants Barsar"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        718.262588764045,
+        1486.8000000000002,
+        984.8675235955055,
+        1753.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3008><y_0.2625>Officers of the Administration<x_0.7207><y_0.293><class_Caption>\n\n<x_0.2119><y_0.3156><x_0.3379><y_0.4836><class_Picture>\n\n<x_0.3662><y_0.3141><x_0.4941><y_0.4828><class_Picture>\n\n<x_0.5264><y_0.3125><x_0.6514><y_0.4813><class_Picture>\n\n<x_0.6836><y_0.3133><x_0.8037><y_0.4797><class_Picture>\n\n<x_0.2373><y_0.4852>E. O. Lovett President<x_0.3213><y_0.5055><class_Caption>\n\n<x_0.3818><y_0.4844>R. G. Caldwell Dean<x_0.4854><y_0.5047><class_Caption>\n\n<x_0.5459><y_0.4828>S. G. McCann Registrar<x_0.6377><y_0.5039><class_Caption>\n\n<x_0.6982><y_0.482>J. T. McCants Barsar<x_0.793><y_0.5023><class_Caption>\n\n<x_0.4404><y_0.6195><x_0.5771><y_0.7305><class_Picture>",
+  "elapsed_sec": 1.885345607995987,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 30,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

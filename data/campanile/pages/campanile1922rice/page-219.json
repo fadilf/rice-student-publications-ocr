@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.40550915750913,
+        324.47999999999996,
+        1297.7624615384618,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        423.3639853479853,
+        907.4399999999999,
+        998.7544615384616,
+        943.2
+      ],
+      "text": "RICE 27, SOUTHWESTERN 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        126.30646153846155,
+        978.72,
+        1299.7129377289377,
+        1166.16
+      ],
+      "text": "Rice had little difficulty in disposing of the Pirates, who, crippled and bat- tered by previous defeats, were no match for the fast-playing Owls. Swartz featured with an 8o-yard run for touchdown, matching his goal from kick-off in the first game of the season. Swartz scored two touchdowns, Kennedy one and Chambers another."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        128.25693772893771,
+        1198.08,
+        1297.7624615384618,
+        1271.28
+      ],
+      "text": "The toll of this game was McGee. A hard tackle snapped his ankle, and he was carried off the field unconscious, out for the season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        124.35598534798534,
+        1299.36,
+        1299.7129377289377,
+        1453.2
+      ],
+      "text": "The game was not a particularly brilliant one, though it held the attention of the spectators from start to finish. The Pirates displayed their usual vicious fight against the Grey and Blue, and their line stood up remarkably well against the superior strength of the Owls."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.65008058608062,
+        1567.44,
+        1303.4188424908425,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1523><y_0.1352><x_0.7549><y_0.3242><class_Picture>\n\n<x_0.3066><y_0.3781>RICE 27, SOUTHWESTERN 0<x_0.6016><y_0.393><class_Title>\n\n<x_0.1543><y_0.4078>Rice had little difficulty in disposing of the Pirates, who, crippled and bat- tered by previous defeats, were no match for the fast-playing Owls. Swartz featured with an 8o-yard run for touchdown, matching his goal from kick-off in the first game of the season. Swartz scored two touchdowns, Kennedy one and Chambers another.<x_0.7559><y_0.4859><class_Text>\n\n<x_0.1553><y_0.4992>The toll of this game was McGee. A hard tackle snapped his ankle, and he was carried off the field unconscious, out for the season.<x_0.7549><y_0.5297><class_Text>\n\n<x_0.1533><y_0.5414>The game was not a particularly brilliant one, though it held the attention of the spectators from start to finish. The Pirates displayed their usual vicious fight against the Grey and Blue, and their line stood up remarkably well against the superior strength of the Owls.<x_0.7559><y_0.6055><class_Text>\n\n<x_0.1514><y_0.6531><x_0.7578><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 219,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

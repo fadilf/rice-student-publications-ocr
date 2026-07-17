@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.4202243148278,
+        333.84000000000003,
+        1343.0796952916376,
+        785.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        320.2409962052003,
+        802.56,
+        682.2525571328181,
+        873.8399999999999
+      ],
+      "text": "# MAY BELLE COCKRELL Academic Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        920.2127426563599,
+        804.48,
+        1289.8312275474352,
+        871.9200000000001
+      ],
+      "text": "# MARY CASSIDY COTTINGHAM Academic Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        299.3707176387913,
+        930.0,
+        1345.030188615601,
+        1387.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        322.19148952916373,
+        1406.1599999999999,
+        729.8445942375264,
+        1488.7199999999998
+      ],
+      "text": "# MAURICE NATHAN DANNENBAUM Mechanical Engineering Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        977.3621970484893,
+        1404.48,
+        1242.2391904427266,
+        1486.8000000000002
+      ],
+      "text": "# GLENN IRVING DAVIS Electrical Engineering Greenville, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        327.84792016865777,
+        1545.1200000000001,
+        1345.030188615601,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        383.24193056921996,
+        2021.28,
+        684.2030504567814,
+        2088.72
+      ],
+      "text": "**HARRIS TAYLOR DODGE**<br> Academic Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.4424118060435,
+        2017.44,
+        1285.9302408995081,
+        2085.12
+      ],
+      "text": "JULIAN AUSTIN DORMANT<br> Academic Houston. Texas"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1391><x_0.7607><y_0.3273><class_Picture>\n\n<x_0.2363><y_0.3344># MAY BELLE COCKRELL Academic Houston, Texas<x_0.4219><y_0.3641><class_Caption>\n\n<x_0.5439><y_0.3352># MARY CASSIDY COTTINGHAM Academic Houston, Texas<x_0.7334><y_0.3633><class_Caption>\n\n<x_0.2256><y_0.3875><x_0.7617><y_0.5781><class_Picture>\n\n<x_0.2373><y_0.5859># MAURICE NATHAN DANNENBAUM Mechanical Engineering Houston, Texas<x_0.4463><y_0.6203><class_Caption>\n\n<x_0.5732><y_0.5852># GLENN IRVING DAVIS Electrical Engineering Greenville, Texas<x_0.709><y_0.6195><class_Caption>\n\n<x_0.2402><y_0.6438><x_0.7617><y_0.832><class_Picture>\n\n<x_0.2686><y_0.8422>**HARRIS TAYLOR DODGE**<br> Academic Houston, Texas<x_0.4229><y_0.8703><class_Caption>\n\n<x_0.5635><y_0.8406>JULIAN AUSTIN DORMANT<br> Academic Houston. Texas<x_0.7314><y_0.8688><class_Caption>",
+  "elapsed_sec": 1.6843598783016205,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 72,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.21187204450626,
+        204.48,
+        1245.0962269819192,
+        1201.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        679.117986091794,
+        1246.8,
+        902.1145835883171,
+        1485.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        326.7716561891516,
+        1526.16,
+        1252.7050347705147,
+        1653.8400000000001
+      ],
+      "text": "HOUSTON’S FASTEST GROWING DEPARTMENT STORE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        200.93368122392206,
+        1753.2,
+        1370.7391043115435,
+        1944.48
+      ],
+      "text": "VALUES BUILT IT -<br> FACTS PROVE IT -<br EVERYBODY KNOWS IT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.83563393602228,
+        2056.8,
+        1368.7881279554936,
+        2116.8
+      ],
+      "text": "W. C. MUNN COMPANY"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.0852><x_0.7061><y_0.5008><class_Picture>\n\n<x_0.416><y_0.5195><x_0.5303><y_0.6188><class_Picture>\n\n<x_0.2354><y_0.6359>HOUSTON’S FASTEST GROWING DEPARTMENT STORE<x_0.71><y_0.6891><class_Caption>\n\n<x_0.1709><y_0.7305>VALUES BUILT IT -<br> FACTS PROVE IT -<br EVERYBODY KNOWS IT<x_0.7705><y_0.8102><class_Caption>\n\n<x_0.1729><y_0.857>W. C. MUNN COMPANY<x_0.7695><y_0.882><class_Caption>",
+  "elapsed_sec": 1.432409405708313,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 393,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

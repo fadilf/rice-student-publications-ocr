@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        93.3016275862069,
+        288.72,
+        725.7822896551723,
+        793.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        775.3350620689655,
+        286.8,
+        1316.5137655172414,
+        750.0
+      ],
+      "text": "John Dunn Gordinier Lake Charles, Louisiana Eula Aurelia Goss Houston Thomas Gerald Greedy Jr. Sue Virginia Green Houston Myrta Lee Cleveland Sufarali Augusta Griffin Houston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        781.1877517241378,
+        766.8000000000001,
+        1394.549627586207,
+        1985.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.5816827586207,
+        853.1999999999999,
+        733.585875862069,
+        1987.4399999999998
+      ],
+      "text": "L. B. Griffith Jr. Port Arthur Selma Ann Griffitts Dayton Velma Ann Griffitts Bayton Gilmore Taylor Gwin Jr. San Antonio Frank Cornelius Halpin Beaumont Marian Isabelle Hamlen Eugene Hawletton Edwin John Hander Waco John Blake Hanks Shreveport, Louisiana Robert James Hannon Evelyn Lucille Hanson Henry Aves Harbourt Monterrey N. L. Mexico Jackson Winfield Harris Houston Josephine Mary Louise Herbelin Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        91.54582068965514,
+        2062.56,
+        1398.4514206896554,
+        2143.2
+      ],
+      "text": "CITY PAYTH 143010"
+    }
+  ],
+  "raw_text": "<x_0.0947><y_0.1203><x_0.4189><y_0.3305><class_Picture>\n\n<x_0.4443><y_0.1195>John Dunn Gordinier Lake Charles, Louisiana Eula Aurelia Goss Houston Thomas Gerald Greedy Jr. Sue Virginia Green Houston Myrta Lee Cleveland Sufarali Augusta Griffin Houston<x_0.7217><y_0.3125><class_Caption>\n\n<x_0.4473><y_0.3195><x_0.7617><y_0.8273><class_Picture>\n\n<x_0.1338><y_0.3555>L. B. Griffith Jr. Port Arthur Selma Ann Griffitts Dayton Velma Ann Griffitts Bayton Gilmore Taylor Gwin Jr. San Antonio Frank Cornelius Halpin Beaumont Marian Isabelle Hamlen Eugene Hawletton Edwin John Hander Waco John Blake Hanks Shreveport, Louisiana Robert James Hannon Evelyn Lucille Hanson Henry Aves Harbourt Monterrey N. L. Mexico Jackson Winfield Harris Houston Josephine Mary Louise Herbelin Houston<x_0.4229><y_0.8281><class_Caption>\n\n<x_0.0938><y_0.8594>CITY PAYTH 143010<x_0.7637><y_0.893><class_Text>",
+  "elapsed_sec": 86.64275941252708,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 121,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

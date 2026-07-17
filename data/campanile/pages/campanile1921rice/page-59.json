@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        197.51823343108506,
+        401.28,
+        1376.7080516129033,
+        984.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        216.6349583577712,
+        1050.0,
+        580.437937829912,
+        1070.64
+      ],
+      "text": "DUDLEY CRAWFORD JARVIS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.56377947214077,
+        1093.2,
+        460.47073548387095,
+        1111.92
+      ],
+      "text": "Terrell, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.2919483870968,
+        1132.56,
+        574.7809478005865,
+        1213.1999999999998
+      ],
+      "text": "Candidate for B. A. deg.ee: Football '16,'17,'19,'20; Pres- ident Students' Association; Idlers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        671.9251214076246,
+        1261.92,
+        925.3192609970675,
+        1278.72
+      ],
+      "text": "GAYLORD JOHNSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        711.9141888563049,
+        1303.2,
+        885.1351249266862,
+        1321.9199999999998
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        622.3776914956012,
+        1342.56,
+        974.67162228739,
+        1380.0
+      ],
+      "text": "Candidate for B. a. degree. Class President '21. Idlers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1050.943453372434,
+        1417.44,
+        1348.0329642228737,
+        1436.16
+      ],
+      "text": "DANIEL LE ROY JONES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1113.7555495601173,
+        1458.72,
+        1287.1715542521995,
+        1477.44
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1024.2190521994135,
+        1498.08,
+        1374.7573653958946,
+        1537.4399999999998
+      ],
+      "text": "Candidate for B. d. degree. Life Service Band '20-'21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.07659589442812,
+        1620.0,
+        1378.658737829912,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1914><y_0.1672><x_0.7959><y_0.4102><class_Picture>\n\n<x_0.2012><y_0.4375>DUDLEY CRAWFORD JARVIS<x_0.3877><y_0.4461><class_Section-header>\n\n<x_0.2432><y_0.4555>Terrell, Texas<x_0.3262><y_0.4633><class_Text>\n\n<x_0.2041><y_0.4719>Candidate for B. A. deg.ee: Football '16,'17,'19,'20; Pres- ident Students' Association; Idlers.<x_0.3848><y_0.5055><class_Text>\n\n<x_0.4346><y_0.5258>GAYLORD JOHNSON<x_0.5645><y_0.5328><class_Section-header>\n\n<x_0.4551><y_0.543>Houston, Texas<x_0.5439><y_0.5508><class_Text>\n\n<x_0.4092><y_0.5594>Candidate for B. a. degree. Class President '21. Idlers.<x_0.5898><y_0.575><class_Text>\n\n<x_0.6289><y_0.5906>DANIEL LE ROY JONES<x_0.7812><y_0.5984><class_Section-header>\n\n<x_0.6611><y_0.6078>Houston, Texas<x_0.75><y_0.6156><class_Text>\n\n<x_0.6152><y_0.6242>Candidate for B. d. degree. Life Service Band '20-'21.<x_0.7949><y_0.6406><class_Text>\n\n<x_0.1963><y_0.675><x_0.7969><y_0.8648><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 59,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        617.3632373177842,
+        781.92,
+        1036.2720839650144,
+        841.92
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        640.1808979591837,
+        1072.56,
+        998.2426495626823,
+        1454.8799999999999
+      ],
+      "text": "Houston\nDrug\nCo."
+    }
+  ],
+  "raw_text": "<x_0.4043><y_0.3258>Compliments of<x_0.6191><y_0.3508><class_Caption>\n\n<x_0.416><y_0.4469>Houston\nDrug\nCo.<x_0.5996><y_0.6062><class_Caption>",
+  "elapsed_sec": 1.109137773513794,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.61",
+  "page": 305,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

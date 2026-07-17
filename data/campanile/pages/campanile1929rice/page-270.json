@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        427.6809074460682,
+        279.36,
+        1599.5572498260265,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        536.3614140570634,
+        973.2,
+        684.8459123173277,
+        995.52
+      ],
+      "text": "WEICHERT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1384.147412665275,
+        974.88,
+        1475.6575699373698,
+        993.84
+      ],
+      "text": "WATTS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        553.5317633959638,
+        1074.48,
+        1460.438396659708,
+        1106.1599999999999
+      ],
+      "text": "SNACHES FROM A TRACK MAN’S DIARY (_continued_)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        418.12014474599863,
+        1134.48,
+        1601.508425887265,
+        1479.36
+      ],
+      "text": "thirties, six-sixties. three-quarters, six laps, fifties. one-fifties. two-twenties--we do 'em all. and so many times we get dizzy, and then time trials every Saturday. Gee, but the first few of them were hard. Sometimes we get awful tired of it all, but then we think of what we are working for, and somehow all the hardness leaves, and little prickly thrills run up and down our backbones--and we are off on a race in our thoughts. Tomorrow we leave for Austin to take part in the Texas Re-lays, coming home that night in the world's worst excuse for a place to sleep--a 1900 model tourist ear, the pet of the Southern Pacific--and running in the Rice Relays."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        416.16896868476,
+        1486.8000000000002,
+        1601.508425887265,
+        2070.0
+      ],
+      "text": "March 26--The Relays are over, and Boy! how I am tired! We came out pretty well this year, taking first in the 100-yard special event and 4-mile relay in both meets, third in the mile and medley at Texas and second in the medley here-- Claude was all pepped up when we got to Austin because he thought sure he would win a watch and then when he won the 100 and they brought him out a dinky little clay statue, it nearly griped him to death. I thought I'd die when he started cussing and raising the devil and damning Texas U. for everything he could think of and a few more things, too. I felt sorry for him though, because he had never won a watch, all of his wins in high school being rewarded with gold medals, of which he has enough to replenish the national gold supply. He got revenge the next day, though--walked off from the field to win the Rice Relay watch. Seems like Texas University would have given him some special award, being as how he had tied the world's record in the 10O on their track; but then, no one who knows anything about them up there in that God-forsaken hole wonders that they didn't. April 25--Well, two of our meets have gone by the board now, and we're fifty-"
+    }
+  ],
+  "raw_text": "<x_0.2871><y_0.1164><x_0.8877><y_0.4086><class_Picture>\n\n<x_0.3428><y_0.4055>WEICHERT<x_0.4189><y_0.4148><class_Caption>\n\n<x_0.7773><y_0.4062>WATTS<x_0.8242><y_0.4141><class_Caption>\n\n<x_0.3516><y_0.4477>SNACHES FROM A TRACK MAN’S DIARY (_continued_)<x_0.8164><y_0.4609><class_Section-header>\n\n<x_0.2822><y_0.4727>thirties, six-sixties. three-quarters, six laps, fifties. one-fifties. two-twenties--we do 'em all. and so many times we get dizzy, and then time trials every Saturday. Gee, but the first few of them were hard. Sometimes we get awful tired of it all, but then we think of what we are working for, and somehow all the hardness leaves, and little prickly thrills run up and down our backbones--and we are off on a race in our thoughts. Tomorrow we leave for Austin to take part in the Texas Re-lays, coming home that night in the world's worst excuse for a place to sleep--a 1900 model tourist ear, the pet of the Southern Pacific--and running in the Rice Relays.<x_0.8887><y_0.6164><class_Text>\n\n<x_0.2812><y_0.6195>March 26--The Relays are over, and Boy! how I am tired! We came out pretty well this year, taking first in the 100-yard special event and 4-mile relay in both meets, third in the mile and medley at Texas and second in the medley here-- Claude was all pepped up when we got to Austin because he thought sure he would win a watch and then when he won the 100 and they brought him out a dinky little clay statue, it nearly griped him to death. I thought I'd die when he started cussing and raising the devil and damning Texas U. for everything he could think of and a few more things, too. I felt sorry for him though, because he had never won a watch, all of his wins in high school being rewarded with gold medals, of which he has enough to replenish the national gold supply. He got revenge the next day, though--walked off from the field to win the Rice Relay watch. Seems like Texas University would have given him some special award, being as how he had tied the world's record in the 10O on their track; but then, no one who knows anything about them up there in that God-forsaken hole wonders that they didn't. April 25--Well, two of our meets have gone by the board now, and we're fifty-<x_0.8887><y_0.8625><class_Text>",
+  "elapsed_sec": 2.3303838670253754,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 270,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

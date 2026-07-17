@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        982.5221540558964,
+        148.07999999999998,
+        1024.4681117927744,
+        213.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        361.33178459441035,
+        258.72,
+        748.2100831629175,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        832.1019986366734,
+        298.08,
+        1058.8052678936606,
+        371.28000000000003
+      ],
+      "text": "J. T. WAGONER<br> _Arlington_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        832.1019986366734,
+        416.15999999999997,
+        1538.940160872529,
+        493.2
+      ],
+      "text": "Candidate for B.A. Degree; Rally Club ’28-’29; Pre-Law Society ’28-’19, Vice-President ’29."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        832.1019986366734,
+        733.1999999999999,
+        1228.344976141786,
+        802.56
+      ],
+      "text": "MARY ELIZABETH WALKER<br> **Houston**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        830.1510238582141,
+        851.2800000000001,
+        1235.953777777778,
+        886.8
+      ],
+      "text": "Candidate for B. A. Degree."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        830.1510238582141,
+        1168.0800000000002,
+        1045.3435419222903,
+        1235.52
+      ],
+      "text": "JACK WALTIP<br> _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        830.1510238582141,
+        1286.16,
+        1232.051828220859,
+        1321.9199999999998
+      ],
+      "text": "Candidate for B. .A. Degree."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        830.1510238582141,
+        1610.64,
+        1188.3499931833676,
+        1678.0800000000002
+      ],
+      "text": "RUTH CRAFTON WAPLES<br> _Hauston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        830.1510238582141,
+        1728.72,
+        1536.9891860940695,
+        1843.2
+      ],
+      "text": "Candidate for B. a. Degree; Writing Club ’27 ’28; Tennis Club ’27-’28; O.W. L.S. ’27-’19; Y.- W.C.A. ’27-'28; Sharp Scholarship ’28-’39."
+    }
+  ],
+  "raw_text": "<x_0.5625><y_0.0617><x_0.584><y_0.0891><class_Picture>\n\n<x_0.2441><y_0.1078><x_0.4424><y_0.8539><class_Picture>\n\n<x_0.4854><y_0.1242>J. T. WAGONER<br> _Arlington_<x_0.6016><y_0.1547><class_Text>\n\n<x_0.4854><y_0.1734>Candidate for B.A. Degree; Rally Club ’28-’29; Pre-Law Society ’28-’19, Vice-President ’29.<x_0.8477><y_0.2055><class_Text>\n\n<x_0.4854><y_0.3055>MARY ELIZABETH WALKER<br> **Houston**<x_0.6885><y_0.3344><class_Text>\n\n<x_0.4844><y_0.3547>Candidate for B. A. Degree.<x_0.6924><y_0.3695><class_Text>\n\n<x_0.4844><y_0.4867>JACK WALTIP<br> _Houston_<x_0.5947><y_0.5148><class_Text>\n\n<x_0.4844><y_0.5359>Candidate for B. .A. Degree.<x_0.6904><y_0.5508><class_Text>\n\n<x_0.4844><y_0.6711>RUTH CRAFTON WAPLES<br> _Hauston_<x_0.668><y_0.6992><class_Text>\n\n<x_0.4844><y_0.7203>Candidate for B. a. Degree; Writing Club ’27 ’28; Tennis Club ’27-’28; O.W. L.S. ’27-’19; Y.- W.C.A. ’27-'28; Sharp Scholarship ’28-’39.<x_0.8467><y_0.768><class_Text>",
+  "elapsed_sec": 1.989017516374588,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 88,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

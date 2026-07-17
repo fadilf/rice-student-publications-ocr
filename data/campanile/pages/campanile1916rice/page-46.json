@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        89.66035965417863,
+        99.36,
+        1590.5889590778097,
+        264.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.43875273775217,
+        365.52,
+        1392.6107227665707,
+        1068.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        80.10278962536024,
+        1155.1200000000001,
+        1586.882962536023,
+        1552.5600000000002
+      ],
+      "text": "elaborate luncheons by the Mayor and Commissioners at the Municipal Banquet Hall, by Trustee J. S. Rice at the Thalian Club, and by the Institute at the Commons,-all, however, and fortunately so, on successive days. There were afternoon garden parties and receptions,-three of them,-at the Institute, on the lawn of the E. B. Parker home, and at the Country Club. There were concerts by the famous Kneisel Quartette of New York,-an afternoon concert at the Majestic and an evening concert in the Faculty Chamber, the former being open to students;-and a magnificent evening reception at the home of James A. Baker, President of the Board of Trustees, in honor of the distin-guished visitors."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        78.152265129683,
+        1593.8400000000001,
+        1584.9324380403457,
+        1901.28
+      ],
+      "text": "The culmination of the whole series of social affairs was the elaborately planned trip to Galveston. After Dr. and Mrs. Lovett’s reception at the Country Club on Saturday afternoon, a special train conveyed the Institute’s guests, or those of them who were able to attend, to Galveston, where the much-famed shore-supper took place on the terraces of the Hotel Galvez. The party returned to Houston Sunday in time for the final formal gathering, namely the religious services held at the City Auditorium and conducted by the celebrated Dr. Charles F. Aked of San Francisco."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        80.10278962536024,
+        1942.56,
+        1582.9819135446685,
+        2023.1999999999998
+      ],
+      "text": "So ends the meager chronicle of a short, but socially and culturally resplendent era in the early history of the Rice Institute."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        84.00383861671469,
+        2114.88,
+        1581.2264414985589,
+        2321.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1289><y_0.0414><x_0.8984><y_0.1102><class_Picture>\n\n<x_0.2021><y_0.1523><x_0.7969><y_0.4453><class_Picture>\n\n<x_0.124><y_0.4813>elaborate luncheons by the Mayor and Commissioners at the Municipal Banquet Hall, by Trustee J. S. Rice at the Thalian Club, and by the Institute at the Commons,-all, however, and fortunately so, on successive days. There were afternoon garden parties and receptions,-three of them,-at the Institute, on the lawn of the E. B. Parker home, and at the Country Club. There were concerts by the famous Kneisel Quartette of New York,-an afternoon concert at the Majestic and an evening concert in the Faculty Chamber, the former being open to students;-and a magnificent evening reception at the home of James A. Baker, President of the Board of Trustees, in honor of the distin-guished visitors.<x_0.8965><y_0.6469><class_Text>\n\n<x_0.123><y_0.6641>The culmination of the whole series of social affairs was the elaborately planned trip to Galveston. After Dr. and Mrs. Lovett’s reception at the Country Club on Saturday afternoon, a special train conveyed the Institute’s guests, or those of them who were able to attend, to Galveston, where the much-famed shore-supper took place on the terraces of the Hotel Galvez. The party returned to Houston Sunday in time for the final formal gathering, namely the religious services held at the City Auditorium and conducted by the celebrated Dr. Charles F. Aked of San Francisco.<x_0.8955><y_0.7922><class_Text>\n\n<x_0.124><y_0.8094>So ends the meager chronicle of a short, but socially and culturally resplendent era in the early history of the Rice Institute.<x_0.8945><y_0.843><class_Text>\n\n<x_0.126><y_0.8812><x_0.8936><y_0.9672><class_Picture>",
+  "elapsed_sec": 3.1681436896324158,
+  "image_size": [
+    1627,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 46,
+  "render_size": [
+    1627,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

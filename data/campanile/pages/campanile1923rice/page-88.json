@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.6952177777777,
+        245.52,
+        1468.7700622222221,
+        746.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        472.6099911111111,
+        834.48,
+        769.6829866666667,
+        896.16
+      ],
+      "text": "FDWIN DALE SHEPHERD Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        470.65941333333336,
+        961.92,
+        773.5841422222221,
+        1021.9200000000001
+      ],
+      "text": "MERIEL DAY Sherwood Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        474.3655111111111,
+        1085.52,
+        765.976888888889,
+        1147.44
+      ],
+      "text": "ENNIS BURFORD SIGLER Bellville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.7088355555555,
+        1211.2800000000002,
+        771.6335644444445,
+        1273.1999999999998
+      ],
+      "text": "HARVEY WILLIAM SMITH Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        483.92334222222223,
+        1336.8000000000002,
+        756.4190577777777,
+        1398.72
+      ],
+      "text": "LLOYD GREENE SMITH Fort Worth, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        425.0158933333334,
+        1462.5600000000002,
+        813.5709866666667,
+        1522.56
+      ],
+      "text": "DOROTHY CATHERINE SORRELLS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1028.7197155555555,
+        836.16,
+        1251.6707555555554,
+        898.0799999999999
+      ],
+      "text": "WILLIAM SPENCER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.24128,
+        963.84,
+        1284.0503466666667,
+        1023.8399999999999
+      ],
+      "text": "FRED Jacob Stancliff El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        977.41952,
+        1087.44,
+        1306.8721066666665,
+        1145.52
+      ],
+      "text": "Dorothy Adair Stephens Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.7328711111113,
+        1213.1999999999998,
+        1293.6081777777779,
+        1271.28
+      ],
+      "text": "JESSIE Cecelia Stevens Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.2544355555556,
+        1338.7199999999998,
+        1324.037191111111,
+        1396.8
+      ],
+      "text": "CHAUNCEY Walter Stewart Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.7822933333334,
+        1464.48,
+        1295.3636977777778,
+        1520.64
+      ],
+      "text": "Gladys Lilith Stewart Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.54695111111107,
+        1593.8400000000001,
+        1470.7206399999998,
+        2116.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2148><y_0.1023><x_0.8203><y_0.3109><class_Picture>\n\n<x_0.3096><y_0.3477>FDWIN DALE SHEPHERD Houston, Texas<x_0.4619><y_0.3734><class_Caption>\n\n<x_0.3086><y_0.4008>MERIEL DAY Sherwood Houston, Texas<x_0.4639><y_0.4258><class_Caption>\n\n<x_0.3105><y_0.4523>ENNIS BURFORD SIGLER Bellville, Texas<x_0.46><y_0.4781><class_Caption>\n\n<x_0.3076><y_0.5047>HARVEY WILLIAM SMITH Temple, Texas<x_0.4629><y_0.5305><class_Caption>\n\n<x_0.3154><y_0.557>LLOYD GREENE SMITH Fort Worth, Texas<x_0.4551><y_0.5828><class_Caption>\n\n<x_0.2852><y_0.6094>DOROTHY CATHERINE SORRELLS Houston, Texas<x_0.4844><y_0.6344><class_Caption>\n\n<x_0.5947><y_0.3484>WILLIAM SPENCER Houston, Texas<x_0.709><y_0.3742><class_Caption>\n\n<x_0.5801><y_0.4016>FRED Jacob Stancliff El Campo, Texas<x_0.7256><y_0.4266><class_Caption>\n\n<x_0.5684><y_0.4531>Dorothy Adair Stephens Houston, Texas<x_0.7373><y_0.4773><class_Caption>\n\n<x_0.5742><y_0.5055>JESSIE Cecelia Stevens Houston, Texas<x_0.7305><y_0.5297><class_Caption>\n\n<x_0.5596><y_0.5578>CHAUNCEY Walter Stewart Houston, Texas<x_0.7461><y_0.582><class_Caption>\n\n<x_0.5732><y_0.6102>Gladys Lilith Stewart Houston, Texas<x_0.7314><y_0.6336><class_Caption>\n\n<x_0.2178><y_0.6641><x_0.8213><y_0.882><class_Picture>",
+  "elapsed_sec": 1.1682294309139252,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 88,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

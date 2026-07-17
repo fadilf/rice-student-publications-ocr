@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.20959533527696,
+        382.55999999999995,
+        771.6262250728863,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        885.9095510204082,
+        560.64,
+        1066.890654227405,
+        598.08
+      ],
+      "text": "E. HARRISON<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.7377492711373,
+        562.56,
+        1335.4369679300291,
+        600.0
+      ],
+      "text": "J. S. HORNBUCKLE<br> Houston, TX \\(^\\circ\\)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1028.666197084548,
+        701.2800000000001,
+        1207.6970728862973,
+        736.8
+      ],
+      "text": "W. C. HUFFMAN<br> Kingsville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        883.9593236151604,
+        858.72,
+        1068.6458588921284,
+        894.4799999999999
+      ],
+      "text": "M. L. JACKSON<br> Houston, taxes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1142.94952303207,
+        856.8,
+        1344.7980594752187,
+        896.16
+      ],
+      "text": "F. W. JOHNSON<br> El Campo,-Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1038.2223113702623,
+        997.44,
+        1198.140958600583,
+        1033.2
+      ],
+      "text": "R. C. JOHNSON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        883.9593236151604,
+        1155.1200000000001,
+        1064.9404268221574,
+        1190.6399999999999
+      ],
+      "text": "T. JOHNSON De Ridder, La."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1146.8499778425655,
+        1156.8,
+        1323.9306262390671,
+        1192.56
+      ],
+      "text": "C. A. JONES Oe Ridder, La."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1047.7784256559767,
+        1293.8400000000001,
+        1190.5350717201168,
+        1329.36
+      ],
+      "text": "P. JORDAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        883.9593236151604,
+        1451.28,
+        1093.4137469387754,
+        1486.8000000000002
+      ],
+      "text": "A. KAOUGH, JR. Lake Charles, La."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        883.9593236151604,
+        1886.16,
+        1118.1816349854228,
+        1921.9199999999998
+      ],
+      "text": "M. L. KILLINGSWORTH Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1148.8002052478132,
+        1888.08,
+        1333.4867405247812,
+        1923.84
+      ],
+      "text": "G. KING Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1594><x_0.4834><y_0.8758><class_Picture>\n\n<x_0.542><y_0.2336>E. HARRISON<br> Houston, Texas<x_0.6348><y_0.2492><class_Text>\n\n<x_0.666><y_0.2344>J. S. HORNBUCKLE<br> Houston, TX \\(^\\circ\\)<x_0.7725><y_0.25><class_Text>\n\n<x_0.6152><y_0.2922>W. C. HUFFMAN<br> Kingsville, Texas<x_0.707><y_0.307><class_Text>\n\n<x_0.541><y_0.3578>M. L. JACKSON<br> Houston, taxes<x_0.6357><y_0.3727><class_Text>\n\n<x_0.6738><y_0.357>F. W. JOHNSON<br> El Campo,-Texas<x_0.7773><y_0.3734><class_Text>\n\n<x_0.6201><y_0.4156>R. C. JOHNSON Houston, Texas<x_0.7021><y_0.4305><class_Text>\n\n<x_0.541><y_0.4813>T. JOHNSON De Ridder, La.<x_0.6338><y_0.4961><class_Text>\n\n<x_0.6758><y_0.482>C. A. JONES Oe Ridder, La.<x_0.7666><y_0.4969><class_Text>\n\n<x_0.625><y_0.5391>P. JORDAN Houston, Texas<x_0.6982><y_0.5539><class_Text>\n\n<x_0.541><y_0.6047>A. KAOUGH, JR. Lake Charles, La.<x_0.6484><y_0.6195><class_Text>\n\n<x_0.541><y_0.7859>M. L. KILLINGSWORTH Houston, Texas<x_0.6611><y_0.8008><class_Text>\n\n<x_0.6768><y_0.7867>G. KING Houston, Texas<x_0.7715><y_0.8016><class_Text>",
+  "elapsed_sec": 1.0493001341819763,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 109,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

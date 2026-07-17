@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        121.30044024982647,
+        76.8,
+        1618.4112866065232,
+        247.44
+      ],
+      "text": "THE CAMPANILE 1"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        298.3948446911867,
+        264.48,
+        1437.4161243580847,
+        840.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        416.5878062456627,
+        845.52,
+        548.0433443442055,
+        864.48
+      ],
+      "text": "KALB, E. F."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        801.2025260235946,
+        843.84,
+        938.5092008327551,
+        866.16
+      ],
+      "text": "KALB, H. E."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1203.1756180430257,
+        841.92,
+        1305.960586259542,
+        862.56
+      ],
+      "text": "NATHAN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        483.29076474670364,
+        898.0799999999999,
+        1220.3389523941707,
+        1417.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        631.7145993060375,
+        1447.4399999999998,
+        713.6305132546843,
+        1468.0800000000002
+      ],
+      "text": "SOUTH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1018.4747358778625,
+        1445.52,
+        1100.3906498265096,
+        1466.16
+      ],
+      "text": "CLEDE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        300.3452235947259,
+        1483.2,
+        1439.3665032616238,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        441.3576183206107,
+        2056.8,
+        521.3231533657183,
+        2075.52
+      ],
+      "text": "ROLFE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        816.6105193615545,
+        2058.72,
+        913.7393887578072,
+        2077.44
+      ],
+      "text": "BROOKS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1170.7993282442749,
+        2053.2000000000003,
+        1325.0742995142261,
+        2077.44
+      ],
+      "text": "TOMFOHRDE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        115.64434142956279,
+        2100.0,
+        1532.594614850798,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1289><y_0.032>THE CAMPANILE 1<x_0.8965><y_0.1031><class_Title>\n\n<x_0.2197><y_0.1102><x_0.8037><y_0.35><class_Picture>\n\n<x_0.2803><y_0.3523>KALB, E. F.<x_0.3477><y_0.3602><class_Caption>\n\n<x_0.4775><y_0.3516>KALB, H. E.<x_0.5479><y_0.3609><class_Caption>\n\n<x_0.6836><y_0.3508>NATHAN<x_0.7363><y_0.3594><class_Caption>\n\n<x_0.3145><y_0.3742><x_0.6924><y_0.5906><class_Picture>\n\n<x_0.3906><y_0.6031>SOUTH<x_0.4326><y_0.6117><class_Caption>\n\n<x_0.5889><y_0.6023>CLEDE<x_0.6309><y_0.6109><class_Caption>\n\n<x_0.2207><y_0.618><x_0.8047><y_0.8562><class_Picture>\n\n<x_0.293><y_0.857>ROLFE<x_0.334><y_0.8648><class_Caption>\n\n<x_0.4854><y_0.8578>BROOKS<x_0.5352><y_0.8656><class_Caption>\n\n<x_0.667><y_0.8555>TOMFOHRDE<x_0.7461><y_0.8656><class_Caption>\n\n<x_0.126><y_0.875><x_0.8525><y_0.9602><class_Picture>",
+  "elapsed_sec": 1.7699195444583893,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 106,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

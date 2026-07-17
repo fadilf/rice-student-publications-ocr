@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        522.192139941691,
+        1061.28,
+        1066.890654227405,
+        1216.8
+      ],
+      "text": "In Memory of\nPeter Frank Del Barto"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        632.5750110787172,
+        1265.52,
+        939.1507591836735,
+        1304.8799999999999
+      ],
+      "text": "Born July 16, 1897"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        634.525238483965,
+        1325.52,
+        937.3955545189506,
+        1364.8799999999999
+      ],
+      "text": "Died May 23, 1920"
+    }
+  ],
+  "raw_text": "<x_0.3555><y_0.4422>In Memory of\nPeter Frank Del Barto<x_0.6348><y_0.507><class_Caption>\n\n<x_0.4121><y_0.5273>Born July 16, 1897<x_0.5693><y_0.5437><class_Caption>\n\n<x_0.4131><y_0.5523>Died May 23, 1920<x_0.5684><y_0.5687><class_Caption>",
+  "elapsed_sec": 1.2824150621891022,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.57",
+  "page": 265,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

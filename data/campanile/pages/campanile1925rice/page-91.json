@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        430.94991783937456,
+        99.36,
+        926.1065279317696,
+        144.48
+      ],
+      "text": "# **CAPANIE**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        118.52735408670927,
+        279.36,
+        592.8167891968728,
+        335.52000000000004
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        131.78873631840796,
+        384.48,
+        583.2607931769722,
+        455.52
+      ],
+      "text": "DAVENPORT, WILLIAM ROLAND Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.7389395877754,
+        502.56,
+        581.3105899076048,
+        573.84
+      ],
+      "text": "DAVIS, MURRAY HENDRIX, JR. Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.74707036247338,
+        740.64,
+        503.30245913290696,
+        810.0
+      ],
+      "text": "DAVIS, NELDA MAE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        196.53548486140724,
+        858.72,
+        520.4642479033405,
+        930.0
+      ],
+      "text": "EARL, RICHARD HUNT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.7389395877754,
+        1094.8799999999999,
+        548.9372156361052,
+        1164.48
+      ],
+      "text": "ELLIS, SAMUEL DARWIN, Jr. Houston, TX"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        200.43589140014214,
+        1213.1999999999998,
+        514.6136380952381,
+        1284.48
+      ],
+      "text": "EMERY, FANNIE BESS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        160.4567243781095,
+        1456.8,
+        558.4932116560057,
+        1528.0800000000002
+      ],
+      "text": "EWING, WILLIAM MAURICE Lockney, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        78.54818706467663,
+        1574.88,
+        642.1569319118692,
+        1646.1599999999999
+      ],
+      "text": "FITZGERALD, GERALDINE MARGUERITE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        179.3736960909737,
+        1843.2,
+        554.5928051172708,
+        1914.48
+      ],
+      "text": "FLINT, DONALD BARNARD Redding, California"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        246.07064790334042,
+        1961.2800000000002,
+        476.58467434257284,
+        2034.48
+      ],
+      "text": "Freeman, Ida Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        735.57166851457,
+        240.0,
+        1232.6784818763324,
+        2075.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1343.0599869225302,
+        101.28,
+        1527.9392568585645,
+        2231.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.0414># **CAPANIE**<x_0.5518><y_0.0602><class_Caption>\n\n<x_0.1377><y_0.1164><x_0.3809><y_0.1398><class_Picture>\n\n<x_0.1445><y_0.1602>DAVENPORT, WILLIAM ROLAND Houston, Texas<x_0.376><y_0.1898><class_Caption>\n\n<x_0.1455><y_0.2094>DAVIS, MURRAY HENDRIX, JR. Houston, Texas<x_0.375><y_0.2391><class_Caption>\n\n<x_0.1855><y_0.3086>DAVIS, NELDA MAE Houston, Texas<x_0.335><y_0.3375><class_Caption>\n\n<x_0.1777><y_0.3578>EARL, RICHARD HUNT Houston, Texas<x_0.3438><y_0.3875><class_Caption>\n\n<x_0.1455><y_0.4562>ELLIS, SAMUEL DARWIN, Jr. Houston, TX<x_0.3584><y_0.4852><class_Caption>\n\n<x_0.1797><y_0.5055>EMERY, FANNIE BESS Houston, Texas<x_0.3408><y_0.5352><class_Caption>\n\n<x_0.1592><y_0.607>EWING, WILLIAM MAURICE Lockney, Texas<x_0.3633><y_0.6367><class_Caption>\n\n<x_0.1172><y_0.6562>FITZGERALD, GERALDINE MARGUERITE Houston, Texas<x_0.4062><y_0.6859><class_Caption>\n\n<x_0.1689><y_0.768>FLINT, DONALD BARNARD Redding, California<x_0.3613><y_0.7977><class_Caption>\n\n<x_0.2031><y_0.8172>Freeman, Ida Houston, Texas<x_0.3213><y_0.8477><class_Caption>\n\n<x_0.4541><y_0.1><x_0.709><y_0.8648><class_Picture>\n\n<x_0.7656><y_0.0422><x_0.8604><y_0.9297><class_Picture>",
+  "elapsed_sec": 1.6597495377063751,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 91,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

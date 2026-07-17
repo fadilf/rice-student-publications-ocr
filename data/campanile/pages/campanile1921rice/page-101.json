@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        342.2591507331378,
+        468.72,
+        572.8302615835777,
+        521.28
+      ],
+      "text": "JOHNSON, RUBEN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.3303296187683,
+        673.2,
+        553.7135366568915,
+        727.4399999999999
+      ],
+      "text": "JOHNSON, TRESMER De Ridder, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.56377947214077,
+        783.84,
+        660.4160727272728,
+        838.08
+      ],
+      "text": "JONES, AUGUSTUS CHARLES De Ridder, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.1823882697947,
+        1025.52,
+        633.6916715542521,
+        1080.0
+      ],
+      "text": "KENNEDY, ALSTON RANKIN Sabinal, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.72981818181813,
+        1138.08,
+        654.7590826979473,
+        1192.56
+      ],
+      "text": "KILLINGSWORTH, MARY L Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.93800586510264,
+        1370.64,
+        521.3321454545455,
+        1421.28
+      ],
+      "text": "KING, LOYD ALLEN Idabel, Oklahoma"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        384.19890439882704,
+        1470.0,
+        662.3667589442815,
+        1520.64
+      ],
+      "text": "KING, RUBY GORDON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        269.88869208211145,
+        1816.8,
+        523.2828316715543,
+        1869.3600000000001
+      ],
+      "text": "KINGSLAND, ALINE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        439.4033243401759,
+        1912.5600000000002,
+        666.0730627565982,
+        1966.8
+      ],
+      "text": "KING, GEANE Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        690.84677771261,
+        315.12,
+        1441.4708340175953,
+        2079.3599999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2656><y_0.1953>JOHNSON, RUBEN Houston, Texas<x_0.3838><y_0.2172><class_Text>\n\n<x_0.2236><y_0.2805>JOHNSON, TRESMER De Ridder, Louisiana<x_0.374><y_0.3031><class_Text>\n\n<x_0.2432><y_0.3266>JONES, AUGUSTUS CHARLES De Ridder, Louisiana<x_0.4287><y_0.3492><class_Text>\n\n<x_0.2266><y_0.4273>KENNEDY, ALSTON RANKIN Sabinal, Texas<x_0.415><y_0.45><class_Text>\n\n<x_0.252><y_0.4742>KILLINGSWORTH, MARY L Houston, Texas<x_0.4258><y_0.4969><class_Text>\n\n<x_0.2275><y_0.5711>KING, LOYD ALLEN Idabel, Oklahoma<x_0.3574><y_0.5922><class_Text>\n\n<x_0.2871><y_0.6125>KING, RUBY GORDON Houston, Texas<x_0.4297><y_0.6336><class_Text>\n\n<x_0.2285><y_0.757>KINGSLAND, ALINE Houston, Texas<x_0.3584><y_0.7789><class_Text>\n\n<x_0.3154><y_0.7969>KING, GEANE Houston, Texas<x_0.4316><y_0.8195><class_Text>\n\n<x_0.4443><y_0.1313><x_0.8291><y_0.8664><class_Picture>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 101,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

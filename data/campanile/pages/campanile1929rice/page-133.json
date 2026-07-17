@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        170.9166462167689,
+        226.8,
+        1390.2758827539194,
+        1929.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        412.8375187457396,
+        1976.16,
+        1134.8932842535787,
+        2038.08
+      ],
+      "text": "THE CAMPUS"
+    }
+  ],
+  "raw_text": "<x_0.1465><y_0.0945><x_0.7715><y_0.8039><class_Picture>\n\n<x_0.2705><y_0.8234>THE CAMPUS<x_0.6406><y_0.8492><class_Title>",
+  "elapsed_sec": 1.8469062745571136,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 133,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        633.7276981132076,
+        253.2,
+        961.5043018867926,
+        1552.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        260.29649595687334,
+        1758.72,
+        1359.7138544474392,
+        1816.8
+      ],
+      "text": "HUGHES TOOL COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        639.3857466307278,
+        1903.2,
+        974.7714501347708,
+        1931.28
+      ],
+      "text": "300 HUGHES STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        580.464,
+        1991.28,
+        1020.4260485175201,
+        2034.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.3789><y_0.1055><x_0.5469><y_0.6469><class_Picture>\n\n<x_0.1875><y_0.7328>HUGHES TOOL COMPANY<x_0.751><y_0.757><class_Title>\n\n<x_0.3818><y_0.793>300 HUGHES STREET<x_0.5537><y_0.8047><class_Text>\n\n<x_0.3516><y_0.8297>HOUSTON, TEXAS<x_0.5771><y_0.8477><class_Text>",
+  "elapsed_sec": 1.0293377935886383,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 333,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

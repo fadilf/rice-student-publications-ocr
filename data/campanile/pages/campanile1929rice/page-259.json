@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.90720668058452,
+        277.44,
+        1290.8811969380656,
+        810.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        536.3614140570634,
+        840.0,
+        871.5734613778704,
+        873.8399999999999
+      ],
+      "text": "_Barr poses for a picture_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.95603061934584,
+        926.1600000000001,
+        1288.9300208768268,
+        1441.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        519.1910647181629,
+        1471.9199999999998,
+        903.9629839944329,
+        1505.52
+      ],
+      "text": "_Appell hits a long backhand_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        124.66326513569938,
+        1548.72,
+        1286.978844815588,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        603.0916353514266,
+        2083.2,
+        810.6967682672234,
+        2109.36
+      ],
+      "text": "_Sloan in action_"
+    }
+  ],
+  "raw_text": "<x_0.1309><y_0.1156><x_0.7295><y_0.3375><class_Picture>\n\n<x_0.3428><y_0.35>_Barr poses for a picture_<x_0.5146><y_0.3641><class_Caption>\n\n<x_0.1299><y_0.3859><x_0.7285><y_0.6008><class_Picture>\n\n<x_0.334><y_0.6133>_Appell hits a long backhand_<x_0.5312><y_0.6273><class_Caption>\n\n<x_0.1318><y_0.6453><x_0.7275><y_0.8562><class_Picture>\n\n<x_0.377><y_0.868>_Sloan in action_<x_0.4834><y_0.8789><class_Caption>",
+  "elapsed_sec": 2.289494812488556,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 259,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

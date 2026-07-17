@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        153.74806816632582,
+        296.15999999999997,
+        538.6753919563736,
+        371.28000000000003
+      ],
+      "text": "ARNOLD BARTEL FRANZEN _Collegeport_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        155.69904294478528,
+        414.47999999999996,
+        553.8929952283572,
+        450.0
+      ],
+      "text": "Candidate for B.A. Degree."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.74806816632582,
+        644.88,
+        549.9910456714383,
+        718.08
+      ],
+      "text": "DOROTHY HELEN FRANZEN <br>\n_Collegeport_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.74806816632582,
+        761.28,
+        551.9420204498977,
+        796.8000000000001
+      ],
+      "text": "Candidate for B. A. Degree."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.74806816632582,
+        991.92,
+        490.8765098841173,
+        1064.8799999999999
+      ],
+      "text": "MABEL CREDE FRAZER _Alief_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.74806816632582,
+        1110.0,
+        553.8929952283572,
+        1143.8400000000001
+      ],
+      "text": "Candidate for B.a. Degree."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.74806816632582,
+        1333.2,
+        555.8439700068167,
+        1398.72
+      ],
+      "text": "LORENE MARTHA GAMMILL _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.74806816632582,
+        1449.36,
+        860.5862304021813,
+        1516.8
+      ],
+      "text": "Candidate for B. a. Degree; Y. W.C.A. '25-'26; Cranmer Club '26-'29."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        155.69904294478528,
+        1685.52,
+        534.7734423994548,
+        1753.2
+      ],
+      "text": "JOHN EMMANUEL GEORCE _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        155.69904294478528,
+        1803.8400000000001,
+        555.8439700068167,
+        1837.4399999999998
+      ],
+      "text": "Candidate for B. al. Degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        940.5761963190184,
+        258.72,
+        1327.4544948875255,
+        2043.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1377><y_0.1234>ARNOLD BARTEL FRANZEN _Collegeport_<x_0.335><y_0.1547><class_Text>\n\n<x_0.1387><y_0.1727>Candidate for B.A. Degree.<x_0.3428><y_0.1875><class_Text>\n\n<x_0.1377><y_0.2687>DOROTHY HELEN FRANZEN <br>\n_Collegeport_<x_0.3408><y_0.2992><class_Text>\n\n<x_0.1377><y_0.3172>Candidate for B. A. Degree.<x_0.3418><y_0.332><class_Text>\n\n<x_0.1377><y_0.4133>MABEL CREDE FRAZER _Alief_<x_0.3105><y_0.4437><class_Text>\n\n<x_0.1377><y_0.4625>Candidate for B.a. Degree.<x_0.3428><y_0.4766><class_Text>\n\n<x_0.1377><y_0.5555>LORENE MARTHA GAMMILL _Houston_<x_0.3438><y_0.5828><class_Text>\n\n<x_0.1377><y_0.6039>Candidate for B. a. Degree; Y. W.C.A. '25-'26; Cranmer Club '26-'29.<x_0.5><y_0.632><class_Text>\n\n<x_0.1387><y_0.7023>JOHN EMMANUEL GEORCE _Houston_<x_0.333><y_0.7305><class_Text>\n\n<x_0.1387><y_0.7516>Candidate for B. al. Degree.<x_0.3438><y_0.7656><class_Text>\n\n<x_0.541><y_0.1078><x_0.7393><y_0.8516><class_Picture>",
+  "elapsed_sec": 2.2040881514549255,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 65,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

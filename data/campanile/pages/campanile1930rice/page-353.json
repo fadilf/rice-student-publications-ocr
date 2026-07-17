@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        182.84777931034483,
+        202.56,
+        876.3915034482759,
+        1190.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        929.6509793103448,
+        247.44,
+        1522.1382620689656,
+        742.5600000000001
+      ],
+      "text": "N Many of Houston's Most Pala-tial Homes One Finds the Quality-mark of Stowers' Furniture and the Genius of Stowers' Decorators Port-trayed in Luxurious Appoint-ments That Royalty. Doubless, Would Envy!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        996.3716413793103,
+        1006.8,
+        1459.3193931034482,
+        1110.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        998.3225379310345,
+        1117.44,
+        1455.6126896551725,
+        1153.2
+      ],
+      "text": "\"29 Years\" Dependable Service\""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        259.1278344827586,
+        1329.36,
+        1442.1515034482761,
+        1425.12
+      ],
+      "text": "Perfecto Cleaning & Dye Works"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        489.72380689655176,
+        1488.7199999999998,
+        1211.7506206896553,
+        1545.1200000000001
+      ],
+      "text": "_20 Years’ Satisfactory Service_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        259.1278344827586,
+        1604.8799999999999,
+        584.9275586206896,
+        1629.36
+      ],
+      "text": "FANNIN and TUAM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1074.6025931034483,
+        1606.8,
+        1440.3956965517239,
+        1631.28
+      ],
+      "text": "PHONE FAIRFAX 5331"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        668.6210206896551,
+        1811.2800000000002,
+        1026.805627586207,
+        2054.88
+      ],
+      "text": "The cover for this annual was created by The DAVID J. MOLLOY CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        666.8652137931034,
+        2053.2000000000003,
+        1025.0498206896552,
+        2103.84
+      ],
+      "text": "2857 N. Western Avenue Chicago, Illinois"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        884.0,
+        2105.52,
+        1023.098924137931,
+        2199.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1406><y_0.0844><x_0.4961><y_0.4961><class_Picture>\n\n<x_0.5234><y_0.1031>N Many of Houston's Most Pala-tial Homes One Finds the Quality-mark of Stowers' Furniture and the Genius of Stowers' Decorators Port-trayed in Luxurious Appoint-ments That Royalty. Doubless, Would Envy!<x_0.8271><y_0.3094><class_Caption>\n\n<x_0.5576><y_0.4195><x_0.7949><y_0.4625><class_Picture>\n\n<x_0.5586><y_0.4656>\"29 Years\" Dependable Service\"<x_0.793><y_0.4805><class_Caption>\n\n<x_0.1797><y_0.5539>Perfecto Cleaning & Dye Works<x_0.7861><y_0.5938><class_Title>\n\n<x_0.2979><y_0.6203>_20 Years’ Satisfactory Service_<x_0.668><y_0.6438><class_Text>\n\n<x_0.1797><y_0.6687>FANNIN and TUAM<x_0.3467><y_0.6789><class_Caption>\n\n<x_0.5977><y_0.6695>PHONE FAIRFAX 5331<x_0.7852><y_0.6797><class_Caption>\n\n<x_0.3896><y_0.7547>The cover for this annual was created by The DAVID J. MOLLOY CO.<x_0.5732><y_0.8562><class_Caption>\n\n<x_0.3887><y_0.8555>2857 N. Western Avenue Chicago, Illinois<x_0.5723><y_0.8766><class_Caption>\n\n<x_0.5><y_0.8773><x_0.5713><y_0.9164><class_Picture>",
+  "elapsed_sec": 1.5634450912475586,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 353,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

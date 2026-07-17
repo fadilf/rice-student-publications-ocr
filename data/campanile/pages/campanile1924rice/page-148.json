@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.5575937277263,
+        320.64,
+        745.0454739843193,
+        990.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        899.3710962223806,
+        313.2,
+        1333.6679800427657,
+        427.44
+      ],
+      "text": "The Third Biennial Engineering Show"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        779.1883107626514,
+        455.52,
+        1455.6066828225232,
+        905.5200000000001
+      ],
+      "text": "When Miss Adelyn Bushnell, leading lady at the Palace Theater and first official visitor at the Rice Engineering Show, donned over- alls and inspected the exhibits, she set an example that was followed by 15,000 people on Friday and Saturday, April 18 and 19. Everyone enjoyed the show; some were really instructed, some were merely entertained but all went away with a better idea of what Rice had to offer its students. And that’s what the Engineers had set out to demonstrate."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        777.432393442623,
+        914.88,
+        1457.5577020669994,
+        1025.52
+      ],
+      "text": "It required all the engineers and a large corps of academic students to demonstrate the"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.99759942979335,
+        1031.28,
+        1459.5087213114755,
+        1186.8
+      ],
+      "text": "to guide the throngs of visitors. Traffic Manager Darnall with the assistance of a detachment of traffic police prevented any congestion, altho 3,000 cars parked on the campus Saturday. The high school athletes attending the track meet were among the visitors."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        257.29066286528865,
+        1241.28,
+        1453.655663578047,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1336><x_0.46><y_0.4125><class_Picture>\n\n<x_0.5391><y_0.1305>The Third Biennial Engineering Show<x_0.7617><y_0.1781><class_Section-header>\n\n<x_0.4775><y_0.1898>When Miss Adelyn Bushnell, leading lady at the Palace Theater and first official visitor at the Rice Engineering Show, donned over- alls and inspected the exhibits, she set an example that was followed by 15,000 people on Friday and Saturday, April 18 and 19. Everyone enjoyed the show; some were really instructed, some were merely entertained but all went away with a better idea of what Rice had to offer its students. And that’s what the Engineers had set out to demonstrate.<x_0.8242><y_0.3773><class_Text>\n\n<x_0.4766><y_0.3812>It required all the engineers and a large corps of academic students to demonstrate the<x_0.8252><y_0.4273><class_Text>\n\n<x_0.2119><y_0.4297>to guide the throngs of visitors. Traffic Manager Darnall with the assistance of a detachment of traffic police prevented any congestion, altho 3,000 cars parked on the campus Saturday. The high school athletes attending the track meet were among the visitors.<x_0.8262><y_0.4945><class_Text>\n\n<x_0.21><y_0.5172><x_0.8232><y_0.843><class_Picture>",
+  "elapsed_sec": 1.5841094553470612,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 148,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

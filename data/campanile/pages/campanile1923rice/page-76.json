@@ -1,0 +1,160 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        546.8319101123594,
+        650.64,
+        1215.3920539325843,
+        723.8399999999999
+      ],
+      "text": "_Sophomore Class Officers_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        771.700593258427,
+        862.56,
+        992.6686921348314,
+        888.72
+      ],
+      "text": "FIRST TERM"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        493.5889348314606,
+        935.52,
+        1274.4859056179776,
+        965.52
+      ],
+      "text": "J. B. SIGLER.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        495.5392269662921,
+        986.16,
+        1274.4859056179776,
+        1014.48
+      ],
+      "text": "GLADYS STEWART.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        495.5392269662921,
+        1038.72,
+        1274.4859056179776,
+        1074.48
+      ],
+      "text": "GEORGE R. DEPOYSTER.....Secretary Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        750.6374382022473,
+        1207.44,
+        1013.536817977528,
+        1233.84
+      ],
+      "text": "SECOND TERM"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        493.5889348314606,
+        1280.6399999999999,
+        1274.4859056179776,
+        1310.64
+      ],
+      "text": "J. B. SIGLEER.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        495.5392269662921,
+        1331.28,
+        1274.4859056179776,
+        1359.3600000000001
+      ],
+      "text": "LOUIE LEE BERRY.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        495.5392269662921,
+        1383.84,
+        1274.4859056179776,
+        1417.44
+      ],
+      "text": "GEORGE RED.....Secretary Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        760.1938696629212,
+        1552.5600000000002,
+        994.4239550561798,
+        1578.72
+      ],
+      "text": "THIRD TERM"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        497.29448988764045,
+        1625.52,
+        1274.4859056179776,
+        1651.92
+      ],
+      "text": "RALPH EINER.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        497.29448988764045,
+        1676.16,
+        1274.4859056179776,
+        1704.48
+      ],
+      "text": "MARGARET COOPER.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        497.29448988764045,
+        1728.72,
+        1274.4859056179776,
+        1762.5600000000002
+      ],
+      "text": "WILLIAM SPENCER.....Secretary Treaser"
+    }
+  ],
+  "raw_text": "<x_0.3525><y_0.2711>_Sophomore Class Officers_<x_0.6953><y_0.3016><class_Section-header>\n\n<x_0.4678><y_0.3594>FIRST TERM<x_0.5811><y_0.3703><class_Section-header>\n\n<x_0.3252><y_0.3898>J. B. SIGLER.....President<x_0.7256><y_0.4023><class_List-item>\n\n<x_0.3262><y_0.4109>GLADYS STEWART.....Vice President<x_0.7256><y_0.4227><class_List-item>\n\n<x_0.3262><y_0.4328>GEORGE R. DEPOYSTER.....Secretary Treasurer<x_0.7256><y_0.4477><class_List-item>\n\n<x_0.457><y_0.5031>SECOND TERM<x_0.5918><y_0.5141><class_Section-header>\n\n<x_0.3252><y_0.5336>J. B. SIGLEER.....President<x_0.7256><y_0.5461><class_List-item>\n\n<x_0.3262><y_0.5547>LOUIE LEE BERRY.....Vice President<x_0.7256><y_0.5664><class_List-item>\n\n<x_0.3262><y_0.5766>GEORGE RED.....Secretary Treasurer<x_0.7256><y_0.5906><class_List-item>\n\n<x_0.4619><y_0.6469>THIRD TERM<x_0.582><y_0.6578><class_Section-header>\n\n<x_0.3271><y_0.6773>RALPH EINER.....President<x_0.7256><y_0.6883><class_List-item>\n\n<x_0.3271><y_0.6984>MARGARET COOPER.....Vice President<x_0.7256><y_0.7102><class_List-item>\n\n<x_0.3271><y_0.7203>WILLIAM SPENCER.....Secretary Treaser<x_0.7256><y_0.7344><class_List-item>",
+  "elapsed_sec": 5.150642156600952,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 76,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.73",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

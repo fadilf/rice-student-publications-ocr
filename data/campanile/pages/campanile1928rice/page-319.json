@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        626.8104,
+        575.52,
+        952.6035428571428,
+        631.92
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.47291428571427,
+        858.72,
+        1362.0884571428574,
+        1098.72
+      ],
+      "text": "HOUSTON GULF GAS COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        666.8029714285714,
+        1276.8000000000002,
+        905.0026285714285,
+        1591.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3838><y_0.2398>Compliments of<x_0.5508><y_0.2633><class_Caption>\n\n<x_0.1709><y_0.3578>HOUSTON GULF GAS COMPANY<x_0.7607><y_0.4578><class_Caption>\n\n<x_0.4043><y_0.532><x_0.5264><y_0.6633><class_Picture>",
+  "elapsed_sec": 1.712572991847992,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.66",
+  "page": 319,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

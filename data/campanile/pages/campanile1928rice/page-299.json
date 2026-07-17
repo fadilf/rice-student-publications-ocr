@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        344.9115428571429,
+        433.2,
+        1249.7190857142857,
+        513.84
+      ],
+      "text": "HENKE & PILLOT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        643.9779428571428,
+        549.36,
+        941.0934857142857,
+        583.1999999999999
+      ],
+      "text": "(INCORPORATED)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        626.8104,
+        864.48,
+        952.6035428571428,
+        973.2
+      ],
+      "text": "Grocers"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        607.692,
+        1001.2800000000001,
+        969.7710857142857,
+        1021.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        558.1402285714286,
+        1303.2,
+        1019.3228571428571,
+        1466.16
+      ],
+      "text": "302 to 310 Milam Street\n2806 to 2816 Travis Street\n3000 Washington Avenue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.67474285714286,
+        1743.8400000000001,
+        1280.347542857143,
+        1933.2
+      ],
+      "text": "\"Where you get the Most of\nthe Best for the Price\""
+    }
+  ],
+  "raw_text": "<x_0.2393><y_0.1805>HENKE & PILLOT<x_0.7031><y_0.2141><class_Text>\n\n<x_0.3926><y_0.2289>(INCORPORATED)<x_0.5449><y_0.243><class_Caption>\n\n<x_0.3838><y_0.3602>Grocers<x_0.5508><y_0.4055><class_Text>\n\n<x_0.374><y_0.4172><x_0.5596><y_0.4258><class_Picture>\n\n<x_0.3486><y_0.543>302 to 310 Milam Street\n2806 to 2816 Travis Street\n3000 Washington Avenue<x_0.585><y_0.6109><class_Text>\n\n<x_0.2197><y_0.7266>\"Where you get the Most of\nthe Best for the Price\"<x_0.7188><y_0.8055><class_Text>",
+  "elapsed_sec": 1.9819980561733246,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 299,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

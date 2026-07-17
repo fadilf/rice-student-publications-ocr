@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        461.7474093249827,
+        343.2,
+        1097.843311343076,
+        414.47999999999996
+      ],
+      "text": "_Saturday Night Dances_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        189.3298816979819,
+        442.56,
+        1368.1158190675017,
+        631.92
+      ],
+      "text": "With little in the way of diversion offered by Houston theaters or other places of amusements, the Saturday night dance proved a welcome institution and addition to Rice's social season. With music by the Joy Spreaders, and held in the Autry House, which provides an excellent floor, they were well worth the trouble of coming out for."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        526.4880100208768,
+        693.84,
+        1021.5976038970075,
+        750.0
+      ],
+      "text": "_Slime Barn Dance_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        191.2798997912317,
+        794.88,
+        1370.0658371607515,
+        1136.16
+      ],
+      "text": "This dance came as near to the old-fashioned country 'break-down' as it was possible for the slimes to make it. There were no elaborate decorations, although color was added by the hay in the corners and a few farm implements placed at random. There were no wonderful or outlandish costumes, everyone came in his old clothes or dressed up according to his idea of what a hick looked like. Charlie Dixon and his bunch of farm hands were at their best, and the confetti and serpentine made things even more informal, if that were possible. There were the usual 'cut-ups' that grace any dance, country or not, and no one could have had a sad time if he tried."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        191.2798997912317,
+        1153.2,
+        1364.410784690327,
+        1258.08
+      ],
+      "text": "Along towards eleven o'clock weiners, buns, and soda pop were served. No one was ready to go home when it was time to quit except, maybe, the musicians."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        195.17993597773142,
+        1320.0,
+        1360.5107485038275,
+        2019.3600000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.143>_Saturday Night Dances_<x_0.6309><y_0.1727><class_Section-header>\n\n<x_0.165><y_0.1844>With little in the way of diversion offered by Houston theaters or other places of amusements, the Saturday night dance proved a welcome institution and addition to Rice's social season. With music by the Joy Spreaders, and held in the Autry House, which provides an excellent floor, they were well worth the trouble of coming out for.<x_0.7695><y_0.2633><class_Text>\n\n<x_0.3379><y_0.2891>_Slime Barn Dance_<x_0.5918><y_0.3125><class_Section-header>\n\n<x_0.166><y_0.3312>This dance came as near to the old-fashioned country 'break-down' as it was possible for the slimes to make it. There were no elaborate decorations, although color was added by the hay in the corners and a few farm implements placed at random. There were no wonderful or outlandish costumes, everyone came in his old clothes or dressed up according to his idea of what a hick looked like. Charlie Dixon and his bunch of farm hands were at their best, and the confetti and serpentine made things even more informal, if that were possible. There were the usual 'cut-ups' that grace any dance, country or not, and no one could have had a sad time if he tried.<x_0.7705><y_0.4734><class_Text>\n\n<x_0.166><y_0.4805>Along towards eleven o'clock weiners, buns, and soda pop were served. No one was ready to go home when it was time to quit except, maybe, the musicians.<x_0.7676><y_0.5242><class_Text>\n\n<x_0.168><y_0.55><x_0.7656><y_0.8414><class_Picture>",
+  "elapsed_sec": 1.546256273984909,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 177,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

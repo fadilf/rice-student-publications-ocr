@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.0185548924358,
+        202.56,
+        1469.7924141568353,
+        926.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.36245607217205,
+        1031.28,
+        1492.611847328244,
+        1327.44
+      ],
+      "text": "DELLA VALLE: Della Valle blasted the hopes of more forwards last year than any other guard in the state. His guarding was a big factor in the season's success, and he kept the ball away from the opponents' goal. To see him go into mixup after mixup and come out every time with the ball in his possession, was worth going far to sec, and he absolutely refused to get knocked out."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        862.249385704372,
+        1351.92,
+        896.5760544066619,
+        1383.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.0681759888966,
+        1464.48,
+        1494.5622262317831,
+        1760.64
+      ],
+      "text": "KINGSLAND: Kingsland was variously referred to as \"the husky center,\" \"the stocky center,\" etc., by misguided sporting writers but they all agreed in calling him a star center. He was as quiet and meek a freshman as any sophomore would want and an ideal player from the referee's point of view. However, his work speaks for itself and his remarkable eye for the basket made him a big factor in the teams' scoring ability."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        864.1997646079112,
+        1835.52,
+        898.3313954198472,
+        1867.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.96893379597503,
+        1948.08,
+        1496.5126051353227,
+        2242.56
+      ],
+      "text": "DARLING: Darling was the smallest member of the team but at the same time one of the most valuable. His lack of size was made up for by his speed and aggressiveness. He will be remembered especially for his brilliant play in the rally which won the third A. & M. game. Both Darling and Kingsland are freshman, and they will be stars in basketball at Rice for several years to come."
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.0844><x_0.8203><y_0.3859><class_Picture>\n\n<x_0.2002><y_0.4297>DELLA VALLE: Della Valle blasted the hopes of more forwards last year than any other guard in the state. His guarding was a big factor in the season's success, and he kept the ball away from the opponents' goal. To see him go into mixup after mixup and come out every time with the ball in his possession, was worth going far to sec, and he absolutely refused to get knocked out.<x_0.832><y_0.5531><class_Text>\n\n<x_0.5088><y_0.5633><x_0.5264><y_0.5766><class_Picture>\n\n<x_0.2021><y_0.6102>KINGSLAND: Kingsland was variously referred to as \"the husky center,\" \"the stocky center,\" etc., by misguided sporting writers but they all agreed in calling him a star center. He was as quiet and meek a freshman as any sophomore would want and an ideal player from the referee's point of view. However, his work speaks for itself and his remarkable eye for the basket made him a big factor in the teams' scoring ability.<x_0.833><y_0.7336><class_Text>\n\n<x_0.5098><y_0.7648><x_0.5273><y_0.7781><class_Picture>\n\n<x_0.2041><y_0.8117>DARLING: Darling was the smallest member of the team but at the same time one of the most valuable. His lack of size was made up for by his speed and aggressiveness. He will be remembered especially for his brilliant play in the rally which won the third A. & M. game. Both Darling and Kingsland are freshman, and they will be stars in basketball at Rice for several years to come.<x_0.834><y_0.9344><class_Text>",
+  "elapsed_sec": 2.429466962814331,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 138,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

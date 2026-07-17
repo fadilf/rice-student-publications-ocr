@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.5214202247191,
+        376.8,
+        1232.5546247191012,
+        1758.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        499.24478202247184,
+        1897.4399999999998,
+        1003.9803865168539,
+        1996.8
+      ],
+      "text": "Anita Stewart"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.157><x_0.7041><y_0.7328><class_Picture>\n\n<x_0.3281><y_0.7906>Anita Stewart<x_0.5869><y_0.832><class_Caption>",
+  "elapsed_sec": 0.8142364621162415,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 233,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

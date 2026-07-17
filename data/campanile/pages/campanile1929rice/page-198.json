@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        995.4731412665274,
+        170.64,
+        1035.4722505219206,
+        236.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        435.2904940848991,
+        290.64,
+        1599.5572498260265,
+        886.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        622.0180431454419,
+        924.48,
+        845.0374669450244,
+        954.48
+      ],
+      "text": "TOM E. DALEY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1115.4704690327071,
+        926.1600000000001,
+        1435.6584606819765,
+        952.56
+      ],
+      "text": "LAWRENCE HAMILTON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        822.2087070285316,
+        1102.56,
+        1203.273391788448,
+        1128.72
+      ],
+      "text": "THE 1929 CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        618.3108086290883,
+        1160.6399999999999,
+        1407.1712901878916,
+        1586.16
+      ],
+      "text": "Perhaps you'll like this Campanile. It has been very delightful to the staff. Every staff, of course, wishes to create an annual that is entirely new and different in every respect. We didn't. That would be impossible, because annuals, after all, must be composed of certain unvariable elements. Some early editor discovered the ideal plan for the Campanile-a plan that is the Campanile-and naturally we did not attempt to change that which we considered close to perfection. Some day an enterprising editor may change that plan, still we wonder if he, or she, can improve upon it."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        616.3596325678496,
+        1591.92,
+        1401.3177620041754,
+        1820.64
+      ],
+      "text": "There is nothing heavy or ponderous about this volume. The gay, lyrical art work does not carry any hidden meaning. It is purely decorative. Its charm alone explains it-if you desire an explanation-be- cause there is no definite theme or continuous thread of narrative through it."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        614.408456506611,
+        1826.16,
+        1397.6105274878219,
+        1938.7199999999998
+      ],
+      "text": "If we have, in any single instance in this book, caught just one fleeting mood or emotion you, yourself, have felt this past year-then we are happy."
+    }
+  ],
+  "raw_text": "<x_0.5781><y_0.0711><x_0.5986><y_0.0984><class_Picture>\n\n<x_0.291><y_0.1211><x_0.8877><y_0.3695><class_Picture>\n\n<x_0.3867><y_0.3852>TOM E. DALEY<x_0.501><y_0.3977><class_Caption>\n\n<x_0.6396><y_0.3859>LAWRENCE HAMILTON<x_0.8037><y_0.3969><class_Caption>\n\n<x_0.4893><y_0.4594>THE 1929 CAMPANILE<x_0.6846><y_0.4703><class_Section-header>\n\n<x_0.3848><y_0.4836>Perhaps you'll like this Campanile. It has been very delightful to the staff. Every staff, of course, wishes to create an annual that is entirely new and different in every respect. We didn't. That would be impossible, because annuals, after all, must be composed of certain unvariable elements. Some early editor discovered the ideal plan for the Campanile-a plan that is the Campanile-and naturally we did not attempt to change that which we considered close to perfection. Some day an enterprising editor may change that plan, still we wonder if he, or she, can improve upon it.<x_0.7891><y_0.6609><class_Text>\n\n<x_0.3838><y_0.6633>There is nothing heavy or ponderous about this volume. The gay, lyrical art work does not carry any hidden meaning. It is purely decorative. Its charm alone explains it-if you desire an explanation-be- cause there is no definite theme or continuous thread of narrative through it.<x_0.7861><y_0.7586><class_Text>\n\n<x_0.3828><y_0.7609>If we have, in any single instance in this book, caught just one fleeting mood or emotion you, yourself, have felt this past year-then we are happy.<x_0.7842><y_0.8078><class_Text>",
+  "elapsed_sec": 2.181452691555023,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 198,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

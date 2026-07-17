@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        260.0482648122392,
+        326.15999999999997,
+        1553.7406865090404,
+        1629.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        450.4635571627261,
+        1756.8,
+        1367.0322492350485,
+        1833.84
+      ],
+      "text": "R. B. BOWEN & CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        621.9543788595271,
+        1897.4399999999998,
+        1185.981643393602,
+        1951.92
+      ],
+      "text": "_Bonds and Insurance_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        568.6927243393602,
+        2034.48,
+        1239.243297913769,
+        2077.44
+      ],
+      "text": "1102 Second National Bank Building"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        261.80414353268424,
+        2135.52,
+        1549.8387337969402,
+        2178.7200000000003
+      ],
+      "text": "Phone Preston 7208 Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1359><x_0.8643><y_0.6789><class_Picture>\n\n<x_0.2988><y_0.732>R. B. BOWEN & CO.<x_0.7686><y_0.7641><class_Caption>\n\n<x_0.3867><y_0.7906>_Bonds and Insurance_<x_0.6758><y_0.8133><class_Caption>\n\n<x_0.3594><y_0.8477>1102 Second National Bank Building<x_0.7031><y_0.8656><class_Caption>\n\n<x_0.2021><y_0.8898>Phone Preston 7208 Houston, Texas<x_0.8623><y_0.9078><class_Page-footer>",
+  "elapsed_sec": 1.7030484974384308,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 350,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

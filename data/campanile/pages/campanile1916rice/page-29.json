@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        21.62824386825509,
+        76.8,
+        1507.7906051857042,
+        243.84
+      ],
+      "text": "THE CAMPANLE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.99756916608268,
+        354.48,
+        1389.568710861948,
+        1964.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        448.475611492642,
+        1989.36,
+        1016.1748070077084,
+        2006.1599999999999
+      ],
+      "text": "THE CLOISTER OF THE PHYSICS LABORATORY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        27.4808128941836,
+        2083.2,
+        1509.546375893483,
+        2281.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.082><y_0.032>THE CAMPANLE<x_0.8438><y_0.1016><class_Title>\n\n<x_0.1396><y_0.1477><x_0.7832><y_0.8187><class_Picture>\n\n<x_0.3008><y_0.8289>THE CLOISTER OF THE PHYSICS LABORATORY<x_0.5918><y_0.8359><class_Caption>\n\n<x_0.085><y_0.868><x_0.8447><y_0.9508><class_Picture>",
+  "elapsed_sec": 0.8490042686462402,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 29,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.74944022268616,
+        170.64,
+        1522.362250243563,
+        1183.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.9595813500348,
+        1237.4399999999998,
+        290.3408189283229,
+        1479.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        305.5509600556715,
+        1239.36,
+        1360.5107485038275,
+        1477.44
+      ],
+      "text": "Dacemanah"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1373.9658733472513,
+        1235.52,
+        1501.4970566457896,
+        1475.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        328.36617174669453,
+        1674.48,
+        1335.7455187195549,
+        2064.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1406><y_0.0711><x_0.8486><y_0.493><class_Picture>\n\n<x_0.1484><y_0.5156><x_0.2168><y_0.6164><class_Picture>\n\n<x_0.2246><y_0.5164>Dacemanah<x_0.7656><y_0.6156><class_Caption>\n\n<x_0.7725><y_0.5148><x_0.8379><y_0.6148><class_Picture>\n\n<x_0.2363><y_0.6977><x_0.7529><y_0.8602><class_Picture>",
+  "elapsed_sec": 1.0431877374649048,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 383,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

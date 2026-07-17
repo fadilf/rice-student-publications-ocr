@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        220.03766507177033,
+        270.0,
+        1387.6799999999998,
+        832.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        835.2638468899521,
+        1005.12,
+        1389.6306220095694,
+        1374.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        1441.92,
+        1393.336803827751,
+        2025.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.228019138756,
+        1021.9200000000001,
+        631.4238468899522,
+        1252.5600000000002
+      ],
+      "text": "Daily pep meetings are held on the campus, but the preseason parade ends with a rally at the Rice Hotel."
+    }
+  ],
+  "raw_text": "<x_0.1729><y_0.1125><x_0.7715><y_0.3469><class_Picture>\n\n<x_0.4883><y_0.4188><x_0.7725><y_0.5727><class_Picture>\n\n<x_0.1748><y_0.6008><x_0.7744><y_0.8438><class_Picture>\n\n<x_0.2217><y_0.4258>Daily pep meetings are held on the campus, but the preseason parade ends with a rally at the Rice Hotel.<x_0.3838><y_0.5219><class_Text>",
+  "elapsed_sec": 0.788967102766037,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 145,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        357.6249325153375,
+        249.36,
+        755.8188847989094,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        835.8088507157464,
+        286.8,
+        1068.1699468302659,
+        356.16
+      ],
+      "text": "OQUILLA SMITH _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        837.759825494206,
+        403.20000000000005,
+        1544.5979877300615,
+        476.15999999999997
+      ],
+      "text": "Candidate for B.A. Degree; May Fete '28-'29; Vice-President Woman's Council '29."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        837.759825494206,
+        721.9200000000001,
+        1186.3990184049082,
+        793.2
+      ],
+      "text": "PHILIP BERTRAM SMITH _Galveston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        837.759825494206,
+        840.0,
+        1546.5489625085208,
+        948.7199999999999
+      ],
+      "text": "Candidate for B. A. Degree; Freshman Football '25; Freshman Basketball '26; Football '26-'27-'28."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        837.759825494206,
+        1151.28,
+        1020.5661622358555,
+        1220.64
+      ],
+      "text": "IDA SOUTH _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        837.759825494206,
+        1267.44,
+        1546.5489625085208,
+        1417.44
+      ],
+      "text": "Candidate for B. .A. Degree; Secretary-Treasurer Girls' Glee Club '29; Vice–President Y.W.C.A. '29; Secretary Los Buhos '28; Writing Club '26- '27."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        835.8088507157464,
+        1597.4399999999998,
+        1207.2744485344242,
+        1668.72
+      ],
+      "text": "JOHN MALCOLM SPRAGUE _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        835.8088507157464,
+        1715.52,
+        1237.9047525562373,
+        1753.2
+      ],
+      "text": "Candidate for B.4. Degree."
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1039><x_0.4463><y_0.8539><class_Picture>\n\n<x_0.4873><y_0.1195>OQUILLA SMITH _Houston_<x_0.6064><y_0.1484><class_Section-header>\n\n<x_0.4883><y_0.168>Candidate for B.A. Degree; May Fete '28-'29; Vice-President Woman's Council '29.<x_0.8506><y_0.1984><class_Text>\n\n<x_0.4883><y_0.3008>PHILIP BERTRAM SMITH _Galveston_<x_0.667><y_0.3305><class_Section-header>\n\n<x_0.4883><y_0.35>Candidate for B. A. Degree; Freshman Football '25; Freshman Basketball '26; Football '26-'27-'28.<x_0.8516><y_0.3953><class_Text>\n\n<x_0.4883><y_0.4797>IDA SOUTH _Houston_<x_0.582><y_0.5086><class_Section-header>\n\n<x_0.4883><y_0.5281>Candidate for B. .A. Degree; Secretary-Treasurer Girls' Glee Club '29; Vice–President Y.W.C.A. '29; Secretary Los Buhos '28; Writing Club '26- '27.<x_0.8516><y_0.5906><class_Text>\n\n<x_0.4873><y_0.6656>JOHN MALCOLM SPRAGUE _Houston_<x_0.6777><y_0.6953><class_Section-header>\n\n<x_0.4873><y_0.7148>Candidate for B.4. Degree.<x_0.6934><y_0.7305><class_Text>",
+  "elapsed_sec": 1.989017516374588,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 84,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

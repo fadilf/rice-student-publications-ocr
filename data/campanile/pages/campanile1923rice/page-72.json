@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        291.73369887640456,
+        258.72,
+        1474.3908494382022,
+        794.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.82022471910113,
+        920.64,
+        783.0122876404495,
+        982.56
+      ],
+      "text": "RODNEY ALBERT SCHMIDT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.274831460674,
+        924.48,
+        1280.141752808989,
+        984.48
+      ],
+      "text": "RAY LYNCH ROUNTREE Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        510.7515056179776,
+        1044.48,
+        741.0810067415731,
+        1104.48
+      ],
+      "text": "ALICE GRAY SEARS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1003.9803865168539,
+        1046.16,
+        1276.436197752809,
+        1106.1599999999999
+      ],
+      "text": "JOHN BRYAN RUSHING Groveton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.9330876404494,
+        1168.0800000000002,
+        777.3564404494383,
+        1230.0
+      ],
+      "text": "RAYBURN CASS SHANER Joplin, Missouri"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.6552449438202,
+        1170.0,
+        1310.5663101123596,
+        1231.9199999999998
+      ],
+      "text": "RAYWARD POWELL ST. JOHN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        522.0631999999999,
+        1291.92,
+        731.719604494382,
+        1351.92
+      ],
+      "text": "W. R. SHULT El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        979.2116764044946,
+        1293.8400000000001,
+        1301.2049078651683,
+        1353.8400000000001
+      ],
+      "text": "DEWITT ARTHUR SANDERS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        737.3754516853933,
+        1428.72,
+        1036.3552359550563,
+        1488.7199999999998
+      ],
+      "text": "CHARLOTTE M. SCHALER Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        299.33983820224717,
+        1604.8799999999999,
+        1468.735002247191,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.1078><x_0.8281><y_0.3312><class_Picture>\n\n<x_0.3125><y_0.3836>RODNEY ALBERT SCHMIDT Houston, Texas<x_0.4736><y_0.4094><class_Caption>\n\n<x_0.585><y_0.3852>RAY LYNCH ROUNTREE Dallas, Texas<x_0.7285><y_0.4102><class_Caption>\n\n<x_0.334><y_0.4352>ALICE GRAY SEARS Houston, Texas<x_0.4521><y_0.4602><class_Caption>\n\n<x_0.5869><y_0.4359>JOHN BRYAN RUSHING Groveton, Texas<x_0.7266><y_0.4609><class_Caption>\n\n<x_0.3223><y_0.4867>RAYBURN CASS SHANER Joplin, Missouri<x_0.4707><y_0.5125><class_Caption>\n\n<x_0.5693><y_0.4875>RAYWARD POWELL ST. JOHN Houston, Texas<x_0.7441><y_0.5133><class_Caption>\n\n<x_0.3398><y_0.5383>W. R. SHULT El Campo, Texas<x_0.4473><y_0.5633><class_Caption>\n\n<x_0.5742><y_0.5391>DEWITT ARTHUR SANDERS Houston, Texas<x_0.7393><y_0.5641><class_Caption>\n\n<x_0.4502><y_0.5953>CHARLOTTE M. SCHALER Houston, Texas<x_0.6035><y_0.6203><class_Caption>\n\n<x_0.2256><y_0.6687><x_0.8252><y_0.8891><class_Picture>",
+  "elapsed_sec": 1.0801096856594086,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 72,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

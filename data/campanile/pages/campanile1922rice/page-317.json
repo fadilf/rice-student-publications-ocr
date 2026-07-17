@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        76.76436630036626,
+        328.08,
+        1389.2397948717949,
+        560.64
+      ],
+      "text": "# Overtisements"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        442.478652014652,
+        1563.84,
+        1076.7735091575091,
+        1646.1599999999999
+      ],
+      "text": "It Plays To Advertise"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        61.55065201465202,
+        2148.72,
+        457.69236630036625,
+        2208.72
+      ],
+      "text": "9/ACM 2014 12.5."
+    }
+  ],
+  "raw_text": "<x_0.1289><y_0.1367># Overtisements<x_0.8018><y_0.2336><class_Title>\n\n<x_0.3164><y_0.6516>It Plays To Advertise<x_0.6416><y_0.6859><class_Caption>\n\n<x_0.1211><y_0.8953>9/ACM 2014 12.5.<x_0.3242><y_0.9203><class_Page-footer>",
+  "elapsed_sec": 1.9810472130775452,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 317,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

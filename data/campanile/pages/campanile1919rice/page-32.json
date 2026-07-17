@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        271.3639276773296,
+        641.28,
+        1427.9027115438107,
+        740.64
+      ],
+      "text": "Radoslav Andre Tsanoff, B.A. (Oberlin), Ph.D (Cornell), of Worcester, Massachusetts; formerly Sage Fellow of Cornell University: Instructor in Philosophy at Clark University; Assistant Professor of Philosophy."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.31490403337966,
+        742.5600000000001,
+        1431.804664255911,
+        871.9200000000001
+      ],
+      "text": "William Ward Watkin, B.Sc. in Arch. (Pennsylvania), M.A.I.M., of Houston, Texas; formerly Scholad in Architecture in the University of Pennsylvania; local representative of Messrs. Cram and Ferguson, the supervising architects of the Institute; Instructor in Architecture at th Rice Institute; Assistant Professor of Architecture."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        275.26588038942975,
+        877.4399999999999,
+        1050.5838842837275,
+        1040.6399999999999
+      ],
+      "text": "Harry Boyer Weiser, M.A. (Ohio State), Ph.D. (Cornell), of Memphis, Tennessee; formerly Assistant Instructor in Chemistry at Cornell University; Assistant Professor of Chemistry in the University of Tennessee; Instructor in Chemistry."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.2168567454798,
+        1046.16,
+        1054.4858369958276,
+        1173.84
+      ],
+      "text": "Arthur Franklin White, B.A.  (Western Reserve), Ph.D, (Harvard), of Cleveland, Ohio; formerly Instructor in English at Northwestern University; Thayer Fellow at Harvard University; Instructor in English."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.9727354659249,
+        1179.36,
+        1052.5348606397774,
+        1340.6399999999999
+      ],
+      "text": "Harold Albert Wilson, F.R.S. (Cambridge), D.Sc. (London), of Montreal, Canada; Fellow of Trinity College, Cambridge University; formerly Professor in King's College, London; Research Professor of Physics in McGill University; Professor of Physics."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.923711821975,
+        1344.48,
+        1056.4368133518778,
+        1539.36
+      ],
+      "text": "Benjamin Mather Woodbridge, Ph.D.  (Harvard),of Austin, Texas; formerly Instructorin Romance Languages at George Washington University; later Instructor in Romance Languages at Colorado College: Adjunct Profes- sor of Romance Languages in the University of Texas; Assistant Professor of Romance Languages."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1140.1336990264258,
+        1543.2,
+        1374.641057023644,
+        1560.0
+      ],
+      "text": "HARRY BOYER WEISER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1073.6054052851182,
+        943.2,
+        1429.8536878998607,
+        1490.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.2672>Radoslav Andre Tsanoff, B.A. (Oberlin), Ph.D (Cornell), of Worcester, Massachusetts; formerly Sage Fellow of Cornell University: Instructor in Philosophy at Clark University; Assistant Professor of Philosophy.<x_0.7998><y_0.3086><class_Text>\n\n<x_0.208><y_0.3094>William Ward Watkin, B.Sc. in Arch. (Pennsylvania), M.A.I.M., of Houston, Texas; formerly Scholad in Architecture in the University of Pennsylvania; local representative of Messrs. Cram and Ferguson, the supervising architects of the Institute; Instructor in Architecture at th Rice Institute; Assistant Professor of Architecture.<x_0.8018><y_0.3633><class_Text>\n\n<x_0.209><y_0.3656>Harry Boyer Weiser, M.A. (Ohio State), Ph.D. (Cornell), of Memphis, Tennessee; formerly Assistant Instructor in Chemistry at Cornell University; Assistant Professor of Chemistry in the University of Tennessee; Instructor in Chemistry.<x_0.6064><y_0.4336><class_Text>\n\n<x_0.21><y_0.4359>Arthur Franklin White, B.A.  (Western Reserve), Ph.D, (Harvard), of Cleveland, Ohio; formerly Instructor in English at Northwestern University; Thayer Fellow at Harvard University; Instructor in English.<x_0.6084><y_0.4891><class_Text>\n\n<x_0.2109><y_0.4914>Harold Albert Wilson, F.R.S. (Cambridge), D.Sc. (London), of Montreal, Canada; Fellow of Trinity College, Cambridge University; formerly Professor in King's College, London; Research Professor of Physics in McGill University; Professor of Physics.<x_0.6074><y_0.5586><class_Text>\n\n<x_0.2119><y_0.5602>Benjamin Mather Woodbridge, Ph.D.  (Harvard),of Austin, Texas; formerly Instructorin Romance Languages at George Washington University; later Instructor in Romance Languages at Colorado College: Adjunct Profes- sor of Romance Languages in the University of Texas; Assistant Professor of Romance Languages.<x_0.6094><y_0.6414><class_Text>\n\n<x_0.6523><y_0.643>HARRY BOYER WEISER<x_0.7725><y_0.65><class_Caption>\n\n<x_0.6182><y_0.393><x_0.8008><y_0.6211><class_Picture>",
+  "elapsed_sec": 4.142522603273392,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.65",
+  "page": 32,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.23137492711373,
+        376.8,
+        617.3632373177842,
+        1055.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1049.7286530612246,
+        1025.52,
+        1461.0316128279883,
+        1445.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.2811475218659,
+        1162.56,
+        1047.7784256559767,
+        1357.44
+      ],
+      "text": "**JARVIS**-At tackle was a sure man, and the opponents soon learned to leave Dud's side of the line alone when interested in gaining ground. Playing his third year for the Owls, his experience and head work strengthened the team greatly, and he promises to be the bulwark of the defense in the season of '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.23137492711373,
+        1436.16,
+        687.7664466472304,
+        2081.2799999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        724.0406763848397,
+        605.5200000000001,
+        1466.687272303207,
+        866.16
+      ],
+      "text": "HEATH-At fullback bucked the line with regularity and rolled the ball down the field without trouble. His punt- ing foot was the saving of the team when it got in the shadow of the goal posts, and many times it has pre- vented sure scores. With two years of football to his credit, Heath left us in the fall of '19 and will not be available for the team in next September. His place will be filled, but the team will miss Halworthy."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        724.0406763848397,
+        1618.0800000000002,
+        1468.637499708455,
+        1910.64
+      ],
+      "text": "DEPRATO-Carried off the honors at end along with Brick until a little too energetic tackle spoiled a shoulder, and threw him out of the game for the rest of the season. His reputation at end has been well earned, and the Texarkana man will prove a boon to the team when it comes to filling Brick's place next season. His sure tackling and the accuracy with which he connects with passes makes him an end who must be watched by his opponents."
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.157><x_0.4043><y_0.4398><class_Picture>\n\n<x_0.626><y_0.4273><x_0.8369><y_0.6023><class_Picture>\n\n<x_0.2412><y_0.4844>**JARVIS**-At tackle was a sure man, and the opponents soon learned to leave Dud's side of the line alone when interested in gaining ground. Playing his third year for the Owls, his experience and head work strengthened the team greatly, and he promises to be the bulwark of the defense in the season of '20.<x_0.625><y_0.5656><class_Text>\n\n<x_0.2422><y_0.5984><x_0.4404><y_0.8672><class_Picture>\n\n<x_0.459><y_0.2523>HEATH-At fullback bucked the line with regularity and rolled the ball down the field without trouble. His punt- ing foot was the saving of the team when it got in the shadow of the goal posts, and many times it has pre- vented sure scores. With two years of football to his credit, Heath left us in the fall of '19 and will not be available for the team in next September. His place will be filled, but the team will miss Halworthy.<x_0.8398><y_0.3609><class_Text>\n\n<x_0.459><y_0.6742>DEPRATO-Carried off the honors at end along with Brick until a little too energetic tackle spoiled a shoulder, and threw him out of the game for the rest of the season. His reputation at end has been well earned, and the Texarkana man will prove a boon to the team when it comes to filling Brick's place next season. His sure tackling and the accuracy with which he connects with passes makes him an end who must be watched by his opponents.<x_0.8408><y_0.7961><class_Text>",
+  "elapsed_sec": 1.20114004611969,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 146,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        377.27834640057023,
+        223.2,
+        1303.232079828938,
+        386.15999999999997
+      ],
+      "text": "The Newest and Best in\nGood Furniture"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.2155495367071,
+        480.0,
+        1434.7307769066288,
+        515.52
+      ],
+      "text": "If you admire beautiful furniture, you will be keenly interested in our display."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.8776108339273,
+        532.56,
+        1438.4377134711335,
+        635.52
+      ],
+      "text": "You will find charming reproductions of old Italian Motifs in antique walnut;\nChippendale, William and Mary, Queen Anne, and dainty Louis XVI in mahog-\nany, walnut and ivory."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.8286300784034,
+        652.56,
+        1436.681796151105,
+        753.84
+      ],
+      "text": "Furniture that gives the largest measure of service and satisfaction—that re-\ntains the essential merit of the old masterpieces and expresses the needs and spirit\nof today."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.8286300784034,
+        772.5600000000001,
+        1438.4377134711335,
+        840.0
+      ],
+      "text": "No matter what particular effect you wish to create, you will find the correct\npattern at Waddell’s—priced moderately."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        527.7019301496794,
+        931.92,
+        1156.5154326443335,
+        1008.72
+      ],
+      "text": "WADDELL’S"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        497.2660299358518,
+        1064.8799999999999,
+        1185.000313613685,
+        1093.2
+      ],
+      "text": "PRAIRIE AVENUE and FANNIN STREET"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        306.8465516749822,
+        1398.72,
+        1379.5169322879542,
+        1721.28
+      ],
+      "text": "Houston Packing\nCompany"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.056290805417,
+        1873.1999999999998,
+        1288.014129722024,
+        2079.3599999999997
+      ],
+      "text": "Beef and Pork Products\nEdible Oils and Shortening"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        203.83273556664292,
+        2334.48,
+        278.1665687811832,
+        2364.48
+      ],
+      "text": "[ 60 ]"
+    }
+  ],
+  "raw_text": "<x_0.2715><y_0.093>The Newest and Best in\nGood Furniture<x_0.7461><y_0.1609><class_Title>\n\n<x_0.2197><y_0.2>If you admire beautiful furniture, you will be keenly interested in our display.<x_0.8135><y_0.2148><class_Text>\n\n<x_0.2021><y_0.2219>You will find charming reproductions of old Italian Motifs in antique walnut;\nChippendale, William and Mary, Queen Anne, and dainty Louis XVI in mahog-\nany, walnut and ivory.<x_0.8154><y_0.2648><class_Text>\n\n<x_0.2031><y_0.2719>Furniture that gives the largest measure of service and satisfaction—that re-\ntains the essential merit of the old masterpieces and expresses the needs and spirit\nof today.<x_0.8145><y_0.3141><class_Text>\n\n<x_0.2031><y_0.3219>No matter what particular effect you wish to create, you will find the correct\npattern at Waddell’s—priced moderately.<x_0.8154><y_0.35><class_Text>\n\n<x_0.3486><y_0.3883>WADDELL’S<x_0.6709><y_0.4203><class_Section-header>\n\n<x_0.333><y_0.4437>PRAIRIE AVENUE and FANNIN STREET<x_0.6855><y_0.4555><class_Text>\n\n<x_0.2354><y_0.5828>Houston Packing\nCompany<x_0.7852><y_0.7172><class_Section-header>\n\n<x_0.2842><y_0.7805>Beef and Pork Products\nEdible Oils and Shortening<x_0.7383><y_0.8664><class_Text>\n\n<x_0.1826><y_0.9727>[ 60 ]<x_0.2207><y_0.9852><class_Page-footer>",
+  "elapsed_sec": 1.876419723033905,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 378,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

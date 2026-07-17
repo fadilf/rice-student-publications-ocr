@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        508.08,
+        82.56,
+        1563.5987061994613,
+        108.72
+      ],
+      "text": "_THE SATURDAY EVENING BOAST_ 1289"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        48.80254447439353,
+        157.44000000000003,
+        1567.305703504043,
+        1061.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        46.851493261455545,
+        1098.72,
+        1569.2567547169813,
+        1280.6399999999999
+      ],
+      "text": "$850\nSHIFT DRIVE--ENGINE UNDER HOOD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.1203450134771,
+        1333.2,
+        1289.0858005390837,
+        1389.36
+      ],
+      "text": "Recommended By More Than A Hundred"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.08174663072782,
+        1404.48,
+        1414.9286037735849,
+        1586.16
+      ],
+      "text": "Can you afford to run a car that is not up to date? See our latest WAYNE model. Engine unusually silent. Easy to crank. Solid tires. Makes less noise than the average lawn mower. Vibrationless be- yond belief."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        485.05759568733157,
+        1608.72,
+        1134.7576495956876,
+        1640.6399999999999
+      ],
+      "text": "BEATS BOULEVARD SERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        456.5722479784367,
+        1730.6399999999999,
+        1163.438102425876,
+        1775.52
+      ],
+      "text": "PUICK MOTOR COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        631.7766469002695,
+        1788.7199999999998,
+        988.0385983827493,
+        1826.16
+      ],
+      "text": "EL CAMPO, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        660.4570997304581,
+        1873.1999999999998,
+        961.5043018867926,
+        1901.28
+      ],
+      "text": "F. O. B. ATTACHED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.5601940700808,
+        1983.84,
+        1319.7173045822103,
+        2019.3600000000001
+      ],
+      "text": "ASK THE MAN WHO SELLS ONE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        58.36269541778977,
+        2071.92,
+        1571.2078059299192,
+        2255.52
+      ],
+      "text": "PUICK"
+    }
+  ],
+  "raw_text": "<x_0.3145><y_0.0344>_THE SATURDAY EVENING BOAST_ 1289<x_0.8555><y_0.0453><class_Page-header>\n\n<x_0.0791><y_0.0656><x_0.8574><y_0.4422><class_Picture>\n\n<x_0.0781><y_0.4578>$850\nSHIFT DRIVE--ENGINE UNDER HOOD<x_0.8584><y_0.5336><class_Title>\n\n<x_0.2197><y_0.5555>Recommended By More Than A Hundred<x_0.7148><y_0.5789><class_Text>\n\n<x_0.1592><y_0.5852>Can you afford to run a car that is not up to date? See our latest WAYNE model. Engine unusually silent. Easy to crank. Solid tires. Makes less noise than the average lawn mower. Vibrationless be- yond belief.<x_0.7793><y_0.6609><class_Text>\n\n<x_0.3027><y_0.6703>BEATS BOULEVARD SERVICE<x_0.6357><y_0.6836><class_Text>\n\n<x_0.2881><y_0.7211>PUICK MOTOR COMPANY<x_0.6504><y_0.7398><class_Text>\n\n<x_0.3779><y_0.7453>EL CAMPO, TEXAS<x_0.5605><y_0.7609><class_Text>\n\n<x_0.3926><y_0.7805>F. O. B. ATTACHED<x_0.5469><y_0.7922><class_Text>\n\n<x_0.2148><y_0.8266>ASK THE MAN WHO SELLS ONE<x_0.7305><y_0.8414><class_Text>\n\n<x_0.084><y_0.8633>PUICK<x_0.8594><y_0.9398><class_Caption>",
+  "elapsed_sec": 3.17676118016243,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 303,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

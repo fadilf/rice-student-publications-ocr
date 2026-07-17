@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        181.32389936034113,
+        526.8,
+        352.7467667377398,
+        958.08
+      ],
+      "text": "600 Rooms of Solid Comfort"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.1491047619047,
+        273.84,
+        1129.7077492537312,
+        1333.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1156.4255340440654,
+        614.88,
+        1449.7361057569296,
+        864.48
+      ],
+      "text": "Comfort without Extravagance"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        369.90855550817344,
+        1436.16,
+        1116.4463670220327,
+        1633.2
+      ],
+      "text": "The Rice Hotel Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        451.81709282160625,
+        1691.28,
+        1046.0440289978678,
+        1805.52
+      ],
+      "text": "_The University Student’s Headquarters_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        554.5928051172708,
+        1914.48,
+        1034.5378297086,
+        2105.52
+      ],
+      "text": "Frances I Dining Room<br> Roof Garden-200 foot elevation<br> Cafeteria-seating 700<br> Lunch Room and Coffee Shop<br> Beauty Parlor"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1324.143015209666,
+        2278.08,
+        1396.4955565031985,
+        2311.92
+      ],
+      "text": "[71]"
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.2195>600 Rooms of Solid Comfort<x_0.2578><y_0.3992><class_Caption>\n\n<x_0.2939><y_0.1141><x_0.6562><y_0.5555><class_Picture>\n\n<x_0.6699><y_0.2562>Comfort without Extravagance<x_0.8203><y_0.3602><class_Caption>\n\n<x_0.2666><y_0.5984>The Rice Hotel Houston, Texas<x_0.6494><y_0.6805><class_Title>\n\n<x_0.3086><y_0.7047>_The University Student’s Headquarters_<x_0.6133><y_0.7523><class_Text>\n\n<x_0.3613><y_0.7977>Frances I Dining Room<br> Roof Garden-200 foot elevation<br> Cafeteria-seating 700<br> Lunch Room and Coffee Shop<br> Beauty Parlor<x_0.6074><y_0.8773><class_Text>\n\n<x_0.7559><y_0.9492>[71]<x_0.793><y_0.9633><class_Page-footer>",
+  "elapsed_sec": 2.310500204563141,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 407,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

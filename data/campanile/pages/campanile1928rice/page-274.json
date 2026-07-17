@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        783.0740571428571,
+        191.27999999999997,
+        1505.0862857142856,
+        344.88
+      ],
+      "text": "JEWELS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.6824,
+        463.2,
+        1508.7929142857145,
+        866.16
+      ],
+      "text": "Don’t judge a jewel by its carat weight alone, for jewels of equal weight are not necessarily of equal value—Purity of Color— Perfection—Brilliance—these facts must be considered. Almost half a century of experience and integrity is back of our jewels."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.16994285714287,
+        943.2,
+        1369.6968,
+        1068.72
+      ],
+      "text": "L LECHENGER, Jeweler POST-DISPATCH BUILDING · HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        605.7411428571429,
+        1258.08,
+        1470.7512000000002,
+        1430.6399999999999
+      ],
+      "text": "EVERY DAY SOMETHING NEW"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.2756571428572,
+        1531.9199999999998,
+        1394.472685714286,
+        1843.2
+      ],
+      "text": "EVERY DAY—some new and smart wearables arrive at our store. When you inspect the contents of a Shotwell display case, you know definitely that the articles spread before you represent the latest fashions, the finer qualities—with prices that are consistent. And this is true in every department from the lowly garters to formal clothes."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        554.4336000000001,
+        1890.0,
+        1194.5098285714284,
+        1966.8
+      ],
+      "text": "SHOTWELL'S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.52731428571434,
+        2015.52,
+        569.6502857142856,
+        2047.4399999999998
+      ],
+      "text": "604 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        722.0122285714286,
+        2017.44,
+        1026.9312,
+        2049.36
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1179.293142857143,
+        2019.3600000000001,
+        1434.6603428571427,
+        2051.28
+      ],
+      "text": "604 MAINSTREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        577.2586285714286,
+        2070.0,
+        1169.733942857143,
+        2105.52
+      ],
+      "text": "_Clothes - Shoes - Haberdashery - Hats_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        676.3621714285714,
+        2122.56,
+        1068.8746285714287,
+        2158.08
+      ],
+      "text": "For “Dad” and “His Boys”"
+    }
+  ],
+  "raw_text": "<x_0.4639><y_0.0797>JEWELS<x_0.834><y_0.1437><class_Title>\n\n<x_0.4678><y_0.193>Don’t judge a jewel by its carat weight alone, for jewels of equal weight are not necessarily of equal value—Purity of Color— Perfection—Brilliance—these facts must be considered. Almost half a century of experience and integrity is back of our jewels.<x_0.8359><y_0.3609><class_Text>\n\n<x_0.2666><y_0.393>L LECHENGER, Jeweler POST-DISPATCH BUILDING · HOUSTON<x_0.7646><y_0.4453><class_Caption>\n\n<x_0.373><y_0.5242>EVERY DAY SOMETHING NEW<x_0.8164><y_0.5961><class_Caption>\n\n<x_0.2441><y_0.6383>EVERY DAY—some new and smart wearables arrive at our store. When you inspect the contents of a Shotwell display case, you know definitely that the articles spread before you represent the latest fashions, the finer qualities—with prices that are consistent. And this is true in every department from the lowly garters to formal clothes.<x_0.7773><y_0.768><class_Caption>\n\n<x_0.3467><y_0.7875>SHOTWELL'S<x_0.6748><y_0.8195><class_Caption>\n\n<x_0.2227><y_0.8398>604 MAIN STREET<x_0.3545><y_0.8531><class_Caption>\n\n<x_0.4326><y_0.8406>HOUSTON, TEXAS<x_0.5889><y_0.8539><class_Caption>\n\n<x_0.667><y_0.8414>604 MAINSTREET<x_0.7979><y_0.8547><class_Caption>\n\n<x_0.3584><y_0.8625>_Clothes - Shoes - Haberdashery - Hats_<x_0.6621><y_0.8773><class_Caption>\n\n<x_0.4092><y_0.8844>For “Dad” and “His Boys”<x_0.6104><y_0.8992><class_Caption>",
+  "elapsed_sec": 2.058279514312744,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 274,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

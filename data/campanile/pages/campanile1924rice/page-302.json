@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        300.9934939415538,
+        260.64,
+        1368.0059187455452,
+        382.55999999999995
+      ],
+      "text": "DEDICATED TO DARWIN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        270.5575937277263,
+        682.56,
+        800.2593186029936,
+        727.4399999999999
+      ],
+      "text": "DOCTOR DARWINS DARLINGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        922.1980213827511,
+        684.48,
+        1288.014129722024,
+        753.84
+      ],
+      "text": "BEFORE AND AFTER USING TANLAC."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.22936564504636,
+        1055.52,
+        756.3613856022808,
+        1125.12
+      ],
+      "text": "DR. ANDER & CHOLLY, WHO HELPED THE SOYS LICK A&M."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.2387911617961,
+        1066.8,
+        1152.6133941553815,
+        1093.2
+      ],
+      "text": "EMBRYOS."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        247.73066856735568,
+        1155.1200000000001,
+        1423.2197633642193,
+        2101.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1086>DEDICATED TO DARWIN<x_0.7793><y_0.1594><class_Title>\n\n<x_0.2168><y_0.2844>DOCTOR DARWINS DARLINGS<x_0.4883><y_0.3031><class_Caption>\n\n<x_0.5508><y_0.2852>BEFORE AND AFTER USING TANLAC.<x_0.7383><y_0.3141><class_Text>\n\n<x_0.2725><y_0.4398>DR. ANDER & CHOLLY, WHO HELPED THE SOYS LICK A&M.<x_0.4658><y_0.4688><class_Caption>\n\n<x_0.5908><y_0.4445>EMBRYOS.<x_0.6689><y_0.4555><class_Caption>\n\n<x_0.2051><y_0.4813><x_0.8076><y_0.8758><class_Picture>",
+  "elapsed_sec": 4.30388206243515,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 302,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

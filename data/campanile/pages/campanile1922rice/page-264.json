@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.86760439560442,
+        318.72,
+        1434.8809377289379,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        657.8112234432234,
+        890.64,
+        1029.1818901098902,
+        920.64
+      ],
+      "text": "# AGGIES TAKE ALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        252.11217582417578,
+        954.48,
+        1432.9304615384615,
+        1443.8400000000001
+      ],
+      "text": "Another week saw an entirely different situation with the strong A. & M. team atop the Owls' own roost. The meet was full of sensations and, despite the one-sidedness of the 83-34 score, gamely contested. The Owls won firsts in the 100, 880, shot put, pole vault and broad jump. Several watches gave Lindsey credit for tying the world's record of 93/5 seconds in the hundred. The fast Weir of A. & M, like Wolfe of Baylor was completely nosed out in this event by \"Preacher\" and Goss. His victory in the 220 might have been questioned had not Goss suffered a slight injury in the preceding race. Harlan, hurt in a baseball game, was ably replaced by Leslie Coleman in the half mile. Lindsey tied the Southern shot record with a 43 foot 10 inch heave. DePrato vaulted 11 feet 6 inches, and Dyer broad-jumped 22 feet 21⁄2 inches. In short, the boys were spreading their stuff. All this, however, was not nearly sufficient to win from the Aggie aggregation. Mahan, with a record javelin throw and Denny, with a high-point mark of 11, were among the A. & M scintillants."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.719032967033,
+        1537.4399999999998,
+        1430.9799853479856,
+        2073.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1328><x_0.8252><y_0.3352><class_Picture>\n\n<x_0.4268><y_0.3711># AGGIES TAKE ALL<x_0.6172><y_0.3836><class_Title>\n\n<x_0.2188><y_0.3977>Another week saw an entirely different situation with the strong A. & M. team atop the Owls' own roost. The meet was full of sensations and, despite the one-sidedness of the 83-34 score, gamely contested. The Owls won firsts in the 100, 880, shot put, pole vault and broad jump. Several watches gave Lindsey credit for tying the world's record of 93/5 seconds in the hundred. The fast Weir of A. & M, like Wolfe of Baylor was completely nosed out in this event by \"Preacher\" and Goss. His victory in the 220 might have been questioned had not Goss suffered a slight injury in the preceding race. Harlan, hurt in a baseball game, was ably replaced by Leslie Coleman in the half mile. Lindsey tied the Southern shot record with a 43 foot 10 inch heave. DePrato vaulted 11 feet 6 inches, and Dyer broad-jumped 22 feet 21⁄2 inches. In short, the boys were spreading their stuff. All this, however, was not nearly sufficient to win from the Aggie aggregation. Mahan, with a record javelin throw and Denny, with a high-point mark of 11, were among the A. & M scintillants.<x_0.8242><y_0.6016><class_Text>\n\n<x_0.2227><y_0.6406><x_0.8232><y_0.8641><class_Picture>",
+  "elapsed_sec": 1.5782878696918488,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 264,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

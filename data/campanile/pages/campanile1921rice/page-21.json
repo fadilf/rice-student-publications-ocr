@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        260.5270354285714,
+        286.8,
+        1437.621024,
+        1222.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        163.39483885714284,
+        1507.44,
+        708.1543268571428,
+        1584.48
+      ],
+      "text": "_The Front Gate_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.03466514285714,
+        1644.48,
+        999.5509165714285,
+        1818.72
+      ],
+      "text": "_Our first impression, lasting and loved, of the beauty and dignity of our Alma Mater._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1241.406185142857,
+        1856.1599999999999,
+        1553.8675885714285,
+        2276.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2129><y_0.1195><x_0.8164><y_0.5094><class_Picture>\n\n<x_0.1631><y_0.6281>_The Front Gate_<x_0.4424><y_0.6602><class_Section-header>\n\n<x_0.2188><y_0.6852>_Our first impression, lasting and loved, of the beauty and dignity of our Alma Mater._<x_0.5918><y_0.7578><class_Text>\n\n<x_0.7158><y_0.7734><x_0.876><y_0.9484><class_Picture>",
+  "elapsed_sec": 0.8542744517326355,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 21,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

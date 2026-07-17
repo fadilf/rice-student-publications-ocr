@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        820.1901697216564,
+        232.56,
+        900.3736190088255,
+        281.28
+      ],
+      "text": "'27"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        331.92,
+        1458.536267209776,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        385.9119261371352,
+        920.64,
+        723.0335815342838,
+        982.56
+      ],
+      "text": "Edith Evelyn McKean _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.14668947725727,
+        990.0,
+        831.7006892057027,
+        1046.16
+      ],
+      "text": "Candidate for B.A. Degree; Ellen Axson Scholar '26-'27; Pre-Med '27."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        387.8628616429056,
+        1361.2800000000002,
+        726.9354525458249,
+        1423.1999999999998
+      ],
+      "text": "John Temple Maginnis _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.90253143245076,
+        1430.6399999999999,
+        833.6516247114732,
+        1486.8000000000002
+      ],
+      "text": "Candidate for B. A. Degree; Economics Club '26-’27; Hohenthal Scholar '27."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1024.0629300746775,
+        918.7199999999999,
+        1346.162382077393,
+        980.6400000000001
+      ],
+      "text": "Jesse Albert Madden _Dallas_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        909.738109436524,
+        988.08,
+        1464.1939801765104,
+        1203.8400000000001
+      ],
+      "text": "Candidate for B. a. Degree; Freshman Football '24; Class President '25; Track '25-'27; President Student Association '27; Secretary- Treasurer R Association '27: Junior Prom Committee '26; Scullions' Ball Committee '25-\"26; Head Waiter '27; Final Ball Committee '27; Hall Committee '27: Cross Country '26; Board of Regents of Autry House."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        976.4601037338765,
+        1333.2,
+        1399.4229213849287,
+        1395.1200000000001
+      ],
+      "text": "Anthony Joseph Maniscalco _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        911.6890449422946,
+        1402.5600000000002,
+        1464.1939801765104,
+        1485.1200000000001
+      ],
+      "text": "Candidate for B.a. Degree; Pre-Law '27; International Discussion Group, Secretary-Treasurer '26, President '27."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.8534669382213,
+        1552.5600000000002,
+        1460.4872027155466,
+        2030.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4775><y_0.0969>'27<x_0.5186><y_0.1172><class_Page-header>\n\n<x_0.1992><y_0.1383><x_0.8047><y_0.3383><class_Picture>\n\n<x_0.2549><y_0.3836>Edith Evelyn McKean _Houston_<x_0.4277><y_0.4094><class_Section-header>\n\n<x_0.2012><y_0.4125>Candidate for B.A. Degree; Ellen Axson Scholar '26-'27; Pre-Med '27.<x_0.4834><y_0.4359><class_Text>\n\n<x_0.2559><y_0.5672>John Temple Maginnis _Houston_<x_0.4297><y_0.593><class_Section-header>\n\n<x_0.2021><y_0.5961>Candidate for B. A. Degree; Economics Club '26-’27; Hohenthal Scholar '27.<x_0.4844><y_0.6195><class_Text>\n\n<x_0.582><y_0.3828>Jesse Albert Madden _Dallas_<x_0.7471><y_0.4086><class_Section-header>\n\n<x_0.5234><y_0.4117>Candidate for B. a. Degree; Freshman Football '24; Class President '25; Track '25-'27; President Student Association '27; Secretary- Treasurer R Association '27: Junior Prom Committee '26; Scullions' Ball Committee '25-\"26; Head Waiter '27; Final Ball Committee '27; Hall Committee '27: Cross Country '26; Board of Regents of Autry House.<x_0.8076><y_0.5016><class_Text>\n\n<x_0.5576><y_0.5555>Anthony Joseph Maniscalco _Houston_<x_0.7744><y_0.5813><class_Section-header>\n\n<x_0.5244><y_0.5844>Candidate for B.a. Degree; Pre-Law '27; International Discussion Group, Secretary-Treasurer '26, President '27.<x_0.8076><y_0.6188><class_Text>\n\n<x_0.2031><y_0.6469><x_0.8057><y_0.8461><class_Picture>",
+  "elapsed_sec": 1.4618028700351715,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 78,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

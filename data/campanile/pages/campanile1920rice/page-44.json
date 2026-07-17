@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.3715965014577,
+        376.8,
+        1502.9615020408164,
+        954.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        240.1892571428572,
+        1051.92,
+        611.7075778425656,
+        1121.28
+      ],
+      "text": "EDWIN WEISMAN BURTON McKinney, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.87793819241983,
+        1132.56,
+        632.5750110787172,
+        1183.2
+      ],
+      "text": "Candidate for B.A. degree; Owl Literary Society '16-'17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        718.3850169096211,
+        1196.16,
+        998.2426495626823,
+        1263.84
+      ],
+      "text": "EDGAR ALLEN CAIN Yoakum, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        649.737012244898,
+        1274.88,
+        1059.284767346939,
+        1426.8000000000002
+      ],
+      "text": "Candidate for B. A. degree; Thresh- er Staff '16-20, Circulation Mana- ger '17-'18, Business Manager '18- '19; Y.M.C.A. '16-’20; Congressional Club '19-’20; President pro tem Co- Op Board of Control, Secretary '19- '20; Officers' Club '19."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1091.6585422740525,
+        1381.9199999999998,
+        1491.4551603498542,
+        1451.28
+      ],
+      "text": "STEWART PERCY COLEMAN Corpus Christi, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1085.807860058309,
+        1460.64,
+        1495.35561516035,
+        1591.92
+      ],
+      "text": "Candidate for B.Sc. in Ch.E.; Owl Literary society '16-17; Y.M. C.A. ' 16-'19, President '17-18; Engineer- ing Society '16 '20, Treasurer '18-'19; Rice Racket Club; Track '17, Cap- tain '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.66616443148692,
+        1901.28,
+        1508.617161516035,
+        2264.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.157><x_0.8584><y_0.3977><class_Picture>\n\n<x_0.2109><y_0.4383>EDWIN WEISMAN BURTON McKinney, Texas.<x_0.4014><y_0.4672><class_Section-header>\n\n<x_0.2051><y_0.4719>Candidate for B.A. degree; Owl Literary Society '16-'17.<x_0.4121><y_0.493><class_Text>\n\n<x_0.4561><y_0.4984>EDGAR ALLEN CAIN Yoakum, Texas.<x_0.5996><y_0.5266><class_Section-header>\n\n<x_0.4209><y_0.5312>Candidate for B. A. degree; Thresh- er Staff '16-20, Circulation Mana- ger '17-'18, Business Manager '18- '19; Y.M.C.A. '16-’20; Congressional Club '19-’20; President pro tem Co- Op Board of Control, Secretary '19- '20; Officers' Club '19.<x_0.6309><y_0.5945><class_Text>\n\n<x_0.6475><y_0.5758>STEWART PERCY COLEMAN Corpus Christi, Texas.<x_0.8525><y_0.6047><class_Section-header>\n\n<x_0.6445><y_0.6086>Candidate for B.Sc. in Ch.E.; Owl Literary society '16-17; Y.M. C.A. ' 16-'19, President '17-18; Engineer- ing Society '16 '20, Treasurer '18-'19; Rice Racket Club; Track '17, Cap- tain '20.<x_0.8545><y_0.6633><class_Text>\n\n<x_0.1973><y_0.7922><x_0.8613><y_0.9437><class_Picture>",
+  "elapsed_sec": 1.3358919024467468,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 44,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

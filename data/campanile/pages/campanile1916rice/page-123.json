@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.1488588072122,
+        225.11999999999998,
+        1483.7814357836337,
+        930.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.19752454923713,
+        1031.28,
+        1493.3429736477115,
+        1331.28
+      ],
+      "text": "CAPTAIN STANDISH: This was \"Slough's\" fourth year on the team and he had this honor all to himself. Throughout the entire four years he has held the position of tackle. He was rather light as linemen go, weighing only about a hundred and sixty-five, but he made up for this by using his head—and other things, principally hands, elbows, and knees. \"Slough'S\" versatile attack will be greatly missed and his place on the team will be hard to fill."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        862.6717414701805,
+        1400.64,
+        895.0638901525658,
+        1432.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        268.1001930651872,
+        1516.8,
+        1491.586772815534,
+        1779.36
+      ],
+      "text": "BROWN: A. & M. was not the only school to have its \"Wild Irishman\" and Rice men will swear by their own. When the two met on November 8, 1915, there was no question as to who was the better. Brown came into his own this year and on offense and defense alike played the best game of his career. He led the team in scoring with his wonderful end runs and in addition was a sure man on defense. \"Mick\" is captain for 1916."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        864.6230757281555,
+        1860.0,
+        897.0152244105409,
+        1891.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.0515273231623,
+        1976.16,
+        1495.2943079056863,
+        2236.8
+      ],
+      "text": "KALB: The Rice team had the distinction this year of not looking like a football team. The men were light and hardly appeared like a college football machine. To \"Tiny\" belongs the honor of being the big man of the team. But his weight was not only for appearance. He used it to such good effect that he was picked by several men for all-state tackle, even though he was called upon to play offensive center."
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.0938><x_0.8271><y_0.3875><class_Picture>\n\n<x_0.2021><y_0.4297>CAPTAIN STANDISH: This was \"Slough's\" fourth year on the team and he had this honor all to himself. Throughout the entire four years he has held the position of tackle. He was rather light as linemen go, weighing only about a hundred and sixty-five, but he made up for this by using his head—and other things, principally hands, elbows, and knees. \"Slough'S\" versatile attack will be greatly missed and his place on the team will be hard to fill.<x_0.832><y_0.5547><class_Text>\n\n<x_0.5088><y_0.5836><x_0.5254><y_0.5969><class_Picture>\n\n<x_0.2041><y_0.632>BROWN: A. & M. was not the only school to have its \"Wild Irishman\" and Rice men will swear by their own. When the two met on November 8, 1915, there was no question as to who was the better. Brown came into his own this year and on offense and defense alike played the best game of his career. He led the team in scoring with his wonderful end runs and in addition was a sure man on defense. \"Mick\" is captain for 1916.<x_0.8311><y_0.7414><class_Text>\n\n<x_0.5098><y_0.775><x_0.5264><y_0.7883><class_Picture>\n\n<x_0.2051><y_0.8234>KALB: The Rice team had the distinction this year of not looking like a football team. The men were light and hardly appeared like a college football machine. To \"Tiny\" belongs the honor of being the big man of the team. But his weight was not only for appearance. He used it to such good effect that he was picked by several men for all-state tackle, even though he was called upon to play offensive center.<x_0.833><y_0.932><class_Text>",
+  "elapsed_sec": 1.434344619512558,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 123,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

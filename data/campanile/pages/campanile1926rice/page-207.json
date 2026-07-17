@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        211.7717213483146,
+        86.16,
+        1314.4668943820222,
+        157.44000000000003
+      ],
+      "text": "# Rice Institute"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        533.5699235955057,
+        193.20000000000002,
+        996.3742471910111,
+        223.2
+      ],
+      "text": "THE ECONOMICS CLUB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        171.79073258426968,
+        251.28,
+        743.0312988764045,
+        603.84
+      ],
+      "text": "The Economics Club was organized in 1925, by Mr. M. D. Anderson, instructor in Economics, with the purpose of stimulating interest in the study of problems in Economics. Membership is honorary and limited to ten Juniors and Seniors who have had several courses in Economics and related subjects and"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        781.2570247191012,
+        253.2,
+        1350.5472988764045,
+        601.9200000000001
+      ],
+      "text": "who have maintained a very high scholastic standing at the Institute. The programs of the organization include discussions on current economic topics and papers read by members, then discussed by the club. Mr. Clark Warburton, of the Economics Department, is the faculty sponsor of the club for this year."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        647.8570426966292,
+        628.0799999999999,
+        874.4809887640448,
+        654.48
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        358.43368988764047,
+        665.52,
+        1011.5865258426966,
+        693.84
+      ],
+      "text": "HENRY OLIVER.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        358.43368988764047,
+        705.12,
+        1078.2865168539327,
+        733.1999999999999
+      ],
+      "text": "LOVETT ABERCROMBE.....Fice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        358.43368988764047,
+        744.4799999999999,
+        1202.1300674157303,
+        778.0799999999999
+      ],
+      "text": "HOLLIS CLARK.....Secretary and Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        651.562597752809,
+        810.0,
+        872.5306966292135,
+        836.16
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        605.9257617977528,
+        870.0,
+        908.8061303370788,
+        1170.0
+      ],
+      "text": "LOVETT ABERICROMBIE TRAVIS CALVIN HOLLIS CLARR THOMAS K. DIXON LACOSTE ELLIS DEWITT GROSSMAN JOHN T. MAGINNIS HENRY OLIVER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.49628764044942,
+        1207.44,
+        1344.8914516853933,
+        1987.4399999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.0359># Rice Institute<x_0.7461><y_0.0656><class_Title>\n\n<x_0.3457><y_0.0805>THE ECONOMICS CLUB<x_0.583><y_0.093><class_Section-header>\n\n<x_0.1602><y_0.1047>The Economics Club was organized in 1925, by Mr. M. D. Anderson, instructor in Economics, with the purpose of stimulating interest in the study of problems in Economics. Membership is honorary and limited to ten Juniors and Seniors who have had several courses in Economics and related subjects and<x_0.4531><y_0.2516><class_Text>\n\n<x_0.4727><y_0.1055>who have maintained a very high scholastic standing at the Institute. The programs of the organization include discussions on current economic topics and papers read by members, then discussed by the club. Mr. Clark Warburton, of the Economics Department, is the faculty sponsor of the club for this year.<x_0.7646><y_0.2508><class_Text>\n\n<x_0.4043><y_0.2617>OFFICERS<x_0.5205><y_0.2727><class_Caption>\n\n<x_0.2559><y_0.2773>HENRY OLIVER.....President<x_0.5908><y_0.2891><class_List-item>\n\n<x_0.2559><y_0.2938>LOVETT ABERCROMBE.....Fice President<x_0.625><y_0.3055><class_List-item>\n\n<x_0.2559><y_0.3102>HOLLIS CLARK.....Secretary and Treasurer<x_0.6885><y_0.3242><class_List-item>\n\n<x_0.4062><y_0.3375>MEMBERS<x_0.5195><y_0.3484><class_Section-header>\n\n<x_0.3828><y_0.3625>LOVETT ABERICROMBIE TRAVIS CALVIN HOLLIS CLARR THOMAS K. DIXON LACOSTE ELLIS DEWITT GROSSMAN JOHN T. MAGINNIS HENRY OLIVER<x_0.5381><y_0.4875><class_Text>\n\n<x_0.1621><y_0.5031><x_0.7617><y_0.8281><class_Picture>",
+  "elapsed_sec": 2.9347324669361115,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 207,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

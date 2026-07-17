@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.34569206117993,
+        354.48,
+        1462.0473229424617,
+        1304.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        778.3706837581939,
+        1464.48,
+        957.3824221412963,
+        1492.56
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        515.703132993445,
+        1537.4399999999998,
+        1142.2442173343045,
+        1567.44
+      ],
+      "text": "GESSNER LANE.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        517.4581500364166,
+        1584.48,
+        1222.1949937363436,
+        1614.48
+      ],
+      "text": "MOSELLE HILSWICK.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        517.4581500364166,
+        1633.2,
+        1143.999234377276,
+        1666.8
+      ],
+      "text": "CLEANOR TAYLOR.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        519.4081689730516,
+        1678.0800000000002,
+        1151.604308230153,
+        1710.0
+      ],
+      "text": "TANNIE LEE OLIPHANT.....Treasurer"
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.1477><x_0.8369><y_0.5437><class_Picture>\n\n<x_0.4863><y_0.6102>OFFICERS<x_0.5781><y_0.6219><class_Section-header>\n\n<x_0.3516><y_0.6406>GESSNER LANE.....President<x_0.6729><y_0.6531><class_List-item>\n\n<x_0.3525><y_0.6602>MOSELLE HILSWICK.....Vice President<x_0.7139><y_0.6727><class_List-item>\n\n<x_0.3525><y_0.6805>CLEANOR TAYLOR.....Secretary<x_0.6738><y_0.6945><class_List-item>\n\n<x_0.3535><y_0.6992>TANNIE LEE OLIPHANT.....Treasurer<x_0.6777><y_0.7125><class_List-item>",
+  "elapsed_sec": 2.409889340400696,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 156,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

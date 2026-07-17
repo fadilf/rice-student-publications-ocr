@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        320.95157689631174,
+        189.35999999999999,
+        1494.7790953375084,
+        219.35999999999999
+      ],
+      "text": "JAS. P. HOUSTOUN GEO. A. TYLER LOUIS A. STEVENSON"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        513.5326541405707,
+        254.88,
+        1302.3931356993737,
+        399.35999999999996
+      ],
+      "text": "HOUSTOUN & TYLER INSURANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        646.7979791231731,
+        433.2,
+        1172.6399276270008,
+        472.56
+      ],
+      "text": "Complete “HARTFORD” Service"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        635.4811579679889,
+        493.2,
+        1184.151866388309,
+        525.12
+      ],
+      "text": "Private Branch Exchange: Preston 1692"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        589.6285205288796,
+        553.2,
+        1226.1021517049408,
+        584.88
+      ],
+      "text": "_See Inside Back Cover of Telephone Directory_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        298.12281697981905,
+        774.48,
+        780.2584217118999,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1104.1536478775226,
+        688.08,
+        1361.3186527487821,
+        1385.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        957.425208072373,
+        1396.8,
+        1511.9494446764093,
+        1451.28
+      ],
+      "text": "IN THE BUSINESS WORLD YOU'LL FIND GOOD CLOTHES YOUR BEST ASSET"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1062.2033625608906,
+        1488.7199999999998,
+        1408.927348643006,
+        1595.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.8024328462074,
+        1884.48,
+        1382.39135421016,
+        1961.2800000000002
+      ],
+      "text": "**Farrar Lumber Company**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        700.2602032011134,
+        1980.0,
+        1130.8847599164928,
+        2041.92
+      ],
+      "text": "Building Material"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        448.75360890744605,
+        2098.08,
+        1380.4401781489212,
+        2131.92
+      ],
+      "text": "2401 Texas Avenue Phone Preston 0486"
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.0789>JAS. P. HOUSTOUN GEO. A. TYLER LOUIS A. STEVENSON<x_0.834><y_0.0914><class_Page-header>\n\n<x_0.3311><y_0.1062>HOUSTOUN & TYLER INSURANCE<x_0.7354><y_0.1664><class_Title>\n\n<x_0.3994><y_0.1805>Complete “HARTFORD” Service<x_0.6689><y_0.1969><class_Text>\n\n<x_0.3936><y_0.2055>Private Branch Exchange: Preston 1692<x_0.6748><y_0.2188><class_Text>\n\n<x_0.3701><y_0.2305>_See Inside Back Cover of Telephone Directory_<x_0.6963><y_0.2437><class_Text>\n\n<x_0.2207><y_0.3227><x_0.4678><y_0.6219><class_Picture>\n\n<x_0.6338><y_0.2867><x_0.7656><y_0.5773><class_Picture>\n\n<x_0.5586><y_0.582>IN THE BUSINESS WORLD YOU'LL FIND GOOD CLOTHES YOUR BEST ASSET<x_0.8428><y_0.6047><class_Caption>\n\n<x_0.6123><y_0.6203><x_0.79><y_0.6648><class_Picture>\n\n<x_0.2969><y_0.7852>**Farrar Lumber Company**<x_0.7764><y_0.8172><class_Caption>\n\n<x_0.4268><y_0.825>Building Material<x_0.6475><y_0.8508><class_Caption>\n\n<x_0.2979><y_0.8742>2401 Texas Avenue Phone Preston 0486<x_0.7754><y_0.8883><class_Page-footer>",
+  "elapsed_sec": 2.355528801679611,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 350,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

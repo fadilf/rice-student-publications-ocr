@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        417.46492827988334,
+        493.2,
+        1196.3857539358603,
+        999.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        226.92771078717203,
+        1160.6399999999999,
+        874.4032093294461,
+        1222.56
+      ],
+      "text": "DO YOU KNOW"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.1689189504373,
+        1291.92,
+        1124.0323172011663,
+        1320.0
+      ],
+      "text": "That Rice is the seventh largest endowed American University?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.11914635568513,
+        1340.6399999999999,
+        1318.2749667638486,
+        1366.8
+      ],
+      "text": "That there are nineteen kinds of foreign marble in the Administration building?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.87793819241983,
+        1385.52,
+        1400.1845177842565,
+        1441.92
+      ],
+      "text": "That Rice was the only educational institution west of the Mississippi visited by the British Mission?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.87793819241983,
+        1466.16,
+        1401.9397224489794,
+        1522.56
+      ],
+      "text": "That Rice had the most distinguished group of foreign scholars at the formal opening ever assembled in the United States?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.87793819241983,
+        1546.8,
+        1400.1845177842565,
+        1606.8
+      ],
+      "text": "That ninety per cent of eligible Rice men were in service during the war? Fifty per cent of the faculty?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.1689189504373,
+        1627.44,
+        1144.8997504373176,
+        1651.92
+      ],
+      "text": "That Rice is being built and maintained from the income alone?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.11914635568513,
+        1674.48,
+        861.1416629737608,
+        1696.8
+      ],
+      "text": "That the endowment is ten million dollars?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.11914635568513,
+        1721.28,
+        1101.019633819242,
+        1747.4399999999998
+      ],
+      "text": "That the present building and equipment represent $2,500,000?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.11914635568513,
+        1766.16,
+        1097.314201749271,
+        1792.56
+      ],
+      "text": "That our great building program is to be resumed next fall?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.11914635568513,
+        1813.1999999999998,
+        927.8394402332362,
+        1839.36
+      ],
+      "text": "That Rice has conferred degrees on 146 people?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.11914635568513,
+        1860.0,
+        1276.3450775510205,
+        1886.16
+      ],
+      "text": "That in 1910-'20 six hundred and eighty students were registered at Rice?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.11914635568513,
+        1904.8799999999999,
+        1344.7980594752187,
+        1933.2
+      ],
+      "text": "That completed plans call for thirty-three fine buildings on the Institute campus?"
+    }
+  ],
+  "raw_text": "<x_0.3018><y_0.2055><x_0.7012><y_0.4164><class_Picture>\n\n<x_0.2041><y_0.4836>DO YOU KNOW<x_0.5361><y_0.5094><class_Title>\n\n<x_0.2314><y_0.5383>That Rice is the seventh largest endowed American University?<x_0.6641><y_0.55><class_Text>\n\n<x_0.2324><y_0.5586>That there are nineteen kinds of foreign marble in the Administration building?<x_0.7637><y_0.5695><class_Text>\n\n<x_0.2051><y_0.5773>That Rice was the only educational institution west of the Mississippi visited by the British Mission?<x_0.8057><y_0.6008><class_Text>\n\n<x_0.2051><y_0.6109>That Rice had the most distinguished group of foreign scholars at the formal opening ever assembled in the United States?<x_0.8066><y_0.6344><class_Text>\n\n<x_0.2051><y_0.6445>That ninety per cent of eligible Rice men were in service during the war? Fifty per cent of the faculty?<x_0.8057><y_0.6695><class_Text>\n\n<x_0.2314><y_0.6781>That Rice is being built and maintained from the income alone?<x_0.6748><y_0.6883><class_Text>\n\n<x_0.2324><y_0.6977>That the endowment is ten million dollars?<x_0.5293><y_0.707><class_Text>\n\n<x_0.2324><y_0.7172>That the present building and equipment represent $2,500,000?<x_0.6523><y_0.7281><class_Text>\n\n<x_0.2324><y_0.7359>That our great building program is to be resumed next fall?<x_0.6504><y_0.7469><class_Text>\n\n<x_0.2324><y_0.7555>That Rice has conferred degrees on 146 people?<x_0.5635><y_0.7664><class_Text>\n\n<x_0.2324><y_0.775>That in 1910-'20 six hundred and eighty students were registered at Rice?<x_0.7422><y_0.7859><class_Text>\n\n<x_0.2324><y_0.7937>That completed plans call for thirty-three fine buildings on the Institute campus?<x_0.7773><y_0.8055><class_Text>",
+  "elapsed_sec": 6.232972651720047,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        732.5931655125595,
+        279.36,
+        986.0196877121521,
+        433.2
+      ],
+      "text": "# South Main Baptist Rice Class"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        260.0765860149355,
+        271.92,
+        631.7297998642227,
+        434.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1094.6867953835708,
+        268.08,
+        1452.8785542430412,
+        431.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        734.5441010183299,
+        489.36,
+        974.5091682281058,
+        521.28
+      ],
+      "text": "# TEACHER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        744.1036849966055,
+        549.36,
+        978.4110392396469,
+        579.36
+      ],
+      "text": "Mr. REX BAKER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        730.6422300067887,
+        763.2,
+        976.4601037338765,
+        798.7199999999999
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        467.8512173794976,
+        821.28,
+        1250.761635845214,
+        856.8
+      ],
+      "text": "LACOSTE ELIS .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        469.8021528852682,
+        862.56,
+        1249.0057938900204,
+        896.16
+      ],
+      "text": "MATTIE LOU PERRY .....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        469.8021528852682,
+        901.9200000000001,
+        1249.0057938900204,
+        935.52
+      ],
+      "text": "MARSHALL HEARD .....Second Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        471.55799484046173,
+        943.2,
+        1249.0057938900204,
+        976.8
+      ],
+      "text": "BEVERLY FONVILLE .....Third Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        471.55799484046173,
+        982.56,
+        1249.0057938900204,
+        1020.0
+      ],
+      "text": "JOHN R. DAWSON .....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        471.55799484046173,
+        1021.9200000000001,
+        1247.0548583842497,
+        1057.44
+      ],
+      "text": "FRED ROYCE .....Assistant Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        469.8021528852682,
+        1061.28,
+        1249.0057938900204,
+        1093.2
+      ],
+      "text": "WILMOT Everett .....Treasurer"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.58710549898166,
+        1473.84,
+        1447.0257477257296,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4326><y_0.1164># South Main Baptist Rice Class<x_0.5625><y_0.1805><class_Page-header>\n\n<x_0.1904><y_0.1133><x_0.3809><y_0.1812><class_Picture>\n\n<x_0.6182><y_0.1117><x_0.8018><y_0.1797><class_Picture>\n\n<x_0.4336><y_0.2039># TEACHER<x_0.5566><y_0.2172><class_Title>\n\n<x_0.4385><y_0.2289>Mr. REX BAKER<x_0.5586><y_0.2414><class_Text>\n\n<x_0.4316><y_0.318>OFFICERS<x_0.5576><y_0.3328><class_Section-header>\n\n<x_0.2969><y_0.3422>LACOSTE ELIS .....President<x_0.6982><y_0.357><class_List-item>\n\n<x_0.2979><y_0.3594>MATTIE LOU PERRY .....Vice President<x_0.6973><y_0.3734><class_List-item>\n\n<x_0.2979><y_0.3758>MARSHALL HEARD .....Second Vice President<x_0.6973><y_0.3898><class_List-item>\n\n<x_0.2988><y_0.393>BEVERLY FONVILLE .....Third Vice President<x_0.6973><y_0.407><class_List-item>\n\n<x_0.2988><y_0.4094>JOHN R. DAWSON .....Secretary<x_0.6973><y_0.425><class_List-item>\n\n<x_0.2988><y_0.4258>FRED ROYCE .....Assistant Secretary<x_0.6963><y_0.4406><class_List-item>\n\n<x_0.2979><y_0.4422>WILMOT Everett .....Treasurer<x_0.6973><y_0.4555><class_List-item>\n\n<x_0.1963><y_0.6141><x_0.7988><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.6106644868850708,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 208,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        288.19598534798536,
+        86.16,
+        655.8607472527473,
+        170.64
+      ],
+      "text": "ROY J. BEARD, Pres., Sales Mgr.\nH. C. TAYLOR, V. Pres., Gen'l Mgr.\nC. T. SKAINS, Sec., Mgr. Eng. Dept."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        364.4596043956043,
+        446.16,
+        813.8493186813188,
+        796.8000000000001
+      ],
+      "text": "TAR ENGRAVING COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        362.50912820512815,
+        840.0,
+        810.1434139194139,
+        918.7199999999999
+      ],
+      "text": "HOUSTON FOR WORTH\nTEXAS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        606.318652014652,
+        1005.12,
+        1518.7514139194138,
+        1040.6399999999999
+      ],
+      "text": "THE SOUTH’S LARGEST MANUFACTURER OF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        842.5213186813186,
+        1111.92,
+        1288.2051282051282,
+        1141.92
+      ],
+      "text": "# Commenterment Invitation"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        842.5213186813186,
+        1162.56,
+        1196.727794871795,
+        1200.0
+      ],
+      "text": "Endossed Stationery"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        842.5213186813186,
+        1218.72,
+        1002.4603663003664,
+        1256.1599999999999
+      ],
+      "text": "Programs"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        958.7696996336996,
+        1316.16,
+        1335.7967472527473,
+        1458.72
+      ],
+      "text": "Class Rings and Pins\nMedals and Emblems\nFraternity Jewelry"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1080.6744615384614,
+        1550.64,
+        1495.735794871795,
+        1586.16
+      ],
+      "text": "Diplomas and Certificates"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1202.5792234432233,
+        2092.56,
+        1396.846652014652,
+        2285.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1223.4493186813188,
+        2302.56,
+        1373.831032967033,
+        2343.84
+      ],
+      "text": "THE MARK OF QUALITY"
+    }
+  ],
+  "raw_text": "<x_0.2373><y_0.0359>ROY J. BEARD, Pres., Sales Mgr.\nH. C. TAYLOR, V. Pres., Gen'l Mgr.\nC. T. SKAINS, Sec., Mgr. Eng. Dept.<x_0.4258><y_0.0711><class_Caption>\n\n<x_0.2764><y_0.1859>TAR ENGRAVING COMPANY<x_0.5068><y_0.332><class_Title>\n\n<x_0.2754><y_0.35>HOUSTON FOR WORTH\nTEXAS<x_0.5049><y_0.3828><class_Caption>\n\n<x_0.4004><y_0.4188>THE SOUTH’S LARGEST MANUFACTURER OF<x_0.8682><y_0.4336><class_Section-header>\n\n<x_0.5215><y_0.4633># Commenterment Invitation<x_0.75><y_0.4758><class_Text>\n\n<x_0.5215><y_0.4844>Endossed Stationery<x_0.7031><y_0.5><class_Text>\n\n<x_0.5215><y_0.5078>Programs<x_0.6035><y_0.5234><class_Text>\n\n<x_0.5811><y_0.5484>Class Rings and Pins\nMedals and Emblems\nFraternity Jewelry<x_0.7744><y_0.6078><class_Text>\n\n<x_0.6436><y_0.6461>Diplomas and Certificates<x_0.8564><y_0.6609><class_Text>\n\n<x_0.7061><y_0.8719><x_0.8057><y_0.9523><class_Picture>\n\n<x_0.7168><y_0.9594>THE MARK OF QUALITY<x_0.7939><y_0.9766><class_Caption>",
+  "elapsed_sec": 1.516780287027359,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 347,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

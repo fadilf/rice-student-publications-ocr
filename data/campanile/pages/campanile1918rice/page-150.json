@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        535.0814421423538,
+        333.84000000000003,
+        1129.090509936575,
+        382.55999999999995
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        323.6875388301621,
+        427.44,
+        782.5527182522904,
+        1111.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        394.08716899224805,
+        1151.28,
+        708.2528315715293,
+        1168.0800000000002
+      ],
+      "text": "JAMES PHILIP MARKHAM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        474.04242762508807,
+        1175.52,
+        622.6422009866103,
+        1194.48
+      ],
+      "text": "Editor-in-Chief"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        898.780362508809,
+        425.52000000000004,
+        1350.0400417195208,
+        1110.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        952.0188639887244,
+        1149.36,
+        1289.196040028189,
+        1166.16
+      ],
+      "text": "ELSBETH THOMPSON ROWE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1041.5297510923185,
+        1177.44,
+        1201.6352811839322,
+        1192.56
+      ],
+      "text": "Associate Editor"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        327.3927825229035,
+        1291.92,
+        780.6025899929529,
+        1976.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.298169415081,
+        2011.92,
+        694.9919594080338,
+        2030.6399999999999
+      ],
+      "text": "EDWIN HALL HATHORN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        464.48679915433405,
+        2038.08,
+        641.5584451021846,
+        2058.72
+      ],
+      "text": "Business Manager"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        900.7304907681466,
+        1290.0,
+        1351.9901699788581,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        933.1026198731499,
+        2008.08,
+        1315.7177843551797,
+        2026.8000000000002
+      ],
+      "text": "FLORENCE ELAINE STOCKWELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1094.9632653981678,
+        2034.48,
+        1197.7350246652572,
+        2051.28
+      ],
+      "text": "Art Editor"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        91.23225031712472,
+        2145.12,
+        1593.8060741367158,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3477><y_0.1391>THE CAMPANILE<x_0.6523><y_0.1594><class_Title>\n\n<x_0.2393><y_0.1781><x_0.4746><y_0.4633><class_Picture>\n\n<x_0.2754><y_0.4797>JAMES PHILIP MARKHAM<x_0.4365><y_0.4867><class_Caption>\n\n<x_0.3164><y_0.4898>Editor-in-Chief<x_0.3926><y_0.4977><class_Caption>\n\n<x_0.5342><y_0.1773><x_0.7656><y_0.4625><class_Picture>\n\n<x_0.5615><y_0.4789>ELSBETH THOMPSON ROWE<x_0.7344><y_0.4859><class_Caption>\n\n<x_0.6074><y_0.4906>Associate Editor<x_0.6895><y_0.4969><class_Caption>\n\n<x_0.2412><y_0.5383><x_0.4736><y_0.8234><class_Picture>\n\n<x_0.2832><y_0.8383>EDWIN HALL HATHORN<x_0.4297><y_0.8461><class_Caption>\n\n<x_0.3115><y_0.8492>Business Manager<x_0.4023><y_0.8578><class_Caption>\n\n<x_0.5352><y_0.5375><x_0.7666><y_0.8211><class_Picture>\n\n<x_0.5518><y_0.8367>FLORENCE ELAINE STOCKWELL<x_0.748><y_0.8445><class_Caption>\n\n<x_0.6348><y_0.8477>Art Editor<x_0.6875><y_0.8547><class_Caption>\n\n<x_0.1201><y_0.8938><x_0.8906><y_0.9602><class_Picture>",
+  "elapsed_sec": 2.37193900346756,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 150,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

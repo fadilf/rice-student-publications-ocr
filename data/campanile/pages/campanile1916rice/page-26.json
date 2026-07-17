@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        166.3817844428872,
+        103.19999999999999,
+        1660.1524854940435,
+        268.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        164.62601373510861,
+        470.64,
+        1652.5441457603365,
+        1659.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        587.571668675543,
+        1683.84,
+        1233.3051178696567,
+        1702.5600000000002
+      ],
+      "text": "THE CLOSTER OF THE ADMINISTRATION BUILDING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.77344470918007,
+        1861.92,
+        1662.1033418360196,
+        2323.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1562><y_0.043><x_0.9219><y_0.1117><class_Picture>\n\n<x_0.1553><y_0.1961><x_0.918><y_0.6914><class_Picture>\n\n<x_0.3721><y_0.7016>THE CLOSTER OF THE ADMINISTRATION BUILDING<x_0.7031><y_0.7094><class_Caption>\n\n<x_0.1523><y_0.7758><x_0.9229><y_0.968><class_Picture>",
+  "elapsed_sec": 0.8490042686462402,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 26,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        442.0521853171776,
+        909.36,
+        1034.576729864576,
+        1140.0
+      ],
+      "text": "We don't care if you cuss us- Just start up your groans, It's the plain truth that hurts And the hit dog that moans;"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        451.6121796151105,
+        1190.6399999999999,
+        992.6298161083392,
+        1395.1200000000001
+      ],
+      "text": "If your name is here mentioned, You cannot object, For you've thoroughly earned Our disrespect—."
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.3789>We don't care if you cuss us- Just start up your groans, It's the plain truth that hurts And the hit dog that moans;<x_0.6084><y_0.475><class_Text>\n\n<x_0.3096><y_0.4961>If your name is here mentioned, You cannot object, For you've thoroughly earned Our disrespect—.<x_0.5869><y_0.5813><class_Text>",
+  "elapsed_sec": 2.5196217000484467,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.58",
+  "page": 285,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

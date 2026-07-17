@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        604.215455861071,
+        388.08000000000004,
+        954.731878437048,
+        440.64000000000004
+      ],
+      "text": "THE BAND"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        192.84142402315484,
+        496.79999999999995,
+        1360.4492735166425,
+        1151.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        228.92686541244575,
+        1201.92,
+        1328.0699044862517,
+        1243.2
+      ],
+      "text": "TOP ROW: MADERO, HATHORN (J. B.), CARR, WILBUR, FORREST, LILLARD, ZAMA (A. V.), PETERSON, HARP, THORNTON BOTTOM ROW: BAKER, MEADOR, WALLACE, HATHORN (E. H.), BULBROOK, REAVLEY, MILIS, SKILES"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        648.1031548480462,
+        1383.84,
+        909.0886714905931,
+        1423.1999999999998
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        474.69797973950796,
+        1470.0,
+        1082.2987901591896,
+        1541.28
+      ],
+      "text": "President, Harry Marshall Bullbrook Secretary-Treasurer, John Holland Harp"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        650.0537192474675,
+        1683.84,
+        912.7947438494934,
+        1723.1999999999998
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.54749638205502,
+        1770.0,
+        628.9876237337193,
+        2023.1999999999998
+      ],
+      "text": "Peter Willis Baker, Jr. Harry Marshall Bullbrook Alfred Lewis Carr Robert Porter Forest John Holland Harp Edwin Hall Hathorn John Broadus Hathorn Roy Embry Lillard"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        911.0392358900144,
+        1771.9199999999998,
+        1358.4987091172213,
+        2025.12
+      ],
+      "text": "Carlos Benjamin Madero Newton Eugene Meador, Jr. Walter Thompson Millis Melvin Raymond Peterson Thomas Mack Reavley William Sydney Skiles Horace Edward Thornton John Homer Wallace"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        592.9021823444284,
+        2026.8000000000002,
+        952.7813140376267,
+        2054.88
+      ],
+      "text": "Herbert Wray Wilbur"
+    }
+  ],
+  "raw_text": "<x_0.3945><y_0.1617>THE BAND<x_0.5742><y_0.1836><class_Title>\n\n<x_0.1836><y_0.207><x_0.7822><y_0.4797><class_Picture>\n\n<x_0.2021><y_0.5008>TOP ROW: MADERO, HATHORN (J. B.), CARR, WILBUR, FORREST, LILLARD, ZAMA (A. V.), PETERSON, HARP, THORNTON BOTTOM ROW: BAKER, MEADOR, WALLACE, HATHORN (E. H.), BULBROOK, REAVLEY, MILIS, SKILES<x_0.7656><y_0.518><class_Caption>\n\n<x_0.417><y_0.5766>OFFICERS<x_0.5508><y_0.593><class_Section-header>\n\n<x_0.3281><y_0.6125>President, Harry Marshall Bullbrook Secretary-Treasurer, John Holland Harp<x_0.6396><y_0.6422><class_Text>\n\n<x_0.418><y_0.7016>MEMBERS<x_0.5527><y_0.718><class_Section-header>\n\n<x_0.1855><y_0.7375>Peter Willis Baker, Jr. Harry Marshall Bullbrook Alfred Lewis Carr Robert Porter Forest John Holland Harp Edwin Hall Hathorn John Broadus Hathorn Roy Embry Lillard<x_0.4072><y_0.843><class_Text>\n\n<x_0.5518><y_0.7383>Carlos Benjamin Madero Newton Eugene Meador, Jr. Walter Thompson Millis Melvin Raymond Peterson Thomas Mack Reavley William Sydney Skiles Horace Edward Thornton John Homer Wallace<x_0.7812><y_0.8438><class_Text>\n\n<x_0.3887><y_0.8445>Herbert Wray Wilbur<x_0.5732><y_0.8562><class_Text>",
+  "elapsed_sec": 2.8040135204792023,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 83,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

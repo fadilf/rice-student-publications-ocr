@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        295.35977142857143,
+        466.8,
+        392.5124571428571,
+        500.64000000000004
+      ],
+      "text": "_Danny_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1264.9357714285713,
+        1713.84,
+        1318.389257142857,
+        1740.0
+      ],
+      "text": "_Cab_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        504.8818285714285,
+        2011.92,
+        962.1627428571428,
+        2047.4399999999998
+      ],
+      "text": "_Just People About the Sallyport_"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1945>_Danny_<x_0.2637><y_0.2086><class_Caption>\n\n<x_0.7109><y_0.7141>_Cab_<x_0.7383><y_0.725><class_Caption>\n\n<x_0.3213><y_0.8383>_Just People About the Sallyport_<x_0.5557><y_0.8531><class_Caption>",
+  "elapsed_sec": 0.8793210685253143,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 115,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

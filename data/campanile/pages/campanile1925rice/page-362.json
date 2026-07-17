@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        665.1693304904052,
+        727.4399999999999,
+        983.247483724236,
+        780.0
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.31089353233835,
+        825.12,
+        1204.0104938166312,
+        894.4799999999999
+      ],
+      "text": "# Anderson Clayton & Co."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        585.2109964463397,
+        1741.92,
+        1049.7494152096658,
+        2124.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        234.75946894100926,
+        2156.16,
+        446.16150334044073,
+        2201.28
+      ],
+      "text": "Preston 9"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        640.4017489694386,
+        2154.48,
+        1006.0648619758351,
+        2203.2000000000003
+      ],
+      "text": "109 Main Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1213.5664898365317,
+        2152.56,
+        1400.2009427149965,
+        2190.0
+      ],
+      "text": "Houston"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        196.53548486140724,
+        2295.12,
+        267.1328432125089,
+        2325.12
+      ],
+      "text": "[28]"
+    }
+  ],
+  "raw_text": "<x_0.418><y_0.3031>_Compliments of_<x_0.5811><y_0.325><class_Caption>\n\n<x_0.3027><y_0.3438># Anderson Clayton & Co.<x_0.6943><y_0.3727><class_Caption>\n\n<x_0.377><y_0.7258><x_0.6152><y_0.8852><class_Picture>\n\n<x_0.1973><y_0.8984>Preston 9<x_0.3057><y_0.9172><class_Caption>\n\n<x_0.4053><y_0.8977>109 Main Street<x_0.5928><y_0.918><class_Caption>\n\n<x_0.6992><y_0.8969>Houston<x_0.7949><y_0.9125><class_Caption>\n\n<x_0.1777><y_0.9563>[28]<x_0.2139><y_0.9688><class_Page-footer>",
+  "elapsed_sec": 2.085130453109741,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 362,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

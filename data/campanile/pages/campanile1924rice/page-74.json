@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.05068567355667,
+        254.88,
+        676.3695965787598,
+        864.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        733.5344604419101,
+        264.48,
+        1392.783863150392,
+        470.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        906.9800712758375,
+        553.2,
+        1249.96925445474,
+        581.28
+      ],
+      "text": "RAY LYNCH ROUNTREE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        979.3628852459017,
+        586.8,
+        1179.342357804704,
+        618.7199999999999
+      ],
+      "text": "Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        760.2634240912331,
+        639.36,
+        1396.4907997148969,
+        772.5600000000001
+      ],
+      "text": "Candidate for B.S. degree; Band '21-'23; Honor Council '23-'24; Y.M.C.A. Cabinet '23-\"24; Engineering Society '23- '24; Chemical Society '22-\"24; Vice President '23-24; Hohenthal Scholar '23-*24; Chemistry Assistant '23-’24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        935.4649522451889,
+        860.64,
+        1398.4418189593728,
+        1470.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        371.62039059158946,
+        1094.8799999999999,
+        705.0495794725588,
+        1125.12
+      ],
+      "text": "JOHN BRYAN RUSHING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        415.32322166785457,
+        1128.72,
+        661.151646471846,
+        1158.72
+      ],
+      "text": "Groveton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        221.00170491803277,
+        1179.36,
+        855.4731632216678,
+        1261.92
+      ],
+      "text": "Candidate for B.A. degree; Y.M. C.A. '21-\"22; Band '2I-'23; Les Hiboux '23-''24; Assistant in Biology '22-'24; Honors in Biology."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.65966072701355,
+        1460.64,
+        678.3206158232359,
+        2070.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        870.6911133285817,
+        1723.1999999999998,
+        1289.9651489665002,
+        1751.28
+      ],
+      "text": "RAYWARD POWELL ST. JOHN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        964.1449351389879,
+        1754.8799999999999,
+        1198.4623464005704,
+        1786.8000000000002
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        763.9703606557376,
+        1807.44,
+        1251.7251717747683,
+        1835.52
+      ],
+      "text": "Candidate for B. A. degree; Les Hiboux."
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1062><x_0.4248><y_0.3602><class_Picture>\n\n<x_0.4541><y_0.1102><x_0.792><y_0.1961><class_Picture>\n\n<x_0.543><y_0.2305>RAY LYNCH ROUNTREE<x_0.7188><y_0.2422><class_Caption>\n\n<x_0.5801><y_0.2445>Dallas, Texas<x_0.6826><y_0.2578><class_Caption>\n\n<x_0.4678><y_0.2664>Candidate for B.S. degree; Band '21-'23; Honor Council '23-'24; Y.M.C.A. Cabinet '23-\"24; Engineering Society '23- '24; Chemical Society '22-\"24; Vice President '23-24; Hohenthal Scholar '23-*24; Chemistry Assistant '23-’24.<x_0.7939><y_0.3219><class_Caption>\n\n<x_0.5576><y_0.3586><x_0.7949><y_0.6125><class_Picture>\n\n<x_0.2686><y_0.4562>JOHN BRYAN RUSHING<x_0.4395><y_0.4688><class_Caption>\n\n<x_0.291><y_0.4703>Groveton, Texas<x_0.417><y_0.4828><class_Caption>\n\n<x_0.1914><y_0.4914>Candidate for B.A. degree; Y.M. C.A. '21-\"22; Band '2I-'23; Les Hiboux '23-''24; Assistant in Biology '22-'24; Honors in Biology.<x_0.5166><y_0.5258><class_Caption>\n\n<x_0.1943><y_0.6086><x_0.4258><y_0.8625><class_Picture>\n\n<x_0.5244><y_0.718>RAYWARD POWELL ST. JOHN<x_0.7393><y_0.7297><class_Caption>\n\n<x_0.5723><y_0.7312>Houston, Texas<x_0.6924><y_0.7445><class_Caption>\n\n<x_0.4697><y_0.7531>Candidate for B. A. degree; Les Hiboux.<x_0.7197><y_0.7648><class_Caption>",
+  "elapsed_sec": 1.3997585773468018,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 74,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

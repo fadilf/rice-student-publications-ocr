@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        263.7551198887343,
+        412.56,
+        1126.867059805285,
+        504.48
+      ],
+      "text": "Things That Cost Nothing"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        486.7517173852573,
+        633.84,
+        1269.8736267037552,
+        753.84
+      ],
+      "text": "Are often more valuable than high\npriced commodities."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        484.80074102920724,
+        856.8,
+        1267.9226503477053,
+        1091.28
+      ],
+      "text": "Take courtesy for instance. Cour-\ntesy does not cost a dime—but cour-\ntesy, with a little dash of “Instant\nService” has built this bank."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        488.7026937413075,
+        1209.3600000000001,
+        1216.4168745479835,
+        1263.84
+      ],
+      "text": "We believe you will like Courtesy."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        795.3961769123783,
+        1488.7199999999998,
+        953.4252617524338,
+        1552.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        301.9942564673157,
+        1760.64,
+        1445.0713034770513,
+        1813.1999999999998
+      ],
+      "text": "The National Bank of Commerce"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        675.411131015299,
+        1856.1599999999999,
+        1075.3612840055632,
+        1893.8400000000001
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        667.8023232267037,
+        2011.92,
+        1079.2632367176632,
+        2054.88
+      ],
+      "text": "“The Bank of Courtesy”"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1719>Things That Cost Nothing<x_0.6455><y_0.2102><class_Title>\n\n<x_0.3174><y_0.2641>Are often more valuable than high\npriced commodities.<x_0.7188><y_0.3141><class_Text>\n\n<x_0.3164><y_0.357>Take courtesy for instance. Cour-\ntesy does not cost a dime—but cour-\ntesy, with a little dash of “Instant\nService” has built this bank.<x_0.7178><y_0.4547><class_Text>\n\n<x_0.3184><y_0.5039>We believe you will like Courtesy.<x_0.6914><y_0.5266><class_Text>\n\n<x_0.4756><y_0.6203><x_0.5566><y_0.6469><class_Picture>\n\n<x_0.2227><y_0.7336>The National Bank of Commerce<x_0.8086><y_0.7555><class_Caption>\n\n<x_0.4141><y_0.7734>HOUSTON, TEXAS<x_0.6191><y_0.7891><class_Caption>\n\n<x_0.4102><y_0.8383>“The Bank of Courtesy”<x_0.6211><y_0.8562><class_Caption>",
+  "elapsed_sec": 1.559097796678543,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 354,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

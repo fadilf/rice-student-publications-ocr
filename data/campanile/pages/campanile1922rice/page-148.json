@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        643.5146497476568,
+        603.064,
+        1227.120599855804,
+        650.254
+      ],
+      "text": "THE TATTLERS DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.19930209084356,
+        684.376,
+        1484.5128467195386,
+        1257.1899999999998
+      ],
+      "text": "The Tattlers Second Annual Dance, one of the outstanding social events of the year, was given at the Country Club the evening of April 17. At nine o'clock the Grand March was led by Miss Virginia Attwell, president of the club, and Mr. Edwin Dyer. The spacious halls of the country club were converted into a veritable Japanese Garden of vari-colored flowers and lanterns in pastel shades. The two large fireplaces were banked with green vines, around which were flower beds of hyacinths, while fountains of colored waters were placed amid the flowers. The anteroom was converted into a wisteria arbor, and other arbors covered with wisteria and cherry blossoms were placed about rooms. The lights were shaded by upturned Japanese parasols, from which hung cloisters of flowers and vines, and between the hanging lights were lanterns of various shapes and hues. An artistic Japanese Shrine housed the musicians' corner. The buffet supper was placed on the porch amid clusters of flowers. The programs were dainty cards featuring the club seal."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        591.6036083633742,
+        1446.434,
+        1167.7375146359047,
+        1491.6879999999999
+      ],
+      "text": "FRESHMAN BOAT RIDE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.4969528478731,
+        1525.81,
+        1472.9115155010813,
+        1815.0
+      ],
+      "text": "The afternoon of April 22nd found the annual Freshman Boat Ride well under way, as the Nicholaus steamed down the ship channel. The San Jacinto Battle Grounds was the destination, and here the crowd landed to partake of dancing and later to indulge in eats. At seven o'clock the music again started and the crowd danced merrily on until the rising of the moon. The return trip lost none of the enjoyment of the earlier evening, as stringed instruments produced soft music, and ice-cream and soda-pop were bountifully served."
+    }
+  ],
+  "raw_text": "<x_0.4102><y_0.2492>THE TATTLERS DANCE<x_0.707><y_0.2687><class_Section-header>\n\n<x_0.2295><y_0.2828>The Tattlers Second Annual Dance, one of the outstanding social events of the year, was given at the Country Club the evening of April 17. At nine o'clock the Grand March was led by Miss Virginia Attwell, president of the club, and Mr. Edwin Dyer. The spacious halls of the country club were converted into a veritable Japanese Garden of vari-colored flowers and lanterns in pastel shades. The two large fireplaces were banked with green vines, around which were flower beds of hyacinths, while fountains of colored waters were placed amid the flowers. The anteroom was converted into a wisteria arbor, and other arbors covered with wisteria and cherry blossoms were placed about rooms. The lights were shaded by upturned Japanese parasols, from which hung cloisters of flowers and vines, and between the hanging lights were lanterns of various shapes and hues. An artistic Japanese Shrine housed the musicians' corner. The buffet supper was placed on the porch amid clusters of flowers. The programs were dainty cards featuring the club seal.<x_0.8379><y_0.5195><class_Text>\n\n<x_0.3838><y_0.5977>FRESHMAN BOAT RIDE<x_0.6768><y_0.6164><class_Section-header>\n\n<x_0.2266><y_0.6305>The afternoon of April 22nd found the annual Freshman Boat Ride well under way, as the Nicholaus steamed down the ship channel. The San Jacinto Battle Grounds was the destination, and here the crowd landed to partake of dancing and later to indulge in eats. At seven o'clock the music again started and the crowd danced merrily on until the rising of the moon. The return trip lost none of the enjoyment of the earlier evening, as stringed instruments produced soft music, and ice-cream and soda-pop were bountifully served.<x_0.832><y_0.75><class_Text>",
+  "elapsed_sec": 4.550770282745361,
+  "image_size": [
+    1639,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 148,
+  "render_size": [
+    1639,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

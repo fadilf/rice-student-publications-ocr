@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        426.8260198250729,
+        545.52,
+        1314.3745119533528,
+        676.8
+      ],
+      "text": "THE BASKETBALL SQUAD OF 1920"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        278.4137142857143,
+        793.2,
+        1449.720293877551,
+        1704.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        284.06937376093293,
+        1753.2,
+        451.59390787172015,
+        1773.84
+      ],
+      "text": "Left to Right:"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        329.7046950437317,
+        1779.36,
+        1106.8703160349855,
+        1801.92
+      ],
+      "text": "First Row. Timpson, Lovett, Della Valle, Alexander, Brown."
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        331.6549224489795,
+        1807.44,
+        1164.011979008746,
+        1828.0800000000002
+      ],
+      "text": "Second Row. Manley, Moore, Kennedy, Mathewson, Coleman, Rose."
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        331.6549224489795,
+        1833.84,
+        1232.4649609329447,
+        1856.1599999999999
+      ],
+      "text": "Third Row. Dr. Jack (trainer), McCorquodale, Moler, Arbuckle, Mann."
+    }
+  ],
+  "raw_text": "<x_0.3066><y_0.2273>THE BASKETBALL SQUAD OF 1920<x_0.7617><y_0.282><class_Title>\n\n<x_0.2305><y_0.3305><x_0.8311><y_0.7102><class_Picture>\n\n<x_0.2334><y_0.7305>Left to Right:<x_0.3193><y_0.7391><class_Caption>\n\n<x_0.2568><y_0.7414>First Row. Timpson, Lovett, Della Valle, Alexander, Brown.<x_0.6553><y_0.7508><class_Bibliography>\n\n<x_0.2578><y_0.7531>Second Row. Manley, Moore, Kennedy, Mathewson, Coleman, Rose.<x_0.6846><y_0.7617><class_Bibliography>\n\n<x_0.2578><y_0.7641>Third Row. Dr. Jack (trainer), McCorquodale, Moler, Arbuckle, Mann.<x_0.7197><y_0.7734><class_Bibliography>",
+  "elapsed_sec": 1.9286586940288544,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 160,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        166.2912234432235,
+        382.55999999999995,
+        867.2923663003663,
+        532.56
+      ],
+      "text": "M ORE AND MORE Rice In- stitute boys are manifest ing interest in"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        240.6043663003663,
+        556.8000000000001,
+        791.0287472527473,
+        725.52
+      ],
+      "text": "Sakowitz Bros. CLOTHES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        158.68436630036626,
+        751.9200000000001,
+        869.2428424908425,
+        958.08
+      ],
+      "text": "because they have learned to recognize the difference between the superficial appeal of price, and the solid satisfaction of quality."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        899.670271062271,
+        536.16,
+        1341.4531282051282,
+        1432.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        164.3407472527473,
+        1475.52,
+        943.3609377289379,
+        1606.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        351.0013186813187,
+        1621.9199999999998,
+        766.2576996336996,
+        1650.0
+      ],
+      "text": "On Main Street at Preston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        162.5853186813187,
+        1837.4399999999998,
+        349.2458901098901,
+        1895.52
+      ],
+      "text": "C. L. DESEL President"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        638.6965567765567,
+        1839.36,
+        937.7045567765567,
+        1897.4399999999998
+      ],
+      "text": "F. A. BOETTCHER<br> Vice-Pres. and Treas."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1135.8729377289378,
+        1835.52,
+        1343.4036043956046,
+        1899.36
+      ],
+      "text": "FRED AUTRY Secretary"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        467.2496996336996,
+        1966.8,
+        1032.8877948717948,
+        1998.72
+      ],
+      "text": "# DESEL-BOETTCHER CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        653.910271062271,
+        2010.0,
+        846.2272234432234,
+        2036.16
+      ],
+      "text": "(Incorporated)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        345.34493772893774,
+        2056.8,
+        1160.643985347985,
+        2148.72
+      ],
+      "text": "THE FANCY FRUIT HOUSE OF TEXAS WHOLESALE FRUITS, PRODUCE, BUTTER, CHEESE, EGGS AND POULTRY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        613.9255091575092,
+        2191.92,
+        888.1624615384616,
+        2220.0
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1594>M ORE AND MORE Rice In- stitute boys are manifest ing interest in<x_0.5342><y_0.2219><class_Text>\n\n<x_0.2129><y_0.232>Sakowitz Bros. CLOTHES<x_0.4951><y_0.3023><class_Section-header>\n\n<x_0.1709><y_0.3133>because they have learned to recognize the difference between the superficial appeal of price, and the solid satisfaction of quality.<x_0.5352><y_0.3992><class_Text>\n\n<x_0.5508><y_0.2234><x_0.7773><y_0.5969><class_Picture>\n\n<x_0.1738><y_0.6148><x_0.5732><y_0.6695><class_Picture>\n\n<x_0.2695><y_0.6758>On Main Street at Preston<x_0.4824><y_0.6875><class_Caption>\n\n<x_0.1729><y_0.7656>C. L. DESEL President<x_0.2686><y_0.7898><class_Caption>\n\n<x_0.417><y_0.7664>F. A. BOETTCHER<br> Vice-Pres. and Treas.<x_0.5703><y_0.7906><class_Caption>\n\n<x_0.6719><y_0.7648>FRED AUTRY Secretary<x_0.7783><y_0.7914><class_Caption>\n\n<x_0.3291><y_0.8195># DESEL-BOETTCHER CO.<x_0.6191><y_0.8328><class_Section-header>\n\n<x_0.4248><y_0.8375>(Incorporated)<x_0.5234><y_0.8484><class_Text>\n\n<x_0.2666><y_0.857>THE FANCY FRUIT HOUSE OF TEXAS WHOLESALE FRUITS, PRODUCE, BUTTER, CHEESE, EGGS AND POULTRY<x_0.6846><y_0.8953><class_Text>\n\n<x_0.4043><y_0.9133>HOUSTON, TEXAS<x_0.5449><y_0.925><class_Text>",
+  "elapsed_sec": 1.5539233088493347,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 337,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

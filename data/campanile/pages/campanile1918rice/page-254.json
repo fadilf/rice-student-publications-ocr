@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        687.3864591966174,
+        425.52000000000004,
+        976.7854928823116,
+        712.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        272.2041527836505,
+        864.48,
+        1382.4121708245243,
+        1094.8799999999999
+      ],
+      "text": "# TEOLIN PILOT COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        405.39791289640596,
+        1175.52,
+        1247.268282452431,
+        1235.52
+      ],
+      "text": "Bookellers, Stationers and Office"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        710.2029598308668,
+        1293.8400000000001,
+        942.4632355179704,
+        1350.0
+      ],
+      "text": "Outfitters"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        460.7815554615927,
+        1445.52,
+        1188.179396194503,
+        1477.44
+      ],
+      "text": "409 Main Street 1010 Preston Avenue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.1364442565186,
+        1561.92,
+        1051.0853795630724,
+        1604.8799999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        542.6869423537703,
+        1768.0800000000002,
+        1043.479879351656,
+        1966.8
+      ],
+      "text": "BOOKSELLERS TO RICE INSTITUTE AND TO ALL HOUSTON’S PUBLIC AND PRIVATE SCHOOLS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        538.7866858350951,
+        1681.9199999999998,
+        1117.779766032417,
+        2053.2000000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4258><y_0.1773><x_0.5742><y_0.2969><class_Picture>\n\n<x_0.2129><y_0.3602># TEOLIN PILOT COMPANY<x_0.7822><y_0.4562><class_Title>\n\n<x_0.2812><y_0.4898>Bookellers, Stationers and Office<x_0.7129><y_0.5148><class_Caption>\n\n<x_0.4375><y_0.5391>Outfitters<x_0.5566><y_0.5625><class_Section-header>\n\n<x_0.3096><y_0.6023>409 Main Street 1010 Preston Avenue<x_0.6826><y_0.6156><class_Text>\n\n<x_0.3867><y_0.6508>HOUSTON, TEXAS<x_0.6123><y_0.6687><class_Text>\n\n<x_0.3516><y_0.7367>BOOKSELLERS TO RICE INSTITUTE AND TO ALL HOUSTON’S PUBLIC AND PRIVATE SCHOOLS<x_0.6084><y_0.8195><class_Text>\n\n<x_0.3496><y_0.7008><x_0.6465><y_0.8555><class_Picture>",
+  "elapsed_sec": 9.022309422492981,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 254,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

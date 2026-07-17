@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        1316.4384,
+        474.47999999999996,
+        1478.359542857143,
+        508.08
+      ],
+      "text": "_Crap Game_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        291.4580571428572,
+        1664.8799999999999,
+        472.4976000000001,
+        1693.2
+      ],
+      "text": "_Grub Hound_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        613.5445714285714,
+        2064.48,
+        1169.733942857143,
+        2098.08
+      ],
+      "text": "_Dorms Open; Candy and Grub Hounds_"
+    }
+  ],
+  "raw_text": "<x_0.7373><y_0.1977>_Crap Game_<x_0.8203><y_0.2117><class_Caption>\n\n<x_0.2119><y_0.6937>_Grub Hound_<x_0.3047><y_0.7055><class_Caption>\n\n<x_0.377><y_0.8602>_Dorms Open; Candy and Grub Hounds_<x_0.6621><y_0.8742><class_Caption>",
+  "elapsed_sec": 0.8244512677192688,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 100,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

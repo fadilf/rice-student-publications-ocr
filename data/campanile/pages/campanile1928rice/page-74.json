@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.6821714285714,
+        270.0,
+        1453.5836571428572,
+        1601.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        306.67474285714286,
+        1691.28,
+        1343.1651428571429,
+        1897.4399999999998
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**BRITTON** & **CALLAHAN** & **CLEAVES** & **CULL** & \\\\\nBROWN, M. & CAMPBELL & COWAN & DEEN & \\\\\nBRYAN & CLARK & COX & DERRICK & \\\\\nBYRNE & CLAY & CRAIN & DOWNS & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1125><x_0.8076><y_0.6672><class_Picture>\n\n<x_0.2197><y_0.7047>\\begin{tabular}{ccccc}\n**BRITTON** & **CALLAHAN** & **CLEAVES** & **CULL** & \\\\\nBROWN, M. & CAMPBELL & COWAN & DEEN & \\\\\nBRYAN & CLARK & COX & DERRICK & \\\\\nBYRNE & CLAY & CRAIN & DOWNS & \\\\\n\\end{tabular}<x_0.751><y_0.7906><class_Table>",
+  "elapsed_sec": 2.359483003616333,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 74,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

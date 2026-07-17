@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        192.51682394868138,
+        277.44,
+        1394.7348823948682,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        793.2,
+        1392.783863150392,
+        988.08
+      ],
+      "text": "The civil engineers displayed their apparatus and work in the physics building. Here also was the physics department collection of wonders-the frigid liquid air, the heavy stepping fly, and the deadly looking, but harmless, Telsa spark. The biology department had an exhibit of bacteria slides and the famous 14 foot tapeworm."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        993.84,
+        1394.7348823948682,
+        1228.0800000000002
+      ],
+      "text": "The mechanical laboratory, like the physics building, was well-lighted and a large searchlight helped to guide the visitors across the campus. The chemists had a large exhibit and kept their apparatus constantly at work. They had a complete equipment for testing \"hooch\" and a moral as well as a scientific lesson was graphically presented. A novel addition to the show was the very striking exhibit of architectural plates and art work."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        1233.84,
+        1394.7348823948682,
+        1445.52
+      ],
+      "text": "Huge electric motors and noisy gas and oil engines made the lay visitors to the mechanical and electrical exhibits a bit dazed. Of this there can be no doubt --those engineers sure know their subject and they have the very best to work with. The immaculate power house, was as usual, one of the most interesting spots at the show."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        196.22376051318605,
+        1453.2,
+        1390.832843905916,
+        1601.28
+      ],
+      "text": "Jeff Montgomery headed the list of officials for the show and to him and his staff, both students and faculty members, are due great credit for presenting the merits of Rice to the outside world in a way which has been very advantageous to the Institute."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        186.66376621525308,
+        1644.48,
+        1392.783863150392,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1768><y_0.1156><x_0.793><y_0.3133><class_Picture>\n\n<x_0.1787><y_0.3305>The civil engineers displayed their apparatus and work in the physics building. Here also was the physics department collection of wonders-the frigid liquid air, the heavy stepping fly, and the deadly looking, but harmless, Telsa spark. The biology department had an exhibit of bacteria slides and the famous 14 foot tapeworm.<x_0.792><y_0.4117><class_Text>\n\n<x_0.1787><y_0.4141>The mechanical laboratory, like the physics building, was well-lighted and a large searchlight helped to guide the visitors across the campus. The chemists had a large exhibit and kept their apparatus constantly at work. They had a complete equipment for testing \"hooch\" and a moral as well as a scientific lesson was graphically presented. A novel addition to the show was the very striking exhibit of architectural plates and art work.<x_0.793><y_0.5117><class_Text>\n\n<x_0.1787><y_0.5141>Huge electric motors and noisy gas and oil engines made the lay visitors to the mechanical and electrical exhibits a bit dazed. Of this there can be no doubt --those engineers sure know their subject and they have the very best to work with. The immaculate power house, was as usual, one of the most interesting spots at the show.<x_0.793><y_0.6023><class_Text>\n\n<x_0.1787><y_0.6055>Jeff Montgomery headed the list of officials for the show and to him and his staff, both students and faculty members, are due great credit for presenting the merits of Rice to the outside world in a way which has been very advantageous to the Institute.<x_0.791><y_0.6672><class_Text>\n\n<x_0.1738><y_0.6852><x_0.792><y_0.8891><class_Picture>",
+  "elapsed_sec": 1.5841094553470612,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 149,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

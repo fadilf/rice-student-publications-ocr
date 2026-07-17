@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        679.117986091794,
+        326.15999999999997,
+        993.4202770514602,
+        789.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        414.3704945757997,
+        948.7199999999999,
+        1283.1402659248956,
+        1057.44
+      ],
+      "text": "# Be Old College Inn"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.9942564673157,
+        1078.08,
+        1385.9567198887344,
+        1121.28
+      ],
+      "text": "It is more than an eating place. It is a part of your college days."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        526.7467326842836,
+        1293.8400000000001,
+        1164.9110987482613,
+        1335.1200000000001
+      ],
+      "text": "We are proud of the fact that we print"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        637.1719944367177,
+        1393.2,
+        1069.703452573018,
+        1456.8
+      ],
+      "text": "_The Thresher_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        494.3605251738525,
+        1574.88,
+        1197.2973062586925,
+        1800.0
+      ],
+      "text": "Our plant is thoroughly equipped for complete publication, newspaper service, linotyping and stereotyping"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        376.1313579972184,
+        1925.52,
+        1317.4774497913768,
+        1978.0800000000002
+      ],
+      "text": "WESTERN NEWSPAPER UNION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        608.6877396383866,
+        2013.84,
+        1081.2142130737134,
+        2047.4399999999998
+      ],
+      "text": "J. A. Hudson, Resident Manager"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        545.8663009735744,
+        2086.8,
+        1144.0356517385258,
+        2130.0
+      ],
+      "text": "1312 Walker Avenue Houston"
+    }
+  ],
+  "raw_text": "<x_0.416><y_0.1359><x_0.5771><y_0.3289><class_Picture>\n\n<x_0.2803><y_0.3953># Be Old College Inn<x_0.7256><y_0.4406><class_Title>\n\n<x_0.2227><y_0.4492>It is more than an eating place. It is a part of your college days.<x_0.7783><y_0.4672><class_Text>\n\n<x_0.3379><y_0.5391>We are proud of the fact that we print<x_0.665><y_0.5563><class_Text>\n\n<x_0.3945><y_0.5805>_The Thresher_<x_0.6162><y_0.607><class_Section-header>\n\n<x_0.3213><y_0.6562>Our plant is thoroughly equipped for complete publication, newspaper service, linotyping and stereotyping<x_0.6816><y_0.75><class_Text>\n\n<x_0.2607><y_0.8023>WESTERN NEWSPAPER UNION<x_0.7432><y_0.8242><class_Section-header>\n\n<x_0.3799><y_0.8391>J. A. Hudson, Resident Manager<x_0.6221><y_0.8531><class_Text>\n\n<x_0.3477><y_0.8695>1312 Walker Avenue Houston<x_0.6543><y_0.8875><class_Text>",
+  "elapsed_sec": 1.604227066040039,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 448,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        203.17522346041056,
+        399.35999999999996,
+        1382.3650416422286,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        227.94893841642227,
+        1068.72,
+        544.1551741935483,
+        1091.28
+      ],
+      "text": "# PIERRE NUMA ALMERAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.05473079178887,
+        1110.0,
+        487.0000680351906,
+        1132.56
+      ],
+      "text": "**Galveston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        212.73358592375365,
+        1151.28,
+        563.2718991202346,
+        1213.1999999999998
+      ],
+      "text": "Candidate for B. S. degree: Engineering Society '16-'21; Hall Committee '20-'21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        565.2225853372433,
+        1231.9199999999998,
+        1016.611375953079,
+        1254.48
+      ],
+      "text": "# MARGUERETTE HOOVER ATKINSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        730.8358451612903,
+        1273.1999999999998,
+        911.8595260997068,
+        1293.8400000000001
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        618.4763190615835,
+        1312.5600000000002,
+        969.0146322580645,
+        1395.1200000000001
+      ],
+      "text": "Candidate for B. A. degree: E.B.L.S. '17-'20; Y. W.C.A. '17.'20; Le. Hiboux. Vice President '18-'21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1077.6678545454545,
+        1306.8,
+        1325.2099354838708,
+        1327.44
+      ],
+      "text": "# HAROLD ATKINSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1117.656921994135,
+        1348.08,
+        1291.072926686217,
+        1368.72
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1028.120424633431,
+        1387.4399999999998,
+        1378.658737829912,
+        1552.5600000000002
+      ],
+      "text": "Candidate for B.A. degree: Engineering Society'16-'17; Students' Council'18; Baseball'17, '18; President Class'20; Chairman Hall Committee'20; Idlers; Y. M. C. A.; President Cranmer Club '21; Business Men's Club."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.78289970674487,
+        1618.0800000000002,
+        1380.6094240469208,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1943><y_0.1664><x_0.7988><y_0.4086><class_Picture>\n\n<x_0.207><y_0.4453># PIERRE NUMA ALMERAS<x_0.3691><y_0.4547><class_Section-header>\n\n<x_0.2373><y_0.4625>**Galveston, Texas**<x_0.3398><y_0.4719><class_Text>\n\n<x_0.1992><y_0.4797>Candidate for B. S. degree: Engineering Society '16-'21; Hall Committee '20-'21.<x_0.3789><y_0.5055><class_Text>\n\n<x_0.3799><y_0.5133># MARGUERETTE HOOVER ATKINSON<x_0.6113><y_0.5227><class_Section-header>\n\n<x_0.4648><y_0.5305>Houston, Texas<x_0.5576><y_0.5391><class_Text>\n\n<x_0.4072><y_0.5469>Candidate for B. A. degree: E.B.L.S. '17-'20; Y. W.C.A. '17.'20; Le. Hiboux. Vice President '18-'21.<x_0.5869><y_0.5813><class_Text>\n\n<x_0.6426><y_0.5445># HAROLD ATKINSON<x_0.7695><y_0.5531><class_Section-header>\n\n<x_0.6631><y_0.5617>Houston, Texas<x_0.752><y_0.5703><class_Text>\n\n<x_0.6172><y_0.5781>Candidate for B.A. degree: Engineering Society'16-'17; Students' Council'18; Baseball'17, '18; President Class'20; Chairman Hall Committee'20; Idlers; Y. M. C. A.; President Cranmer Club '21; Business Men's Club.<x_0.7969><y_0.6469><class_Text>\n\n<x_0.1982><y_0.6742><x_0.7979><y_0.8648><class_Picture>",
+  "elapsed_sec": 2.0143637657165527,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 47,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

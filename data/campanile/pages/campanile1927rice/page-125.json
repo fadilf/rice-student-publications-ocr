@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        780.0612440191388,
+        202.56,
+        858.0861244019138,
+        247.44
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.30189473684212,
+        298.08,
+        1412.452899521531,
+        774.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        229.40065071770331,
+        905.5200000000001,
+        1410.5022775119617,
+        1385.52
+      ],
+      "text": "\\begin{tabular}{ccccc}\nJEROME LEVY Houston & MARGARET LONG Houston & THOMAS LYON McGregor & SARAH McNeill Brazoria \\\\\nJOHNNY LILLY Houston & MARJORIE LONG Houston & JAMES McCELLAND Goshen, Ohio & ELIZABETH MACKEY Houston \\\\\nELIZABETH LOGAN Houston & OLLE LOREHN Houston & EVELYN McGINTY Houston & PENJAMIN MADERO, Jr. Parras, Coahuila, Mex. \\\\\nJOHN R. Logan, Jr. Fort Worth & BERNICE LUDEAU Houston & Mack McLeod West Columbia & ALICE MAKEIG Dumas \\\\\nKATIE LOGGINS Houston & MARY C. Lyman Houston & DOROTHY McMahan Houston & JOSEPHINE MARCHBANKS San Benito \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        227.6450909090909,
+        1507.44,
+        1406.6010334928228,
+        1985.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.46><y_0.0844>'30<x_0.5><y_0.1031><class_Title>\n\n<x_0.1797><y_0.1242><x_0.7842><y_0.3227><class_Picture>\n\n<x_0.1777><y_0.3773>\\begin{tabular}{ccccc}\nJEROME LEVY Houston & MARGARET LONG Houston & THOMAS LYON McGregor & SARAH McNeill Brazoria \\\\\nJOHNNY LILLY Houston & MARJORIE LONG Houston & JAMES McCELLAND Goshen, Ohio & ELIZABETH MACKEY Houston \\\\\nELIZABETH LOGAN Houston & OLLE LOREHN Houston & EVELYN McGINTY Houston & PENJAMIN MADERO, Jr. Parras, Coahuila, Mex. \\\\\nJOHN R. Logan, Jr. Fort Worth & BERNICE LUDEAU Houston & Mack McLeod West Columbia & ALICE MAKEIG Dumas \\\\\nKATIE LOGGINS Houston & MARY C. Lyman Houston & DOROTHY McMahan Houston & JOSEPHINE MARCHBANKS San Benito \\\\\n\\end{tabular}<x_0.7832><y_0.5773><class_Table>\n\n<x_0.1768><y_0.6281><x_0.7812><y_0.8273><class_Picture>",
+  "elapsed_sec": 1.270679235458374,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 125,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

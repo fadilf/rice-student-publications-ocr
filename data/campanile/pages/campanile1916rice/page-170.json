@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        174.54578431644694,
+        127.44,
+        1667.950910756419,
+        292.56
+      ],
+      "text": "THE CAMPANILE 124"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.8696916030534,
+        405.12,
+        1570.8220413601664,
+        2023.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        702.3183156141569,
+        2038.08,
+        1138.4230384455238,
+        2054.88
+      ],
+      "text": "DISADVANTAGES OF CO-EDUCATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        170.84006439972242,
+        2139.36,
+        1660.3444330326163,
+        2341.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1562><y_0.0531>THE CAMPANILE 124<x_0.9219><y_0.1219><class_Caption>\n\n<x_0.2061><y_0.1688><x_0.8721><y_0.843><class_Picture>\n\n<x_0.4268><y_0.8492>DISADVANTAGES OF CO-EDUCATION<x_0.6504><y_0.8562><class_Caption>\n\n<x_0.1543><y_0.8914><x_0.918><y_0.9758><class_Picture>",
+  "elapsed_sec": 6.572395503520966,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 170,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

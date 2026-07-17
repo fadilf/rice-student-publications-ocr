@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        280.19941910828027,
+        453.84,
+        954.371668789809,
+        667.44
+      ],
+      "text": "NASH-\"P. L.\" Rice's \"swarthy little quarterback,\" generated his cleven for the third time in 1920, and ranked among the best pilots in the State. His only fault was that he didn't run himself enough, for he rarely failed to gain when he did so. He left immediately after the close of the season, so that if he returns next year he will be ineligible, and he leaves a hole which will be difficult to fill."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.9047337579618,
+        793.2,
+        782.9521121019109,
+        1528.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.9545681528663,
+        1689.36,
+        956.126817834395,
+        1933.2
+      ],
+      "text": "BROWN-Speedy and a hard worker, Van made his letter in football first at end, in '18. He was shifted to the backfield the following year and became a fixture as a half for that season and in '20. Van played his stellar game against Southwestern in '20 when he got loose for a series of long gains and crossed the Pirate goal. It will take a good man to fill his place on the squad, for Brown leaves this year with three \"R's\" in football."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1047.5895847133756,
+        339.36,
+        1378.9227210191082,
+        973.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.2414675159237,
+        1014.48,
+        1388.4785324840764,
+        1278.72
+      ],
+      "text": "DEPRATO-\"De\" playing at left end was everything which could be desired. He was speedy at going down under punts, hard to knock off his feet, and adept at grabbing passes. He scored our lone touchdown against S. M. U. when he connected with a 35-yard pass from Dyer and raced across the goal line. \"De's\" sweater has three stripes on it, and he returns for his fourth next season."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1036.083607643312,
+        1316.16,
+        1376.9725554140127,
+        2030.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1891>NASH-\"P. L.\" Rice's \"swarthy little quarterback,\" generated his cleven for the third time in 1920, and ranked among the best pilots in the State. His only fault was that he didn't run himself enough, for he rarely failed to gain when he did so. He left immediately after the close of the season, so that if he returns next year he will be ineligible, and he leaves a hole which will be difficult to fill.<x_0.5645><y_0.2781><class_Text>\n\n<x_0.2207><y_0.3305><x_0.4766><y_0.6367><class_Picture>\n\n<x_0.2197><y_0.7039>BROWN-Speedy and a hard worker, Van made his letter in football first at end, in '18. He was shifted to the backfield the following year and became a fixture as a half for that season and in '20. Van played his stellar game against Southwestern in '20 when he got loose for a series of long gains and crossed the Pirate goal. It will take a good man to fill his place on the squad, for Brown leaves this year with three \"R's\" in football.<x_0.5654><y_0.8055><class_Text>\n\n<x_0.6123><y_0.1414><x_0.7822><y_0.4055><class_Picture>\n\n<x_0.5029><y_0.4227>DEPRATO-\"De\" playing at left end was everything which could be desired. He was speedy at going down under punts, hard to knock off his feet, and adept at grabbing passes. He scored our lone touchdown against S. M. U. when he connected with a 35-yard pass from Dyer and raced across the goal line. \"De's\" sweater has three stripes on it, and he returns for his fourth next season.<x_0.7871><y_0.5328><class_Text>\n\n<x_0.6064><y_0.5484><x_0.7812><y_0.8461><class_Picture>",
+  "elapsed_sec": 1.4039899706840515,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 229,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        378.3481723756906,
+        344.88,
+        1308.334329281768,
+        1094.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        576.5995226519337,
+        1111.92,
+        1127.254355801105,
+        1140.0
+      ],
+      "text": "WHY THE S. A. T. C. WAS A FAILURE."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        347.9080044198895,
+        1203.8400000000001,
+        1304.431743646409,
+        1980.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.1437><x_0.7354><y_0.4562><class_Picture>\n\n<x_0.3604><y_0.4633>WHY THE S. A. T. C. WAS A FAILURE.<x_0.6426><y_0.475><class_Caption>\n\n<x_0.2432><y_0.5016><x_0.7334><y_0.825><class_Picture>",
+  "elapsed_sec": 1.9359768331050873,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 222,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

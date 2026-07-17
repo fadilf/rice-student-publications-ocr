@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        203.83273556664292,
+        277.44,
+        1408.0018132573057,
+        611.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        607.6937191732003,
+        665.52,
+        998.28777191732,
+        714.48
+      ],
+      "text": "Rice 0, Texas 27"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        740.64,
+        1400.392838203849,
+        1072.56
+      ],
+      "text": "Despite all these early season losses and much criticism from all sides, we went to Austin on a specially chartered train, 250 strong, to show the University City a thing or two, and to back that old team. That student body \"had the stuff,\" and just the knowledge that the gang was there helped the team a whole lot. They piled off the train and paraded, lead by the band, to the Driskill Hotel, where the team was bunking, witnessed by lines of Austonians. It was a beautiful and inspiring sight to those Blue and Gray warriors, waiting for the battle to begin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1080.0,
+        1398.4418189593728,
+        1432.56
+      ],
+      "text": "All football critics and scribes predicted that the Texas University football machine would be able to score at will against the Owls, that they would run up a large score, and that this could and would be done with the second, and even the third team. Texas even believed this themselves, and everyone, except Rice sympathizers and supporters, was completely surprised when we absolutely out- played them the first quarter. Until the last quarter, they couldn't gain a thing through the line, and the far-famed Eckhardt, touted to be of All-American calibre, who was slated for at least five touchdowns, didn't get loose but once, the rest of the time he was smothered behind the line of scrimmage."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        1440.0,
+        1398.4418189593728,
+        1593.8400000000001
+      ],
+      "text": "Everyone agrees that our line saved the day, particularly our ends, time and again Hale and Campbell threw the speedy and heavier Texas backs for a loss, and Klotz, that driving 160-pound guard, tore his way through to stop many a play before it got under way."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        201.88171632216682,
+        1640.6399999999999,
+        1402.343857448325,
+        2096.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1156><x_0.7998><y_0.2547><class_Picture>\n\n<x_0.3896><y_0.2773>Rice 0, Texas 27<x_0.5898><y_0.2977><class_Title>\n\n<x_0.1807><y_0.3086>Despite all these early season losses and much criticism from all sides, we went to Austin on a specially chartered train, 250 strong, to show the University City a thing or two, and to back that old team. That student body \"had the stuff,\" and just the knowledge that the gang was there helped the team a whole lot. They piled off the train and paraded, lead by the band, to the Driskill Hotel, where the team was bunking, witnessed by lines of Austonians. It was a beautiful and inspiring sight to those Blue and Gray warriors, waiting for the battle to begin.<x_0.7959><y_0.4469><class_Text>\n\n<x_0.1797><y_0.45>All football critics and scribes predicted that the Texas University football machine would be able to score at will against the Owls, that they would run up a large score, and that this could and would be done with the second, and even the third team. Texas even believed this themselves, and everyone, except Rice sympathizers and supporters, was completely surprised when we absolutely out- played them the first quarter. Until the last quarter, they couldn't gain a thing through the line, and the far-famed Eckhardt, touted to be of All-American calibre, who was slated for at least five touchdowns, didn't get loose but once, the rest of the time he was smothered behind the line of scrimmage.<x_0.7949><y_0.5969><class_Text>\n\n<x_0.1807><y_0.6>Everyone agrees that our line saved the day, particularly our ends, time and again Hale and Campbell threw the speedy and heavier Texas backs for a loss, and Klotz, that driving 160-pound guard, tore his way through to stop many a play before it got under way.<x_0.7949><y_0.6641><class_Text>\n\n<x_0.1816><y_0.6836><x_0.7969><y_0.8734><class_Picture>",
+  "elapsed_sec": 1.7791071236133575,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 235,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

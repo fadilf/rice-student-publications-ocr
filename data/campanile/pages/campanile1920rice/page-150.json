@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        257.3512583090379,
+        390.0,
+        583.0392349854227,
+        1080.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.69559883381925,
+        1119.36,
+        996.2924221574344,
+        1378.0800000000002
+      ],
+      "text": "WILLIAMS-Tackled hard and effectively the entire season, and the husky Floridian brought many ambitious runners to grief by his sure dives for the shoe strings. Punk is a regular center but the way he carried off the honors at tackle would not have disclosed the fact to the closest observer. With two football letters to his credit, Punk will prove an asset next year, and we are looking for him back in togs early next fall."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1000.19287696793,
+        976.8,
+        1426.7076104956268,
+        1539.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.64582623906705,
+        1400.64,
+        592.5953492711369,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        649.737012244898,
+        605.5200000000001,
+        1430.6080653061224,
+        826.8
+      ],
+      "text": "POWELL-As the full back showed some class in a broken field, and his dodging and side stepping brought the oval down the gridiron in many games. He is also possessed of a kick that will do wonders in an emergency, and it was used well throughout the season. He has only one letter, but, with three years of experience to his credit George is sure of another \"R\" with the team of '20."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        647.7867848396502,
+        1693.2,
+        1428.6578379008747,
+        1886.16
+      ],
+      "text": "DRUMMOND-Playing at quarter was a pleasure to watch. Short, heavy and sure, he made an ideal defensive man, and his generalship of the team in the field spoke of years of experience at that position. With his leaving. Rice lost a real man and a football player, whose place it will be hard to fill."
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1625><x_0.3867><y_0.45><class_Picture>\n\n<x_0.2168><y_0.4664>WILLIAMS-Tackled hard and effectively the entire season, and the husky Floridian brought many ambitious runners to grief by his sure dives for the shoe strings. Punk is a regular center but the way he carried off the honors at tackle would not have disclosed the fact to the closest observer. With two football letters to his credit, Punk will prove an asset next year, and we are looking for him back in togs early next fall.<x_0.5986><y_0.5742><class_Text>\n\n<x_0.6006><y_0.407><x_0.8193><y_0.6414><class_Picture>\n\n<x_0.2178><y_0.5836><x_0.3916><y_0.8617><class_Picture>\n\n<x_0.4209><y_0.2523>POWELL-As the full back showed some class in a broken field, and his dodging and side stepping brought the oval down the gridiron in many games. He is also possessed of a kick that will do wonders in an emergency, and it was used well throughout the season. He has only one letter, but, with three years of experience to his credit George is sure of another \"R\" with the team of '20.<x_0.8213><y_0.3445><class_Text>\n\n<x_0.4199><y_0.7055>DRUMMOND-Playing at quarter was a pleasure to watch. Short, heavy and sure, he made an ideal defensive man, and his generalship of the team in the field spoke of years of experience at that position. With his leaving. Rice lost a real man and a football player, whose place it will be hard to fill.<x_0.8203><y_0.7859><class_Text>",
+  "elapsed_sec": 1.20114004611969,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 150,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

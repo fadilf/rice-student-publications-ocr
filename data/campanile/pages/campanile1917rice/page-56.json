@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        328.0155369030391,
+        418.08,
+        1299.5916642547033,
+        1031.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        998.6195774240232,
+        1408.08,
+        1282.4266975397975,
+        1426.8000000000002
+      ],
+      "text": "WILEY BEECHER TEAL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1120.5298523878437,
+        1438.08,
+        1160.5164225759768,
+        1453.2
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1063.3783154848047,
+        1460.64,
+        1219.6185238784371,
+        1481.28
+      ],
+      "text": "DALLAS, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        945.1741128798843,
+        1498.08,
+        1335.677105643994,
+        1546.8
+      ],
+      "text": "Hall Committee '16-'17; Young Men's Christian Association, Secretary '16-’17."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        983.4051751085382,
+        1788.7199999999998,
+        1293.73997105644,
+        1807.44
+      ],
+      "text": "ROBERT NELSON TILLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1082.2987901591896,
+        1816.8,
+        1194.8463560057887,
+        1833.84
+      ],
+      "text": "B.S. IN M.E."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1036.655583212735,
+        1841.28,
+        1240.489562952243,
+        1860.0
+      ],
+      "text": "HUNTSVILLE, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        943.4186049204053,
+        1880.6399999999999,
+        1147.252584659913,
+        1901.28
+      ],
+      "text": "Engineering Society,"
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1742><x_0.751><y_0.4297><class_Picture>\n\n<x_0.5967><y_0.5867>WILEY BEECHER TEAL<x_0.7422><y_0.5945><class_Text>\n\n<x_0.6592><y_0.5992>B.A.<x_0.6797><y_0.6055><class_Text>\n\n<x_0.6299><y_0.6086>DALLAS, TEXAS<x_0.71><y_0.6172><class_Text>\n\n<x_0.5693><y_0.6242>Hall Committee '16-'17; Young Men's Christian Association, Secretary '16-’17.<x_0.7695><y_0.6445><class_Text>\n\n<x_0.5889><y_0.7453>ROBERT NELSON TILLEY<x_0.748><y_0.7531><class_Text>\n\n<x_0.6396><y_0.757>B.S. IN M.E.<x_0.6973><y_0.7641><class_Text>\n\n<x_0.6162><y_0.7672>HUNTSVILLE, TEXAS<x_0.7207><y_0.775><class_Text>\n\n<x_0.5684><y_0.7836>Engineering Society,<x_0.6729><y_0.7922><class_Text>",
+  "elapsed_sec": 1.4302878081798553,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 56,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

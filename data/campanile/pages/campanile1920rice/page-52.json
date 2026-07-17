@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.7362752186589,
+        328.08,
+        1445.8198390670555,
+        905.5200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        247.7951440233236,
+        1010.64,
+        510.6857982507289,
+        1078.08
+      ],
+      "text": "J. FRANK JUNGMAN Hondo, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        183.04759416909624,
+        1093.2,
+        581.089007580175,
+        1301.28
+      ],
+      "text": "Candidate for B.A. degree; Student’s Association President '19-'20, Treasurer '18-'19; Students’ Council '18-’20; Reception Committee First Reunion; Co-Op Establishing Board; Owl Literary Society '17-'19,\" Secretary '18; San Antonio Club '16-'17; Officers’ Club '19; Thresher Staff '16-’20; Congressional Club '19-’20; Idlers."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        613.4627825072886,
+        1126.8,
+        1009.7489912536442,
+        1194.48
+      ],
+      "text": "THOMAS MITCHELL KEILLER Galveston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.7075778425656,
+        1209.3600000000001,
+        1005.8485364431488,
+        1273.1999999999998
+      ],
+      "text": "Candidate for B. A. degree; Engineering Society '16-‘18-’19-’2O; Idlers, President '19~'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1082.1024279883381,
+        1216.8,
+        1401.9397224489794,
+        1284.48
+      ],
+      "text": "JEFFERSON PAUL KING Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1043.877970845481,
+        1297.4399999999998,
+        1438.213952186589,
+        1528.0800000000002
+      ],
+      "text": "Candidate for B. a. degree, with honors in Mathematics and Economics; Engineering Society '5-'19; Y. M. C. A. President '16-17; Les Hioux '15-'17; Congressional Club 19- '20; Treasurer Students' Association '19-20; Student Assistant, Department of Mathematics '16- '19; Library '15-20; Department of Economics '19- ' 20; Graham Baker Student '19-120."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        166.08061574344023,
+        1858.08,
+        1449.720293877551,
+        2220.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.1367><x_0.8291><y_0.3773><class_Picture>\n\n<x_0.2148><y_0.4211>J. FRANK JUNGMAN Hondo, Texas.<x_0.3496><y_0.4492><class_Section-header>\n\n<x_0.1816><y_0.4555>Candidate for B.A. degree; Student’s Association President '19-'20, Treasurer '18-'19; Students’ Council '18-’20; Reception Committee First Reunion; Co-Op Establishing Board; Owl Literary Society '17-'19,\" Secretary '18; San Antonio Club '16-'17; Officers’ Club '19; Thresher Staff '16-’20; Congressional Club '19-’20; Idlers.<x_0.3857><y_0.5422><class_Text>\n\n<x_0.4023><y_0.4695>THOMAS MITCHELL KEILLER Galveston, Texas.<x_0.6055><y_0.4977><class_Section-header>\n\n<x_0.4014><y_0.5039>Candidate for B. A. degree; Engineering Society '16-‘18-’19-’2O; Idlers, President '19~'20.<x_0.6035><y_0.5305><class_Text>\n\n<x_0.6426><y_0.507>JEFFERSON PAUL KING Houston, Texas.<x_0.8066><y_0.5352><class_Section-header>\n\n<x_0.623><y_0.5406>Candidate for B. a. degree, with honors in Mathematics and Economics; Engineering Society '5-'19; Y. M. C. A. President '16-17; Les Hioux '15-'17; Congressional Club 19- '20; Treasurer Students' Association '19-20; Student Assistant, Department of Mathematics '16- '19; Library '15-20; Department of Economics '19- ' 20; Graham Baker Student '19-120.<x_0.8252><y_0.6367><class_Text>\n\n<x_0.1729><y_0.7742><x_0.8311><y_0.925><class_Picture>",
+  "elapsed_sec": 1.2494435906410217,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 52,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

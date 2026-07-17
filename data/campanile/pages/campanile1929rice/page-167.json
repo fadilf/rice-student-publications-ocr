@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 167,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "Kathrine is always glad to explain the lesson to her less gifted friends, and Iris never minds entertaining half a dozen or more boys, and is perfectly capable of doing it. Hartman has no trouble getting the prettiest girls to go for a walk with him and leave several boys to entertain themselves as best they may.\n"
+    }
+  ],
+  "raw_text": "Kathrine is always glad to explain the lesson to her less gifted friends, and Iris never minds entertaining half a dozen or more boys, and is perfectly capable of doing it. Hartman has no trouble getting the prettiest girls to go for a walk with him and leave several boys to entertain themselves as best they may.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

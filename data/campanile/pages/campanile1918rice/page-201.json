@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        295.0206534178999,
+        588.72,
+        843.5917327695561,
+        873.8399999999999
+      ],
+      "text": "**DORMANT.--The most skeptical were clearly convinced that Dormant had the real stuff this year. His playing showed the old reliable driving force that goes with his powerful physique. While sensational at times, he was in the running every minute of play, never missing a chance to add a point to the score. This was with out a doubtDormant’s best year in athletics.**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.62615362931643,
+        1162.56,
+        553.9976862579282,
+        2032.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1033.924250880902,
+        320.64,
+        1317.6679126145173,
+        1128.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.1582184637067,
+        1447.4399999999998,
+        1332.8789130373502,
+        1766.16
+      ],
+      "text": "**BROWN.--Although he showed up well during the earlier training, Brown was not given a chance to show his mettle until the season was half gone. When he made his appearance, it was to remain, for he showed a wonderful playing ability from his initial contest. He soon hit a stride that kept the opposition out of the running. Brown had real basketball n his system, as is shown by the small scores of the teams he played against.**"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.2453>**DORMANT.--The most skeptical were clearly convinced that Dormant had the real stuff this year. His playing showed the old reliable driving force that goes with his powerful physique. While sensational at times, he was in the running every minute of play, never missing a chance to add a point to the score. This was with out a doubtDormant’s best year in athletics.**<x_0.5059><y_0.3641><class_Text>\n\n<x_0.2285><y_0.4844><x_0.3574><y_0.8469><class_Picture>\n\n<x_0.6035><y_0.1336><x_0.749><y_0.4703><class_Picture>\n\n<x_0.4785><y_0.6031>**BROWN.--Although he showed up well during the earlier training, Brown was not given a chance to show his mettle until the season was half gone. When he made his appearance, it was to remain, for he showed a wonderful playing ability from his initial contest. He soon hit a stride that kept the opposition out of the running. Brown had real basketball n his system, as is shown by the small scores of the teams he played against.**<x_0.7568><y_0.7359><class_Text>",
+  "elapsed_sec": 2.8281304836273193,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 201,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

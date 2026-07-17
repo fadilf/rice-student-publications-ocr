@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        663.2191272210376,
+        633.84,
+        1019.3262442075338,
+        669.3599999999999
+      ],
+      "text": "COMPLIMENTS OF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        350.79656346837237,
+        946.8000000000001,
+        1327.8484014214641,
+        1050.0
+      ],
+      "text": "Kirby Investment Co."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        219.54788343994312,
+        2295.12,
+        288.00001819474056,
+        2326.8
+      ],
+      "text": "[68]"
+    }
+  ],
+  "raw_text": "<x_0.417><y_0.2641>COMPLIMENTS OF<x_0.5996><y_0.2789><class_Section-header>\n\n<x_0.2568><y_0.3945>Kirby Investment Co.<x_0.7578><y_0.4375><class_Text>\n\n<x_0.1895><y_0.9563>[68]<x_0.2246><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 2.310500204563141,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 404,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

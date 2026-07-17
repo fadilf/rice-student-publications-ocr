@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.65020013917888,
+        316.8,
+        1375.7208896311759,
+        716.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        463.6974274182325,
+        780.0,
+        1141.523716631872,
+        838.08
+      ],
+      "text": "_Rice and High School Athletics_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        216.04512957550455,
+        856.8,
+        1390.9310307585247,
+        1087.44
+      ],
+      "text": "Each spring Rice sends judges to the High School and District meets. Rice's athletic field is open at all times to the schools of Houston. Once a year a Track Meet is held that brings High School men from all parts of the South to compete for the cups and medals provided. Rice helps High School athletics as much as it is possible for a university to help. Rice influence and Rice traditions of sportsmanship are being more directly felt through the Rice athletes who go out to High Schools as coaches."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.99514766875436,
+        1085.52,
+        1389.1760144746,
+        1250.64
+      ],
+      "text": "The first major High School athletic event of 1922-23 was the football game between the Heights and Central High Schools of Houston which decided the City championship. The game took on the aspect of a regular college game, with rival pep parades which almost resulted in free for all fights, and we looked on indulgently while they painted up our circle."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        216.04512957550455,
+        1248.72,
+        1392.8810488517745,
+        1513.1999999999998
+      ],
+      "text": "Before a crowd of six thousand yelling rooters Central defeated Heights 6 to 0. A 37-yard pass from McConnaghy to Hochuli about the middle of the first quarter, followed by smashing line bucks, gave Central the only score of the game. Heights came near to a score in the fourth period. Weatherford intercepted a Central pass and made sixty-two yards. ‘Grandpa’ Woods, seeing the fleeting Heights man, started after him, and finally brought him down on Central's 13-yard line. It was the most sensational play of the game. Heits failed to put it over, and the game ended with the ball in mid-field."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        225.6002182324287,
+        1561.92,
+        1387.2259963813501,
+        2137.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.132><x_0.7734><y_0.2984><class_Picture>\n\n<x_0.3057><y_0.325>_Rice and High School Athletics_<x_0.6533><y_0.3492><class_Section-header>\n\n<x_0.1787><y_0.357>Each spring Rice sends judges to the High School and District meets. Rice's athletic field is open at all times to the schools of Houston. Once a year a Track Meet is held that brings High School men from all parts of the South to compete for the cups and medals provided. Rice helps High School athletics as much as it is possible for a university to help. Rice influence and Rice traditions of sportsmanship are being more directly felt through the Rice athletes who go out to High Schools as coaches.<x_0.7812><y_0.4531><class_Text>\n\n<x_0.1797><y_0.4523>The first major High School athletic event of 1922-23 was the football game between the Heights and Central High Schools of Houston which decided the City championship. The game took on the aspect of a regular college game, with rival pep parades which almost resulted in free for all fights, and we looked on indulgently while they painted up our circle.<x_0.7803><y_0.5211><class_Text>\n\n<x_0.1787><y_0.5203>Before a crowd of six thousand yelling rooters Central defeated Heights 6 to 0. A 37-yard pass from McConnaghy to Hochuli about the middle of the first quarter, followed by smashing line bucks, gave Central the only score of the game. Heights came near to a score in the fourth period. Weatherford intercepted a Central pass and made sixty-two yards. ‘Grandpa’ Woods, seeing the fleeting Heights man, started after him, and finally brought him down on Central's 13-yard line. It was the most sensational play of the game. Heits failed to put it over, and the game ended with the ball in mid-field.<x_0.7822><y_0.6305><class_Text>\n\n<x_0.1836><y_0.6508><x_0.7793><y_0.8906><class_Picture>",
+  "elapsed_sec": 2.23628506064415,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 155,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        251.69559883381925,
+        339.36,
+        864.8470950437318,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1078.2019731778425,
+        465.12,
+        1388.6781760932943,
+        504.48
+      ],
+      "text": "ALBERT HARRISON POLLARD Temple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        921.9887580174928,
+        543.84,
+        1122.0820897959184,
+        583.1999999999999
+      ],
+      "text": "JULIA PLEASANTS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1080.1522005830905,
+        778.0799999999999,
+        1316.3247393586007,
+        817.44
+      ],
+      "text": "MARIE ROSE REMMEL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        923.9389854227405,
+        856.8,
+        1272.444622740525,
+        896.16
+      ],
+      "text": "MARK A. POSTLEWAITE Temple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1082.1024279883381,
+        1074.48,
+        1356.3044011661807,
+        1113.84
+      ],
+      "text": "KENNETH THORPE ROWE MeAllen, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        923.9389854227405,
+        1153.2,
+        1222.9088466472303,
+        1192.56
+      ],
+      "text": "CAMPBELL WILEY RIDDICK Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1066.890654227405,
+        1368.72,
+        1390.6284034985422,
+        1408.08
+      ],
+      "text": "LESTER NATHAN SCHARNBERG Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        925.8892128279883,
+        1449.36,
+        1177.2735253644316,
+        1486.8000000000002
+      ],
+      "text": "WILLIAM RUDERSDORF Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1082.1024279883381,
+        1781.28,
+        1369.5659475218658,
+        1820.64
+      ],
+      "text": "JOHN WILSON SHACKLETT Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1414><x_0.5312><y_0.8695><class_Picture>\n\n<x_0.6406><y_0.1938>ALBERT HARRISON POLLARD Temple, Texas<x_0.7998><y_0.2102><class_Text>\n\n<x_0.5605><y_0.2266>JULIA PLEASANTS Houston, Texas<x_0.6631><y_0.243><class_Text>\n\n<x_0.6416><y_0.3242>MARIE ROSE REMMEL Houston, Texas<x_0.7627><y_0.3406><class_Text>\n\n<x_0.5615><y_0.357>MARK A. POSTLEWAITE Temple, Texas<x_0.7402><y_0.3734><class_Text>\n\n<x_0.6426><y_0.4477>KENNETH THORPE ROWE MeAllen, Texas<x_0.7832><y_0.4641><class_Text>\n\n<x_0.5615><y_0.4805>CAMPBELL WILEY RIDDICK Houston, Texas<x_0.7148><y_0.4969><class_Text>\n\n<x_0.6348><y_0.5703>LESTER NATHAN SCHARNBERG Houston, Texas<x_0.8008><y_0.5867><class_Text>\n\n<x_0.5625><y_0.6039>WILLIAM RUDERSDORF Houston, Texas<x_0.6914><y_0.6195><class_Text>\n\n<x_0.6426><y_0.7422>JOHN WILSON SHACKLETT Houston, Texas<x_0.79><y_0.7586><class_Text>",
+  "elapsed_sec": 1.0655317604541779,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 98,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

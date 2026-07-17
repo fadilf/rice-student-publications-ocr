@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        130.85729687716864,
+        114.48,
+        1626.0177643303261,
+        279.36
+      ],
+      "text": "RETHE CAMPANLE 1"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        132.80767578070783,
+        405.12,
+        1629.7234842470507,
+        2019.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        138.4637746009715,
+        2120.6400000000003,
+        1633.6242420541291,
+        2340.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1338><y_0.0477>RETHE CAMPANLE 1<x_0.9004><y_0.1164><class_Title>\n\n<x_0.1348><y_0.1688><x_0.9023><y_0.8414><class_Picture>\n\n<x_0.1377><y_0.8836><x_0.9043><y_0.975><class_Picture>",
+  "elapsed_sec": 1.9266417622566223,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 164,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

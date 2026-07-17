@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.26958349381013,
+        241.92000000000002,
+        1472.914161210454,
+        1920.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        690.1410949105914,
+        1987.4399999999998,
+        987.1424352132049,
+        2021.28
+      ],
+      "text": "_The Gravel Walk_"
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1008><x_0.8184><y_0.8><class_Picture>\n\n<x_0.417><y_0.8281>_The Gravel Walk_<x_0.5693><y_0.8422><class_Caption>",
+  "elapsed_sec": 0.7247829437255859,
+  "image_size": [
+    1704,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 17,
+  "render_size": [
+    1704,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        128.97068847989092,
+        326.15999999999997,
+        405.22871710974783,
+        393.84
+      ],
+      "text": "JOHN SCHUMACHER\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        327.1897259713701,
+        444.48,
+        551.9420204498977,
+        510.0
+      ],
+      "text": "SPENCER SCOTT\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        127.0197137014315,
+        607.4399999999999,
+        353.7229829584185,
+        673.2
+      ],
+      "text": "ALICE SEABORN\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        327.1897259713701,
+        725.52,
+        561.5017968643491,
+        791.28
+      ],
+      "text": "HAZEL SHEPARD\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        127.0197137014315,
+        888.72,
+        483.2677082481254,
+        956.16
+      ],
+      "text": "ETHAN ALLEN SHERRILL\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        327.1897259713701,
+        1008.72,
+        540.431269256987,
+        1078.08
+      ],
+      "text": "MORRIS SLACK\nParis, France."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        127.0197137014315,
+        1171.92,
+        382.40231220177236,
+        1243.2
+      ],
+      "text": "MARION J. SMITH\nQuanah"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        325.2387511929107,
+        1290.0,
+        504.3382358554873,
+        1355.52
+      ],
+      "text": "O. R. SMITH\nPalestine"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        128.97068847989092,
+        1453.2,
+        317.6299495569189,
+        1518.72
+      ],
+      "text": "IONE SPENCE\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        327.1897259713701,
+        1571.28,
+        595.8389529652352,
+        1636.8000000000002
+      ],
+      "text": "MARY C. SPENCER\nMarlin"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        128.97068847989092,
+        1734.48,
+        397.61991547375595,
+        1800.0
+      ],
+      "text": "LESTER STANCLIFF\nHouston"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        328.94560327198366,
+        1854.48,
+        633.8829611451943,
+        1920.0
+      ],
+      "text": "CHARLOTTE STEEGER\nHouston"
+    }
+  ],
+  "raw_text": "<x_0.125><y_0.1359>JOHN SCHUMACHER\nHouston<x_0.2666><y_0.1641><class_Caption>\n\n<x_0.2266><y_0.1852>SPENCER SCOTT\nHouston<x_0.3418><y_0.2125><class_Caption>\n\n<x_0.124><y_0.2531>ALICE SEABORN\nHouston<x_0.2402><y_0.2805><class_Caption>\n\n<x_0.2266><y_0.3023>HAZEL SHEPARD\nHouston<x_0.3467><y_0.3297><class_Caption>\n\n<x_0.124><y_0.3703>ETHAN ALLEN SHERRILL\nHouston<x_0.3066><y_0.3984><class_Caption>\n\n<x_0.2266><y_0.4203>MORRIS SLACK\nParis, France.<x_0.3359><y_0.4492><class_Caption>\n\n<x_0.124><y_0.4883>MARION J. SMITH\nQuanah<x_0.2549><y_0.518><class_Caption>\n\n<x_0.2256><y_0.5375>O. R. SMITH\nPalestine<x_0.3174><y_0.5648><class_Caption>\n\n<x_0.125><y_0.6055>IONE SPENCE\nHouston<x_0.2217><y_0.6328><class_Caption>\n\n<x_0.2266><y_0.6547>MARY C. SPENCER\nMarlin<x_0.3643><y_0.682><class_Caption>\n\n<x_0.125><y_0.7227>LESTER STANCLIFF\nHouston<x_0.2627><y_0.75><class_Caption>\n\n<x_0.2275><y_0.7727>CHARLOTTE STEEGER\nHouston<x_0.3838><y_0.8><class_Caption>",
+  "elapsed_sec": 1.4887397587299347,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 103,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

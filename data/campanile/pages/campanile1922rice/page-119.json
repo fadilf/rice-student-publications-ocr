@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        485.08783568827386,
+        333.84000000000003,
+        1037.3331985433356,
+        373.2
+      ],
+      "text": "COMMENCEMENT 1921"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        155.72963729060456,
+        420.0,
+        865.92653401311,
+        954.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        944.1222933721778,
+        418.08,
+        1338.2211204661326,
+        1016.16
+      ],
+      "text": "Farewell, Alma Mater! So said the graduating class of 1921. With a touch of sadness, and yet with a heart trembling with expectations, they stood before the Administration Building to receive their coveted degrees. The pride and joy of a task well done was theirs. They were thrilled with the thought of graduation, with the happiness of success and yet they were sad with the thought of parting from loved ones, from the buildings, so cold, yet so warm"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        157.67965622723963,
+        1020.0,
+        1336.466103423161,
+        1145.52
+      ],
+      "text": "with memories of happy days. They were bidding good-bye to the care-free life of the student, to the joys and sorrows of college days, but they were proud with the thought that from these halls they were fitted to battle in the turmoil of the business world."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        150.07458237436268,
+        1186.8,
+        1340.1711394027677,
+        2060.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3359><y_0.1391>COMMENCEMENT 1921<x_0.6191><y_0.1555><class_Title>\n\n<x_0.167><y_0.175><x_0.5312><y_0.3977><class_Picture>\n\n<x_0.5713><y_0.1742>Farewell, Alma Mater! So said the graduating class of 1921. With a touch of sadness, and yet with a heart trembling with expectations, they stood before the Administration Building to receive their coveted degrees. The pride and joy of a task well done was theirs. They were thrilled with the thought of graduation, with the happiness of success and yet they were sad with the thought of parting from loved ones, from the buildings, so cold, yet so warm<x_0.7734><y_0.4234><class_Text>\n\n<x_0.168><y_0.425>with memories of happy days. They were bidding good-bye to the care-free life of the student, to the joys and sorrows of college days, but they were proud with the thought that from these halls they were fitted to battle in the turmoil of the business world.<x_0.7725><y_0.4773><class_Text>\n\n<x_0.1641><y_0.4945><x_0.7744><y_0.8586><class_Picture>",
+  "elapsed_sec": 1.565881222486496,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 119,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

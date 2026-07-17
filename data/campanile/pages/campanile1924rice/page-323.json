@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        232.51271846044193,
+        198.72,
+        508.7770434782608,
+        330.0
+      ],
+      "text": "BANISTER SHOES\nFRUHAUF CLOTHES\nSCHOBLE HATS\nEXCELLO SHIRTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        1125.12,
+        828.744199572345,
+        1599.36
+      ],
+      "text": "There is a sense of security in doing business with a house that has proven its ability to maintain its high standard regardless of conditions."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        308.6024689950107,
+        1878.72,
+        752.6544490377761,
+        2023.1999999999998
+      ],
+      "text": "SHOTWELL'S \"RELIABILITY\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        882.2021268709908,
+        208.07999999999998,
+        1425.1707826086954,
+        1070.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        925.9049579472559,
+        1964.8799999999999,
+        1343.2279743406984,
+        2040.0
+      ],
+      "text": "_The Rice Store_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.2428966500356,
+        2062.56,
+        1291.7210662865289,
+        2158.08
+      ],
+      "text": "_Catering Especially to College Men_"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1413.6597690662866,
+        2315.52,
+        1469.0687156094082,
+        2347.44
+      ],
+      "text": "[7]"
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.0828>BANISTER SHOES\nFRUHAUF CLOTHES\nSCHOBLE HATS\nEXCELLO SHIRTS<x_0.3389><y_0.1375><class_Caption>\n\n<x_0.1953><y_0.4688>There is a sense of security in doing business with a house that has proven its ability to maintain its high standard regardless of conditions.<x_0.5029><y_0.6664><class_Text>\n\n<x_0.2363><y_0.7828>SHOTWELL'S \"RELIABILITY\"<x_0.4639><y_0.843><class_Caption>\n\n<x_0.5303><y_0.0867><x_0.8086><y_0.4461><class_Picture>\n\n<x_0.5527><y_0.8187>_The Rice Store_<x_0.7666><y_0.85><class_Caption>\n\n<x_0.5703><y_0.8594>_Catering Especially to College Men_<x_0.7402><y_0.8992><class_Caption>\n\n<x_0.8027><y_0.9648>[7]<x_0.8311><y_0.9781><class_Page-footer>",
+  "elapsed_sec": 2.637135148048401,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 323,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

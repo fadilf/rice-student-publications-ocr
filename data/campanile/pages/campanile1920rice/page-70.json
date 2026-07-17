@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        471.31476363636364,
+        1094.566,
+        1082.1237818181817,
+        1145.628
+      ],
+      "text": "# JUNIOR CLASS OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        319.6941090909091,
+        1179.75,
+        761.3802181818182,
+        1215.566
+      ],
+      "text": "President, Harold Atkinson"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        544.4702545454546,
+        1226.94,
+        993.8258909090908,
+        1264.9340000000002
+      ],
+      "text": "Vice-President, Helen Roney"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        625.0986181818181,
+        1276.066,
+        1228.0414545454544,
+        1314.0600000000002
+      ],
+      "text": "Secretary and Treasurer, M. R. Peterson"
+    }
+  ],
+  "raw_text": "<x_0.3232><y_0.4523># JUNIOR CLASS OFFICERS<x_0.6338><y_0.4734><class_Section-header>\n\n<x_0.2461><y_0.4875>President, Harold Atkinson<x_0.4707><y_0.5023><class_Text>\n\n<x_0.3604><y_0.507>Vice-President, Helen Roney<x_0.5889><y_0.5227><class_Text>\n\n<x_0.4014><y_0.5273>Secretary and Treasurer, M. R. Peterson<x_0.708><y_0.543><class_Text>",
+  "elapsed_sec": 1.3554191589355469,
+  "image_size": [
+    1638,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.54",
+  "page": 70,
+  "render_size": [
+    1638,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.54",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        545.2088039353478,
+        608.52,
+        1425.191758257203,
+        645.48
+      ],
+      "text": "# SOPHOMORE SCHOLARSHIP LIST (_Alphabetical_)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.6890513000703,
+        695.112,
+        890.8934026704147,
+        732.072
+      ],
+      "text": "_Scholars with special mention_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        496.9288320449754,
+        758.9999999999999,
+        1479.6944820801125,
+        1431.4080000000001
+      ],
+      "text": "MARCUS A. AcHESON.....Denison, Texas<br> ANN BRIDGEWATER.....Danbury, Texas<br> MARIE LONGINO DAVIS.....Houston, Texas<br> ANNA MARIE DU PERIER.....Beaumont, Texas<br> ALEX FROSCH.....Houston, Texas DORIS HEISIG.....Houston, Texas Joe HARLAN KINSER.....Dallas, Texas<br> AnNA GERTRUDE McKEAN.....Mykawa, Texas (Hohenthal Scholar) Helen J. McKENna.....Houston, Texas Harry WARNER MERRIT.....Houston, Texas Ray Lynch ROUNTREE.....Dallas, TXas Charlotte M. Schaler.....Houston, Texas (Hohemthal Scholar)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        427.8348278285312,
+        1439.592,
+        555.7231089248068,
+        1468.632
+      ],
+      "text": "_Scholars_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        499.0746085734364,
+        1501.368,
+        1477.5487055516517,
+        1788.0720000000001
+      ],
+      "text": "ALFRED DIPPEL.....Houston, Texas Mary Elizabeth FALL.....Houston, Texas Joseph S. GALLEGLY.....San Antonio, Texas Edgar Bartlett Godley.....Dallas, Texas Joseph Calvin Henderson.....Houston, Texas Charles Middleton Hickey.....Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        819.6536219255095,
+        1794.408,
+        1152.8927167955026,
+        1829.5199999999998
+      ],
+      "text": "(Hohemthal Scholar]"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        501.2203851018975,
+        1835.592,
+        1473.4717301475755,
+        2023.2959999999998
+      ],
+      "text": "Gus Kaufman.....Houston, Texas Allen D. King.....Karnes City, Texas Bessie Lucille Letters.....Austin, Texas Teddy Fred Lighthouse.....Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3262><y_0.2305># SOPHOMORE SCHOLARSHIP LIST (_Alphabetical_)<x_0.7363><y_0.2445><class_Title>\n\n<x_0.2705><y_0.2633>_Scholars with special mention_<x_0.4873><y_0.2773><class_Text>\n\n<x_0.3037><y_0.2875>MARCUS A. AcHESON.....Denison, Texas<br> ANN BRIDGEWATER.....Danbury, Texas<br> MARIE LONGINO DAVIS.....Houston, Texas<br> ANNA MARIE DU PERIER.....Beaumont, Texas<br> ALEX FROSCH.....Houston, Texas DORIS HEISIG.....Houston, Texas Joe HARLAN KINSER.....Dallas, Texas<br> AnNA GERTRUDE McKEAN.....Mykawa, Texas (Hohenthal Scholar) Helen J. McKENna.....Houston, Texas Harry WARNER MERRIT.....Houston, Texas Ray Lynch ROUNTREE.....Dallas, TXas Charlotte M. Schaler.....Houston, Texas (Hohemthal Scholar)<x_0.7617><y_0.5422><class_Text>\n\n<x_0.2715><y_0.5453>_Scholars_<x_0.3311><y_0.5563><class_Text>\n\n<x_0.3047><y_0.5687>ALFRED DIPPEL.....Houston, Texas Mary Elizabeth FALL.....Houston, Texas Joseph S. GALLEGLY.....San Antonio, Texas Edgar Bartlett Godley.....Dallas, Texas Joseph Calvin Henderson.....Houston, Texas Charles Middleton Hickey.....Houston, Texas<x_0.7607><y_0.6773><class_Text>\n\n<x_0.4541><y_0.6797>(Hohemthal Scholar]<x_0.6094><y_0.693><class_Text>\n\n<x_0.3057><y_0.6953>Gus Kaufman.....Houston, Texas Allen D. King.....Karnes City, Texas Bessie Lucille Letters.....Austin, Texas Teddy Fred Lighthouse.....Houston, Texas<x_0.7588><y_0.7664><class_Text>",
+  "elapsed_sec": 7.163585424423218,
+  "image_size": [
+    1835,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 42,
+  "render_size": [
+    1835,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.77",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

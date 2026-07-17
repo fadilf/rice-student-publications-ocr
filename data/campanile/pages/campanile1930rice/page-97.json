@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.89557404682273,
+        305.52,
+        857.4754418729098,
+        976.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        897.4515114381272,
+        963.84,
+        1402.1250140468226,
+        1981.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        103.39026622073577,
+        2060.64,
+        1406.0251183946486,
+        2143.2
+      ],
+      "text": "CANT PANEL LLC 19340"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.956819264214,
+        301.92,
+        1344.9884853511705,
+        898.0799999999999
+      ],
+      "text": "Harvey Norvell Beamont Elizabeth Nye Clifton Anna Bertha O’Fiel Houston John Stanley Oliver Houston Joseph Andrew Owens Beaumont James Lane Parker Dallas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        177.68725404682274,
+        1050.0,
+        846.1651392642141,
+        1978.0800000000002
+      ],
+      "text": "Carolyn Jayne Penfield Houston Richard Quintin Pettifs Houston Annie Ray Qualtraugh Houston Eleanor Derby Quin Houston Virginia Dwire Reed Hazel Frances Reid Houston"
+    }
+  ],
+  "raw_text": "<x_0.1094><y_0.1273><x_0.4902><y_0.407><class_Picture>\n\n<x_0.5107><y_0.4016><x_0.7695><y_0.8258><class_Picture>\n\n<x_0.1035><y_0.8586>CANT PANEL LLC 19340<x_0.7715><y_0.893><class_Caption>\n\n<x_0.5166><y_0.1258>Harvey Norvell Beamont Elizabeth Nye Clifton Anna Bertha O’Fiel Houston John Stanley Oliver Houston Joseph Andrew Owens Beaumont James Lane Parker Dallas<x_0.7402><y_0.3742><class_Caption>\n\n<x_0.1416><y_0.4375>Carolyn Jayne Penfield Houston Richard Quintin Pettifs Houston Annie Ray Qualtraugh Houston Eleanor Derby Quin Houston Virginia Dwire Reed Hazel Frances Reid Houston<x_0.4844><y_0.8242><class_Caption>",
+  "elapsed_sec": 1.8045842349529266,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 97,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

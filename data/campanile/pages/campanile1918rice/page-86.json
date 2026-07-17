@@ -1,0 +1,119 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        355.361618002813,
+        530.112,
+        671.699017721519,
+        612.48
+      ],
+      "text": "# NANCY SOPHIA DUPRE Academic **Lubbock, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1091.0499533052039,
+        532.224,
+        1455.674947960619,
+        614.592
+      ],
+      "text": "# DANIEL FLEMING DUTTON Engineering Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        506.2335257383966,
+        1016.928,
+        724.2788433192686,
+        1097.184
+      ],
+      "text": "# ERNEST FABER Academic **Eagle Lake, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1009.2829592123769,
+        1018.7760000000001,
+        1292.1409597749648,
+        1099.296
+      ],
+      "text": "#ELLAMARYE FAILOR Academic **Guy, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        319.73610351617447,
+        1530.408,
+        705.3930284106891,
+        1612.776
+      ],
+      "text": "# CHARLES BURNETT FAUGHT Engineering Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        736.7263122362868,
+        1532.52,
+        1044.9084736990155,
+        1639.704
+      ],
+      "text": "# KATHIERINE FILSON Academic Houston, Texas (Vice-President, Third Term)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1080.5339881856542,
+        1511.9279999999999,
+        1466.190913080169,
+        1592.184
+      ],
+      "text": "# FRANCIS POWELL FINEMAN Academic Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.1378835443038,
+        2023.2959999999998,
+        673.8451330520394,
+        2105.928
+      ],
+      "text": "# FRANCES ELLEN FOOTE Academic Terrell, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1067.8719077355836,
+        2025.408,
+        1461.8986824191281,
+        2103.8160000000003
+      ],
+      "text": "# FRANCIS MARGARET FOSTER Academic Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.2008># NANCY SOPHIA DUPRE Academic **Lubbock, Texas**<x_0.3857><y_0.232><class_Text>\n\n<x_0.5811><y_0.2016># DANIEL FLEMING DUTTON Engineering Houston, Texas<x_0.751><y_0.2328><class_Text>\n\n<x_0.3086><y_0.3852># ERNEST FABER Academic **Eagle Lake, Texas**<x_0.4102><y_0.4156><class_Text>\n\n<x_0.543><y_0.3859>#ELLAMARYE FAILOR Academic **Guy, Texas**<x_0.6748><y_0.4164><class_Text>\n\n<x_0.2217><y_0.5797># CHARLES BURNETT FAUGHT Engineering Houston, Texas<x_0.4014><y_0.6109><class_Text>\n\n<x_0.416><y_0.5805># KATHIERINE FILSON Academic Houston, Texas (Vice-President, Third Term)<x_0.5596><y_0.6211><class_Text>\n\n<x_0.5762><y_0.5727># FRANCIS POWELL FINEMAN Academic Houston, Texas<x_0.7559><y_0.6031><class_Text>\n\n<x_0.2354><y_0.7664># FRANCES ELLEN FOOTE Academic Terrell, Texas<x_0.3867><y_0.7977><class_Text>\n\n<x_0.5703><y_0.7672># FRANCIS MARGARET FOSTER Academic Houston, Texas<x_0.7539><y_0.7969><class_Text>",
+  "elapsed_sec": 4.283432245254517,
+  "image_size": [
+    1834,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 86,
+  "render_size": [
+    1834,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 173,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "Spring days bring out the bright colored dresses and golf knickers, and a ride in an airy roadster is just the thing. Some prefer to get a girl and forget their studies, but the work must be carried on and it is usually the more serious-minded males who get their heads together and do it.\n"
+    }
+  ],
+  "raw_text": "Spring days bring out the bright colored dresses and golf knickers, and a ride in an airy roadster is just the thing. Some prefer to get a girl and forget their studies, but the work must be carried on and it is usually the more serious-minded males who get their heads together and do it.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

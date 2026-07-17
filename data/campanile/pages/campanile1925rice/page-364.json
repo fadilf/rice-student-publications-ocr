@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        278.4440221748401,
+        541.92,
+        1364.1221822316986,
+        613.2
+      ],
+      "text": "American Title Guaranty Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        501.3522558635395,
+        630.0,
+        1129.7077492537312,
+        663.84
+      ],
+      "text": "Third Floor Union National Bank Building"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        686.0365054726368,
+        688.08,
+        946.9737029140014,
+        714.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        442.2610968017058,
+        834.48,
+        1198.3549043354656,
+        963.84
+      ],
+      "text": "Insures Land Titles in all Parts of the Coast Country"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        358.4023562189055,
+        1406.1599999999999,
+        1274.607852167733,
+        1460.64
+      ],
+      "text": "Cash if you have it - Credit if you want it"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        467.02867832267236,
+        1625.52,
+        1171.6371195451316,
+        1846.8
+      ],
+      "text": "H. J. COHN<br> FURNITURE CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        592.8167891968728,
+        1987.4399999999998,
+        1040.3884395167024,
+        2017.44
+      ],
+      "text": "1205-07 CONGRESS AVENUE"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        196.53548486140724,
+        2296.7999999999997,
+        265.18263994314145,
+        2328.7200000000003
+      ],
+      "text": "[30]"
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.2258>American Title Guaranty Company<x_0.7764><y_0.2555><class_Title>\n\n<x_0.334><y_0.2625>Third Floor Union National Bank Building<x_0.6562><y_0.2766><class_Text>\n\n<x_0.4287><y_0.2867>HOUSTON, TEXAS<x_0.5625><y_0.2977><class_Text>\n\n<x_0.3037><y_0.3477>Insures Land Titles in all Parts of the Coast Country<x_0.6914><y_0.4016><class_Text>\n\n<x_0.2607><y_0.5859>Cash if you have it - Credit if you want it<x_0.7305><y_0.6086><class_Text>\n\n<x_0.3164><y_0.6773>H. J. COHN<br> FURNITURE CO.<x_0.6777><y_0.7695><class_Text>\n\n<x_0.3809><y_0.8281>1205-07 CONGRESS AVENUE<x_0.6104><y_0.8406><class_Text>\n\n<x_0.1777><y_0.957>[30]<x_0.2129><y_0.9703><class_Page-footer>",
+  "elapsed_sec": 2.085130453109741,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 364,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

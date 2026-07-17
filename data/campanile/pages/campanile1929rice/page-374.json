@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        641.1395685455811,
+        330.0,
+        1140.2504050104385,
+        414.47999999999996
+      ],
+      "text": "\"SAXET\""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        562.8974084899095,
+        525.12,
+        1222.1997995824634,
+        570.0
+      ],
+      "text": "THE CREAM OF TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        725.0401391788448,
+        721.9200000000001,
+        1060.252186499652,
+        748.0799999999999
+      ],
+      "text": "MANUFACTURED BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        368.5602727905358,
+        834.48,
+        1410.8785247042451,
+        892.5600000000001
+      ],
+      "text": "SAXET ICE & ICE CREAM CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        574.4093472512179,
+        971.28,
+        1210.882978427279,
+        1010.64
+      ],
+      "text": "PRESTON 3630 HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        296.1716409185804,
+        1188.72,
+        778.307245650661,
+        1873.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        284.85481976339594,
+        1899.36,
+        795.4775949895616,
+        1953.8400000000001
+      ],
+      "text": "BENDER HOTEL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        267.6844704244955,
+        1981.9199999999998,
+        812.6479443284621,
+        2165.52
+      ],
+      "text": "It's a Daley-Moffatt\nHOUSTON'S POPULAR HOTEL\nAT MAIN AND WALKER STREETS\nJ. E. Daley, Mgr."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1264.1500848990954,
+        1252.5600000000002,
+        1521.5102073764788,
+        1458.72
+      ],
+      "text": "DRINK\nCablea\nIN BOTTLES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1418.4881113430758,
+        1574.88,
+        1540.4366151704942,
+        1741.92
+      ],
+      "text": "KEEP A\nCASE IN\nYOUR\nHOME"
+    }
+  ],
+  "raw_text": "<x_0.3965><y_0.1375>\"SAXET\"<x_0.6523><y_0.1727><class_Caption>\n\n<x_0.3564><y_0.2188>THE CREAM OF TEXAS<x_0.6943><y_0.2375><class_Title>\n\n<x_0.4395><y_0.3008>MANUFACTURED BY<x_0.6113><y_0.3117><class_Caption>\n\n<x_0.2568><y_0.3477>SAXET ICE & ICE CREAM CO.<x_0.791><y_0.3719><class_Caption>\n\n<x_0.3623><y_0.4047>PRESTON 3630 HOUSTON, TEXAS<x_0.6885><y_0.4211><class_Caption>\n\n<x_0.2197><y_0.4953><x_0.4668><y_0.7805><class_Picture>\n\n<x_0.2139><y_0.7914>BENDER HOTEL<x_0.4756><y_0.8141><class_Caption>\n\n<x_0.2051><y_0.8258>It's a Daley-Moffatt\nHOUSTON'S POPULAR HOTEL\nAT MAIN AND WALKER STREETS\nJ. E. Daley, Mgr.<x_0.4844><y_0.9023><class_Caption>\n\n<x_0.7158><y_0.5219>DRINK\nCablea\nIN BOTTLES<x_0.8477><y_0.6078><class_Caption>\n\n<x_0.7949><y_0.6562>KEEP A\nCASE IN\nYOUR\nHOME<x_0.8574><y_0.7258><class_Caption>",
+  "elapsed_sec": 2.1937828063964844,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 374,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

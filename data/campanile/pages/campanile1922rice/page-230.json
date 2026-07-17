@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        370.1159853479854,
+        322.56,
+        1322.5335091575091,
+        676.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        610.0245567765567,
+        821.28,
+        1090.036747252747,
+        856.8
+      ],
+      "text": "OWLETS 27, TERRILL 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        375.77236630036634,
+        879.36,
+        1318.6325567765568,
+        1155.1200000000001
+      ],
+      "text": "The most interesting was with Terrill Prep-a school which has produced championship teams for more than a decade, and which met its second defeat in 13 years at the hands of the Owlets. The fighting spirit of the visitors never ebbed during the course of the battle, but it was no match for the brilliance of what amounted practically to an all-star high school eleven with the advantage of university football training."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        541.5628424908425,
+        1280.6399999999999,
+        1151.0866520146521,
+        1316.16
+      ],
+      "text": "OWLETS 7, BRECKENRIDGE 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.7228424908425,
+        1338.7199999999998,
+        1320.5830329670328,
+        1565.52
+      ],
+      "text": "The last game was marred by extremely poor playing on the part of the overconfident freshmen. Many costly fumbles were recorded, and the Owlet goal was seriously endangered for the first time. A desperate effort in the third quarter finally netted the slimes a touchdown, and they were able to hold the high school team scoreless thenceforth."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.82189010989015,
+        1738.08,
+        1314.926652014652,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2793><y_0.1344><x_0.7676><y_0.282><class_Picture>\n\n<x_0.4023><y_0.3422>OWLETS 27, TERRILL 0<x_0.6484><y_0.357><class_Section-header>\n\n<x_0.2822><y_0.3664>The most interesting was with Terrill Prep-a school which has produced championship teams for more than a decade, and which met its second defeat in 13 years at the hands of the Owlets. The fighting spirit of the visitors never ebbed during the course of the battle, but it was no match for the brilliance of what amounted practically to an all-star high school eleven with the advantage of university football training.<x_0.7656><y_0.4813><class_Text>\n\n<x_0.3672><y_0.5336>OWLETS 7, BRECKENRIDGE 0<x_0.6797><y_0.5484><class_Section-header>\n\n<x_0.2832><y_0.5578>The last game was marred by extremely poor playing on the part of the overconfident freshmen. Many costly fumbles were recorded, and the Owlet goal was seriously endangered for the first time. A desperate effort in the third quarter finally netted the slimes a touchdown, and they were able to hold the high school team scoreless thenceforth.<x_0.7666><y_0.6523><class_Text>\n\n<x_0.2812><y_0.7242><x_0.7637><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.5903139412403107,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 230,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

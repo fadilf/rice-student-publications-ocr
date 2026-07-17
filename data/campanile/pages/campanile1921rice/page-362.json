@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        331.48877452229306,
+        170.64,
+        1352.4004687898089,
+        254.88
+      ],
+      "text": "The Community House"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        552.4425375796179,
+        290.64,
+        1131.4467057324841,
+        328.08
+      ],
+      "text": "_Where You Can Feel At Home_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.32731719745226,
+        369.36,
+        1371.3170751592359,
+        459.35999999999996
+      ],
+      "text": "Come over for your Lunch, Candy, Cream, Tobacco and a Social Hour"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        449.66881019108285,
+        498.72,
+        887.6760050955415,
+        530.64
+      ],
+      "text": "_At Rice to make character—_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        687.589014012739,
+        556.8000000000001,
+        1000.0055439490446,
+        596.16
+      ],
+      "text": "NOT MONEY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.58181910828023,
+        721.9200000000001,
+        1434.112407643312,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        219.15923566878982,
+        1530.0,
+        1472.3356535031846,
+        1604.8799999999999
+      ],
+      "text": "Ready-Cut and Sectional Houses"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        316.2774828025478,
+        1625.52,
+        1373.2672407643313,
+        1672.56
+      ],
+      "text": "E. L. Crain Lumber & Mfg. Co., Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        310.62200254777076,
+        1790.6399999999999,
+        1378.9227210191082,
+        1882.56
+      ],
+      "text": "E. A. Hudson Furniture Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        622.8435159235668,
+        1899.36,
+        1059.0955617834395,
+        1921.9199999999998
+      ],
+      "text": "RUSK AND MILAM STREETS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        394.2841070063694,
+        1970.64,
+        1295.2606165605093,
+        2085.12
+      ],
+      "text": "Your Home Furnished Complete From Kitchen to Parlor"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        529.6256000000001,
+        2145.12,
+        1159.919123566879,
+        2178.7200000000003
+      ],
+      "text": "_Wreckers of High Prices_"
+    }
+  ],
+  "raw_text": "<x_0.2451><y_0.0711>The Community House<x_0.7686><y_0.1062><class_Title>\n\n<x_0.3584><y_0.1211>_Where You Can Feel At Home_<x_0.6553><y_0.1367><class_Text>\n\n<x_0.2363><y_0.1539>Come over for your Lunch, Candy, Cream, Tobacco and a Social Hour<x_0.7783><y_0.1914><class_Text>\n\n<x_0.3057><y_0.2078>_At Rice to make character—_<x_0.5303><y_0.2211><class_Text>\n\n<x_0.4277><y_0.232>NOT MONEY<x_0.5879><y_0.2484><class_Caption>\n\n<x_0.2031><y_0.3008><x_0.8105><y_0.6219><class_Picture>\n\n<x_0.1875><y_0.6375>Ready-Cut and Sectional Houses<x_0.8301><y_0.6687><class_Section-header>\n\n<x_0.2373><y_0.6773>E. L. Crain Lumber & Mfg. Co., Houston, Texas<x_0.7793><y_0.6969><class_List-item>\n\n<x_0.2344><y_0.7461>E. A. Hudson Furniture Company<x_0.7822><y_0.7844><class_Section-header>\n\n<x_0.3945><y_0.7914>RUSK AND MILAM STREETS<x_0.6182><y_0.8008><class_Text>\n\n<x_0.2773><y_0.8211>Your Home Furnished Complete From Kitchen to Parlor<x_0.7393><y_0.8688><class_Text>\n\n<x_0.3467><y_0.8938>_Wreckers of High Prices_<x_0.6699><y_0.9078><class_Text>",
+  "elapsed_sec": 1.4214517772197723,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 362,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

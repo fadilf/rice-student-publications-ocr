@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        125.68651034482755,
+        284.88,
+        1424.9836137931036,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        120.02891034482758,
+        1987.4399999999998,
+        1421.2769103448277,
+        2015.52
+      ],
+      "text": "Top:Rhodes Com.-- Bottom: Business Mgr. goes Batte-y; Asst. Editor goes dramatic; Editor goes crazy (not illus.)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        112.42041379310345,
+        2070.0,
+        1417.3751172413793,
+        2146.7999999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1113><y_0.1187><x_0.7773><y_0.8172><class_Picture>\n\n<x_0.1084><y_0.8281>Top:Rhodes Com.-- Bottom: Business Mgr. goes Batte-y; Asst. Editor goes dramatic; Editor goes crazy (not illus.)<x_0.7754><y_0.8398><class_Caption>\n\n<x_0.1045><y_0.8625><x_0.7734><y_0.8945><class_Picture>",
+  "elapsed_sec": 0.835116058588028,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 153,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

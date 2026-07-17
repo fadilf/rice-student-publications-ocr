@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        444.2113000710733,
+        118.08,
+        941.3181134328357,
+        166.8
+      ],
+      "text": "# CHAPPANIRE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        215.64747690120825,
+        555.12,
+        701.2480909737029,
+        596.16
+      ],
+      "text": "THE ARCHI-ARTS BALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        781.2064250177683,
+        549.36,
+        1194.6495181236673,
+        1260.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        775.5508355366028,
+        1297.4399999999998,
+        1207.910900355366,
+        1325.52
+      ],
+      "text": "C. A. JOHNSON AND NANCY TUCKER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.32389936034113,
+        633.84,
+        737.5218717839374,
+        943.2
+      ],
+      "text": "Effective and different was the impression of the Archi-Arts Ball. The interior of the Autry House seemed, for the occasion, endowed with a certain old world charm; for the reproduction of an elaborate Florentine castle demanded, as the chosen theme, a rather skillful handling of details."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.32389936034113,
+        950.64,
+        739.4720750533049,
+        1261.92
+      ],
+      "text": "Richly decorated walls gave color to the scene, but failed to destroy the dominating note of quiet dignity, while foreign tapestries and a massive carved table placed in the center of the room, formed a fitting background for the vivid costumes typical of the fifteenth century."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        183.27410262970855,
+        1267.44,
+        1213.5664898365317,
+        1419.3600000000001
+      ],
+      "text": "Diminutive artist's pallets served as programs and during each dance the floor was illuminated by lights of a color corresponding to the one by which that dance was represented."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        185.22430589907606,
+        1425.12,
+        1211.6162865671643,
+        1576.8000000000002
+      ],
+      "text": "One of the intermissions was given over to an attractive stunt program during which an impromptu burlesque by the inimitable Mr. Tidden, proved an entertaining feature. A Spanish dance preceded this stunt."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        185.22430589907606,
+        1582.56,
+        1215.516693105899,
+        1775.52
+      ],
+      "text": "The grand march was led by Mr. Clarence A. Johnson, President of the Architectural Society which sponsored the dance, and Miss Nancy Tucker. Supper was served immediately after the grand march, and the Italian colors were evident in the refreshments as well as in the attractive favors which were distributed later in the evening."
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.0492># CHAPPANIRE<x_0.5596><y_0.0695><class_Page-header>\n\n<x_0.1875><y_0.2313>THE ARCHI-ARTS BALL<x_0.4365><y_0.2484><class_Section-header>\n\n<x_0.4775><y_0.2289><x_0.6895><y_0.525><class_Picture>\n\n<x_0.4746><y_0.5406>C. A. JOHNSON AND NANCY TUCKER<x_0.6963><y_0.5523><class_Caption>\n\n<x_0.1699><y_0.2641>Effective and different was the impression of the Archi-Arts Ball. The interior of the Autry House seemed, for the occasion, endowed with a certain old world charm; for the reproduction of an elaborate Florentine castle demanded, as the chosen theme, a rather skillful handling of details.<x_0.4551><y_0.393><class_Text>\n\n<x_0.1699><y_0.3961>Richly decorated walls gave color to the scene, but failed to destroy the dominating note of quiet dignity, while foreign tapestries and a massive carved table placed in the center of the room, formed a fitting background for the vivid costumes typical of the fifteenth century.<x_0.4561><y_0.5258><class_Text>\n\n<x_0.1709><y_0.5281>Diminutive artist's pallets served as programs and during each dance the floor was illuminated by lights of a color corresponding to the one by which that dance was represented.<x_0.6992><y_0.5914><class_Text>\n\n<x_0.1719><y_0.5938>One of the intermissions was given over to an attractive stunt program during which an impromptu burlesque by the inimitable Mr. Tidden, proved an entertaining feature. A Spanish dance preceded this stunt.<x_0.6982><y_0.657><class_Text>\n\n<x_0.1719><y_0.6594>The grand march was led by Mr. Clarence A. Johnson, President of the Architectural Society which sponsored the dance, and Miss Nancy Tucker. Supper was served immediately after the grand march, and the Italian colors were evident in the refreshments as well as in the attractive favors which were distributed later in the evening.<x_0.7002><y_0.7398><class_Text>",
+  "elapsed_sec": 3.405842751264572,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.74",
+  "page": 159,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

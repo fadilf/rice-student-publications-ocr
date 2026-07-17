@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        306.9776416022488,
+        530.64,
+        625.1031027406887,
+        601.9200000000001
+      ],
+      "text": "**VARUE ODLEA COCKRELL**\nAcademic\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        918.4572986647927,
+        532.56,
+        1329.816340688686,
+        603.84
+      ],
+      "text": "# MARGARET BEATRICE COGHLAN\nAcademic\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        383.24193056921996,
+        991.92,
+        722.2376702740688,
+        1044.48
+      ],
+      "text": "# STEWART PERCY COLEMAN\nEngineering\nCorpus Christi, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        874.5711988756148,
+        990.0,
+        1265.059962333099,
+        1046.16
+      ],
+      "text": "# GEORGIA WHITSETTE COMFORT\nAcademic\nDallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        295.4697309908644,
+        1434.48,
+        621.2021160927617,
+        1505.52
+      ],
+      "text": "# PETER FRANK DEL BARTO\nAcademic\nOrange, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        655.5307985945187,
+        1432.56,
+        971.7057664089951,
+        1503.8400000000001
+      ],
+      "text": "# VENTON LEVY DOUCITIE\nEngineering\nHufsmith, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1023.1987901616304,
+        1430.6399999999999,
+        1293.7322141953618,
+        1501.92
+      ],
+      "text": "# CLEO LAFOY DOWELL\nEngineering\nPort Arthur, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        326.09247617709065,
+        1874.88,
+        609.8892548137736,
+        1946.1599999999999
+      ],
+      "text": "# BERTHA ANITA DOWNS\nAdacemic\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.8701076598734,
+        1873.1999999999998,
+        1303.0945821503865,
+        1951.92
+      ],
+      "text": "# BERNARD PRICE DUNLAP\nArchitecture\nDallas, Texas\n(Treasurer, Second Term)"
+    }
+  ],
+  "raw_text": "<x_0.2295><y_0.2211>**VARUE ODLEA COCKRELL**\nAcademic\nHouston, Texas<x_0.3926><y_0.2508><class_Caption>\n\n<x_0.543><y_0.2219># MARGARET BEATRICE COGHLAN\nAcademic\nHouston, Texas<x_0.7539><y_0.2516><class_Caption>\n\n<x_0.2686><y_0.4133># STEWART PERCY COLEMAN\nEngineering\nCorpus Christi, Texas<x_0.4424><y_0.4352><class_Caption>\n\n<x_0.5205><y_0.4125># GEORGIA WHITSETTE COMFORT\nAcademic\nDallas, Texas<x_0.7207><y_0.4359><class_Caption>\n\n<x_0.2236><y_0.5977># PETER FRANK DEL BARTO\nAcademic\nOrange, Texas<x_0.3906><y_0.6273><class_Caption>\n\n<x_0.4082><y_0.5969># VENTON LEVY DOUCITIE\nEngineering\nHufsmith, Texas<x_0.5703><y_0.6266><class_Caption>\n\n<x_0.5967><y_0.5961># CLEO LAFOY DOWELL\nEngineering\nPort Arthur, Texas<x_0.7354><y_0.6258><class_Caption>\n\n<x_0.2393><y_0.7812># BERTHA ANITA DOWNS\nAdacemic\nHouston, Texas<x_0.3848><y_0.8109><class_Caption>\n\n<x_0.5791><y_0.7805># BERNARD PRICE DUNLAP\nArchitecture\nDallas, Texas\n(Treasurer, Second Term)<x_0.7402><y_0.8133><class_Caption>",
+  "elapsed_sec": 1.515518844127655,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 84,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

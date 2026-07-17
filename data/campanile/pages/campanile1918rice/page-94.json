@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        359.4392371308017,
+        558.888,
+        719.986612658228,
+        643.368
+      ],
+      "text": "**JOE LEONIDAS MEARS, Jr. Academic Wichita Falls, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        451.7221963431786,
+        1053.888,
+        868.712405063291,
+        1138.632
+      ],
+      "text": "KENNY NICHOLAS MILLER, Jr. Academic Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1149.6389018284106,
+        561.0,
+        1478.6383819971873,
+        672.4079999999999
+      ],
+      "text": "# REBA MICKELBOROUGH Academic Houston, Texas (_Vice-President, First Term_)"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1103.497422222222,
+        1056.0,
+        1332.0587049226442,
+        1136.52
+      ],
+      "text": "MAURINE MILLS Academic Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        388.8410171589311,
+        1522.224,
+        724.2788433192686,
+        1604.592
+      ],
+      "text": "#RENEE MARIE MOECHEL Academic Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        768.2742075949368,
+        1520.1119999999999,
+        1109.7211566807314,
+        1606.7040000000002
+      ],
+      "text": "WILLIAM HENRY MOLER Engineering Brownsville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1176.8945665260196,
+        1522.224,
+        1457.8210632911391,
+        1602.48
+      ],
+      "text": "# WILLARD H. MOORE Engineering Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        384.76339803094226,
+        1988.184,
+        732.6486931082982,
+        2072.928
+      ],
+      "text": "EDWARD YOUNG NELSON<br> Academic Pittsburg, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1078.3878728551338,
+        1986.072,
+        1487.0082317862166,
+        2070.816
+      ],
+      "text": "# WATSON AUGUSTUS NEYLAND Architecture Liberty, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        95.46705147679326,
+        82.368,
+        1755.2726481012658,
+        2547.072
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.2117>**JOE LEONIDAS MEARS, Jr. Academic Wichita Falls, Texas**<x_0.4082><y_0.2437><class_Caption>\n\n<x_0.2832><y_0.3992>KENNY NICHOLAS MILLER, Jr. Academic Houston, Texas<x_0.4775><y_0.4313><class_Caption>\n\n<x_0.6084><y_0.2125># REBA MICKELBOROUGH Academic Houston, Texas (_Vice-President, First Term_)<x_0.7617><y_0.2547><class_Caption>\n\n<x_0.5869><y_0.4>MAURINE MILLS Academic Houston, Texas<x_0.6934><y_0.4305><class_Caption>\n\n<x_0.2539><y_0.5766>#RENEE MARIE MOECHEL Academic Houston, Texas<x_0.4102><y_0.6078><class_Caption>\n\n<x_0.4307><y_0.5758>WILLIAM HENRY MOLER Engineering Brownsville, Texas<x_0.5898><y_0.6086><class_Caption>\n\n<x_0.6211><y_0.5766># WILLARD H. MOORE Engineering Dallas, Texas<x_0.752><y_0.607><class_Caption>\n\n<x_0.252><y_0.7531>EDWARD YOUNG NELSON<br> Academic Pittsburg, Texas<x_0.4141><y_0.7852><class_Caption>\n\n<x_0.5752><y_0.7523># WATSON AUGUSTUS NEYLAND Architecture Liberty, Texas<x_0.7656><y_0.7844><class_Caption>\n\n<x_0.1172><y_0.0312><x_0.8906><y_0.9648><class_Picture>",
+  "elapsed_sec": 4.88250994682312,
+  "image_size": [
+    1834,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 94,
+  "render_size": [
+    1834,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

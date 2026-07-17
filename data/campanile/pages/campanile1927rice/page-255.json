@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        231.35127272727274,
+        300.0,
+        610.357129186603,
+        705.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        389.54671770334926,
+        721.9200000000001,
+        473.2284019138756,
+        736.8
+      ],
+      "text": "BARNES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        941.9628708133971,
+        307.44,
+        1383.7787559808612,
+        703.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1105.8151196172248,
+        720.0,
+        1223.8277511961724,
+        738.72
+      ],
+      "text": "BORSCHOW"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        757.0439043062202,
+        825.12,
+        846.5774545454544,
+        858.72
+      ],
+      "text": "_Baylor_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        883.1999999999999,
+        1389.6306220095694,
+        956.16
+      ],
+      "text": "Rice opened the Conference season in good style by winning a shut-out over the Baylor Bears on Rice Field."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        216.13642105263156,
+        961.92,
+        1391.3861818181817,
+        1113.84
+      ],
+      "text": "The playing of Bob Ables was easily the feature of the game. Besides pitching with consistent effectiveness, he fielded his position perfectly, handling eight chances without an error. Stalling had the Owl batters helpless after he succeeded Shelton on the mound for Baylor."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        216.13642105263156,
+        1119.36,
+        1391.3861818181817,
+        1271.28
+      ],
+      "text": "Later in the season the Owls tasted defeat when they lost to the Bears at Waco. Bedenk pulled a surprise when he started DaCamara in the box for Rice. Stalling hurled an exceptionally fine brand of ball for Baylor, while DaCamara was given little support by the Owls on the field or at the plate."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        214.1857990430622,
+        1500.0,
+        1387.6799999999998,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        682.9202679425838,
+        2077.44,
+        928.5035789473684,
+        2092.56
+      ],
+      "text": "BORSCHOW GETS A HIT"
+    }
+  ],
+  "raw_text": "<x_0.1787><y_0.125><x_0.373><y_0.2938><class_Picture>\n\n<x_0.2598><y_0.3008>BARNES<x_0.3027><y_0.307><class_Caption>\n\n<x_0.543><y_0.1281><x_0.7695><y_0.293><class_Picture>\n\n<x_0.627><y_0.3>BORSCHOW<x_0.6875><y_0.3078><class_Caption>\n\n<x_0.4482><y_0.3438>_Baylor_<x_0.4941><y_0.3578><class_Section-header>\n\n<x_0.1719><y_0.368>Rice opened the Conference season in good style by winning a shut-out over the Baylor Bears on Rice Field.<x_0.7725><y_0.3984><class_Text>\n\n<x_0.1709><y_0.4008>The playing of Bob Ables was easily the feature of the game. Besides pitching with consistent effectiveness, he fielded his position perfectly, handling eight chances without an error. Stalling had the Owl batters helpless after he succeeded Shelton on the mound for Baylor.<x_0.7734><y_0.4641><class_Text>\n\n<x_0.1709><y_0.4664>Later in the season the Owls tasted defeat when they lost to the Bears at Waco. Bedenk pulled a surprise when he started DaCamara in the box for Rice. Stalling hurled an exceptionally fine brand of ball for Baylor, while DaCamara was given little support by the Owls on the field or at the plate.<x_0.7734><y_0.5297><class_Text>\n\n<x_0.1699><y_0.625><x_0.7715><y_0.8539><class_Picture>\n\n<x_0.4102><y_0.8656>BORSCHOW GETS A HIT<x_0.5361><y_0.8719><class_Page-footer>",
+  "elapsed_sec": 1.5665058493614197,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 255,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

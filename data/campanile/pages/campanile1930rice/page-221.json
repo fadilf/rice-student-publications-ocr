@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        474.311724137931,
+        292.56,
+        1424.9836137931036,
+        1344.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        476.2626206896552,
+        1454.8799999999999,
+        1423.2278068965516,
+        1516.8
+      ],
+      "text": "FOTBALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        112.42041379310345,
+        1805.52,
+        247.61754482758624,
+        1983.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        125.68651034482755,
+        2068.08,
+        1428.8854068965516,
+        2146.7999999999997
+      ],
+      "text": "CAMI PANLE 19560"
+    }
+  ],
+  "raw_text": "<x_0.29><y_0.1219><x_0.7773><y_0.5602><class_Picture>\n\n<x_0.291><y_0.6062>FOTBALL<x_0.7764><y_0.632><class_Title>\n\n<x_0.1045><y_0.7523><x_0.1738><y_0.8266><class_Picture>\n\n<x_0.1113><y_0.8617>CAMI PANLE 19560<x_0.7793><y_0.8945><class_Text>",
+  "elapsed_sec": 3.022226780653,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 221,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

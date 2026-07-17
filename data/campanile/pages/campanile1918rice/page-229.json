@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        222.6708949964764,
+        526.8,
+        1350.0400417195208,
+        1749.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        245.48739563072584,
+        1762.5600000000002,
+        1224.4517818181819,
+        1813.1999999999998
+      ],
+      "text": "SOMETHING FOR RICE STUDENTS TO THINK ABOUT."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        700.6473313601127,
+        1820.64,
+        736.9197169837913,
+        1886.16
+      ],
+      "text": "?"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.2195><x_0.7656><y_0.7289><class_Picture>\n\n<x_0.1992><y_0.7344>SOMETHING FOR RICE STUDENTS TO THINK ABOUT.<x_0.7012><y_0.7555><class_Caption>\n\n<x_0.4326><y_0.7586>?<x_0.4512><y_0.7859><class_Caption>",
+  "elapsed_sec": 1.8099323511123657,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 229,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

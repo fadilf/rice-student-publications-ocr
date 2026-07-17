@@ -1,0 +1,138 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        127.06435892206842,
+        335.52000000000004,
+        1328.861029570284,
+        1291.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        426.19726380189377,
+        1441.92,
+        1056.44338412236,
+        1471.9199999999998
+      ],
+      "text": "FRED D. HARGIS ..... Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        427.95228084486524,
+        1483.2,
+        1052.738348142753,
+        1516.8
+      ],
+      "text": "LOUISE MOORE ..... Secretary"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        241.33546860888572,
+        1595.52,
+        574.5937048798252,
+        1629.36
+      ],
+      "text": "Senior Representatives"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        309.9761351784413,
+        1650.0,
+        568.9386499635833,
+        1717.44
+      ],
+      "text": "HILDA WALL ClINTON DUTTON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        243.28548754552077,
+        1783.2,
+        576.5437238164603,
+        1816.8
+      ],
+      "text": "Junior Representatives"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        311.92615411507643,
+        1835.52,
+        606.9640192279679,
+        1904.8799999999999
+      ],
+      "text": "CATHERINE DUTTON LYLE CASHION"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        755.5554621995631,
+        1597.4399999999998,
+        1157.4543650400583,
+        1631.28
+      ],
+      "text": "Sophomore Representatives"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        822.2461098324836,
+        1642.56,
+        1075.5535697013838,
+        1702.5600000000002
+      ],
+      "text": "BEN MITCHELL (Two Terms)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        820.2960908958485,
+        1710.0,
+        1155.5043461034231,
+        1811.2800000000002
+      ],
+      "text": "ARTHUR FIELD HEARD NoEL CHARLES WILLIS (One Term)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        757.5054811361981,
+        1830.0,
+        1128.7890866715225,
+        1906.8
+      ],
+      "text": "Freshman Representative Harvey Smith"
+    }
+  ],
+  "raw_text": "<x_0.1523><y_0.1398><x_0.7686><y_0.5383><class_Picture>\n\n<x_0.3057><y_0.6008>FRED D. HARGIS ..... Chairman<x_0.6289><y_0.6133><class_List-item>\n\n<x_0.3066><y_0.618>LOUISE MOORE ..... Secretary<x_0.627><y_0.632><class_List-item>\n\n<x_0.2109><y_0.6648>Senior Representatives<x_0.3818><y_0.6789><class_Section-header>\n\n<x_0.2461><y_0.6875>HILDA WALL ClINTON DUTTON<x_0.3789><y_0.7156><class_Text>\n\n<x_0.2119><y_0.743>Junior Representatives<x_0.3828><y_0.757><class_Section-header>\n\n<x_0.2471><y_0.7648>CATHERINE DUTTON LYLE CASHION<x_0.3984><y_0.7937><class_Text>\n\n<x_0.4746><y_0.6656>Sophomore Representatives<x_0.6807><y_0.6797><class_Section-header>\n\n<x_0.5088><y_0.6844>BEN MITCHELL (Two Terms)<x_0.6387><y_0.7094><class_Text>\n\n<x_0.5078><y_0.7125>ARTHUR FIELD HEARD NoEL CHARLES WILLIS (One Term)<x_0.6797><y_0.7547><class_Text>\n\n<x_0.4756><y_0.7625>Freshman Representative Harvey Smith<x_0.666><y_0.7945><class_Text>",
+  "elapsed_sec": 1.5948753356933594,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 151,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

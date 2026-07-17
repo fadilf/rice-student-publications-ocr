@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        331.7489068165847,
+        525.12,
+        567.9536483485593,
+        596.16
+      ],
+      "text": "**MARY LUE BROWN**\nAcademic\n**Bishop, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        981.2631836964161,
+        526.8,
+        1324.1599100491917,
+        598.08
+      ],
+      "text": "**THOS. JEFFERSON BURNETT**\nAcademic\nFischer Store, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.60429852424454,
+        967.44,
+        714.6307463106114,
+        1036.8
+      ],
+      "text": "**EDWIN WEISMAN BURTON**\nAcademic\nMcKInney, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        926.0642226282504,
+        965.52,
+        1154.6620401967673,
+        1038.72
+      ],
+      "text": "**IVA ALICE BUTLER**\nAcademic\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.5696787069571,
+        1387.4399999999998,
+        543.1823831342235,
+        1458.72
+      ],
+      "text": "**VIVA BUTTERY**\nAcademic\nHlouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        678.3515704848911,
+        1389.36,
+        937.3770839072381,
+        1460.64
+      ],
+      "text": "**RUTH SELBY BYRON**\nAcademic\nWeatherford, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1028.8552208011245,
+        1389.36,
+        1276.5678729444835,
+        1458.72
+      ],
+      "text": "**EGDAR ALLEN CAIN**\nAcademic\nYoakum, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        320.2409962052003,
+        1828.0800000000002,
+        602.2823308503163,
+        1901.28
+      ],
+      "text": "**DICK KENDALL CASON**\nEngineering\nNacogdoches, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1009.7403862262826,
+        1830.0,
+        1297.4381515108923,
+        1925.52
+      ],
+      "text": "**JACK HARLYN CARSON**\nAcademic<br>\nSan Antonio, Texas<br>\n(President, First Term)"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.2188>**MARY LUE BROWN**\nAcademic\n**Bishop, Texas**<x_0.3633><y_0.2484><class_Caption>\n\n<x_0.5752><y_0.2195>**THOS. JEFFERSON BURNETT**\nAcademic\nFischer Store, Texas<x_0.751><y_0.2492><class_Caption>\n\n<x_0.2734><y_0.4031>**EDWIN WEISMAN BURTON**\nAcademic\nMcKInney, Texas<x_0.4385><y_0.432><class_Caption>\n\n<x_0.5469><y_0.4023>**IVA ALICE BUTLER**\nAcademic\nHouston, Texas<x_0.6641><y_0.4328><class_Caption>\n\n<x_0.2539><y_0.5781>**VIVA BUTTERY**\nAcademic\nHlouston, Texas<x_0.3506><y_0.6078><class_Caption>\n\n<x_0.4199><y_0.5789>**RUTH SELBY BYRON**\nAcademic\nWeatherford, Texas<x_0.5527><y_0.6086><class_Caption>\n\n<x_0.5996><y_0.5789>**EGDAR ALLEN CAIN**\nAcademic\nYoakum, Texas<x_0.7266><y_0.6078><class_Caption>\n\n<x_0.2363><y_0.7617>**DICK KENDALL CASON**\nEngineering\nNacogdoches, Texas<x_0.3809><y_0.7922><class_Caption>\n\n<x_0.5898><y_0.7625>**JACK HARLYN CARSON**\nAcademic<br>\nSan Antonio, Texas<br>\n(President, First Term)<x_0.7373><y_0.8023><class_Caption>",
+  "elapsed_sec": 1.4220420718193054,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 80,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

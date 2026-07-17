@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        -8.60205984690327,
+        307.44,
+        1525.2174418928323,
+        1882.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        553.5317633959638,
+        1942.56,
+        966.9859707724427,
+        2064.48
+      ],
+      "text": "**FOOTBALL**\n1928"
+    }
+  ],
+  "raw_text": "<x_0.0635><y_0.1281><x_0.8496><y_0.7844><class_Picture>\n\n<x_0.3516><y_0.8094>**FOOTBALL**\n1928<x_0.5635><y_0.8602><class_Caption>",
+  "elapsed_sec": 1.539575457572937,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 279,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

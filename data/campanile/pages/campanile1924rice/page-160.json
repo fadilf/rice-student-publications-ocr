@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        552.4798745545261,
+        271.92,
+        1143.248501781896,
+        311.28000000000003
+      ],
+      "text": "The Archi-Arts Aztec Ball"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.68168781183178,
+        354.48,
+        1447.9977077690662,
+        466.8
+      ],
+      "text": "One of the most elaborate affairs of the year had as hosts the members of the Archi-Arts Society of the Institute. The ball was given at Autry House on the evening of January twenty-sixth."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.73066856735568,
+        474.47999999999996,
+        1446.04668852459,
+        885.12
+      ],
+      "text": "This year the decorative scheme was of Aztec Indian design with the ballroom representing the interior of an ancient temple. The most prominent feature of the decorations was an enormous idol, brilliantly green and gold, which greeted the dancers as they entered the room. This figure of one of the Indian gods, held in his hands a bowl from which poured fragrant clouds of incense. At the sides gigantic columns with low relief decorations supported a beamed ceiling; great variety of tapestry hung between the columns. These tapestries were of rare coloring and design, each piece representing a legend, with grotesque figures of red, blue, and green on a dark background. The brilliantly painted curtained openings added to the general impression of color."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.73066856735568,
+        892.5600000000001,
+        1444.2907712045617,
+        1125.12
+      ],
+      "text": "Jack Sharpe's \"Night Owls,\" seated in one of the secluded alcoves of the temple, gave the signal for dancing to begin promptly at 10 o'clock, and for four hours the guests enjoyed one of the most delightfully \"different\" dances given at Rice. The Aztec theme was remembered in refreshments, too, and at midnight was served a most appetizing buffet supper of tamales, coffee and ambrosia served in orange shells."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.68168781183178,
+        1168.0800000000002,
+        1442.3397519600858,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3613><y_0.1133>The Archi-Arts Aztec Ball<x_0.6641><y_0.1297><class_Title>\n\n<x_0.2061><y_0.1477>One of the most elaborate affairs of the year had as hosts the members of the Archi-Arts Society of the Institute. The ball was given at Autry House on the evening of January twenty-sixth.<x_0.8203><y_0.1945><class_Text>\n\n<x_0.2051><y_0.1977>This year the decorative scheme was of Aztec Indian design with the ballroom representing the interior of an ancient temple. The most prominent feature of the decorations was an enormous idol, brilliantly green and gold, which greeted the dancers as they entered the room. This figure of one of the Indian gods, held in his hands a bowl from which poured fragrant clouds of incense. At the sides gigantic columns with low relief decorations supported a beamed ceiling; great variety of tapestry hung between the columns. These tapestries were of rare coloring and design, each piece representing a legend, with grotesque figures of red, blue, and green on a dark background. The brilliantly painted curtained openings added to the general impression of color.<x_0.8193><y_0.3688><class_Text>\n\n<x_0.2051><y_0.3719>Jack Sharpe's \"Night Owls,\" seated in one of the secluded alcoves of the temple, gave the signal for dancing to begin promptly at 10 o'clock, and for four hours the guests enjoyed one of the most delightfully \"different\" dances given at Rice. The Aztec theme was remembered in refreshments, too, and at midnight was served a most appetizing buffet supper of tamales, coffee and ambrosia served in orange shells.<x_0.8184><y_0.4688><class_Text>\n\n<x_0.2061><y_0.4867><x_0.8174><y_0.8594><class_Picture>",
+  "elapsed_sec": 1.9984425902366638,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 160,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

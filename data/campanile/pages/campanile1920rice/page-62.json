@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.20959533527696,
+        358.08,
+        1472.5379545189505,
+        931.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.55393586005832,
+        1036.8,
+        607.8071230320699,
+        1057.44
+      ],
+      "text": "MAYNARD WILLIAM ROBINSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        316.4431486880466,
+        1078.08,
+        483.9676827988338,
+        1100.64
+      ],
+      "text": "Temple, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.1100501457726,
+        1117.44,
+        594.5455766763848,
+        1160.6399999999999
+      ],
+      "text": "Candidate for B.A. degree; Congressional Club '19-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        680.1605597667639,
+        1192.56,
+        981.0806483965014,
+        1213.1999999999998
+      ],
+      "text": "OSCIE ALICE SANDERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        741.2026775510205,
+        1233.84,
+        920.2335533527696,
+        1254.48
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        634.525238483965,
+        1273.1999999999998,
+        1026.9109924198249,
+        1396.8
+      ],
+      "text": "Candidate for B. A. degree; Y.W.C.<br> A. '16-'20, Vice President '18-'19; Cabinet '17-'20; Choral Club '16-\"17; E.B.L.S. '17-\"18-19-'22, President '19- '20; Writing Club '20; Assistant in English '18-\"19."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1091.6585422740525,
+        1430.6399999999999,
+        1430.6080653061224,
+        1451.28
+      ],
+      "text": "SAMUEL ANTHONY RUSSO"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1171.617865889213,
+        1471.9199999999998,
+        1350.6487416909622,
+        1492.56
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1066.890654227405,
+        1509.3600000000001,
+        1457.3261807580175,
+        1554.48
+      ],
+      "text": "Candidate for B.Sc. degree in Ch.<br> E.: Engineering Society '19-’20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.1598227405248,
+        1893.8400000000001,
+        1483.8492734693878,
+        2242.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1492><x_0.8428><y_0.3883><class_Picture>\n\n<x_0.1875><y_0.432>MAYNARD WILLIAM ROBINSON<x_0.3994><y_0.4406><class_Text>\n\n<x_0.25><y_0.4492>Temple, Texas.<x_0.3359><y_0.4586><class_Text>\n\n<x_0.1924><y_0.4656>Candidate for B.A. degree; Congressional Club '19-'20.<x_0.3926><y_0.4836><class_Text>\n\n<x_0.4365><y_0.4969>OSCIE ALICE SANDERS<x_0.5908><y_0.5055><class_Section-header>\n\n<x_0.4678><y_0.5141>Houston, Texas.<x_0.5596><y_0.5227><class_Text>\n\n<x_0.4131><y_0.5305>Candidate for B. A. degree; Y.W.C.<br> A. '16-'20, Vice President '18-'19; Cabinet '17-'20; Choral Club '16-\"17; E.B.L.S. '17-\"18-19-'22, President '19- '20; Writing Club '20; Assistant in English '18-\"19.<x_0.6143><y_0.582><class_Text>\n\n<x_0.6475><y_0.5961>SAMUEL ANTHONY RUSSO<x_0.8213><y_0.6047><class_Section-header>\n\n<x_0.6885><y_0.6133>Houston, Texas.<x_0.7803><y_0.6219><class_Text>\n\n<x_0.6348><y_0.6289>Candidate for B.Sc. degree in Ch.<br> E.: Engineering Society '19-’20.<x_0.835><y_0.6477><class_Text>\n\n<x_0.1914><y_0.7891><x_0.8486><y_0.9344><class_Picture>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 62,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

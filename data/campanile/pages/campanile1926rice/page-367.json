@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        507.62716439499303,
+        408.72,
+        1069.703452573018,
+        652.56
+      ],
+      "text": "The SERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        416.1263732962448,
+        727.4399999999999,
+        1159.2532673157164,
+        1415.52
+      ],
+      "text": "RENDERED by any business is a reflection of the character of the men who plan its policies and those who carry them out. Many of those who have helped in building up Houston's unified transportation system and in maintaining the fastest Interurban Service in America, have been educated at Rice Institute"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.9942564673157,
+        1865.52,
+        1275.5314581363002,
+        1974.48
+      ],
+      "text": "HOUSTON ELECTRIC CO. & GALVESTON-HOUSTON ELECTRIC RY. CO."
+    }
+  ],
+  "raw_text": "<x_0.3281><y_0.1703>The SERVICE<x_0.6162><y_0.2719><class_Title>\n\n<x_0.2812><y_0.3031>RENDERED by any business is a reflection of the character of the men who plan its policies and those who carry them out. Many of those who have helped in building up Houston's unified transportation system and in maintaining the fastest Interurban Service in America, have been educated at Rice Institute<x_0.6621><y_0.5898><class_Text>\n\n<x_0.2227><y_0.7773>HOUSTON ELECTRIC CO. & GALVESTON-HOUSTON ELECTRIC RY. CO.<x_0.7217><y_0.8227><class_Text>",
+  "elapsed_sec": 1.8936786353588104,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 367,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

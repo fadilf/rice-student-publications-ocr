@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        252.41799043062198,
+        243.84,
+        1410.5022775119617,
+        828.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        871.3503540669856,
+        873.8399999999999,
+        1420.0603253588517,
+        1357.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        254.1735502392345,
+        1410.0,
+        1418.1097033492824,
+        2000.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        347.6083444976077,
+        971.28,
+        661.8535502392344,
+        1239.36
+      ],
+      "text": "The horror of classes and exams is for- gotten in the excitement of the closing ceremonies: the May Fete and Com- mencement."
+    }
+  ],
+  "raw_text": "<x_0.1895><y_0.1016><x_0.7832><y_0.3453><class_Picture>\n\n<x_0.5068><y_0.3641><x_0.7881><y_0.5656><class_Picture>\n\n<x_0.1904><y_0.5875><x_0.7871><y_0.8336><class_Picture>\n\n<x_0.2383><y_0.4047>The horror of classes and exams is for- gotten in the excitement of the closing ceremonies: the May Fete and Com- mencement.<x_0.3994><y_0.5164><class_Text>",
+  "elapsed_sec": 1.2787851095199585,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 155,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

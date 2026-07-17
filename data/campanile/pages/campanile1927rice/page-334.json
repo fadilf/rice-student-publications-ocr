@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        459.7025710491368,
+        361.91999999999996,
+        1400.4658539176626,
+        536.16
+      ],
+      "text": "Long and Short Leaf Yellow Pine\nSouthern Hardwoods"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        503.58145551128825,
+        875.52,
+        1362.437487383798,
+        1027.44
+      ],
+      "text": "LUMBER TIMBERS\nTIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        370.18964674634793,
+        1445.52,
+        1503.4349694555115,
+        1552.5600000000002
+      ],
+      "text": "Kirby Lumber Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        733.896844621514,
+        1582.56,
+        1141.4829269588313,
+        1621.9199999999998
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        507.2867835325365,
+        1963.1999999999998,
+        1356.7819867197875,
+        2004.48
+      ],
+      "text": "Ask your retail dealer for \"KIRBY'S STOCK\""
+    }
+  ],
+  "raw_text": "<x_0.2832><y_0.1508>Long and Short Leaf Yellow Pine\nSouthern Hardwoods<x_0.7656><y_0.2234><class_Caption>\n\n<x_0.3057><y_0.3648>LUMBER TIMBERS\nTIES<x_0.7461><y_0.4281><class_Caption>\n\n<x_0.2373><y_0.6023>Kirby Lumber Company<x_0.8184><y_0.6469><class_Caption>\n\n<x_0.4238><y_0.6594>HOUSTON, TEXAS<x_0.6328><y_0.6758><class_Caption>\n\n<x_0.3076><y_0.818>Ask your retail dealer for \"KIRBY'S STOCK\"<x_0.7432><y_0.8352><class_Caption>",
+  "elapsed_sec": 1.0293377935886383,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 334,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

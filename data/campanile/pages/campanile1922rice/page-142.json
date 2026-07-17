@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        593.5699356885364,
+        480.128,
+        1119.5624951694306,
+        529.496
+      ],
+      "text": "THE FRESHMAN BALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        255.55826849315068,
+        561.44,
+        1447.9391584715213,
+        1172.248
+      ],
+      "text": "Excitement and suspense held the five hundred guests assembled on the even- ing of October 27 for the annual Freshman Dance, as the hour of nine ap- proached. Runors had it that in spite of the efforts of the Sophomores, the freshman president had never been caught and would appear at nine o'clock to lead the grand march on schedule time. Promptly at nine President Gordon Asbury appeared, sans the customary crazy costume, and, with Miss Allie May Autry, led the grand march. The large ball room of the Rice was decorated in the typical green and numerous 25's were prominent. The programs were in blue and grey, and uniquely portrayed a slime in the hands of a Sophomore with a broom. The music for the dances and encores was furnished by Charlie Dickson's Orchestra. Punch was served throughout the evening. At midnight favors of peaked hats for the men and caps and dolls for the ladies were dis- tributed, as well as horns and serpentines, all of which transformed the ballroom into a veritable carnival. The dancers continued their good time until \"Home, Sweet Home,\" which was played at three o'clock."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        482.07917635183844,
+        1340.4379999999999,
+        1208.0472248017304,
+        1389.564
+      ],
+      "text": "THE FIRST SOPHMORE DANCE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        257.5245958183129,
+        1453.936,
+        560.9289020908435,
+        1862.1899999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        280.53062552271086,
+        1892.44,
+        532.0238904109589,
+        1920.754
+      ],
+      "text": "_Miss Virginia Attwell_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        603.0083068493151,
+        1429.252,
+        1440.2704819033888,
+        1909.622
+      ],
+      "text": "The Sophomore Dance for the first term was held at the University Club the evening of December 9, amid a scene of snow and ice, very effectively carried out in the decorations. At nine o'clock the Grand March was led by Mr. Roy Chambers and Miss Virginia Attwell. The dances were listed on white booklets portraying a snow man, and cleverly designated eight dances and two extras in wintry terms, such as the \"Slime's Freeze\" and the \"Senior's Snowball.\" During the evening a surprise was given in the form of a snowstorm suddenly falling from amid the snow and icicles which decorated the ceil-ings. Peck's Bad Boys furnished the music for dancing."
+    }
+  ],
+  "raw_text": "<x_0.3848><y_0.1984>THE FRESHMAN BALL<x_0.6523><y_0.2188><class_Section-header>\n\n<x_0.2129><y_0.232>Excitement and suspense held the five hundred guests assembled on the even- ing of October 27 for the annual Freshman Dance, as the hour of nine ap- proached. Runors had it that in spite of the efforts of the Sophomores, the freshman president had never been caught and would appear at nine o'clock to lead the grand march on schedule time. Promptly at nine President Gordon Asbury appeared, sans the customary crazy costume, and, with Miss Allie May Autry, led the grand march. The large ball room of the Rice was decorated in the typical green and numerous 25's were prominent. The programs were in blue and grey, and uniquely portrayed a slime in the hands of a Sophomore with a broom. The music for the dances and encores was furnished by Charlie Dickson's Orchestra. Punch was served throughout the evening. At midnight favors of peaked hats for the men and caps and dolls for the ladies were dis- tributed, as well as horns and serpentines, all of which transformed the ballroom into a veritable carnival. The dancers continued their good time until \"Home, Sweet Home,\" which was played at three o'clock.<x_0.8193><y_0.4844><class_Text>\n\n<x_0.3281><y_0.5539>THE FIRST SOPHMORE DANCE<x_0.6973><y_0.5742><class_Section-header>\n\n<x_0.2139><y_0.6008><x_0.3682><y_0.7695><class_Picture>\n\n<x_0.2256><y_0.782>_Miss Virginia Attwell_<x_0.3535><y_0.7937><class_Caption>\n\n<x_0.3896><y_0.5906>The Sophomore Dance for the first term was held at the University Club the evening of December 9, amid a scene of snow and ice, very effectively carried out in the decorations. At nine o'clock the Grand March was led by Mr. Roy Chambers and Miss Virginia Attwell. The dances were listed on white booklets portraying a snow man, and cleverly designated eight dances and two extras in wintry terms, such as the \"Slime's Freeze\" and the \"Senior's Snowball.\" During the evening a surprise was given in the form of a snowstorm suddenly falling from amid the snow and icicles which decorated the ceil-ings. Peck's Bad Boys furnished the music for dancing.<x_0.8154><y_0.7891><class_Text>",
+  "elapsed_sec": 5.3193957805633545,
+  "image_size": [
+    1639,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 142,
+  "render_size": [
+    1639,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        488.4626572025053,
+        620.64,
+        1191.0541762004177,
+        798.7199999999999
+      ],
+      "text": "THE\nHOUSTON POST"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        545.5981873347251,
+        856.8,
+        1124.3635574112734,
+        907.4399999999999
+      ],
+      "text": "Morning-Evening-Sunday"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        446.537268197634,
+        1012.56,
+        1225.3744946416143,
+        1359.3600000000001
+      ],
+      "text": "A great newspaper--that measures up to the highest ideal of journalism, and is cor-dially welcomed into every home, because in every department and with every feature it is clean in what it prints; progressive in what it champions; aggressive in its de-fense of Texas and Texans."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        446.537268197634,
+        1432.56,
+        1227.3245127348641,
+        1627.44
+      ],
+      "text": "Dependable and depended upon by an ever-increasing circle of readers who desire all of the news while it is news, presented in a clean, unbiased manner."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        842.5859429366736,
+        1711.92,
+        1229.0795290187893,
+        1794.48
+      ],
+      "text": "Roy G. Watson, President-Publisher"
+    }
+  ],
+  "raw_text": "<x_0.3184><y_0.2586>THE\nHOUSTON POST<x_0.6787><y_0.3328><class_Title>\n\n<x_0.3477><y_0.357>Morning-Evening-Sunday<x_0.6445><y_0.3781><class_Section-header>\n\n<x_0.2969><y_0.4219>A great newspaper--that measures up to the highest ideal of journalism, and is cor-dially welcomed into every home, because in every department and with every feature it is clean in what it prints; progressive in what it champions; aggressive in its de-fense of Texas and Texans.<x_0.6963><y_0.5664><class_Text>\n\n<x_0.2969><y_0.5969>Dependable and depended upon by an ever-increasing circle of readers who desire all of the news while it is news, presented in a clean, unbiased manner.<x_0.6973><y_0.6781><class_Text>\n\n<x_0.5><y_0.7133>Roy G. Watson, President-Publisher<x_0.6982><y_0.7477><class_Caption>",
+  "elapsed_sec": 1.443875789642334,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 307,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.9177482688391,
+        277.44,
+        1521.3563904955872,
+        738.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        837.3584021724372,
+        764.88,
+        1033.622514052953,
+        781.92
+      ],
+      "text": "TOWN RIFF-RAFFS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.9668127630685,
+        907.4399999999999,
+        1523.3073260013575,
+        1138.08
+      ],
+      "text": "After their victory over the West Hall Rats, the South Hall Bolsheviks trampled their way to victory over the town Riff-Raffs. The battle was even more fierce than that between the two dormitories. The town team was clearly the stronger of the two teams, but the dogged fighting of the Bolsheviki, and their readiness to take advantage of every opportunity, gave them the one point lead in a 7 to 6 score. This victory gave the Bolsheviiki the intramural championship."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        345.9177482688391,
+        1143.8400000000001,
+        1525.2582615071283,
+        1336.8000000000002
+      ],
+      "text": "As an aftermath to the championship series from which South Hall emerged the victor, a post-series game was arranged between West Hall and the Rif-Raffs. Minus the services of several of their star players, the Rats did not give so good an account of themselves in this battle as in the previous one with the Bolshevikl and emerged at the lesser end of a top-heavy score."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        347.8686837746096,
+        1571.28,
+        1519.4054549898167,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        841.2602731839783,
+        2071.92,
+        1026.013865580448,
+        2085.12
+      ],
+      "text": "WEST-HALL RATS"
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.1156><x_0.8369><y_0.3078><class_Picture>\n\n<x_0.4863><y_0.3187>TOWN RIFF-RAFFS<x_0.5869><y_0.3258><class_Caption>\n\n<x_0.2334><y_0.3781>After their victory over the West Hall Rats, the South Hall Bolsheviks trampled their way to victory over the town Riff-Raffs. The battle was even more fierce than that between the two dormitories. The town team was clearly the stronger of the two teams, but the dogged fighting of the Bolsheviki, and their readiness to take advantage of every opportunity, gave them the one point lead in a 7 to 6 score. This victory gave the Bolsheviiki the intramural championship.<x_0.8379><y_0.4742><class_Text>\n\n<x_0.2344><y_0.4766>As an aftermath to the championship series from which South Hall emerged the victor, a post-series game was arranged between West Hall and the Rif-Raffs. Minus the services of several of their star players, the Rats did not give so good an account of themselves in this battle as in the previous one with the Bolshevikl and emerged at the lesser end of a top-heavy score.<x_0.8389><y_0.557><class_Text>\n\n<x_0.2354><y_0.6547><x_0.8359><y_0.8516><class_Picture>\n\n<x_0.4883><y_0.8633>WEST-HALL RATS<x_0.583><y_0.8688><class_Caption>",
+  "elapsed_sec": 1.3845356702804565,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 284,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

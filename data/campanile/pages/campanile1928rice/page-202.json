@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.29051428571427,
+        254.88,
+        1474.6529142857146,
+        742.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        788.7315428571428,
+        774.48,
+        952.6035428571428,
+        808.08
+      ],
+      "text": "_Line Ready_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.33965714285716,
+        903.84,
+        1482.2612571428572,
+        1378.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        756.3473142857142,
+        1406.1599999999999,
+        992.5961142857143,
+        1440.0
+      ],
+      "text": "_Getting Off Punt_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        278.1922285714286,
+        1533.84,
+        1480.3104,
+        2000.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        809.6057142857143,
+        2025.12,
+        950.6526857142856,
+        2058.72
+      ],
+      "text": "_Line Play_"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1062><x_0.8184><y_0.3094><class_Picture>\n\n<x_0.4668><y_0.3227>_Line Ready_<x_0.5508><y_0.3367><class_Caption>\n\n<x_0.2021><y_0.3766><x_0.8223><y_0.5742><class_Picture>\n\n<x_0.4502><y_0.5859>_Getting Off Punt_<x_0.5713><y_0.6><class_Caption>\n\n<x_0.2051><y_0.6391><x_0.8213><y_0.8336><class_Picture>\n\n<x_0.4775><y_0.8438>_Line Play_<x_0.5498><y_0.8578><class_Caption>",
+  "elapsed_sec": 1.8240129947662354,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 202,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

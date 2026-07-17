@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.5418752627891,
+        292.56,
+        1389.568710861948,
+        2139.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        677.1159747722495,
+        2171.2799999999997,
+        959.0147161878066,
+        2186.1600000000003
+      ],
+      "text": "EDGAR ODELL LOVETT"
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1219><x_0.7832><y_0.8914><class_Picture>\n\n<x_0.418><y_0.9047>EDGAR ODELL LOVETT<x_0.5625><y_0.9109><class_Caption>",
+  "elapsed_sec": 1.2009738385677338,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 16,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

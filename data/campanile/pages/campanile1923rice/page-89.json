@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.39007710508005,
+        223.2,
+        1383.3259601948505,
+        774.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        364.63650828114135,
+        840.0,
+        711.1547234516354,
+        903.84
+      ],
+      "text": "MARGARET MUIR STOPFORO Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        366.5865263743911,
+        965.52,
+        715.054759638135,
+        1029.36
+      ],
+      "text": "ROBERT SHERRILL SULLIVAN Nacogdoches, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        408.3169135699373,
+        1091.28,
+        671.179352540014,
+        1149.36
+      ],
+      "text": "ELMER LEE SUMMERS Houston Chronicle"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        395.05679053583856,
+        1214.8799999999999,
+        680.734441196938,
+        1276.8000000000002
+      ],
+      "text": "JEFF KENDALL TAYLOR Ennis, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        362.6864901878914,
+        1340.6399999999999,
+        713.1047415448852,
+        1402.5600000000002
+      ],
+      "text": "CHARLES HERMAN THOMSEN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        400.71184300626305,
+        1464.48,
+        646.4141227557411,
+        1526.16
+      ],
+      "text": "IRA PELLS TROTTER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        909.2765617258177,
+        843.84,
+        1206.264317327766,
+        901.9200000000001
+      ],
+      "text": "JOSEPH JUDD UPCHURCH Mart, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        899.7214730688934,
+        967.44,
+        1215.8194059846905,
+        1031.28
+      ],
+      "text": "FRANK WESLEY VAUGHAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        966.4120918580376,
+        1093.2,
+        1145.4237528183717,
+        1153.2
+      ],
+      "text": "JACK WALTRIP Mart, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        892.1164025052191,
+        1218.72,
+        1229.0795290187893,
+        1278.72
+      ],
+      "text": "WILLIAM ANDREW WARDEN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        901.6714911621434,
+        1344.48,
+        1210.1643535142657,
+        1404.48
+      ],
+      "text": "Allen Russell Warner Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        886.4613500347947,
+        1468.0800000000002,
+        1223.4244765483645,
+        1530.0
+      ],
+      "text": "Homer Edgar Weatherly Garrison, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        212.34009519832986,
+        1580.6399999999999,
+        1381.5709439109253,
+        2116.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.093><x_0.7773><y_0.3227><class_Picture>\n\n<x_0.2549><y_0.35>MARGARET MUIR STOPFORO Houston, Texas<x_0.4326><y_0.3766><class_Caption>\n\n<x_0.2559><y_0.4023>ROBERT SHERRILL SULLIVAN Nacogdoches, Texas<x_0.4346><y_0.4289><class_Caption>\n\n<x_0.2773><y_0.4547>ELMER LEE SUMMERS Houston Chronicle<x_0.4121><y_0.4789><class_Caption>\n\n<x_0.2705><y_0.5062>JEFF KENDALL TAYLOR Ennis, Texas<x_0.417><y_0.532><class_Caption>\n\n<x_0.2539><y_0.5586>CHARLES HERMAN THOMSEN Houston, Texas<x_0.4336><y_0.5844><class_Caption>\n\n<x_0.2734><y_0.6102>IRA PELLS TROTTER Houston, Texas<x_0.3994><y_0.6359><class_Caption>\n\n<x_0.5342><y_0.3516>JOSEPH JUDD UPCHURCH Mart, Texas<x_0.6865><y_0.3758><class_Caption>\n\n<x_0.5293><y_0.4031>FRANK WESLEY VAUGHAN Houston, Texas<x_0.6914><y_0.4297><class_Caption>\n\n<x_0.5635><y_0.4555>JACK WALTRIP Mart, Texas<x_0.6553><y_0.4805><class_Caption>\n\n<x_0.5254><y_0.5078>WILLIAM ANDREW WARDEN Houston, Texas<x_0.6982><y_0.5328><class_Caption>\n\n<x_0.5303><y_0.5602>Allen Russell Warner Houston, Texas<x_0.6885><y_0.5852><class_Caption>\n\n<x_0.5225><y_0.6117>Homer Edgar Weatherly Garrison, Texas<x_0.6953><y_0.6375><class_Caption>\n\n<x_0.1768><y_0.6586><x_0.7764><y_0.882><class_Picture>",
+  "elapsed_sec": 1.2152053117752075,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 89,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        252.43945702364397,
+        95.52000000000001,
+        1351.6195360222532,
+        165.12
+      ],
+      "text": "# Rice Institute"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        385.6911421418637,
+        215.52,
+        1193.5904511821975,
+        298.08
+      ],
+      "text": "Book 3. Vanity for Fair"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        907.7724150208624,
+        556.8000000000001,
+        1376.396935744089,
+        868.08
+      ],
+      "text": "\"_Them Schoolgal Complex- ion_\": MISS ERMYNTRUDE APPLEBUTTER, the clever male impersonator, ranks among the loveliest of our co-eds. That smile that wins is due to a regular bi-weekly use of Pep- soco, for the tonsils._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.0482648122392,
+        1650.0,
+        827.7823844228095,
+        1878.72
+      ],
+      "text": "This charming Nordic blonde com- bines vivacity with a certain piquant frailty and fineness of feature to pro- duce that rarest work of Nature, A Guinea Pig without a goiter: MISS GOITRUDE GALLYNIPPER."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        212.44444172461755,
+        307.44,
+        867.777399721836,
+        1046.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        707.7973385257302,
+        1076.16,
+        1382.2498648122391,
+        2004.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.0398># Rice Institute<x_0.7607><y_0.0688><class_Page-header>\n\n<x_0.2656><y_0.0898>Book 3. Vanity for Fair<x_0.6797><y_0.1242><class_Title>\n\n<x_0.5332><y_0.232>\"_Them Schoolgal Complex- ion_\": MISS ERMYNTRUDE APPLEBUTTER, the clever male impersonator, ranks among the loveliest of our co-eds. That smile that wins is due to a regular bi-weekly use of Pep- soco, for the tonsils._<x_0.7734><y_0.3617><class_Text>\n\n<x_0.2012><y_0.6875>This charming Nordic blonde com- bines vivacity with a certain piquant frailty and fineness of feature to pro- duce that rarest work of Nature, A Guinea Pig without a goiter: MISS GOITRUDE GALLYNIPPER.<x_0.4922><y_0.7828><class_Text>\n\n<x_0.1768><y_0.1281><x_0.5127><y_0.4359><class_Picture>\n\n<x_0.4307><y_0.4484><x_0.7764><y_0.8352><class_Picture>",
+  "elapsed_sec": 2.695175886154175,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 323,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

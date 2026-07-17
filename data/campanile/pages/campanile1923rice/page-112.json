@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        285.9396977777778,
+        226.8,
+        1466.8194844444445,
+        746.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.0521600000001,
+        796.8000000000001,
+        773.5841422222221,
+        856.8
+      ],
+      "text": "ERIC FELEN WILLIAMSON\nGoldthwaite, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        979.17504,
+        794.88,
+        1297.3142755555557,
+        855.12
+      ],
+      "text": "OLIVER COOPER WINSTON\nSmithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        489.77507555555565,
+        920.64,
+        748.8118044444444,
+        980.6400000000001
+      ],
+      "text": "ZALENE WILLIAMSON Goldthwaite, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.8122666666666,
+        922.5600000000001,
+        1312.5287822222222,
+        978.72
+      ],
+      "text": "EVA MAE ELIZABETH WOOD El Dorado, Arkansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.7088355555555,
+        1046.16,
+        769.6829866666667,
+        1106.1599999999999
+      ],
+      "text": "JOHN HARRY WIMBERLY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        992.6340266666667,
+        1048.08,
+        1289.7070222222223,
+        1104.48
+      ],
+      "text": "HERSCHEL JAMES WOOD El Dorado. Arkansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        445.8870755555555,
+        1171.92,
+        794.4553244444445,
+        1231.9199999999998
+      ],
+      "text": "PHILLIP ELDRIDGE Winston Smithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        994.3895466666665,
+        1173.84,
+        1287.7564444444442,
+        1230.0
+      ],
+      "text": "FRANK RICHARD Woods Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        493.48117333333334,
+        1297.4399999999998,
+        744.9106488888889,
+        1357.44
+      ],
+      "text": "JOHN GANO WINTER Ennis, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        973.5183644444444,
+        1299.36,
+        1306.8721066666665,
+        1355.52
+      ],
+      "text": "MARY KATHERINE WRIGHT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        531.51744,
+        1423.1999999999998,
+        706.8743822222223,
+        1481.28
+      ],
+      "text": "JACK WOMack Mexia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.7328711111113,
+        1425.12,
+        1295.3636977777778,
+        1479.36
+      ],
+      "text": "ARTHUR DARLING ZUCHT San Antonio, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.98912,
+        1576.8000000000002,
+        1476.3773155555557,
+        2139.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.0945><x_0.8193><y_0.3109><class_Picture>\n\n<x_0.3047><y_0.332>ERIC FELEN WILLIAMSON\nGoldthwaite, Texas<x_0.4639><y_0.357><class_Caption>\n\n<x_0.5693><y_0.3312>OLIVER COOPER WINSTON\nSmithville, Texas<x_0.7324><y_0.3563><class_Caption>\n\n<x_0.3184><y_0.3836>ZALENE WILLIAMSON Goldthwaite, Texas<x_0.4512><y_0.4086><class_Caption>\n\n<x_0.5645><y_0.3844>EVA MAE ELIZABETH WOOD El Dorado, Arkansas<x_0.7402><y_0.4078><class_Caption>\n\n<x_0.3076><y_0.4359>JOHN HARRY WIMBERLY Houston, Texas<x_0.4619><y_0.4609><class_Caption>\n\n<x_0.5762><y_0.4367>HERSCHEL JAMES WOOD El Dorado. Arkansas<x_0.7285><y_0.4602><class_Caption>\n\n<x_0.2959><y_0.4883>PHILLIP ELDRIDGE Winston Smithville, Texas<x_0.4746><y_0.5133><class_Caption>\n\n<x_0.5771><y_0.4891>FRANK RICHARD Woods Houston, Texas<x_0.7275><y_0.5125><class_Caption>\n\n<x_0.3203><y_0.5406>JOHN GANO WINTER Ennis, Texas<x_0.4492><y_0.5656><class_Caption>\n\n<x_0.5664><y_0.5414>MARY KATHERINE WRIGHT Houston, Texas<x_0.7373><y_0.5648><class_Caption>\n\n<x_0.3398><y_0.593>JACK WOMack Mexia, Texas<x_0.4297><y_0.6172><class_Caption>\n\n<x_0.5742><y_0.5938>ARTHUR DARLING ZUCHT San Antonio, Texas<x_0.7314><y_0.6164><class_Caption>\n\n<x_0.2129><y_0.657><x_0.8242><y_0.8914><class_Picture>",
+  "elapsed_sec": 1.078770250082016,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 112,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

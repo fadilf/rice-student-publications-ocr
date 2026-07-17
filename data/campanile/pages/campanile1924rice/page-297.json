@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        260.99759942979335,
+        307.44,
+        1223.240290805417,
+        1348.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        419.22526015680677,
+        1434.48,
+        1076.5236436208127,
+        1485.1200000000001
+      ],
+      "text": "The Modern Society Girl"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.90784889522453,
+        1516.8,
+        1383.223868852459,
+        1710.0
+      ],
+      "text": "This page is dedicated to the wholly self-centered, wholly selfish Society Girl, who practices her wiles indiscriminately for a purpose. Her \"own excuse for being\" is to have as good a time as possible--regardless of the methods or the results; her insane desire is to obtain a larger number of scalps than that other girl."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.90784889522453,
+        1717.44,
+        1385.174888096935,
+        2008.08
+      ],
+      "text": "She has absolutely no scruples nor code of morals, her whole being is pitifully warped, both because of her mistaken idea of life, and the methods she uses in pursuing her idol. She is a beautiful creature without heart, brain, or serious purpose; possessed of infinite cunning, and extraordinary, indeed, superlative, powers of attraction. She is all veneer, charming at a distance, but shallow and uninteresting on short acquaintance. She cannot carry on an intelligent conversation, she thinks a needle is used solely to play a Victoria."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.21965502494652,
+        2013.84,
+        1387.1259073414112,
+        2049.36
+      ],
+      "text": "What a contrast to our ideal in most respects--and yet how like her in others!"
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1281><x_0.7051><y_0.5617><class_Picture>\n\n<x_0.293><y_0.5977>The Modern Society Girl<x_0.6299><y_0.6188><class_Section-header>\n\n<x_0.1729><y_0.632>This page is dedicated to the wholly self-centered, wholly selfish Society Girl, who practices her wiles indiscriminately for a purpose. Her \"own excuse for being\" is to have as good a time as possible--regardless of the methods or the results; her insane desire is to obtain a larger number of scalps than that other girl.<x_0.7871><y_0.7125><class_Text>\n\n<x_0.1729><y_0.7156>She has absolutely no scruples nor code of morals, her whole being is pitifully warped, both because of her mistaken idea of life, and the methods she uses in pursuing her idol. She is a beautiful creature without heart, brain, or serious purpose; possessed of infinite cunning, and extraordinary, indeed, superlative, powers of attraction. She is all veneer, charming at a distance, but shallow and uninteresting on short acquaintance. She cannot carry on an intelligent conversation, she thinks a needle is used solely to play a Victoria.<x_0.7881><y_0.8367><class_Text>\n\n<x_0.1992><y_0.8391>What a contrast to our ideal in most respects--and yet how like her in others!<x_0.7891><y_0.8539><class_Text>",
+  "elapsed_sec": 4.30388206243515,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 297,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

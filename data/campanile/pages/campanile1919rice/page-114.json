@@ -1,0 +1,49 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        255.91264817115254,
+        451.704,
+        1433.1821979296067,
+        1986.072
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1452.0596979986199,
+        457.776,
+        1575.6215166321601,
+        1988.184
+      ],
+      "text": "Standing on the platform from left to right are: Mr. E. F. Simms, of Houston; Mr. William M. Rice. Jr., Trustee; Dr. Walker; Dr. Joly; The Hon. William P. Habby, Governor of Texas; Captain Baker, Chairman of the Board of Trustees; Dr. Shipley; Mr. B. B. Rice, Trustee; Sir Henry Jones; Sir Henry Miers; Dr. Joseph Mullen, of Houston."
+    }
+  ],
+  "raw_text": "<x_0.1836><y_0.1711><x_0.7324><y_0.7523><class_Picture>\n\n<x_0.7412><y_0.1734>Standing on the platform from left to right are: Mr. E. F. Simms, of Houston; Mr. William M. Rice. Jr., Trustee; Dr. Walker; Dr. Joly; The Hon. William P. Habby, Governor of Texas; Captain Baker, Chairman of the Board of Trustees; Dr. Shipley; Mr. B. B. Rice, Trustee; Sir Henry Jones; Sir Henry Miers; Dr. Joseph Mullen, of Houston.<x_0.7988><y_0.7531><class_Text>",
+  "elapsed_sec": 1.8928074836730957,
+  "image_size": [
+    1868,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 114,
+  "render_size": [
+    1868,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

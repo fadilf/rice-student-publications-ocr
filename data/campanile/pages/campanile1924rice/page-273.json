@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        182.9568296507484,
+        305.52,
+        1379.5169322879542,
+        776.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        527.7019301496794,
+        828.72,
+        1047.8436607270135,
+        881.2800000000001
+      ],
+      "text": "Texas Aggies Triumph"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.9568296507484,
+        911.28,
+        1381.272849607983,
+        1025.52
+      ],
+      "text": "The Owl cinder path adventurers went down to defeat before the A. & M. track men when the Farmer dash men showed unexpected speed and led the Owls to the tape in all three dashes."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.9568296507484,
+        1033.2,
+        1381.272849607983,
+        1106.1599999999999
+      ],
+      "text": "Not only did the Aggies carry away the dash honors but they also scored heavily in the field events."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.9568296507484,
+        1111.92,
+        1383.223868852459,
+        1260.0
+      ],
+      "text": "Captain Burt Hinkley showing his best form of the season won first honors in the broad jump with a flying leap of twenty-two feet, five and a half inches, missing by one-half inch the conference record held by him of twenty-two feet; six inches."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.9568296507484,
+        1271.28,
+        1383.223868852459,
+        1421.28
+      ],
+      "text": "Coleman had little competition in the half and came out the winner, finishing more than 30 yards ahead of Dunn of A. & M, while the battling Irishman- \"Maggie\" McGee-succeeded in taking first place in both the low and high hurdles."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.61478545972918,
+        1548.72,
+        1377.565913043478,
+        2079.3599999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1273><x_0.7852><y_0.3234><class_Picture>\n\n<x_0.3486><y_0.3453>Texas Aggies Triumph<x_0.6152><y_0.3672><class_Title>\n\n<x_0.1719><y_0.3797>The Owl cinder path adventurers went down to defeat before the A. & M. track men when the Farmer dash men showed unexpected speed and led the Owls to the tape in all three dashes.<x_0.7861><y_0.4273><class_Text>\n\n<x_0.1719><y_0.4305>Not only did the Aggies carry away the dash honors but they also scored heavily in the field events.<x_0.7861><y_0.4609><class_Text>\n\n<x_0.1719><y_0.4633>Captain Burt Hinkley showing his best form of the season won first honors in the broad jump with a flying leap of twenty-two feet, five and a half inches, missing by one-half inch the conference record held by him of twenty-two feet; six inches.<x_0.7871><y_0.525><class_Text>\n\n<x_0.1719><y_0.5297>Coleman had little competition in the half and came out the winner, finishing more than 30 yards ahead of Dunn of A. & M, while the battling Irishman- \"Maggie\" McGee-succeeded in taking first place in both the low and high hurdles.<x_0.7871><y_0.5922><class_Text>\n\n<x_0.1748><y_0.6453><x_0.7842><y_0.8664><class_Picture>",
+  "elapsed_sec": 1.8897568583488464,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 273,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

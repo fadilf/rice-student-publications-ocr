@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        680.1514666666666,
+        254.88,
+        1053.4920533333334,
+        318.72
+      ],
+      "text": "_Baylor 31, Rice 0_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        674.4947911111111,
+        371.28000000000003,
+        1463.1133866666667,
+        517.44
+      ],
+      "text": "Bitter, desperate fight and clever headwork could not overcome the weight handicap of the Bears, so the Owls lost their first conference game."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        672.5442133333335,
+        543.84,
+        1461.162808888889,
+        793.2
+      ],
+      "text": "Perhaps the outstanding figure of the game was Blailock, and his fancy stunt of playing line and backfield at the same time. This human avalanche was hard to stop, and jarred those who undertook to do so considerably."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        670.5936355555556,
+        825.12,
+        1465.0639644444445,
+        965.52
+      ],
+      "text": "Charlie Swartz acquired the aquiline cast of his features in this game, when a broken nose forced him to retire in the early part. Chambers and McGee"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.38186666666667,
+        986.16,
+        1066.95104,
+        1443.8400000000001
+      ],
+      "text": "were the most consistent performers for Rice, although it was not possible to pick any outstanding stars, for the whole team put all that they had into the game. There were instances when their play was not all that it should have been, for costly fumbles were made. Be that as it may, there was no denying that Rice had a scrapping bunch of footballers. They made five first downs to Baylor’s fifteen, and completed seven forward passes to Baylor’s three."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.33244444444443,
+        1479.36,
+        1065.000462222222,
+        1569.3600000000001
+      ],
+      "text": "The roots did the best they could, sacrificing larynxes without a qualm."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1143.0235733333334,
+        1066.8,
+        1425.07712,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1171.6970666666668,
+        1550.64,
+        1466.8194844444445,
+        1580.6399999999999
+      ],
+      "text": "\"Maggie\" McGee"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.03854222222225,
+        1678.0800000000002,
+        1455.5061333333333,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.416><y_0.1062>_Baylor 31, Rice 0_<x_0.6074><y_0.1328><class_Title>\n\n<x_0.4131><y_0.1547>Bitter, desperate fight and clever headwork could not overcome the weight handicap of the Bears, so the Owls lost their first conference game.<x_0.8174><y_0.2156><class_Text>\n\n<x_0.4121><y_0.2266>Perhaps the outstanding figure of the game was Blailock, and his fancy stunt of playing line and backfield at the same time. This human avalanche was hard to stop, and jarred those who undertook to do so considerably.<x_0.8164><y_0.3305><class_Text>\n\n<x_0.4111><y_0.3438>Charlie Swartz acquired the aquiline cast of his features in this game, when a broken nose forced him to retire in the early part. Chambers and McGee<x_0.8184><y_0.4023><class_Text>\n\n<x_0.209><y_0.4109>were the most consistent performers for Rice, although it was not possible to pick any outstanding stars, for the whole team put all that they had into the game. There were instances when their play was not all that it should have been, for costly fumbles were made. Be that as it may, there was no denying that Rice had a scrapping bunch of footballers. They made five first downs to Baylor’s fifteen, and completed seven forward passes to Baylor’s three.<x_0.6143><y_0.6016><class_Text>\n\n<x_0.21><y_0.6164>The roots did the best they could, sacrificing larynxes without a qualm.<x_0.6133><y_0.6539><class_Text>\n\n<x_0.6533><y_0.4445><x_0.7979><y_0.6219><class_Picture>\n\n<x_0.668><y_0.6461>\"Maggie\" McGee<x_0.8193><y_0.6586><class_Caption>\n\n<x_0.2119><y_0.6992><x_0.8135><y_0.8891><class_Picture>",
+  "elapsed_sec": 2.002658784389496,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 230,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

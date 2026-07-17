@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        546.9600279883382,
+        339.36,
+        952.6073282798835,
+        401.28
+      ],
+      "text": "SENIOR"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        207.81548221574343,
+        1001.2800000000001,
+        527.8477994169097,
+        1027.44
+      ],
+      "text": "JULIAN ELLIOTT FRUIT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.2517131195336,
+        1042.56,
+        461.15002215743436,
+        1066.8
+      ],
+      "text": "Richmond, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        169.78604781341113,
+        1083.84,
+        567.8274612244898,
+        1190.6399999999999
+      ],
+      "text": "Candidate for B.A. degree; Presi- dent Y. M. C. A. '18-'19; Student Council '18-’19; Speaker of Con- gressional Club '19-'20; Assistant in Biology '17-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        600.2012361516036,
+        1198.08,
+        992.5869900874636,
+        1220.64
+      ],
+      "text": "EDITH CATHERINE GALLAHEP"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        708.8289026239067,
+        1241.28,
+        887.8597784256559,
+        1263.84
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        645.8365574344023,
+        1280.6399999999999,
+        950.6571008746357,
+        1304.8799999999999
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1087.7580874635566,
+        1376.16,
+        1375.4166297376094,
+        1398.72
+      ],
+      "text": "CHARLES GARBRECHT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1118.1816349854228,
+        1419.3600000000001,
+        1344.7980594752187,
+        1440.0
+      ],
+      "text": "San Antonio, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.5168793002915,
+        1456.8,
+        1426.7076104956268,
+        1543.2
+      ],
+      "text": "Candidate for B.Sc. degree in Chemistry; Student Assistant in Chemistry '18-\"20; Engineering So- ciety."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        145.01815976676383,
+        1860.0,
+        1438.213952186589,
+        2227.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3682><y_0.1414>SENIOR<x_0.5762><y_0.1672><class_Caption>\n\n<x_0.1943><y_0.4172>JULIAN ELLIOTT FRUIT<x_0.3584><y_0.4281><class_Section-header>\n\n<x_0.2217><y_0.4344>Richmond, Texas.<x_0.3242><y_0.4445><class_Text>\n\n<x_0.1748><y_0.4516>Candidate for B.A. degree; Presi- dent Y. M. C. A. '18-'19; Student Council '18-’19; Speaker of Con- gressional Club '19-'20; Assistant in Biology '17-'20.<x_0.3789><y_0.4961><class_Text>\n\n<x_0.3955><y_0.4992>EDITH CATHERINE GALLAHEP<x_0.5967><y_0.5086><class_Section-header>\n\n<x_0.4512><y_0.5172>Houston, Texas.<x_0.543><y_0.5266><class_Text>\n\n<x_0.4189><y_0.5336>Candidate for B. A. degree.<x_0.5752><y_0.5437><class_Text>\n\n<x_0.6455><y_0.5734>CHARLES GARBRECHT<x_0.793><y_0.5828><class_Section-header>\n\n<x_0.6611><y_0.5914>San Antonio, Texas.<x_0.7773><y_0.6><class_Text>\n\n<x_0.6182><y_0.607>Candidate for B.Sc. degree in Chemistry; Student Assistant in Chemistry '18-\"20; Engineering So- ciety.<x_0.8193><y_0.643><class_Text>\n\n<x_0.1621><y_0.775><x_0.8252><y_0.9281><class_Picture>",
+  "elapsed_sec": 1.2494435906410217,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 49,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

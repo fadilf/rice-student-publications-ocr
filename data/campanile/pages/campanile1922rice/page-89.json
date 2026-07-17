@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        195.70502549162418,
+        448.08,
+        471.82770691915505,
+        510.0
+      ],
+      "text": "Klotz, Harry Leslie\nMexia, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        193.75500655498908,
+        549.36,
+        477.4827618353969,
+        609.36
+      ],
+      "text": "Lange, Fred William\nDallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        151.82959941733432,
+        648.7199999999999,
+        527.0132428259286,
+        710.64
+      ],
+      "text": "Lawrence, Daniel Clarence\nLolita, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.7796183539694,
+        864.48,
+        519.4081689730516,
+        928.0799999999999
+      ],
+      "text": "Lichtenstein, Morris Levy\nCorpus Christi, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        174.83982286962856,
+        965.52,
+        496.59294741442096,
+        1027.44
+      ],
+      "text": "Livingston, Lee Preston\nTemple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.02535877640204,
+        1064.8799999999999,
+        437.5073736343773,
+        1126.8
+      ],
+      "text": "Locke, Jim C.\nWharton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.21013721777126,
+        1282.56,
+        462.2726141296431,
+        1344.48
+      ],
+      "text": "Lowman, Cliett A.\nStaples, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        151.82959941733432,
+        1383.84,
+        517.4581500364166,
+        1443.8400000000001
+      ],
+      "text": "McCarthy, Wm. Henry, Jr.\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        178.54485884923528,
+        1485.1200000000001,
+        488.98787356154395,
+        1545.1200000000001
+      ],
+      "text": "McKaughan, Beulah G.\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        170.93978499635836,
+        1723.1999999999998,
+        500.4929852876912,
+        1783.2
+      ],
+      "text": "McKean, James Percival, Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.3347111434814,
+        1824.48,
+        502.2480023306627,
+        1884.48
+      ],
+      "text": "McKellar, Marion Sloan\nElizabeth, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        824.1961287691188,
+        294.48,
+        1046.8882913328478,
+        367.44000000000005
+      ],
+      "text": "Cliecta"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        563.2835950473416,
+        410.64,
+        1292.5906773488712,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1867>Klotz, Harry Leslie\nMexia, Texas<x_0.3291><y_0.2125><class_Text>\n\n<x_0.1865><y_0.2289>Lange, Fred William\nDallas, Texas<x_0.332><y_0.2539><class_Text>\n\n<x_0.165><y_0.2703>Lawrence, Daniel Clarence\nLolita, Texas<x_0.3574><y_0.2961><class_Text>\n\n<x_0.166><y_0.3602>Lichtenstein, Morris Levy\nCorpus Christi, Texas<x_0.3535><y_0.3867><class_Text>\n\n<x_0.1768><y_0.4023>Livingston, Lee Preston\nTemple, Texas<x_0.3418><y_0.4281><class_Text>\n\n<x_0.2051><y_0.4437>Locke, Jim C.\nWharton, Texas<x_0.3115><y_0.4695><class_Text>\n\n<x_0.1934><y_0.5344>Lowman, Cliett A.\nStaples, Texas<x_0.3242><y_0.5602><class_Text>\n\n<x_0.165><y_0.5766>McCarthy, Wm. Henry, Jr.\nHouston, Texas<x_0.3525><y_0.6016><class_Text>\n\n<x_0.1787><y_0.6188>McKaughan, Beulah G.\nHouston, Texas<x_0.3379><y_0.6438><class_Text>\n\n<x_0.1748><y_0.718>McKean, James Percival, Houston, Texas<x_0.3438><y_0.743><class_Text>\n\n<x_0.1709><y_0.7602>McKellar, Marion Sloan\nElizabeth, Louisiana<x_0.3447><y_0.7852><class_Text>\n\n<x_0.5098><y_0.1227>Cliecta<x_0.624><y_0.1531><class_Caption>\n\n<x_0.376><y_0.1711><x_0.75><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.0003610849380493,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 89,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

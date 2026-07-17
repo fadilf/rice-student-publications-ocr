@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        109.4440918580376,
+        195.12,
+        1475.6575699373698,
+        1976.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        595.2869311064719,
+        2098.08,
+        995.4731412665274,
+        2126.16
+      ],
+      "text": "MARY LOUISE GOSS"
+    }
+  ],
+  "raw_text": "<x_0.124><y_0.0813><x_0.8242><y_0.8234><class_Picture>\n\n<x_0.373><y_0.8742>MARY LOUISE GOSS<x_0.5781><y_0.8859><class_Caption>",
+  "elapsed_sec": 0.9252178072929382,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 231,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.0196011661808,
+        380.64,
+        863.0918903790088,
+        2114.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        962.1634425655976,
+        556.8000000000001,
+        1162.0617516034984,
+        598.08
+      ],
+      "text": "J. E. THIBODEAUX Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1224.8590740524783,
+        555.12,
+        1428.6578379008747,
+        596.16
+      ],
+      "text": "J. A. TRYON Port Arthur, Tex."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1124.0323172011663,
+        695.52,
+        1270.6894180758015,
+        733.1999999999999
+      ],
+      "text": "M. TURNBULL Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        963.9186472303207,
+        853.1999999999999,
+        1129.687976676385,
+        890.64
+      ],
+      "text": "A. W. UHL Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1226.8093014577262,
+        851.2800000000001,
+        1394.3338355685132,
+        888.72
+      ],
+      "text": "H. O. WALKER Denison, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1135.3436361516035,
+        990.0,
+        1263.0835311953354,
+        1025.52
+      ],
+      "text": "R. E. WARN Podos, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        965.8688746355684,
+        1147.44,
+        1165.7671836734694,
+        1186.8
+      ],
+      "text": "J. S. WATT El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1228.7595288629739,
+        1145.52,
+        1384.9727440233237,
+        1183.2
+      ],
+      "text": "C. WELLBORN Alvin, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1125.7875218658892,
+        1286.16,
+        1276.3450775510205,
+        1323.84
+      ],
+      "text": "N. W. WELLS Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.8191020408163,
+        1443.8400000000001,
+        1190.5350717201168,
+        1481.28
+      ],
+      "text": "M. A. WEST San Antonio, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.1586><x_0.5303><y_0.8812><class_Picture>\n\n<x_0.5811><y_0.232>J. E. THIBODEAUX Houston, Texas<x_0.6836><y_0.2492><class_Caption>\n\n<x_0.7158><y_0.2313>J. A. TRYON Port Arthur, Tex.<x_0.8203><y_0.2484><class_Caption>\n\n<x_0.6641><y_0.2898>M. TURNBULL Houston, Texas<x_0.7393><y_0.3055><class_Caption>\n\n<x_0.582><y_0.3555>A. W. UHL Dallas, Texas<x_0.667><y_0.3711><class_Caption>\n\n<x_0.7168><y_0.3547>H. O. WALKER Denison, Texas<x_0.8027><y_0.3703><class_Caption>\n\n<x_0.6699><y_0.4125>R. E. WARN Podos, Texas<x_0.7354><y_0.4273><class_Caption>\n\n<x_0.583><y_0.4781>J. S. WATT El Campo, Texas<x_0.6855><y_0.4945><class_Caption>\n\n<x_0.7178><y_0.4773>C. WELLBORN Alvin, Texas<x_0.7979><y_0.493><class_Caption>\n\n<x_0.665><y_0.5359>N. W. WELLS Galveston, Texas<x_0.7422><y_0.5516><class_Caption>\n\n<x_0.584><y_0.6016>M. A. WEST San Antonio, Texas<x_0.6982><y_0.6172><class_Caption>",
+  "elapsed_sec": 1.0171292126178741,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 116,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

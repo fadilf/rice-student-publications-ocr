@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        224.90374340698497,
+        286.8,
+        1415.6107883107627,
+        393.84
+      ],
+      "text": "# 60\n**Uniors**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        302.9445131860299,
+        519.36,
+        497.2660299358518,
+        577.44
+      ],
+      "text": "Allen, Janet Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        253.38862437633637,
+        618.7199999999999,
+        546.8219187455453,
+        676.8
+      ],
+      "text": "Armstrong, Gladys P. Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        228.61067997148965,
+        720.0,
+        569.6488439059159,
+        778.0799999999999
+      ],
+      "text": "Arrants, Edward Bowers Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        259.0465801853172,
+        943.2,
+        539.2129436920883,
+        999.36
+      ],
+      "text": "Autrey, Mamie Boyd Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        278.1665687811832,
+        1042.56,
+        520.0929550962223,
+        1100.64
+      ],
+      "text": "Autry, Allie May Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        260.99759942979335,
+        1143.8400000000001,
+        537.2619244476122,
+        1201.92
+      ],
+      "text": "Bailey, Avis Albert Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        260.99759942979335,
+        1357.44,
+        535.3109052031361,
+        1413.84
+      ],
+      "text": "Bailey, Ouida Izelle Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        268.60657448325014,
+        1456.8,
+        527.7019301496794,
+        1514.8799999999999
+      ],
+      "text": "Beall, Gordon Roy Trinity, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        257.29066286528865,
+        1556.1599999999999,
+        541.1639629365645,
+        1614.48
+      ],
+      "text": "Bemus, Norma Leone Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        283.82452459016395,
+        1781.28,
+        516.3860185317178,
+        1839.36
+      ],
+      "text": "Berry, Louie Lee Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        260.99759942979335,
+        1882.56,
+        537.2619244476122,
+        1940.6399999999999
+      ],
+      "text": "BloXsoM, Dan Edgar Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        260.99759942979335,
+        1981.9199999999998,
+        539.2129436920883,
+        2040.0
+      ],
+      "text": "Buck, Mary Davidge Bluff Dale, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1934><y_0.1195># 60\n**Uniors**<x_0.8037><y_0.1641><class_Caption>\n\n<x_0.2334><y_0.2164>Allen, Janet Houston, Texas<x_0.333><y_0.2406><class_Caption>\n\n<x_0.208><y_0.2578>Armstrong, Gladys P. Houston, Texas<x_0.3584><y_0.282><class_Caption>\n\n<x_0.1953><y_0.3>Arrants, Edward Bowers Dallas, Texas<x_0.3701><y_0.3242><class_Caption>\n\n<x_0.2109><y_0.393>Autrey, Mamie Boyd Houston, Texas<x_0.3545><y_0.4164><class_Caption>\n\n<x_0.2207><y_0.4344>Autry, Allie May Houston, Texas<x_0.3447><y_0.4586><class_Caption>\n\n<x_0.2119><y_0.4766>Bailey, Avis Albert Houston, Texas<x_0.3535><y_0.5008><class_Caption>\n\n<x_0.2119><y_0.5656>Bailey, Ouida Izelle Houston, Texas<x_0.3525><y_0.5891><class_Caption>\n\n<x_0.2158><y_0.607>Beall, Gordon Roy Trinity, Texas<x_0.3486><y_0.6312><class_Caption>\n\n<x_0.21><y_0.6484>Bemus, Norma Leone Houston, Texas<x_0.3555><y_0.6727><class_Caption>\n\n<x_0.2236><y_0.7422>Berry, Louie Lee Houston, Texas<x_0.3428><y_0.7664><class_Caption>\n\n<x_0.2119><y_0.7844>BloXsoM, Dan Edgar Houston, Texas<x_0.3535><y_0.8086><class_Caption>\n\n<x_0.2119><y_0.8258>Buck, Mary Davidge Bluff Dale, Texas<x_0.3545><y_0.85><class_Caption>",
+  "elapsed_sec": 1.470353752374649,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 85,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

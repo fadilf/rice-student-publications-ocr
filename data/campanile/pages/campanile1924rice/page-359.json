@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        222.95272416250887,
+        241.92000000000002,
+        1419.512826799715,
+        403.20000000000005
+      ],
+      "text": "LUMBER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.90374340698497,
+        656.16,
+        1415.6107883107627,
+        785.52
+      ],
+      "text": "YELLOW PINE AND HARDWOOD FOR EVERY PURPOSE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.99759942979335,
+        1057.44,
+        1377.565913043478,
+        1290.0
+      ],
+      "text": "LARGEST AND MOST COMPLETE STOCK OF HARDWOOD FLOORING IN TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.05068567355667,
+        1625.52,
+        1413.6597690662866,
+        1754.8799999999999
+      ],
+      "text": "Farrar Lumber Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        489.65705488239485,
+        1921.9199999999998,
+        1148.906457590877,
+        1961.2800000000002
+      ],
+      "text": "DEPENDABLE SERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.2947683535281,
+        2109.36,
+        1417.5618075552388,
+        2146.7999999999997
+      ],
+      "text": "2401 Texas Avenue Phones Preston 486, 487, 488"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1381.272849607983,
+        2308.08,
+        1455.6066828225232,
+        2340.0
+      ],
+      "text": "[ 41 ]"
+    }
+  ],
+  "raw_text": "<x_0.1924><y_0.1008>LUMBER<x_0.8057><y_0.168><class_Title>\n\n<x_0.1934><y_0.2734>YELLOW PINE AND HARDWOOD FOR EVERY PURPOSE<x_0.8037><y_0.3273><class_Text>\n\n<x_0.2119><y_0.4406>LARGEST AND MOST COMPLETE STOCK OF HARDWOOD FLOORING IN TEXAS<x_0.7842><y_0.5375><class_Text>\n\n<x_0.1904><y_0.6773>Farrar Lumber Co.<x_0.8027><y_0.7312><class_Text>\n\n<x_0.3291><y_0.8008>DEPENDABLE SERVICE<x_0.667><y_0.8172><class_Text>\n\n<x_0.1895><y_0.8789>2401 Texas Avenue Phones Preston 486, 487, 488<x_0.8047><y_0.8945><class_Text>\n\n<x_0.7861><y_0.9617>[ 41 ]<x_0.8242><y_0.975><class_Page-footer>",
+  "elapsed_sec": 2.1357250809669495,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 359,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

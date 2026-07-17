@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        417.29606114649687,
+        354.48,
+        1180.980912101911,
+        386.15999999999997
+      ],
+      "text": "PLEASE DON'T PICK THESE FLOWERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        257.1874649681528,
+        431.28,
+        1361.7612636942674,
+        794.88
+      ],
+      "text": "I came into this life of mystery a child of circumstance, a new light in this world of darkness-l was born dumb. While a child someone stepped on my face greatly improving its symmetry but robbing me of my sense of smell. I later became pro-ficient in the kindred sports of athletics, lady-killing and comedy. Due to my athletic ability and phenomenal success as a chess player, I was encouraged to enter Rice Institute. During my Freshman year, I swayed the common herd with my magnificent rhetorical outbursts. Now in the twilight of my college career, with countless lau-rels as a result of my awe-inspiring achievements in the field of athletics and chess I, like Alexander, The Great, weep for new worlds to conquer. My record of the past has been superb but only Heaven can predict the triumphant successes that will necessarily attend my advent into this unenlightened world of lesser wills."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        605.682058598726,
+        1003.1999999999999,
+        1009.5613554140128,
+        1417.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        664.7720764331209,
+        1430.6399999999999,
+        950.4713375796179,
+        1458.72
+      ],
+      "text": "Now guess who I am"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        257.1874649681528,
+        1642.56,
+        1361.7612636942674,
+        1770.0
+      ],
+      "text": "I was born on horseback on the cactus plains southeast of Galveston. Nine days later I saw the light of day. My parents not appreciating my appearance, left me in the shade of a prickly pear bush to the mercy of the rattlesnakes. Not having the luck of Romulus, the she-wolves suckled their own pups."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        257.1874649681528,
+        1788.7199999999998,
+        1361.7612636942674,
+        2085.12
+      ],
+      "text": "At the age of five months I made my suspicious entry into the Rice Institute. Doctor Lovett rocked my cradle as I loovably isped to the registrar, those never to be forgotten words, Henriette Asphaltum Drouilhet. During my Freshmanyear I cut my first tooth. I have six now, (consequently it is rumored that in my Soph-omore year I chewed a mean nipple). I was very good in English-I was good in all my studies-I still am. Next year I shall be a feller in English and teach two classes of girls. (?). I think girls are interesting. I intend to marry a girl. I will enter the world. The world will recognize a great man. This is myself, in whom I am well pleased."
+    }
+  ],
+  "raw_text": "<x_0.2891><y_0.1477>PLEASE DON'T PICK THESE FLOWERS<x_0.6807><y_0.1609><class_Title>\n\n<x_0.207><y_0.1797>I came into this life of mystery a child of circumstance, a new light in this world of darkness-l was born dumb. While a child someone stepped on my face greatly improving its symmetry but robbing me of my sense of smell. I later became pro-ficient in the kindred sports of athletics, lady-killing and comedy. Due to my athletic ability and phenomenal success as a chess player, I was encouraged to enter Rice Institute. During my Freshman year, I swayed the common herd with my magnificent rhetorical outbursts. Now in the twilight of my college career, with countless lau-rels as a result of my awe-inspiring achievements in the field of athletics and chess I, like Alexander, The Great, weep for new worlds to conquer. My record of the past has been superb but only Heaven can predict the triumphant successes that will necessarily attend my advent into this unenlightened world of lesser wills.<x_0.7734><y_0.3312><class_Text>\n\n<x_0.3857><y_0.418><x_0.5928><y_0.5906><class_Picture>\n\n<x_0.416><y_0.5961>Now guess who I am<x_0.5625><y_0.6078><class_Caption>\n\n<x_0.207><y_0.6844>I was born on horseback on the cactus plains southeast of Galveston. Nine days later I saw the light of day. My parents not appreciating my appearance, left me in the shade of a prickly pear bush to the mercy of the rattlesnakes. Not having the luck of Romulus, the she-wolves suckled their own pups.<x_0.7734><y_0.7375><class_Text>\n\n<x_0.207><y_0.7453>At the age of five months I made my suspicious entry into the Rice Institute. Doctor Lovett rocked my cradle as I loovably isped to the registrar, those never to be forgotten words, Henriette Asphaltum Drouilhet. During my Freshmanyear I cut my first tooth. I have six now, (consequently it is rumored that in my Soph-omore year I chewed a mean nipple). I was very good in English-I was good in all my studies-I still am. Next year I shall be a feller in English and teach two classes of girls. (?). I think girls are interesting. I intend to marry a girl. I will enter the world. The world will recognize a great man. This is myself, in whom I am well pleased.<x_0.7734><y_0.8688><class_Text>",
+  "elapsed_sec": 2.2469434440135956,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 289,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

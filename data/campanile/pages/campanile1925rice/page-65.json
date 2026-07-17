@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        434.6553040511727,
+        142.56,
+        929.8119141435677,
+        193.20000000000002
+      ],
+      "text": "# CHAMPANLE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        432.7051007818053,
+        298.08,
+        939.3679101634684,
+        333.84000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.26597185501062,
+        410.64,
+        573.7047971570718,
+        997.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        800.3184170575694,
+        414.47999999999996,
+        1274.607852167733,
+        1005.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        135.68914285714285,
+        1046.16,
+        529.8252235963042,
+        1111.92
+      ],
+      "text": "LAWRENCE WOOD JACKSON Brownwood, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        95.70997583511016,
+        1117.44,
+        568.0492076759061,
+        1171.92
+      ],
+      "text": "Candidate for B.S. in M.E.; Engineering Society."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        916.5505319118694,
+        1048.08,
+        1165.981530063966,
+        1110.0
+      ],
+      "text": "MOLLIE JACKSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        805.9740065387349,
+        1115.52,
+        1278.313238379531,
+        1170.0
+      ],
+      "text": "Candidate for B.A. degree; E.B.L.S.; Y.W.C.A.; Rice-Central Club."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        103.3157685856432,
+        1348.08,
+        575.6550004264392,
+        1938.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        179.3736960909737,
+        1972.56,
+        484.1904670931059,
+        2038.08
+      ],
+      "text": "ROSA LENORE JANES Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        97.66017910447762,
+        2043.8400000000001,
+        425.09930803127213,
+        2075.52
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        798.368213788202,
+        1346.1599999999999,
+        1272.6576488983653,
+        1940.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        825.0859985785359,
+        1978.0800000000002,
+        1251.7904739161336,
+        2041.92
+      ],
+      "text": "ESTHER FREDERIKKE JENSEN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        804.2188235963041,
+        2047.4399999999998,
+        1131.6579525230989,
+        2077.44
+      ],
+      "text": "Candidate for B. & degree."
+    }
+  ],
+  "raw_text": "<x_0.2998><y_0.0594># CHAMPANLE<x_0.5537><y_0.0805><class_Title>\n\n<x_0.2988><y_0.1242><x_0.5586><y_0.1391><class_Picture>\n\n<x_0.1309><y_0.1711><x_0.3711><y_0.4156><class_Picture>\n\n<x_0.4873><y_0.1727><x_0.7305><y_0.4188><class_Picture>\n\n<x_0.1465><y_0.4359>LAWRENCE WOOD JACKSON Brownwood, Texas<x_0.3486><y_0.4633><class_Caption>\n\n<x_0.126><y_0.4656>Candidate for B.S. in M.E.; Engineering Society.<x_0.3682><y_0.4883><class_Caption>\n\n<x_0.5469><y_0.4367>MOLLIE JACKSON Houston, Texas<x_0.6748><y_0.4625><class_Caption>\n\n<x_0.4902><y_0.4648>Candidate for B.A. degree; E.B.L.S.; Y.W.C.A.; Rice-Central Club.<x_0.7324><y_0.4875><class_Caption>\n\n<x_0.1299><y_0.5617><x_0.3721><y_0.8078><class_Picture>\n\n<x_0.1689><y_0.8219>ROSA LENORE JANES Houston, Texas<x_0.3252><y_0.8492><class_Caption>\n\n<x_0.127><y_0.8516>Candidate for B. A. degree.<x_0.2949><y_0.8648><class_Caption>\n\n<x_0.4863><y_0.5609><x_0.7295><y_0.8086><class_Picture>\n\n<x_0.5><y_0.8242>ESTHER FREDERIKKE JENSEN Houston, Texas<x_0.7188><y_0.8508><class_Caption>\n\n<x_0.4893><y_0.8531>Candidate for B. & degree.<x_0.6572><y_0.8656><class_Caption>",
+  "elapsed_sec": 2.1371202170848846,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 65,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

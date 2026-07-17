@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        88.92415045107563,
+        121.92,
+        1584.0846179042333,
+        288.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        248.85522054129078,
+        491.28,
+        1427.8592677307424,
+        540.0
+      ],
+      "text": "ELIZABETH BALDWIN LITERARY SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        86.9737715475364,
+        620.64,
+        1587.9853757113117,
+        1796.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        71.7608160999306,
+        1833.84,
+        1604.9536721721026,
+        1906.8
+      ],
+      "text": "TOP: WAPLES, LEESEMAN, McMILLAN, BENTON, MacMASTER, KENNEDY, KALB, ALDRICH, DAUGHERTY, WILLNER, GOAR, RED MIDDLE: ROBINSON (N.), RICKETTS,ELLIS, STRATFORD, ROWE, WEINBERG, SCHULTZ, HALL, MCALLISTER, JOHN, BERAUD, LANE BOTTOM: SULLIVAN, STOCKWELL, LEVIN, FOX, WAGGAMAN, GRIMES, ROBINSON {R.}, GEMMER FORD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        88.92415045107563,
+        2116.8,
+        1582.1342390006942,
+        2334.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1123><y_0.0508><x_0.8789><y_0.1203><class_Picture>\n\n<x_0.1943><y_0.2047>ELIZABETH BALDWIN LITERARY SOCIETY<x_0.7988><y_0.225><class_Caption>\n\n<x_0.1113><y_0.2586><x_0.8809><y_0.7484><class_Picture>\n\n<x_0.1035><y_0.7641>TOP: WAPLES, LEESEMAN, McMILLAN, BENTON, MacMASTER, KENNEDY, KALB, ALDRICH, DAUGHERTY, WILLNER, GOAR, RED MIDDLE: ROBINSON (N.), RICKETTS,ELLIS, STRATFORD, ROWE, WEINBERG, SCHULTZ, HALL, MCALLISTER, JOHN, BERAUD, LANE BOTTOM: SULLIVAN, STOCKWELL, LEVIN, FOX, WAGGAMAN, GRIMES, ROBINSON {R.}, GEMMER FORD<x_0.8896><y_0.7945><class_Caption>\n\n<x_0.1123><y_0.882><x_0.8779><y_0.9727><class_Picture>",
+  "elapsed_sec": 2.0770175755023956,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 84,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

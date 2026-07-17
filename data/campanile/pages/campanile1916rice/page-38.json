@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        532.3624341976174,
+        446.16,
+        1231.3542615276806,
+        1948.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        745.5910323756132,
+        1972.56,
+        1004.6647545900489,
+        1991.28
+      ],
+      "text": "THE TABLET TO ART"
+    }
+  ],
+  "raw_text": "<x_0.3438><y_0.1859><x_0.7021><y_0.8117><class_Picture>\n\n<x_0.4531><y_0.8219>THE TABLET TO ART<x_0.5859><y_0.8297><class_Page-footer>",
+  "elapsed_sec": 1.6383259892463684,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 38,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

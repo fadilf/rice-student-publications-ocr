@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        322.1582561797753,
+        382.55999999999995,
+        1270.5853213483147,
+        1764.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        510.7515056179776,
+        1882.56,
+        1103.0552269662921,
+        1983.84
+      ],
+      "text": "**Cherry Schwartz**"
+    }
+  ],
+  "raw_text": "<x_0.2373><y_0.1594><x_0.7236><y_0.7352><class_Picture>\n\n<x_0.334><y_0.7844>**Cherry Schwartz**<x_0.6377><y_0.8266><class_Caption>",
+  "elapsed_sec": 0.8142364621162415,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 237,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

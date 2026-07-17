@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 161,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "Sarah Lane is always ready to give out the reserved books in the lower library or to help any student with his work, but some prefer to escape the noise of conversation and do some serious studying in the upper library. Financial difficulties can usually be solved at the Bursar's office, while some students get into trouble that only Mr. McCann can straighten up.\n"
+    }
+  ],
+  "raw_text": "Sarah Lane is always ready to give out the reserved books in the lower library or to help any student with his work, but some prefer to escape the noise of conversation and do some serious studying in the upper library. Financial difficulties can usually be solved at the Bursar's office, while some students get into trouble that only Mr. McCann can straighten up.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

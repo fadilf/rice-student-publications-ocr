@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        353.30493463143256,
+        189.35999999999999,
+        1208.808066759388,
+        228.72
+      ],
+      "text": "SUPERVALUES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        633.4651393602225,
+        489.36,
+        913.4302464534076,
+        1224.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        481.093885952712,
+        1327.44,
+        1067.7524762169678,
+        1730.6399999999999
+      ],
+      "text": "The better dressed men are realizing that they, too, can buy the kind of men's furnishings here that real men like to wear. The difference in price is worth saving. You never pay more at"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        294.3854486787204,
+        1923.84,
+        1237.292321557719,
+        2083.2
+      ],
+      "text": "Foley Bros Men' Shop Just Inside the Preston Avenue Entrance"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        269.6080489568846,
+        2186.1600000000003,
+        1279.2383132127957,
+        2208.72
+      ],
+      "text": "YOU NEVER PAY MORE AT FOLEY BROS."
+    }
+  ],
+  "raw_text": "<x_0.249><y_0.0789>SUPERVALUES<x_0.6875><y_0.0953><class_Title>\n\n<x_0.3926><y_0.2039><x_0.5361><y_0.5102><class_Picture>\n\n<x_0.3145><y_0.5531>The better dressed men are realizing that they, too, can buy the kind of men's furnishings here that real men like to wear. The difference in price is worth saving. You never pay more at<x_0.6152><y_0.7211><class_Text>\n\n<x_0.2188><y_0.8016>Foley Bros Men' Shop Just Inside the Preston Avenue Entrance<x_0.7021><y_0.868><class_Caption>\n\n<x_0.2061><y_0.9109>YOU NEVER PAY MORE AT FOLEY BROS.<x_0.7236><y_0.9203><class_Page-footer>",
+  "elapsed_sec": 1.7030484974384308,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 347,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

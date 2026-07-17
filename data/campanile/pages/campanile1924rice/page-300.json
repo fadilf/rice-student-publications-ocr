@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        224.90374340698497,
+        243.84,
+        632.471663578047,
+        382.55999999999995
+      ],
+      "text": "BISSELL SAID IT HAPPENED EVERY MONTH."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        693.5385659301497,
+        247.44,
+        1404.2948766928012,
+        360.0
+      ],
+      "text": "HEARD BEN DUGGAN WAS SELLING BOULEVARD SERVICE!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.65966072701355,
+        453.84,
+        598.3288267997149,
+        624.48
+      ],
+      "text": "DRUNK? WHY ARRANTS WAS AS FULL AS A XMAS TURKEY."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        617.2537134711332,
+        388.08000000000004,
+        1444.2907712045617,
+        566.16
+      ],
+      "text": "SHES AS KEEN AS GEORGE WILLIAMS' BRAIN AND BOY SHE CAN LOVE LIKE MUENCH CAN GRIPE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        588.768832501782,
+        614.88,
+        1213.6802965074842,
+        780.0
+      ],
+      "text": "PETERS WAS HALF SHOT THE OTHER NIGHT - SHAME THEY DID’NT KILL HIM."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1186.951332858161,
+        1989.36,
+        1329.961043478261,
+        2073.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1934><y_0.1016>BISSELL SAID IT HAPPENED EVERY MONTH.<x_0.4023><y_0.1594><class_Text>\n\n<x_0.4336><y_0.1031>HEARD BEN DUGGAN WAS SELLING BOULEVARD SERVICE!<x_0.7979><y_0.15><class_Text>\n\n<x_0.1943><y_0.1891>DRUNK? WHY ARRANTS WAS AS FULL AS A XMAS TURKEY.<x_0.3848><y_0.2602><class_Text>\n\n<x_0.3945><y_0.1617>SHES AS KEEN AS GEORGE WILLIAMS' BRAIN AND BOY SHE CAN LOVE LIKE MUENCH CAN GRIPE<x_0.8184><y_0.2359><class_Text>\n\n<x_0.3799><y_0.2562>PETERS WAS HALF SHOT THE OTHER NIGHT - SHAME THEY DID’NT KILL HIM.<x_0.7002><y_0.325><class_Text>\n\n<x_0.6865><y_0.8289><x_0.7598><y_0.8641><class_Picture>",
+  "elapsed_sec": 4.30388206243515,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 300,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

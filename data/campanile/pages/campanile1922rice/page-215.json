@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.63484249084252,
+        335.52000000000004,
+        1330.140366300366,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        602.4176996336996,
+        892.5600000000001,
+        956.8192234432234,
+        928.0799999999999
+      ],
+      "text": "RICE 54, S. I. I. 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        156.7338901098901,
+        965.52,
+        1328.1898901098898,
+        1198.08
+      ],
+      "text": "After the \"newness\" of the 1921 season had worn off, the Owls settled down to a steady drubbing of the plucky Louisiana eleven. Kennedy made the first touchdown in the initial quarter. Then Swartz cut loose and annexed three touchdowns in the next period, Kennedy gathering in still another one. In the third quarter Alexander fell on a fumble behind the S. I. I goal, and Dyer circled ends for a score. Swartz made the final touchdown in the last quarter."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        156.7338901098901,
+        1224.48,
+        1330.140366300366,
+        1338.7199999999998
+      ],
+      "text": "The game was replete with long dashes. Swartz tore off thirty to fifty yard gains whenever the occasion demanded, and along with Dyer ran the Louisi- anans off their feet. The line displayed its expected power."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        158.68436630036626,
+        1366.8,
+        1328.1898901098898,
+        1438.08
+      ],
+      "text": "Duggan's injury caused much gloom at first, but Dutton proved an able sub- stitute in that game and thereafter."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.7338901098901,
+        1582.56,
+        1326.239413919414,
+        2030.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1398><x_0.7715><y_0.3156><class_Picture>\n\n<x_0.3984><y_0.3719>RICE 54, S. I. I. 0<x_0.5801><y_0.3867><class_Title>\n\n<x_0.1699><y_0.4023>After the \"newness\" of the 1921 season had worn off, the Owls settled down to a steady drubbing of the plucky Louisiana eleven. Kennedy made the first touchdown in the initial quarter. Then Swartz cut loose and annexed three touchdowns in the next period, Kennedy gathering in still another one. In the third quarter Alexander fell on a fumble behind the S. I. I goal, and Dyer circled ends for a score. Swartz made the final touchdown in the last quarter.<x_0.7705><y_0.4992><class_Text>\n\n<x_0.1699><y_0.5102>The game was replete with long dashes. Swartz tore off thirty to fifty yard gains whenever the occasion demanded, and along with Dyer ran the Louisi- anans off their feet. The line displayed its expected power.<x_0.7715><y_0.5578><class_Text>\n\n<x_0.1709><y_0.5695>Duggan's injury caused much gloom at first, but Dutton proved an able sub- stitute in that game and thereafter.<x_0.7705><y_0.5992><class_Text>\n\n<x_0.1699><y_0.6594><x_0.7695><y_0.8461><class_Picture>",
+  "elapsed_sec": 1.8922700583934784,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 215,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        731.8775188732394,
+        147.37800000000001,
+        1223.7535752112676,
+        200.376
+      ],
+      "text": "# CHAPPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        372.6112473239436,
+        425.43600000000004,
+        1550.3592766197182,
+        899.998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        741.5182895774648,
+        988.812,
+        1158.4324349295775,
+        1041.81
+      ],
+      "text": "**BAYLOR 82, RICE 35**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.9704766197182,
+        1062.622,
+        1538.9477521126762,
+        1264.9340000000002
+      ],
+      "text": "Rice encountered opposition that was less enveloping at Waco on April 12 when they succumbed to the Baylor Bruins 82 to 35 in the second dual meet of the year. Fred Stancliff was the individual star of the meet with fourteen points to his credit.<sup>\\*</sup>Fred took first places in the shot put and broad jump for ten points and split the discus throw with Parker, Baylor, for four more points."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        364.9379808450704,
+        1259.126,
+        1536.980247887324,
+        1342.374
+      ],
+      "text": "Sam Fitch ran into first place in the 100 yard dash, and divided honors in the 220 yard sprint. Fitch and Baylor's sprinter ran a dead heat in this latter event."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.9704766197182,
+        1336.566,
+        1535.012743661972,
+        1461.4379999999999
+      ],
+      "text": "Rice added four second places for the remaining points. Travis Calvin took second in the mile, Austin was headed by one in the two-mile, Webb ran second in the 440 yard dash, while Lonnie Thomas was second best in the javelin throw."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        507.1885363380282,
+        1512.5,
+        704.9227109859154,
+        1824.438
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1129.7068732394366,
+        1607.122,
+        1339.0493228169016,
+        1659.878
+      ],
+      "text": "**SAM ASHE FITCH Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        943.1874726760561,
+        1677.06,
+        1531.274485633803,
+        1866.0620000000001
+      ],
+      "text": "Fitch was the third of the trio of men to gain their track letter, and like the other two men it was his second in this branch of sports. Sam usually took second in the 10 0 yard dash and in the Baylor and Southwestern meets he gained first honors. As he is tennis captain in '25, Sam will not attempt track work next year."
+    }
+  ],
+  "raw_text": "<x_0.4453><y_0.0609># CHAPPANILE<x_0.6953><y_0.0828><class_Page-header>\n\n<x_0.2627><y_0.1758><x_0.8613><y_0.3719><class_Picture>\n\n<x_0.4502><y_0.4086>**BAYLOR 82, RICE 35**<x_0.6621><y_0.4305><class_Section-header>\n\n<x_0.2578><y_0.4391>Rice encountered opposition that was less enveloping at Waco on April 12 when they succumbed to the Baylor Bruins 82 to 35 in the second dual meet of the year. Fred Stancliff was the individual star of the meet with fourteen points to his credit.<sup>\\*</sup>Fred took first places in the shot put and broad jump for ten points and split the discus throw with Parker, Baylor, for four more points.<x_0.8555><y_0.5227><class_Text>\n\n<x_0.2588><y_0.5203>Sam Fitch ran into first place in the 100 yard dash, and divided honors in the 220 yard sprint. Fitch and Baylor's sprinter ran a dead heat in this latter event.<x_0.8545><y_0.5547><class_Text>\n\n<x_0.2578><y_0.5523>Rice added four second places for the remaining points. Travis Calvin took second in the mile, Austin was headed by one in the two-mile, Webb ran second in the 440 yard dash, while Lonnie Thomas was second best in the javelin throw.<x_0.8535><y_0.6039><class_Text>\n\n<x_0.3311><y_0.625><x_0.4316><y_0.7539><class_Picture>\n\n<x_0.6475><y_0.6641>**SAM ASHE FITCH Houston, Texas**<x_0.7539><y_0.6859><class_Caption>\n\n<x_0.5527><y_0.693>Fitch was the third of the trio of men to gain their track letter, and like the other two men it was his second in this branch of sports. Sam usually took second in the 10 0 yard dash and in the Baylor and Southwestern meets he gained first honors. As he is tennis captain in '25, Sam will not attempt track work next year.<x_0.8516><y_0.7711><class_Text>",
+  "elapsed_sec": 6.331498384475708,
+  "image_size": [
+    1679,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 278,
+  "render_size": [
+    1679,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.77",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

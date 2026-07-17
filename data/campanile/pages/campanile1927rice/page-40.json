@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        732.5931655125595,
+        277.44,
+        1010.796568635438,
+        390.0
+      ],
+      "text": "Alumni Association"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.8534669382213,
+        258.72,
+        631.7297998642227,
+        408.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1111.8550278343516,
+        254.88,
+        1460.4872027155466,
+        405.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        486.77529178547184,
+        468.72,
+        1264.2230908350305,
+        498.72
+      ],
+      "text": "CLARENCE E. WADEMAN .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        488.7262272912423,
+        528.72,
+        1262.27215532926,
+        558.72
+      ],
+      "text": "LOLA KENNERLY .....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        490.6771627970129,
+        586.8,
+        1260.3212198234894,
+        622.5600000000001
+      ],
+      "text": "ERVIN F. KALB .....Secretary-Treasurer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        286.8044024439919,
+        967.44,
+        1466.144915682281,
+        1200.0
+      ],
+      "text": "The Association of Rice Alumni is not the utterly dead organization that an Association can so easily become. Each Thanksgiving day is Home-coming day, when the Alumni meet in the morning to elect officers and make plans for the coming year, and spend the rest of the day being entertained by present students or clubs. The Association this year put on Rice Night, a general stunt night and entertainment originated last year, and which it is planned to have an annual affair."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        296.3639864222675,
+        1458.72,
+        1454.634396198235,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        433.5147524779362,
+        2060.64,
+        542.1818601493551,
+        2077.44
+      ],
+      "text": "WADEMAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        818.434327766463,
+        2062.56,
+        936.4659258655804,
+        2079.3599999999997
+      ],
+      "text": "KENNERLY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1235.5443389002037,
+        2062.56,
+        1292.7067492192803,
+        2075.52
+      ],
+      "text": "KALB"
+    }
+  ],
+  "raw_text": "<x_0.4326><y_0.1156>Alumni Association<x_0.5752><y_0.1625><class_Page-header>\n\n<x_0.2031><y_0.1078><x_0.3809><y_0.1703><class_Picture>\n\n<x_0.627><y_0.1062><x_0.8057><y_0.1688><class_Picture>\n\n<x_0.3066><y_0.1953>CLARENCE E. WADEMAN .....President<x_0.7051><y_0.2078><class_List-item>\n\n<x_0.3076><y_0.2203>LOLA KENNERLY .....Vice President<x_0.7041><y_0.2328><class_List-item>\n\n<x_0.3086><y_0.2445>ERVIN F. KALB .....Secretary-Treasurer<x_0.7031><y_0.2594><class_List-item>\n\n<x_0.2041><y_0.4031>The Association of Rice Alumni is not the utterly dead organization that an Association can so easily become. Each Thanksgiving day is Home-coming day, when the Alumni meet in the morning to elect officers and make plans for the coming year, and spend the rest of the day being entertained by present students or clubs. The Association this year put on Rice Night, a general stunt night and entertainment originated last year, and which it is planned to have an annual affair.<x_0.8086><y_0.5><class_Text>\n\n<x_0.209><y_0.6078><x_0.8027><y_0.8484><class_Picture>\n\n<x_0.2793><y_0.8586>WADEMAN<x_0.335><y_0.8656><class_Caption>\n\n<x_0.4766><y_0.8594>KENNERLY<x_0.5371><y_0.8664><class_Caption>\n\n<x_0.6904><y_0.8594>KALB<x_0.7197><y_0.8648><class_Caption>",
+  "elapsed_sec": 1.5999765992164612,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 40,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

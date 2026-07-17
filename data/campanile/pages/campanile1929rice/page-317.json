@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        671.5779151009046,
+        165.12,
+        721.1377870563674,
+        230.64000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        427.6809074460682,
+        273.84,
+        955.4740320111343,
+        301.92
+      ],
+      "text": "THE DORMITORY BLUE BOOK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        130.51679331941543,
+        331.92,
+        1300.4419596381351,
+        521.28
+      ],
+      "text": "No donbt many of our readers have never seen the Dormitory Blue Book, which hangs on its hook by each phone in the offices of the dorms. The Campanile ventures to make public for the first time this extremely useful and valuable volume and hopes that its readers will obtain as much aid from it in securing dates as the previous users have."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        162.90631593597777,
+        528.72,
+        1102.202471816284,
+        560.64
+      ],
+      "text": "Below yon see the book printed in tabular form for the first time."
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        122.90720668058452,
+        598.08,
+        1302.3931356993737,
+        1936.8000000000002
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**Name of girl** & **Kind of car** & **No. of blocks from Main St.** & **Willingness to call** & **Possibilities**\\\\\nF. GIESEKE & Packard & On Main & Yes, will call. & Unknown\\\\\nPAT HAMILTON & Ford & Plenty & O.K. & Potent\\\\\nM. MCCARTHY & Erskine & 8 or 9 & Ask Fritz & Ask Freddie\\\\\nFRANCES SCOTT & Hudson & 1 & Oh. my yes! & Hidden\\\\\nBETTY STEWART & Most any kind & 4 & Eager! & Unlimited\\\\\nDOROTHY DUNN & Pierce- Arrow & River Oaks! & Sometimes & Good\\\\\nKAY LOGUE & Chrysler & 4 \\multirow{2}{*}{As long as its for Harry} & \\multirow{3}{*}{Nice No!} & \\multicolumn{2}{c}{\\multirow{20}{*}{}}\\\\\nM. L. MOORE & Reo & 7 & & \\mulaccentrums\\\\\nD. DOWMAN & Chrysler 6 & Has been known to & Good, but inaccessible & \\\\\nEVELYN EPLEY & Nash & Oh. God! MILES! & For Joey only! & All engage- ments can- celled.\\\\\nMARIANN ADKINS & Oldsmobile 3 & Yes, once in a great while & X? & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.4121><y_0.0688><x_0.4375><y_0.0961><class_Picture>\n\n<x_0.2871><y_0.1141>THE DORMITORY BLUE BOOK<x_0.5576><y_0.1258><class_Section-header>\n\n<x_0.1348><y_0.1383>No donbt many of our readers have never seen the Dormitory Blue Book, which hangs on its hook by each phone in the offices of the dorms. The Campanile ventures to make public for the first time this extremely useful and valuable volume and hopes that its readers will obtain as much aid from it in securing dates as the previous users have.<x_0.7344><y_0.2172><class_Text>\n\n<x_0.1514><y_0.2203>Below yon see the book printed in tabular form for the first time.<x_0.6328><y_0.2336><class_Text>\n\n<x_0.1309><y_0.2492>\\begin{tabular}{ccccc}\n**Name of girl** & **Kind of car** & **No. of blocks from Main St.** & **Willingness to call** & **Possibilities**\\\\\nF. GIESEKE & Packard & On Main & Yes, will call. & Unknown\\\\\nPAT HAMILTON & Ford & Plenty & O.K. & Potent\\\\\nM. MCCARTHY & Erskine & 8 or 9 & Ask Fritz & Ask Freddie\\\\\nFRANCES SCOTT & Hudson & 1 & Oh. my yes! & Hidden\\\\\nBETTY STEWART & Most any kind & 4 & Eager! & Unlimited\\\\\nDOROTHY DUNN & Pierce- Arrow & River Oaks! & Sometimes & Good\\\\\nKAY LOGUE & Chrysler & 4 \\multirow{2}{*}{As long as its for Harry} & \\multirow{3}{*}{Nice No!} & \\multicolumn{2}{c}{\\multirow{20}{*}{}}\\\\\nM. L. MOORE & Reo & 7 & & \\mulaccentrums\\\\\nD. DOWMAN & Chrysler 6 & Has been known to & Good, but inaccessible & \\\\\nEVELYN EPLEY & Nash & Oh. God! MILES! & For Joey only! & All engage- ments can- celled.\\\\\nMARIANN ADKINS & Oldsmobile 3 & Yes, once in a great while & X? & \\\\\n\\end{tabular}<x_0.7354><y_0.807><class_Table>",
+  "elapsed_sec": 3.013650953769684,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 317,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

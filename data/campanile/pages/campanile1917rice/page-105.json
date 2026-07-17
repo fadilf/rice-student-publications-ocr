@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        177.62702170767005,
+        1020.0,
+        230.87742981186682,
+        1436.16
+      ],
+      "text": "COMPANY B"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.3723299565847,
+        397.44,
+        1049.9194211287988,
+        2040.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1069.0349522431259,
+        463.2,
+        1145.302020260492,
+        2000.64
+      ],
+      "text": "TOP ROW: **KEILLER, BUSE, TAYLOR, JAMES, SHANNON, SALISBURY, DAVIGN, ALEXANDER, GERHARDT, EWELL, GAMBLE, CARSON, (C. L.) HILL, VERNOR, KAPP<br>\nBOTTOM ROW: MOORE (B), ROBINSON, MEEK, CARSON (J. H.), ANSILEY, BAILEY, NEYLAND, VASTON, WHITAKER, EGGERS,<br>\nZAMA, (A. V.) ROBINSON (M. W.), NELSON, WARING, ZAMA (H. F.), GEMMER, MAYER, SWEENEV**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1217.6679594790157,
+        1104.48,
+        1261.3606020260493,
+        1368.72
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1297.6410998552822,
+        1430.6399999999999,
+        1333.921597684515,
+        1818.72
+      ],
+      "text": "_Captain, G. W. N. Eggers_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1305.2483010130247,
+        652.56,
+        1341.5287988422576,
+        1125.12
+      ],
+      "text": "_First Lieutenant, T. M. KEiller_"
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.425>COMPANY B<x_0.2031><y_0.5984><class_Caption>\n\n<x_0.2295><y_0.1656><x_0.623><y_0.85><class_Picture>\n\n<x_0.6328><y_0.193>TOP ROW: **KEILLER, BUSE, TAYLOR, JAMES, SHANNON, SALISBURY, DAVIGN, ALEXANDER, GERHARDT, EWELL, GAMBLE, CARSON, (C. L.) HILL, VERNOR, KAPP<br>\nBOTTOM ROW: MOORE (B), ROBINSON, MEEK, CARSON (J. H.), ANSILEY, BAILEY, NEYLAND, VASTON, WHITAKER, EGGERS,<br>\nZAMA, (A. V.) ROBINSON (M. W.), NELSON, WARING, ZAMA (H. F.), GEMMER, MAYER, SWEENEV**<x_0.6719><y_0.8336><class_Text>\n\n<x_0.709><y_0.4602>OFFICERS<x_0.7314><y_0.5703><class_Caption>\n\n<x_0.75><y_0.5961>_Captain, G. W. N. Eggers_<x_0.7686><y_0.7578><class_Caption>\n\n<x_0.7539><y_0.2719>_First Lieutenant, T. M. KEiller_<x_0.7725><y_0.4688><class_Caption>",
+  "elapsed_sec": 2.221105933189392,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

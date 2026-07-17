@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.71593702623906,
+        523.2,
+        1369.5659475218658,
+        1916.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        617.3632373177842,
+        1950.0,
+        967.8191020408163,
+        1968.72
+      ],
+      "text": "THE MENORAH SOCIETY"
+    }
+  ],
+  "raw_text": "<x_0.1963><y_0.218><x_0.79><y_0.7984><class_Picture>\n\n<x_0.4043><y_0.8125>THE MENORAH SOCIETY<x_0.584><y_0.8203><class_Caption>",
+  "elapsed_sec": 2.076254040002823,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 193,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

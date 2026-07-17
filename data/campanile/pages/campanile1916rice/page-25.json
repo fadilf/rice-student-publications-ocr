@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        14.019904134548016,
+        95.52000000000001,
+        1496.2805527680448,
+        260.64
+      ],
+      "text": "THE CAMPANILE & 841"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.73174604064471,
+        376.8,
+        1385.6669981779958,
+        1987.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        644.7317594954449,
+        2010.0,
+        852.3028742817099,
+        2026.8000000000002
+      ],
+      "text": "THE SALLY-PORT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        19.872473160476527,
+        2101.92,
+        1499.9871798177996,
+        2300.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0781><y_0.0398>THE CAMPANILE & 841<x_0.8379><y_0.1086><class_Title>\n\n<x_0.1328><y_0.157><x_0.7812><y_0.8281><class_Picture>\n\n<x_0.4014><y_0.8375>THE SALLY-PORT<x_0.5078><y_0.8445><class_Caption>\n\n<x_0.0811><y_0.8758><x_0.8398><y_0.9586><class_Picture>",
+  "elapsed_sec": 0.8490042686462402,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 25,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        151.87217595307922,
+        380.64,
+        1315.6515730205278,
+        961.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        134.7061372434018,
+        1064.8799999999999,
+        525.2335178885631,
+        1130.64
+      ],
+      "text": "## CHARLES BERNARD SCHRAM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        155.57847976539585,
+        1147.44,
+        513.7244692082111,
+        1271.28
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '20-'21; Glee Club '20; Menorah Society '18-'19, Vice President '19; Assistant in Chemistry '21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        546.1058604105573,
+        1192.56,
+        938.5839272727274,
+        1216.8
+      ],
+      "text": "**MRS. OTTIS PEARSON SECOR**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        656.709768914956,
+        1235.52,
+        831.881391202346,
+        1258.08
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        567.1732715542522,
+        1276.8000000000002,
+        921.4178885630498,
+        1441.92
+      ],
+      "text": "Candidate for B. A. degree; Class Vice President '17; E. B. L. S., Vice President '!9; Y. W. C. A. Vice President '11-'18; Delegate to Hollister and Austin; Y. W. c. A. Play; Thresher '18; Girls' Glee Club '16-'17; Tennis Club '17-'18."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        986.1806709677421,
+        1410.0,
+        1283.2701818181818,
+        1432.56
+      ],
+      "text": "LOUIS HENRY SCHLOM"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1047.2371495601174,
+        1451.28,
+        1220.4580856304985,
+        1471.9199999999998
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        957.7006521994134,
+        1490.6399999999999,
+        1308.0438967741936,
+        1533.84
+      ],
+      "text": "Candidate for B. s. degree; Engineering Society ’17-'21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        159.4798521994135,
+        1620.0,
+        1323.454317888563,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.1586><x_0.7646><y_0.4008><class_Picture>\n\n<x_0.1592><y_0.4437>## CHARLES BERNARD SCHRAM Houston, Texas<x_0.3594><y_0.4711><class_Section-header>\n\n<x_0.1699><y_0.4781>Candidate for B. S. degree; Engineering Society '20-'21; Glee Club '20; Menorah Society '18-'19, Vice President '19; Assistant in Chemistry '21.<x_0.3535><y_0.5297><class_Text>\n\n<x_0.3701><y_0.4969>**MRS. OTTIS PEARSON SECOR**<x_0.5713><y_0.507><class_Section-header>\n\n<x_0.4268><y_0.5148>Houston, Texas<x_0.5166><y_0.5242><class_Section-header>\n\n<x_0.3809><y_0.532>Candidate for B. A. degree; Class Vice President '17; E. B. L. S., Vice President '!9; Y. W. C. A. Vice President '11-'18; Delegate to Hollister and Austin; Y. W. c. A. Play; Thresher '18; Girls' Glee Club '16-'17; Tennis Club '17-'18.<x_0.5625><y_0.6008><class_Text>\n\n<x_0.5957><y_0.5875>LOUIS HENRY SCHLOM<x_0.748><y_0.5969><class_Section-header>\n\n<x_0.627><y_0.6047>Houston, Texas<x_0.7158><y_0.6133><class_Section-header>\n\n<x_0.5811><y_0.6211>Candidate for B. s. degree; Engineering Society ’17-'21.<x_0.7607><y_0.6391><class_Text>\n\n<x_0.1719><y_0.675><x_0.7686><y_0.8648><class_Picture>",
+  "elapsed_sec": 1.2042342126369476,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 66,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

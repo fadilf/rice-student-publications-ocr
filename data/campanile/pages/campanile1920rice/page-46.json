@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.4213690962099,
+        354.48,
+        1489.6999556851313,
+        931.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        263.2019405247814,
+        1031.28,
+        573.4831206997085,
+        1051.92
+      ],
+      "text": "# NANCY SOPHIA DUPRE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        327.9494903790088,
+        1072.56,
+        508.7355708454811,
+        1094.8799999999999
+      ],
+      "text": "**Lubbock, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.2720513119533,
+        1111.92,
+        613.4627825072886,
+        1214.8799999999999
+      ],
+      "text": "Candidate for B.A. degree; Y.W.C. A. '17, '20; Hiking Club '16-'17, Treasurer '19; Assistant Librarian; Writing Club '20; Y.W. C.A. Gym. Class '19-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        689.7166740524781,
+        1186.8,
+        1005.8485364431488,
+        1205.52
+      ],
+      "text": "# OTTO HUGO EISENLOHR"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        767.7257702623906,
+        1226.16,
+        925.8892128279883,
+        1246.8
+      ],
+      "text": "**Dallas, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        649.737012244898,
+        1265.52,
+        1043.877970845481,
+        1389.36
+      ],
+      "text": "Candidate for B. A. degree; Presi­ dent First Term '16-’17; Y.M.C.A. '17; Student Assistant in Biology '17-'20; Goethe Verein '16, President '17; Naturalist Club '17-’18; Presi­ dent Elect Honor Council '18-’19."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1108.6255206997084,
+        1406.1599999999999,
+        1447.7700664723031,
+        1425.12
+      ],
+      "text": "# ERNEST LOMINDA FABER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1173.5680932944606,
+        1447.4399999999998,
+        1383.0225166180758,
+        1468.0800000000002
+      ],
+      "text": "**Eagle Lake, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1082.1024279883381,
+        1486.8000000000002,
+        1476.2433865889213,
+        1546.8
+      ],
+      "text": "Candidate for B. a. degree; Y. W.C. A. ’18-’20; P. A. L.S. ’19-’20; Hiking club ’18-’15."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.71593702623906,
+        1890.0,
+        1487.7497282798834,
+        2242.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1477><x_0.8516><y_0.3883><class_Picture>\n\n<x_0.2227><y_0.4297># NANCY SOPHIA DUPRE<x_0.3818><y_0.4383><class_Section-header>\n\n<x_0.2559><y_0.4469>**Lubbock, Texas.**<x_0.3486><y_0.4562><class_Section-header>\n\n<x_0.2012><y_0.4633>Candidate for B.A. degree; Y.W.C. A. '17, '20; Hiking Club '16-'17, Treasurer '19; Assistant Librarian; Writing Club '20; Y.W. C.A. Gym. Class '19-'20.<x_0.4023><y_0.5062><class_Text>\n\n<x_0.4414><y_0.4945># OTTO HUGO EISENLOHR<x_0.6035><y_0.5023><class_Section-header>\n\n<x_0.4814><y_0.5109>**Dallas, Texas.**<x_0.5625><y_0.5195><class_Section-header>\n\n<x_0.4209><y_0.5273>Candidate for B. A. degree; Presi­ dent First Term '16-’17; Y.M.C.A. '17; Student Assistant in Biology '17-'20; Goethe Verein '16, President '17; Naturalist Club '17-’18; Presi­ dent Elect Honor Council '18-’19.<x_0.623><y_0.5789><class_Text>\n\n<x_0.6562><y_0.5859># ERNEST LOMINDA FABER<x_0.8301><y_0.5938><class_Section-header>\n\n<x_0.6895><y_0.6031>**Eagle Lake, Texas.**<x_0.7969><y_0.6117><class_Section-header>\n\n<x_0.6426><y_0.6195>Candidate for B. a. degree; Y. W.C. A. ’18-’20; P. A. L.S. ’19-’20; Hiking club ’18-’15.<x_0.8447><y_0.6445><class_Text>\n\n<x_0.1963><y_0.7875><x_0.8506><y_0.9344><class_Picture>",
+  "elapsed_sec": 1.3358919024467468,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 46,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

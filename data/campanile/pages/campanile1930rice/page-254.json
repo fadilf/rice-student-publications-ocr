@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        358.23337931034484,
+        316.8,
+        1070.7008,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        352.3806896551724,
+        2107.44,
+        1651.8728827586206,
+        2171.2799999999997
+      ],
+      "text": "RICE INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.132><x_0.5957><y_0.4789><class_Picture>\n\n<x_0.2275><y_0.8781>RICE INSTITUTE<x_0.8936><y_0.9047><class_Title>",
+  "elapsed_sec": 1.716090053319931,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 254,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

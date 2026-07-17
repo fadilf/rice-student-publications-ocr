@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        240.24598651685392,
+        86.16,
+        1342.941159550562,
+        161.28
+      ],
+      "text": "620 Rice House 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.7717213483146,
+        217.44,
+        1377.2663011235957,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        310.65153258426966,
+        798.7199999999999,
+        674.5760449438203,
+        826.8
+      ],
+      "text": "GIRLS’ GYM CLASS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1047.861959550562,
+        800.64,
+        1150.64235505618,
+        828.72
+      ],
+      "text": "GOLF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.92084494382019,
+        856.8,
+        775.4061483146066,
+        1091.28
+      ],
+      "text": "In the early part of the second semester, 65 Rice co-eds became stu- dents of gymnastics under the direc- tion of coach Ashcraft. Thirty of these stayed with the work until May 15, then disbanding for the year."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.21528988764047,
+        1093.2,
+        773.6508853932585,
+        1325.52
+      ],
+      "text": "A few hard knocks made the going more interesting, according to the more enthusiastic members of the class, who declare coach Ashcraft is establishing at Rice a real and per- manent system of co-ed athletics."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.26499775280902,
+        1327.44,
+        771.700593258427,
+        1445.52
+      ],
+      "text": "Tumbling, indoor baseball, setting- up exercises, hurdling, are some of the forms of athletics prescribed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        813.6318741573034,
+        858.72,
+        1386.8227325842695,
+        973.2
+      ],
+      "text": "Something new in the Southwest Conference, golf was on the list of Rice athletics for the year ’25-’26."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        811.6815820224718,
+        976.8,
+        1381.1668853932586,
+        1207.44
+      ],
+      "text": "Six men were chosen from some twenty prospects. They were Green- wood, Hancock, Scott, Branard, Watson, and Byrnes. These men were shaped into Rice’s first inter- collegiate golf team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        809.7312898876404,
+        1211.2800000000002,
+        1379.216593258427,
+        1443.8400000000001
+      ],
+      "text": "On the program was a dual meet with the Texas Aggies, the first of its kind in the history of the South- west Conference. The first confer- ence meet for all the teams was sched- uled for May 21-22 in Houston."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.1655820224719,
+        1470.0,
+        1365.9546067415731,
+        2006.1599999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.0359>620 Rice House 20<x_0.7607><y_0.0672><class_Title>\n\n<x_0.1807><y_0.0906><x_0.7783><y_0.3211><class_Picture>\n\n<x_0.2314><y_0.3328>GIRLS’ GYM CLASS<x_0.418><y_0.3445><class_Section-header>\n\n<x_0.6094><y_0.3336>GOLF<x_0.6621><y_0.3453><class_Section-header>\n\n<x_0.1777><y_0.357>In the early part of the second semester, 65 Rice co-eds became stu- dents of gymnastics under the direc- tion of coach Ashcraft. Thirty of these stayed with the work until May 15, then disbanding for the year.<x_0.4697><y_0.4547><class_Text>\n\n<x_0.1758><y_0.4555>A few hard knocks made the going more interesting, according to the more enthusiastic members of the class, who declare coach Ashcraft is establishing at Rice a real and per- manent system of co-ed athletics.<x_0.4688><y_0.5523><class_Text>\n\n<x_0.1748><y_0.5531>Tumbling, indoor baseball, setting- up exercises, hurdling, are some of the forms of athletics prescribed.<x_0.4678><y_0.6023><class_Text>\n\n<x_0.4893><y_0.3578>Something new in the Southwest Conference, golf was on the list of Rice athletics for the year ’25-’26.<x_0.7832><y_0.4055><class_Text>\n\n<x_0.4883><y_0.407>Six men were chosen from some twenty prospects. They were Green- wood, Hancock, Scott, Branard, Watson, and Byrnes. These men were shaped into Rice’s first inter- collegiate golf team.<x_0.7803><y_0.5031><class_Text>\n\n<x_0.4873><y_0.5047>On the program was a dual meet with the Texas Aggies, the first of its kind in the history of the South- west Conference. The first confer- ence meet for all the teams was sched- uled for May 21-22 in Houston.<x_0.7793><y_0.6016><class_Text>\n\n<x_0.1768><y_0.6125><x_0.7725><y_0.8359><class_Picture>",
+  "elapsed_sec": 2.27692911028862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 297,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

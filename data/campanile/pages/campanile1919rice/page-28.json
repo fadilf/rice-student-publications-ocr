@@ -1,0 +1,129 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        512.9271129824562,
+        554.928,
+        1349.3277799298246,
+        616.704
+      ],
+      "text": "# THE RICE INSTITUTE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        609.5091761403509,
+        761.112,
+        1248.6678074385966,
+        800.184
+      ],
+      "text": "EDGAR ODELL LOVETT, _President_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        542.3309855438597,
+        944.592,
+        1324.216443508772,
+        992.1120000000001
+      ],
+      "text": "## THE BOARD OF TRUSTEES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        584.3978397192983,
+        1016.928,
+        1290.734661614035,
+        1297.296
+      ],
+      "text": "JAMES ADDISON BAKER, _Chairman_ WILLIAM MARSH RICE, JR., _Vice Chairman_ BENJAMIN BOTTS RICE, _Secretary-Treasurer_ CESAR MAURICE LOMBARDI EDGAR ODELL LOVVETT JOHN THADDEUS SCOTT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        714.2470579649122,
+        1441.7040000000002,
+        1150.154103017544,
+        1485.0
+      ],
+      "text": "### THE FACULTY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.59761740350876,
+        1517.9999999999998,
+        1565.2423477894733,
+        1621.224
+      ],
+      "text": "Arthur Hildeman Aagaard, B.Sc. in M.E. (Illinois), of Madison, Wisconsin; Instructor in Steam and Gas Engineering at the University of Wisconsin; Instructor In Mechanical Engineering."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.52925866666664,
+        1627.2959999999998,
+        1563.096079719298,
+        1693.2959999999998
+      ],
+      "text": "Edgar Altenburg, M.A., Ph.D. (Columbia), of Elibazeth, New Jersey; Assistant in Biology at Columbia University; Instructor in Biology."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.52925866666664,
+        1699.632,
+        1563.096079719298,
+        1767.48
+      ],
+      "text": "John Emil Anderson, Ph.B., J.D. (Chicago), of Chicago, Illinois; lately of the Department of Athletics at Knox College; Acting Director of Athletics."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.52925866666664,
+        1773.816,
+        1567.388615859649,
+        1874.928
+      ],
+      "text": "Philip Hechman Arbuckle, Ph.B. (Chicago, of Georgetown, Texas; Director of Athletics in Southwestern University; Instructor In Physical Education at the Rice Institute; Assistant Professor of Physical Education and Director of Athletics."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.52925866666664,
+        1883.112,
+        1567.388615859649,
+        1980.0
+      ],
+      "text": "Neil Cole Arvin, Ph.D.(Harvard), of Cambridge, Massachusetts; formerly Instructor in French at Ohio Wesleyan University; InstructorinFrenchat HarvardUniversity; Instructorin French."
+    }
+  ],
+  "raw_text": "<x_0.3105><y_0.2102># THE RICE INSTITUTE<x_0.7002><y_0.2336><class_Title>\n\n<x_0.3555><y_0.2883>EDGAR ODELL LOVETT, _President_<x_0.6533><y_0.3031><class_Text>\n\n<x_0.3242><y_0.3578>## THE BOARD OF TRUSTEES<x_0.6885><y_0.3758><class_Section-header>\n\n<x_0.3438><y_0.3852>JAMES ADDISON BAKER, _Chairman_ WILLIAM MARSH RICE, JR., _Vice Chairman_ BENJAMIN BOTTS RICE, _Secretary-Treasurer_ CESAR MAURICE LOMBARDI EDGAR ODELL LOVVETT JOHN THADDEUS SCOTT<x_0.6729><y_0.4914><class_Text>\n\n<x_0.4043><y_0.5461>### THE FACULTY<x_0.6074><y_0.5625><class_Section-header>\n\n<x_0.2139><y_0.575>Arthur Hildeman Aagaard, B.Sc. in M.E. (Illinois), of Madison, Wisconsin; Instructor in Steam and Gas Engineering at the University of Wisconsin; Instructor In Mechanical Engineering.<x_0.8008><y_0.6141><class_Text>\n\n<x_0.2148><y_0.6164>Edgar Altenburg, M.A., Ph.D. (Columbia), of Elibazeth, New Jersey; Assistant in Biology at Columbia University; Instructor in Biology.<x_0.7998><y_0.6414><class_Text>\n\n<x_0.2148><y_0.6438>John Emil Anderson, Ph.B., J.D. (Chicago), of Chicago, Illinois; lately of the Department of Athletics at Knox College; Acting Director of Athletics.<x_0.7998><y_0.6695><class_Text>\n\n<x_0.2148><y_0.6719>Philip Hechman Arbuckle, Ph.B. (Chicago, of Georgetown, Texas; Director of Athletics in Southwestern University; Instructor In Physical Education at the Rice Institute; Assistant Professor of Physical Education and Director of Athletics.<x_0.8018><y_0.7102><class_Text>\n\n<x_0.2148><y_0.7133>Neil Cole Arvin, Ph.D.(Harvard), of Cambridge, Massachusetts; formerly Instructor in French at Ohio Wesleyan University; InstructorinFrenchat HarvardUniversity; Instructorin French.<x_0.8018><y_0.75><class_Text>",
+  "elapsed_sec": 11.824501514434814,
+  "image_size": [
+    1838,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 28,
+  "render_size": [
+    1838,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        38.569020042643906,
+        0.0,
+        1518.383260838664,
+        33.839999999999996
+      ],
+      "text": "SOUTH TEXAS COMMERCIAL NATIONAL BANK, Houston's Bank of Service"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        -1.4101469793887649,
+        67.44,
+        1647.8767579246623,
+        2362.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0967><y_0.0>SOUTH TEXAS COMMERCIAL NATIONAL BANK, Houston's Bank of Service<x_0.8555><y_0.0141><class_Caption>\n\n<x_0.0762><y_0.0281><x_0.9219><y_0.9844><class_Picture>",
+  "elapsed_sec": 3.3163082003593445,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 411,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

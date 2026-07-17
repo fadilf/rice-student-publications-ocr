@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.68883923240935,
+        208.07999999999998,
+        1438.4249267945984,
+        1085.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        455.5224790334044,
+        1222.56,
+        1274.607852167733,
+        1329.36
+      ],
+      "text": "Sylvan Beach Park"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        497.4518493248045,
+        1404.48,
+        1228.7780753375976,
+        1456.8
+      ],
+      "text": "Eat - Swim - Dance"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        501.3522558635395,
+        1539.36,
+        1227.022892395167,
+        1610.64
+      ],
+      "text": "Port Houston’s Playground"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.37339246624026,
+        1771.9199999999998,
+        1407.8067354655295,
+        1860.0
+      ],
+      "text": "25 Years of Dependable Service"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        638.451545700071,
+        1931.28,
+        1097.3343749822318,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        686.0365054726368,
+        2103.84,
+        1044.0938257285002,
+        2143.2
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        244.120444633973,
+        2270.6400000000003,
+        314.7178029850746,
+        2304.48
+      ],
+      "text": "[98]"
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.0867><x_0.8145><y_0.4523><class_Picture>\n\n<x_0.3105><y_0.5094>Sylvan Beach Park<x_0.7305><y_0.5539><class_Title>\n\n<x_0.332><y_0.5852>Eat - Swim - Dance<x_0.707><y_0.607><class_Text>\n\n<x_0.334><y_0.6414>Port Houston’s Playground<x_0.7061><y_0.6711><class_Text>\n\n<x_0.2412><y_0.7383>25 Years of Dependable Service<x_0.7988><y_0.775><class_Text>\n\n<x_0.4043><y_0.8047><x_0.6396><y_0.8594><class_Picture>\n\n<x_0.4287><y_0.8766>HOUSTON, TEXAS<x_0.6123><y_0.893><class_Caption>\n\n<x_0.2021><y_0.9461>[98]<x_0.2383><y_0.9602><class_Page-footer>",
+  "elapsed_sec": 2.691318094730377,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 434,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        724.2042523943662,
+        158.752,
+        1218.0478129577466,
+        213.686
+      ],
+      "text": "CHAPPANILE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        581.9536969014083,
+        678.8100000000001,
+        1245.0026208450704,
+        724.0640000000001
+      ],
+      "text": "THE FRESHMEN CLASS OFFICERS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        739.5507853521126,
+        799.8100000000001,
+        1091.1437904225354,
+        830.0600000000001
+      ],
+      "text": "THE SECOND TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        393.66354253521126,
+        873.378,
+        1438.9985374647888,
+        1149.5
+      ],
+      "text": "GEORGE HERBERT MURRAY of Newport, Tennessee.....President<br>\nMISS MARGIE THIEL of Houston, Texas.....Vice President<br>\nEDWARD W. HERTING of Hartford, Connecticut.....Treasurer<br>\nDance Committee"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        435.96488338028166,
+        1189.188,
+        1377.4156552112677,
+        1234.684
+      ],
+      "text": "CHARLES CUMMING, HOWARD HAMBLETON, RODERICK KITCHELL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        749.1915560563381,
+        1389.564,
+        1072.0589994366196,
+        1419.814
+      ],
+      "text": "THE THIRD TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        389.92528450704225,
+        1463.374,
+        1433.2927752112676,
+        1667.622
+      ],
+      "text": "GEORGE HERBERT MURNAY of Newport, Tennessee....President<br> \nMISS MATILDA HOOD of Birmingham, Alabama.....Vice President<sub>EDWARD W.</sub> HERTING of Hartord, Connecticut.....Treasurerer"
+    }
+  ],
+  "raw_text": "<x_0.4414><y_0.0656>CHAPPANILE<x_0.6924><y_0.0883><class_Title>\n\n<x_0.3691><y_0.2805>THE FRESHMEN CLASS OFFICERS<x_0.7061><y_0.2992><class_Section-header>\n\n<x_0.4492><y_0.3305>THE SECOND TERM<x_0.6279><y_0.343><class_Section-header>\n\n<x_0.2734><y_0.3609>GEORGE HERBERT MURRAY of Newport, Tennessee.....President<br>\nMISS MARGIE THIEL of Houston, Texas.....Vice President<br>\nEDWARD W. HERTING of Hartford, Connecticut.....Treasurer<br>\nDance Committee<x_0.8047><y_0.475><class_Text>\n\n<x_0.2949><y_0.4914>CHARLES CUMMING, HOWARD HAMBLETON, RODERICK KITCHELL<x_0.7734><y_0.5102><class_Text>\n\n<x_0.4541><y_0.5742>THE THIRD TERM<x_0.6182><y_0.5867><class_Section-header>\n\n<x_0.2715><y_0.6047>GEORGE HERBERT MURNAY of Newport, Tennessee....President<br> \nMISS MATILDA HOOD of Birmingham, Alabama.....Vice President<sub>EDWARD W.</sub> HERTING of Hartord, Connecticut.....Treasurerer<x_0.8018><y_0.6891><class_Text>",
+  "elapsed_sec": 5.864878177642822,
+  "image_size": [
+    1679,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.69",
+  "page": 114,
+  "render_size": [
+    1679,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.69",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

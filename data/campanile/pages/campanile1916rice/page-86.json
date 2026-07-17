@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        125.20119805690489,
+        121.92,
+        1624.0673854267868,
+        292.56
+      ],
+      "text": "HATHE CAMPANLE 8001"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        321.2142778625954,
+        504.48,
+        1439.3665032616238,
+        555.12
+      ],
+      "text": "YOUNG MEN'S CHRISTIAN ASSOCIATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        126.95653907009023,
+        885.12,
+        1629.7234842470507,
+        1805.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        290.7883669673837,
+        1828.0800000000002,
+        1473.693171963914,
+        1904.8799999999999
+      ],
+      "text": "TOP: SUDANO, WILBER, HATHORN, BULBROOK, VERNOR, WOOTEN, ROTHROCK, WATTS, POUND MIDDLE: CAIN, WOODRUFF, McDONALD, ROLFE, KALB, TRAYLOR, HARGROVE LOWER: BROOKS, SPILLER, LOKEY, SANDERS, TEAL, KNAPP, HART"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        136.51339569743232,
+        2116.8,
+        1627.9681432338652,
+        2340.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1309><y_0.0508>HATHE CAMPANLE 8001<x_0.8994><y_0.1219><class_Caption>\n\n<x_0.2314><y_0.2102>YOUNG MEN'S CHRISTIAN ASSOCIATION<x_0.8047><y_0.2313><class_Title>\n\n<x_0.1318><y_0.3688><x_0.9023><y_0.7523><class_Picture>\n\n<x_0.2158><y_0.7617>TOP: SUDANO, WILBER, HATHORN, BULBROOK, VERNOR, WOOTEN, ROTHROCK, WATTS, POUND MIDDLE: CAIN, WOODRUFF, McDONALD, ROLFE, KALB, TRAYLOR, HARGROVE LOWER: BROOKS, SPILLER, LOKEY, SANDERS, TEAL, KNAPP, HART<x_0.8223><y_0.7937><class_Caption>\n\n<x_0.1367><y_0.882><x_0.9014><y_0.975><class_Picture>",
+  "elapsed_sec": 2.0770175755023956,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 86,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        430.94991783937456,
+        108.72,
+        924.1563246624022,
+        157.44000000000003
+      ],
+      "text": "# Campaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        74.64778052594173,
+        245.52,
+        1265.0518561478323,
+        2075.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        170.01272039800992,
+        2114.88,
+        1179.2429122956644,
+        2148.72
+      ],
+      "text": "Top-Scene from _Double Demon;_ Center--_Last Masks, Double Demon_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        484.1904670931059,
+        2154.48,
+        861.3597793887704,
+        2180.64
+      ],
+      "text": "Bottom--Pan in Pimblico"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1346.960393461265,
+        110.64,
+        1529.694439800995,
+        2240.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.0453># Campaile<x_0.5508><y_0.0656><class_Title>\n\n<x_0.1152><y_0.1023><x_0.7256><y_0.8648><class_Picture>\n\n<x_0.1641><y_0.8812>Top-Scene from _Double Demon;_ Center--_Last Masks, Double Demon_<x_0.6816><y_0.8953><class_Caption>\n\n<x_0.3252><y_0.8977>Bottom--Pan in Pimblico<x_0.5186><y_0.9086><class_Caption>\n\n<x_0.7676><y_0.0461><x_0.8613><y_0.9336><class_Picture>",
+  "elapsed_sec": 3.6424781680107117,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 199,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

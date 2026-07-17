@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        285.32045845272205,
+        837.562,
+        1452.9871633237824,
+        896.1260000000001
+      ],
+      "text": "THE RICEONIAN LITERARY AND DEBATING SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.3536962750716,
+        939.6859999999999,
+        1451.2170773638968,
+        1535.2479999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        275.68332378223494,
+        1563.5620000000001,
+        1441.5799426934097,
+        1612.6879999999999
+      ],
+      "text": "TOP ROW: WEST, BRADLEY, KRAUSE, HAMILTON, HANNA, MILLER, RUDD, GERHARDT, GANGLER, GRAY, TAYLOR, MERRICK BOTTOM ROW: EGGERS, WHITAKER, MARKHAM, BULBROOK, NILAND, RILEY, FERNANDEZ"
+    }
+  ],
+  "raw_text": "<x_0.2256><y_0.3461>THE RICEONIAN LITERARY AND DEBATING SOCIETY<x_0.8193><y_0.3703><class_Section-header>\n\n<x_0.2246><y_0.3883><x_0.8184><y_0.6344><class_Picture>\n\n<x_0.2207><y_0.6461>TOP ROW: WEST, BRADLEY, KRAUSE, HAMILTON, HANNA, MILLER, RUDD, GERHARDT, GANGLER, GRAY, TAYLOR, MERRICK BOTTOM ROW: EGGERS, WHITAKER, MARKHAM, BULBROOK, NILAND, RILEY, FERNANDEZ<x_0.8135><y_0.6664><class_Text>",
+  "elapsed_sec": 2.564136266708374,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.67",
+  "page": 86,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.66",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

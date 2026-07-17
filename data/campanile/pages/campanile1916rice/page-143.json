@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        300.4923417475728,
+        5.52,
+        1476.1712321775315,
+        103.19999999999999
+      ],
+      "text": "THE LAMPANIE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        285.27193453536756,
+        208.07999999999998,
+        1497.2456421636612,
+        1106.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        365.27663911234396,
+        1130.64,
+        1409.6307339805826,
+        1205.52
+      ],
+      "text": "TOP: CAIN, FENDLEY, KALB, COLSTON, BROWN, ARBUCKLE (COACH) MIDDLE: \"JACK\" (RUBBER), ROTHROCK (P. K.), STEVENS, HARGROVE, WHITE, CARR BOTTOM: MACLAINE, ROTHROCK  (E. S.), WATER (CAPTAIN), SPILLER, CLARK"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        468.1119545076283,
+        1271.28,
+        1312.4542879334256,
+        1323.84
+      ],
+      "text": "REVIEW OF THE SEASON 1915"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        275.71039667128986,
+        1366.8,
+        1502.9045115117892,
+        1715.52
+      ],
+      "text": "HE track team of 1915 was only the second in the history of Rice Institute, but splendid work was done in spite of many difficulties. The team suffered from the old handicap of Rice athletics, lack of sufficient material. There were some good men left over from the 1913 team, a few likely looking freshmen, but there were not enough men out to make a well balanced track team. In a half-dozen events we had men that were good for points in any meet they entered, but in other events we had no entries at all."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        277.66173092926493,
+        1740.0,
+        1504.8558457697643,
+        2128.08
+      ],
+      "text": "It was realized that this would put the Institute at a big disadvantage in a dual meet, in addition to the danger that some of the men, forced to compete in too many events, might suffer permanent injury. For this reason no dual meet was attempted, but a very strong schedule of intercollegiate competition was arranged. The first meet of the season was the Triangular affair between A. & M., Texas, and Rice, at College Station. This was to be followed by the annual T. I. A. A. meet at Waxahachie, and finally by the first big meet of the newly formed S. W. I. C. at Austin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.3692660194175,
+        2152.56,
+        1500.9531772538141,
+        2236.8
+      ],
+      "text": "The Triangular meet at A. & M came early in April, and, although the men had trained faithfully they were hardly in shape to do their best."
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.0023>THE LAMPANIE<x_0.8232><y_0.043><class_Title>\n\n<x_0.2129><y_0.0867><x_0.834><y_0.4609><class_Picture>\n\n<x_0.2539><y_0.4711>TOP: CAIN, FENDLEY, KALB, COLSTON, BROWN, ARBUCKLE (COACH) MIDDLE: \"JACK\" (RUBBER), ROTHROCK (P. K.), STEVENS, HARGROVE, WHITE, CARR BOTTOM: MACLAINE, ROTHROCK  (E. S.), WATER (CAPTAIN), SPILLER, CLARK<x_0.7891><y_0.5023><class_Caption>\n\n<x_0.3066><y_0.5297>REVIEW OF THE SEASON 1915<x_0.7393><y_0.5516><class_Section-header>\n\n<x_0.208><y_0.5695>HE track team of 1915 was only the second in the history of Rice Institute, but splendid work was done in spite of many difficulties. The team suffered from the old handicap of Rice athletics, lack of sufficient material. There were some good men left over from the 1913 team, a few likely looking freshmen, but there were not enough men out to make a well balanced track team. In a half-dozen events we had men that were good for points in any meet they entered, but in other events we had no entries at all.<x_0.8369><y_0.7148><class_Text>\n\n<x_0.209><y_0.725>It was realized that this would put the Institute at a big disadvantage in a dual meet, in addition to the danger that some of the men, forced to compete in too many events, might suffer permanent injury. For this reason no dual meet was attempted, but a very strong schedule of intercollegiate competition was arranged. The first meet of the season was the Triangular affair between A. & M., Texas, and Rice, at College Station. This was to be followed by the annual T. I. A. A. meet at Waxahachie, and finally by the first big meet of the newly formed S. W. I. C. at Austin.<x_0.8379><y_0.8867><class_Text>\n\n<x_0.2109><y_0.8969>The Triangular meet at A. & M came early in April, and, although the men had trained faithfully they were hardly in shape to do their best.<x_0.8359><y_0.932><class_Text>",
+  "elapsed_sec": 2.429466962814331,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.61067997148965,
+        234.48,
+        1427.1218018531717,
+        581.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        642.03165787598,
+        620.64,
+        1019.3587797576622,
+        665.52
+      ],
+      "text": "Rice 7, A. & M. 6"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        688.08,
+        1430.8287384176763,
+        1177.44
+      ],
+      "text": "We accomplished the impossible, we beat A. and M. 7 to 6. Our victory over Southwestern the week before showed that our old team had the \"guts\" but hardly anyone was looking for a victory over the Aggies, at least so the papers said. But down in our hearts, despite all unfavorable comment, and early season reverses, we knew that the Aggies were taking their lives in their hands when they entered that game on November 17th. They realized this afterward, too, no doubt, when over half the squad was carried from the field, some in ambulances, while others only needed wheel chairs. Sport writers predicted before the game, that the Aggies should not have much opposition with us, and would probably win by a comfortable margin especially if Dona X would use some of his first string men and uncover some good plays, which they all agreed he was unlikely to do, regarding it as unnecessary."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1186.8,
+        1430.8287384176763,
+        1453.2
+      ],
+      "text": "All the week preceding the contest, slimes were made to parade the cloisters bearing signs \"Beat A. and M.,\" and \"Fight 'em Owls,\" both on their backs and their faces. At every turn one was confronted by the blazing slogan, in town, at Eagle Street, in the Cloisters, and on every available square inch of the dormitories. The pre-game propaganda spread around was wonderful, and, undoubtedly, had a large share in the victory. That was the spirit, everybody was aroused to a white-hot heat."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.17067426942262,
+        1464.48,
+        1430.8287384176763,
+        1578.72
+      ],
+      "text": "The Aggies entered the fray cockily, aware of their own importance, but they left it knowing that they had been through the damndest sixty minutes of football that had ever happened. To see our fighting little team stack up against"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        1614.48,
+        1434.7307769066288,
+        2088.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.0977><x_0.8096><y_0.2422><class_Picture>\n\n<x_0.4072><y_0.2586>Rice 7, A. & M. 6<x_0.6006><y_0.2773><class_Title>\n\n<x_0.1973><y_0.2867>We accomplished the impossible, we beat A. and M. 7 to 6. Our victory over Southwestern the week before showed that our old team had the \"guts\" but hardly anyone was looking for a victory over the Aggies, at least so the papers said. But down in our hearts, despite all unfavorable comment, and early season reverses, we knew that the Aggies were taking their lives in their hands when they entered that game on November 17th. They realized this afterward, too, no doubt, when over half the squad was carried from the field, some in ambulances, while others only needed wheel chairs. Sport writers predicted before the game, that the Aggies should not have much opposition with us, and would probably win by a comfortable margin especially if Dona X would use some of his first string men and uncover some good plays, which they all agreed he was unlikely to do, regarding it as unnecessary.<x_0.8115><y_0.4906><class_Text>\n\n<x_0.1982><y_0.4945>All the week preceding the contest, slimes were made to parade the cloisters bearing signs \"Beat A. and M.,\" and \"Fight 'em Owls,\" both on their backs and their faces. At every turn one was confronted by the blazing slogan, in town, at Eagle Street, in the Cloisters, and on every available square inch of the dormitories. The pre-game propaganda spread around was wonderful, and, undoubtedly, had a large share in the victory. That was the spirit, everybody was aroused to a white-hot heat.<x_0.8115><y_0.6055><class_Text>\n\n<x_0.2002><y_0.6102>The Aggies entered the fray cockily, aware of their own importance, but they left it knowing that they had been through the damndest sixty minutes of football that had ever happened. To see our fighting little team stack up against<x_0.8115><y_0.6578><class_Text>\n\n<x_0.1992><y_0.6727><x_0.8135><y_0.8703><class_Picture>",
+  "elapsed_sec": 1.7791071236133575,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 238,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

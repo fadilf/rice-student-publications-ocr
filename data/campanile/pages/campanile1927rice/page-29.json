@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        612.1368033012379,
+        1981.9199999999998,
+        1027.1196346629986,
+        2028.72
+      ],
+      "text": "_Corner of Academic Court_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        183.50322090784047,
+        234.48,
+        1448.147798624484,
+        1921.9199999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.377><y_0.8258>_Corner of Academic Court_<x_0.5898><y_0.8453><class_Caption>\n\n<x_0.1572><y_0.0977><x_0.8057><y_0.8008><class_Picture>",
+  "elapsed_sec": 0.7460809648036957,
+  "image_size": [
+    1704,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 29,
+  "render_size": [
+    1704,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.646843697479,
+        260.64,
+        1362.7016470588235,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.5396840336134,
+        855.12,
+        655.9791731092437,
+        916.8000000000001
+      ],
+      "text": "Lloyd Bird Quinby Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        890.2528941176471,
+        856.8,
+        1208.4048000000003,
+        918.7199999999999
+      ],
+      "text": "Mercedes Emma Romero Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        376.0601142857142,
+        980.6400000000001,
+        688.3600537815126,
+        1040.6399999999999
+      ],
+      "text": "Guy Stockton Rall, Jr. Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        840.9013109243697,
+        978.72,
+        1254.2452033613445,
+        1042.56
+      ],
+      "text": "Minnie Elizabeth Scarborough Lufkin, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        396.93212773109235,
+        1104.48,
+        669.4386957983194,
+        1164.48
+      ],
+      "text": "Robert Hillyer Ray Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        915.0262184873951,
+        1102.56,
+        1181.8758857142855,
+        1166.16
+      ],
+      "text": "Jeremiah Schmidt New Braunfels, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.61832605042014,
+        1228.0800000000002,
+        680.7524974789917,
+        1288.08
+      ],
+      "text": "George Plunkett Red Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        863.723979831933,
+        1226.16,
+        1233.1781243697478,
+        1290.0
+      ],
+      "text": "Mildred Sophie Schweikart Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        406.4903394957983,
+        1351.92,
+        661.8311394957984,
+        1411.92
+      ],
+      "text": "Max Moss Rosench Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        911.3199731092437,
+        1350.0,
+        1187.532786554622,
+        1410.0
+      ],
+      "text": "Minnie Kate Sewell Mexia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        427.3623529411764,
+        1475.52,
+        642.7147159663865,
+        1535.52
+      ],
+      "text": "Eleanor Rogers Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        894.1542050420168,
+        1473.84,
+        1206.6492100840335,
+        1533.84
+      ],
+      "text": "Harry Austine Shaffer Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        212.2050554621849,
+        1595.52,
+        1364.652302521008,
+        2120.6400000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1086><x_0.7695><y_0.3211><class_Picture>\n\n<x_0.2783><y_0.3563>Lloyd Bird Quinby Houston, Texas<x_0.4072><y_0.382><class_Caption>\n\n<x_0.5273><y_0.357>Mercedes Emma Romero Houston, Texas<x_0.6904><y_0.3828><class_Caption>\n\n<x_0.2637><y_0.4086>Guy Stockton Rall, Jr. Houston, Texas<x_0.4238><y_0.4336><class_Caption>\n\n<x_0.502><y_0.4078>Minnie Elizabeth Scarborough Lufkin, Texas<x_0.7139><y_0.4344><class_Caption>\n\n<x_0.2744><y_0.4602>Robert Hillyer Ray Houston, Texas<x_0.4141><y_0.4852><class_Caption>\n\n<x_0.54><y_0.4594>Jeremiah Schmidt New Braunfels, Texas<x_0.6768><y_0.4859><class_Caption>\n\n<x_0.2686><y_0.5117>George Plunkett Red Houston, Texas<x_0.4199><y_0.5367><class_Caption>\n\n<x_0.5137><y_0.5109>Mildred Sophie Schweikart Houston, Texas<x_0.7031><y_0.5375><class_Caption>\n\n<x_0.2793><y_0.5633>Max Moss Rosench Houston, Texas<x_0.4102><y_0.5883><class_Caption>\n\n<x_0.5381><y_0.5625>Minnie Kate Sewell Mexia, Texas<x_0.6797><y_0.5875><class_Caption>\n\n<x_0.29><y_0.6148>Eleanor Rogers Houston, Texas<x_0.4004><y_0.6398><class_Caption>\n\n<x_0.5293><y_0.6141>Harry Austine Shaffer Houston, Texas<x_0.6895><y_0.6391><class_Caption>\n\n<x_0.1797><y_0.6648><x_0.7705><y_0.8836><class_Picture>",
+  "elapsed_sec": 1.1682294309139252,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 87,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        322.1582561797753,
+        378.71999999999997,
+        1282.0920449438204,
+        1768.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        529.8643685393258,
+        1923.84,
+        1040.2558202247192,
+        2017.44
+      ],
+      "text": "Malilda Hood"
+    }
+  ],
+  "raw_text": "<x_0.2373><y_0.1578><x_0.7295><y_0.7367><class_Picture>\n\n<x_0.3438><y_0.8016>Malilda Hood<x_0.6055><y_0.8406><class_Caption>",
+  "elapsed_sec": 0.8142364621162415,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 239,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

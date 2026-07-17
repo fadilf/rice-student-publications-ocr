@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.9073725947522,
+        365.52,
+        859.191435568513,
+        2107.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1089.7083148688046,
+        570.0,
+        1367.810742857143,
+        614.88
+      ],
+      "text": "OLAN ROBERT HYNDMAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        937.3955545189506,
+        811.92,
+        1148.8002052478132,
+        856.8
+      ],
+      "text": "GAYLORD JOHNSON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1095.3639743440233,
+        1033.2,
+        1379.1220618075804,
+        1078.08
+      ],
+      "text": "LOLA TAYLOR KENNERLY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        941.1009865889213,
+        1274.88,
+        1194.4355265306124,
+        1320.0
+      ],
+      "text": "DANIEL LE ROY JONES Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1097.314201749271,
+        1496.1599999999999,
+        1293.5070787172012,
+        1543.2
+      ],
+      "text": "WILLIAM LIPSITZ Waco, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1523><x_0.5283><y_0.8781><class_Picture>\n\n<x_0.6465><y_0.2375>OLAN ROBERT HYNDMAN Houston, Texas<x_0.7891><y_0.2562><class_Text>\n\n<x_0.5684><y_0.3383>GAYLORD JOHNSON Houston, Texas<x_0.6768><y_0.357><class_Text>\n\n<x_0.6494><y_0.4305>LOLA TAYLOR KENNERLY Houston, Texas<x_0.7949><y_0.4492><class_Text>\n\n<x_0.5703><y_0.5312>DANIEL LE ROY JONES Houston, Texas<x_0.7002><y_0.55><class_Text>\n\n<x_0.6504><y_0.6234>WILLIAM LIPSITZ Waco, Texas<x_0.751><y_0.643><class_Text>",
+  "elapsed_sec": 0.9261249005794525,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 78,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

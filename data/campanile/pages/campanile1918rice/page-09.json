@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        250.94072873051223,
+        230.64000000000001,
+        1355.7596436525612,
+        553.2
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        647.3023168522643,
+        616.8000000000001,
+        959.5931153674833,
+        658.08
+      ],
+      "text": "A RECORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        496.71612293986647,
+        693.84,
+        1113.8854461766891,
+        735.12
+      ],
+      "text": "OF THE LIFE AT THE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        294.82919198218264,
+        804.48,
+        1314.0168386043058,
+        896.16
+      ],
+      "text": "WILLIAM MARSH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        294.82919198218264,
+        956.16,
+        1315.7723771343724,
+        1048.08
+      ],
+      "text": "RICE INSTITUTE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        515.8319869339273,
+        1192.56,
+        1087.1622485523387,
+        1786.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.9279952487008,
+        1910.64,
+        1089.1128469190796,
+        1970.64
+      ],
+      "text": "PUBLISHED BY THE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.9279952487008,
+        2011.92,
+        1317.7229755011135,
+        2088.72
+      ],
+      "text": "SENIOR CLASS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        403.47752100965107,
+        2133.84,
+        740.5409187824797,
+        2173.2
+      ],
+      "text": "VOLUME III"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        910.0479168522643,
+        2131.92,
+        1201.4673128433556,
+        2174.88
+      ],
+      "text": "JUNE 1918"
+    }
+  ],
+  "raw_text": "<x_0.2236><y_0.0961>THE CAMPANILE<x_0.79><y_0.2305><class_Title>\n\n<x_0.4268><y_0.257>A RECORD<x_0.5869><y_0.2742><class_Text>\n\n<x_0.3496><y_0.2891>OF THE LIFE AT THE<x_0.666><y_0.3063><class_Text>\n\n<x_0.2461><y_0.3352>WILLIAM MARSH<x_0.7686><y_0.3734><class_Text>\n\n<x_0.2461><y_0.3984>RICE INSTITUTE<x_0.7695><y_0.4367><class_Text>\n\n<x_0.3594><y_0.4969><x_0.6523><y_0.7445><class_Picture>\n\n<x_0.2441><y_0.7961>PUBLISHED BY THE<x_0.6533><y_0.8211><class_Text>\n\n<x_0.2441><y_0.8383>SENIOR CLASS<x_0.7705><y_0.8703><class_Text>\n\n<x_0.3018><y_0.8891>VOLUME III<x_0.4746><y_0.9055><class_Text>\n\n<x_0.5615><y_0.8883>JUNE 1918<x_0.7109><y_0.9062><class_Text>",
+  "elapsed_sec": 1.4503569304943085,
+  "image_size": [
+    1579,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 9,
+  "render_size": [
+    1579,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

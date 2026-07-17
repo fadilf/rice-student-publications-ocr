@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        220.03766507177033,
+        298.08,
+        711.3993492822966,
+        699.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.8109473684211,
+        718.08,
+        555.1545263157894,
+        733.1999999999999
+      ],
+      "text": "L. DA CAMARA"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        938.0616267942585,
+        313.2,
+        1370.5145263157895,
+        701.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1090.4052057416268,
+        720.0,
+        1227.728995215311,
+        735.12
+      ],
+      "text": "UNDERWOOD"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        599.0435215311005,
+        823.2,
+        997.1654736842107,
+        853.1999999999999
+      ],
+      "text": "_Southern Methodist University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        212.23517703349285,
+        879.36,
+        1385.7293779904305,
+        991.92
+      ],
+      "text": "In two games with the S. M. U. Mustangs, Rice secured an even break. The Owls won the first game which was played at Houston and lost the final contest of the season to the Mustangs at Dallas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        214.1857990430622,
+        997.44,
+        1387.6799999999998,
+        1149.36
+      ],
+      "text": "The first game was the last of the season played on Rice Field. It was a loose affair wherein both teams secured many hits. The starting pitchers were forced to give way before the heavy bombardment of the opposing batsmen. Five three-base hits were made in the course of the game."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        212.23517703349285,
+        1155.1200000000001,
+        1385.7293779904305,
+        1304.8799999999999
+      ],
+      "text": "The game played at Dallas was undoubtedly the prettiest battle witnessed in the Conference during the 1926 season. Woolridge, S.M. U. hurler, and Grandpa Wood, pride of the Rice pitching staff, engaged in a pitchers' battle which went 15 innings before S. M. U, scored the winning run."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.47961722488043,
+        1501.92,
+        1383.7787559808612,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        684.6758277511963,
+        2077.44,
+        915.2393492822965,
+        2092.56
+      ],
+      "text": "TOLLE OUT AT PLATE"
+    }
+  ],
+  "raw_text": "<x_0.1729><y_0.1242><x_0.4248><y_0.2914><class_Picture>\n\n<x_0.2666><y_0.2992>L. DA CAMARA<x_0.3447><y_0.3055><class_Caption>\n\n<x_0.541><y_0.1305><x_0.7627><y_0.2922><class_Picture>\n\n<x_0.6191><y_0.3>UNDERWOOD<x_0.6895><y_0.3063><class_Caption>\n\n<x_0.3672><y_0.343>_Southern Methodist University_<x_0.5713><y_0.3555><class_Section-header>\n\n<x_0.1689><y_0.3664>In two games with the S. M. U. Mustangs, Rice secured an even break. The Owls won the first game which was played at Houston and lost the final contest of the season to the Mustangs at Dallas.<x_0.7705><y_0.4133><class_Text>\n\n<x_0.1699><y_0.4156>The first game was the last of the season played on Rice Field. It was a loose affair wherein both teams secured many hits. The starting pitchers were forced to give way before the heavy bombardment of the opposing batsmen. Five three-base hits were made in the course of the game.<x_0.7715><y_0.4789><class_Text>\n\n<x_0.1689><y_0.4813>The game played at Dallas was undoubtedly the prettiest battle witnessed in the Conference during the 1926 season. Woolridge, S.M. U. hurler, and Grandpa Wood, pride of the Rice pitching staff, engaged in a pitchers' battle which went 15 innings before S. M. U, scored the winning run.<x_0.7705><y_0.5437><class_Text>\n\n<x_0.168><y_0.6258><x_0.7695><y_0.8562><class_Picture>\n\n<x_0.4111><y_0.8656>TOLLE OUT AT PLATE<x_0.5293><y_0.8719><class_Caption>",
+  "elapsed_sec": 1.1902114152908325,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 257,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

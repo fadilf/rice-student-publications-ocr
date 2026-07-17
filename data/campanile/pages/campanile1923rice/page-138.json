@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        457.16027327823684,
+        688.8168,
+        1410.865141597796,
+        775.7665999999999
+      ],
+      "text": "_Historic Spots Around the Campus_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        336.0767691460055,
+        809.9168,
+        1524.270179614325,
+        1252.6584
+      ],
+      "text": "Dim history explains much. For a long time we had wondered what it was that many of the dancers and some of the dances at the Autry House re- minded us of, and now we know. Cows! The atmosphere at those dances is redolent with the reminders of cows; and no wonder. The place where the Autry House now stands was once occupied by an immense cow-barn. The spot where the Joy Spreaders Band and Arthur Field Heard now operate once resounded to the melodious lowing of kine. The spot where now, when we ask for a malted milk, we are told that there is no milk, once knew shelf on shelf filled with huge pails of the foaming fluid. The spot where we now call for potatoes, beans, and a bun, was once the spot where great armfuls of fragrant hay were tossed out to eager cattle. But let us turn to more pleasant subjects."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        330.1702567493113,
+        1264.0418,
+        1520.3325046831958,
+        1704.8457999999998
+      ],
+      "text": "Let us talk of eating. We had long known what the Messhall reminded us of, and we are glad that history now confirms us in our opinion. The site of the Messhall was once the site of a two acre hog-pen. Can any university boast of possessing a happier tradition? It is good to believe that before the day of the hog-pen, the spot was the favorite pasture ground of cattle, that before the cattle came, it was a place dedicated by the Indians to special feast days, that before the Indians, it was the camping grounds of cannibalistic Mound Builders, that before the Mound Builders, it was the favorite feeding swamp of the Mammoth —and so on, clear back to the beginning of things. And it is good to think that now, in harmony with age-old tradition, it is, to all appearances, dedicated to voracity, gluttony, and capacity forever, and ever, and ever."
+    }
+  ],
+  "raw_text": "<x_0.2959><y_0.2844>_Historic Spots Around the Campus_<x_0.7803><y_0.3203><class_Title>\n\n<x_0.2344><y_0.3344>Dim history explains much. For a long time we had wondered what it was that many of the dancers and some of the dances at the Autry House re- minded us of, and now we know. Cows! The atmosphere at those dances is redolent with the reminders of cows; and no wonder. The place where the Autry House now stands was once occupied by an immense cow-barn. The spot where the Joy Spreaders Band and Arthur Field Heard now operate once resounded to the melodious lowing of kine. The spot where now, when we ask for a malted milk, we are told that there is no milk, once knew shelf on shelf filled with huge pails of the foaming fluid. The spot where we now call for potatoes, beans, and a bun, was once the spot where great armfuls of fragrant hay were tossed out to eager cattle. But let us turn to more pleasant subjects.<x_0.8379><y_0.5172><class_Text>\n\n<x_0.2314><y_0.5219>Let us talk of eating. We had long known what the Messhall reminded us of, and we are glad that history now confirms us in our opinion. The site of the Messhall was once the site of a two acre hog-pen. Can any university boast of possessing a happier tradition? It is good to believe that before the day of the hog-pen, the spot was the favorite pasture ground of cattle, that before the cattle came, it was a place dedicated by the Indians to special feast days, that before the Indians, it was the camping grounds of cannibalistic Mound Builders, that before the Mound Builders, it was the favorite feeding swamp of the Mammoth —and so on, clear back to the beginning of things. And it is good to think that now, in harmony with age-old tradition, it is, to all appearances, dedicated to voracity, gluttony, and capacity forever, and ever, and ever.<x_0.8359><y_0.7039><class_Text>",
+  "elapsed_sec": 8.571560382843018,
+  "image_size": [
+    1718,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 138,
+  "render_size": [
+    1718,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.70",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

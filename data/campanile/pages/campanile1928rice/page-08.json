@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        460.9875428571429,
+        513.84,
+        1263.18,
+        630.0
+      ],
+      "text": "# Order of Books"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        657.2437714285714,
+        922.5600000000001,
+        1072.581257142857,
+        969.3599999999999
+      ],
+      "text": "UNIVERSITY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        674.4113142857143,
+        1050.0,
+        1049.7562285714287,
+        1094.8799999999999
+      ],
+      "text": "SALYPORT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        729.6205714285713,
+        1177.44,
+        1003.9110857142856,
+        1220.64
+      ],
+      "text": "CAMPUS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        655.2929142857142,
+        1303.2,
+        1076.4829714285713,
+        1348.08
+      ],
+      "text": "VANITY FAIR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        735.4731428571429,
+        1428.72,
+        998.2536,
+        1473.84
+      ],
+      "text": "SPORTS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        704.8446857142858,
+        1554.48,
+        1032.5886857142857,
+        1601.28
+      ],
+      "text": "THE RACK"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1.9508571428571446,
+        1417.44,
+        287.75142857142856,
+        1843.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1449.8770285714286,
+        1432.56,
+        1705.049142857143,
+        1822.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        3.9017142857142892,
+        1867.44,
+        1703.0982857142856,
+        2366.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2988><y_0.2141># Order of Books<x_0.71><y_0.2625><class_Title>\n\n<x_0.3994><y_0.3844>UNIVERSITY<x_0.6123><y_0.4039><class_Caption>\n\n<x_0.4082><y_0.4375>SALYPORT<x_0.6006><y_0.4562><class_Caption>\n\n<x_0.4365><y_0.4906>CAMPUS<x_0.5771><y_0.5086><class_Caption>\n\n<x_0.3984><y_0.543>VANITY FAIR<x_0.6143><y_0.5617><class_Caption>\n\n<x_0.4395><y_0.5953>SPORTS<x_0.5742><y_0.6141><class_Caption>\n\n<x_0.4238><y_0.6477>THE RACK<x_0.5918><y_0.6672><class_Caption>\n\n<x_0.0635><y_0.5906><x_0.21><y_0.768><class_Picture>\n\n<x_0.8057><y_0.5969><x_0.9365><y_0.7594><class_Picture>\n\n<x_0.0645><y_0.7781><x_0.9355><y_0.9859><class_Picture>",
+  "elapsed_sec": 1.0145727396011353,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 8,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

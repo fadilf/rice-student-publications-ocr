@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.52641014799156,
+        324.47999999999996,
+        1361.5457984496122,
+        787.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        316.08203861874557,
+        843.84,
+        1351.9901699788581,
+        1160.6399999999999
+      ],
+      "text": "the relation of the University to the Nation, is that which regards the University as the guide and protector of the Nation-a guide to greater achievement and more universal service, and a protector, if rightly conceived, from a materialistic use of learning and science. The University must be a factor in helping America to preserve her great principle of Democracy and her spiritual integrity. A noble thought, grandly expressed stirred the hearts of all, and gave to every mind a higher conception of duty and responsibility."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.83715405214946,
+        1175.52,
+        1353.940298238196,
+        1507.44
+      ],
+      "text": "When the speaker took his seat, a wave of suppressed excitement seemed to pass over the audience, the long anticipated event was about to take place,--the conferring of degrees. As Dr. Griffith Conrad Evans read the names, the graduates mounted the platform one by one, to receive their diplomas from Dr. Lovett and to be decorated with the academic hood by Dr. Stockton Axson. Here again, the proud joy of the occasion was tempered by the thought of the fourteen soldier classmates who could not receive their degrees in person, but must have them awarded \"in absentia.\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.0367007751937,
+        1590.0,
+        1053.0355078224102,
+        1621.9199999999998
+      ],
+      "text": "THE GARDEN PARTY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.83715405214946,
+        1666.8,
+        1355.8904264975336,
+        2043.8400000000001
+      ],
+      "text": "Late Monday afternoon the class of '17 were the honor guests of Dr. and Mrs. Lovett at a delightfully planned garden party, given in the Quad- triangle and Physics Court. Palms were grouped about the inviting tee a tete chairs placed along the cloisters: festive looking awnings shaded tables and refreshment booths here and there on the campus, and the dainty dresses of the girls added still another note of color to the scene. Delicious refreshments of salads, iees, and cakes were served in great bounty. Happy voices of men and maids sounded on the summer air until approaching twilight gave warning that time would not slaeken his pace even to prolong such a wonderful \"onee-in-a-lifetime\" experience."
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.1352><x_0.7715><y_0.3281><class_Picture>\n\n<x_0.2354><y_0.3516>the relation of the University to the Nation, is that which regards the University as the guide and protector of the Nation-a guide to greater achievement and more universal service, and a protector, if rightly conceived, from a materialistic use of learning and science. The University must be a factor in helping America to preserve her great principle of Democracy and her spiritual integrity. A noble thought, grandly expressed stirred the hearts of all, and gave to every mind a higher conception of duty and responsibility.<x_0.7666><y_0.4836><class_Text>\n\n<x_0.2363><y_0.4898>When the speaker took his seat, a wave of suppressed excitement seemed to pass over the audience, the long anticipated event was about to take place,--the conferring of degrees. As Dr. Griffith Conrad Evans read the names, the graduates mounted the platform one by one, to receive their diplomas from Dr. Lovett and to be decorated with the academic hood by Dr. Stockton Axson. Here again, the proud joy of the occasion was tempered by the thought of the fourteen soldier classmates who could not receive their degrees in person, but must have them awarded \"in absentia.\"<x_0.7676><y_0.6281><class_Text>\n\n<x_0.3887><y_0.6625>THE GARDEN PARTY<x_0.6133><y_0.6758><class_Section-header>\n\n<x_0.2363><y_0.6945>Late Monday afternoon the class of '17 were the honor guests of Dr. and Mrs. Lovett at a delightfully planned garden party, given in the Quad- triangle and Physics Court. Palms were grouped about the inviting tee a tete chairs placed along the cloisters: festive looking awnings shaded tables and refreshment booths here and there on the campus, and the dainty dresses of the girls added still another note of color to the scene. Delicious refreshments of salads, iees, and cakes were served in great bounty. Happy voices of men and maids sounded on the summer air until approaching twilight gave warning that time would not slaeken his pace even to prolong such a wonderful \"onee-in-a-lifetime\" experience.<x_0.7686><y_0.8516><class_Text>",
+  "elapsed_sec": 2.3921965658664703,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 140,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        261.3091415730337,
+        249.36,
+        1436.3601528089887,
+        780.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        495.5392269662921,
+        892.5600000000001,
+        685.8877393258427,
+        952.56
+      ],
+      "text": "DORIS HEISIG Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        419.2828044943821,
+        1016.16,
+        762.1441617977528,
+        1076.16
+      ],
+      "text": "JOSEPH CALVIN HENDERSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.7263730337079,
+        1140.0,
+        773.6508853932585,
+        1200.0
+      ],
+      "text": "CHARLES MIDDLETON HICKY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.6269573033708,
+        1263.84,
+        741.0810067415731,
+        1323.84
+      ],
+      "text": "VICTORIA ELIZABETH Holt New Braunfels, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        950.737411235955,
+        894.4799999999999,
+        1261.2239191011238,
+        954.48
+      ],
+      "text": "GEORGE CARL FRANCISCO Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1011.5865258426966,
+        1018.08,
+        1200.1797752808989,
+        1074.48
+      ],
+      "text": "ALEX FROSCH Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        946.8368269662922,
+        1141.92,
+        1262.9791820224718,
+        1201.92
+      ],
+      "text": "EOGAR BARTLETT GODLEY Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.8999820224719,
+        1265.52,
+        1242.111056179775,
+        1325.52
+      ],
+      "text": "ARTHUR FIELD HEARD McKinney, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        733.4748674157304,
+        1400.64,
+        965.9496898876405,
+        1460.64
+      ],
+      "text": "PAUL BRYAN ART Pensacola, Florida"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.35884943820224,
+        1597.4399999999998,
+        1430.7043056179775,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1039><x_0.8086><y_0.325><class_Picture>\n\n<x_0.3262><y_0.3719>DORIS HEISIG Houston, Texas<x_0.4238><y_0.3969><class_Caption>\n\n<x_0.2871><y_0.4234>JOSEPH CALVIN HENDERSON Houston, Texas<x_0.4629><y_0.4484><class_Caption>\n\n<x_0.2822><y_0.475>CHARLES MIDDLETON HICKY Houston, Texas<x_0.4688><y_0.5><class_Caption>\n\n<x_0.2842><y_0.5266>VICTORIA ELIZABETH Holt New Braunfels, Texas<x_0.4521><y_0.5516><class_Caption>\n\n<x_0.5596><y_0.3727>GEORGE CARL FRANCISCO Dallas, Texas<x_0.7188><y_0.3977><class_Caption>\n\n<x_0.5908><y_0.4242>ALEX FROSCH Houston, Texas<x_0.6875><y_0.4477><class_Caption>\n\n<x_0.5576><y_0.4758>EOGAR BARTLETT GODLEY Dallas, Texas<x_0.7197><y_0.5008><class_Caption>\n\n<x_0.5684><y_0.5273>ARTHUR FIELD HEARD McKinney, Texas<x_0.709><y_0.5523><class_Caption>\n\n<x_0.4482><y_0.5836>PAUL BRYAN ART Pensacola, Florida<x_0.5674><y_0.6086><class_Caption>\n\n<x_0.2051><y_0.6656><x_0.8057><y_0.8891><class_Picture>",
+  "elapsed_sec": 1.0801096856594086,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 68,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

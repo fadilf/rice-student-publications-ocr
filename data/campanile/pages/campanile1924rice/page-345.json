@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.2947683535281,
+        241.92000000000002,
+        369.6693713471133,
+        433.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1118.470557377049,
+        275.52,
+        1396.4907997148969,
+        405.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        447.7101411261582,
+        472.56,
+        1181.2933770491802,
+        684.48
+      ],
+      "text": "Linked Together in Service"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        215.343749109052,
+        761.28,
+        1413.6597690662866,
+        939.36
+      ],
+      "text": "The purpose of education is service, and we acquire an education in order to be able to render higher service. The great educational factors are:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.27834640057023,
+        961.92,
+        1255.6272102637204,
+        1136.16
+      ],
+      "text": "The Church - Through its ministers The School - Through its teachers The Newspaper - Through its editors"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.05068567355667,
+        1160.6399999999999,
+        1417.5618075552388,
+        1396.8
+      ],
+      "text": "These are not all the educational mediums, but they are the most unselfish, for the men and women engaged in these pursuits get their greatest reward through service."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.00170491803277,
+        1408.08,
+        1419.512826799715,
+        1582.56
+      ],
+      "text": "In a more modest way the telephone is an educational factor, and it is our greatest pleasure to serve adequately."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        344.8914269422666,
+        1689.36,
+        1291.7210662865289,
+        1824.48
+      ],
+      "text": "SOUTHWESTERN BELL TELEPHONE CO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        161.8858218104063,
+        1976.16,
+        550.7239572344976,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1261.2851660727013,
+        1890.0,
+        1425.1707826086954,
+        2139.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1392.783863150392,
+        2330.64,
+        1465.1666771204561,
+        2362.56
+      ],
+      "text": "[ 29 ]"
+    }
+  ],
+  "raw_text": "<x_0.1895><y_0.1008><x_0.2676><y_0.1805><class_Picture>\n\n<x_0.6514><y_0.1148><x_0.7939><y_0.1688><class_Picture>\n\n<x_0.3076><y_0.1969>Linked Together in Service<x_0.6836><y_0.2852><class_Title>\n\n<x_0.1885><y_0.3172>The purpose of education is service, and we acquire an education in order to be able to render higher service. The great educational factors are:<x_0.8027><y_0.3914><class_Text>\n\n<x_0.2715><y_0.4008>The Church - Through its ministers The School - Through its teachers The Newspaper - Through its editors<x_0.7217><y_0.4734><class_Text>\n\n<x_0.1904><y_0.4836>These are not all the educational mediums, but they are the most unselfish, for the men and women engaged in these pursuits get their greatest reward through service.<x_0.8047><y_0.582><class_Text>\n\n<x_0.1914><y_0.5867>In a more modest way the telephone is an educational factor, and it is our greatest pleasure to serve adequately.<x_0.8057><y_0.6594><class_Text>\n\n<x_0.2549><y_0.7039>SOUTHWESTERN BELL TELEPHONE CO.<x_0.7402><y_0.7602><class_Caption>\n\n<x_0.1611><y_0.8234><x_0.3604><y_0.8484><class_Picture>\n\n<x_0.7246><y_0.7875><x_0.8086><y_0.8914><class_Picture>\n\n<x_0.792><y_0.9711>[ 29 ]<x_0.8291><y_0.9844><class_Page-footer>",
+  "elapsed_sec": 1.5859940946102142,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 345,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        508.0980591405681,
+        316.8,
+        730.7902217042971,
+        390.0
+      ],
+      "text": "C456 74"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1102.0738272396213,
+        461.28000000000003,
+        1340.1711394027677,
+        523.2
+      ],
+      "text": "BRIDGEWATER, ANN Danbury, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1090.7637174071376,
+        560.64,
+        1353.4312681718864,
+        624.48
+      ],
+      "text": "BROWN, ARTHUR LEE Tyler, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1079.2586056809905,
+        661.92,
+        1366.8863988346686,
+        723.8399999999999
+      ],
+      "text": "BROWN, DE LA MOTTA Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1081.2086246176257,
+        881.2800000000001,
+        1364.9363798980337,
+        943.2
+      ],
+      "text": "BROWN, REUBEN ALEC Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1069.7035128914786,
+        982.56,
+        1376.4414916241808,
+        1044.48
+      ],
+      "text": "BROWN, SADIE BREWERY Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1075.5535697013838,
+        1081.9199999999998,
+        1370.591434814275,
+        1143.8400000000001
+      ],
+      "text": "BUSH, LEONARD EWING Huntsville, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1083.1586435542606,
+        1301.28,
+        1364.9363798980337,
+        1364.8799999999999
+      ],
+      "text": "CAMPBELL, JAMES IRA Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1073.603550764749,
+        1402.5600000000002,
+        1372.5414537509105,
+        1462.5600000000002
+      ],
+      "text": "CAPELL, LIDA MARGARET Denver Colorado"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1065.9984769118716,
+        1503.8400000000001,
+        1380.1465276037873,
+        1567.44
+      ],
+      "text": "CARSON, MORGAN STEELE Texarkana, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1064.0484579752367,
+        1760.64,
+        1382.0965465404224,
+        1820.64
+      ],
+      "text": "CHAMBERS, Roy Edward Port Arthur, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1050.7883292061179,
+        1856.1599999999999,
+        1393.6016582665695,
+        1914.48
+      ],
+      "text": "CHAPMAN, EDWIN MARION New Orleans, Louisiana"
+    }
+  ],
+  "raw_text": "<x_0.3477><y_0.132>C456 74<x_0.4619><y_0.1625><class_Title>\n\n<x_0.6523><y_0.1922>BRIDGEWATER, ANN Danbury, Texas<x_0.7744><y_0.218><class_List-item>\n\n<x_0.6465><y_0.2336>BROWN, ARTHUR LEE Tyler, Texas<x_0.7812><y_0.2602><class_List-item>\n\n<x_0.6406><y_0.2758>BROWN, DE LA MOTTA Houston, Texas<x_0.7881><y_0.3016><class_List-item>\n\n<x_0.6416><y_0.3672>BROWN, REUBEN ALEC Houston, Texas<x_0.7871><y_0.393><class_List-item>\n\n<x_0.6357><y_0.4094>BROWN, SADIE BREWERY Houston, Texas<x_0.793><y_0.4352><class_List-item>\n\n<x_0.6387><y_0.4508>BUSH, LEONARD EWING Huntsville, Texas<x_0.79><y_0.4766><class_List-item>\n\n<x_0.6426><y_0.5422>CAMPBELL, JAMES IRA Houston, Texas<x_0.7871><y_0.5687><class_List-item>\n\n<x_0.6377><y_0.5844>CAPELL, LIDA MARGARET Denver Colorado<x_0.791><y_0.6094><class_List-item>\n\n<x_0.6338><y_0.6266>CARSON, MORGAN STEELE Texarkana, Texas<x_0.7949><y_0.6531><class_List-item>\n\n<x_0.6328><y_0.7336>CHAMBERS, Roy Edward Port Arthur, Texas<x_0.7959><y_0.7586><class_List-item>\n\n<x_0.626><y_0.7734>CHAPMAN, EDWIN MARION New Orleans, Louisiana<x_0.8018><y_0.7977><class_List-item>",
+  "elapsed_sec": 0.9965973198413849,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 84,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

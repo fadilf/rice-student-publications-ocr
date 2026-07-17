@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        425.09930803127213,
+        108.72,
+        922.2061213930348,
+        157.44000000000003
+      ],
+      "text": "# COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.57715081734186,
+        331.92,
+        585.2109964463397,
+        386.15999999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        162.40692764747695,
+        436.8,
+        541.3314228855721,
+        508.08
+      ],
+      "text": "PAYNE, FRANK HAMILTON<br> Mineral Wells, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        185.22430589907606,
+        556.8000000000001,
+        522.2194308457711,
+        628.0799999999999
+      ],
+      "text": "PRATHER, EVA TEMPLE<br> Texarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        187.1745091684435,
+        791.28,
+        524.1696341151386,
+        862.56
+      ],
+      "text": "PYE, HERMAN WALTER Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        131.78873631840796,
+        909.36,
+        575.6550004264392,
+        980.6400000000001
+      ],
+      "text": "QUALTROUGH, WALTER FRANK Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        242.36526169154226,
+        1151.28,
+        470.9290848614073,
+        1222.56
+      ],
+      "text": "RADOFF, FREDA Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        187.1745091684435,
+        1269.3600000000001,
+        528.0700406538735,
+        1340.6399999999999
+      ],
+      "text": "RAMSEY, ROY RICHARD Mercedes, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        147.000321819474,
+        1511.2800000000002,
+        566.0990044065387,
+        1582.56
+      ],
+      "text": "RAWSON, WILLIAM BRANTON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.75946894100926,
+        1629.36,
+        480.290060554371,
+        1700.64
+      ],
+      "text": "RIESS, MALCOLM Mercedes, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        120.47755735607676,
+        1874.88,
+        592.8167891968728,
+        1946.1599999999999
+      ],
+      "text": "RIEMANN, WENTWORTH ARNOLD Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        160.4567243781095,
+        1993.2,
+        554.5928051172708,
+        2066.16
+      ],
+      "text": "RICHTER, GEORGE Holmes Dallas, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        716.459676474769,
+        275.52,
+        1255.4958601279318,
+        2109.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1335.4541941719972,
+        112.55999999999999,
+        1518.383260838664,
+        2238.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.0453># COMPANY<x_0.5498><y_0.0656><class_Title>\n\n<x_0.1367><y_0.1383><x_0.377><y_0.1609><class_Picture>\n\n<x_0.1602><y_0.182>PAYNE, FRANK HAMILTON<br> Mineral Wells, Texas<x_0.3545><y_0.2117><class_Text>\n\n<x_0.1719><y_0.232>PRATHER, EVA TEMPLE<br> Texarkana, Texas<x_0.3447><y_0.2617><class_Text>\n\n<x_0.1729><y_0.3297>PYE, HERMAN WALTER Houston, Texas<x_0.3457><y_0.3594><class_Text>\n\n<x_0.1445><y_0.3789>QUALTROUGH, WALTER FRANK Houston, Texas<x_0.3721><y_0.4086><class_Text>\n\n<x_0.2012><y_0.4797>RADOFF, FREDA Houston, Texas<x_0.3184><y_0.5094><class_Text>\n\n<x_0.1729><y_0.5289>RAMSEY, ROY RICHARD Mercedes, Texas<x_0.3477><y_0.5586><class_Text>\n\n<x_0.1523><y_0.6297>RAWSON, WILLIAM BRANTON Houston, Texas<x_0.3672><y_0.6594><class_Text>\n\n<x_0.1973><y_0.6789>RIESS, MALCOLM Mercedes, Texas<x_0.3232><y_0.7086><class_Text>\n\n<x_0.1387><y_0.7812>RIEMANN, WENTWORTH ARNOLD Houston, Texas<x_0.3809><y_0.8109><class_Text>\n\n<x_0.1592><y_0.8305>RICHTER, GEORGE Holmes Dallas, Texas<x_0.3613><y_0.8609><class_Text>\n\n<x_0.4443><y_0.1148><x_0.7207><y_0.8789><class_Picture>\n\n<x_0.7617><y_0.0469><x_0.8555><y_0.9328><class_Picture>",
+  "elapsed_sec": 2.1132116615772247,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 97,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

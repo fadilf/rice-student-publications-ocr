@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        577.9684876826723,
+        361.91999999999996,
+        1042.4627974947807,
+        431.28
+      ],
+      "text": "_The Junior Prom_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.65020013917888,
+        468.72,
+        1006.387462769659,
+        894.4799999999999
+      ],
+      "text": "\"The incarnation of Spring\" was the theme ob- served in the charming decorative features of the Prom given by the <sup>1</sup>Class of '24. The spacious re- exception suite in the Commons was transformed into a delightful garden surrounded by vine-covered trellises, on which bloomed the vari-colored flowers of Spring. A garden wall, with rustic gate at one end of the room gave an added touch of attractive setting. Shaded lights hidden among the flowers reflected a soft glow, as of moonlight, casting shad-ows here and there about the garden."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.6002182324287,
+        907.4399999999999,
+        1008.3374808629088,
+        1051.92
+      ],
+      "text": "Starting at nine o’clock, with the Grand March, led by Mr. Clarence Baker, Junior Class president, and Miss Louise Taylor, the dance continued until two."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.6002182324287,
+        1068.72,
+        1394.8310669450243,
+        1141.92
+      ],
+      "text": "Special features of entertainment during intermissions were vocal selections by Graves McGee and a pretty aesthetic dance by Miss Ricker."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.6002182324287,
+        1155.1200000000001,
+        1396.781085038274,
+        1228.0800000000002
+      ],
+      "text": "Frozen punch was served throughout the evening, and at midnight the guests enjoyed a refreshment course, appropriate to the Spring garden motif."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1074.8330978427277,
+        496.79999999999995,
+        1389.1760144746,
+        995.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        227.5502363256785,
+        1321.9199999999998,
+        1392.8810488517745,
+        2015.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3643><y_0.1508>_The Junior Prom_<x_0.6025><y_0.1797><class_Title>\n\n<x_0.1826><y_0.1953>\"The incarnation of Spring\" was the theme ob- served in the charming decorative features of the Prom given by the <sup>1</sup>Class of '24. The spacious re- exception suite in the Commons was transformed into a delightful garden surrounded by vine-covered trellises, on which bloomed the vari-colored flowers of Spring. A garden wall, with rustic gate at one end of the room gave an added touch of attractive setting. Shaded lights hidden among the flowers reflected a soft glow, as of moonlight, casting shad-ows here and there about the garden.<x_0.584><y_0.3727><class_Text>\n\n<x_0.1836><y_0.3781>Starting at nine o’clock, with the Grand March, led by Mr. Clarence Baker, Junior Class president, and Miss Louise Taylor, the dance continued until two.<x_0.585><y_0.4383><class_Text>\n\n<x_0.1836><y_0.4453>Special features of entertainment during intermissions were vocal selections by Graves McGee and a pretty aesthetic dance by Miss Ricker.<x_0.7832><y_0.4758><class_Text>\n\n<x_0.1836><y_0.4813>Frozen punch was served throughout the evening, and at midnight the guests enjoyed a refreshment course, appropriate to the Spring garden motif.<x_0.7842><y_0.5117><class_Text>\n\n<x_0.6191><y_0.207><x_0.7803><y_0.4148><class_Picture>\n\n<x_0.1846><y_0.5508><x_0.7822><y_0.8398><class_Picture>",
+  "elapsed_sec": 1.546256273984909,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 181,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

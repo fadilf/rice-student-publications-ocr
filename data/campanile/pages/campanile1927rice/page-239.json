@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        286.8,
+        561.0063923444976,
+        697.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        947.6196746411483,
+        290.64,
+        1391.3861818181817,
+        699.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.64547368421046,
+        701.2800000000001,
+        480.8358277511962,
+        714.48
+      ],
+      "text": "ROBERTS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1136.2448229665072,
+        703.1999999999999,
+        1204.7116555023924,
+        712.56
+      ],
+      "text": "SAUER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        730.5154449760765,
+        841.92,
+        871.3503540669856,
+        866.16
+      ],
+      "text": "_A. and M._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        898.0799999999999,
+        1395.2874258373206,
+        971.28
+      ],
+      "text": "In the third conference game of the season, the Owls were defeated by the Aggies at College Station."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        976.8,
+        1393.336803827751,
+        1168.0800000000002
+      ],
+      "text": "The speed of Woodman and Hunt, A. and M. backs, was largely responsible for the Farmers’ victory. Time and again these two stars drove through the Rice line for substantial gains. The game was scoreless until late in the second quarter, when two passes from mid-field were grasped in quick succession by Aggie players. On each occasion the Owls’ defense was caught off its guard and touchdowns were scored."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        1171.92,
+        1395.2874258373206,
+        1276.8000000000002
+      ],
+      "text": "Rice threatened to score in the third quarter when Comstock made a long run after receiving a pass. Interception of a subsequent Rice pass, however, spoiled the Owls’ chance for a score."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.79322488038284,
+        1466.16,
+        1389.6306220095694,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        616.208995215311,
+        2088.72,
+        1000.8716555023925,
+        2103.84
+      ],
+      "text": "THE AGGIES FAIL TO BLOCK A KICK"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1195><x_0.3477><y_0.2906><class_Picture>\n\n<x_0.5459><y_0.1211><x_0.7734><y_0.2914><class_Picture>\n\n<x_0.2578><y_0.2922>ROBERTS<x_0.3066><y_0.2977><class_Caption>\n\n<x_0.6426><y_0.293>SAUER<x_0.6777><y_0.2969><class_Caption>\n\n<x_0.4346><y_0.3508>_A. and M._<x_0.5068><y_0.3609><class_Section-header>\n\n<x_0.1719><y_0.3742>In the third conference game of the season, the Owls were defeated by the Aggies at College Station.<x_0.7754><y_0.4047><class_Text>\n\n<x_0.1719><y_0.407>The speed of Woodman and Hunt, A. and M. backs, was largely responsible for the Farmers’ victory. Time and again these two stars drove through the Rice line for substantial gains. The game was scoreless until late in the second quarter, when two passes from mid-field were grasped in quick succession by Aggie players. On each occasion the Owls’ defense was caught off its guard and touchdowns were scored.<x_0.7744><y_0.4867><class_Text>\n\n<x_0.1719><y_0.4883>Rice threatened to score in the third quarter when Comstock made a long run after receiving a pass. Interception of a subsequent Rice pass, however, spoiled the Owls’ chance for a score.<x_0.7754><y_0.532><class_Text>\n\n<x_0.1738><y_0.6109><x_0.7725><y_0.8562><class_Picture>\n\n<x_0.376><y_0.8703>THE AGGIES FAIL TO BLOCK A KICK<x_0.5732><y_0.8766><class_Page-footer>",
+  "elapsed_sec": 1.3314719498157501,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 239,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

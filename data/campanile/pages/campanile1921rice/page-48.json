@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        174.69520469208211,
+        390.0,
+        1340.4252879765397,
+        973.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        182.30288093841642,
+        1046.16,
+        530.8905079178886,
+        1066.8
+      ],
+      "text": "JAMES LOCKHART AUTRY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        267.93800586510264,
+        1087.44,
+        439.4033243401759,
+        1106.1599999999999
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        180.35219472140764,
+        1126.8,
+        532.8411941348974,
+        1271.28
+      ],
+      "text": "Candidate for B. A. degree; Managing Editor of Thresher '19-'20; Honor Council '19-’20, chairman '20-'21; Student Council \"20-'2I; Congressional Club '19-\"20; Engineering Society '19-20; Idlers."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        563.2718991202346,
+        1239.36,
+        955.7499659824047,
+        1260.0
+      ],
+      "text": "# HELENE HUNTINGTON BATJER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        668.0237489736071,
+        1280.6399999999999,
+        866.2134686217008,
+        1301.28
+      ],
+      "text": "Rogers, Arkansas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        591.946986510264,
+        1321.9199999999998,
+        940.5346134897361,
+        1402.5600000000002
+      ],
+      "text": "Candidate for B.A degree; P. A. L. S. '19-121; Les Hiboux '19- 21; Woman's Council '19 -20; Y.W.C.A. '19 21."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1009.0036997067449,
+        1376.16,
+        1292.828544281525,
+        1395.1200000000001
+      ],
+      "text": "PATRICIA BEAUMONT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.1588058651027,
+        1417.44,
+        1239.574810557185,
+        1436.16
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        978.5729947214074,
+        1456.8,
+        1325.2099354838708,
+        1535.52
+      ],
+      "text": "Candidate for B. a. degree; Y. W. C. A. '19120; P.A.L.S. '18-21; Les Hibaux '19-31; Tennis Club '19 '21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        178.40150850439886,
+        1606.8,
+        1332.8176117302053,
+        2058.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.1625><x_0.7773><y_0.4055><class_Picture>\n\n<x_0.1836><y_0.4359>JAMES LOCKHART AUTRY<x_0.3623><y_0.4445><class_Caption>\n\n<x_0.2275><y_0.4531>Houston, Texas<x_0.3154><y_0.4609><class_Caption>\n\n<x_0.1826><y_0.4695>Candidate for B. A. degree; Managing Editor of Thresher '19-'20; Honor Council '19-’20, chairman '20-'21; Student Council \"20-'2I; Congressional Club '19-\"20; Engineering Society '19-20; Idlers.<x_0.3633><y_0.5297><class_Caption>\n\n<x_0.3789><y_0.5164># HELENE HUNTINGTON BATJER<x_0.5801><y_0.525><class_Caption>\n\n<x_0.4326><y_0.5336>Rogers, Arkansas<x_0.5342><y_0.5422><class_Caption>\n\n<x_0.3936><y_0.5508>Candidate for B.A degree; P. A. L. S. '19-121; Les Hiboux '19- 21; Woman's Council '19 -20; Y.W.C.A. '19 21.<x_0.5723><y_0.5844><class_Caption>\n\n<x_0.6074><y_0.5734>PATRICIA BEAUMONT<x_0.7529><y_0.5813><class_Caption>\n\n<x_0.6367><y_0.5906>Houston, Texas<x_0.7256><y_0.5984><class_Caption>\n\n<x_0.5918><y_0.607>Candidate for B. a. degree; Y. W. C. A. '19120; P.A.L.S. '18-21; Les Hibaux '19-31; Tennis Club '19 '21.<x_0.7695><y_0.6398><class_Caption>\n\n<x_0.1816><y_0.6695><x_0.7734><y_0.8578><class_Picture>",
+  "elapsed_sec": 2.0143637657165527,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 48,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

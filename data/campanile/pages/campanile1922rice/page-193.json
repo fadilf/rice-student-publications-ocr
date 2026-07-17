@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        554.8260805860806,
+        320.64,
+        1261.4836043956043,
+        1263.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        360.55865201465195,
+        1533.84,
+        962.4756043956044,
+        1571.28
+      ],
+      "text": "TO PHILIP H. ARBUCKLE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.44017582417584,
+        1610.64,
+        1082.42989010989,
+        2041.92
+      ],
+      "text": "A DEAN of Texas coaches, is respectfully dedicated this book, in which have been recorded the an- nals of a year of sports at Rice. Since 1912 arbuckle has been the chief mentor of our athletic activities. Working with the scant material from a student body which in ten years has grown to number only five hundred men, he has succeeded in raising ath-letics to a dignity and renown which is surprising. He has created a name for athletics at Rice just as he has created a name for Rice athletics in the South."
+    }
+  ],
+  "raw_text": "<x_0.374><y_0.1336><x_0.7363><y_0.5266><class_Picture>\n\n<x_0.2744><y_0.6391>TO PHILIP H. ARBUCKLE<x_0.583><y_0.6547><class_Title>\n\n<x_0.2041><y_0.6711>A DEAN of Texas coaches, is respectfully dedicated this book, in which have been recorded the an- nals of a year of sports at Rice. Since 1912 arbuckle has been the chief mentor of our athletic activities. Working with the scant material from a student body which in ten years has grown to number only five hundred men, he has succeeded in raising ath-letics to a dignity and renown which is surprising. He has created a name for athletics at Rice just as he has created a name for Rice athletics in the South.<x_0.6445><y_0.8508><class_Text>",
+  "elapsed_sec": 2.6034440398216248,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 193,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        219.05068567355667,
+        240.0,
+        1015.4567412687101,
+        330.0
+      ],
+      "text": "West University Place"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        407.7142466143978,
+        427.44,
+        1211.729277263008,
+        723.8399999999999
+      ],
+      "text": "UNDER the shadow of Rice- attractive to those who would own a home where city conveniences add comfort to the delights of living out a little."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.00731004989314,
+        931.92,
+        1206.0713214540272,
+        971.28
+      ],
+      "text": "A. D. FOREMAN & COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        659.2006272273699,
+        988.08,
+        952.6339215965787,
+        1012.56
+      ],
+      "text": "CARTER BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        611.5957576621526,
+        1035.1200000000001,
+        998.28777191732,
+        1074.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        251.43760513186027,
+        1657.44,
+        1354.7389878831077,
+        1730.6399999999999
+      ],
+      "text": "Wier Long Leaf Lumber Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        672.6626600142552,
+        1754.8799999999999,
+        931.7580156806843,
+        1783.2
+      ],
+      "text": "Manufacturers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        617.2537134711332,
+        1807.44,
+        994.5808353528154,
+        1848.72
+      ],
+      "text": "HOUSTON, TTEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1364.1038802565931,
+        2334.48,
+        1438.4377134711335,
+        2368.08
+      ],
+      "text": "[47]"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1>West University Place<x_0.5986><y_0.1375><class_Title>\n\n<x_0.2871><y_0.1781>UNDER the shadow of Rice- attractive to those who would own a home where city conveniences add comfort to the delights of living out a little.<x_0.6992><y_0.3016><class_Text>\n\n<x_0.2852><y_0.3883>A. D. FOREMAN & COMPANY<x_0.6963><y_0.4047><class_Caption>\n\n<x_0.416><y_0.4117>CARTER BUILDING<x_0.5664><y_0.4219><class_Caption>\n\n<x_0.3916><y_0.4313>HOUSTON, TEXAS<x_0.5898><y_0.4477><class_Caption>\n\n<x_0.207><y_0.6906>Wier Long Leaf Lumber Company<x_0.7725><y_0.7211><class_Section-header>\n\n<x_0.4229><y_0.7312>Manufacturers<x_0.5557><y_0.743><class_Caption>\n\n<x_0.3945><y_0.7531>HOUSTON, TTEXAS<x_0.5879><y_0.7703><class_Caption>\n\n<x_0.7773><y_0.9727>[47]<x_0.8154><y_0.9867><class_Page-footer>",
+  "elapsed_sec": 1.8003033101558685,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 365,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

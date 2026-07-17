@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        710.8040869936034,
+        133.2,
+        1205.9606970859986,
+        183.84
+      ],
+      "text": "# dapannie"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        409.88772253020613,
+        333.84000000000003,
+        1514.482854299929,
+        598.08
+      ],
+      "text": "**SOUTHWEST RELAYS**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        430.94991783937456,
+        1327.44,
+        649.9577449893391,
+        1385.52
+      ],
+      "text": "Jove Pay Illinois A.C."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        800.3184170575694,
+        1066.8,
+        1099.2845782515992,
+        1128.72
+      ],
+      "text": "Harold Osborne Illinois A.C."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1181.1931155650318,
+        1318.0800000000002,
+        1472.5534840085286,
+        1381.9199999999998
+      ],
+      "text": "Jackson Scholz Newark A.C."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        750.7832540156361,
+        1601.28,
+        1167.9317333333333,
+        1704.48
+      ],
+      "text": "Nicholson Rice Track Coach Kinsey, Illinois U. Simpson, Missouri Coach."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.31089353233835,
+        1964.8799999999999,
+        644.1071351812367,
+        2036.16
+      ],
+      "text": "Richerson Missouri U."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1190.7491115849325,
+        1961.2800000000002,
+        1411.7071420042644,
+        2028.72
+      ],
+      "text": "Lloyd Hahn Boston A.A."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        802.2686203269368,
+        556.8000000000001,
+        1105.1351880597015,
+        1053.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        427.0495113006396,
+        817.44,
+        720.3600830135039,
+        1320.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1179.2429122956644,
+        802.56,
+        1480.1592767590619,
+        1310.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        739.4720750533049,
+        1185.1200000000001,
+        1154.475330774698,
+        1565.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        421.393921819474,
+        1440.0,
+        722.3102862828713,
+        1942.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1183.1433188343995,
+        1428.72,
+        1474.5036872778962,
+        1931.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        88.1041830845771,
+        135.12,
+        270.83822942430703,
+        2250.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4414><y_0.0555># dapannie<x_0.6953><y_0.0766><class_Title>\n\n<x_0.2871><y_0.1391>**SOUTHWEST RELAYS**<x_0.8535><y_0.2492><class_Title>\n\n<x_0.2979><y_0.5531>Jove Pay Illinois A.C.<x_0.4102><y_0.5773><class_Caption>\n\n<x_0.4873><y_0.4445>Harold Osborne Illinois A.C.<x_0.6406><y_0.4703><class_Caption>\n\n<x_0.6826><y_0.5492>Jackson Scholz Newark A.C.<x_0.832><y_0.5758><class_Caption>\n\n<x_0.4619><y_0.6672>Nicholson Rice Track Coach Kinsey, Illinois U. Simpson, Missouri Coach.<x_0.6758><y_0.7102><class_Caption>\n\n<x_0.3027><y_0.8187>Richerson Missouri U.<x_0.4072><y_0.8484><class_Caption>\n\n<x_0.6875><y_0.8172>Lloyd Hahn Boston A.A.<x_0.8008><y_0.8453><class_Caption>\n\n<x_0.4883><y_0.232><x_0.6436><y_0.4391><class_Picture>\n\n<x_0.2959><y_0.3406><x_0.4463><y_0.55><class_Picture>\n\n<x_0.6816><y_0.3344><x_0.8359><y_0.5461><class_Picture>\n\n<x_0.4561><y_0.4938><x_0.6689><y_0.6523><class_Picture>\n\n<x_0.293><y_0.6><x_0.4473><y_0.8094><class_Picture>\n\n<x_0.6836><y_0.5953><x_0.833><y_0.8047><class_Picture>\n\n<x_0.1221><y_0.0563><x_0.2158><y_0.9375><class_Picture>",
+  "elapsed_sec": 2.4680116772651672,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 288,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        304.9956853932584,
+        360.0,
+        1247.7669033707864,
+        1745.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.63864269662923,
+        1871.28,
+        1068.7300853932582,
+        1996.8
+      ],
+      "text": "Margaret Cester"
+    }
+  ],
+  "raw_text": "<x_0.2285><y_0.15><x_0.7119><y_0.7273><class_Picture>\n\n<x_0.3242><y_0.7797>Margaret Cester<x_0.6201><y_0.832><class_Text>",
+  "elapsed_sec": 0.8142364621162415,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 235,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

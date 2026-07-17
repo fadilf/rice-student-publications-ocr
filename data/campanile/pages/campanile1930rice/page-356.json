@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.953324137931,
+        241.92000000000002,
+        1590.809820689655,
+        1935.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.45699310344827,
+        2021.28,
+        645.7955310344828,
+        2158.08
+      ],
+      "text": "The student of today is a leader tomorrow"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        756.4113655172414,
+        2028.72,
+        872.4897103448275,
+        2178.7200000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        994.4207448275862,
+        2015.52,
+        1541.2570482758622,
+        2116.8
+      ],
+      "text": "PARKE ENGRAVING COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1127.8620689655172,
+        2161.92,
+        1406.0599172413795,
+        2190.0
+      ],
+      "text": "HOUSTON, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1914><y_0.1008><x_0.8623><y_0.8063><class_Picture>\n\n<x_0.2178><y_0.8422>The student of today is a leader tomorrow<x_0.3779><y_0.8992><class_Caption>\n\n<x_0.4346><y_0.8453><x_0.4941><y_0.9078><class_Picture>\n\n<x_0.5566><y_0.8398>PARKE ENGRAVING COMPANY<x_0.8369><y_0.882><class_Title>\n\n<x_0.625><y_0.9008>HOUSTON, Texas<x_0.7676><y_0.9125><class_Caption>",
+  "elapsed_sec": 1.5634450912475586,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 356,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

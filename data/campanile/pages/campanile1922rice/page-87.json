@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        161.38469220684632,
+        466.8,
+        485.08783568827386,
+        532.56
+      ],
+      "text": "FOSTER, JUANITA ESTELLE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.5202470502549,
+        570.0,
+        422.29722592862345,
+        631.92
+      ],
+      "text": "FROSCH, Alex Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        170.93978499635836,
+        669.3599999999999,
+        471.82770691915505,
+        733.1999999999999
+      ],
+      "text": "FULTON, ELIZABETH Lee Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.04997057538236,
+        886.8,
+        450.9625042971596,
+        950.64
+      ],
+      "text": "GARRIGA, HATTIEMAE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        191.80498761835398,
+        986.16,
+        452.7175213401311,
+        1050.0
+      ],
+      "text": "GELLER, GOLDIE ROSE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        216.57022811361983,
+        1087.44,
+        424.2472448652586,
+        1151.28
+      ],
+      "text": "Gibson, ETHLYN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.3347111434814,
+        1303.2,
+        475.7277447924254,
+        1368.72
+      ],
+      "text": "GODLEY, EDGAR BARTLETT Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.360080407866,
+        1404.48,
+        435.5573546977422,
+        1470.0
+      ],
+      "text": "HAMMOND, JANICE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.21013721777126,
+        1505.52,
+        420.3472069919884,
+        1569.3600000000001
+      ],
+      "text": "Harley, Rotzein Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        193.75500655498908,
+        1762.5600000000002,
+        441.40741150764745,
+        1830.0
+      ],
+      "text": "Hart, Paul Bryan Pensacola, Florida"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        176.59483991260012,
+        1863.84,
+        460.322595193008,
+        1929.36
+      ],
+      "text": "Heard, Arthur Field McKinney, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        797.4808693372178,
+        315.12,
+        1026.0230887108519,
+        393.84
+      ],
+      "text": "C1935 24"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        538.5183545520757,
+        262.56,
+        1284.9856034959942,
+        2092.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1945>FOSTER, JUANITA ESTELLE Houston, Texas<x_0.3359><y_0.2219><class_Text>\n\n<x_0.1992><y_0.2375>FROSCH, Alex Houston, Texas<x_0.3037><y_0.2633><class_Text>\n\n<x_0.1748><y_0.2789>FULTON, ELIZABETH Lee Houston, Texas<x_0.3291><y_0.3055><class_Text>\n\n<x_0.1846><y_0.3695>GARRIGA, HATTIEMAE Houston, Texas<x_0.3184><y_0.3961><class_Text>\n\n<x_0.1855><y_0.4109>GELLER, GOLDIE ROSE Houston, Texas<x_0.3193><y_0.4375><class_Text>\n\n<x_0.1982><y_0.4531>Gibson, ETHLYN Houston, Texas<x_0.3047><y_0.4797><class_Text>\n\n<x_0.1709><y_0.543>GODLEY, EDGAR BARTLETT Dallas, Texas<x_0.3311><y_0.5703><class_Text>\n\n<x_0.1904><y_0.5852>HAMMOND, JANICE Houston, Texas<x_0.3105><y_0.6125><class_Text>\n\n<x_0.1934><y_0.6273>Harley, Rotzein Houston, Texas<x_0.3027><y_0.6539><class_Text>\n\n<x_0.1865><y_0.7344>Hart, Paul Bryan Pensacola, Florida<x_0.3135><y_0.7625><class_Text>\n\n<x_0.1777><y_0.7766>Heard, Arthur Field McKinney, Texas<x_0.3232><y_0.8039><class_Text>\n\n<x_0.4961><y_0.1313>C1935 24<x_0.6133><y_0.1641><class_Caption>\n\n<x_0.3633><y_0.1094><x_0.7461><y_0.8719><class_Picture>",
+  "elapsed_sec": 0.9965973198413849,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 87,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

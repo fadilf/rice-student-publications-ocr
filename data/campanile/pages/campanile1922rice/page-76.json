@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        387.97689264384564,
+        315.12,
+        603.2589832483613,
+        390.0
+      ],
+      "text": "CLASS 23"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.0007469774217,
+        453.84,
+        738.395295557174,
+        800.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.9507659140568,
+        862.56,
+        742.2953334304443,
+        1211.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.6058208302987,
+        1274.88,
+        747.9503883466862,
+        1642.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.3108568099053,
+        1689.36,
+        753.6054432629279,
+        2040.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1010.8129410050984,
+        553.2,
+        1210.6898820101965,
+        613.2
+      ],
+      "text": "KING, GEANE<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        984.0976815731973,
+        654.48,
+        1237.4051414420976,
+        714.48
+      ],
+      "text": "KING, RUBY GORDON<br> Houston, TX"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        995.6027932993446,
+        952.56,
+        1235.4551225054624,
+        1012.56
+      ],
+      "text": "KINGSLAND, ALINE<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        915.4570150036416,
+        1051.92,
+        1313.4558799708668,
+        1113.84
+      ],
+      "text": "KINNEAR, REGINALD AUGUSTUS<br> Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1008.8629220684633,
+        1372.56,
+        1220.2449747997086,
+        1432.56
+      ],
+      "text": "KOCHAN, MILLIE<br> Houston,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1014.5179769847051,
+        1471.9199999999998,
+        1216.3449369264385,
+        1533.84
+      ],
+      "text": "Lee, KATHERYN<br> Houston, texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1004.962884195193,
+        1770.0,
+        1229.8000675892208,
+        1831.9199999999998
+      ],
+      "text": "Lee, MARGUERITE<br> Kirbyville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        982.1476626365622,
+        1871.28,
+        1252.6152891478516,
+        1931.28
+      ],
+      "text": "LIEB, HERBERT JAMES<br> Houston, Txas"
+    }
+  ],
+  "raw_text": "<x_0.2861><y_0.1313>CLASS 23<x_0.3965><y_0.1625><class_Caption>\n\n<x_0.2256><y_0.1891><x_0.4658><y_0.3336><class_Picture>\n\n<x_0.2266><y_0.3594><x_0.4678><y_0.5047><class_Picture>\n\n<x_0.2295><y_0.5312><x_0.4707><y_0.6844><class_Picture>\n\n<x_0.2314><y_0.7039><x_0.4736><y_0.85><class_Picture>\n\n<x_0.6055><y_0.2305>KING, GEANE<br> Houston, Texas<x_0.708><y_0.2555><class_Text>\n\n<x_0.5918><y_0.2727>KING, RUBY GORDON<br> Houston, TX<x_0.7217><y_0.2977><class_Text>\n\n<x_0.5977><y_0.3969>KINGSLAND, ALINE<br> Houston, Texas<x_0.7207><y_0.4219><class_Text>\n\n<x_0.5566><y_0.4383>KINNEAR, REGINALD AUGUSTUS<br> Beaumont, Texas<x_0.7607><y_0.4641><class_Text>\n\n<x_0.6045><y_0.5719>KOCHAN, MILLIE<br> Houston,Texas<x_0.7129><y_0.5969><class_Text>\n\n<x_0.6074><y_0.6133>Lee, KATHERYN<br> Houston, texas<x_0.7109><y_0.6391><class_Text>\n\n<x_0.6025><y_0.7375>Lee, MARGUERITE<br> Kirbyville, Texas<x_0.7178><y_0.7633><class_Text>\n\n<x_0.5908><y_0.7797>LIEB, HERBERT JAMES<br> Houston, Txas<x_0.7295><y_0.8047><class_Text>",
+  "elapsed_sec": 1.071872740983963,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 76,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

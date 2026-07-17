@@ -1,0 +1,40 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        423.1831696342305,
+        431.3582,
+        1155.5951238095238,
+        1755.95
+      ],
+      "text": "There is a man at Rice who knows our needs, close to his heart our aims and interests lie; he calls us Friends-- for us no higher compliment can be. His saga- cious counsel, his thoughtful generosity, his never failing gen- iality are always ours. To this man, Robert Granville Caldwell, first dean of the Rice Institute this book is DEDICATED"
+    }
+  ],
+  "raw_text": "<x_0.2793><y_0.1781>There is a man at Rice who knows our needs, close to his heart our aims and interests lie; he calls us Friends-- for us no higher compliment can be. His saga- cious counsel, his thoughtful generosity, his never failing gen- iality are always ours. To this man, Robert Granville Caldwell, first dean of the Rice Institute this book is DEDICATED<x_0.6514><y_0.725><class_Text>",
+  "elapsed_sec": 1.686821699142456,
+  "image_size": [
+    1714,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 9,
+  "render_size": [
+    1714,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.72",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        577.3835755102041,
+        1029.36,
+        1125.7875218658892,
+        1085.52
+      ],
+      "text": "PRINTED BY THE HERCULES PRINTING CO. ENGRAVED BY THE STAR ENGRAVING CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        769.6759976676386,
+        1126.8,
+        933.4950997084549,
+        1145.52
+      ],
+      "text": "HOUSTON"
+    }
+  ],
+  "raw_text": "<x_0.3838><y_0.4289>PRINTED BY THE HERCULES PRINTING CO. ENGRAVED BY THE STAR ENGRAVING CO.<x_0.665><y_0.4523><class_Text>\n\n<x_0.4824><y_0.4695>HOUSTON<x_0.5664><y_0.4773><class_Text>",
+  "elapsed_sec": 0.8359190225601196,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.48",
+  "page": 6,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

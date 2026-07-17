@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        718.4984901408451,
+        145.684,
+        1229.4593374647889,
+        202.31199999999998
+      ],
+      "text": "# Campanine"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        433.99737915492955,
+        597.498,
+        864.487303661972,
+        1302.686
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        510.9267943661973,
+        1331.0,
+        774.1788597183099,
+        1359.3139999999999
+      ],
+      "text": "**MISS MARGIE THIEL**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        937.481710422535,
+        603.064,
+        1421.6845002816901,
+        650.254
+      ],
+      "text": "THE FRESHMAN DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        900.8861318309858,
+        684.376,
+        1460.0508326760566,
+        1077.626
+      ],
+      "text": "At quarter of nine the evening of February the ninth, nineteen twenty-five, as one looked about him at the End-O-Main, he could see no conceivable way for the Freshmen to win their annual battle with the Sopho-mores. And the Sophomores were confident that there was no way. The hall had been watched from the outside and the interior had been searched."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        897.1478738028169,
+        1079.562,
+        1448.639308169014,
+        1393.436
+      ],
+      "text": "But--promptly at nine there was a crash and down jumped the Freshman President from behind the great clock on the wall where he had been hiding. Quite untouched by Sophophore hands he was ready to lead the first dance of his class. The Freshmen had won!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        426.32411267605625,
+        1387.6280000000002,
+        1450.410061971831,
+        1554.124
+      ],
+      "text": "From this victorious beginning until the early morning hours when Fatty Martin’s Orchestra played _Home Sweet Home_, the Freshmen and their guests, all but the disappointed Sophomores, had one of the most enjoyable evenings of the college year."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        424.55335887323946,
+        1546.622,
+        1442.7367954929575,
+        1671.252
+      ],
+      "text": "The great ball room ceiling was covered with a low hanging canopy of moss with soft lights shining through, while here and there was a new moon, omen of good luck."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        420.61835042253523,
+        1663.75,
+        1440.9660416901409,
+        1869.9340000000002
+      ],
+      "text": "At midnight, the grand march was led by Miss Margie Thiel, Vice President of the Freshmen class, and George Murray, the President. Miss Thiel, less fortunate than the President, was dressed in pink rompers and hair ribbon and green socks, the costume chosen by her captors, the Sophomore girls."
+    }
+  ],
+  "raw_text": "<x_0.4385><y_0.0602># Campanine<x_0.6982><y_0.0836><class_Page-header>\n\n<x_0.2939><y_0.2469><x_0.5127><y_0.5383><class_Picture>\n\n<x_0.333><y_0.55>**MISS MARGIE THIEL**<x_0.4668><y_0.5617><class_Caption>\n\n<x_0.5498><y_0.2492>THE FRESHMAN DANCE<x_0.7959><y_0.2687><class_Section-header>\n\n<x_0.5312><y_0.2828>At quarter of nine the evening of February the ninth, nineteen twenty-five, as one looked about him at the End-O-Main, he could see no conceivable way for the Freshmen to win their annual battle with the Sopho-mores. And the Sophomores were confident that there was no way. The hall had been watched from the outside and the interior had been searched.<x_0.8154><y_0.4453><class_Text>\n\n<x_0.5293><y_0.4461>But--promptly at nine there was a crash and down jumped the Freshman President from behind the great clock on the wall where he had been hiding. Quite untouched by Sophophore hands he was ready to lead the first dance of his class. The Freshmen had won!<x_0.8096><y_0.5758><class_Text>\n\n<x_0.29><y_0.5734>From this victorious beginning until the early morning hours when Fatty Martin’s Orchestra played _Home Sweet Home_, the Freshmen and their guests, all but the disappointed Sophomores, had one of the most enjoyable evenings of the college year.<x_0.8105><y_0.6422><class_Text>\n\n<x_0.2891><y_0.6391>The great ball room ceiling was covered with a low hanging canopy of moss with soft lights shining through, while here and there was a new moon, omen of good luck.<x_0.8066><y_0.6906><class_Text>\n\n<x_0.2871><y_0.6875>At midnight, the grand march was led by Miss Margie Thiel, Vice President of the Freshmen class, and George Murray, the President. Miss Thiel, less fortunate than the President, was dressed in pink rompers and hair ribbon and green socks, the costume chosen by her captors, the Sophomore girls.<x_0.8057><y_0.7727><class_Text>",
+  "elapsed_sec": 8.296156406402588,
+  "image_size": [
+    1679,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 158,
+  "render_size": [
+    1679,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.77",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

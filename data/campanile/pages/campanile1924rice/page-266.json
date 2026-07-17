@@ -1,0 +1,140 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        533.5549878831076,
+        508.08,
+        1095.448530292231,
+        579.36
+      ],
+      "text": "1923 Track Squad"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.78375481111902,
+        635.52,
+        1394.7348823948682,
+        1288.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.78375481111902,
+        1316.16,
+        1398.4418189593728,
+        1364.8799999999999
+      ],
+      "text": "_Top Row:_ Morrison, Manager, McGee, Hinkley, Goss, Coleman, Baker, Stancliff, Pollard, Coach Arbuckle."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.78375481111902,
+        1368.72,
+        891.7621211689237,
+        1396.8
+      ],
+      "text": "_Bottom Row:_ Thomas, Fitch, Watt, Hannon, Goodwin."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        643.9826771204563,
+        1541.28,
+        952.6339215965787,
+        1567.44
+      ],
+      "text": "SEASON RECORD"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        405.76322736992165,
+        1601.28,
+        865.0331575196009,
+        1635.1200000000001
+      ],
+      "text": "Baylor University 32; Rice 85."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        404.00731004989314,
+        1640.6399999999999,
+        866.9841767640769,
+        1672.56
+      ],
+      "text": "Texas University 101; Rice 16."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        404.00731004989314,
+        1680.0,
+        964.1449351389879,
+        1713.84
+      ],
+      "text": "Southwestern University 39; Rice 70."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        404.00731004989314,
+        1721.28,
+        815.4772687099073,
+        1753.2
+      ],
+      "text": "Texas A. & M. 62; Rice 55."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        407.7142466143978,
+        1760.64,
+        1206.0713214540272,
+        1794.48
+      ],
+      "text": "Rice took first in the T. I. A. A. meet with 33 points."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        405.76322736992165,
+        1800.0,
+        1208.0223406985033,
+        1830.0
+      ],
+      "text": "Rice took sixth in the Southwestern Conference meet."
+    }
+  ],
+  "raw_text": "<x_0.3516><y_0.2117>1923 Track Squad<x_0.6396><y_0.2414><class_Title>\n\n<x_0.1836><y_0.2648><x_0.793><y_0.5367><class_Picture>\n\n<x_0.1836><y_0.5484>_Top Row:_ Morrison, Manager, McGee, Hinkley, Goss, Coleman, Baker, Stancliff, Pollard, Coach Arbuckle.<x_0.7949><y_0.5687><class_Caption>\n\n<x_0.1836><y_0.5703>_Bottom Row:_ Thomas, Fitch, Watt, Hannon, Goodwin.<x_0.5352><y_0.582><class_Caption>\n\n<x_0.4082><y_0.6422>SEASON RECORD<x_0.5664><y_0.6531><class_Section-header>\n\n<x_0.2861><y_0.6672>Baylor University 32; Rice 85.<x_0.5215><y_0.6813><class_List-item>\n\n<x_0.2852><y_0.6836>Texas University 101; Rice 16.<x_0.5225><y_0.6969><class_List-item>\n\n<x_0.2852><y_0.7>Southwestern University 39; Rice 70.<x_0.5723><y_0.7141><class_List-item>\n\n<x_0.2852><y_0.7172>Texas A. & M. 62; Rice 55.<x_0.4961><y_0.7305><class_List-item>\n\n<x_0.2871><y_0.7336>Rice took first in the T. I. A. A. meet with 33 points.<x_0.6963><y_0.7477><class_List-item>\n\n<x_0.2861><y_0.75>Rice took sixth in the Southwestern Conference meet.<x_0.6973><y_0.7625><class_List-item>",
+  "elapsed_sec": 4.569498062133789,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 266,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

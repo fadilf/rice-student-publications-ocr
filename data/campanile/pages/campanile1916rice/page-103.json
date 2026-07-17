@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        62.37479298245613,
+        82.56,
+        1553.6095550877192,
+        249.36
+      ],
+      "text": "THE CAMPANLEANS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        268.1094175438597,
+        333.84000000000003,
+        1338.319483508772,
+        382.55999999999995
+      ],
+      "text": "RICE INSTITUTE BIOLOGICAL SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        58.66961964912281,
+        459.35999999999996,
+        1551.6594638596491,
+        1646.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        355.6685136842105,
+        1680.0,
+        1250.7603873684209,
+        1751.28
+      ],
+      "text": "TOP: WHEELER, HUXLEY, SIMMONS, EGGERS, ODELL<br> MIDDLE: WEINBERG, DAUGHERTY, WAGGAMAN, ROBINSON, RED, ELLIS<br> BOTTOM: DAVIES, MARSHALL, MULLER, SOUTH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        677.4335663157894,
+        1822.56,
+        936.6006905263156,
+        1860.0
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        367.1740519298245,
+        1888.08,
+        765.1876715789472,
+        1912.5600000000002
+      ],
+      "text": "_President, Ruth Robinson_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        496.6601094736842,
+        1925.52,
+        1001.3437192982454,
+        1953.8400000000001
+      ],
+      "text": "_Vice-President, Adele Waggaman_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.6174989473683,
+        1963.1999999999998,
+        1328.7640364912281,
+        1993.2
+      ],
+      "text": "_Secretary-Treasurer,_ George Finlay Simmons"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        69.9801487719298,
+        2086.8,
+        1555.3646371929824,
+        2285.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1035><y_0.0344>THE CAMPANLEANS<x_0.8682><y_0.1039><class_Caption>\n\n<x_0.209><y_0.1391>RICE INSTITUTE BIOLOGICAL SOCIETY<x_0.7578><y_0.1594><class_Title>\n\n<x_0.1016><y_0.1914><x_0.8672><y_0.6859><class_Picture>\n\n<x_0.2539><y_0.7>TOP: WHEELER, HUXLEY, SIMMONS, EGGERS, ODELL<br> MIDDLE: WEINBERG, DAUGHERTY, WAGGAMAN, ROBINSON, RED, ELLIS<br> BOTTOM: DAVIES, MARSHALL, MULLER, SOUTH<x_0.7129><y_0.7297><class_Caption>\n\n<x_0.4189><y_0.7594>OFFICERS<x_0.5518><y_0.775><class_Caption>\n\n<x_0.2598><y_0.7867>_President, Ruth Robinson_<x_0.4639><y_0.7969><class_Caption>\n\n<x_0.3262><y_0.8023>_Vice-President, Adele Waggaman_<x_0.585><y_0.8141><class_Caption>\n\n<x_0.4072><y_0.818>_Secretary-Treasurer,_ George Finlay Simmons<x_0.7529><y_0.8305><class_Caption>\n\n<x_0.1074><y_0.8695><x_0.8691><y_0.9523><class_Picture>",
+  "elapsed_sec": 2.635230243206024,
+  "image_size": [
+    1670,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 103,
+  "render_size": [
+    1670,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

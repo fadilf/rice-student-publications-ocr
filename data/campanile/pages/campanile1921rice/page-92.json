@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.13684222873903,
+        333.84000000000003,
+        1323.454317888563,
+        946.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        563.2718991202346,
+        1119.36,
+        929.025564809384,
+        1138.08
+      ],
+      "text": "WEBB, CHARLES GALLOWAY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        671.9251214076246,
+        1151.28,
+        822.323028739003,
+        1171.92
+      ],
+      "text": "Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.17522346041056,
+        1239.36,
+        506.1167929618769,
+        1258.08
+      ],
+      "text": "WEAR, HALLY ROSALIE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        254.67333958944283,
+        1263.84,
+        466.1277255131965,
+        1284.48
+      ],
+      "text": "Brownwood, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        995.7390334310851,
+        1237.4399999999998,
+        1292.828544281525,
+        1256.1599999999999
+      ],
+      "text": "WELLBORN, CHRISTINE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1096.58951085044,
+        1261.92,
+        1241.5254967741937,
+        1282.56
+      ],
+      "text": "Alvin, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.17522346041056,
+        1344.48,
+        548.0565466275659,
+        1363.1999999999998
+      ],
+      "text": "WILLIAMS, ROBERT PARKS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        256.62402580645164,
+        1370.64,
+        454.6186768328446,
+        1389.36
+      ],
+      "text": "Leesburg, Florida"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        948.1422897360706,
+        1342.56,
+        1294.7792304985337,
+        1361.2800000000002
+      ],
+      "text": "WOODRUFF, KATE HOOPER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.1588058651027,
+        1368.72,
+        1239.574810557185,
+        1387.4399999999998
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        172.74451847507333,
+        1567.44,
+        1331.0619941348973,
+        2038.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1391><x_0.7686><y_0.3945><class_Picture>\n\n<x_0.3789><y_0.4664>WEBB, CHARLES GALLOWAY<x_0.5664><y_0.4742><class_Caption>\n\n<x_0.4346><y_0.4797>Dallas, Texas<x_0.5117><y_0.4883><class_Caption>\n\n<x_0.1943><y_0.5164>WEAR, HALLY ROSALIE<x_0.3496><y_0.5242><class_Caption>\n\n<x_0.2207><y_0.5266>Brownwood, Texas<x_0.3291><y_0.5352><class_Caption>\n\n<x_0.6006><y_0.5156>WELLBORN, CHRISTINE<x_0.7529><y_0.5234><class_Caption>\n\n<x_0.6523><y_0.5258>Alvin, Texas<x_0.7266><y_0.5344><class_Caption>\n\n<x_0.1943><y_0.5602>WILLIAMS, ROBERT PARKS<x_0.3711><y_0.568><class_Caption>\n\n<x_0.2217><y_0.5711>Leesburg, Florida<x_0.3232><y_0.5789><class_Caption>\n\n<x_0.5762><y_0.5594>WOODRUFF, KATE HOOPER<x_0.7539><y_0.5672><class_Caption>\n\n<x_0.6367><y_0.5703>Houston, Texas<x_0.7256><y_0.5781><class_Caption>\n\n<x_0.1787><y_0.6531><x_0.7725><y_0.8492><class_Picture>",
+  "elapsed_sec": 1.1203775703907013,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 92,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

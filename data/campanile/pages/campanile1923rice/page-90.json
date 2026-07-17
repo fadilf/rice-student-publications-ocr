@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        291.59637333333336,
+        230.64000000000001,
+        1476.3773155555557,
+        748.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        516.3029333333333,
+        836.16,
+        727.7455644444444,
+        894.4799999999999
+      ],
+      "text": "Roberta Welch Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        443.9364977777778,
+        961.92,
+        800.1119999999999,
+        1020.0
+      ],
+      "text": "Thema Lucille Wiedeman Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        514.5474133333335,
+        1087.44,
+        731.64672,
+        1145.52
+      ],
+      "text": "Moore Williams Bonham, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        468.7088355555555,
+        1213.1999999999998,
+        775.3396622222223,
+        1271.28
+      ],
+      "text": "Sam John Williams, Jr. Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        474.3655111111111,
+        1338.7199999999998,
+        771.6335644444445,
+        1396.8
+      ],
+      "text": "Florence May Wilson Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        512.5968355555556,
+        1464.48,
+        733.5972977777778,
+        1522.56
+      ],
+      "text": "Fred Louis Witt Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1005.8979555555554,
+        838.08,
+        1282.099768888889,
+        896.16
+      ],
+      "text": "Vivian Merlin Wolf Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        962.0099555555556,
+        963.84,
+        1327.743288888889,
+        1021.9200000000001
+      ],
+      "text": "Katherine Elizabeth Wood Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        975.4689422222222,
+        1089.3600000000001,
+        1310.7732622222222,
+        1143.8400000000001
+      ],
+      "text": "William Quinton Wright Cleveland, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.9641955555555,
+        1214.8799999999999,
+        1259.278008888889,
+        1273.1999999999998
+      ],
+      "text": "John Barry York Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.7328711111113,
+        1340.6399999999999,
+        1297.3142755555557,
+        1398.72
+      ],
+      "text": "J. Clinton Youngblood Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        998.2907022222222,
+        1466.16,
+        1291.6576,
+        1524.48
+      ],
+      "text": "ROSALYN Sophie Zucht San Antonio, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.54695111111107,
+        1586.16,
+        1478.3278933333333,
+        2124.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.0961><x_0.8242><y_0.3117><class_Picture>\n\n<x_0.332><y_0.3484>Roberta Welch Houston, Texas<x_0.4404><y_0.3727><class_Caption>\n\n<x_0.2949><y_0.4008>Thema Lucille Wiedeman Houston, Texas<x_0.4775><y_0.425><class_Caption>\n\n<x_0.3311><y_0.4531>Moore Williams Bonham, Texas<x_0.4424><y_0.4773><class_Caption>\n\n<x_0.3076><y_0.5055>Sam John Williams, Jr. Galveston, Texas<x_0.4648><y_0.5297><class_Caption>\n\n<x_0.3105><y_0.5578>Florence May Wilson Houston, Texas<x_0.4629><y_0.582><class_Caption>\n\n<x_0.3301><y_0.6102>Fred Louis Witt Houston, Texas<x_0.4434><y_0.6344><class_Caption>\n\n<x_0.583><y_0.3492>Vivian Merlin Wolf Houston, Texas<x_0.7246><y_0.3734><class_Caption>\n\n<x_0.5605><y_0.4016>Katherine Elizabeth Wood Houston, Texas<x_0.748><y_0.4258><class_Caption>\n\n<x_0.5674><y_0.4539>William Quinton Wright Cleveland, Texas<x_0.7393><y_0.4766><class_Caption>\n\n<x_0.5938><y_0.5062>John Barry York Houston, Texas<x_0.7129><y_0.5305><class_Caption>\n\n<x_0.5742><y_0.5586>J. Clinton Youngblood Houston, Texas<x_0.7324><y_0.5828><class_Caption>\n\n<x_0.5791><y_0.6109>ROSALYN Sophie Zucht San Antonio, Texas<x_0.7295><y_0.6352><class_Caption>\n\n<x_0.2178><y_0.6609><x_0.8252><y_0.8852><class_Picture>",
+  "elapsed_sec": 1.2152053117752075,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 90,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

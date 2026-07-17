@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        300.0432801112657,
+        86.16,
+        1422.2448801112657,
+        165.12
+      ],
+      "text": "The 1925 Campeonile"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        703.8953858136301,
+        219.35999999999999,
+        1016.441798052851,
+        254.88
+      ],
+      "text": "SALYPORT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        490.45857246175245,
+        292.56,
+        1218.3678509040335,
+        333.84000000000003
+      ],
+      "text": "Pictured high-lights in the life of the school year"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.923711821975,
+        350.64000000000004,
+        1447.0222798331013,
+        840.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        505.676188038943,
+        855.12,
+        1225.9766586926287,
+        886.8
+      ],
+      "text": "The daily truck load of Rice men arrives at the St. Windham"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.87468817802505,
+        898.0799999999999,
+        1452.6801112656467,
+        1376.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.92529401947155,
+        1389.36,
+        1277.4824344923504,
+        1423.1999999999998
+      ],
+      "text": "Mr. Hardy refuses to allow dorm residents to park near the mess hall"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        292.43447232267033,
+        1441.92,
+        1456.5820639777469,
+        1931.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.91374242002786,
+        1948.08,
+        1391.6145513212796,
+        2019.3600000000001
+      ],
+      "text": "Seed is sown for the annual Freshman Boat Ride, which is held mirlst a myriad of green air castles: “They also serve who only stand and wait”"
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.0359>The 1925 Campeonile<x_0.7969><y_0.0688><class_Page-header>\n\n<x_0.4287><y_0.0914>SALYPORT<x_0.5889><y_0.1062><class_Title>\n\n<x_0.3193><y_0.1219>Pictured high-lights in the life of the school year<x_0.6924><y_0.1391><class_Caption>\n\n<x_0.2119><y_0.1461><x_0.8096><y_0.35><class_Picture>\n\n<x_0.3271><y_0.3563>The daily truck load of Rice men arrives at the St. Windham<x_0.6963><y_0.3695><class_Caption>\n\n<x_0.2129><y_0.3742><x_0.8125><y_0.5734><class_Picture>\n\n<x_0.3057><y_0.5789>Mr. Hardy refuses to allow dorm residents to park near the mess hall<x_0.7227><y_0.593><class_Caption>\n\n<x_0.2178><y_0.6008><x_0.8145><y_0.8047><class_Picture>\n\n<x_0.2529><y_0.8117>Seed is sown for the annual Freshman Boat Ride, which is held mirlst a myriad of green air castles: “They also serve who only stand and wait”<x_0.7812><y_0.8414><class_Caption>",
+  "elapsed_sec": 2.695175886154175,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 322,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

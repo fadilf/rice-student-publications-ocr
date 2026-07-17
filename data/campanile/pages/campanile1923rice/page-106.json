@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.0879644444445,
+        221.28,
+        1470.7206399999998,
+        746.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        455.4449066666667,
+        826.8,
+        764.0263111111111,
+        888.72
+      ],
+      "text": "Eloise Dale Patterson Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        453.4943288888889,
+        952.56,
+        765.976888888889,
+        1014.48
+      ],
+      "text": "FRANK HAMILTON Payne Mineral Wells, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.82449777777776,
+        1078.08,
+        733.5972977777778,
+        1138.08
+      ],
+      "text": "Matitie Lou Perry Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        466.75825777777777,
+        1203.8400000000001,
+        748.8118044444444,
+        1261.92
+      ],
+      "text": "James Raymond Pitts Hubbard, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        495.43175111111105,
+        1327.44,
+        724.0394666666666,
+        1387.4399999999998
+      ],
+      "text": "Hymen Plenn Brownsville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        476.31608888888894,
+        1453.2,
+        739.2539733333334,
+        1513.1999999999998
+      ],
+      "text": "Vera Mae Plummer Beaumont, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        990.6834488888891,
+        828.72,
+        1282.099768888889,
+        890.64
+      ],
+      "text": "Gordon Harold Potts Mercedes, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        998.2907022222222,
+        954.48,
+        1276.443093333333,
+        1016.16
+      ],
+      "text": "Eva Temple Prather Texarkana, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.7822933333334,
+        1080.0,
+        1287.7564444444442,
+        1140.0
+      ],
+      "text": "James Carter Prather Texarkana , Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1000.24128,
+        1205.52,
+        1274.4925155555554,
+        1263.84
+      ],
+      "text": "HERMAN Walter Pye Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        996.3401244444443,
+        1329.36,
+        1280.1491911111111,
+        1389.36
+      ],
+      "text": "Barney Doran Quinn Texas City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1042.1787022222222,
+        1454.8799999999999,
+        1234.5056711111113,
+        1514.8799999999999
+      ],
+      "text": "Freda Roff Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.43128888888884,
+        1565.52,
+        1468.7700622222221,
+        2120.6400000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.0922><x_0.8213><y_0.3109><class_Picture>\n\n<x_0.3008><y_0.3445>Eloise Dale Patterson Houston, Texas<x_0.459><y_0.3703><class_Caption>\n\n<x_0.2998><y_0.3969>FRANK HAMILTON Payne Mineral Wells, Texas<x_0.46><y_0.4227><class_Caption>\n\n<x_0.3174><y_0.4492>Matitie Lou Perry Houston, Texas<x_0.4434><y_0.4742><class_Caption>\n\n<x_0.3066><y_0.5016>James Raymond Pitts Hubbard, Texas<x_0.4512><y_0.5258><class_Caption>\n\n<x_0.3213><y_0.5531>Hymen Plenn Brownsville, Texas<x_0.4385><y_0.5781><class_Caption>\n\n<x_0.3115><y_0.6055>Vera Mae Plummer Beaumont, Texas<x_0.4463><y_0.6305><class_Caption>\n\n<x_0.5752><y_0.3453>Gordon Harold Potts Mercedes, Texas<x_0.7246><y_0.3711><class_Caption>\n\n<x_0.5791><y_0.3977>Eva Temple Prather Texarkana, Texas<x_0.7217><y_0.4234><class_Caption>\n\n<x_0.5732><y_0.45>James Carter Prather Texarkana , Texas<x_0.7275><y_0.475><class_Caption>\n\n<x_0.5801><y_0.5023>HERMAN Walter Pye Houston, Texas<x_0.7207><y_0.5266><class_Caption>\n\n<x_0.5781><y_0.5539>Barney Doran Quinn Texas City, Texas<x_0.7236><y_0.5789><class_Caption>\n\n<x_0.6016><y_0.6062>Freda Roff Houston, Texas<x_0.7002><y_0.6312><class_Caption>\n\n<x_0.208><y_0.6523><x_0.8203><y_0.8836><class_Picture>",
+  "elapsed_sec": 1.078770250082016,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 106,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

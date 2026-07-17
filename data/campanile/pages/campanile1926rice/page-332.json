@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        320.9187271210014,
+        95.52000000000001,
+        1427.9027115438107,
+        166.8
+      ],
+      "text": "The 1925 Chapaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        296.14132739916556,
+        206.16,
+        1447.0222798331013,
+        1179.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        538.2574931849791,
+        1196.16,
+        1204.906114047288,
+        1216.8
+      ],
+      "text": "AT LAST A USE HAS BEEN FOUND FOR A PROF'S LECTURE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        597.1769791376913,
+        1370.64,
+        1147.7425068150208,
+        1441.92
+      ],
+      "text": "Life’s Little Jokes"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        399.15287899860925,
+        1470.0,
+        721.0639777468707,
+        1923.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        503.92030931849786,
+        1931.28,
+        612.3945947148818,
+        1963.1999999999998
+      ],
+      "text": "No. 606"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        820.1735766342142,
+        1550.64,
+        1353.5705123783034,
+        1841.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        915.3812228094577,
+        1863.84,
+        1262.069721279555,
+        1899.36
+      ],
+      "text": "Numbers 1492 and 1776"
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.0398>The 1925 Chapaile<x_0.7998><y_0.0695><class_Caption>\n\n<x_0.2197><y_0.0859><x_0.8096><y_0.4914><class_Picture>\n\n<x_0.3438><y_0.4984>AT LAST A USE HAS BEEN FOUND FOR A PROF'S LECTURE<x_0.6855><y_0.507><class_Caption>\n\n<x_0.374><y_0.5711>Life’s Little Jokes<x_0.6562><y_0.6008><class_Caption>\n\n<x_0.2725><y_0.6125><x_0.4375><y_0.8016><class_Picture>\n\n<x_0.3262><y_0.8047>No. 606<x_0.3818><y_0.818><class_Caption>\n\n<x_0.4883><y_0.6461><x_0.7617><y_0.7672><class_Picture>\n\n<x_0.5371><y_0.7766>Numbers 1492 and 1776<x_0.7148><y_0.7914><class_Caption>",
+  "elapsed_sec": 2.5692299902439117,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 332,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.4213690962099,
+        399.35999999999996,
+        815.5063416909622,
+        2143.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1045.8281982507287,
+        598.08,
+        1280.050509620991,
+        616.8000000000001
+      ],
+      "text": "**OTTO JOHN LOTTMAN**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.8703160349855,
+        624.48,
+        1251.5771895043733,
+        644.88
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        889.614983090379,
+        841.92,
+        1160.1115241982507,
+        860.64
+      ],
+      "text": "LAW LAWSON LOVELACE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        948.7068734693878,
+        868.08,
+        1124.0323172011663,
+        888.72
+      ],
+      "text": "San Angelo, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1047.7784256559767,
+        1064.8799999999999,
+        1329.5862857142856,
+        1083.84
+      ],
+      "text": "HENRY MALCOLM LOVETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1104.9200886297378,
+        1091.28,
+        1253.527416909621,
+        1111.92
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        889.614983090379,
+        1308.72,
+        1209.647300291545,
+        1327.44
+      ],
+      "text": "ROBERT KENNEDY MADDREY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        948.7068734693878,
+        1335.1200000000001,
+        1097.314201749271,
+        1353.8400000000001
+      ],
+      "text": "Bonham, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1045.8281982507287,
+        1531.9199999999998,
+        1361.9600606413994,
+        1550.64
+      ],
+      "text": "WILLIAM ADDISON McELROY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.8703160349855,
+        1558.08,
+        1232.4649609329447,
+        1576.8000000000002
+      ],
+      "text": "Itasca, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1664><x_0.5059><y_0.893><class_Picture>\n\n<x_0.624><y_0.2492>**OTTO JOHN LOTTMAN**<x_0.7441><y_0.257><class_Section-header>\n\n<x_0.6553><y_0.2602>Houston, Texas<x_0.7295><y_0.2687><class_Text>\n\n<x_0.5439><y_0.3508>LAW LAWSON LOVELACE<x_0.6826><y_0.3586><class_Section-header>\n\n<x_0.5742><y_0.3617>San Angelo, Texas<x_0.6641><y_0.3703><class_Text>\n\n<x_0.625><y_0.4437>HENRY MALCOLM LOVETT<x_0.7695><y_0.4516><class_Section-header>\n\n<x_0.6543><y_0.4547>Houston, Texas<x_0.7305><y_0.4633><class_Text>\n\n<x_0.5439><y_0.5453>ROBERT KENNEDY MADDREY<x_0.708><y_0.5531><class_Section-header>\n\n<x_0.5742><y_0.5563>Bonham, Texas<x_0.6504><y_0.5641><class_Text>\n\n<x_0.624><y_0.6383>WILLIAM ADDISON McELROY<x_0.7861><y_0.6461><class_Section-header>\n\n<x_0.6553><y_0.6492>Itasca, Texas<x_0.7197><y_0.657><class_Text>",
+  "elapsed_sec": 0.9261249005794525,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

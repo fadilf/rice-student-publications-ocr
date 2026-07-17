@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.00170491803277,
+        275.52,
+        880.2511076265146,
+        480.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        960.2428966500356,
+        268.08,
+        1419.512826799715,
+        875.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        222.95272416250887,
+        830.6400000000001,
+        678.3206158232359,
+        1443.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        962.193915894512,
+        1425.12,
+        1417.5618075552388,
+        2053.2000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.15835780470417,
+        601.9200000000001,
+        716.3654910905203,
+        669.3599999999999
+      ],
+      "text": "JOSEPH SIDNEY WERLIN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.05068567355667,
+        688.08,
+        855.4731632216678,
+        742.5600000000001
+      ],
+      "text": "Candidate for B.A. degree; Rice Forum '21-'22; International Discussion Group '23-'24."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.2918774055595,
+        1085.52,
+        1249.96925445474,
+        1153.2
+      ],
+      "text": "WINIFRED WERNER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        783.0903492516036,
+        1170.0,
+        1112.6174996436207,
+        1200.0
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        369.6693713471133,
+        1666.8,
+        714.4144718460442,
+        1732.56
+      ],
+      "text": "NOEL CHARLES WILLIS Denton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        221.00170491803277,
+        1753.2,
+        863.0821382751247,
+        1856.1599999999999
+      ],
+      "text": "Candidate B.A. degree: President Students' Association '23-’24; Senior Cane Committee; Basketball '22-'24; Captain '23-\"24; Sports Editor Senior Thresher."
+    }
+  ],
+  "raw_text": "<x_0.1914><y_0.1148><x_0.5293><y_0.2><class_Picture>\n\n<x_0.5703><y_0.1117><x_0.8057><y_0.3648><class_Picture>\n\n<x_0.1924><y_0.3461><x_0.4258><y_0.6016><class_Picture>\n\n<x_0.5713><y_0.5938><x_0.8047><y_0.8555><class_Picture>\n\n<x_0.2617><y_0.2508>JOSEPH SIDNEY WERLIN Houston, Texas<x_0.4453><y_0.2789><class_Caption>\n\n<x_0.1904><y_0.2867>Candidate for B.A. degree; Rice Forum '21-'22; International Discussion Group '23-'24.<x_0.5166><y_0.3094><class_Caption>\n\n<x_0.5693><y_0.4523>WINIFRED WERNER Houston, Texas<x_0.7188><y_0.4805><class_Caption>\n\n<x_0.4795><y_0.4875>Candidate for B. A. degree.<x_0.6484><y_0.5><class_Caption>\n\n<x_0.2676><y_0.6945>NOEL CHARLES WILLIS Denton, Texas<x_0.4443><y_0.7219><class_Caption>\n\n<x_0.1914><y_0.7305>Candidate B.A. degree: President Students' Association '23-’24; Senior Cane Committee; Basketball '22-'24; Captain '23-\"24; Sports Editor Senior Thresher.<x_0.5205><y_0.7734><class_Caption>",
+  "elapsed_sec": 1.470353752374649,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 81,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

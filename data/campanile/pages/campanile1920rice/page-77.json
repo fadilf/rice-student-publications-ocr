@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.20959533527696,
+        369.36,
+        809.6556594752187,
+        2120.6400000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1043.877970845481,
+        573.84,
+        1303.0631930029156,
+        620.64
+      ],
+      "text": "HANNA MARIE HARDER<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        883.9593236151604,
+        813.84,
+        1102.96986122449,
+        860.64
+      ],
+      "text": "ROSALEE HEMPHILL<br> Houston, Vegas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1040.17253877551,
+        1057.44,
+        1268.7391906705539,
+        1106.1599999999999
+      ],
+      "text": "MARIE LOUISE HOGG<br> Houston, TX"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        880.2538915451895,
+        1280.6399999999999,
+        1099.264429154519,
+        1327.44
+      ],
+      "text": "IDAWYNNE HDWARD<br> Houston, NY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1036.2720839650144,
+        1503.8400000000001,
+        1278.2953049562682,
+        1550.64
+      ],
+      "text": "SUE ROSELLE HURLEY<br> Houston, TN"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1539><x_0.5029><y_0.8836><class_Picture>\n\n<x_0.623><y_0.2391>HANNA MARIE HARDER<br> Houston, Texas<x_0.7559><y_0.2586><class_Text>\n\n<x_0.541><y_0.3391>ROSALEE HEMPHILL<br> Houston, Vegas<x_0.6533><y_0.3586><class_Text>\n\n<x_0.6211><y_0.4406>MARIE LOUISE HOGG<br> Houston, TX<x_0.7383><y_0.4609><class_Text>\n\n<x_0.5391><y_0.5336>IDAWYNNE HDWARD<br> Houston, NY<x_0.6514><y_0.5531><class_Text>\n\n<x_0.6191><y_0.6266>SUE ROSELLE HURLEY<br> Houston, TN<x_0.7432><y_0.6461><class_Text>",
+  "elapsed_sec": 0.9261249005794525,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 77,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

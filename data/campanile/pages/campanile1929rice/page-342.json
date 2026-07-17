@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        271.39170494084897,
+        311.28000000000003,
+        469.63119276270004,
+        399.35999999999996
+      ],
+      "text": "Drugs Confections"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        545.922176757133,
+        298.08,
+        1250.8820876826721,
+        551.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1338.4898928322896,
+        309.35999999999996,
+        1523.2662658315937,
+        397.44
+      ],
+      "text": "Periodicals Gifts"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        559.1901739735559,
+        678.72,
+        1235.6629144050105,
+        789.36
+      ],
+      "text": "A Drug Store With the Atmosphere of Home Cordiality"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        540.0686485734168,
+        870.0,
+        1254.5893221990257,
+        913.2
+      ],
+      "text": "Featuring Merchandise of the Best Quality"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        269.6356464857342,
+        1010.64,
+        557.2389979123172,
+        1038.72
+      ],
+      "text": "3100 Main Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1077.4225358385524,
+        1008.72,
+        1527.168617954071,
+        1048.08
+      ],
+      "text": "Phones: Hadley 2101-2102"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        591.5796965901183,
+        1280.6399999999999,
+        1203.273391788448,
+        1363.1999999999998
+      ],
+      "text": "Booksellers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        542.0198246346556,
+        1415.52,
+        1254.5893221990257,
+        1458.72
+      ],
+      "text": "To Houston for more than thirty years"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        671.5779151009046,
+        1561.92,
+        1117.4216450939457,
+        1644.48
+      ],
+      "text": "Pillots’"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        688.7482644398052,
+        1698.72,
+        1098.4952372999305,
+        1730.6399999999999
+      ],
+      "text": "A Houston Institution"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        517.2398886569242,
+        1841.28,
+        1277.613199721642,
+        1940.6399999999999
+      ],
+      "text": "Books—Stationery—Gifts—Fountain Pens School Supplies"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        795.4775949895616,
+        2038.08,
+        999.3754933890049,
+        2070.0
+      ],
+      "text": "1014 Texas"
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.1297>Drugs Confections<x_0.3086><y_0.1664><class_Caption>\n\n<x_0.3477><y_0.1242><x_0.709><y_0.2297><class_Picture>\n\n<x_0.7539><y_0.1289>Periodicals Gifts<x_0.8486><y_0.1656><class_Caption>\n\n<x_0.3545><y_0.2828>A Drug Store With the Atmosphere of Home Cordiality<x_0.7012><y_0.3289><class_Caption>\n\n<x_0.3447><y_0.3625>Featuring Merchandise of the Best Quality<x_0.7109><y_0.3805><class_Caption>\n\n<x_0.2061><y_0.4211>3100 Main Street<x_0.3535><y_0.4328><class_Caption>\n\n<x_0.6201><y_0.4203>Phones: Hadley 2101-2102<x_0.8506><y_0.4367><class_Caption>\n\n<x_0.3711><y_0.5336>Booksellers<x_0.6846><y_0.568><class_Caption>\n\n<x_0.3457><y_0.5898>To Houston for more than thirty years<x_0.7109><y_0.6078><class_Caption>\n\n<x_0.4121><y_0.6508>Pillots’<x_0.6406><y_0.6852><class_Caption>\n\n<x_0.4209><y_0.7078>A Houston Institution<x_0.6309><y_0.7211><class_Caption>\n\n<x_0.333><y_0.7672>Books—Stationery—Gifts—Fountain Pens School Supplies<x_0.7227><y_0.8086><class_Caption>\n\n<x_0.4756><y_0.8492>1014 Texas<x_0.5801><y_0.8625><class_Caption>",
+  "elapsed_sec": 2.043832302093506,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 342,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

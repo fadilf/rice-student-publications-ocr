@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.6821714285714,
+        251.28,
+        1474.6529142857146,
+        1586.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        291.4580571428572,
+        1676.16,
+        1398.3744000000002,
+        2004.48
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**BROWNE** & **CHAPMAN** & **DARR** & **DUCHARNE** & \\\\\nBurke & COUGHLIN & DASHIELL & FIVECOAT & GREAN\\\\\nBUSH & CULLEN & DIAMOND & FLAG & GALLAWAY\\\\\nBYERS & CURRY & DIPPEL & FLEURY & GarZA\\\\\nBYRD & DARLING & DOSS, G. & FOSTER & Gayle\\\\\nCampbell & & DOSS, W. & & Gershovitz\\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1047><x_0.8184><y_0.6609><class_Picture>\n\n<x_0.2119><y_0.6984>\\begin{tabular}{ccccc}\n**BROWNE** & **CHAPMAN** & **DARR** & **DUCHARNE** & \\\\\nBurke & COUGHLIN & DASHIELL & FIVECOAT & GREAN\\\\\nBUSH & CULLEN & DIAMOND & FLAG & GALLAWAY\\\\\nBYERS & CURRY & DIPPEL & FLEURY & GarZA\\\\\nBYRD & DARLING & DOSS, G. & FOSTER & Gayle\\\\\nCampbell & & DOSS, W. & & Gershovitz\\\\\n\\end{tabular}<x_0.7793><y_0.8352><class_Table>",
+  "elapsed_sec": 1.1786860823631287,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 92,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

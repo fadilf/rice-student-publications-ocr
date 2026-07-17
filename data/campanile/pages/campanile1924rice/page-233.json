@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        190.56580470420528,
+        290.64,
+        1390.832843905916,
+        635.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        434.44321026372063,
+        673.2,
+        1141.29748253742,
+        723.8399999999999
+      ],
+      "text": "Rice 0, Oklahoma A. & M. 13"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        736.8,
+        1394.7348823948682,
+        1209.3600000000001
+      ],
+      "text": "Whatever may be said of the clash with the Sooner Aggies, there is one thing certain: we didn't lie down on the job but \"came back\" with that old true Rice fight that has made the Owls famous in sport circles. Did they out-weigh us? Yes, they had the biggest bunch of beef we came against during the whole season. Did they out-play us? I should say not, we completely out-played, out-fought, and out-classed them in every department of the game, despite their superior strength. They made both of their touchdowns on long, floating forward passes that should easily have been knocked down. That light line did noble work that game, they didn't allow a single first down through straight football, and it was awfully hard to see the team so completely out-gut a team of such infinitely superior strength the whole way through, only to lose on a couple of forward passes of high school calibre."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        1218.72,
+        1402.343857448325,
+        1468.0800000000002
+      ],
+      "text": "Ulrich, the only big man in the line, covered himself with glory, he set the pace for the gang of ready followers, and seemed intent on stopping every play all by himself. Every line play the Sooners tried was smothered at the line of scrimmage, and time and again, they were thrown for losses by our speedy ends and piercing linemen. \"Cholly\" was still out of the game on account of the injuries received in the Arkansas battle the week before, and we missed him sorely."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.27274126870986,
+        1475.52,
+        1400.392838203849,
+        1629.36
+      ],
+      "text": "We gained consistently on line bucks, off tackle drives, and end runs, and, when we opened up on them, on forward passes only to lose our second Conference game to a team that had held Iowa State University to a very close score a couple of weeks previously."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.12579900213825,
+        1664.8799999999999,
+        1398.4418189593728,
+        2139.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.1211><x_0.791><y_0.2648><class_Picture>\n\n<x_0.3008><y_0.2805>Rice 0, Oklahoma A. & M. 13<x_0.6631><y_0.3016><class_Title>\n\n<x_0.1768><y_0.307>Whatever may be said of the clash with the Sooner Aggies, there is one thing certain: we didn't lie down on the job but \"came back\" with that old true Rice fight that has made the Owls famous in sport circles. Did they out-weigh us? Yes, they had the biggest bunch of beef we came against during the whole season. Did they out-play us? I should say not, we completely out-played, out-fought, and out-classed them in every department of the game, despite their superior strength. They made both of their touchdowns on long, floating forward passes that should easily have been knocked down. That light line did noble work that game, they didn't allow a single first down through straight football, and it was awfully hard to see the team so completely out-gut a team of such infinitely superior strength the whole way through, only to lose on a couple of forward passes of high school calibre.<x_0.793><y_0.5039><class_Text>\n\n<x_0.1777><y_0.5078>Ulrich, the only big man in the line, covered himself with glory, he set the pace for the gang of ready followers, and seemed intent on stopping every play all by himself. Every line play the Sooners tried was smothered at the line of scrimmage, and time and again, they were thrown for losses by our speedy ends and piercing linemen. \"Cholly\" was still out of the game on account of the injuries received in the Arkansas battle the week before, and we missed him sorely.<x_0.7969><y_0.6117><class_Text>\n\n<x_0.1777><y_0.6148>We gained consistently on line bucks, off tackle drives, and end runs, and, when we opened up on them, on forward passes only to lose our second Conference game to a team that had held Iowa State University to a very close score a couple of weeks previously.<x_0.7959><y_0.6789><class_Text>\n\n<x_0.1807><y_0.6937><x_0.7949><y_0.8914><class_Picture>",
+  "elapsed_sec": 1.7791071236133575,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 233,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

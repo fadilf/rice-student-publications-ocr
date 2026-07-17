@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        81.936,
+        142.56,
+        1596.581485714286,
+        2077.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        710.6972571428572,
+        2101.92,
+        983.0369142857144,
+        2146.7999999999997
+      ],
+      "text": "_Elizabeth John_"
+    }
+  ],
+  "raw_text": "<x_0.1045><y_0.0594><x_0.8809><y_0.8656><class_Picture>\n\n<x_0.4268><y_0.8758>_Elizabeth John_<x_0.5664><y_0.8945><class_Text>",
+  "elapsed_sec": 1.9492443203926086,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 177,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

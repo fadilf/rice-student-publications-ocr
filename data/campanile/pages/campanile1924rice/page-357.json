@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.15835780470417,
+        221.28,
+        1268.8941411261583,
+        273.84
+      ],
+      "text": "W. C. MUNN COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.22936564504636,
+        296.15999999999997,
+        1246.0672159657877,
+        363.84000000000003
+      ],
+      "text": "HOUSTON’S LARGEST AND MOST PROGRESSIVE DEPARTMENT STORE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        104.7209579472559,
+        376.8,
+        1520.3805217391305,
+        1914.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        182.9568296507484,
+        1935.1200000000001,
+        1438.4377134711335,
+        2047.4399999999998
+      ],
+      "text": "Six Big Floors Brim Full of Seasonable Merchandise for the Home and Each Member of the Family"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        499.217049180328,
+        2066.16,
+        1114.5685188880968,
+        2154.48
+      ],
+      "text": "Make this Store Your Home and Headquarters When in Town"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        363.81631361368494,
+        2182.56,
+        1263.2361853171774,
+        2235.12
+      ],
+      "text": "W. C. M UNN COMPANY"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1375.6148937990022,
+        2326.8,
+        1449.9487270135423,
+        2360.64
+      ],
+      "text": "[ 39 ]"
+    }
+  ],
+  "raw_text": "<x_0.2617><y_0.0922>W. C. MUNN COMPANY<x_0.7285><y_0.1141><class_Caption>\n\n<x_0.2725><y_0.1234>HOUSTON’S LARGEST AND MOST PROGRESSIVE DEPARTMENT STORE<x_0.7168><y_0.1516><class_Caption>\n\n<x_0.1318><y_0.157><x_0.8574><y_0.7977><class_Picture>\n\n<x_0.1719><y_0.8063>Six Big Floors Brim Full of Seasonable Merchandise for the Home and Each Member of the Family<x_0.8154><y_0.8531><class_Caption>\n\n<x_0.334><y_0.8609>Make this Store Your Home and Headquarters When in Town<x_0.6494><y_0.8977><class_Caption>\n\n<x_0.2646><y_0.9094>W. C. M UNN COMPANY<x_0.7256><y_0.9313><class_Caption>\n\n<x_0.7832><y_0.9695>[ 39 ]<x_0.8213><y_0.9836><class_Page-footer>",
+  "elapsed_sec": 2.1357250809669495,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 357,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

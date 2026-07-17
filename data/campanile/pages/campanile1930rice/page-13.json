@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        449.91453752508363,
+        298.08,
+        1421.2355253511707,
+        1351.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        467.0749966555183,
+        1411.92,
+        1423.1855775250835,
+        1473.84
+      ],
+      "text": "INVESTMENT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.71118448160536,
+        1798.08,
+        290.010259264214,
+        1980.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        126.2058766555184,
+        2062.56,
+        1417.3354210033447,
+        2135.52
+      ],
+      "text": "CANCELLED 1930"
+    }
+  ],
+  "raw_text": "<x_0.2812><y_0.1242><x_0.7793><y_0.5633><class_Picture>\n\n<x_0.29><y_0.5883>INVESTMENT<x_0.7803><y_0.6141><class_Title>\n\n<x_0.1211><y_0.7492><x_0.1992><y_0.825><class_Picture>\n\n<x_0.1152><y_0.8594>CANCELLED 1930<x_0.7773><y_0.8898><class_Caption>",
+  "elapsed_sec": 1.1252408623695374,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 13,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

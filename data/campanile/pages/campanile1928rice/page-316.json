@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        259.0738285714285,
+        318.72,
+        849.5982857142858,
+        373.2
+      ],
+      "text": "THE TENNANT CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.52731428571434,
+        414.47999999999996,
+        794.3890285714285,
+        489.36
+      ],
+      "text": "CONSULTING AND CONSTRUCTING ENGINEERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        350.5690285714286,
+        695.52,
+        762.0047999999999,
+        781.92
+      ],
+      "text": "_Complete Power Plant Design and Equipment_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.29577142857147,
+        984.48,
+        735.4731428571429,
+        1023.8399999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.9312,
+        870.0,
+        1529.8621714285714,
+        922.5600000000001
+      ],
+      "text": "BENDER HOTEL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1021.0786285714285,
+        974.88,
+        1527.9113142857143,
+        1064.8799999999999
+      ],
+      "text": "Houston’s Homiest Hotel and Most Popular Restaurant"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1133.6430857142857,
+        1111.92,
+        1421.1994285714288,
+        1138.08
+      ],
+      "text": "J. E. DALEY, Manager"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        407.72914285714285,
+        1301.28,
+        1432.7094857142858,
+        1631.28
+      ],
+      "text": "The Second National Bank Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        548.7761142857142,
+        1803.8400000000001,
+        1286.0050285714285,
+        1876.8000000000002
+      ],
+      "text": "\"Growing With Houston\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        708.7464,
+        2030.6399999999999,
+        1129.7413714285715,
+        2066.16
+      ],
+      "text": "MAIN AT RUSK"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1040.1970285714285,
+        148.07999999999998,
+        1510.7437714285713,
+        828.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        533.3643428571428,
+        575.52,
+        573.3569142857142,
+        613.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        531.6085714285715,
+        860.64,
+        575.3077714285715,
+        900.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        173.43120000000002,
+        95.52000000000001,
+        1663.1057142857142,
+        2259.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1328>THE TENNANT CO.<x_0.498><y_0.1555><class_Caption>\n\n<x_0.2227><y_0.1727>CONSULTING AND CONSTRUCTING ENGINEERS<x_0.4697><y_0.2039><class_Caption>\n\n<x_0.2422><y_0.2898>_Complete Power Plant Design and Equipment_<x_0.4531><y_0.3258><class_Caption>\n\n<x_0.2559><y_0.4102>HOUSTON, TEXAS<x_0.4395><y_0.4266><class_Caption>\n\n<x_0.5889><y_0.3625>BENDER HOTEL<x_0.8467><y_0.3844><class_Caption>\n\n<x_0.5859><y_0.4062>Houston’s Homiest Hotel and Most Popular Restaurant<x_0.8457><y_0.4437><class_Caption>\n\n<x_0.6436><y_0.4633>J. E. DALEY, Manager<x_0.791><y_0.4742><class_Caption>\n\n<x_0.2715><y_0.5422>The Second National Bank Houston, Texas<x_0.7969><y_0.6797><class_Caption>\n\n<x_0.3438><y_0.7516>\"Growing With Houston\"<x_0.7217><y_0.782><class_Caption>\n\n<x_0.4258><y_0.8461>MAIN AT RUSK<x_0.6416><y_0.8609><class_Caption>\n\n<x_0.5957><y_0.0617><x_0.8369><y_0.3453><class_Picture>\n\n<x_0.3359><y_0.2398><x_0.3564><y_0.2555><class_Picture>\n\n<x_0.335><y_0.3586><x_0.3574><y_0.375><class_Picture>\n\n<x_0.1514><y_0.0398><x_0.915><y_0.9414><class_Picture>",
+  "elapsed_sec": 1.712572991847992,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 316,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

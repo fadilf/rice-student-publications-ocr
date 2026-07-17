@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        607.8760539325842,
+        114.48,
+        1042.0110831460674,
+        148.07999999999998
+      ],
+      "text": "**REGISTRATION DAY**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        154.62816179775282,
+        181.92000000000002,
+        1489.6031280898876,
+        748.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        192.65885842696625,
+        776.1600000000001,
+        1451.5724314606744,
+        828.72
+      ],
+      "text": "Students, new and old, crowd the Sallyport, while awe-stricken Slimes stage their first \"Foot Trace\" under the stern commands of domineering Sophomores"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.3834247191011,
+        933.84,
+        689.7883235955056,
+        1440.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.7717213483146,
+        1471.9199999999998,
+        643.9564584269663,
+        1548.72
+      ],
+      "text": "Shedding cloaks of formality, Slime and Slimess meet each other in chivalrous fashion--"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1009.636233707865,
+        954.48,
+        1493.5037123595507,
+        1631.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1059.1736539325843,
+        1663.1999999999998,
+        1455.473015730337,
+        1740.0
+      ],
+      "text": "At noon, the Sallyport suffers a calm while the bravest go home for lunch"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.33371685393257,
+        1638.7199999999998,
+        691.7386157303371,
+        2128.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        225.03370786516854,
+        2161.92,
+        626.9889168539327,
+        2190.0
+      ],
+      "text": "--while some go even further"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        903.1502831460675,
+        1837.4399999999998,
+        1491.553420224719,
+        2130.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        941.1809797752809,
+        2158.08,
+        1463.0791550561798,
+        2233.2
+      ],
+      "text": "The new-made Slime, dethroned \"con- noisseur,\" comes down to earth in a moth ball race"
+    }
+  ],
+  "raw_text": "<x_0.3838><y_0.0477>**REGISTRATION DAY**<x_0.6064><y_0.0617><class_Section-header>\n\n<x_0.1514><y_0.0758><x_0.8359><y_0.3117><class_Picture>\n\n<x_0.1709><y_0.3234>Students, new and old, crowd the Sallyport, while awe-stricken Slimes stage their first \"Foot Trace\" under the stern commands of domineering Sophomores<x_0.8164><y_0.3453><class_Caption>\n\n<x_0.1523><y_0.3891><x_0.4258><y_0.6><class_Picture>\n\n<x_0.1807><y_0.6133>Shedding cloaks of formality, Slime and Slimess meet each other in chivalrous fashion--<x_0.4023><y_0.6453><class_Caption>\n\n<x_0.5898><y_0.3977><x_0.8379><y_0.6797><class_Picture>\n\n<x_0.6152><y_0.693>At noon, the Sallyport suffers a calm while the bravest go home for lunch<x_0.8184><y_0.725><class_Caption>\n\n<x_0.1533><y_0.6828><x_0.4268><y_0.8867><class_Picture>\n\n<x_0.1875><y_0.9008>--while some go even further<x_0.3936><y_0.9125><class_Caption>\n\n<x_0.5352><y_0.7656><x_0.8369><y_0.8875><class_Picture>\n\n<x_0.5547><y_0.8992>The new-made Slime, dethroned \"con- noisseur,\" comes down to earth in a moth ball race<x_0.8223><y_0.9305><class_Caption>",
+  "elapsed_sec": 1.2685482800006866,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 146,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

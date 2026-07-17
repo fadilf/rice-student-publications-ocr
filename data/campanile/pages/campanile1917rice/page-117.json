@@ -1,0 +1,119 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        933.8608393632417,
+        498.72,
+        1086.1999189580317,
+        528.72
+      ],
+      "text": "## BROWN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.82799421128803,
+        555.12,
+        1088.150483357453,
+        778.0799999999999
+      ],
+      "text": "Playing his fourth year of college football, Mick proved himself the best half-back in the State. On both defense and offense he was equally strong and led his team with perfect generalship. In the State game he played above every man on the field and in the A. & M. game was the chief cause of the Farmers' defeat. A brilliant player and a true sportsman, Brown finishes his Texas athletic career an All-State man and probably the most popular athlete at Rice Institute."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        545.3084109985529,
+        1057.44,
+        745.2412619392185,
+        1087.44
+      ],
+      "text": "# FENDLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        543.3578465991317,
+        1115.52,
+        1090.1010477568739,
+        1400.64
+      ],
+      "text": "Erkie leaves us this year after four seasons of stellar work. He filled his position of full- back consistently and faithfully the whole season. A fast man, he lost no time getting to the line and hit it with every ounce of his strength. At running interference he ex- celled and his defensive work was always spectacular. \"Who can fill Erkie's place next year?\""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        870.8576092619393,
+        1655.52,
+        1086.1999189580317,
+        1685.52
+      ],
+      "text": "# FULWIER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.77855861070915,
+        1713.84,
+        1091.856555716353,
+        1903.2
+      ],
+      "text": "\"Piggy,\" playing guard, proved himself the best little lineman in the State. He was there with all that he had every second during which he played. His charge and fight overcame larger opponents by getting the jump and sticking with them. He displayed an ability which could result only in success. Although he has played his four years, Rice's little red-headed guard will long be remembered."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.72912301013022,
+        858.72,
+        434.7114095513748,
+        1574.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1152.9092214182342,
+        360.0,
+        1389.122570188133,
+        1094.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1154.8597858176556,
+        1320.0,
+        1394.7792069464542,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.5635><y_0.2078>## BROWN<x_0.6416><y_0.2203><class_Section-header>\n\n<x_0.2041><y_0.2313>Playing his fourth year of college football, Mick proved himself the best half-back in the State. On both defense and offense he was equally strong and led his team with perfect generalship. In the State game he played above every man on the field and in the A. & M. game was the chief cause of the Farmers' defeat. A brilliant player and a true sportsman, Brown finishes his Texas athletic career an All-State man and probably the most popular athlete at Rice Institute.<x_0.6426><y_0.3242><class_Text>\n\n<x_0.3643><y_0.4406># FENDLEY<x_0.4668><y_0.4531><class_Section-header>\n\n<x_0.3633><y_0.4648>Erkie leaves us this year after four seasons of stellar work. He filled his position of full- back consistently and faithfully the whole season. A fast man, he lost no time getting to the line and hit it with every ounce of his strength. At running interference he ex- celled and his defensive work was always spectacular. \"Who can fill Erkie's place next year?\"<x_0.6436><y_0.5836><class_Text>\n\n<x_0.5312><y_0.6898># FULWIER<x_0.6416><y_0.7023><class_Section-header>\n\n<x_0.2051><y_0.7141>\"Piggy,\" playing guard, proved himself the best little lineman in the State. He was there with all that he had every second during which he played. His charge and fight overcame larger opponents by getting the jump and sticking with them. He displayed an ability which could result only in success. Although he has played his four years, Rice's little red-headed guard will long be remembered.<x_0.6445><y_0.793><class_Text>\n\n<x_0.2061><y_0.3578><x_0.3076><y_0.6562><class_Picture>\n\n<x_0.6758><y_0.15><x_0.7969><y_0.4562><class_Picture>\n\n<x_0.6768><y_0.55><x_0.7998><y_0.8484><class_Picture>",
+  "elapsed_sec": 5.153869390487671,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 117,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

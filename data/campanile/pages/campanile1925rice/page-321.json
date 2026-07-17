@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        459.4228855721393,
+        136.8,
+        954.5794956645344,
+        183.84
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        552.8376221748401,
+        395.52,
+        1223.1224858564321,
+        596.16
+      ],
+      "text": "FAMILY TIES\nAND CLOTHES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        550.8874189054726,
+        622.5600000000001,
+        1205.9606970859986,
+        695.52
+      ],
+      "text": "SHE: \"MIGHTY PRETTY TIE JOE I LIKE IT.\"\nJOE'S ROOM-MATE :\"THANKS !\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.7389395877754,
+        935.52,
+        373.80896204690833,
+        1020.0
+      ],
+      "text": "F GIRLS AND\nBOYS ROOMED\nTOGETHER."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        135.68914285714285,
+        1306.8,
+        438.5557105899076,
+        1398.72
+      ],
+      "text": "LL I CAN BORROW\nFROM HIM IS A\nHANKERCHIEF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        446.16150334044073,
+        1518.72,
+        1202.2553108742004,
+        1614.48
+      ],
+      "text": "\" THIS IS MY TIE BY PEACEFUL POSSESSION\"\nIF YOU WEAR IT MUCH MORE IT WILL BE\nPIECEFUL POSSESSIONS\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        67.04198777540864,
+        1145.52,
+        417.49351528073913,
+        1235.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        63.3366015636105,
+        1269.3600000000001,
+        419.44371855010655,
+        1993.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3125><y_0.057># Campanie<x_0.5664><y_0.0766><class_Title>\n\n<x_0.3604><y_0.1648>FAMILY TIES\nAND CLOTHES<x_0.7041><y_0.2484><class_Section-header>\n\n<x_0.3594><y_0.2594>SHE: \"MIGHTY PRETTY TIE JOE I LIKE IT.\"\nJOE'S ROOM-MATE :\"THANKS !\"<x_0.6953><y_0.2898><class_Text>\n\n<x_0.1455><y_0.3898>F GIRLS AND\nBOYS ROOMED\nTOGETHER.<x_0.2686><y_0.425><class_Caption>\n\n<x_0.1465><y_0.5445>LL I CAN BORROW\nFROM HIM IS A\nHANKERCHIEF<x_0.3018><y_0.5828><class_Caption>\n\n<x_0.3057><y_0.6328>\" THIS IS MY TIE BY PEACEFUL POSSESSION\"\nIF YOU WEAR IT MUCH MORE IT WILL BE\nPIECEFUL POSSESSIONS\"<x_0.6934><y_0.6727><class_Text>\n\n<x_0.1113><y_0.4773><x_0.291><y_0.5148><class_Picture>\n\n<x_0.1094><y_0.5289><x_0.292><y_0.8305><class_Picture>",
+  "elapsed_sec": 5.329843461513519,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 321,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

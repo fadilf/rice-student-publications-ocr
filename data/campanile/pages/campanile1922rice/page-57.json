@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        1008.8629220684633,
+        268.08,
+        1288.690639475601,
+        2105.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        399.48200436999275,
+        487.44,
+        721.2351289147852,
+        570.0
+      ],
+      "text": "MARION LEE LINDSEY Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        168.98976605972328,
+        586.8,
+        953.6773861616898,
+        727.4399999999999
+      ],
+      "text": "Candidate for B. A. degree; Football, '17-'19: Track, '20- '22, Captain, '21; President Junior Class, '21: Treasurer Stu- dents' Association, '22; Interclub Council: Alpha Rho, '22: Hal Committee, '22 Social Secretary Y. M. C. A.; \"R\" Association, Executive Board, '22."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        355.6065782957029,
+        960.0,
+        772.7156288419519,
+        1040.6399999999999
+      ],
+      "text": "WILLIAM ADDISON McELROY Belton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        172.88980393299346,
+        1061.28,
+        957.3824221412963,
+        1113.84
+      ],
+      "text": "Candidate for B.A. degree; Architectural Society; Dra-matic Club."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        376.666782811362,
+        1321.9199999999998,
+        753.6054432629279,
+        1400.64
+      ],
+      "text": "HUGH RALEIGH MCKEAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        170.93978499635836,
+        1421.28,
+        959.3324410779315,
+        1586.16
+      ],
+      "text": "Candidate for B.S. degree (E. E.); Engineering Society. '19-'22, Treasurer, '21 ; Y. M. C . A., '19-’22, Secretary, '20~ '21; Hollister Delegate, '20; Assistant in Engineering, '19~ '22; Assistant in Mathematics, '19 '22; Hall Committee, '20 '21; Hohenthal Scholarship, '19'22; Football, '21 Basket- ball, '19\"22, Captain,'22; \"R\" association."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        372.76674493809173,
+        1828.0800000000002,
+        763.1605360524399,
+        1908.72
+      ],
+      "text": "LOGAN PATTON MARSHALL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.3100993445011,
+        1927.44,
+        568.9386499635833,
+        1955.52
+      ],
+      "text": "Candidate for B.\\&A. degree!"
+    }
+  ],
+  "raw_text": "<x_0.6045><y_0.1117><x_0.748><y_0.8773><class_Picture>\n\n<x_0.292><y_0.2031>MARION LEE LINDSEY Beaumont, Texas<x_0.457><y_0.2375><class_Section-header>\n\n<x_0.1738><y_0.2445>Candidate for B. A. degree; Football, '17-'19: Track, '20- '22, Captain, '21; President Junior Class, '21: Treasurer Stu- dents' Association, '22; Interclub Council: Alpha Rho, '22: Hal Committee, '22 Social Secretary Y. M. C. A.; \"R\" Association, Executive Board, '22.<x_0.5762><y_0.3031><class_Text>\n\n<x_0.2695><y_0.4>WILLIAM ADDISON McELROY Belton, Texas<x_0.4834><y_0.4336><class_Section-header>\n\n<x_0.1758><y_0.4422>Candidate for B.A. degree; Architectural Society; Dra-matic Club.<x_0.5781><y_0.4641><class_Text>\n\n<x_0.2803><y_0.5508>HUGH RALEIGH MCKEAN Houston, Texas<x_0.4736><y_0.5836><class_Section-header>\n\n<x_0.1748><y_0.5922>Candidate for B.S. degree (E. E.); Engineering Society. '19-'22, Treasurer, '21 ; Y. M. C . A., '19-’22, Secretary, '20~ '21; Hollister Delegate, '20; Assistant in Engineering, '19~ '22; Assistant in Mathematics, '19 '22; Hall Committee, '20 '21; Hohenthal Scholarship, '19'22; Football, '21 Basket- ball, '19\"22, Captain,'22; \"R\" association.<x_0.5791><y_0.6609><class_Text>\n\n<x_0.2783><y_0.7617>LOGAN PATTON MARSHALL Houston, Texas<x_0.4785><y_0.7953><class_Section-header>\n\n<x_0.1914><y_0.8031>Candidate for B.\\&A. degree!<x_0.3789><y_0.8148><class_Text>",
+  "elapsed_sec": 1.3727590143680573,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 57,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

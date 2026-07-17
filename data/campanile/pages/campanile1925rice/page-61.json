@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        400.33172651030566,
+        129.36,
+        901.3389464108031,
+        181.92000000000002
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        394.6761370291401,
+        260.64,
+        903.0941293532339,
+        298.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        63.3366015636105,
+        380.64,
+        533.7256301350391,
+        963.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        764.2396565742715,
+        376.8,
+        1240.2842746268657,
+        971.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        65.28680483297796,
+        1321.9199999999998,
+        537.4310163468372,
+        1912.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        769.8952460554373,
+        1310.64,
+        1242.234477896233,
+        1899.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1320.242608670931,
+        127.44,
+        1518.383260838664,
+        2255.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        59.4361950248756,
+        1010.64,
+        468.9788815920398,
+        1104.48
+      ],
+      "text": "JOHN LESLIE FRANKLIN Bastrop, Louisiana Candidate for B.S. in M.E."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        817.4802058280029,
+        1006.8,
+        1194.6495181236673,
+        1072.56
+      ],
+      "text": "MARY MARTHA FREEMAN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        771.8454493248047,
+        1078.08,
+        1243.989660838664,
+        1132.56
+      ],
+      "text": "Candidate for B.A. degree; E.B L.S.; Y.W.C.A.; Dramatic Club."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        61.38639829424307,
+        1946.1599999999999,
+        531.7754268656716,
+        2047.4399999999998
+      ],
+      "text": "JOSEPH STEPHEN GALLEGLY, JR. San Antonio, Texas Candidate for B.A. degrees."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        861.3597793887704,
+        1944.48,
+        1158.3757373134329,
+        2008.08
+      ],
+      "text": "H. A. GIBBON Ardmore, Oklahoma"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        773.6006322672353,
+        2015.52,
+        1247.8900673773987,
+        2122.56
+      ],
+      "text": "Candidate for B.S.in E.E.; Campanile Staff Photographer '24-'25; Engineering Society '21-'25; President Third Term '24-’25; R and Quill Association."
+    }
+  ],
+  "raw_text": "<x_0.2822><y_0.0539># COMPANIES<x_0.5391><y_0.0758><class_Caption>\n\n<x_0.2793><y_0.1086><x_0.54><y_0.1242><class_Picture>\n\n<x_0.1094><y_0.1586><x_0.3506><y_0.4016><class_Picture>\n\n<x_0.4688><y_0.157><x_0.7129><y_0.4047><class_Picture>\n\n<x_0.1104><y_0.5508><x_0.3525><y_0.7969><class_Picture>\n\n<x_0.4717><y_0.5461><x_0.7139><y_0.7914><class_Picture>\n\n<x_0.7539><y_0.0531><x_0.8555><y_0.9398><class_Picture>\n\n<x_0.1074><y_0.4211>JOHN LESLIE FRANKLIN Bastrop, Louisiana Candidate for B.S. in M.E.<x_0.3174><y_0.4602><class_Caption>\n\n<x_0.4961><y_0.4195>MARY MARTHA FREEMAN Houston, Texas<x_0.6895><y_0.4469><class_Caption>\n\n<x_0.4727><y_0.4492>Candidate for B.A. degree; E.B L.S.; Y.W.C.A.; Dramatic Club.<x_0.7148><y_0.4719><class_Caption>\n\n<x_0.1084><y_0.8109>JOSEPH STEPHEN GALLEGLY, JR. San Antonio, Texas Candidate for B.A. degrees.<x_0.3496><y_0.8531><class_Caption>\n\n<x_0.5186><y_0.8102>H. A. GIBBON Ardmore, Oklahoma<x_0.6709><y_0.8367><class_Caption>\n\n<x_0.4736><y_0.8398>Candidate for B.S.in E.E.; Campanile Staff Photographer '24-'25; Engineering Society '21-'25; President Third Term '24-’25; R and Quill Association.<x_0.7168><y_0.8844><class_Caption>",
+  "elapsed_sec": 3.429808884859085,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 61,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

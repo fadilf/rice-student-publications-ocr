@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        389.06820260492043,
+        676.8,
+        1265.2617308248914,
+        727.4399999999999
+      ],
+      "text": "THE FOOTBALL TEAM OF 1916"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.77855861070915,
+        787.44,
+        1409.9936092619391,
+        1614.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.979531114327,
+        1657.44,
+        1368.056474674385,
+        1693.2
+      ],
+      "text": "TOP ROW: ARBUCKLE (COACH), J. W. MCFARLAND, JARVIS, DAIN, POITS, KALB, GRIPON, CARROLL, JACKSON, CUMMINGS (ASSISTANT COACH), STANDISH (ASSISTANT Coach)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.0289667149059,
+        1696.8,
+        1301.5422286541243,
+        1713.84
+      ],
+      "text": "MIDDLE ROW: RUDD, BELL, FULWIER, BROWN (CAPTAIN), FENDLEY, DORMANT, MCFARLAND (L. H.)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        682.4330882778581,
+        1717.44,
+        973.8474095513748,
+        1732.56
+      ],
+      "text": "BOITOM ROW; BRICK, VANCE"
+    }
+  ],
+  "raw_text": "<x_0.2842><y_0.282>THE FOOTBALL TEAM OF 1916<x_0.7334><y_0.3031><class_Title>\n\n<x_0.2051><y_0.3281><x_0.8076><y_0.6727><class_Picture>\n\n<x_0.2334><y_0.6906>TOP ROW: ARBUCKLE (COACH), J. W. MCFARLAND, JARVIS, DAIN, POITS, KALB, GRIPON, CARROLL, JACKSON, CUMMINGS (ASSISTANT COACH), STANDISH (ASSISTANT Coach)<x_0.7861><y_0.7055><class_Text>\n\n<x_0.2324><y_0.707>MIDDLE ROW: RUDD, BELL, FULWIER, BROWN (CAPTAIN), FENDLEY, DORMANT, MCFARLAND (L. H.)<x_0.752><y_0.7141><class_Text>\n\n<x_0.4346><y_0.7156>BOITOM ROW; BRICK, VANCE<x_0.584><y_0.7219><class_Text>",
+  "elapsed_sec": 1.4959436058998108,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 116,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

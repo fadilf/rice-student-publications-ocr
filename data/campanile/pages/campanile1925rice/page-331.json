@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        785.7871346478873,
+        625.812,
+        962.4690140845071,
+        667.4359999999999
+      ],
+      "text": "L’ENVOI"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        470.5929577464789,
+        722.128,
+        1252.6758873239437,
+        797.874
+      ],
+      "text": "In the name of Doc Lovett the compassionate and merciful."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        468.62545352112676,
+        820.6220000000001,
+        1250.7083830985912,
+        901.934
+      ],
+      "text": "There is no God but J. T. McCants and Noah Wade is his prophet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        466.6579492957747,
+        918.8739999999999,
+        1250.7083830985912,
+        992.684
+      ],
+      "text": "To the children of the Lord and the Defenders of the faith be it said. And it is said as follows:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        464.8871954929577,
+        1017.126,
+        1250.7083830985912,
+        1255.496
+      ],
+      "text": "My children, if ye be critical, remember that there are more things in heaven and earth than are dreamed of in your philosophy. And a few of these things are contained herein. If there be aught which sitteth not to your liking, forget not your sins and iniquities bear testimony against you."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        462.9196912676057,
+        1270.5,
+        1248.7408788732391,
+        1347.94
+      ],
+      "text": "To the pure all things scurrilous. And evil deeds must have a name."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        464.8871954929577,
+        1368.752,
+        860.5522952112677,
+        1408.4399999999998
+      ],
+      "text": "Be not like the tumblebug."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        458.9846828169014,
+        1429.252,
+        1245.0026208450704,
+        1508.628
+      ],
+      "text": "There is no conscience but a guilty conscience. An honest accusation is good for the soul."
+    }
+  ],
+  "raw_text": "<x_0.4727><y_0.2586>L’ENVOI<x_0.5625><y_0.2758><class_Title>\n\n<x_0.3125><y_0.2984>In the name of Doc Lovett the compassionate and merciful.<x_0.71><y_0.3297><class_Text>\n\n<x_0.3115><y_0.3391>There is no God but J. T. McCants and Noah Wade is his prophet.<x_0.709><y_0.3727><class_Text>\n\n<x_0.3105><y_0.3797>To the children of the Lord and the Defenders of the faith be it said. And it is said as follows:<x_0.709><y_0.4102><class_Text>\n\n<x_0.3096><y_0.4203>My children, if ye be critical, remember that there are more things in heaven and earth than are dreamed of in your philosophy. And a few of these things are contained herein. If there be aught which sitteth not to your liking, forget not your sins and iniquities bear testimony against you.<x_0.709><y_0.5188><class_Text>\n\n<x_0.3086><y_0.525>To the pure all things scurrilous. And evil deeds must have a name.<x_0.708><y_0.557><class_Text>\n\n<x_0.3096><y_0.5656>Be not like the tumblebug.<x_0.5107><y_0.582><class_Text>\n\n<x_0.3066><y_0.5906>There is no conscience but a guilty conscience. An honest accusation is good for the soul.<x_0.7061><y_0.6234><class_Text>",
+  "elapsed_sec": 4.507362365722656,
+  "image_size": [
+    1679,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.62",
+  "page": 331,
+  "render_size": [
+    1679,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.62",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

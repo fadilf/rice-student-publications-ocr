@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        261.087796178344,
+        553.2,
+        480.09139363057324,
+        596.16
+      ],
+      "text": "BUCK, DOROTHY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        171.57519490445858,
+        712.56,
+        487.6970394904459,
+        753.84
+      ],
+      "text": "BUSH, LEONARD EWING Huntsville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        264.79311082802553,
+        811.92,
+        567.6538292993631,
+        853.1999999999999
+      ],
+      "text": "CAMPBELL, JAMES IRA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.6034242038217,
+        937.44,
+        542.8867261146496,
+        978.72
+      ],
+      "text": "CAPELL, LIDA MARGARET Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.62502929936304,
+        1096.8,
+        504.8584968152867,
+        1138.08
+      ],
+      "text": "CARSON, MARGAN STEELE Texarkana, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        232.42036178343952,
+        1196.16,
+        565.7036636942676,
+        1237.4399999999998
+      ],
+      "text": "CHAMBERS, ROY EDWARD Port Arthur, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        196.342298089172,
+        1325.52,
+        565.7036636942676,
+        1364.8799999999999
+      ],
+      "text": "CHAPMAN, EDWIN MARION Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        167.67486369426751,
+        1483.2,
+        567.6538292993631,
+        1524.48
+      ],
+      "text": "CHAVANNE, EDWARD FAUCETT Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        266.743276433121,
+        1584.48,
+        567.6538292993631,
+        1623.84
+      ],
+      "text": "CHRISTENSON, GLADYS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        167.67486369426751,
+        1860.0,
+        445.76847898089176,
+        1901.28
+      ],
+      "text": "CLARK, NOLAN J. League City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.09442038216565,
+        1959.3600000000001,
+        565.7036636942676,
+        2000.64
+      ],
+      "text": "CLARKE, LOUISE Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        630.4491617834394,
+        335.52000000000004,
+        1388.4785324840764,
+        2107.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.209><y_0.2305>BUCK, DOROTHY Houston, Texas<x_0.3213><y_0.2484><class_Caption>\n\n<x_0.1631><y_0.2969>BUSH, LEONARD EWING Huntsville, Texas<x_0.3252><y_0.3141><class_Caption>\n\n<x_0.2109><y_0.3383>CAMPBELL, JAMES IRA Houston, Texas<x_0.3662><y_0.3555><class_Caption>\n\n<x_0.1826><y_0.3906>CAPELL, LIDA MARGARET Houston, Texas<x_0.3535><y_0.4078><class_Caption>\n\n<x_0.1621><y_0.457>CARSON, MARGAN STEELE Texarkana, Texas<x_0.334><y_0.4742><class_Caption>\n\n<x_0.1943><y_0.4984>CHAMBERS, ROY EDWARD Port Arthur, Texas<x_0.3652><y_0.5156><class_Caption>\n\n<x_0.1758><y_0.5523>CHAPMAN, EDWIN MARION Lake Charles, Louisiana<x_0.3652><y_0.5687><class_Caption>\n\n<x_0.1611><y_0.618>CHAVANNE, EDWARD FAUCETT Lake Charles, Louisiana<x_0.3662><y_0.6352><class_Caption>\n\n<x_0.2119><y_0.6602>CHRISTENSON, GLADYS Houston, Texas<x_0.3662><y_0.6766><class_Caption>\n\n<x_0.1611><y_0.775>CLARK, NOLAN J. League City, Texas<x_0.3037><y_0.7922><class_Caption>\n\n<x_0.249><y_0.8164>CLARKE, LOUISE Houston, Texas<x_0.3652><y_0.8336><class_Caption>\n\n<x_0.3984><y_0.1398><x_0.7871><y_0.8781><class_Picture>",
+  "elapsed_sec": 1.1039117872714996,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 113,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

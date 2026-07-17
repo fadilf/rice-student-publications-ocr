@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.4014857142857,
+        420.0,
+        1295.5642285714287,
+        579.36
+      ],
+      "text": "Long and Short Leaf Yellow Pine\nSouthern Hardwoods"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        371.4432,
+        918.7199999999999,
+        1255.571657142857,
+        974.88
+      ],
+      "text": "LUMBER TIMBERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        701.1380571428572,
+        1020.0,
+        881.9825142857142,
+        1074.48
+      ],
+      "text": "TIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        243.85714285714286,
+        1498.08,
+        1388.8152,
+        1604.8799999999999
+      ],
+      "text": "Kirby Lumber Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        636.3695999999999,
+        1625.52,
+        992.5961142857143,
+        1664.8799999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        381.0023999999999,
+        1987.4399999999998,
+        1236.4532571428572,
+        2028.72
+      ],
+      "text": "Ask your retail dealer for \" KIRBY'S STOCK\""
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.175>Long and Short Leaf Yellow Pine\nSouthern Hardwoods<x_0.7266><y_0.2414><class_Caption>\n\n<x_0.2529><y_0.3828>LUMBER TIMBERS<x_0.7061><y_0.4062><class_Caption>\n\n<x_0.4219><y_0.425>TIES<x_0.5146><y_0.4477><class_Caption>\n\n<x_0.1875><y_0.6242>Kirby Lumber Company<x_0.7744><y_0.6687><class_Caption>\n\n<x_0.3887><y_0.6773>HOUSTON, TEXAS<x_0.5713><y_0.6937><class_Caption>\n\n<x_0.2578><y_0.8281>Ask your retail dealer for \" KIRBY'S STOCK\"<x_0.6963><y_0.8453><class_Caption>",
+  "elapsed_sec": 1.9513720870018005,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 287,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

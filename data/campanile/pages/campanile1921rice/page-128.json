@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.39875668789807,
+        311.28000000000003,
+        1036.083607643312,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1078.0121681528663,
+        511.91999999999996,
+        1449.518715923567,
+        560.64
+      ],
+      "text": "STEVENSON, ALLEN HENRY Alvin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1066.701207643312,
+        674.88,
+        1426.5067617834393,
+        723.8399999999999
+      ],
+      "text": "STEVENSON, HOMER MORLE Wichita, Kansas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1146.6579974522292,
+        781.92,
+        1462.7798420382167,
+        828.72
+      ],
+      "text": "STOCKBRIDGE, MILDRED Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.235414012739,
+        926.1600000000001,
+        1413.2456356687896,
+        974.88
+      ],
+      "text": "STOKES, JAMES BYRON Lufkin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1068.456356687898,
+        1072.56,
+        1411.2954700636942,
+        1119.36
+      ],
+      "text": "STOKES, THELMA BERTHA Lufkin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1133.2018547770701,
+        1177.44,
+        1460.8296764331212,
+        1226.16
+      ],
+      "text": "STRICKER, JOSEPHINE D. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1087.5679796178345,
+        1323.84,
+        1443.6682191082803,
+        1370.64
+      ],
+      "text": "STUDDERD, LEOLA EILEEN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1068.456356687898,
+        1449.36,
+        1428.456927388535,
+        1496.1599999999999
+      ],
+      "text": "SWARTZ, CHARLES YANCEY San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1133.2018547770701,
+        1554.48,
+        1464.730007643312,
+        1601.28
+      ],
+      "text": "SWETT, LILLIAN SIDNEY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1154.263643312102,
+        1685.52,
+        1378.9227210191082,
+        1732.56
+      ],
+      "text": "THOMAS, LONNIE Greenville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1068.456356687898,
+        1811.2800000000002,
+        1451.2738649681528,
+        1858.08
+      ],
+      "text": "TADLOCK, CHARLES PATILLO Stamford, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1081.9124993630573,
+        1916.16,
+        1466.485156687898,
+        1963.1999999999998
+      ],
+      "text": "THEILEPAPE, MENNA LOUISE Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2148><y_0.1297><x_0.6064><y_0.8695><class_Picture>\n\n<x_0.6279><y_0.2133>STEVENSON, ALLEN HENRY Alvin, Texas<x_0.8184><y_0.2336><class_Text>\n\n<x_0.6221><y_0.2812>STEVENSON, HOMER MORLE Wichita, Kansas<x_0.8066><y_0.3016><class_Text>\n\n<x_0.6631><y_0.3258>STOCKBRIDGE, MILDRED Houston, Texas<x_0.8252><y_0.3453><class_Text>\n\n<x_0.6475><y_0.3859>STOKES, JAMES BYRON Lufkin, Texas<x_0.7998><y_0.4062><class_Text>\n\n<x_0.623><y_0.4469>STOKES, THELMA BERTHA Lufkin, Texas<x_0.7988><y_0.4664><class_Text>\n\n<x_0.6562><y_0.4906>STRICKER, JOSEPHINE D. Houston, Texas<x_0.8242><y_0.5109><class_Text>\n\n<x_0.6328><y_0.5516>STUDDERD, LEOLA EILEEN Houston, Texas<x_0.8154><y_0.5711><class_Text>\n\n<x_0.623><y_0.6039>SWARTZ, CHARLES YANCEY San Antonio, Texas<x_0.8076><y_0.6234><class_Text>\n\n<x_0.6562><y_0.6477>SWETT, LILLIAN SIDNEY Houston, Texas<x_0.8262><y_0.6672><class_Text>\n\n<x_0.667><y_0.7023>THOMAS, LONNIE Greenville, Texas<x_0.7822><y_0.7219><class_Text>\n\n<x_0.623><y_0.7547>TADLOCK, CHARLES PATILLO Stamford, Texas<x_0.8193><y_0.7742><class_Text>\n\n<x_0.6299><y_0.7984>THEILEPAPE, MENNA LOUISE Houston, Texas<x_0.8271><y_0.818><class_Text>",
+  "elapsed_sec": 1.1153846085071564,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 128,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

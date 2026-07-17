@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        310.8173964463398,
+        365.52,
+        1360.2217756929638,
+        541.92
+      ],
+      "text": "To the Freshman: ENGINEER and ARCHITECT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        634.5511391613362,
+        701.2800000000001,
+        1030.8324434968017,
+        753.84
+      ],
+      "text": "We have supplied"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        444.2113000710733,
+        802.56,
+        1227.022892395167,
+        1042.56
+      ],
+      "text": "# Instruments and Drafting Supplies"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        375.56414498933907,
+        1072.56,
+        1303.0808199004975,
+        1125.12
+      ],
+      "text": "At a DISCOUNT for the past ten years."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        541.3314228855721,
+        1170.0,
+        1126.0023630419332,
+        1222.56
+      ],
+      "text": "Why not let us supply yours?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        447.9166862828713,
+        1387.4399999999998,
+        1223.1224858564321,
+        1516.8
+      ],
+      "text": "TEXAS BLUE PRINT & SUPPLY CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        598.4723786780384,
+        1561.92,
+        994.5586626865671,
+        1593.8400000000001
+      ],
+      "text": "Fannin and Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        541.3314228855721,
+        1623.84,
+        1127.9525663113006,
+        1659.3600000000001
+      ],
+      "text": "\"Next to the Corner\" 514 Fannin Street"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        459.4228855721393,
+        1798.08,
+        1209.8611036247335,
+        2066.16
+      ],
+      "text": "Let us help you with your building and financing problems..."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        432.7051007818053,
+        2148.72,
+        1243.989660838664,
+        2182.56
+      ],
+      "text": "SOUTH TEXAS LUMBER COMPANY"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        175.6683098791756,
+        2212.56,
+        1421.2631380241648,
+        2242.56
+      ],
+      "text": "Preston 1199 2800 McKINNEY AVENUE Preston 1199"
+    }
+  ],
+  "raw_text": "<x_0.2363><y_0.1523>To the Freshman: ENGINEER and ARCHITECT<x_0.7744><y_0.2258><class_Text>\n\n<x_0.4023><y_0.2922>We have supplied<x_0.6055><y_0.3141><class_Text>\n\n<x_0.3047><y_0.3344># Instruments and Drafting Supplies<x_0.7061><y_0.4344><class_Title>\n\n<x_0.2695><y_0.4469>At a DISCOUNT for the past ten years.<x_0.7451><y_0.4688><class_Text>\n\n<x_0.3545><y_0.4875>Why not let us supply yours?<x_0.6543><y_0.5094><class_Text>\n\n<x_0.3066><y_0.5781>TEXAS BLUE PRINT & SUPPLY CO.<x_0.7041><y_0.632><class_Text>\n\n<x_0.3838><y_0.6508>Fannin and Texas<x_0.5869><y_0.6641><class_Text>\n\n<x_0.3545><y_0.6766>\"Next to the Corner\" 514 Fannin Street<x_0.6553><y_0.6914><class_Text>\n\n<x_0.3125><y_0.7492>Let us help you with your building and financing problems...<x_0.6973><y_0.8609><class_Text>\n\n<x_0.2988><y_0.8953>SOUTH TEXAS LUMBER COMPANY<x_0.7148><y_0.9094><class_Text>\n\n<x_0.167><y_0.9219>Preston 1199 2800 McKINNEY AVENUE Preston 1199<x_0.8057><y_0.9344><class_Page-footer>",
+  "elapsed_sec": 2.510791838169098,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 390,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

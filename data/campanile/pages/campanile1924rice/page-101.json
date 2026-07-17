@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Table",
+      "bbox": [
+        209.4906913756237,
+        277.44,
+        1402.343857448325,
+        2111.28
+      ],
+      "text": "\\begin{tabular}{cc}\n\\multicolumn{2}{c}{**Sophomores %**}\\\\\nHICKET, DEBORAH MAY Houston, Texas & \\\\\nHICKET. THOMAS EARL Houston, Texas & HICKET, RUTH MARY Houston, Texas\\\\\nHILL, MARTHA FRANCES Houston, Texas & HITON, WESLEY HERBERT Carlsbad, New Mexico\\\\\nHILLYER, RAY HAUTON Rosenberg, Texas & HOENCKE, WILL POWERS Houston, Texas\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        36.240182466143956,
+        104.88000000000001,
+        1585.1543606557377,
+        2295.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1156>\\begin{tabular}{cc}\n\\multicolumn{2}{c}{**Sophomores %**}\\\\\nHICKET, DEBORAH MAY Houston, Texas & \\\\\nHICKET. THOMAS EARL Houston, Texas & HICKET, RUTH MARY Houston, Texas\\\\\nHILL, MARTHA FRANCES Houston, Texas & HITON, WESLEY HERBERT Carlsbad, New Mexico\\\\\nHILLYER, RAY HAUTON Rosenberg, Texas & HOENCKE, WILL POWERS Houston, Texas\\\\\n\\end{tabular}<x_0.7969><y_0.8797><class_Table>\n\n<x_0.0967><y_0.0437><x_0.8906><y_0.9563><class_Picture>",
+  "elapsed_sec": 1.4155532717704773,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 101,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

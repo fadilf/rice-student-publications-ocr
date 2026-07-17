@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.9073725947522,
+        339.36,
+        687.7664466472304,
+        926.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        274.51325947521866,
+        952.56,
+        695.3723335276968,
+        1006.8
+      ],
+      "text": "A house that combines pleasing service with genuine hospitality"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        364.02869737609325,
+        1025.52,
+        604.1016909620993,
+        1081.9199999999998
+      ],
+      "text": "B. B. MORTON, Manager"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        800.0995451895045,
+        406.8,
+        1350.6487416909622,
+        498.72
+      ],
+      "text": "THE RICE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        962.1634425655976,
+        540.0,
+        1184.879412244898,
+        568.08
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1023.0105376093294,
+        592.5600000000001,
+        1129.687976676385,
+        618.7199999999999
+      ],
+      "text": "TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1024.9607650145772,
+        665.52,
+        1122.0820897959184,
+        783.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        817.261546355685,
+        939.36,
+        1327.8310810495627,
+        1018.08
+      ],
+      "text": "The center of social activities of Rice students and their friends"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        838.3240023323614,
+        1291.92,
+        1461.0316128279883,
+        1353.8400000000001
+      ],
+      "text": "\"ONLY The BEST\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        897.4158927113704,
+        1471.9199999999998,
+        1403.8899498542273,
+        1528.0800000000002
+      ],
+      "text": "THIS ACCURATELY DESCRIBES EVERY ARTICLE IN OUR COMPLETE LINE OF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.4235475218657,
+        1616.16,
+        1459.0813854227406,
+        1781.28
+      ],
+      "text": "DRUGS. TOILET ACCESSORIES, STATIONERY, CANDIES and PERIODICALS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        937.3955545189506,
+        1860.0,
+        1361.9600606413994,
+        1908.72
+      ],
+      "text": "See Our Rice Jewelry"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        853.5357760932943,
+        2002.5600000000002,
+        1447.7700664723031,
+        2118.7200000000003
+      ],
+      "text": "Heinrich’s Pharmacy \"SERVICE\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        954.3625329446063,
+        2167.44,
+        1344.7980594752187,
+        2191.92
+      ],
+      "text": "EAGLE AND FANNIN STREETS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.1598227405248,
+        1286.16,
+        682.1107871720117,
+        2227.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1414><x_0.4404><y_0.3859><class_Picture>\n\n<x_0.2285><y_0.3969>A house that combines pleasing service with genuine hospitality<x_0.4443><y_0.4195><class_Caption>\n\n<x_0.2744><y_0.4273>B. B. MORTON, Manager<x_0.3975><y_0.4508><class_Caption>\n\n<x_0.498><y_0.1695>THE RICE<x_0.7803><y_0.2078><class_Title>\n\n<x_0.5811><y_0.225>HOUSTON<x_0.6953><y_0.2367><class_Caption>\n\n<x_0.6123><y_0.2469>TEXAS<x_0.667><y_0.2578><class_Caption>\n\n<x_0.6133><y_0.2773><x_0.6631><y_0.3266><class_Picture>\n\n<x_0.5068><y_0.3914>The center of social activities of Rice students and their friends<x_0.7686><y_0.4242><class_Text>\n\n<x_0.5176><y_0.5383>\"ONLY The BEST\"<x_0.8369><y_0.5641><class_Section-header>\n\n<x_0.5479><y_0.6133>THIS ACCURATELY DESCRIBES EVERY ARTICLE IN OUR COMPLETE LINE OF<x_0.8076><y_0.6367><class_Text>\n\n<x_0.5156><y_0.6734>DRUGS. TOILET ACCESSORIES, STATIONERY, CANDIES and PERIODICALS<x_0.8359><y_0.7422><class_Text>\n\n<x_0.5684><y_0.775>See Our Rice Jewelry<x_0.7861><y_0.7953><class_Text>\n\n<x_0.5254><y_0.8344>Heinrich’s Pharmacy \"SERVICE\"<x_0.8301><y_0.8828><class_Text>\n\n<x_0.5771><y_0.9031>EAGLE AND FANNIN STREETS<x_0.7773><y_0.9133><class_Text>\n\n<x_0.1914><y_0.5359><x_0.4375><y_0.9281><class_Picture>",
+  "elapsed_sec": 1.1820738911628723,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 285,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

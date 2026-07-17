@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        642.1311253644313,
+        358.08,
+        981.0806483965014,
+        421.92
+      ],
+      "text": "SENIOR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.71593702623906,
+        1029.36,
+        539.3541411078717,
+        1051.92
+      ],
+      "text": "JOHN FREDERICK KLOTZ"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        293.62548804664726,
+        1070.64,
+        459.1997947521866,
+        1093.2
+      ],
+      "text": "Mexia, Texas."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        179.34216209912537,
+        1111.92,
+        571.7279160349855,
+        1237.4399999999998
+      ],
+      "text": "Candidate for B.A. degree; Con- gressional Club '19; Owl Literary Society '17; Y.M.C.A. '17-'18; Track '19-'20; Hall Committee '19; Goethe- Verein '16; Engineering Society '17- '19; \"R\" Association."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        724.0406763848397,
+        1226.16,
+        893.5154379008746,
+        1246.8
+      ],
+      "text": "LOENA KING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        718.3850169096211,
+        1267.44,
+        901.121324781341,
+        1288.08
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        659.2931265306123,
+        1306.8,
+        952.6073282798835,
+        1329.36
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1104.9200886297378,
+        1423.1999999999998,
+        1381.072289212828,
+        1445.52
+      ],
+      "text": "JOHN LEWIS KNAPP"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1131.6382040816327,
+        1462.5600000000002,
+        1350.6487416909622,
+        1485.1200000000001
+      ],
+      "text": "San Angelo, Texas."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1043.877970845481,
+        1503.8400000000001,
+        1438.213952186589,
+        1546.8
+      ],
+      "text": "Candidate for B.Sc. degree in E.E.; Engineering Society ' 16-'20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        166.08061574344023,
+        1884.48,
+        1449.720293877551,
+        2242.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.417><y_0.1492>SENIOR<x_0.5908><y_0.1758><class_Caption>\n\n<x_0.1963><y_0.4289>JOHN FREDERICK KLOTZ<x_0.3643><y_0.4383><class_Caption>\n\n<x_0.2383><y_0.4461>Mexia, Texas.<x_0.3232><y_0.4555><class_Caption>\n\n<x_0.1797><y_0.4633>Candidate for B.A. degree; Con- gressional Club '19; Owl Literary Society '17; Y.M.C.A. '17-'18; Track '19-'20; Hall Committee '19; Goethe- Verein '16; Engineering Society '17- '19; \"R\" Association.<x_0.3809><y_0.5156><class_Caption>\n\n<x_0.459><y_0.5109>LOENA KING<x_0.5459><y_0.5195><class_Caption>\n\n<x_0.4561><y_0.5281>Houston, Texas.<x_0.5498><y_0.5367><class_Caption>\n\n<x_0.4258><y_0.5445>Candidate for B. A. degree.<x_0.5762><y_0.5539><class_Caption>\n\n<x_0.6543><y_0.593>JOHN LEWIS KNAPP<x_0.7959><y_0.6023><class_Caption>\n\n<x_0.668><y_0.6094>San Angelo, Texas.<x_0.7803><y_0.6188><class_Caption>\n\n<x_0.623><y_0.6266>Candidate for B.Sc. degree in E.E.; Engineering Society ' 16-'20.<x_0.8252><y_0.6445><class_Caption>\n\n<x_0.1729><y_0.7852><x_0.8311><y_0.9344><class_Picture>",
+  "elapsed_sec": 1.2494435906410217,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 53,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

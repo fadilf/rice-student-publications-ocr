@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.00170491803277,
+        273.84,
+        682.0275523877406,
+        900.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        752.6544490377761,
+        277.44,
+        1409.9528325017818,
+        481.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        916.5400655737707,
+        603.84,
+        1276.503116179615,
+        669.3599999999999
+      ],
+      "text": "ANN BRIDGWATER<br> Chocolate Bayou, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        777.432393442623,
+        690.0,
+        1105.0085245901637,
+        716.16
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        952.6339215965787,
+        873.8399999999999,
+        1413.6597690662866,
+        1486.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        382.93630220955095,
+        1115.52,
+        693.5385659301497,
+        1179.36
+      ],
+      "text": "ARTHUR LEE BROWN<br> Tyler, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        222.95272416250887,
+        1200.0,
+        857.424182466144,
+        1228.0800000000002
+      ],
+      "text": "Candidate for B. A. degree; Manager Co-op '23-'24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.05068567355667,
+        1443.8400000000001,
+        678.3206158232359,
+        2051.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        931.7580156806843,
+        1704.48,
+        1263.2361853171774,
+        1770.0
+      ],
+      "text": "REUBEN ALEC BROWN<br Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        781.1393300071276,
+        1788.7199999999998,
+        1385.174888096935,
+        1820.64
+      ],
+      "text": "Candidate for B. .A. degree; Assistant in Biology."
+    }
+  ],
+  "raw_text": "<x_0.1914><y_0.1141><x_0.4277><y_0.375><class_Picture>\n\n<x_0.4639><y_0.1156><x_0.8008><y_0.2008><class_Picture>\n\n<x_0.5479><y_0.2516>ANN BRIDGWATER<br> Chocolate Bayou, Texas<x_0.7324><y_0.2789><class_Caption>\n\n<x_0.4766><y_0.2875>Candidate for B.A. degree.<x_0.6445><y_0.2984><class_Caption>\n\n<x_0.5664><y_0.3641><x_0.8027><y_0.6195><class_Picture>\n\n<x_0.2744><y_0.4648>ARTHUR LEE BROWN<br> Tyler, Texas<x_0.4336><y_0.4914><class_Caption>\n\n<x_0.1924><y_0.5>Candidate for B. A. degree; Manager Co-op '23-'24.<x_0.5176><y_0.5117><class_Caption>\n\n<x_0.1904><y_0.6016><x_0.4258><y_0.8547><class_Picture>\n\n<x_0.5557><y_0.7102>REUBEN ALEC BROWN<br Houston, Texas<x_0.7256><y_0.7375><class_Caption>\n\n<x_0.4785><y_0.7453>Candidate for B. .A. degree; Assistant in Biology.<x_0.7881><y_0.7586><class_Caption>",
+  "elapsed_sec": 1.340429961681366,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 54,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

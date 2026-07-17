@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        716.459676474769,
+        133.2,
+        1209.8611036247335,
+        178.08
+      ],
+      "text": "# CHOPANIE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.95835223880596,
+        284.88,
+        1537.3002325515283,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        478.53487761194026,
+        828.72,
+        1424.968524235963,
+        875.52
+      ],
+      "text": "FRESHMEN 7, SOUTH PARK JUNIOR COLLEGE 6"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        364.2529660270078,
+        892.5600000000001,
+        1539.2504358208955,
+        1083.84
+      ],
+      "text": "For the third game, the team journeyed over to Beaumont to meet the strong South Park Junior College coached by Bull Johnson. The Beaumont team had been heralded far and wide for their football supremacy. The Freshmen won, however, in a well-contested battle. The Green Owls deserved the win for they showed clear supremacy in all branches of the game."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        415.54331201137165,
+        1155.1200000000001,
+        1486.0098865671641,
+        1198.08
+      ],
+      "text": "FRESHMEN 111, WEST TEXAS MILITARY ACADEMY O"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        366.00814896943854,
+        1220.64,
+        1541.2006390902632,
+        1483.2
+      ],
+      "text": "The last game of the season proved to be a farce and the Freshmen completely outclassed the Cadets from San Antonio. The score of 111 to 0 was one of the largest made on Rice Field; the record in this line was made by the 1916 Varsity which defeated S. M. U. 143 to 3. The freshmen scored sixteen touchdowns and fifteen points after goal. Only one first down was made by West Texas and the scorekeepers lost track of the Freshmen first downs when the number was around fortv."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.90855550817344,
+        1494.48,
+        1541.2006390902632,
+        1561.92
+      ],
+      "text": "This game capped a wonderful season of football; one which was a credit to the coach and the men."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        371.85875877754086,
+        1606.8,
+        1543.1508423596304,
+        2098.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4443><y_0.0555># CHOPANIE<x_0.6973><y_0.0742><class_Title>\n\n<x_0.2656><y_0.1187><x_0.8652><y_0.3242><class_Picture>\n\n<x_0.3223><y_0.3453>FRESHMEN 7, SOUTH PARK JUNIOR COLLEGE 6<x_0.8076><y_0.3648><class_Section-header>\n\n<x_0.2637><y_0.3719>For the third game, the team journeyed over to Beaumont to meet the strong South Park Junior College coached by Bull Johnson. The Beaumont team had been heralded far and wide for their football supremacy. The Freshmen won, however, in a well-contested battle. The Green Owls deserved the win for they showed clear supremacy in all branches of the game.<x_0.8662><y_0.4516><class_Text>\n\n<x_0.29><y_0.4813>FRESHMEN 111, WEST TEXAS MILITARY ACADEMY O<x_0.8389><y_0.4992><class_Section-header>\n\n<x_0.2646><y_0.5086>The last game of the season proved to be a farce and the Freshmen completely outclassed the Cadets from San Antonio. The score of 111 to 0 was one of the largest made on Rice Field; the record in this line was made by the 1916 Varsity which defeated S. M. U. 143 to 3. The freshmen scored sixteen touchdowns and fifteen points after goal. Only one first down was made by West Texas and the scorekeepers lost track of the Freshmen first downs when the number was around fortv.<x_0.8672><y_0.618><class_Text>\n\n<x_0.2666><y_0.6227>This game capped a wonderful season of football; one which was a credit to the coach and the men.<x_0.8672><y_0.6508><class_Text>\n\n<x_0.2676><y_0.6695><x_0.8682><y_0.8742><class_Picture>",
+  "elapsed_sec": 2.150104194879532,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 254,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.03993935860058,
+        339.36,
+        861.1416629737608,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1070.5960862973761,
+        463.2,
+        1384.9727440233237,
+        504.48
+      ],
+      "text": "KATHERINE LUCILLE MOORE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        912.6276664723033,
+        543.84,
+        1165.7671836734694,
+        583.1999999999999
+      ],
+      "text": "JAMES ULRIC MAFFITT Palestine, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1072.546313702624,
+        780.0,
+        1276.3450775510205,
+        819.3599999999999
+      ],
+      "text": "RUTH MOORE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        914.3828711370261,
+        858.72,
+        1200.0911860058309,
+        898.0799999999999
+      ],
+      "text": "LOUISE GILLESPIE MODRE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1074.496541107872,
+        1076.16,
+        1306.7686250728864,
+        1115.52
+      ],
+      "text": "PAUL EDWARD Nash Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        916.3330985422741,
+        1155.1200000000001,
+        1156.4060921282799,
+        1194.48
+      ],
+      "text": "STERLING MEYER, JR. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1072.546313702624,
+        1372.56,
+        1356.3044011661807,
+        1411.92
+      ],
+      "text": "WILLIAM HENRY O'BRIEN Dublin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        916.3330985422741,
+        1451.28,
+        1097.314201749271,
+        1490.6399999999999
+      ],
+      "text": "ALMA NEMIR Waco, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1072.546313702624,
+        1826.16,
+        1365.860515451895,
+        1865.52
+      ],
+      "text": "JOSEPH TRYON OVERCASH Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1414><x_0.5293><y_0.8758><class_Picture>\n\n<x_0.6367><y_0.193>KATHERINE LUCILLE MOORE Houston, Texas<x_0.7979><y_0.2102><class_Text>\n\n<x_0.5557><y_0.2266>JAMES ULRIC MAFFITT Palestine, Texas<x_0.6855><y_0.243><class_Text>\n\n<x_0.6377><y_0.325>RUTH MOORE Houston, Texas<x_0.7422><y_0.3414><class_Text>\n\n<x_0.5566><y_0.3578>LOUISE GILLESPIE MODRE Houston, Texas<x_0.7031><y_0.3742><class_Text>\n\n<x_0.6387><y_0.4484>PAUL EDWARD Nash Dallas, Texas<x_0.7578><y_0.4648><class_Text>\n\n<x_0.5576><y_0.4813>STERLING MEYER, JR. Houston, Texas<x_0.6807><y_0.4977><class_Text>\n\n<x_0.6377><y_0.5719>WILLIAM HENRY O'BRIEN Dublin, Texas<x_0.7832><y_0.5883><class_Text>\n\n<x_0.5576><y_0.6047>ALMA NEMIR Waco, Texas<x_0.6504><y_0.6211><class_Text>\n\n<x_0.6377><y_0.7609>JOSEPH TRYON OVERCASH Houston, Texas<x_0.7881><y_0.7773><class_Text>",
+  "elapsed_sec": 1.0655317604541779,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 97,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

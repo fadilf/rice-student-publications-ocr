@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        346.72308965517243,
+        315.12,
+        556.2493793103448,
+        530.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        575.3681655172413,
+        313.2,
+        1646.0201931034483,
+        352.56
+      ],
+      "text": "# POE-TRY ALL HAIL THE KING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        573.4172689655172,
+        384.48,
+        882.0491034482758,
+        547.4399999999999
+      ],
+      "text": "By the doubtful Main Street lamp light. Thru the hot and sticky May night."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.0163862068966,
+        556.8000000000001,
+        878.3424,
+        2028.72
+      ],
+      "text": "O’er the Southern Beauty Frock Shop, Here the Rally Boys had their spring hop: And they laid out on the roofs— Rally Club. Little Dave and Guy and Mark— Going strong they tried to bark At some feline in the alley: For tonight’s the night we rally Round the Rally, Rally, Rally Club. The punch bowl was a witch’s pot. The contents were some God-knowswhat: The band (special bargain) grabbed the dough. And the members still don’t know How come the deficit— Buncha Dubs! At last the red Ford started home. But it still had miles to roam; For our wandering Pre-law President Had become a recumbent resident In the rumble: Rally Club. \"Wake up. Johnny!\" said the driver: \"Wake up, Johnny!\" said the rider; But he slept and kept on sleeping Till the red Ford tired of creeping Thru the stilly, chilly dawn— Wotta Club! For the ice house fast and free— Twas a nice house to end a spree; \"Cool him off,\" they told the keeper. But alas! They’d lost the sleeper; He was tearing down the road— Rally Club."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        935.5036689655172,
+        373.2,
+        1647.9710896551724,
+        1576.8000000000002
+      ],
+      "text": "T’was May Day and the little girls Did frolic on the green, And little boys and a big black fool Did Homage to the Queen. Queen Homo turned to King-ee boy And said. \"How cute you are: Your baby face and curly hair Have thrilled me from afar. \"I never dreamed of such a king With sparkling eyes so blue-- I’m really in a fairy land When I am here with you.\" But King-ee boy did silent sit While maidens round him flocked, And Queen Homo did jealous grow. Or was it she was shoeked? \"Oh, King-ee, won’t you take my arm As we demount our throne? My baby-faced and blue-eyed boy— Oh, won’t you see me home?\" But King-ee by still sat And ne’er so much as spoke. For he was such a handsome boy And didn’t know a joke. For it was May day and the folk Had come onto the green Where little girls and little boys Did homage to the Queen."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        933.552772413793,
+        1620.0,
+        1642.3134896551726,
+        2017.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.33158620689653,
+        2085.12,
+        1651.8728827586206,
+        2169.36
+      ],
+      "text": "THE INSTITUTE!"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1313><x_0.332><y_0.2211><class_Picture>\n\n<x_0.3418><y_0.1305># POE-TRY ALL HAIL THE KING<x_0.8906><y_0.1469><class_Section-header>\n\n<x_0.3408><y_0.1602>By the doubtful Main Street lamp light. Thru the hot and sticky May night.<x_0.499><y_0.2281><class_Text>\n\n<x_0.2227><y_0.232>O’er the Southern Beauty Frock Shop, Here the Rally Boys had their spring hop: And they laid out on the roofs— Rally Club. Little Dave and Guy and Mark— Going strong they tried to bark At some feline in the alley: For tonight’s the night we rally Round the Rally, Rally, Rally Club. The punch bowl was a witch’s pot. The contents were some God-knowswhat: The band (special bargain) grabbed the dough. And the members still don’t know How come the deficit— Buncha Dubs! At last the red Ford started home. But it still had miles to roam; For our wandering Pre-law President Had become a recumbent resident In the rumble: Rally Club. \"Wake up. Johnny!\" said the driver: \"Wake up, Johnny!\" said the rider; But he slept and kept on sleeping Till the red Ford tired of creeping Thru the stilly, chilly dawn— Wotta Club! For the ice house fast and free— Twas a nice house to end a spree; \"Cool him off,\" they told the keeper. But alas! They’d lost the sleeper; He was tearing down the road— Rally Club.<x_0.4971><y_0.8453><class_Text>\n\n<x_0.5264><y_0.1555>T’was May Day and the little girls Did frolic on the green, And little boys and a big black fool Did Homage to the Queen. Queen Homo turned to King-ee boy And said. \"How cute you are: Your baby face and curly hair Have thrilled me from afar. \"I never dreamed of such a king With sparkling eyes so blue-- I’m really in a fairy land When I am here with you.\" But King-ee boy did silent sit While maidens round him flocked, And Queen Homo did jealous grow. Or was it she was shoeked? \"Oh, King-ee, won’t you take my arm As we demount our throne? My baby-faced and blue-eyed boy— Oh, won’t you see me home?\" But King-ee by still sat And ne’er so much as spoke. For he was such a handsome boy And didn’t know a joke. For it was May day and the folk Had come onto the green Where little girls and little boys Did homage to the Queen.<x_0.8916><y_0.657><class_Text>\n\n<x_0.5254><y_0.675><x_0.8887><y_0.8406><class_Picture>\n\n<x_0.2285><y_0.8688>THE INSTITUTE!<x_0.8936><y_0.9039><class_Caption>",
+  "elapsed_sec": 2.601970374584198,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 292,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

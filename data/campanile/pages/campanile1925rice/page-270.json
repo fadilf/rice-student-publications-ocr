@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        699.2978877043355,
+        129.36,
+        1190.7491115849325,
+        178.08
+      ],
+      "text": "# CHAMPANIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        360.3525594882729,
+        358.08,
+        1537.3002325515283,
+        875.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        714.7044935323383,
+        961.92,
+        1175.5375260838664,
+        999.36
+      ],
+      "text": "RICE DEFEATS BAYLOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        358.4023562189055,
+        1040.6399999999999,
+        1533.5948463397299,
+        1269.3600000000001
+      ],
+      "text": "The Baylor Bears fell a prey to the Owls, and the Institute team won their first conference games. The Bears and the Owls met on Rice field in the first game on San Jacinto day, when Rice won 12 to 7. Rice hit safely fifteen times, each of the blows coming at opportune occasions. Freeze, Baylor, was touched for thirteen hits while Dutchy Wilford pitched a good game, allowing only nine hits and none of them dangerous. Wilford and Hill made home runs."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        358.4023562189055,
+        1276.8000000000002,
+        1531.6446430703622,
+        1387.4399999999998
+      ],
+      "text": "The second day, Rice turned in a 5 to 4 victory when Bloxsom held the opposition to eight blows. Rice's heavy hitting lineup was primarily responsible for the pair of wins. There was little improvement visible in Rice's fielding game."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        362.3027627576403,
+        1477.44,
+        823.1357953091684,
+        1856.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        495.6966663823739,
+        1874.88,
+        687.9867087420042,
+        1927.44
+      ],
+      "text": "Jim C. Locke Wharton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        356.64717327647475,
+        1946.1599999999999,
+        825.0859985785359,
+        2051.28
+      ],
+      "text": "Locke guarded the center pasture throughout the season, and turned in some valuable work at the bat in addition to his fine fielding."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1186.8487050461977,
+        1453.2,
+        1535.545049609097,
+        1848.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1185.0935221037669,
+        1873.1999999999998,
+        1407.8067354655295,
+        1925.52
+      ],
+      "text": "Allen Dunkerly Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1061.2556144989337,
+        1944.48,
+        1529.694439800995,
+        2053.2000000000003
+      ],
+      "text": "Dunk proved one of the ablest first sackers in the loop, and fielded the initial sack in great style. His hitting was a bit off color, however."
+    }
+  ],
+  "raw_text": "<x_0.4355><y_0.0539># CHAMPANIES<x_0.6875><y_0.0742><class_Title>\n\n<x_0.2617><y_0.1492><x_0.8652><y_0.3648><class_Picture>\n\n<x_0.4434><y_0.4008>RICE DEFEATS BAYLOR<x_0.6797><y_0.4164><class_Section-header>\n\n<x_0.2607><y_0.4336>The Baylor Bears fell a prey to the Owls, and the Institute team won their first conference games. The Bears and the Owls met on Rice field in the first game on San Jacinto day, when Rice won 12 to 7. Rice hit safely fifteen times, each of the blows coming at opportune occasions. Freeze, Baylor, was touched for thirteen hits while Dutchy Wilford pitched a good game, allowing only nine hits and none of them dangerous. Wilford and Hill made home runs.<x_0.8633><y_0.5289><class_Text>\n\n<x_0.2607><y_0.532>The second day, Rice turned in a 5 to 4 victory when Bloxsom held the opposition to eight blows. Rice's heavy hitting lineup was primarily responsible for the pair of wins. There was little improvement visible in Rice's fielding game.<x_0.8623><y_0.5781><class_Text>\n\n<x_0.2627><y_0.6156><x_0.499><y_0.7734><class_Picture>\n\n<x_0.3311><y_0.7812>Jim C. Locke Wharton, Texas<x_0.4297><y_0.8031><class_Caption>\n\n<x_0.2598><y_0.8109>Locke guarded the center pasture throughout the season, and turned in some valuable work at the bat in addition to his fine fielding.<x_0.5><y_0.8547><class_Caption>\n\n<x_0.6855><y_0.6055><x_0.8643><y_0.7703><class_Picture>\n\n<x_0.6846><y_0.7805>Allen Dunkerly Houston, Texas<x_0.7988><y_0.8023><class_Caption>\n\n<x_0.6211><y_0.8102>Dunk proved one of the ablest first sackers in the loop, and fielded the initial sack in great style. His hitting was a bit off color, however.<x_0.8613><y_0.8555><class_Caption>",
+  "elapsed_sec": 3.1882092356681824,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 270,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

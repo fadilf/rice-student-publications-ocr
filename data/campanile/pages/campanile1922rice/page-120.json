@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        201.360080407866,
+        277.44,
+        837.4562575382374,
+        1005.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        942.1722744355426,
+        279.36,
+        1393.6016582665695,
+        399.35999999999996
+      ],
+      "text": "# BACALAUREATE SERMON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        913.70199796067,
+        412.56,
+        1431.627027530954,
+        1051.92
+      ],
+      "text": "A sudden hush fell upon the audience when the first strains of music announced the inspiring academic processional, composed of the members of the faculty, the students in cap and gown, and the trustees, and led by Dr. Lovett and Dr. Willet, from the corner of the Physics Building to the Administration Building quadrangle, where was delivered the Baccalaureate Sermon. After the Baccalaureats Songs, the speaker, Dr. Willet, Professor of Semetic Languages and Literature in the University of Chicago, was introduced. He held"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.28548754552077,
+        1055.52,
+        1429.677008594319,
+        1173.84
+      ],
+      "text": "his audience interested by his inspiring sermon on the subject of \"A Faith for the Modern Age.\" The hundredth Psalm and America were sung and the services were closed by the Benediction pronounced by Dr. Willet."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        566.9886310269483,
+        1290.0,
+        1100.3188101966496,
+        1344.48
+      ],
+      "text": "THE GARDEN PARTY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.23550648215587,
+        1361.2800000000002,
+        1433.5770464675893,
+        1479.36
+      ],
+      "text": "Under the canopy in the academic court stood the Class of '21, on the afternoon of June 6, receiving the congratulations of their friends assembled for the annual Garden Party, given by Dr. and Mrs. Lovett for the graduates."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        713.6300550619083,
+        1511.2800000000002,
+        1431.627027530954,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.33546860888572,
+        1485.1200000000001,
+        650.8394453022579,
+        2051.28
+      ],
+      "text": "The weather was ideal and the happy thongs of guests moved incessantly on the beautiful lawn adjoining the court, where numerous tables were stacked high with inviting refreshments of salads, sandwiches, ices, and cakes. The orchestra seated in the cloisters nearby rendered beautiful music throughout the afternoon, making the joyous affair even more perfect."
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1156><x_0.5166><y_0.4188><class_Picture>\n\n<x_0.5703><y_0.1164># BACALAUREATE SERMON<x_0.8018><y_0.1664><class_Section-header>\n\n<x_0.5557><y_0.1719>A sudden hush fell upon the audience when the first strains of music announced the inspiring academic processional, composed of the members of the faculty, the students in cap and gown, and the trustees, and led by Dr. Lovett and Dr. Willet, from the corner of the Physics Building to the Administration Building quadrangle, where was delivered the Baccalaureate Sermon. After the Baccalaureats Songs, the speaker, Dr. Willet, Professor of Semetic Languages and Literature in the University of Chicago, was introduced. He held<x_0.8213><y_0.4383><class_Text>\n\n<x_0.2119><y_0.4398>his audience interested by his inspiring sermon on the subject of \"A Faith for the Modern Age.\" The hundredth Psalm and America were sung and the services were closed by the Benediction pronounced by Dr. Willet.<x_0.8203><y_0.4891><class_Text>\n\n<x_0.3779><y_0.5375>THE GARDEN PARTY<x_0.6514><y_0.5602><class_Section-header>\n\n<x_0.2129><y_0.5672>Under the canopy in the academic court stood the Class of '21, on the afternoon of June 6, receiving the congratulations of their friends assembled for the annual Garden Party, given by Dr. and Mrs. Lovett for the graduates.<x_0.8223><y_0.6164><class_Text>\n\n<x_0.4531><y_0.6297><x_0.8213><y_0.8539><class_Picture>\n\n<x_0.2109><y_0.6188>The weather was ideal and the happy thongs of guests moved incessantly on the beautiful lawn adjoining the court, where numerous tables were stacked high with inviting refreshments of salads, sandwiches, ices, and cakes. The orchestra seated in the cloisters nearby rendered beautiful music throughout the afternoon, making the joyous affair even more perfect.<x_0.4209><y_0.8547><class_Text>",
+  "elapsed_sec": 1.565881222486496,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 120,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.78082651933704,
+        517.44,
+        1473.9990895027622,
+        630.0
+      ],
+      "text": "Winton Six<br> Federal Trucks"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        324.88274917127075,
+        916.8000000000001,
+        1355.945874033149,
+        1066.8
+      ],
+      "text": "_Dwight-Means Motor Co._ 1403 Main Street"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.2697016574586,
+        1276.8000000000002,
+        782.2657856353591,
+        2047.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        424.00842430939224,
+        2094.48,
+        605.0883977900553,
+        2122.56
+      ],
+      "text": "SOME MEN"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        921.3929635359117,
+        1291.92,
+        1422.484959116022,
+        1449.36
+      ],
+      "text": "INVESTMENT SERVICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        860.5126276243095,
+        1616.16,
+        1475.9503823204418,
+        1828.0800000000002
+      ],
+      "text": "We transact a general investment business and execute orders for purchase or sale of securities in all the principal financial markets."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        925.2955491712707,
+        1976.16,
+        1407.2648751381216,
+        2041.92
+      ],
+      "text": "Neuhaus & Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        858.5613348066298,
+        2088.72,
+        1005.2985546961326,
+        2120.6400000000003
+      ],
+      "text": "STOCKS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1115.7417281767957,
+        2090.64,
+        1241.600114917127,
+        2124.48
+      ],
+      "text": "BONDS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1352.04328839779,
+        2092.56,
+        1472.047796685083,
+        2126.16
+      ],
+      "text": "NOTES"
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.2156>Winton Six<br> Federal Trucks<x_0.8203><y_0.2625><class_Caption>\n\n<x_0.2314><y_0.382>_Dwight-Means Motor Co._ 1403 Main Street<x_0.7598><y_0.4445><class_Caption>\n\n<x_0.1865><y_0.532><x_0.4658><y_0.8531><class_Picture>\n\n<x_0.2822><y_0.8727>SOME MEN<x_0.375><y_0.8844><class_Caption>\n\n<x_0.5371><y_0.5383>INVESTMENT SERVICE<x_0.7939><y_0.6039><class_Title>\n\n<x_0.5059><y_0.6734>We transact a general investment business and execute orders for purchase or sale of securities in all the principal financial markets.<x_0.8213><y_0.7617><class_Text>\n\n<x_0.5391><y_0.8234>Neuhaus & Co.<x_0.7861><y_0.8508><class_Caption>\n\n<x_0.5049><y_0.8703>STOCKS<x_0.5801><y_0.8836><class_Caption>\n\n<x_0.6367><y_0.8711>BONDS<x_0.7012><y_0.8852><class_Caption>\n\n<x_0.7578><y_0.8719>NOTES<x_0.8193><y_0.8859><class_Caption>",
+  "elapsed_sec": 1.3356443345546722,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

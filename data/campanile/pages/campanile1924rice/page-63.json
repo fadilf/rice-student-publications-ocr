@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.27274126870986,
+        277.44,
+        855.4731632216678,
+        480.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        943.0739272986457,
+        268.08,
+        1383.223868852459,
+        896.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        196.22376051318605,
+        873.8399999999999,
+        653.5426714183892,
+        1501.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        925.9049579472559,
+        1426.8000000000002,
+        1387.1259073414112,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        342.9404076977904,
+        581.28,
+        680.271635067712,
+        648.7199999999999
+      ],
+      "text": "ARTHUR FIELD HEARD McKinney, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.51682394868138,
+        667.44,
+        830.6952188168211,
+        776.1600000000001
+      ],
+      "text": "Candidate for B.A. degree; Honor Council '21-'22; Y.M.C.A. Cabinet '22-'24; Junior Prom Committee; Class Treasurer '23-'24; Owl Staff '22-\"23; Final Ball '23-\"24; Owl Manager '23-’24."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        297.28655737704923,
+        1717.44,
+        718.3165103349965,
+        1783.2
+      ],
+      "text": "JOSEPH CALVIN HENDERSON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        188.61478545972918,
+        1803.8400000000001,
+        826.9882822523165,
+        1858.08
+      ],
+      "text": "Candidate for B. A. degree; Writing Club '20-'21; Assistant in Biology '23-''24."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        952.6339215965787,
+        1076.16,
+        1186.951332858161,
+        1141.92
+      ],
+      "text": "DORIS HEISIG Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        750.7034297933001,
+        1162.56,
+        1388.8818246614399,
+        1216.8
+      ],
+      "text": "Candidate for B.a. degree; P.A.L.S. '21-\"24; Secretary '23-\"\"24; Cap and Gown Committee."
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1156><x_0.5166><y_0.2><class_Picture>\n\n<x_0.5615><y_0.1117><x_0.7871><y_0.3734><class_Picture>\n\n<x_0.1787><y_0.3641><x_0.4131><y_0.6258><class_Picture>\n\n<x_0.5527><y_0.5945><x_0.7891><y_0.8562><class_Picture>\n\n<x_0.2539><y_0.2422>ARTHUR FIELD HEARD McKinney, Texas<x_0.4268><y_0.2703><class_Section-header>\n\n<x_0.1768><y_0.2781>Candidate for B.A. degree; Honor Council '21-'22; Y.M.C.A. Cabinet '22-'24; Junior Prom Committee; Class Treasurer '23-'24; Owl Staff '22-\"23; Final Ball '23-\"24; Owl Manager '23-’24.<x_0.5039><y_0.3234><class_Text>\n\n<x_0.2305><y_0.7156>JOSEPH CALVIN HENDERSON Houston, Texas<x_0.4463><y_0.743><class_Section-header>\n\n<x_0.1748><y_0.7516>Candidate for B. A. degree; Writing Club '20-'21; Assistant in Biology '23-''24.<x_0.502><y_0.7742><class_Text>\n\n<x_0.5664><y_0.4484>DORIS HEISIG Houston, Texas<x_0.6865><y_0.4758><class_Section-header>\n\n<x_0.4629><y_0.4844>Candidate for B.a. degree; P.A.L.S. '21-\"24; Secretary '23-\"\"24; Cap and Gown Committee.<x_0.79><y_0.507><class_Text>",
+  "elapsed_sec": 1.633929193019867,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 63,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

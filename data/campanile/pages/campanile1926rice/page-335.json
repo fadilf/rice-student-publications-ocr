@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        237.2218414464534,
+        82.56,
+        1336.4019204450628,
+        151.92
+      ],
+      "text": "69 Rice Insbibube"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.49346536856746,
+        187.44,
+        1376.396935744089,
+        703.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        300.0432801112657,
+        733.1999999999999,
+        1298.3578815020862,
+        806.16
+      ],
+      "text": "WHAT A WHALE OF A DIFFERENCE A \"FEW SENSE\" MAKES (TO THE \"RAVEN\" EDITORS)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.54248901251742,
+        907.4399999999999,
+        1380.2988884561892,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        547.6221796940196,
+        1970.64,
+        1039.268221418637,
+        1993.2
+      ],
+      "text": "THE TRUTH ABOUT BIOLOGY LAB"
+    }
+  ],
+  "raw_text": "<x_0.1895><y_0.0344>69 Rice Insbibube<x_0.7529><y_0.0633><class_Title>\n\n<x_0.1758><y_0.0781><x_0.7734><y_0.293><class_Picture>\n\n<x_0.2217><y_0.3055>WHAT A WHALE OF A DIFFERENCE A \"FEW SENSE\" MAKES (TO THE \"RAVEN\" EDITORS)<x_0.7334><y_0.3359><class_Section-header>\n\n<x_0.1748><y_0.3781><x_0.7754><y_0.8156><class_Picture>\n\n<x_0.3486><y_0.8211>THE TRUTH ABOUT BIOLOGY LAB<x_0.6006><y_0.8305><class_Section-header>",
+  "elapsed_sec": 2.5692299902439117,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 335,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

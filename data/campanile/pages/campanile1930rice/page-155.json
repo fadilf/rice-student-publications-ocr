@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        112.42041379310345,
+        301.92,
+        1421.2769103448277,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        118.07801379310344,
+        2017.44,
+        1423.2278068965516,
+        2045.52
+      ],
+      "text": "PAL Grubhounds. It seems the OWLS had about thirty pledges and a dance. Marshall gets a bot one from the OWL."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.02891034482758,
+        2075.52,
+        1424.9836137931036,
+        2152.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1045><y_0.1258><x_0.7754><y_0.8305><class_Picture>\n\n<x_0.1074><y_0.8406>PAL Grubhounds. It seems the OWLS had about thirty pledges and a dance. Marshall gets a bot one from the OWL.<x_0.7764><y_0.8523><class_Caption>\n\n<x_0.1084><y_0.8648><x_0.7773><y_0.8969><class_Picture>",
+  "elapsed_sec": 0.835116058588028,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 155,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

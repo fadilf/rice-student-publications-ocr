@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        501.08842666666663,
+        553.2,
+        1262.9841066666668,
+        1126.8
+      ],
+      "text": "Rein <sup>'</sup>\non Your Printing\nis Like Sterling\non Silver"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        802.0625777777777,
+        1363.1999999999998,
+        958.3038577777778,
+        1520.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        379.17731555555554,
+        1736.16,
+        1308.8226844444443,
+        1807.44
+      ],
+      "text": "# Rein Printing Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        689.7092977777778,
+        1824.48,
+        1076.3138133333332,
+        1882.56
+      ],
+      "text": "Caroline at McKinney"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.7192533333333,
+        1901.28,
+        950.6966044444446,
+        1935.1200000000001
+      ],
+      "text": "Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        832.4915911111111,
+        1948.08,
+        931.5809422222223,
+        1980.0
+      ],
+      "text": "Texas"
+    }
+  ],
+  "raw_text": "<x_0.3242><y_0.2305>Rein <sup>'</sup>\non Your Printing\nis Like Sterling\non Silver<x_0.7148><y_0.4695><class_Title>\n\n<x_0.4785><y_0.568><x_0.5586><y_0.6336><class_Picture>\n\n<x_0.2617><y_0.7234># Rein Printing Company<x_0.7383><y_0.7531><class_Title>\n\n<x_0.4209><y_0.7602>Caroline at McKinney<x_0.6191><y_0.7844><class_Text>\n\n<x_0.4814><y_0.7922>Houston<x_0.5547><y_0.8063><class_Text>\n\n<x_0.4941><y_0.8117>Texas<x_0.5449><y_0.825><class_Text>",
+  "elapsed_sec": 1.0431877374649048,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 378,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

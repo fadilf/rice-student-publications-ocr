@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        90.86671186440678,
+        120.0,
+        1475.8881807909604,
+        553.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        342.316384180791,
+        614.88,
+        588.1089265536723,
+        676.8
+      ],
+      "text": "_During the_"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        128.9060338983051,
+        714.48,
+        824.3428700564972,
+        806.16
+      ],
+      "text": "Base Ball Season"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        228.00334463276835,
+        849.36,
+        810.882802259887,
+        896.16
+      ],
+      "text": "_Get the Final Score in the_"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        136.51389830508472,
+        948.7199999999999,
+        892.8136497175142,
+        1057.44
+      ],
+      "text": "Houston Chronicle"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.17975141242937,
+        1102.56,
+        889.1072542372881,
+        1140.0
+      ],
+      "text": "_50,000 Copies on Week Days_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.2290169491526,
+        1143.8400000000001,
+        641.3639774011299,
+        1198.08
+      ],
+      "text": "**60,000 on Sundays**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        83.25884745762713,
+        1291.92,
+        568.9917288135593,
+        1338.7199999999998
+      ],
+      "text": "_First in Circulation--_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        241.26833898305085,
+        1370.64,
+        628.0989830508476,
+        1417.44
+      ],
+      "text": "_First in News--_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        346.21785310734464,
+        1447.4399999999998,
+        978.645966101695,
+        1503.8400000000001
+      ],
+      "text": "_First in Volume of Business_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        100.42531073446327,
+        1545.1200000000001,
+        1445.2616497175143,
+        1670.64
+      ],
+      "text": "_The Houston Chronicle_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        79.35737853107345,
+        1794.48,
+        471.8451525423729,
+        2139.36
+      ],
+      "text": "Covers Houston and Houston Territory As No Other Newspaper Does."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        527.0509378531073,
+        1721.28,
+        1009.0774237288135,
+        2203.2000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1052.9689491525423,
+        1788.7199999999998,
+        1443.505988700565,
+        2141.28
+      ],
+      "text": "The Paper That Goes Home and Stays There."
+    }
+  ],
+  "raw_text": "<x_0.1211><y_0.05><x_0.8311><y_0.2305><class_Picture>\n\n<x_0.25><y_0.2562>_During the_<x_0.376><y_0.282><class_Caption>\n\n<x_0.1406><y_0.2977>Base Ball Season<x_0.4971><y_0.3359><class_Title>\n\n<x_0.1914><y_0.3539>_Get the Final Score in the_<x_0.4902><y_0.3734><class_Caption>\n\n<x_0.1445><y_0.3953>Houston Chronicle<x_0.5322><y_0.4406><class_Title>\n\n<x_0.1797><y_0.4594>_50,000 Copies on Week Days_<x_0.5303><y_0.475><class_Caption>\n\n<x_0.1787><y_0.4766>**60,000 on Sundays**<x_0.4033><y_0.4992><class_Caption>\n\n<x_0.1172><y_0.5383>_First in Circulation--_<x_0.3662><y_0.5578><class_Caption>\n\n<x_0.1982><y_0.5711>_First in News--_<x_0.3965><y_0.5906><class_Caption>\n\n<x_0.252><y_0.6031>_First in Volume of Business_<x_0.5762><y_0.6266><class_Caption>\n\n<x_0.126><y_0.6438>_The Houston Chronicle_<x_0.8154><y_0.6961><class_Section-header>\n\n<x_0.1152><y_0.7477>Covers Houston and Houston Territory As No Other Newspaper Does.<x_0.3164><y_0.8914><class_Caption>\n\n<x_0.3447><y_0.7172><x_0.5918><y_0.918><class_Picture>\n\n<x_0.6143><y_0.7453>The Paper That Goes Home and Stays There.<x_0.8145><y_0.8922><class_Caption>",
+  "elapsed_sec": 1.6766673624515533,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 239,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

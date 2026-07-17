@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        362.9018622129436,
+        249.36,
+        1126.9824077940152,
+        712.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        496.3623048016701,
+        787.44,
+        1016.5458427279053,
+        868.08
+      ],
+      "text": "# One Quality"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        359.1946276965901,
+        911.28,
+        1146.1039331941547,
+        1164.48
+      ],
+      "text": "Regardless of what your purchase at Hertzberg’s may be, you have the assurance and satisfaction of knowing that behind it is the Hertzberg standard of quality ... a standard which has been zealously maintained and applied to every item in our stocks for more than half-a-century."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        357.2434516353514,
+        1203.8400000000001,
+        1144.152757132916,
+        1477.44
+      ],
+      "text": "This extra guarantee of satisfaction is yours, whether your purchase be Class Pins or Insignia designed and manufactured in our own manufacturing department. a lovely jewel-piece, a watch, or a simple, inexpensive Gift. Aud, always, there is Hertzberg’s helpful service based on many years study of your needs and how best to meet them to your satisfaction."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        199.0030730688935,
+        1513.1999999999998,
+        317.2443423799583,
+        1633.2
+      ],
+      "text": "Diamonds<br> Watches<br> Jewelry<br> Silverware"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        631.5788058455114,
+        1516.8,
+        776.3560695894224,
+        1640.6399999999999
+      ],
+      "text": "Class Pins<br> Insignia<br> Trophies<br> Loving Cups"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1062.2033625608906,
+        1522.56,
+        1298.4907835768963,
+        1642.56
+      ],
+      "text": "Fountain Pens<br> Pen and Pencil Sets<br> Desk Sets<br> Gifts"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.51055810716764,
+        1807.44,
+        1066.105714683368,
+        1886.16
+      ],
+      "text": "HERTZBERG’S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        526.8006513569937,
+        1916.16,
+        974.5955574112734,
+        2049.36
+      ],
+      "text": "_\"At The Sign of The Clock\"_ HOUSTON STREET at ST. MARY SAN ANTONIO, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2539><y_0.1039><x_0.6455><y_0.2969><class_Picture>\n\n<x_0.3223><y_0.3281># One Quality<x_0.5889><y_0.3617><class_Title>\n\n<x_0.252><y_0.3797>Regardless of what your purchase at Hertzberg’s may be, you have the assurance and satisfaction of knowing that behind it is the Hertzberg standard of quality ... a standard which has been zealously maintained and applied to every item in our stocks for more than half-a-century.<x_0.6553><y_0.4852><class_Text>\n\n<x_0.251><y_0.5016>This extra guarantee of satisfaction is yours, whether your purchase be Class Pins or Insignia designed and manufactured in our own manufacturing department. a lovely jewel-piece, a watch, or a simple, inexpensive Gift. Aud, always, there is Hertzberg’s helpful service based on many years study of your needs and how best to meet them to your satisfaction.<x_0.6543><y_0.6156><class_Text>\n\n<x_0.1699><y_0.6305>Diamonds<br> Watches<br> Jewelry<br> Silverware<x_0.2305><y_0.6805><class_Caption>\n\n<x_0.3916><y_0.632>Class Pins<br> Insignia<br> Trophies<br> Loving Cups<x_0.4658><y_0.6836><class_Caption>\n\n<x_0.6123><y_0.6344>Fountain Pens<br> Pen and Pencil Sets<br> Desk Sets<br> Gifts<x_0.7334><y_0.6844><class_Caption>\n\n<x_0.2783><y_0.7531>HERTZBERG’S<x_0.6143><y_0.7859><class_Caption>\n\n<x_0.3379><y_0.7984>_\"At The Sign of The Clock\"_ HOUSTON STREET at ST. MARY SAN ANTONIO, TEXAS<x_0.5674><y_0.8539><class_Caption>",
+  "elapsed_sec": 2.070344924926758,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 365,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

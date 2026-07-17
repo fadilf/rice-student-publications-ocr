@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        445.1124474872542,
+        391.92,
+        976.4926077203204,
+        438.71999999999997
+      ],
+      "text": "LA MASQUE ESPANOL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        123.35932294246176,
+        496.79999999999995,
+        1302.1457701383833,
+        1132.56
+      ],
+      "text": "Senoritas and senors of all descriptions from the Spanish Lady of the Aristoc-racy to the villianous pirate with a ring in his nose, danced merrily together in the Streets of Madrid, on the evening of February 3. 1922. The Autry House became on that night a Spanish scene of rare note, planned and executed by the Archi-Arts of Rice Institute, whose initial dance will become an annual event. Below a blue sky a Spanish villa, with a seniorita on an artistic gallery formed one side of the street scene, and an old oaken well of the Spanish type from which punch was served formed another, while yet another was a garden wall, outside of which lazy Spaniards lounged or sold their wares. While the fourth side of the scene represented the entrance to a theater, and on the stage a band of pirates bold, composed of the musicians who gave the music. Programs were artistic books with a Spanish bull fight artistically pictured on the cover, while a real \"bull fight\" took place between the toreadors and the \"bull,\" represented by two members of the Archi-Arrs. Another enjoyable event of the evening was the pantomime wrestling between Mr. Tidden and Mr. Duggan. A delicious salad course was served during the evening."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        121.40930400582668,
+        1200.0,
+        1311.700862927895,
+        2083.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3154><y_0.1633>LA MASQUE ESPANOL<x_0.5879><y_0.1828><class_Title>\n\n<x_0.1504><y_0.207>Senoritas and senors of all descriptions from the Spanish Lady of the Aristoc-racy to the villianous pirate with a ring in his nose, danced merrily together in the Streets of Madrid, on the evening of February 3. 1922. The Autry House became on that night a Spanish scene of rare note, planned and executed by the Archi-Arts of Rice Institute, whose initial dance will become an annual event. Below a blue sky a Spanish villa, with a seniorita on an artistic gallery formed one side of the street scene, and an old oaken well of the Spanish type from which punch was served formed another, while yet another was a garden wall, outside of which lazy Spaniards lounged or sold their wares. While the fourth side of the scene represented the entrance to a theater, and on the stage a band of pirates bold, composed of the musicians who gave the music. Programs were artistic books with a Spanish bull fight artistically pictured on the cover, while a real \"bull fight\" took place between the toreadors and the \"bull,\" represented by two members of the Archi-Arrs. Another enjoyable event of the evening was the pantomime wrestling between Mr. Tidden and Mr. Duggan. A delicious salad course was served during the evening.<x_0.7549><y_0.4719><class_Text>\n\n<x_0.1494><y_0.5><x_0.7598><y_0.868><class_Picture>",
+  "elapsed_sec": 1.5948753356933594,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 145,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

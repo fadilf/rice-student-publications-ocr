@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        189.3298816979819,
+        958.08,
+        1434.806437856646,
+        1053.84
+      ],
+      "text": "**HOUSTON'S BANK of SERVICE**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        480.85758663883087,
+        1201.92,
+        1143.4737347251219,
+        1318.0800000000002
+      ],
+      "text": "Student Accounts are Given Special Attention"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        499.77276214335416,
+        1378.0800000000002,
+        1122.6085411273486,
+        1531.9199999999998
+      ],
+      "text": "Our Savings Department is Open Every Saturday Evening From 5 p. m. to 8 p. m."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        572.1184334029228,
+        1642.56,
+        1061.572974808629,
+        1678.0800000000002
+      ],
+      "text": "CAPITAL and SURPLUS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        692.239547947112,
+        1710.0,
+        943.5968801670144,
+        1758.72
+      ],
+      "text": "$2,000,000"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.1553068893528,
+        1931.28,
+        545.5981873347251,
+        1970.64
+      ],
+      "text": "SAVINGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.205288796103,
+        2026.8000000000002,
+        631.2039816283924,
+        2068.08
+      ],
+      "text": "DEPARTMENT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        722.6598302018093,
+        1867.44,
+        934.0417915100907,
+        2137.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1103.4983638135002,
+        1925.52,
+        1316.8303432150315,
+        1963.1999999999998
+      ],
+      "text": "SAFETY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1124.3635574112734,
+        2023.1999999999998,
+        1295.7701478079332,
+        2060.64
+      ],
+      "text": "BOXES"
+    }
+  ],
+  "raw_text": "<x_0.165><y_0.3992>**HOUSTON'S BANK of SERVICE**<x_0.8037><y_0.4391><class_Caption>\n\n<x_0.3145><y_0.5008>Student Accounts are Given Special Attention<x_0.6543><y_0.5492><class_Text>\n\n<x_0.3242><y_0.5742>Our Savings Department is Open Every Saturday Evening From 5 p. m. to 8 p. m.<x_0.6436><y_0.6383><class_Text>\n\n<x_0.3613><y_0.6844>CAPITAL and SURPLUS<x_0.6123><y_0.6992><class_Section-header>\n\n<x_0.4229><y_0.7125>$2,000,000<x_0.5518><y_0.7328><class_Text>\n\n<x_0.1885><y_0.8047>SAVINGS<x_0.3477><y_0.8211><class_Text>\n\n<x_0.1875><y_0.8445>DEPARTMENT<x_0.3916><y_0.8617><class_Text>\n\n<x_0.4385><y_0.7781><x_0.5469><y_0.8906><class_Picture>\n\n<x_0.6338><y_0.8023>SAFETY<x_0.7432><y_0.818><class_Text>\n\n<x_0.6445><y_0.843>BOXES<x_0.7324><y_0.8586><class_Text>",
+  "elapsed_sec": 1.3858262300491333,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 329,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

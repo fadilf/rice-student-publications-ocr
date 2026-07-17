@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        645.9288,
+        127.44,
+        1545.0788571428573,
+        148.07999999999998
+      ],
+      "text": "JUDGIN' LIFE 3"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        36.28594285714286,
+        200.64,
+        1543.1280000000002,
+        2191.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        232.34708571428575,
+        2218.08,
+        1364.0393142857142,
+        2251.92
+      ],
+      "text": "GREAT AMERICAN TRAGEDY--III--Dr. Lovett Unrecognized in Sallyport"
+    }
+  ],
+  "raw_text": "<x_0.3936><y_0.0531>JUDGIN' LIFE 3<x_0.8545><y_0.0617><class_Page-header>\n\n<x_0.0811><y_0.0836><x_0.8535><y_0.9133><class_Picture>\n\n<x_0.1816><y_0.9242>GREAT AMERICAN TRAGEDY--III--Dr. Lovett Unrecognized in Sallyport<x_0.7617><y_0.9383><class_Caption>",
+  "elapsed_sec": 4.83964017033577,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 247,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

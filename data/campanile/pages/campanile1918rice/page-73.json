@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.743276433121,
+        358.08,
+        1321.782868789809,
+        832.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.1442547770701,
+        856.8,
+        678.2282191082803,
+        920.64
+      ],
+      "text": "**GEORGE MARSHALL DUKES** Academic **Huston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        931.3597146496815,
+        855.12,
+        1236.1705987261143,
+        918.7199999999999
+      ],
+      "text": "**OTTO HUGO EISENLOHR** Academic **Dallas, Texas**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.64360764331207,
+        980.6400000000001,
+        1327.6333656050956,
+        1441.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        363.861523566879,
+        1464.48,
+        653.4611159235669,
+        1526.16
+      ],
+      "text": "**OLIVE LORAINE ERKEL** Academic **San Antonio, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        965.6826292993632,
+        1462.5600000000002,
+        1203.7978496815288,
+        1528.0800000000002
+      ],
+      "text": "**HARVEY E. FISHER** Academic **Dullas, Texas**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.79311082802553,
+        1586.16,
+        1320.027719745223,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        403.8399184713376,
+        2070.0,
+        615.2378700636942,
+        2133.84
+      ],
+      "text": "**PHILIP FLEET**<br> Academic<br> **Berditchew, Russia**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        878.1201936305732,
+        2068.08,
+        1302.866262420382,
+        2135.52
+      ],
+      "text": "**MARGARET ELIZABETHI GILLESPIE**<br> Academic **Houston, Texas**"
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1492><x_0.7529><y_0.3469><class_Picture>\n\n<x_0.248><y_0.357>**GEORGE MARSHALL DUKES** Academic **Huston, Texas**<x_0.4229><y_0.3836><class_Caption>\n\n<x_0.5527><y_0.3563>**OTTO HUGO EISENLOHR** Academic **Dallas, Texas**<x_0.709><y_0.3828><class_Caption>\n\n<x_0.2139><y_0.4086><x_0.7559><y_0.6008><class_Picture>\n\n<x_0.2617><y_0.6102>**OLIVE LORAINE ERKEL** Academic **San Antonio, Texas**<x_0.4102><y_0.6359><class_Caption>\n\n<x_0.5703><y_0.6094>**HARVEY E. FISHER** Academic **Dullas, Texas**<x_0.6924><y_0.6367><class_Caption>\n\n<x_0.2109><y_0.6609><x_0.752><y_0.8516><class_Picture>\n\n<x_0.2822><y_0.8625>**PHILIP FLEET**<br> Academic<br> **Berditchew, Russia**<x_0.3906><y_0.8891><class_Caption>\n\n<x_0.5254><y_0.8617>**MARGARET ELIZABETHI GILLESPIE**<br> Academic **Houston, Texas**<x_0.7432><y_0.8898><class_Caption>",
+  "elapsed_sec": 1.4220420718193054,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 73,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

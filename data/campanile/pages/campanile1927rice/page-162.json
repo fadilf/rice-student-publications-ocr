@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        740.2018139850645,
+        301.92,
+        1006.8946976238968,
+        421.92
+      ],
+      "text": "# Archi-Arts\nBall"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.14668947725727,
+        277.44,
+        637.3875128309572,
+        429.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1107.9531568228106,
+        279.36,
+        1466.144915682281,
+        431.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.90253143245076,
+        513.84,
+        1462.24304467074,
+        628.0799999999999
+      ],
+      "text": "Imagine a Parisian street during the carnival season, and one has the setting for the sixth annual ball of the Architectural Society of the Rice Institute given at Ye Olde College Inn on the twenty-first of February."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.14668947725727,
+        633.84,
+        1460.4872027155466,
+        982.56
+      ],
+      "text": "The French carnival theme was developed skillfully and offered an opportunity for most elaborate decorations. The entrance to the ball room represented a characteristic French cafe with its tables on the sidewalk under a brightly striped awning. Across the room, Al Johnson's Kensington orchestra played for the first part of the dance in a gaily decorated carnival float. In many rows across the street waved vari-colored flags of all nations, and rambling buildings, a carved fountain, and wrought iron street lights completed the scene. The street was crowded with gay masqueraders among whom could be found almost every type from ballet dancers and pirates to monks, artists, and belles of long ago."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.14668947725727,
+        988.08,
+        1458.536267209776,
+        1102.56
+      ],
+      "text": "Mr. Oliver Winston and Miss Anne Heyck, both dressed in Louis XIV costumes, led the grand march at ten-thirty o'clock. Quaint little French dolls were distributed as favors, while the hall was made still brighter by serpentine and confetti."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.14668947725727,
+        1108.08,
+        1456.5853317040053,
+        1175.52
+      ],
+      "text": "At midnight, supper was served and the Canadian Red Jackets took their place on the float."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        279.19575397148674,
+        1186.8,
+        1458.536267209776,
+        1299.36
+      ],
+      "text": "Oliver C. Winston had charge of the general arrangements; Mr. J. I. Campbell, finance; Mr. M. B. McGinty, decorations; Mr. C. E. Hooton, programs; Mr. Eugene Werlin, invitations; Mr. H. S. Hoffman, refreshments; and Mr. A. B. Harris, music."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        1483.2,
+        1452.8785542430412,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4365><y_0.1258># Archi-Arts\nBall<x_0.5732><y_0.1758><class_Caption>\n\n<x_0.2012><y_0.1156><x_0.3838><y_0.1789><class_Picture>\n\n<x_0.625><y_0.1164><x_0.8086><y_0.1797><class_Picture>\n\n<x_0.2021><y_0.2141>Imagine a Parisian street during the carnival season, and one has the setting for the sixth annual ball of the Architectural Society of the Rice Institute given at Ye Olde College Inn on the twenty-first of February.<x_0.8066><y_0.2617><class_Text>\n\n<x_0.2012><y_0.2641>The French carnival theme was developed skillfully and offered an opportunity for most elaborate decorations. The entrance to the ball room represented a characteristic French cafe with its tables on the sidewalk under a brightly striped awning. Across the room, Al Johnson's Kensington orchestra played for the first part of the dance in a gaily decorated carnival float. In many rows across the street waved vari-colored flags of all nations, and rambling buildings, a carved fountain, and wrought iron street lights completed the scene. The street was crowded with gay masqueraders among whom could be found almost every type from ballet dancers and pirates to monks, artists, and belles of long ago.<x_0.8057><y_0.4094><class_Text>\n\n<x_0.2012><y_0.4117>Mr. Oliver Winston and Miss Anne Heyck, both dressed in Louis XIV costumes, led the grand march at ten-thirty o'clock. Quaint little French dolls were distributed as favors, while the hall was made still brighter by serpentine and confetti.<x_0.8047><y_0.4594><class_Text>\n\n<x_0.2012><y_0.4617>At midnight, supper was served and the Canadian Red Jackets took their place on the float.<x_0.8037><y_0.4898><class_Text>\n\n<x_0.2002><y_0.4945>Oliver C. Winston had charge of the general arrangements; Mr. J. I. Campbell, finance; Mr. M. B. McGinty, decorations; Mr. C. E. Hooton, programs; Mr. Eugene Werlin, invitations; Mr. H. S. Hoffman, refreshments; and Mr. A. B. Harris, music.<x_0.8047><y_0.5414><class_Text>\n\n<x_0.1992><y_0.618><x_0.8018><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.385368674993515,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 162,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

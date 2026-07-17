@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        108.09525835037492,
+        324.47999999999996,
+        431.9570715746421,
+        397.44
+      ],
+      "text": "FRANK BIRCH WALLIS<br> Denison"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        310.02114792092704,
+        442.56,
+        574.7684253578732,
+        515.52
+      ],
+      "text": "MADELINE WATTS<br> Center"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        109.85113565098841,
+        613.2,
+        439.565873210634,
+        690.0
+      ],
+      "text": "JANIE WESTMORELAND<br> Eagle Lake"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        308.07017314246764,
+        731.2800000000001,
+        669.9759945466939,
+        804.48
+      ],
+      "text": "GENEVIEVE WILLIAMSON<br> Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        106.14428357191545,
+        901.9200000000001,
+        416.7394683026585,
+        974.88
+      ],
+      "text": "TOOLEY WILLIAMSON Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.1191983640081,
+        1020.0,
+        534.7734423994548,
+        1091.28
+      ],
+      "text": "GLENN WILSON Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        108.09525835037492,
+        1190.6399999999999,
+        441.5168479890934,
+        1263.84
+      ],
+      "text": "SIDNEY J. WILSON, Jr. Fort Worth"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        308.07017314246764,
+        1310.64,
+        599.545805044308,
+        1380.0
+      ],
+      "text": "HAL D. WOODWARD Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        108.09525835037492,
+        1479.36,
+        496.72943421949554,
+        1552.5600000000002
+      ],
+      "text": "MARY ELIZABETH WRIGHT<br> Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.1191983640081,
+        1599.36,
+        653.0025139740968,
+        1676.16
+      ],
+      "text": "John R. YANCEY Sicily Island, Louisiana."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        108.09525835037492,
+        1768.0800000000002,
+        399.57089025221535,
+        1845.1200000000001
+      ],
+      "text": "RAYMOND YEATMAN<br> Lake Charles, La."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.1682235855487,
+        1886.16,
+        561.5017968643491,
+        1957.44
+      ],
+      "text": "NICHOLAS ZIRBEL Houston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        801.4716946148603,
+        300.0,
+        1273.9977859577368,
+        1989.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1143><y_0.1352>FRANK BIRCH WALLIS<br> Denison<x_0.2803><y_0.1656><class_Text>\n\n<x_0.2178><y_0.1844>MADELINE WATTS<br> Center<x_0.3535><y_0.2148><class_Text>\n\n<x_0.1152><y_0.2555>JANIE WESTMORELAND<br> Eagle Lake<x_0.2842><y_0.2875><class_Text>\n\n<x_0.2168><y_0.3047>GENEVIEVE WILLIAMSON<br> Houston<x_0.4023><y_0.3352><class_Text>\n\n<x_0.1133><y_0.3758>TOOLEY WILLIAMSON Houston<x_0.2725><y_0.4062><class_Text>\n\n<x_0.2158><y_0.425>GLENN WILSON Houston<x_0.333><y_0.4547><class_Text>\n\n<x_0.1143><y_0.4961>SIDNEY J. WILSON, Jr. Fort Worth<x_0.2852><y_0.5266><class_Text>\n\n<x_0.2168><y_0.5461>HAL D. WOODWARD Houston<x_0.3662><y_0.575><class_Text>\n\n<x_0.1143><y_0.6164>MARY ELIZABETH WRIGHT<br> Houston<x_0.3135><y_0.6469><class_Text>\n\n<x_0.2158><y_0.6664>John R. YANCEY Sicily Island, Louisiana.<x_0.3936><y_0.6984><class_Text>\n\n<x_0.1143><y_0.7367>RAYMOND YEATMAN<br> Lake Charles, La.<x_0.2637><y_0.7688><class_Text>\n\n<x_0.2148><y_0.7859>NICHOLAS ZIRBEL Houston<x_0.3467><y_0.8156><class_Text>\n\n<x_0.4697><y_0.125><x_0.7119><y_0.8289><class_Picture>",
+  "elapsed_sec": 1.4656360149383545,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

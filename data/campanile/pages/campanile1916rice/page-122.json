@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1916rice",
+  "page": 122,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1858,
+        2640
+      ],
+      "text": "THE CAMPANILE\n\nTHE FOOTBALL TEAM OF 1915\n\nTOP: CUMMINGS (ASSISTANT COACH), BEALL, FULWILER, STANDISH (CAPTAIN), KALB, COAN, BROWN, ARBUCKLE (COACH)\nMIDDLE: CLARK, McFARLAND, MATHIAS, TOMFOHRDE, HALTOM, CARROLL, FENDLEY\nBOTTOM: LONGLEY (ASSISTANT MANAGER), CARTER, BRICK, GRIPON, STEVENS, CLYCE\n"
+    }
+  ],
+  "raw_text": "THE CAMPANILE\n\nTHE FOOTBALL TEAM OF 1915\n\nTOP: CUMMINGS (ASSISTANT COACH), BEALL, FULWILER, STANDISH (CAPTAIN), KALB, COAN, BROWN, ARBUCKLE (COACH)\nMIDDLE: CLARK, McFARLAND, MATHIAS, TOMFOHRDE, HALTOM, CARROLL, FENDLEY\nBOTTOM: LONGLEY (ASSISTANT MANAGER), CARTER, BRICK, GRIPON, STEVENS, CLYCE\n",
+  "render_size": [
+    1858,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

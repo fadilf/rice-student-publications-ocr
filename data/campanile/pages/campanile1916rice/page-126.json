@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        262.31283497571127,
+        202.56,
+        1486.9557485079806,
+        913.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.36245607217205,
+        1018.08,
+        1488.9061274115195,
+        1280.6399999999999
+      ],
+      "text": "STEVENS: Stevens is the ideal player from the point of view both of the feminine spectators and of coaches. He is quiet, modest, and a very hard worker. Let any man play offensive half-back and defensive end and he has his work cut out for him. \"Steve\" would make the opposing end mad by circling him for about thirty yards, and then to make it worse would break up the end runs of the enemy."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        858.3486278972936,
+        1381.9199999999998,
+        890.7249176960444,
+        1413.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        258.4120771686329,
+        1513.1999999999998,
+        1488.9061274115195,
+        1777.44
+      ],
+      "text": "McFARLAND: McFarland was the lightest man on the line but that didn’t bother him at all. He was the surest and probably the hardest tackler on the team and was used with Coan to back up the line on defense. Opponents were usually glad to see \"Mac\" in the game when they first saw his hundred and forty-five pounds but during the game they wished him anywhere but at that particular place."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        856.5932868841085,
+        1850.64,
+        888.969576682859,
+        1878.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        256.4616982650937,
+        1980.0,
+        1485.0053696044415,
+        2242.56
+      ],
+      "text": "CARTER: Carter was another Houston boy who found himself this year. He was light for a half-back but could slip through quick-openings that a bigger man wouldn’t have seen. He could keep his feet well and often surprised a would-be tackler by refusing to be bowled over. He was also a good south-paw punter and should improve still more next year."
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.0844><x_0.8291><y_0.3805><class_Picture>\n\n<x_0.2002><y_0.4242>STEVENS: Stevens is the ideal player from the point of view both of the feminine spectators and of coaches. He is quiet, modest, and a very hard worker. Let any man play offensive half-back and defensive end and he has his work cut out for him. \"Steve\" would make the opposing end mad by circling him for about thirty yards, and then to make it worse would break up the end runs of the enemy.<x_0.8301><y_0.5336><class_Text>\n\n<x_0.5068><y_0.5758><x_0.5234><y_0.5891><class_Picture>\n\n<x_0.1992><y_0.6305>McFARLAND: McFarland was the lightest man on the line but that didn’t bother him at all. He was the surest and probably the hardest tackler on the team and was used with Coan to back up the line on defense. Opponents were usually glad to see \"Mac\" in the game when they first saw his hundred and forty-five pounds but during the game they wished him anywhere but at that particular place.<x_0.8301><y_0.7406><class_Text>\n\n<x_0.5059><y_0.7711><x_0.5225><y_0.7828><class_Picture>\n\n<x_0.1982><y_0.825>CARTER: Carter was another Houston boy who found himself this year. He was light for a half-back but could slip through quick-openings that a bigger man wouldn’t have seen. He could keep his feet well and often surprised a would-be tackler by refusing to be bowled over. He was also a good south-paw punter and should improve still more next year.<x_0.8281><y_0.9344><class_Text>",
+  "elapsed_sec": 1.434344619512558,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 126,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

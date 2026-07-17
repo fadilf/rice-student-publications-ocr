@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        413.37220242337844,
+        333.84000000000003,
+        1242.1651774768354,
+        813.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        748.752410548824,
+        864.48,
+        906.9800712758375,
+        916.8000000000001
+      ],
+      "text": "Chapel"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.65966072701355,
+        946.8000000000001,
+        1425.1707826086954,
+        1141.92
+      ],
+      "text": "Among the many innovations of the year 1923-1924, none were of more importance than the inauguration of Chapel Services in January. Chapel is usually one of the most firmly established customs at the typical university, and it is to be hoped that Rice men and women of the future will carry on the work thus begun and make the services a vital part of Rice traditions."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        1149.36,
+        1423.2197633642193,
+        1301.28
+      ],
+      "text": "The exercises, which are held every Wednesday morning in the Faculty Chamber, are sponsored by the Y. M. C. A. and the Y. W. C. A. At first the meetings were held at Autry House, but as this was inconvenient for students with 8:30 classes, the Faculty Chamber was secured."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.56169921596575,
+        1308.72,
+        1423.2197633642193,
+        1421.28
+      ],
+      "text": "A steadily increasing number of students came out to the meetings the first year, and, in time, the whole student body should become interested in the work. Short talks by the leader of the day, and songs make up the program."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        417.27424091233075,
+        1561.92,
+        1236.5072216678545,
+        1614.48
+      ],
+      "text": "The International Discussion Group"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.61067997148965,
+        1646.1599999999999,
+        1427.1218018531717,
+        1918.0800000000002
+      ],
+      "text": "The International Discussion Group which completes the second year of its existence this spring, was organized for the purpose of considering various international questions of moment, and to give the men an opportunity of acquiring practice in speaking. Every Tuesday, one or two members give a short paper on some important issue of the day, and the members later discuss the various points brought out in the address. Several faculty members, including Dr. Walker and Dr. Tsanoff, spoke during the year."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.56169921596575,
+        1925.52,
+        1425.1707826086954,
+        1996.8
+      ],
+      "text": "Benjamin H. Duggan acted as general chairman the first two terms, and was succeeded by Grant Cowles in March."
+    }
+  ],
+  "raw_text": "<x_0.29><y_0.1391><x_0.7148><y_0.3391><class_Picture>\n\n<x_0.4619><y_0.3602>Chapel<x_0.543><y_0.382><class_Section-header>\n\n<x_0.1943><y_0.3945>Among the many innovations of the year 1923-1924, none were of more importance than the inauguration of Chapel Services in January. Chapel is usually one of the most firmly established customs at the typical university, and it is to be hoped that Rice men and women of the future will carry on the work thus begun and make the services a vital part of Rice traditions.<x_0.8086><y_0.4758><class_Text>\n\n<x_0.1953><y_0.4789>The exercises, which are held every Wednesday morning in the Faculty Chamber, are sponsored by the Y. M. C. A. and the Y. W. C. A. At first the meetings were held at Autry House, but as this was inconvenient for students with 8:30 classes, the Faculty Chamber was secured.<x_0.8076><y_0.5422><class_Text>\n\n<x_0.1963><y_0.5453>A steadily increasing number of students came out to the meetings the first year, and, in time, the whole student body should become interested in the work. Short talks by the leader of the day, and songs make up the program.<x_0.8076><y_0.5922><class_Text>\n\n<x_0.292><y_0.6508>The International Discussion Group<x_0.7119><y_0.6727><class_Section-header>\n\n<x_0.1953><y_0.6859>The International Discussion Group which completes the second year of its existence this spring, was organized for the purpose of considering various international questions of moment, and to give the men an opportunity of acquiring practice in speaking. Every Tuesday, one or two members give a short paper on some important issue of the day, and the members later discuss the various points brought out in the address. Several faculty members, including Dr. Walker and Dr. Tsanoff, spoke during the year.<x_0.8096><y_0.7992><class_Text>\n\n<x_0.1963><y_0.8023>Benjamin H. Duggan acted as general chairman the first two terms, and was succeeded by Grant Cowles in March.<x_0.8086><y_0.832><class_Text>",
+  "elapsed_sec": 1.5841094553470612,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 152,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

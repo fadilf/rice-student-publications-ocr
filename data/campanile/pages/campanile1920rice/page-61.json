@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.51181807580176,
+        367.44000000000005,
+        1413.4460641399417,
+        952.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        145.01815976676383,
+        1063.2,
+        543.0595731778426,
+        1128.72
+      ],
+      "text": "# MILDRED ARMISTEAD PORTER Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        143.06793236151606,
+        1141.92,
+        541.1093457725948,
+        1230.0
+      ],
+      "text": "Candidate for B.A. degree; E.B.L. S. '16-'20, Secretary '19-'20; Y.W.C. A. '16'19; Les Hiboux '18-'19; Ten- nis Club '17-'18; Writing Club."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        662.9985586005831,
+        1179.36,
+        882.0090962099125,
+        1245.1200000000001
+      ],
+      "text": "# MORRIS RADOFF Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        577.3835755102041,
+        1260.0,
+        971.5245341107872,
+        1323.84
+      ],
+      "text": "Candidate for 5.A. degree; Me- norah Society '16-’20, Treasurer Me- norah '19-’20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1089.7083148688046,
+        1353.8400000000001,
+        1329.5862857142856,
+        1417.44
+      ],
+      "text": "# HELEN REDFIELD Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1011.5041959183674,
+        1432.56,
+        1405.8401772594752,
+        1580.6399999999999
+      ],
+      "text": "Candidate for B.a. degree; E.b.L. S.'17-'-19, Treasurer '18-’19; Les Hi- boux '17-’19; Secretary-Treasurer of Woman's Council '17-\"18; Hohenthal Scholar '19-\"20; Hiking Club '16-\"17; Assistant in Department of Mathe- matics '17- '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.31272769679305,
+        1906.8,
+        1424.952405830904,
+        2270.6400000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1562><y_0.1531><x_0.8125><y_0.3969><class_Picture>\n\n<x_0.1621><y_0.443># MILDRED ARMISTEAD PORTER Houston, Texas.<x_0.3662><y_0.4703><class_Section-header>\n\n<x_0.1611><y_0.4758>Candidate for B.A. degree; E.B.L. S. '16-'20, Secretary '19-'20; Y.W.C. A. '16'19; Les Hiboux '18-'19; Ten- nis Club '17-'18; Writing Club.<x_0.3652><y_0.5125><class_Text>\n\n<x_0.4277><y_0.4914># MORRIS RADOFF Houston, Texas.<x_0.54><y_0.5188><class_Section-header>\n\n<x_0.3838><y_0.525>Candidate for 5.A. degree; Me- norah Society '16-’20, Treasurer Me- norah '19-’20.<x_0.5859><y_0.5516><class_Text>\n\n<x_0.6465><y_0.5641># HELEN REDFIELD Houston, Texas.<x_0.7695><y_0.5906><class_Section-header>\n\n<x_0.6064><y_0.5969>Candidate for B.a. degree; E.b.L. S.'17-'-19, Treasurer '18-’19; Les Hi- boux '17-’19; Secretary-Treasurer of Woman's Council '17-\"18; Hohenthal Scholar '19-\"20; Hiking Club '16-\"17; Assistant in Department of Mathe- matics '17- '20.<x_0.8086><y_0.6586><class_Text>\n\n<x_0.1602><y_0.7945><x_0.8184><y_0.9461><class_Picture>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 61,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

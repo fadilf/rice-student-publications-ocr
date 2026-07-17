@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        251.9212577114428,
+        251.28,
+        1371.7279749822317,
+        341.28
+      ],
+      "text": "Harris-Hahlo Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        507.007845344705,
+        350.64000000000004,
+        1116.4463670220327,
+        382.55999999999995
+      ],
+      "text": "\"HEART OF HOUSTON\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        390.7757304904051,
+        1374.48,
+        1232.6784818763324,
+        1449.36
+      ],
+      "text": "Houston’s Newest Big Store"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        364.2529660270078,
+        1486.8000000000002,
+        1253.5456568585644,
+        1608.72
+      ],
+      "text": "Six Floors, Mezzanine and Basement Devoted Exclusively to Serving the Wants of Women and Children"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        583.2607931769722,
+        1661.2800000000002,
+        966.0856949538025,
+        1693.2
+      ],
+      "text": "MAIN AT TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        598.4723786780384,
+        1830.0,
+        1028.8822402274343,
+        1910.64
+      ],
+      "text": "Good Food"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        478.53487761194026,
+        1929.36,
+        1209.8611036247335,
+        1966.8
+      ],
+      "text": "—and a Pleasant Place to eat it"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        623.239960199005,
+        2043.8400000000001,
+        1084.072992750533,
+        2180.64
+      ],
+      "text": "BOYSENS COOL ROOF"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        228.90885913290688,
+        2285.52,
+        316.66800625444205,
+        2317.44
+      ],
+      "text": "[ 108 ]"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1047>Harris-Hahlo Company<x_0.7803><y_0.1422><class_Title>\n\n<x_0.3369><y_0.1461>\"HEART OF HOUSTON\"<x_0.6494><y_0.1594><class_Caption>\n\n<x_0.2773><y_0.5727>Houston’s Newest Big Store<x_0.709><y_0.6039><class_Caption>\n\n<x_0.2637><y_0.6195>Six Floors, Mezzanine and Basement Devoted Exclusively to Serving the Wants of Women and Children<x_0.7197><y_0.6703><class_Text>\n\n<x_0.376><y_0.6922>MAIN AT TEXAS<x_0.5723><y_0.7055><class_Text>\n\n<x_0.3838><y_0.7625>Good Food<x_0.6045><y_0.7961><class_Text>\n\n<x_0.3223><y_0.8039>—and a Pleasant Place to eat it<x_0.6973><y_0.8195><class_List-item>\n\n<x_0.3965><y_0.8516>BOYSENS COOL ROOF<x_0.6328><y_0.9086><class_Text>\n\n<x_0.1943><y_0.9523>[ 108 ]<x_0.2393><y_0.9656><class_Page-footer>",
+  "elapsed_sec": 1.748653531074524,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 444,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

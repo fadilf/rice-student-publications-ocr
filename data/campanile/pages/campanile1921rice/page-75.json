@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.78289970674487,
+        361.91999999999996,
+        1378.658737829912,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        610.8686428152492,
+        1156.8,
+        990.0820434017595,
+        1175.52
+      ],
+      "text": "ATTWELL, MARTHA VIRGINIA"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        708.0128164222873,
+        1183.2,
+        881.4288211143695,
+        1201.92
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        247.0656633431085,
+        1269.3600000000001,
+        460.47073548387095,
+        1314.48
+      ],
+      "text": "ADAMS, MAGELE\nEnnis, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        249.01634956011728,
+        1381.9199999999998,
+        473.7354017595309,
+        1426.8000000000002
+      ],
+      "text": "BELL, MORRIS B.\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        972.9160046920821,
+        1271.28,
+        1346.277346627566,
+        1316.16
+      ],
+      "text": "BARRETT, CHESTER ARTHUR\nGainesville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        961.4069560117302,
+        1383.84,
+        1344.3266604105572,
+        1428.72
+      ],
+      "text": "BERLETH, FRANCIS HANCOCK\nHouston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        203.17522346041056,
+        1604.8799999999999,
+        1374.7573653958946,
+        2081.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1508><x_0.7969><y_0.4086><class_Picture>\n\n<x_0.4033><y_0.482>ATTWELL, MARTHA VIRGINIA<x_0.5977><y_0.4898><class_Caption>\n\n<x_0.4531><y_0.493>Houston, Texas<x_0.542><y_0.5008><class_Caption>\n\n<x_0.2168><y_0.5289>ADAMS, MAGELE\nEnnis, Texas<x_0.3262><y_0.5477><class_Caption>\n\n<x_0.2178><y_0.5758>BELL, MORRIS B.\nHouston, Texas<x_0.333><y_0.5945><class_Caption>\n\n<x_0.5889><y_0.5297>BARRETT, CHESTER ARTHUR\nGainesville, Texas<x_0.7803><y_0.5484><class_Caption>\n\n<x_0.583><y_0.5766>BERLETH, FRANCIS HANCOCK\nHouston, Texas<x_0.7793><y_0.5953><class_Caption>\n\n<x_0.1943><y_0.6687><x_0.7949><y_0.8672><class_Picture>",
+  "elapsed_sec": 0.9570624828338623,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 75,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

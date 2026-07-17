@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.2955023923445,
+        296.15999999999997,
+        997.1654736842107,
+        412.56
+      ],
+      "text": "# First Baptist\nRice Class"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.9586985645933,
+        277.44,
+        585.7792918660288,
+        425.52000000000004
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1061.926124401914,
+        275.52,
+        1408.5516555023924,
+        423.84000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        713.349971291866,
+        489.36,
+        938.0616267942585,
+        515.52
+      ],
+      "text": "# TEACHER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        625.7670430622011,
+        547.4399999999999,
+        959.1283444976075,
+        581.28
+      ],
+      "text": "JUDGE ELBERT ROBERTS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        699.8906794258372,
+        764.88,
+        940.0122488038279,
+        791.28
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        437.1418947368422,
+        823.2,
+        1212.3190813397127,
+        851.2800000000001
+      ],
+      "text": "**MILTON B. McGINTY .....President**"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        437.1418947368422,
+        862.56,
+        1210.5635215311006,
+        890.64
+      ],
+      "text": "**ADDLEAN WHITE .....First Vice President**"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        439.09251674641155,
+        901.9200000000001,
+        1210.5635215311006,
+        931.92
+      ],
+      "text": "**LOUISE ROGERS .....Second Vice President**"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        440.848076555024,
+        943.2,
+        1214.2697033492823,
+        973.2
+      ],
+      "text": "**EDITH JAMES .....Third Vice President**"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        440.848076555024,
+        980.6400000000001,
+        1214.2697033492823,
+        1014.48
+      ],
+      "text": "**WILL RUST .....Secretary**"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        440.848076555024,
+        1020.0,
+        1216.2203253588516,
+        1048.08
+      ],
+      "text": "**CHARLES FILTEAU .....Treasurer**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.5661244019139,
+        1470.0,
+        1412.452899521531,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3945><y_0.1234># First Baptist\nRice Class<x_0.5713><y_0.1719><class_Caption>\n\n<x_0.1826><y_0.1156><x_0.3604><y_0.1773><class_Picture>\n\n<x_0.6045><y_0.1148><x_0.7822><y_0.1766><class_Picture>\n\n<x_0.4258><y_0.2039># TEACHER<x_0.541><y_0.2148><class_Section-header>\n\n<x_0.3809><y_0.2281>JUDGE ELBERT ROBERTS<x_0.5518><y_0.2422><class_Section-header>\n\n<x_0.4189><y_0.3187>OFFICERS<x_0.542><y_0.3297><class_Section-header>\n\n<x_0.2842><y_0.343>**MILTON B. McGINTY .....President**<x_0.6816><y_0.3547><class_List-item>\n\n<x_0.2842><y_0.3594>**ADDLEAN WHITE .....First Vice President**<x_0.6807><y_0.3711><class_List-item>\n\n<x_0.2852><y_0.3758>**LOUISE ROGERS .....Second Vice President**<x_0.6807><y_0.3883><class_List-item>\n\n<x_0.2861><y_0.393>**EDITH JAMES .....Third Vice President**<x_0.6826><y_0.4055><class_List-item>\n\n<x_0.2861><y_0.4086>**WILL RUST .....Secretary**<x_0.6826><y_0.4227><class_List-item>\n\n<x_0.2861><y_0.425>**CHARLES FILTEAU .....Treasurer**<x_0.6836><y_0.4367><class_List-item>\n\n<x_0.1865><y_0.6125><x_0.7842><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.6106644868850708,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 207,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

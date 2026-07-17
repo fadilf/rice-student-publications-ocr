@@ -1,0 +1,48 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        446.70836106194696,
+        783.816,
+        1405.9695103244837,
+        2114.112
+      ],
+      "text": "ith the year just past Rice began its second decade or existence. The year was, upon the whole, successful and indicated advance- ment for the future as re- markable as has been the progress since pondation. It is the hope of the edi- tos of this 1924 Cananeile \\* that this volume, inspired by the n university, map reflect something of the true Rice Spirit."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        212.0411657817109,
+        342.408,
+        1410.259587020649,
+        2124.408
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3008><y_0.2969>ith the year just past Rice began its second decade or existence. The year was, upon the whole, successful and indicated advance- ment for the future as re- markable as has been the progress since pondation. It is the hope of the edi- tos of this 1924 Cananeile \\* that this volume, inspired by the n university, map reflect something of the true Rice Spirit.<x_0.748><y_0.8008><class_Text>\n\n<x_0.1914><y_0.1297><x_0.75><y_0.8047><class_Picture>",
+  "elapsed_sec": 2.246957778930664,
+  "image_size": [
+    1748,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 11,
+  "render_size": [
+    1748,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

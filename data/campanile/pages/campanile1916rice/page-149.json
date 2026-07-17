@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.36691373092927,
+        236.16,
+        1497.2456421636612,
+        1130.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        285.27193453536756,
+        1158.72,
+        1451.3892871012483,
+        1246.8
+      ],
+      "text": "TOP: SNIPES (ASSISTANT COACH), HODGES, COAN, JOURNEAY, STANDISH, ARBUCKLE (COACH) MIDDLE: HATHORN, MacFARLAND, GARNETT, CABANISS, BOTTOM: LONGLEY, CUMMINGS (ASSISTANT OACH), WOOTEN (CAPTAIN), CLYCE, CHANDLER"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        504.4067717059639,
+        1380.0,
+        1234.2057841886271,
+        1430.6399999999999
+      ],
+      "text": "REVIEW OF THE SEASON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        254.83112011095704,
+        1473.84,
+        1483.7814357836337,
+        1912.5600000000002
+      ],
+      "text": "THE 1915 baseball season, from a standpoint of the number of games won and lost, was unsuccessful. Out of the total number of twenty- five games played, Rice won only seven; on the inter-collegiate schedule eighteen games were played, Rice winning only five. By defeating A. & M. in the first game of the season and Trinity in the last game, she has the credit of starting and finishing strong, even though little else favorable can be added. If the team had been able to lose the “Jinx” that hovered over them all season and had managed to win a few more games between their glorious start and Garrison finish, this review might have been written in a different strain."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        258.5386552011096,
+        2036.16,
+        1485.7327700416088,
+        2251.92
+      ],
+      "text": "The football, basketball and track teams were very successful but the baseball team was the one dark spot in a splendid record. It is to be regretted that they could not finish higher in the percentage column because the team and coaches had visions of a championship early in the season, but ere many moons had rolled by this vision was sadly shattered."
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.0984><x_0.834><y_0.4711><class_Picture>\n\n<x_0.2129><y_0.4828>TOP: SNIPES (ASSISTANT COACH), HODGES, COAN, JOURNEAY, STANDISH, ARBUCKLE (COACH) MIDDLE: HATHORN, MacFARLAND, GARNETT, CABANISS, BOTTOM: LONGLEY, CUMMINGS (ASSISTANT OACH), WOOTEN (CAPTAIN), CLYCE, CHANDLER<x_0.8105><y_0.5195><class_Caption>\n\n<x_0.3252><y_0.575>REVIEW OF THE SEASON<x_0.6992><y_0.5961><class_Title>\n\n<x_0.1973><y_0.6141>THE 1915 baseball season, from a standpoint of the number of games won and lost, was unsuccessful. Out of the total number of twenty- five games played, Rice won only seven; on the inter-collegiate schedule eighteen games were played, Rice winning only five. By defeating A. & M. in the first game of the season and Trinity in the last game, she has the credit of starting and finishing strong, even though little else favorable can be added. If the team had been able to lose the “Jinx” that hovered over them all season and had managed to win a few more games between their glorious start and Garrison finish, this review might have been written in a different strain.<x_0.8271><y_0.7969><class_Text>\n\n<x_0.1992><y_0.8484>The football, basketball and track teams were very successful but the baseball team was the one dark spot in a splendid record. It is to be regretted that they could not finish higher in the percentage column because the team and coaches had visions of a championship early in the season, but ere many moons had rolled by this vision was sadly shattered.<x_0.8281><y_0.9383><class_Text>",
+  "elapsed_sec": 2.0901368856430054,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 149,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

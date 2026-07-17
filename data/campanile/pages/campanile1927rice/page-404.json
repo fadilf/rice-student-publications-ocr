@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.8571845949535,
+        181.92000000000002,
+        770.1700557768925,
+        1130.64
+      ],
+      "text": "Better Clothes for Less Money on Credit at Cash Prices \"CHARGE IT\" at Shotvells 604 Main Street"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1055.870347941567,
+        202.56,
+        1528.2021620185922,
+        1111.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        343.47228154050464,
+        1406.1599999999999,
+        846.2267888446215,
+        1516.8
+      ],
+      "text": "_Patronize_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        663.4956122177955,
+        1623.84,
+        1514.7459707835326,
+        1950.0
+      ],
+      "text": "_Campanile Advertisers_"
+    }
+  ],
+  "raw_text": "<x_0.252><y_0.0758>Better Clothes for Less Money on Credit at Cash Prices \"CHARGE IT\" at Shotvells 604 Main Street<x_0.4424><y_0.4711><class_Caption>\n\n<x_0.5889><y_0.0844><x_0.8311><y_0.4633><class_Picture>\n\n<x_0.2236><y_0.5859>_Patronize_<x_0.4814><y_0.632><class_Caption>\n\n<x_0.3877><y_0.6766>_Campanile Advertisers_<x_0.8242><y_0.8125><class_Caption>",
+  "elapsed_sec": 1.3518494963645935,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 404,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

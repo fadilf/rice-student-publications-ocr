@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        457.1560321353065,
+        264.48,
+        1040.2047458773784,
+        376.8
+      ],
+      "text": "# TO RICE,\nNINETEEN TWENTY-SIX"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.9292098661029,
+        427.44,
+        1215.626698238196,
+        1831.9199999999998
+      ],
+      "text": "OR four years you have been studying an old\nmap. It comes down to you from Athens and\nSion through Rome. It stretches from the sky\nto the sea through the soul of man. It is the\nmap of the western mind. For these same four years you\nhave been tracing a new map. It too comes down to you\nby heritage and tradition, and through Rice. It too reaches\nfrom the sea to the stars through your own spirit. This new\nmap is the map of your own mind. The old records the\nrace's acquisitions, and labels its ranges with such terms as\nphilosophy and history, science and letters, religion and art.\nThe new reveals the individual's adventures, perhaps in\nregions still unlabelled. Each has its vast spaces of undis-\ncovered country. Each has its glory either of age or of youth,\neach its lines bright or dark of intellectual beauty, and each\nis gay with all the color of emotional charm. In this place\nyou have found no more precious possessions than these\ntwo maps. Despite their long lineage, they are of your own\nmaking in so far as you have made them your own. For\nthe future they are indispensable to you, both for the busi-\nness of life and for the leisure of life, but if for either of\nthese high ends of living one of the other of these maps\nmust at any time be given up, hold fast to the new. And,\nas for each of you this new map of your own mind unfolds,\nI trust that in lines sharp and distinct and in colors radiant\nand strong it may reveal the liberating and liberalizing in-\nfluences of philosophy, science, and religion, may register\nsubstantial contributions on your part to the old map of\nthe western mind in its regions both of action and of re-\nflection, and may record for all of us the least mortal part\nof the mind of Rice."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        762.1443653276955,
+        1858.08,
+        1046.058648625793,
+        1938.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        878.246769837914,
+        1944.48,
+        1206.0653237491192,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3076><y_0.1102># TO RICE,\nNINETEEN TWENTY-SIX<x_0.6064><y_0.157><class_Title>\n\n<x_0.2178><y_0.1781>OR four years you have been studying an old\nmap. It comes down to you from Athens and\nSion through Rome. It stretches from the sky\nto the sea through the soul of man. It is the\nmap of the western mind. For these same four years you\nhave been tracing a new map. It too comes down to you\nby heritage and tradition, and through Rice. It too reaches\nfrom the sea to the stars through your own spirit. This new\nmap is the map of your own mind. The old records the\nrace's acquisitions, and labels its ranges with such terms as\nphilosophy and history, science and letters, religion and art.\nThe new reveals the individual's adventures, perhaps in\nregions still unlabelled. Each has its vast spaces of undis-\ncovered country. Each has its glory either of age or of youth,\neach its lines bright or dark of intellectual beauty, and each\nis gay with all the color of emotional charm. In this place\nyou have found no more precious possessions than these\ntwo maps. Despite their long lineage, they are of your own\nmaking in so far as you have made them your own. For\nthe future they are indispensable to you, both for the busi-\nness of life and for the leisure of life, but if for either of\nthese high ends of living one of the other of these maps\nmust at any time be given up, hold fast to the new. And,\nas for each of you this new map of your own mind unfolds,\nI trust that in lines sharp and distinct and in colors radiant\nand strong it may reveal the liberating and liberalizing in-\nfluences of philosophy, science, and religion, may register\nsubstantial contributions on your part to the old map of\nthe western mind in its regions both of action and of re-\nflection, and may record for all of us the least mortal part\nof the mind of Rice.<x_0.6963><y_0.7633><class_Text>\n\n<x_0.4639><y_0.7742><x_0.6094><y_0.8078><class_Picture>\n\n<x_0.5234><y_0.8102><x_0.6914><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.910459041595459,
+  "image_size": [
+    1664,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 31,
+  "render_size": [
+    1664,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Table",
+      "bbox": [
+        236.21965502494652,
+        249.36,
+        1427.1218018531717,
+        1980.0
+      ],
+      "text": "\\begin{tabular}{cc}\n\\multicolumn{2}{c}{**Lcophoreres 9**}\\\\\nWATSON, ERNEST STEVENS & Mexia, Texas\\\\\nWEBB, ROY LIMUEL & Texarkana, Texas\\\\\nWELCH, ROBERTA M. & Houston, Texas\\\\\nWEST, DOROTHY ELEANOR & Columbus, Texas\\\\\nWHISTLER, DOROTHY & Houston, Texas \\\\\nWILBANKS, RICHARD T. & Houston, TXas\\\\\nWILKINSON, BEN FRANCIS & Houston, Texas\nWINSTON, OLIVER COOPER & Smithville, Texas\\\\\nWOMACK, JACK & Mexia,Texas\\\\\nWOOD, EVA MAE E. & El Dorado, Arkansas\\\\\nWoods, HENRY BURNS & Appleby, Texas\\\\\nWRIGHT, MARY KATHERINE & Houston, Texas.\\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1039>\\begin{tabular}{cc}\n\\multicolumn{2}{c}{**Lcophoreres 9**}\\\\\nWATSON, ERNEST STEVENS & Mexia, Texas\\\\\nWEBB, ROY LIMUEL & Texarkana, Texas\\\\\nWELCH, ROBERTA M. & Houston, Texas\\\\\nWEST, DOROTHY ELEANOR & Columbus, Texas\\\\\nWHISTLER, DOROTHY & Houston, Texas \\\\\nWILBANKS, RICHARD T. & Houston, TXas\\\\\nWILKINSON, BEN FRANCIS & Houston, Texas\nWINSTON, OLIVER COOPER & Smithville, Texas\\\\\nWOMACK, JACK & Mexia,Texas\\\\\nWOOD, EVA MAE E. & El Dorado, Arkansas\\\\\nWoods, HENRY BURNS & Appleby, Texas\\\\\nWRIGHT, MARY KATHERINE & Houston, Texas.\\\\\n\\end{tabular}<x_0.8096><y_0.825><class_Table>",
+  "elapsed_sec": 1.3368031084537506,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 108,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

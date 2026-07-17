@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        502.9899034482759,
+        322.56,
+        1449.76,
+        1396.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        501.03900689655177,
+        1498.08,
+        1451.7108965517243,
+        1546.8
+      ],
+      "text": "# OTHER MAJOR SPORTS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        148.512,
+        1826.16,
+        283.9042206896552,
+        2004.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        144.80529655172413,
+        2094.48,
+        1446.053296551724,
+        2169.36
+      ],
+      "text": "CAND PANLE 1980"
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.1344><x_0.79><y_0.582><class_Picture>\n\n<x_0.3037><y_0.6242># OTHER MAJOR SPORTS<x_0.791><y_0.6445><class_Section-header>\n\n<x_0.123><y_0.7609><x_0.1924><y_0.8352><class_Picture>\n\n<x_0.1211><y_0.8727>CAND PANLE 1980<x_0.7881><y_0.9039><class_Caption>",
+  "elapsed_sec": 50.189120918512344,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 265,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

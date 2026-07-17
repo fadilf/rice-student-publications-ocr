@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        247.73066856735568,
+        399.35999999999996,
+        624.8626885245901,
+        937.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        962.193915894512,
+        410.64,
+        1160.4174711332857,
+        451.92
+      ],
+      "text": "The Owl"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        682.0275523877406,
+        498.72,
+        1440.3887327156096,
+        971.28
+      ],
+      "text": "Rice’s infant journal continued its _Thundering Down the Ages_ during 1923-24 with Editor Robert Morris, of Houston, as chief noise maker--though some of Rosen’s covers almost spoke out loud. Five big numbers appeared, each one replete with clever drawings and humor. Their appearance on every occasion was greeted by various noises and grimaces betoken of the deepest amusement, and quarters were hurriedly fished up to pay for extra copies."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.8286300784034,
+        984.48,
+        1442.3397519600858,
+        1214.8799999999999
+      ],
+      "text": "The adverse criticism of the local dailies was conspicuous by its absence, and Morris escaped the barrage that was laid down against his predecessor. He left few loopholes for attack, however. Though characterized by a lightness which is necessary for such a paper, there was nothing particular to take exception to. The jokes and pictures were clever, but not too good to be good, if you get what we mean."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.8776108339273,
+        1224.48,
+        1438.4377134711335,
+        1458.72
+      ],
+      "text": "Well might the students broadcast this journal’s fame abroad, for it is a great addition to State collegiate journalism. In fact, there are but two such papers in Texas, the _Texas Ranger_ of the State University sharing the glory with our shining example of comedy. To the \"Bobs;\" \"Bob\" Winsborough who began the work under difficulties, and \"Bob\" Morris, who successfully carried it through the critical second year, is due great credit."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        767.87239914469,
+        1539.36,
+        924.1490406272272,
+        1580.6399999999999
+      ],
+      "text": "Tanlac"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.77964932287958,
+        1623.84,
+        1444.2907712045617,
+        1897.4399999999998
+      ],
+      "text": "Sh-sh--under the cover of impenetrable darkness, there appeared under the door of every Dorm room, Friday, February eighth, a four-page saffron-hued sheet which purported to be the real representative of the Co-eds--whose famous _Thresher_ was due on that date. In blistering articles, the officers of the Institute and parts of the school system were attacked. This vivid successor to _The Flusher_ and _Red Tape_ fell short in that the extreme of vulgarity and bitterness marred what cleverness a real _Thresher` parody might have possessed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.0424746970777,
+        1903.2,
+        1331.7169607982896,
+        1938.7199999999998
+      ],
+      "text": "The aftermath was a conspicuous notice of apology posted Tuesday."
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1664><x_0.3984><y_0.3906><class_Picture>\n\n<x_0.5713><y_0.1711>The Owl<x_0.6729><y_0.1883><class_Section-header>\n\n<x_0.4277><y_0.2078>Rice’s infant journal continued its _Thundering Down the Ages_ during 1923-24 with Editor Robert Morris, of Houston, as chief noise maker--though some of Rosen’s covers almost spoke out loud. Five big numbers appeared, each one replete with clever drawings and humor. Their appearance on every occasion was greeted by various noises and grimaces betoken of the deepest amusement, and quarters were hurriedly fished up to pay for extra copies.<x_0.8164><y_0.4047><class_Text>\n\n<x_0.2031><y_0.4102>The adverse criticism of the local dailies was conspicuous by its absence, and Morris escaped the barrage that was laid down against his predecessor. He left few loopholes for attack, however. Though characterized by a lightness which is necessary for such a paper, there was nothing particular to take exception to. The jokes and pictures were clever, but not too good to be good, if you get what we mean.<x_0.8174><y_0.5062><class_Text>\n\n<x_0.2021><y_0.5102>Well might the students broadcast this journal’s fame abroad, for it is a great addition to State collegiate journalism. In fact, there are but two such papers in Texas, the _Texas Ranger_ of the State University sharing the glory with our shining example of comedy. To the \"Bobs;\" \"Bob\" Winsborough who began the work under difficulties, and \"Bob\" Morris, who successfully carried it through the critical second year, is due great credit.<x_0.8154><y_0.6078><class_Text>\n\n<x_0.4717><y_0.6414>Tanlac<x_0.5518><y_0.6586><class_Section-header>\n\n<x_0.2041><y_0.6766>Sh-sh--under the cover of impenetrable darkness, there appeared under the door of every Dorm room, Friday, February eighth, a four-page saffron-hued sheet which purported to be the real representative of the Co-eds--whose famous _Thresher_ was due on that date. In blistering articles, the officers of the Institute and parts of the school system were attacked. This vivid successor to _The Flusher_ and _Red Tape_ fell short in that the extreme of vulgarity and bitterness marred what cleverness a real _Thresher` parody might have possessed.<x_0.8184><y_0.7906><class_Text>\n\n<x_0.2314><y_0.793>The aftermath was a conspicuous notice of apology posted Tuesday.<x_0.7607><y_0.8078><class_Text>",
+  "elapsed_sec": 11.993634432554245,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 138,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

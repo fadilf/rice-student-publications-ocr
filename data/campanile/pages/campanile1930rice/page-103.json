@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        461.41984535117064,
+        305.52,
+        1396.4698627424748,
+        1364.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.3698975250837,
+        1458.72,
+        1404.0750662207358,
+        1518.72
+      ],
+      "text": "# SOPHOMORES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        99.68516709030101,
+        1811.2800000000002,
+        232.87373056856185,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        105.34031839464883,
+        2071.92,
+        1400.3699670903009,
+        2146.7999999999997
+      ],
+      "text": "CAMIANLE 1930"
+    }
+  ],
+  "raw_text": "<x_0.2871><y_0.1273><x_0.7666><y_0.5687><class_Picture>\n\n<x_0.2881><y_0.6078># SOPHOMORES<x_0.7705><y_0.6328><class_Caption>\n\n<x_0.1016><y_0.7547><x_0.1699><y_0.8289><class_Picture>\n\n<x_0.1045><y_0.8633>CAMIANLE 1930<x_0.7686><y_0.8945><class_Caption>",
+  "elapsed_sec": 1.8045842349529266,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 103,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

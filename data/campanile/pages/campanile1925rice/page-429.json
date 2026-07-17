@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        568.0492076759061,
+        390.0,
+        979.347077185501,
+        1023.8399999999999
+      ],
+      "text": "Coal and Wood"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        196.53548486140724,
+        1350.0,
+        1367.8275684434968,
+        1428.72
+      ],
+      "text": "Central Wood & Coal Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        409.88772253020613,
+        1526.16,
+        676.4805094527363,
+        1573.1999999999998
+      ],
+      "text": "Preston 422"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        865.0651656005684,
+        1526.16,
+        1162.2761438521677,
+        1563.84
+      ],
+      "text": "Preston 1166"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        447.9166862828713,
+        1833.84,
+        1116.4463670220327,
+        1886.16
+      ],
+      "text": "RICE AND COLES"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        720.3600830135039,
+        1970.64,
+        847.9033768301351,
+        2041.92
+      ],
+      "text": "Coal"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        550.8874189054726,
+        2049.36,
+        1042.1436224591328,
+        2086.8
+      ],
+      "text": "BEST OF ALL GRADES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.48568813077472,
+        2120.6400000000003,
+        335.5849779673063,
+        2161.92
+      ],
+      "text": "Preston 137"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1183.1433188343995,
+        2118.7200000000003,
+        1369.7777717128643,
+        2163.8399999999997
+      ],
+      "text": "Hadley 10"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1333.5039909026298,
+        2285.52,
+        1404.1013492537313,
+        2319.36
+      ],
+      "text": "[93]"
+    }
+  ],
+  "raw_text": "<x_0.3682><y_0.1625>Coal and Wood<x_0.5791><y_0.4266><class_Title>\n\n<x_0.1777><y_0.5625>Central Wood & Coal Co.<x_0.7783><y_0.5953><class_Section-header>\n\n<x_0.2871><y_0.6359>Preston 422<x_0.4238><y_0.6555><class_Text>\n\n<x_0.5205><y_0.6359>Preston 1166<x_0.6729><y_0.6516><class_Text>\n\n<x_0.3066><y_0.7641>RICE AND COLES<x_0.6494><y_0.7859><class_Text>\n\n<x_0.4463><y_0.8211>Coal<x_0.5117><y_0.8508><class_Section-header>\n\n<x_0.3594><y_0.8539>BEST OF ALL GRADES<x_0.6113><y_0.8695><class_Text>\n\n<x_0.1787><y_0.8836>Preston 137<x_0.249><y_0.9008><class_Text>\n\n<x_0.6836><y_0.8828>Hadley 10<x_0.7793><y_0.9016><class_Text>\n\n<x_0.7607><y_0.9523>[93]<x_0.7969><y_0.9664><class_Page-footer>",
+  "elapsed_sec": 5.913760095834732,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 429,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

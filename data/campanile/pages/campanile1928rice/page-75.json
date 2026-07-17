@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        241.02788571428576,
+        290.928,
+        1567.8617142857145,
+        1761.4080000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        278.80251428571427,
+        1847.9999999999998,
+        1450.4598857142855,
+        2097.48
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**Dreaper** & **Foote** & **Gorski** & & **Gullette**\\\\\nFarrington & Frazer & Gragg & Gunter & Hall\\\\\nFlynn & Gammill & Greer & Hawley & \\\\\nFonville & Gieseke & Griffin & & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1102><x_0.793><y_0.6672><class_Picture>\n\n<x_0.1924><y_0.7>\\begin{tabular}{ccccc}\n**Dreaper** & **Foote** & **Gorski** & & **Gullette**\\\\\nFarrington & Frazer & Gragg & Gunter & Hall\\\\\nFlynn & Gammill & Greer & Hawley & \\\\\nFonville & Gieseke & Griffin & & \\\\\n\\end{tabular}<x_0.7383><y_0.7945><class_Table>",
+  "elapsed_sec": 4.227591514587402,
+  "image_size": [
+    1878,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 75,
+  "render_size": [
+    1878,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

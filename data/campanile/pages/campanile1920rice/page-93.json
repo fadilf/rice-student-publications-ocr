@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.78604781341113,
+        414.47999999999996,
+        748.808564431487,
+        2113.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        994.5372174927113,
+        525.12,
+        1291.5568513119533,
+        566.16
+      ],
+      "text": "HILL CAMPBELL GRESHAM Temple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        838.3240023323614,
+        603.84,
+        1042.1227661807577,
+        644.88
+      ],
+      "text": "ELI GOLDBERG Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        992.5869900874636,
+        821.28,
+        1253.527416909621,
+        862.56
+      ],
+      "text": "HAROLD JAMES HAGER Cleveland, Ohio"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        836.3737749271137,
+        900.0,
+        1082.1024279883381,
+        941.28
+      ],
+      "text": "FRED HUDSON GUFFY Belton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        990.6367626822158,
+        1117.44,
+        1289.6066239067054,
+        1158.72
+      ],
+      "text": "BERTHA LOUISE HELLMAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.4235475218657,
+        1198.08,
+        1024.9607650145772,
+        1237.4399999999998
+      ],
+      "text": "FRED D. HARGIS Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        990.6367626822158,
+        1413.84,
+        1217.2531871720116,
+        1473.84
+      ],
+      "text": "THEODORE RICHARD HEYCK Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        832.473320116618,
+        1513.1999999999998,
+        1034.5168793002915,
+        1552.5600000000002
+      ],
+      "text": "JAKE HENRY, JR. Denison, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        990.6367626822158,
+        1846.8,
+        1186.8296396501457,
+        1886.16
+      ],
+      "text": "LULA HIGGINS Reagan, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1727><x_0.4717><y_0.8805><class_Picture>\n\n<x_0.5977><y_0.2188>HILL CAMPBELL GRESHAM Temple, Texas<x_0.75><y_0.2359><class_Section-header>\n\n<x_0.5176><y_0.2516>ELI GOLDBERG Houston, Texas<x_0.6221><y_0.2687><class_Text>\n\n<x_0.5967><y_0.3422>HAROLD JAMES HAGER Cleveland, Ohio<x_0.7305><y_0.3594><class_Text>\n\n<x_0.5166><y_0.375>FRED HUDSON GUFFY Belton, Texas<x_0.6426><y_0.3922><class_Text>\n\n<x_0.5957><y_0.4656>BERTHA LOUISE HELLMAN Houston, Texas<x_0.749><y_0.4828><class_Text>\n\n<x_0.5156><y_0.4992>FRED D. HARGIS Dallas, Texas<x_0.6133><y_0.5156><class_Text>\n\n<x_0.5957><y_0.5891>THEODORE RICHARD HEYCK Houston, Texas<x_0.7119><y_0.6141><class_Text>\n\n<x_0.5146><y_0.6305>JAKE HENRY, JR. Denison, Texas<x_0.6182><y_0.6469><class_Text>\n\n<x_0.5957><y_0.7695>LULA HIGGINS Reagan, Texas<x_0.6963><y_0.7859><class_Text>",
+  "elapsed_sec": 1.07179594039917,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 93,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

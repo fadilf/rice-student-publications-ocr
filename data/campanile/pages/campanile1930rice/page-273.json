@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        449.5353379310344,
+        292.56,
+        1406.0599172413795,
+        1357.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        453.4371310344828,
+        1441.92,
+        1408.0108137931034,
+        1567.44
+      ],
+      "text": "# FRESHMEN SPORTS AND INTRAMURALS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        99.15431724137932,
+        1807.44,
+        236.30234482758624,
+        1987.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        97.20342068965515,
+        2068.08,
+        1402.158124137931,
+        2146.7999999999997
+      ],
+      "text": "CENTIFIC INCIDENTAL 2019-04-00"
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.1219><x_0.7676><y_0.5656><class_Picture>\n\n<x_0.2793><y_0.6008># FRESHMEN SPORTS AND INTRAMURALS<x_0.7686><y_0.6531><class_Title>\n\n<x_0.0977><y_0.7531><x_0.168><y_0.8281><class_Picture>\n\n<x_0.0967><y_0.8617>CENTIFIC INCIDENTAL 2019-04-00<x_0.7656><y_0.8945><class_Page-footer>",
+  "elapsed_sec": 2.1109559237957,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 273,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

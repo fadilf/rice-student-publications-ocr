@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        693.6422982231699,
+        142.56,
+        1186.8487050461977,
+        193.20000000000002
+      ],
+      "text": "# Campanied"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        657.5635377398721,
+        286.8,
+        1162.2761438521677,
+        324.47999999999996
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        335.5849779673063,
+        405.12,
+        813.5797992892678,
+        1001.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1036.4880329779674,
+        408.72,
+        1506.877061549396,
+        1003.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.5351812366738,
+        1042.56,
+        727.9658757640369,
+        1108.08
+      ],
+      "text": "EDWARD ARNIM LANE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.5351812366738,
+        1113.84,
+        807.9242098081023,
+        1170.0
+      ],
+      "text": "Candidate for B.A. degree; Assistant in Biology '24-'25."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1044.0938257285002,
+        1035.1200000000001,
+        1457.3418985074627,
+        1100.64
+      ],
+      "text": "BERNARD FRANCIS LEVY Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1046.0440289978678,
+        1106.1599999999999,
+        1371.7279749822317,
+        1136.16
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        347.0911772565743,
+        1335.1200000000001,
+        819.4304090973702,
+        1927.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1047.9942322672352,
+        1333.2,
+        1522.088647050462,
+        1925.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        400.33172651030566,
+        1970.64,
+        765.9948395167022,
+        2034.48
+      ],
+      "text": "Robert Vaden LogSDon Port Arthur, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        349.04138052594175,
+        2040.0,
+        821.185592039801,
+        2120.6400000000003
+      ],
+      "text": "Candidate for B.a. degree; Thresher '22-'23; Business Manager '23-'24; '24- '25; Class Treasurer '24-’25."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1165.981530063966,
+        1964.8799999999999,
+        1419.3129347547974,
+        2028.72
+      ],
+      "text": "THELMA Long Beaumont, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1057.3552079601989,
+        2036.16,
+        1525.9890535891968,
+        2090.64
+      ],
+      "text": "Candidate for B. a. degree; E.B.L.S. '23-’25."
+    }
+  ],
+  "raw_text": "<x_0.4326><y_0.0594># Campanied<x_0.6855><y_0.0805><class_Page-header>\n\n<x_0.4141><y_0.1195><x_0.6729><y_0.1352><class_Picture>\n\n<x_0.249><y_0.1688><x_0.4941><y_0.4172><class_Picture>\n\n<x_0.6084><y_0.1703><x_0.8496><y_0.418><class_Picture>\n\n<x_0.25><y_0.4344>EDWARD ARNIM LANE Houston, Texas<x_0.4502><y_0.4617><class_Caption>\n\n<x_0.25><y_0.4641>Candidate for B.A. degree; Assistant in Biology '24-'25.<x_0.4912><y_0.4875><class_Caption>\n\n<x_0.6123><y_0.4313>BERNARD FRANCIS LEVY Lake Charles, Louisiana<x_0.8242><y_0.4586><class_Caption>\n\n<x_0.6133><y_0.4609>Candidate for B. A. degree.<x_0.7803><y_0.4734><class_Caption>\n\n<x_0.2549><y_0.5563><x_0.4971><y_0.8031><class_Picture>\n\n<x_0.6143><y_0.5555><x_0.8574><y_0.8023><class_Picture>\n\n<x_0.2822><y_0.8211>Robert Vaden LogSDon Port Arthur, Texas<x_0.4697><y_0.8477><class_Caption>\n\n<x_0.2559><y_0.85>Candidate for B.a. degree; Thresher '22-'23; Business Manager '23-'24; '24- '25; Class Treasurer '24-’25.<x_0.498><y_0.8836><class_Caption>\n\n<x_0.6748><y_0.8187>THELMA Long Beaumont, Texas<x_0.8047><y_0.8453><class_Caption>\n\n<x_0.6191><y_0.8484>Candidate for B. a. degree; E.B.L.S. '23-’25.<x_0.8594><y_0.8711><class_Caption>",
+  "elapsed_sec": 2.1371202170848846,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 68,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

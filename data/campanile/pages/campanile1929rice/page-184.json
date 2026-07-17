@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        699.7080021917809,
+        264.48,
+        1286.632258630137,
+        1085.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        623.6107747945207,
+        1113.84,
+        1330.5345052054795,
+        1138.08
+      ],
+      "text": "MISS JOSEPHINE MARCHBANKS AND FELIX RUNION"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        825.5611090410958,
+        1168.0800000000002,
+        1147.5109172602738,
+        1196.16
+      ],
+      "text": "ARCHI-ARTS BALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        410.14829589041096,
+        1207.44,
+        1580.094386849315,
+        1438.08
+      ],
+      "text": "More unusual and equally well worked out, the Archi-Arts Ball this year was Venetian in theme. The Doges' Palace, the Grand Canal, St. Mark's Cathedral, all had their place in the ballroom of River Oaks Country Club, the night of February twenty-first, with the climax being in the Bridge of Sighs over the entrance door. In this romantic Venetian setting youths and maidens from all countries and climes assembled, and on a crowded floor danced a typical American step."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        412.09950684931516,
+        1466.16,
+        1576.1919649315066,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4199><y_0.1102><x_0.7207><y_0.4523><class_Picture>\n\n<x_0.3809><y_0.4641>MISS JOSEPHINE MARCHBANKS AND FELIX RUNION<x_0.7432><y_0.4742><class_Caption>\n\n<x_0.4844><y_0.4867>ARCHI-ARTS BALL<x_0.6494><y_0.4984><class_Section-header>\n\n<x_0.2715><y_0.5031>More unusual and equally well worked out, the Archi-Arts Ball this year was Venetian in theme. The Doges' Palace, the Grand Canal, St. Mark's Cathedral, all had their place in the ballroom of River Oaks Country Club, the night of February twenty-first, with the climax being in the Bridge of Sighs over the entrance door. In this romantic Venetian setting youths and maidens from all countries and climes assembled, and on a crowded floor danced a typical American step.<x_0.8711><y_0.5992><class_Text>\n\n<x_0.2725><y_0.6109><x_0.8691><y_0.8539><class_Picture>",
+  "elapsed_sec": 2.1256279945373535,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 184,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

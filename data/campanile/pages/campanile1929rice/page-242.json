@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        408.559382045929,
+        268.08,
+        1591.9476631871955,
+        875.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        776.3560695894224,
+        1110.0,
+        1220.4437411273489,
+        1136.16
+      ],
+      "text": "## THE ATHLETIC COUNCIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        412.4617341684064,
+        1228.0800000000002,
+        1597.6060737647879,
+        1599.36
+      ],
+      "text": "The Committee on Outdoor Sports, commonly known on the Rice Campus as the Athletic Association, is composed of four members of the faculty and three representatives of the Alumni who are members of the \"R\" Association. The purpose of this Committee is to pass on the eligibility of every athlete that represents Rice in intercollegiate competition, and to approve or refute the recommendations of the coaches in the awarding of the \"R\"\" to athletes who merit the letter. The Athletic Council also chooses the members of the coaching staff and controls the financial expenditures on athletics at Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        414.41291022964504,
+        1612.5600000000002,
+        1586.2892526096034,
+        1824.48
+      ],
+      "text": "The system of accrediting a student at Rice with satisfactory work in his courses is very different from the system used at other schools of the Conference aud most of the Conference rules on eligibility are based on this foreign system of grading. Because of this, the principal and most difficult task of the Council is the interpretation of the Conference Rules to fit the conditions at Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        412.4617341684064,
+        1841.28,
+        1584.3380765483648,
+        2058.72
+      ],
+      "text": "The Athletic Council that in the season of 1928-29 fostered great hope for more successful athletics at Rice by their attitude toward the coaches and the athletes, was composed of J. T. McCants, Chairman. H. K. Humphrey, Secretary, Robert G. Caldwell and Hubert Gray, all faculty representatives; from the Alumni the members were A. S. Cleveland, E. F. Kalb, and Dudley Jarvis."
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.1117><x_0.8838><y_0.3648><class_Picture>\n\n<x_0.4658><y_0.4625>## THE ATHLETIC COUNCIL<x_0.6934><y_0.4734><class_Section-header>\n\n<x_0.2793><y_0.5117>The Committee on Outdoor Sports, commonly known on the Rice Campus as the Athletic Association, is composed of four members of the faculty and three representatives of the Alumni who are members of the \"R\" Association. The purpose of this Committee is to pass on the eligibility of every athlete that represents Rice in intercollegiate competition, and to approve or refute the recommendations of the coaches in the awarding of the \"R\"\" to athletes who merit the letter. The Athletic Council also chooses the members of the coaching staff and controls the financial expenditures on athletics at Rice.<x_0.8867><y_0.6664><class_Text>\n\n<x_0.2803><y_0.6719>The system of accrediting a student at Rice with satisfactory work in his courses is very different from the system used at other schools of the Conference aud most of the Conference rules on eligibility are based on this foreign system of grading. Because of this, the principal and most difficult task of the Council is the interpretation of the Conference Rules to fit the conditions at Rice.<x_0.8809><y_0.7602><class_Text>\n\n<x_0.2793><y_0.7672>The Athletic Council that in the season of 1928-29 fostered great hope for more successful athletics at Rice by their attitude toward the coaches and the athletes, was composed of J. T. McCants, Chairman. H. K. Humphrey, Secretary, Robert G. Caldwell and Hubert Gray, all faculty representatives; from the Alumni the members were A. S. Cleveland, E. F. Kalb, and Dudley Jarvis.<x_0.8799><y_0.8578><class_Text>",
+  "elapsed_sec": 2.1167193949222565,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 242,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

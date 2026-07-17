@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        411.4928551724137,
+        305.52,
+        1508.8721655172415,
+        384.48
+      ],
+      "text": "... there’s something about college men ... you recognize it easily .... that makes association with them always pleasant ..."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        409.5419586206896,
+        410.64,
+        1512.7739586206897,
+        763.2
+      ],
+      "text": "... of course you want to continue the old acquaintances you made at the Alma Mater ... and make new ones ... drop in the University Club ... for a friendly few minutes of howling ... a brisk game of ping-pong ... lounge around in deep luxurious chairs in a mellow fraternal atmosphere ... enjoy a quiet with a “brother” from an eastern chapter ... revive the old “bull sessions” with the “beaux esprits” at the mavericks’ table ... join the gaiety at the dances, remember that red-headed Kappa from State? ... entertain your out-of-town guests in the private rooms at the club ..."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        411.4928551724137,
+        791.28,
+        1512.7739586206897,
+        870.0
+      ],
+      "text": "... the glamour and charm of college days and the inspiring progressiveness of college men radiates from every corner of"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        560.1511724137931,
+        935.52,
+        1364.11564137931,
+        993.84
+      ],
+      "text": "THE UNIVERSITY CLUB"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        823.1320275862068,
+        1033.2,
+        1099.378979310345,
+        1078.08
+      ],
+      "text": "Rusk at La Braneh"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        882.0491034482758,
+        1111.92,
+        1015.4904275862069,
+        1138.08
+      ],
+      "text": "HOUSTOY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        466.70322758620694,
+        1443.8400000000001,
+        1463.2211862068966,
+        1500.0
+      ],
+      "text": "Vinson Elkins Sweeton & Weems"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        796.4047448275861,
+        1719.3600000000001,
+        1129.8129655172413,
+        1760.64
+      ],
+      "text": "_Attorneys At Law_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        445.82863448275856,
+        1942.56,
+        895.5102896551725,
+        1985.52
+      ],
+      "text": "Niels Esperson Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1207.848827586207,
+        1940.6399999999999,
+        1487.997572413793,
+        1980.0
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2578><y_0.1273>... there’s something about college men ... you recognize it easily .... that makes association with them always pleasant ...<x_0.8203><y_0.1602><class_Text>\n\n<x_0.2568><y_0.1711>... of course you want to continue the old acquaintances you made at the Alma Mater ... and make new ones ... drop in the University Club ... for a friendly few minutes of howling ... a brisk game of ping-pong ... lounge around in deep luxurious chairs in a mellow fraternal atmosphere ... enjoy a quiet with a “brother” from an eastern chapter ... revive the old “bull sessions” with the “beaux esprits” at the mavericks’ table ... join the gaiety at the dances, remember that red-headed Kappa from State? ... entertain your out-of-town guests in the private rooms at the club ...<x_0.8223><y_0.318><class_Text>\n\n<x_0.2578><y_0.3297>... the glamour and charm of college days and the inspiring progressiveness of college men radiates from every corner of<x_0.8223><y_0.3625><class_Text>\n\n<x_0.334><y_0.3898>THE UNIVERSITY CLUB<x_0.7461><y_0.4141><class_Title>\n\n<x_0.4688><y_0.4305>Rusk at La Braneh<x_0.6104><y_0.4492><class_Caption>\n\n<x_0.499><y_0.4633>HOUSTOY<x_0.5674><y_0.4742><class_Caption>\n\n<x_0.2861><y_0.6016>Vinson Elkins Sweeton & Weems<x_0.7969><y_0.625><class_Section-header>\n\n<x_0.4551><y_0.7164>_Attorneys At Law_<x_0.626><y_0.7336><class_Text>\n\n<x_0.2754><y_0.8094>Niels Esperson Building<x_0.5059><y_0.8273><class_Caption>\n\n<x_0.666><y_0.8086>Houston, Texas<x_0.8096><y_0.825><class_Caption>",
+  "elapsed_sec": 1.475827932357788,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 320,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

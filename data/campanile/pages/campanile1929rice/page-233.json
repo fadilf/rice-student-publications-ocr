@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        84.66415588030617,
+        193.20000000000002,
+        1445.2192233820458,
+        2030.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        583.9701099512874,
+        2116.8,
+        959.3763841336117,
+        2145.12
+      ],
+      "text": "MARGARET DUNN"
+    }
+  ],
+  "raw_text": "<x_0.1113><y_0.0805><x_0.8086><y_0.8461><class_Picture>\n\n<x_0.3672><y_0.882>MARGARET DUNN<x_0.5596><y_0.8938><class_Caption>",
+  "elapsed_sec": 0.9440220296382904,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 233,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

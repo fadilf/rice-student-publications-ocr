@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        161.2882259887006,
+        140.64,
+        1443.505988700565,
+        219.35999999999999
+      ],
+      "text": "Jas. P. Houston Geo. A. Tyler"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        298.4248587570621,
+        238.07999999999998,
+        1304.4186214689264,
+        356.16
+      ],
+      "text": "Houstoun & Tyler"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        382.3064406779661,
+        416.15999999999997,
+        1216.635570621469,
+        455.52
+      ],
+      "text": "Rooms 608 to 12 Union National Bank Building"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        450.97229378531074,
+        545.52,
+        1151.8711864406778,
+        776.1600000000001
+      ],
+      "text": "_Fire Insurance, Casualty Bonds Surety Bonds_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.37559322033894,
+        845.52,
+        1302.4678870056496,
+        1020.0
+      ],
+      "text": "_General Agents Hartford Accident & Indemnity Co. District Agents Hartford Fire Insurance Co. Complete Hartford Service for Automobiles._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        734.8041581920904,
+        1057.44,
+        1439.6045197740114,
+        1089.3600000000001
+      ],
+      "text": "PRIVATE TELEPHONE EXCHANGE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        243.21907344632768,
+        1269.3600000000001,
+        713.7362259887005,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        361.4335819209039,
+        1993.2,
+        715.6869604519774,
+        2051.28
+      ],
+      "text": "Preston 4723"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        921.4894463276838,
+        1505.52,
+        1188.1548474576268,
+        1816.8
+      ],
+      "text": "_Cars and Service the Best_"
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.0586>Jas. P. Houston Geo. A. Tyler<x_0.8145><y_0.0914><class_Page-header>\n\n<x_0.2275><y_0.0992>Houstoun & Tyler<x_0.7432><y_0.1484><class_Title>\n\n<x_0.2705><y_0.1734>Rooms 608 to 12 Union National Bank Building<x_0.6982><y_0.1898><class_Text>\n\n<x_0.3057><y_0.2273>_Fire Insurance, Casualty Bonds Surety Bonds_<x_0.665><y_0.3234><class_Section-header>\n\n<x_0.2285><y_0.3523>_General Agents Hartford Accident & Indemnity Co. District Agents Hartford Fire Insurance Co. Complete Hartford Service for Automobiles._<x_0.7422><y_0.425><class_Text>\n\n<x_0.4512><y_0.4406>PRIVATE TELEPHONE EXCHANGE<x_0.8125><y_0.4539><class_Text>\n\n<x_0.1992><y_0.5289><x_0.4404><y_0.8211><class_Picture>\n\n<x_0.2598><y_0.8305>Preston 4723<x_0.4414><y_0.8547><class_Caption>\n\n<x_0.5469><y_0.6273>_Cars and Service the Best_<x_0.6836><y_0.757><class_Caption>",
+  "elapsed_sec": 1.2495824694633484,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 261,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

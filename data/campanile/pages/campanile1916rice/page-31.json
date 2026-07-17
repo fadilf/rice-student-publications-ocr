@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        29.236583601962163,
+        86.16,
+        1517.1547156271902,
+        254.88
+      ],
+      "text": "# THE CAMPANLE 891"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        25.529956552207437,
+        451.92,
+        1515.3989449194114,
+        1642.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        475.20234337771547,
+        1670.64,
+        1063.775701751927,
+        1687.4399999999998
+      ],
+      "text": "A DOORWAY OF THE LECTURE AMPHITHEATRE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        21.62824386825509,
+        1839.36,
+        1519.1055719691662,
+        2298.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0859><y_0.0359># THE CAMPANLE 891<x_0.8486><y_0.1062><class_Title>\n\n<x_0.084><y_0.1883><x_0.8477><y_0.6844><class_Picture>\n\n<x_0.3145><y_0.6961>A DOORWAY OF THE LECTURE AMPHITHEATRE<x_0.6162><y_0.7031><class_Caption>\n\n<x_0.082><y_0.7664><x_0.8496><y_0.9578><class_Picture>",
+  "elapsed_sec": 0.8490042686462402,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 31,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

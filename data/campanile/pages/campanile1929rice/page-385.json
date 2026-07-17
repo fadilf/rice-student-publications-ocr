@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        317.2443423799583,
+        311.28000000000003,
+        1229.8093862212945,
+        427.44
+      ],
+      "text": "MEN OF MARS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        732.6497258176759,
+        570.0,
+        1344.1483034098817,
+        817.44
+      ],
+      "text": "DON'T YOU SUPPOSE THE PEOPLE OF MARS ARE WONDERING AT THIS BRIGHT LIGHTED OLD WORLD OF OURS?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        734.4057842727905,
+        941.28,
+        1346.0994794711205,
+        1188.72
+      ],
+      "text": "JUST THINK OF THE CHANGES ELECTRICITY HAS WROUGHT DURING THE PAST FEW YEARS IN ALL OF OUR DAILY LIVES!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        734.4057842727905,
+        1314.48,
+        1348.050655532359,
+        1614.48
+      ],
+      "text": "ARE YOU HAVING THIS GREAT POWER SERVE YOU AS IT SHOULD IN YOUR FACTORY — YOUR FARM — AND YOUR HOME?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        766.7953068893528,
+        1738.08,
+        1317.6123089770356,
+        1860.0
+      ],
+      "text": "It can be constantly at your service!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        200.95424913013218,
+        1946.1599999999999,
+        1350.0018315935977,
+        2040.0
+      ],
+      "text": "Houston Lighting & Power Company"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.1297>MEN OF MARS<x_0.6982><y_0.1781><class_Title>\n\n<x_0.4434><y_0.2375>DON'T YOU SUPPOSE THE PEOPLE OF MARS ARE WONDERING AT THIS BRIGHT LIGHTED OLD WORLD OF OURS?<x_0.7568><y_0.3406><class_Text>\n\n<x_0.4443><y_0.3922>JUST THINK OF THE CHANGES ELECTRICITY HAS WROUGHT DURING THE PAST FEW YEARS IN ALL OF OUR DAILY LIVES!<x_0.7578><y_0.4953><class_Text>\n\n<x_0.4443><y_0.5477>ARE YOU HAVING THIS GREAT POWER SERVE YOU AS IT SHOULD IN YOUR FACTORY — YOUR FARM — AND YOUR HOME?<x_0.7588><y_0.6727><class_Text>\n\n<x_0.4609><y_0.7242>It can be constantly at your service!<x_0.7432><y_0.775><class_Text>\n\n<x_0.1709><y_0.8109>Houston Lighting & Power Company<x_0.7598><y_0.85><class_Caption>",
+  "elapsed_sec": 2.0674309730529785,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 385,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

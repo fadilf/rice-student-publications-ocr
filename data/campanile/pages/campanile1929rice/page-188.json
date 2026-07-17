@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        989.4628295890411,
+        165.12,
+        1039.0235879452055,
+        232.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.4165304109589,
+        288.72,
+        1599.2162542465755,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        574.0500164383562,
+        840.0,
+        1442.924256438356,
+        864.48
+      ],
+      "text": "MCNEIR FORBES BROWN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        861.658511780822,
+        1051.92,
+        1160.7791517808218,
+        1080.0
+      ],
+      "text": "# DRAMATIC CLUB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.36774136986304,
+        1149.36,
+        1595.3138323287671,
+        1458.72
+      ],
+      "text": "The 1928-29 season witnessed the eighth year in the history of the Dramatic Club. This organization dates back to 1921, when John Clark Tidden, Dr. J. W. Slaughter, R. W. Lawrence and a small group of students saw the need for such an organization on the campus and gave the club its initial start. Its purpose is to produce plays worthy of presentation by an educational institution, with the highest possible artistic production and standard of acting, and to encourage in all ways possible the interest of students in the development of drama in all its phases."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        423.4165304109589,
+        1470.0,
+        1597.2650432876712,
+        1777.44
+      ],
+      "text": "The club is entirely a student affair, faculty members serving only as directors and advisors. The officers for the 1928–29 season were Fletcher Brown, president, Waldo McNeir, vice president, Nancy Forbes, secretary, and Alan Habberly, treasurer. Miss Maxine Jeanes was member-at-large and William Hartman faculty advisor. After the fall productions, Fletcher Brown had to resign his office because of other campus duties which he seldom attended to, and Waldo McNeir was only too glad to succeed him as president."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        423.4165304109589,
+        1788.7199999999998,
+        1597.2650432876712,
+        2053.2000000000003
+      ],
+      "text": "For the fall productions, the club had the pleasure of offering to Houston audiences a rare treat in the form of a play by an English playwright which had never before been produced in America. The second play was given a professional finish through the able direction of Mr. John Elliot who has had a great many years experience on the professional stage as a character actor. The season was concluded in the customary manner by a bill of one-act plays."
+    }
+  ],
+  "raw_text": "<x_0.5684><y_0.0688><x_0.5938><y_0.0969><class_Picture>\n\n<x_0.2783><y_0.1203><x_0.8809><y_0.332><class_Picture>\n\n<x_0.3555><y_0.35>MCNEIR FORBES BROWN<x_0.8008><y_0.3602><class_Caption>\n\n<x_0.5029><y_0.4383># DRAMATIC CLUB<x_0.6562><y_0.45><class_Section-header>\n\n<x_0.2793><y_0.4789>The 1928-29 season witnessed the eighth year in the history of the Dramatic Club. This organization dates back to 1921, when John Clark Tidden, Dr. J. W. Slaughter, R. W. Lawrence and a small group of students saw the need for such an organization on the campus and gave the club its initial start. Its purpose is to produce plays worthy of presentation by an educational institution, with the highest possible artistic production and standard of acting, and to encourage in all ways possible the interest of students in the development of drama in all its phases.<x_0.8789><y_0.6078><class_Text>\n\n<x_0.2783><y_0.6125>The club is entirely a student affair, faculty members serving only as directors and advisors. The officers for the 1928–29 season were Fletcher Brown, president, Waldo McNeir, vice president, Nancy Forbes, secretary, and Alan Habberly, treasurer. Miss Maxine Jeanes was member-at-large and William Hartman faculty advisor. After the fall productions, Fletcher Brown had to resign his office because of other campus duties which he seldom attended to, and Waldo McNeir was only too glad to succeed him as president.<x_0.8799><y_0.7406><class_Text>\n\n<x_0.2783><y_0.7453>For the fall productions, the club had the pleasure of offering to Houston audiences a rare treat in the form of a play by an English playwright which had never before been produced in America. The second play was given a professional finish through the able direction of Mr. John Elliot who has had a great many years experience on the professional stage as a character actor. The season was concluded in the customary manner by a bill of one-act plays.<x_0.8799><y_0.8555><class_Text>",
+  "elapsed_sec": 2.007714033126831,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 188,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.48215031847135,
+        301.92,
+        1441.9130700636942,
+        1320.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        674.3278878980892,
+        1353.8400000000001,
+        1000.0055439490446,
+        1393.2
+      ],
+      "text": "TENNIS CLUB"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        763.8404891719745,
+        1419.3600000000001,
+        914.1982573248408,
+        1441.92
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        523.970119745223,
+        1458.72,
+        1102.7792713375795,
+        1483.2
+      ],
+      "text": "Martha FILSON.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        525.7252687898089,
+        1492.56,
+        1167.5247694267516,
+        1518.72
+      ],
+      "text": "Kathleen GEMmer.....Lice-President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        525.7252687898089,
+        1526.16,
+        1100.829105732484,
+        1554.48
+      ],
+      "text": "Marie Rose REMMEL.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        525.7252687898089,
+        1560.0,
+        1108.6297681528663,
+        1586.16
+      ],
+      "text": "Lucy Zimmer.....Treasurer"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        525.7252687898089,
+        1593.8400000000001,
+        1093.2234598726116,
+        1620.0
+      ],
+      "text": "Lola Kennerly.....Reporter"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        769.4959694267515,
+        1638.7199999999998,
+        921.998919745223,
+        1661.2800000000002
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        325.8332942675159,
+        1685.52,
+        579.1598063694267,
+        2075.52
+      ],
+      "text": "Augusta Breed Fannie Black Gertrude Boxley Maude Campbell Louise Clarke Louise Cabaniss Martha Filson Helen Freyer Juanita Foster Kathleen GEMmer Inez Goodman Moselle Hilswick"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        719.9617630573249,
+        1687.4399999999998,
+        998.0553783439491,
+        2077.44
+      ],
+      "text": "Patricia Beaumont Idawynne Howard Maryyn Hirsch Janice Hammond Margaret Hathaway Lola Kennerly Ruby King Lucile Loyd Sara McAshan Cora Maury Leona Morrison Mildred McPhillips"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1112.3350828025477,
+        1689.36,
+        1382.8230522292993,
+        2079.3599999999997
+      ],
+      "text": "Frances Best Alma Millican Mary Terese Moore Edna R. Morgan Marie Rose Remmel Helen Shriner Katyruth Stricker Hilda Wall Annalie Williams Vivian Wolf Marion Wolf Lucy Zimmer"
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1258><x_0.8145><y_0.55><class_Picture>\n\n<x_0.4209><y_0.5641>TENNIS CLUB<x_0.5879><y_0.5805><class_Section-header>\n\n<x_0.4668><y_0.5914>OFFICERS<x_0.5439><y_0.6008><class_Section-header>\n\n<x_0.3438><y_0.6078>Martha FILSON.....President<x_0.6406><y_0.618><class_List-item>\n\n<x_0.3447><y_0.6219>Kathleen GEMmer.....Lice-President<x_0.6738><y_0.6328><class_List-item>\n\n<x_0.3447><y_0.6359>Marie Rose REMMEL.....Secretary<x_0.6396><y_0.6477><class_List-item>\n\n<x_0.3447><y_0.65>Lucy Zimmer.....Treasurer<x_0.6436><y_0.6609><class_List-item>\n\n<x_0.3447><y_0.6641>Lola Kennerly.....Reporter<x_0.6357><y_0.675><class_List-item>\n\n<x_0.4697><y_0.6828>MEMBERS<x_0.5479><y_0.6922><class_Section-header>\n\n<x_0.2422><y_0.7023>Augusta Breed Fannie Black Gertrude Boxley Maude Campbell Louise Clarke Louise Cabaniss Martha Filson Helen Freyer Juanita Foster Kathleen GEMmer Inez Goodman Moselle Hilswick<x_0.3721><y_0.8648><class_Text>\n\n<x_0.4443><y_0.7031>Patricia Beaumont Idawynne Howard Maryyn Hirsch Janice Hammond Margaret Hathaway Lola Kennerly Ruby King Lucile Loyd Sara McAshan Cora Maury Leona Morrison Mildred McPhillips<x_0.5869><y_0.8656><class_Text>\n\n<x_0.6455><y_0.7039>Frances Best Alma Millican Mary Terese Moore Edna R. Morgan Marie Rose Remmel Helen Shriner Katyruth Stricker Hilda Wall Annalie Williams Vivian Wolf Marion Wolf Lucy Zimmer<x_0.7842><y_0.8664><class_Text>",
+  "elapsed_sec": 1.3559629619121552,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 196,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

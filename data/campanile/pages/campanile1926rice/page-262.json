@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        348.87725842696625,
+        82.56,
+        1453.5227235955058,
+        151.92
+      ],
+      "text": "The 1926 Campaigns"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.55211685393255,
+        191.27999999999997,
+        1489.6031280898876,
+        708.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        716.5073258426966,
+        736.8,
+        1099.1546426966295,
+        753.84
+      ],
+      "text": "HEISMAN EXPLAINS A NEW PLAY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.2079640449439,
+        815.52,
+        1493.5037123595507,
+        1321.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        714.5570337078652,
+        1353.8400000000001,
+        1097.399379775281,
+        1368.72
+      ],
+      "text": "MURRAY IS STOPPED BY TRINITY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        326.0588404494382,
+        1498.08,
+        1495.4540044943822,
+        1935.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        632.6447640449438,
+        1968.72,
+        1188.6730516853931,
+        1983.84
+      ],
+      "text": "TRINITY BREAKS UP OWL THRUST AT THE LINE"
+    }
+  ],
+  "raw_text": "<x_0.251><y_0.0344>The 1926 Campaigns<x_0.8174><y_0.0633><class_Title>\n\n<x_0.2334><y_0.0797><x_0.8359><y_0.2953><class_Picture>\n\n<x_0.4395><y_0.307>HEISMAN EXPLAINS A NEW PLAY<x_0.6357><y_0.3141><class_Caption>\n\n<x_0.2363><y_0.3398><x_0.8379><y_0.5508><class_Picture>\n\n<x_0.4385><y_0.5641>MURRAY IS STOPPED BY TRINITY<x_0.6348><y_0.5703><class_Caption>\n\n<x_0.2393><y_0.6242><x_0.8389><y_0.8063><class_Picture>\n\n<x_0.3965><y_0.8203>TRINITY BREAKS UP OWL THRUST AT THE LINE<x_0.6816><y_0.8266><class_Caption>",
+  "elapsed_sec": 1.7346858978271484,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 262,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

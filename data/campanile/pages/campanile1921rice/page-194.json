@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        436.2126675159236,
+        260.64,
+        1211.403495541401,
+        305.52
+      ],
+      "text": "THE COMMUNITY HOUSE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.71504713375793,
+        339.36,
+        1424.7516127388535,
+        954.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        649.5607847133758,
+        965.52,
+        1009.5613554140128,
+        995.52
+      ],
+      "text": "THE PERSPECTIVE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.42036178343952,
+        1051.92,
+        1422.8014471337578,
+        2100.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        651.5109503184714,
+        2114.88,
+        1011.5115210191083,
+        2145.12
+      ],
+      "text": "THE FLOOR PLAN"
+    }
+  ],
+  "raw_text": "<x_0.2988><y_0.1086>THE COMMUNITY HOUSE<x_0.6963><y_0.1273><class_Title>\n\n<x_0.1924><y_0.1414><x_0.8057><y_0.3977><class_Picture>\n\n<x_0.4082><y_0.4023>THE PERSPECTIVE<x_0.5928><y_0.4148><class_Caption>\n\n<x_0.1943><y_0.4383><x_0.8047><y_0.875><class_Picture>\n\n<x_0.4092><y_0.8812>THE FLOOR PLAN<x_0.5938><y_0.8938><class_Caption>",
+  "elapsed_sec": 1.3559629619121552,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 194,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

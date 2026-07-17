@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        435.2904940848991,
+        264.48,
+        1620.4348336812805,
+        800.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        606.7988698677801,
+        840.0,
+        703.967437717467,
+        858.72
+      ],
+      "text": "POWER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        955.4740320111343,
+        841.92,
+        1064.1545386221294,
+        856.8
+      ],
+      "text": "HOOPER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1382.39135421016,
+        843.84,
+        1496.7302713987474,
+        860.64
+      ],
+      "text": "MORGAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        440.9489046624913,
+        911.28,
+        1611.0691885873348,
+        982.56
+      ],
+      "text": "the long end runs by Stoppel and the irresistible plunges of Allnoch and Murray made an Owl victory seem possible and probable."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        440.9489046624913,
+        990.0,
+        1612.8252470424495,
+        1100.64
+      ],
+      "text": "The husky Longhorn line was run around and through with surprising frequency, and during the first twenty minutes of battle the Owls not only scored a touchdown, but held the Texas team outside the Owl forty-yard line."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        439.1928462073765,
+        1110.0,
+        1614.776423103688,
+        1336.8000000000002
+      ],
+      "text": "A doubtful Rice fumble late in the second quarter was scooped up by the alert Hughes of Texas and run to the Owl 20-yard line before it was stopped. A desperate attack by the Longhorns carried the ball over to tie the count at 6 to 6 for the first half, and the winning score for Texas was battled over early in the third quarter. The fight and determination of the entire Owl team was very gratifying to the coaches and student body of the Institute and will long be remembered."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        787.8680083507306,
+        1383.84,
+        1290.8811969380656,
+        1410.0
+      ],
+      "text": "THE SOUTHWESTERN GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        440.9489046624913,
+        1441.92,
+        1612.8252470424495,
+        1514.8799999999999
+      ],
+      "text": "For the second time in three years the Southwestern Pirates of Georgetown defeated the Owls on Rice field. The Owls seemed to have experienced a let-down"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        442.90008072372996,
+        1548.72,
+        1609.118012526096,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        698.3090271398747,
+        2077.44,
+        1376.537826026444,
+        2111.28
+      ],
+      "text": "_Famed line plunging of T.C.U. stopped by Owls_"
+    }
+  ],
+  "raw_text": "<x_0.291><y_0.1102><x_0.8984><y_0.3336><class_Picture>\n\n<x_0.3789><y_0.35>POWER<x_0.4287><y_0.3578><class_Caption>\n\n<x_0.5576><y_0.3508>HOOPER<x_0.6133><y_0.357><class_Caption>\n\n<x_0.7764><y_0.3516>MORGAN<x_0.835><y_0.3586><class_Caption>\n\n<x_0.2939><y_0.3797>the long end runs by Stoppel and the irresistible plunges of Allnoch and Murray made an Owl victory seem possible and probable.<x_0.8936><y_0.4094><class_Text>\n\n<x_0.2939><y_0.4125>The husky Longhorn line was run around and through with surprising frequency, and during the first twenty minutes of battle the Owls not only scored a touchdown, but held the Texas team outside the Owl forty-yard line.<x_0.8945><y_0.4586><class_Text>\n\n<x_0.293><y_0.4625>A doubtful Rice fumble late in the second quarter was scooped up by the alert Hughes of Texas and run to the Owl 20-yard line before it was stopped. A desperate attack by the Longhorns carried the ball over to tie the count at 6 to 6 for the first half, and the winning score for Texas was battled over early in the third quarter. The fight and determination of the entire Owl team was very gratifying to the coaches and student body of the Institute and will long be remembered.<x_0.8955><y_0.557><class_Text>\n\n<x_0.4717><y_0.5766>THE SOUTHWESTERN GAME<x_0.7295><y_0.5875><class_Section-header>\n\n<x_0.2939><y_0.6008>For the second time in three years the Southwestern Pirates of Georgetown defeated the Owls on Rice field. The Owls seemed to have experienced a let-down<x_0.8945><y_0.6312><class_Text>\n\n<x_0.2949><y_0.6453><x_0.8926><y_0.8484><class_Picture>\n\n<x_0.4258><y_0.8656>_Famed line plunging of T.C.U. stopped by Owls_<x_0.7734><y_0.8797><class_Caption>",
+  "elapsed_sec": 1.7037435173988342,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 286,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

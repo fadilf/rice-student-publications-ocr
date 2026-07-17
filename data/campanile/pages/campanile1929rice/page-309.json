@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        162.90631593597777,
+        258.72,
+        1376.537826026444,
+        1942.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        500.06953931802366,
+        1987.4399999999998,
+        1071.7641252609603,
+        2049.36
+      ],
+      "text": "THE BACK"
+    }
+  ],
+  "raw_text": "<x_0.1514><y_0.1078><x_0.7734><y_0.8094><class_Picture>\n\n<x_0.3242><y_0.8281>THE BACK<x_0.6172><y_0.8539><class_Caption>",
+  "elapsed_sec": 1.7072079479694366,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 309,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

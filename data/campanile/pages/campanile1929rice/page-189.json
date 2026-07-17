@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.68616767123288,
+        277.44,
+        1288.583469589041,
+        870.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        566.4402936986302,
+        943.2,
+        829.2684098630137,
+        969.3599999999999
+      ],
+      "text": "BIRD IN HAND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        118.63737863013698,
+        1020.0,
+        1286.632258630137,
+        1147.44
+      ],
+      "text": "The Rice Dramatic Club inaugurated its eighth year with _Bird in Hand,_ a recent comedy success of John Drinkwater, presented on the evening of December sixteenth at the San Jacinto auditorium."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        118.63737863013698,
+        1164.48,
+        1284.6810476712328,
+        1314.48
+      ],
+      "text": "The play offers a serious treatment of the breakdown of class distinctions in Eng- land before the democratic sentiments of the new generation. Over this serious framework the dramatist has laid a group of characters that go back to the Eng- lish humorous tradition of Fielding and Dickens."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        118.63737863013698,
+        1327.44,
+        1290.534680547945,
+        1556.1599999999999
+      ],
+      "text": "The outstanding work of the production was done by two newcomers. Jack Scott, who filled the breach caused by the last minute illness of Fletcher Brown, cannot be overpraised for his rendering of the difficult part of Thomas Greenleaf, last of the iron-jawed yeomanry. In direct contrast to Thomas’ stern severity is Mr. Blanquet, the cockney salesman of sardines. James Parker, by his finished acting, made this the feature role of the play."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        118.63737863013698,
+        1567.44,
+        1292.2907704109589,
+        1914.48
+      ],
+      "text": "The rest of the cast was but slightly below the height reached by these two. As Ambrose Godolphin, Reginald Tucker again displayed his inimitable suavity of last year. Waldo McNeir was convincing as the irritable but harmless young fop, Cyril Beverly. The thoroughly stock and therefore difficult role of Alice Green- leaf was filled by Rowena McLaughlin. Martha Stewart took the part of her daughter Joan, the young modern who caused her father so much worry by her romance with Jerald Arnwood, played by Durell Caothers—the ardent lover who would defy custom and marry beneath his station. Charles Ward, as Sir Robert, filled another last minute opening caused by the influenza epidemic."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        118.63737863013698,
+        1925.52,
+        1290.534680547945,
+        2038.08
+      ],
+      "text": "The play was directed by Mr. James Harry Smith, whose fine flare for the dramatic was evident in all the incidents, and whose untiring effort was responsible for the polish which the whole production manifested."
+    }
+  ],
+  "raw_text": "<x_0.1211><y_0.1156><x_0.7217><y_0.3625><class_Picture>\n\n<x_0.3516><y_0.393>BIRD IN HAND<x_0.4863><y_0.4039><class_Section-header>\n\n<x_0.1221><y_0.425>The Rice Dramatic Club inaugurated its eighth year with _Bird in Hand,_ a recent comedy success of John Drinkwater, presented on the evening of December sixteenth at the San Jacinto auditorium.<x_0.7207><y_0.4781><class_Text>\n\n<x_0.1221><y_0.4852>The play offers a serious treatment of the breakdown of class distinctions in Eng- land before the democratic sentiments of the new generation. Over this serious framework the dramatist has laid a group of characters that go back to the Eng- lish humorous tradition of Fielding and Dickens.<x_0.7197><y_0.5477><class_Text>\n\n<x_0.1221><y_0.5531>The outstanding work of the production was done by two newcomers. Jack Scott, who filled the breach caused by the last minute illness of Fletcher Brown, cannot be overpraised for his rendering of the difficult part of Thomas Greenleaf, last of the iron-jawed yeomanry. In direct contrast to Thomas’ stern severity is Mr. Blanquet, the cockney salesman of sardines. James Parker, by his finished acting, made this the feature role of the play.<x_0.7227><y_0.6484><class_Text>\n\n<x_0.1221><y_0.6531>The rest of the cast was but slightly below the height reached by these two. As Ambrose Godolphin, Reginald Tucker again displayed his inimitable suavity of last year. Waldo McNeir was convincing as the irritable but harmless young fop, Cyril Beverly. The thoroughly stock and therefore difficult role of Alice Green- leaf was filled by Rowena McLaughlin. Martha Stewart took the part of her daughter Joan, the young modern who caused her father so much worry by her romance with Jerald Arnwood, played by Durell Caothers—the ardent lover who would defy custom and marry beneath his station. Charles Ward, as Sir Robert, filled another last minute opening caused by the influenza epidemic.<x_0.7236><y_0.7977><class_Text>\n\n<x_0.1221><y_0.8023>The play was directed by Mr. James Harry Smith, whose fine flare for the dramatic was evident in all the incidents, and whose untiring effort was responsible for the polish which the whole production manifested.<x_0.7227><y_0.8492><class_Text>",
+  "elapsed_sec": 2.007714033126831,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 189,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

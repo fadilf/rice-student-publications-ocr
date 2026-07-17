@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        236.32069299363056,
+        1074.48,
+        1428.456927388535,
+        1314.48
+      ],
+      "text": "Digitized by the Internet Archive in 2011 with funding from LYRASIS members and Sloan Foundation"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        141.15261146496815,
+        2195.52,
+        1525.575174522293,
+        2276.16
+      ],
+      "text": "http://www.archive.org/details/campanile1922rice"
+    }
+  ],
+  "raw_text": "<x_0.1963><y_0.4477>Digitized by the Internet Archive in 2011 with funding from LYRASIS members and Sloan Foundation<x_0.8076><y_0.5477><class_Text>\n\n<x_0.1475><y_0.9148>http://www.archive.org/details/campanile1922rice<x_0.8574><y_0.9484><class_Text>",
+  "elapsed_sec": 0.7600710690021515,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 6,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

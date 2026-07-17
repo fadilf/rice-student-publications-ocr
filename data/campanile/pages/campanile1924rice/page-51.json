@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.4906913756237,
+        292.56,
+        874.5931518175337,
+        494.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        937.415971489665,
+        277.44,
+        1408.0018132573057,
+        913.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.2947683535281,
+        877.4399999999999,
+        678.3206158232359,
+        1511.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        941.1229080541696,
+        1470.0,
+        1398.4418189593728,
+        2081.2799999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        299.0424746970777,
+        614.88,
+        756.3613856022808,
+        641.28
+      ],
+      "text": "MARCUS ALEXANDER ACHESON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        415.32322166785457,
+        646.8000000000001,
+        643.9826771204563,
+        678.72
+      ],
+      "text": "Denison, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.73477405559512,
+        701.2800000000001,
+        537.2619244476122,
+        727.4399999999999
+      ],
+      "text": "Candidate for B.S. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        897.4200769779045,
+        1153.2,
+        1274.5520969351392,
+        1179.36
+      ],
+      "text": "FISCHER DUNHAM Adams"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.8028909479688,
+        1186.8,
+        1200.4133656450463,
+        1216.8
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        765.9213799002139,
+        1239.36,
+        1404.2948766928012,
+        1290.0
+      ],
+      "text": "Candidate for B.A. degree; Baseball '22, '23, '24; R Association."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        266.655555238774,
+        1749.36,
+        785.0413684960798,
+        1777.44
+      ],
+      "text": "WILLIAM THOMAS ALEXANDER, JR."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.496296507484,
+        1783.2,
+        659.2006272273699,
+        1811.2800000000002
+      ],
+      "text": "Vinton, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.73477405559512,
+        1833.84,
+        845.913168923735,
+        1912.5600000000002
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '20-'24; Vice-President '22-'23; President '23-'24; Honor Council; A.S.C.E. '23-’24."
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1219><x_0.5264><y_0.2062><class_Picture>\n\n<x_0.5586><y_0.1156><x_0.7998><y_0.3805><class_Picture>\n\n<x_0.1895><y_0.3656><x_0.4258><y_0.6297><class_Picture>\n\n<x_0.5605><y_0.6125><x_0.7949><y_0.8672><class_Picture>\n\n<x_0.2314><y_0.2562>MARCUS ALEXANDER ACHESON<x_0.4658><y_0.2672><class_Caption>\n\n<x_0.291><y_0.2695>Denison, Texas<x_0.4082><y_0.2828><class_Caption>\n\n<x_0.1846><y_0.2922>Candidate for B.S. degree.<x_0.3535><y_0.3031><class_Caption>\n\n<x_0.5381><y_0.4805>FISCHER DUNHAM Adams<x_0.7314><y_0.4914><class_Caption>\n\n<x_0.5752><y_0.4945>Houston, Texas<x_0.6934><y_0.507><class_Caption>\n\n<x_0.4707><y_0.5164>Candidate for B.A. degree; Baseball '22, '23, '24; R Association.<x_0.7979><y_0.5375><class_Caption>\n\n<x_0.2148><y_0.7289>WILLIAM THOMAS ALEXANDER, JR.<x_0.4805><y_0.7406><class_Caption>\n\n<x_0.2793><y_0.743>Vinton, Louisiana<x_0.416><y_0.7547><class_Caption>\n\n<x_0.1846><y_0.7641>Candidate for B. S. degree; Engineering Society '20-'24; Vice-President '22-'23; President '23-'24; Honor Council; A.S.C.E. '23-’24.<x_0.5117><y_0.7969><class_Caption>",
+  "elapsed_sec": 1.340429961681366,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 51,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

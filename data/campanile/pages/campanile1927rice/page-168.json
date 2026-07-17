@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        747.8104624575697,
+        286.8,
+        1037.5243850644943,
+        401.28
+      ],
+      "text": "## P.A.L.S.\nSocials"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.0216993890021,
+        268.08,
+        652.6048097759674,
+        416.15999999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1130.779102240326,
+        270.0,
+        1477.6554351663272,
+        418.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.07076388323156,
+        487.44,
+        1481.3622126272912,
+        757.4399999999999
+      ],
+      "text": "The Pallas Athene Literary Society had as their first social event of the year a tea in honor of the pledges of E.B.L.S., O.W.L.S. and P.A.L .S. at the home of Mrs. E. G. Maclay. The house, in accordance with the autumn season was decorated with red, yellow, and purple flowers. The presidents of the three societies, Misses Margaret Kimball, Susie Fondren, and Frances May Smith, received. Misses Sara Katherine Arrants, Dorothy Boettcher, Anita Stewart, Rosalie O'Brien, and Matilda Hood served, and Mrs. Stratford poured tea."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.07076388323156,
+        763.2,
+        1483.3131481330618,
+        954.48
+      ],
+      "text": "The Thanksgiving Alumnae Breakfast was given at the Warwick Hotel. Miss Mar-garet Kimball talked on the history and purposes of P.A.L S., Miss Jacqueline Prescott welcomed the alumnae and pledges in behalf of the active members, and Miss Nancy Forbes replied for the pledges. On the table were baskets filled with chrysanthemums and one of the flowers was at each place."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        960.0,
+        1485.2640836388325,
+        1074.48
+      ],
+      "text": "The pledges were initiated at the home of Miss Anne Heyck. The date of the ini-tiation was March the third. The tasks assigned the pledges were begun that morning in the cloisters and completed in the afternoon."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        1080.0,
+        1483.3131481330618,
+        1233.84
+      ],
+      "text": "A card party given by the P.A.L s. Alumnae was held at the University Club on the twenty-seventh of November. It was given in order to help raise money for the scholar-ship fund. Later in the year, a tea was given for the new members of the Society at the home of Mrs Frank Brogniez. Spring flowers lent color and charm to the rooms."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        1458.72,
+        1475.7044996605568,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4404><y_0.1195>## P.A.L.S.\nSocials<x_0.5889><y_0.1672><class_Title>\n\n<x_0.2119><y_0.1117><x_0.3916><y_0.1734><class_Picture>\n\n<x_0.6367><y_0.1125><x_0.8145><y_0.1742><class_Picture>\n\n<x_0.2109><y_0.2031>The Pallas Athene Literary Society had as their first social event of the year a tea in honor of the pledges of E.B.L.S., O.W.L.S. and P.A.L .S. at the home of Mrs. E. G. Maclay. The house, in accordance with the autumn season was decorated with red, yellow, and purple flowers. The presidents of the three societies, Misses Margaret Kimball, Susie Fondren, and Frances May Smith, received. Misses Sara Katherine Arrants, Dorothy Boettcher, Anita Stewart, Rosalie O'Brien, and Matilda Hood served, and Mrs. Stratford poured tea.<x_0.8164><y_0.3156><class_Text>\n\n<x_0.2109><y_0.318>The Thanksgiving Alumnae Breakfast was given at the Warwick Hotel. Miss Mar-garet Kimball talked on the history and purposes of P.A.L S., Miss Jacqueline Prescott welcomed the alumnae and pledges in behalf of the active members, and Miss Nancy Forbes replied for the pledges. On the table were baskets filled with chrysanthemums and one of the flowers was at each place.<x_0.8174><y_0.3977><class_Text>\n\n<x_0.2129><y_0.4>The pledges were initiated at the home of Miss Anne Heyck. The date of the ini-tiation was March the third. The tasks assigned the pledges were begun that morning in the cloisters and completed in the afternoon.<x_0.8184><y_0.4477><class_Text>\n\n<x_0.2129><y_0.45>A card party given by the P.A.L s. Alumnae was held at the University Club on the twenty-seventh of November. It was given in order to help raise money for the scholar-ship fund. Later in the year, a tea was given for the new members of the Society at the home of Mrs Frank Brogniez. Spring flowers lent color and charm to the rooms.<x_0.8174><y_0.5141><class_Text>\n\n<x_0.2139><y_0.6078><x_0.8135><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.385368674993515,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 168,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

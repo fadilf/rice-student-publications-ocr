@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        245.1149771260997,
+        346.79999999999995,
+        1405.1880703812317,
+        961.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        715.6204926686216,
+        1143.8400000000001,
+        936.6332410557185,
+        1160.6399999999999
+      ],
+      "text": "HARGIS, FRED D."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        749.9525700879766,
+        1168.0800000000002,
+        902.3011636363635,
+        1188.72
+      ],
+      "text": "Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        279.44705454545453,
+        1235.52,
+        633.6916715542521,
+        1252.5600000000002
+      ],
+      "text": "GRESHAM, HILL CAMPBELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        330.94517067448675,
+        1261.92,
+        494.8028129032258,
+        1280.6399999999999
+      ],
+      "text": "Temple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.95610322580643,
+        1374.48,
+        664.3174451612904,
+        1391.28
+      ],
+      "text": "HEYCK, THEODORE RICHARD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.7007882697947,
+        1395.1200000000001,
+        508.0674791788857,
+        1413.84
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1146.1369407624634,
+        1237.4399999999998,
+        1372.8066791788856,
+        1254.48
+      ],
+      "text": "HENRY, JAKE, JR."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1151.9889994134896,
+        1263.84,
+        1323.454317888563,
+        1282.56
+      ],
+      "text": "Denison, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.2152844574782,
+        1376.16,
+        1321.503631671554,
+        1393.2
+      ],
+      "text": "HIGGINS, LULA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1153.7446170087976,
+        1396.8,
+        1325.2099354838708,
+        1415.52
+      ],
+      "text": "Meagan, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        239.45798709677422,
+        1588.08,
+        1407.1387565982404,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2158><y_0.1445><x_0.8105><y_0.4008><class_Picture>\n\n<x_0.457><y_0.4766>HARGIS, FRED D.<x_0.5703><y_0.4836><class_Text>\n\n<x_0.4746><y_0.4867>Dallas, Texas<x_0.5527><y_0.4953><class_Text>\n\n<x_0.2334><y_0.5148>GRESHAM, HILL CAMPBELL<x_0.415><y_0.5219><class_Text>\n\n<x_0.2598><y_0.5258>Temple, Texas<x_0.3438><y_0.5336><class_Text>\n\n<x_0.2393><y_0.5727>HEYCK, THEODORE RICHARD<x_0.4307><y_0.5797><class_Text>\n\n<x_0.2607><y_0.5813>Houston, Texas<x_0.3506><y_0.5891><class_Text>\n\n<x_0.6777><y_0.5156>HENRY, JAKE, JR.<x_0.7939><y_0.5227><class_Text>\n\n<x_0.6807><y_0.5266>Denison, Texas<x_0.7686><y_0.5344><class_Text>\n\n<x_0.668><y_0.5734>HIGGINS, LULA<x_0.7676><y_0.5805><class_Text>\n\n<x_0.6816><y_0.582>Meagan, Texas<x_0.7695><y_0.5898><class_Text>\n\n<x_0.2129><y_0.6617><x_0.8115><y_0.8594><class_Picture>",
+  "elapsed_sec": 0.9686844050884247,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 81,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

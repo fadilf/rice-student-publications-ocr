@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        449.8668895522387,
+        110.64,
+        946.9737029140014,
+        159.36
+      ],
+      "text": "# CHAPANIE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        110.92156133617627,
+        339.36,
+        1270.707445628998,
+        1061.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        457.4726823027719,
+        1183.2,
+        906.9945358919688,
+        1218.72
+      ],
+      "text": "## COLLEGE CIRCUS DAY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        97.66017910447762,
+        1263.84,
+        1274.607852167733,
+        1374.48
+      ],
+      "text": "A new scheme which added to the fun and frolic of the State Fair of Texas held at Dallas was the \"All College Circus\" which was successfully reeled off on Saturday, October eighteenth."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        95.70997583511016,
+        1380.0,
+        1272.6576488983653,
+        1608.72
+      ],
+      "text": "The principal colleges and universities of the State sent delegates and representatives to compete in the old circus rings. To Rice went a great portion of the spoils, for its \"tumbling clowns\" proved to be one of the biggest hits in the entire circus. For their efforts, they won second prize which amounted to over $250. No doubt the Dallas alumni, as later heard from on the subject, were proud of the team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        93.75977256574272,
+        1614.48,
+        1268.7572423596305,
+        1764.48
+      ],
+      "text": "Besides the Tumbling Team, Rice was represented in the College Day Court. By a vote of the members of the Institute, Miss Susie Fondren, of Houston, and one of the beauties in last year's Campanile, represented Rice as Duchess. She, with her attendants, proved to be a sensation of the elaborate court."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        91.80956929637529,
+        1770.0,
+        1267.0020594171997,
+        1876.8000000000002
+      ],
+      "text": "As a climax to the \"All College Circus Day,\" the \"All Queen's Ball\" was given in the State Fair Automobile Building, which was beautifully decorated for the occasion."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        89.85936602700781,
+        1888.08,
+        1267.0020594171997,
+        2079.3599999999997
+      ],
+      "text": "This affair is to be held annually by the State Fair and will be one of the greatest fields of competition among the Colleges and Universities of the State. The \"All College Circusa and Coronation of All-College Queen\" of 1924 may be considered the pacemaker of such future events for it was a big success all the way around."
+    }
+  ],
+  "raw_text": "<x_0.3076><y_0.0461># CHAPANIE<x_0.5625><y_0.0664><class_Title>\n\n<x_0.1338><y_0.1414><x_0.7285><y_0.4422><class_Picture>\n\n<x_0.3115><y_0.493>## COLLEGE CIRCUS DAY<x_0.542><y_0.5078><class_Section-header>\n\n<x_0.127><y_0.5266>A new scheme which added to the fun and frolic of the State Fair of Texas held at Dallas was the \"All College Circus\" which was successfully reeled off on Saturday, October eighteenth.<x_0.7305><y_0.5727><class_Text>\n\n<x_0.126><y_0.575>The principal colleges and universities of the State sent delegates and representatives to compete in the old circus rings. To Rice went a great portion of the spoils, for its \"tumbling clowns\" proved to be one of the biggest hits in the entire circus. For their efforts, they won second prize which amounted to over $250. No doubt the Dallas alumni, as later heard from on the subject, were proud of the team.<x_0.7295><y_0.6703><class_Text>\n\n<x_0.125><y_0.6727>Besides the Tumbling Team, Rice was represented in the College Day Court. By a vote of the members of the Institute, Miss Susie Fondren, of Houston, and one of the beauties in last year's Campanile, represented Rice as Duchess. She, with her attendants, proved to be a sensation of the elaborate court.<x_0.7275><y_0.7352><class_Text>\n\n<x_0.124><y_0.7375>As a climax to the \"All College Circus Day,\" the \"All Queen's Ball\" was given in the State Fair Automobile Building, which was beautifully decorated for the occasion.<x_0.7266><y_0.782><class_Text>\n\n<x_0.123><y_0.7867>This affair is to be held annually by the State Fair and will be one of the greatest fields of competition among the Colleges and Universities of the State. The \"All College Circusa and Coronation of All-College Queen\" of 1924 may be considered the pacemaker of such future events for it was a big success all the way around.<x_0.7266><y_0.8664><class_Text>",
+  "elapsed_sec": 3.2168215811252594,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 151,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        670.8249199715707,
+        457.44,
+        1000.2142521677326,
+        513.84
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.78812906894103,
+        637.44,
+        1238.3340713574983,
+        716.16
+      ],
+      "text": "SANDERS & CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        714.7044935323383,
+        840.0,
+        954.5794956645344,
+        875.52
+      ],
+      "text": "COTTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        566.0990044065387,
+        1290.0,
+        1097.3343749822318,
+        1351.92
+      ],
+      "text": "W. A. SMITH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        748.8330507462687,
+        1385.52,
+        914.6003286425018,
+        1411.92
+      ],
+      "text": "REALTOR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        419.44371855010655,
+        1460.64,
+        1251.7904739161336,
+        1531.9199999999998
+      ],
+      "text": "Homes, Loans and Investments"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        246.07064790334042,
+        1593.8400000000001,
+        543.2816261549397,
+        1642.56
+      ],
+      "text": "Phones Preston 2577"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        583.2607931769722,
+        1576.8000000000002,
+        1078.4174032693675,
+        1610.64
+      ],
+      "text": "717 First National Bank Building"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1188.798908315565,
+        1608.72,
+        1415.4125282160626,
+        1640.6399999999999
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.4853845060412,
+        1781.28,
+        1324.143015209666,
+        1854.48
+      ],
+      "text": "High Style Shoes for College Chaps!"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        168.0625171286425,
+        1876.8000000000002,
+        1417.36273148543,
+        2066.16
+      ],
+      "text": "Seniors--don’t let the Freshmen beat you to this new style. Snap into it. Strut your stuff in the smartest style of the season. You men of the younger generation know value, too. The fifty-year-old reputation behind Walk-Over shoes promises you toe comfort and heel happiness, in the longest-wearing style shoe you ever kept a heavy date in."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        524.1696341151386,
+        2100.0,
+        1135.5583590618337,
+        2154.48
+      ],
+      "text": "Walk-Over Shoe Store"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        577.41018336887,
+        2176.8,
+        1082.1227894811657,
+        2208.72
+      ],
+      "text": "618 Main Street - Houston, Texas"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        206.09148088130775,
+        2289.36,
+        268.88802615493955,
+        2319.36
+      ],
+      "text": "[44]"
+    }
+  ],
+  "raw_text": "<x_0.4209><y_0.1906>_Compliments of_<x_0.5898><y_0.2141><class_Caption>\n\n<x_0.2891><y_0.2656>SANDERS & CO.<x_0.7119><y_0.2984><class_Caption>\n\n<x_0.4434><y_0.35>COTTON<x_0.5664><y_0.3648><class_Caption>\n\n<x_0.3672><y_0.5375>W. A. SMITH<x_0.6396><y_0.5633><class_Caption>\n\n<x_0.4609><y_0.5773>REALTOR<x_0.5459><y_0.5883><class_Caption>\n\n<x_0.292><y_0.6086>Homes, Loans and Investments<x_0.7188><y_0.6383><class_Caption>\n\n<x_0.2031><y_0.6641>Phones Preston 2577<x_0.3555><y_0.6844><class_Caption>\n\n<x_0.376><y_0.657>717 First National Bank Building<x_0.6299><y_0.6711><class_Caption>\n\n<x_0.6865><y_0.6703>Houston, Texas<x_0.8027><y_0.6836><class_Caption>\n\n<x_0.251><y_0.7422>High Style Shoes for College Chaps!<x_0.7559><y_0.7727><class_Caption>\n\n<x_0.1631><y_0.782>Seniors--don’t let the Freshmen beat you to this new style. Snap into it. Strut your stuff in the smartest style of the season. You men of the younger generation know value, too. The fifty-year-old reputation behind Walk-Over shoes promises you toe comfort and heel happiness, in the longest-wearing style shoe you ever kept a heavy date in.<x_0.8037><y_0.8609><class_Caption>\n\n<x_0.3457><y_0.875>Walk-Over Shoe Store<x_0.6592><y_0.8977><class_Caption>\n\n<x_0.373><y_0.907>618 Main Street - Houston, Texas<x_0.6318><y_0.9203><class_Caption>\n\n<x_0.1826><y_0.9539>[44]<x_0.2148><y_0.9664><class_Page-footer>",
+  "elapsed_sec": 2.543513685464859,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 380,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        708.7464,
+        746.16,
+        1080.1896,
+        930.0
+      ],
+      "text": "Printed by\nThe Rein Company\nEngraved by\nParke Engraving Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        750.6898285714285,
+        946.8000000000001,
+        1030.6378285714284,
+        1021.9200000000001
+      ],
+      "text": "Decorations by\nThe Stedman Studio"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        571.6011428571429,
+        1102.56,
+        1226.8940571428573,
+        1445.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4258><y_0.3109>Printed by\nThe Rein Company\nEngraved by\nParke Engraving Company<x_0.6162><y_0.3875><class_Text>\n\n<x_0.4473><y_0.3945>Decorations by\nThe Stedman Studio<x_0.5908><y_0.4258><class_Text>\n\n<x_0.3555><y_0.4594><x_0.6914><y_0.6023><class_Picture>",
+  "elapsed_sec": 2.0228817462921143,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.60",
+  "page": 12,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.43",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

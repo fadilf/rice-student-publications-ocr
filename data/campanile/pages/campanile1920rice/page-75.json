@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.66616443148692,
+        378.71999999999997,
+        817.261546355685,
+        2120.6400000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1047.7784256559767,
+        571.9200000000001,
+        1289.6066239067054,
+        614.88
+      ],
+      "text": "JAMES WARREN DAIN \nSmithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        889.614983090379,
+        813.84,
+        1129.687976676385,
+        856.8
+      ],
+      "text": "CLEO LAFOY DOWELL \nPort Arthur, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1049.7286530612246,
+        1055.52,
+        1249.6269620991256,
+        1098.72
+      ],
+      "text": "HELEN FREYER \nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        893.5154379008746,
+        1299.36,
+        1192.4852991253645,
+        1342.56
+      ],
+      "text": "HENRY ADRIEN DROUILHET \nGalveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1051.6788804664723,
+        1522.56,
+        1251.5771895043733,
+        1565.52
+      ],
+      "text": "LOUIS EHRENFELD \nHouston, Texas"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        183.04759416909624,
+        2274.48,
+        196.50416326530612,
+        2291.28
+      ],
+      "text": "E"
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.1578><x_0.5068><y_0.8836><class_Picture>\n\n<x_0.625><y_0.2383>JAMES WARREN DAIN \nSmithville, Texas<x_0.749><y_0.2562><class_Caption>\n\n<x_0.5439><y_0.3391>CLEO LAFOY DOWELL \nPort Arthur, Texas<x_0.667><y_0.357><class_Caption>\n\n<x_0.626><y_0.4398>HELEN FREYER \nHouston, Texas<x_0.7285><y_0.4578><class_Caption>\n\n<x_0.5459><y_0.5414>HENRY ADRIEN DROUILHET \nGalveston, Texas<x_0.6992><y_0.5594><class_Caption>\n\n<x_0.627><y_0.6344>LOUIS EHRENFELD \nHouston, Texas<x_0.7295><y_0.6523><class_Caption>\n\n<x_0.1816><y_0.9477>E<x_0.1885><y_0.9547><class_Page-footer>",
+  "elapsed_sec": 0.9261249005794525,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 75,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

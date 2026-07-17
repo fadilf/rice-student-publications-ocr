@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        136.57949011588272,
+        292.56,
+        456.73445126107697,
+        322.56
+      ],
+      "text": "CHARLOTTE STEPHENS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.3518527607362,
+        335.52000000000004,
+        315.6789747784594,
+        361.91999999999996
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        134.62851533742332,
+        410.64,
+        534.7734423994548,
+        446.16
+      ],
+      "text": "Candidate for B.A. Degree."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        136.57949011588272,
+        725.52,
+        445.22370006816635,
+        753.84
+      ],
+      "text": "ANITA DEE STEWART"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.30282753919562,
+        766.8000000000001,
+        317.6299495569189,
+        794.88
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        136.57949011588272,
+        843.84,
+        845.3686271301978,
+        1068.72
+      ],
+      "text": "Candidate for B. A. Degree; P.A. L.S., Secretary '28, Vice-President '29; Vice-President Freshman Class '26; Student Association '26-'27-'28; Cranmer Club; Y.W.C.A.; May Fete '26-\"29; Junior Prom Committee '28; Senior Invitation Committee."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        138.53046489434217,
+        1158.72,
+        563.4527716428084,
+        1186.8
+      ],
+      "text": "MARY CATHERINE STRIBLING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.25380231765502,
+        1200.0,
+        330.89657805044305,
+        1226.16
+      ],
+      "text": "_Rockdale_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        138.53046489434217,
+        1276.8000000000002,
+        538.6753919563736,
+        1310.64
+      ],
+      "text": "Candidate for B.a. Degree."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        140.4814396728016,
+        1591.92,
+        502.3872610770279,
+        1620.0
+      ],
+      "text": "Henry Joseph Studney"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.0096796182686,
+        1631.28,
+        323.2877764144513,
+        1657.44
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        142.23731697341512,
+        1710.0,
+        847.3196019086571,
+        1777.44
+      ],
+      "text": "Candidate for B. a. Degree; Los Buhos; Spanish Club."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        940.5761963190184,
+        258.72,
+        1321.6015705521472,
+        2040.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1289><y_0.1219>CHARLOTTE STEPHENS<x_0.293><y_0.1344><class_Section-header>\n\n<x_0.1621><y_0.1398>_Houston_<x_0.2207><y_0.1508><class_Text>\n\n<x_0.1279><y_0.1711>Candidate for B.A. Degree.<x_0.333><y_0.1859><class_Text>\n\n<x_0.1289><y_0.3023>ANITA DEE STEWART<x_0.2871><y_0.3141><class_Section-header>\n\n<x_0.1631><y_0.3195>_Houston_<x_0.2217><y_0.3312><class_Text>\n\n<x_0.1289><y_0.3516>Candidate for B. A. Degree; P.A. L.S., Secretary '28, Vice-President '29; Vice-President Freshman Class '26; Student Association '26-'27-'28; Cranmer Club; Y.W.C.A.; May Fete '26-\"29; Junior Prom Committee '28; Senior Invitation Committee.<x_0.4922><y_0.4453><class_Text>\n\n<x_0.1299><y_0.4828>MARY CATHERINE STRIBLING<x_0.3477><y_0.4945><class_Section-header>\n\n<x_0.1641><y_0.5>_Rockdale_<x_0.2285><y_0.5109><class_Text>\n\n<x_0.1299><y_0.532>Candidate for B.a. Degree.<x_0.335><y_0.5461><class_Text>\n\n<x_0.1309><y_0.6633>Henry Joseph Studney<x_0.3164><y_0.675><class_Section-header>\n\n<x_0.165><y_0.6797>_Houston_<x_0.2246><y_0.6906><class_Text>\n\n<x_0.1318><y_0.7125>Candidate for B. a. Degree; Los Buhos; Spanish Club.<x_0.4932><y_0.7406><class_Text>\n\n<x_0.541><y_0.1078><x_0.7363><y_0.85><class_Picture>",
+  "elapsed_sec": 1.989017516374588,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 85,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

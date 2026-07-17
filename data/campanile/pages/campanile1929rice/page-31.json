@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 31,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1720,
+        2400
+      ],
+      "text": "THE BOARD OF PUBLICATIONS\n\nEDGAR ODELL LOVETT....... President of the Institute\n\nJOHN THOMAS McCANTS...... Bursar of the Institute\n\nSAMUEL GLENN McCANN.... Registrar of the Institute\n\nJAMES CALVIN McNEILL, III\nPresident of the Students Association\n\nALBERT OGILVY PECKHAM\nTreasurer of the Students Association\n"
+    }
+  ],
+  "raw_text": "THE BOARD OF PUBLICATIONS\n\nEDGAR ODELL LOVETT....... President of the Institute\n\nJOHN THOMAS McCANTS...... Bursar of the Institute\n\nSAMUEL GLENN McCANN.... Registrar of the Institute\n\nJAMES CALVIN McNEILL, III\nPresident of the Students Association\n\nALBERT OGILVY PECKHAM\nTreasurer of the Students Association\n",
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.36",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

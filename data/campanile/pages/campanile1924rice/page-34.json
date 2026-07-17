@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        491.6080741268709,
+        275.52,
+        1145.0044191019244,
+        316.8
+      ],
+      "text": "# Officers of the Administration"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        680.271635067712,
+        354.48,
+        943.0739272986457,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        661.151646471846,
+        789.36,
+        990.6787968638631,
+        845.52
+      ],
+      "text": "**DR. Edgar Odell Lovett** _President_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.2334711332858,
+        950.64,
+        594.4267883107626,
+        1348.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        302.9445131860299,
+        1368.72,
+        615.4977961511048,
+        1430.6399999999999
+      ],
+      "text": "Samuel Glenn McCann _Registrar_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1068.9146685673556,
+        954.48,
+        1308.8900356379188,
+        1344.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1021.3097990021383,
+        1366.8,
+        1322.352068424804,
+        1425.12
+      ],
+      "text": "JOHN THOMAS McCANTS _Bursar_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        693.5385659301497,
+        1530.0,
+        946.975965787598,
+        1927.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        619.2047327156095,
+        1946.1599999999999,
+        1006.0918488952245,
+        2004.48
+      ],
+      "text": "Robert Granville CaldwELL _Dean_"
+    }
+  ],
+  "raw_text": "<x_0.3301><y_0.1148># Officers of the Administration<x_0.665><y_0.132><class_Caption>\n\n<x_0.4268><y_0.1477><x_0.5615><y_0.3195><class_Picture>\n\n<x_0.417><y_0.3289>**DR. Edgar Odell Lovett** _President_<x_0.5859><y_0.3523><class_Caption>\n\n<x_0.252><y_0.3961><x_0.3828><y_0.5617><class_Picture>\n\n<x_0.2334><y_0.5703>Samuel Glenn McCann _Registrar_<x_0.3936><y_0.5961><class_Caption>\n\n<x_0.626><y_0.3977><x_0.749><y_0.5602><class_Picture>\n\n<x_0.6016><y_0.5695>JOHN THOMAS McCANTS _Bursar_<x_0.7559><y_0.5938><class_Caption>\n\n<x_0.4336><y_0.6375><x_0.5635><y_0.8031><class_Picture>\n\n<x_0.3955><y_0.8109>Robert Granville CaldwELL _Dean_<x_0.5938><y_0.8352><class_Caption>",
+  "elapsed_sec": 2.3682342171669006,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 34,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

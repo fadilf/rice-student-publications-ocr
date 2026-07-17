@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        824.0920407331975,
+        226.8,
+        904.0803964697894,
+        273.84
+      ],
+      "text": "’30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.90253143245076,
+        328.08,
+        1456.5853317040053,
+        794.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        281.14668947725727,
+        930.0,
+        1412.6892828241685,
+        1411.92
+      ],
+      "text": "\\begin{tabular}{ccccc}\nD. BRETSCHNEIDER & ROBERTA BRUNET & JAMES VINCENT CARROLL & A. JAMES CLUGSTON & \\\\\nHouston & Houston & Brenham & Welsh, Louisiana & \\\\\nDAVID T. BRIGGS, Jr. & MAUDE AMANDA BRYAN & MARY CARROLL & DOROTHY COMPTON & \\\\Lampasas & Houston & Houston & Houston & \\\\\nKATHRYN BRISBINE & MAURINE LEOLA BUSH & LOUISE CEZEAUX & WINSTON CONNELL & \\\\\nHuston & Houston \n & Humble & Houston & \\\\\nkATHERINE BROOKS & RUTH E. CAMPBELL & PHILIP CHAVANNE & GEORGE ELMO COON & \\\\>Palestine & Houston & Lake Charles, La. & Fort Worth & \\\\\nHOWARD F. BROWN & DURELL CAROTHERS & JULIA CHRISTMAN & CARRIE LEE COX & \\\\\nHauston & Houston , & Welsh, La. & Humble \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2448184657162,
+        1537.4399999999998,
+        1464.1939801765104,
+        2013.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4795><y_0.0945>’30<x_0.5205><y_0.1141><class_Page-header>\n\n<x_0.2021><y_0.1367><x_0.8037><y_0.3312><class_Picture>\n\n<x_0.2012><y_0.3875>\\begin{tabular}{ccccc}\nD. BRETSCHNEIDER & ROBERTA BRUNET & JAMES VINCENT CARROLL & A. JAMES CLUGSTON & \\\\\nHouston & Houston & Brenham & Welsh, Louisiana & \\\\\nDAVID T. BRIGGS, Jr. & MAUDE AMANDA BRYAN & MARY CARROLL & DOROTHY COMPTON & \\\\Lampasas & Houston & Houston & Houston & \\\\\nKATHRYN BRISBINE & MAURINE LEOLA BUSH & LOUISE CEZEAUX & WINSTON CONNELL & \\\\\nHuston & Houston \n & Humble & Houston & \\\\\nkATHERINE BROOKS & RUTH E. CAMPBELL & PHILIP CHAVANNE & GEORGE ELMO COON & \\\\>Palestine & Houston & Lake Charles, La. & Fort Worth & \\\\\nHOWARD F. BROWN & DURELL CAROTHERS & JULIA CHRISTMAN & CARRIE LEE COX & \\\\\nHauston & Houston , & Welsh, La. & Humble \\\\\n\\end{tabular}<x_0.7812><y_0.5883><class_Table>\n\n<x_0.1992><y_0.6406><x_0.8076><y_0.8391><class_Picture>",
+  "elapsed_sec": 1.0866867899894714,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 120,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        82.25357327647477,
+        204.48,
+        1137.5085623312011,
+        1372.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        691.6920949538023,
+        1404.48,
+        1478.404093816631,
+        1635.1200000000001
+      ],
+      "text": "In the block-long Corinthian collonade which forms the lobby of these new quarters, Houston has a bank big enough for years to come. Future generations, your children and ours we hope, will tread its flags to find inspiration in its stately architecture as well as commercial helpfulness from its officers."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        331.87959175550816,
+        2116.8,
+        1369.7777717128643,
+        2161.92
+      ],
+      "text": "# RESOURCES $40,000,0000.00"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        190.87989538024166,
+        2285.52,
+        261.28223340440655,
+        2317.44
+      ],
+      "text": "[24]"
+    }
+  ],
+  "raw_text": "<x_0.1191><y_0.0852><x_0.6602><y_0.5719><class_Picture>\n\n<x_0.4316><y_0.5852>In the block-long Corinthian collonade which forms the lobby of these new quarters, Houston has a bank big enough for years to come. Future generations, your children and ours we hope, will tread its flags to find inspiration in its stately architecture as well as commercial helpfulness from its officers.<x_0.835><y_0.6813><class_Text>\n\n<x_0.2471><y_0.882># RESOURCES $40,000,0000.00<x_0.7793><y_0.9008><class_Caption>\n\n<x_0.1748><y_0.9523>[24]<x_0.2109><y_0.9656><class_Page-footer>",
+  "elapsed_sec": 2.8724244236946106,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 358,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

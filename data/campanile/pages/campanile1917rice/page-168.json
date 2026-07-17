@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        625.7884559139785,
+        386.15999999999997,
+        1033.3968860215055,
+        418.08
+      ],
+      "text": "THE JUNIOR PROM"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.0977376344086,
+        461.28000000000003,
+        667.7194666666667,
+        1432.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        711.405729032258,
+        466.8,
+        1417.992017204301,
+        1753.2
+      ],
+      "text": "THE climax of the social festivities of the year was reached in the Second Annual Junior Promenade honoring the Seniors one evening in late April. Never was there a gayer, happier throng than the gathering that enjoyed the hospitality of the Juniors on this particular evening. Artistic genius and executive skill had performed wonders in transforming the Commons into a thing of beauty and joy forever:' the general effect was that of a moonlit Japanese garden; masses of moss, hung with wistaria, softened the glow of the purple lights; the walls were beautified by festoons of moss supporting wistaria, while here and there palms added beauty to the view. Across the entire end of the Commons a white Japanese pergola twined with vines concealed the orchestra. A similar bower of lovelinesssur rounded the punch bowl in the reception hall. Japanese lanterns, both in the Commons and out in the court, swaying gently in April breezes, cast their Oriental glow upon festive revellers below. A refreshment course, consisting of dainty cakes with cream frozen in the shape of Mandarins, was served at midnight. From the grand march, led by the Junior President, until the last strains of music faded into silence in the small hours of the morning, there was nothing to mar the utmost gayety of the occasion, and as long as there are Rice dances, this Prom. will be remembered as one of the most brilliantly joyous of all social events."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        576.2513548387096,
+        1779.36,
+        1090.3450494623655,
+        1813.1999999999998
+      ],
+      "text": "## THE FAREWELL DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        248.60438709677416,
+        1826.16,
+        1416.0417376344085,
+        2058.72
+      ],
+      "text": "When some thirty Rice men had responded to the call of the nation, and were preparing to leave their university, tribute was paid to them by a dance given by the Sophomore Class on the evening of May fourth. No pains were spared by the hosts to make this compliment to their departing comrades a gala affair that would live in memory, and their effort was certainly crowned with entire success."
+    }
+  ],
+  "raw_text": "<x_0.4014><y_0.1609>THE JUNIOR PROM<x_0.6104><y_0.1742><class_Title>\n\n<x_0.2021><y_0.1922><x_0.4229><y_0.5969><class_Picture>\n\n<x_0.4453><y_0.1945>THE climax of the social festivities of the year was reached in the Second Annual Junior Promenade honoring the Seniors one evening in late April. Never was there a gayer, happier throng than the gathering that enjoyed the hospitality of the Juniors on this particular evening. Artistic genius and executive skill had performed wonders in transforming the Commons into a thing of beauty and joy forever:' the general effect was that of a moonlit Japanese garden; masses of moss, hung with wistaria, softened the glow of the purple lights; the walls were beautified by festoons of moss supporting wistaria, while here and there palms added beauty to the view. Across the entire end of the Commons a white Japanese pergola twined with vines concealed the orchestra. A similar bower of lovelinesssur rounded the punch bowl in the reception hall. Japanese lanterns, both in the Commons and out in the court, swaying gently in April breezes, cast their Oriental glow upon festive revellers below. A refreshment course, consisting of dainty cakes with cream frozen in the shape of Mandarins, was served at midnight. From the grand march, led by the Junior President, until the last strains of music faded into silence in the small hours of the morning, there was nothing to mar the utmost gayety of the occasion, and as long as there are Rice dances, this Prom. will be remembered as one of the most brilliantly joyous of all social events.<x_0.8076><y_0.7305><class_Text>\n\n<x_0.376><y_0.7414>## THE FAREWELL DANCE<x_0.6396><y_0.7555><class_Section-header>\n\n<x_0.208><y_0.7609>When some thirty Rice men had responded to the call of the nation, and were preparing to leave their university, tribute was paid to them by a dance given by the Sophomore Class on the evening of May fourth. No pains were spared by the hosts to make this compliment to their departing comrades a gala affair that would live in memory, and their effort was certainly crowned with entire success.<x_0.8066><y_0.8578><class_Text>",
+  "elapsed_sec": 2.495329350233078,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 168,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

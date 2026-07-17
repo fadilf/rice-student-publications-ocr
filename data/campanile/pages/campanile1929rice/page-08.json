@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        609.1055814587594,
+        1464.48,
+        1222.4920518064077,
+        1636.8000000000002
+      ],
+      "text": "\"... the gypsies strew\nSome broken boughs along the way,\nTo mark the trail for one who comes\nA tardy pilgrim of the day.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        569.1105985003409,
+        1708.08,
+        1241.6116046353102,
+        1964.8799999999999
+      ],
+      "text": "AND THUS WE LEAVE THIS\nBOOK. MARKING THE PATH FOR\nTHOSE WHO COME AFTER US.\nHIGH HOPES ... FOIBLES ...\nROMANCE ... ALL EMBODIED\nIN ITS LEAVES."
+    }
+  ],
+  "raw_text": "<x_0.3711><y_0.6102>\"... the gypsies strew\nSome broken boughs along the way,\nTo mark the trail for one who comes\nA tardy pilgrim of the day.\"<x_0.6855><y_0.682><class_Text>\n\n<x_0.3506><y_0.7117>AND THUS WE LEAVE THIS\nBOOK. MARKING THE PATH FOR\nTHOSE WHO COME AFTER US.\nHIGH HOPES ... FOIBLES ...\nROMANCE ... ALL EMBODIED\nIN ITS LEAVES.<x_0.6953><y_0.8187><class_Text>",
+  "elapsed_sec": 1.1692816317081451,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 8,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

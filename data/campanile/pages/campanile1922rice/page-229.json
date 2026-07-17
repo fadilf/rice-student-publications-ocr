@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.4900805860806,
+        294.48,
+        1229.1056996336997,
+        643.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        455.74189010989016,
+        789.36,
+        1055.903413919414,
+        825.12
+      ],
+      "text": "OWLETS 0, PORT ARTHUR 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.19598534798536,
+        849.36,
+        1231.0561758241759,
+        1123.2
+      ],
+      "text": "The slimes are not to be censured for their showing in the open- ing game, for the Port Arthur men proved later in the season that they had a bang-up football organization. Even at that they were swept off their feet by the Owlet attack and only through desperate defensive work did they avert a touchdown. The fresh man goal was never endangered, but the team was unable to make the best of its own opportunities to score."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        543.5133186813187,
+        1250.64,
+        966.3765567765568,
+        1284.48
+      ],
+      "text": "OWLETS 81, RUSK 0"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.09693772893775,
+        1308.72,
+        1233.006652014652,
+        1543.2
+      ],
+      "text": "The freshmen ran the gamut of their gridiron tricks in the Rusk game, piling up touchdown after touchdown against the hard-fighting but helpless opposing team. The visitors were on the defensive from the beginning, but their defensive was not quite equal to the strains the slimes put upon it. The freshmen proved that they couldn't be stopped if they ever \"cut loose.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.8028424908425,
+        1779.36,
+        1234.9571282051281,
+        2038.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2354><y_0.1227><x_0.7197><y_0.268><class_Picture>\n\n<x_0.3232><y_0.3289>OWLETS 0, PORT ARTHUR 0<x_0.6309><y_0.3438><class_Section-header>\n\n<x_0.2373><y_0.3539>The slimes are not to be censured for their showing in the open- ing game, for the Port Arthur men proved later in the season that they had a bang-up football organization. Even at that they were swept off their feet by the Owlet attack and only through desperate defensive work did they avert a touchdown. The fresh man goal was never endangered, but the team was unable to make the best of its own opportunities to score.<x_0.7207><y_0.468><class_Text>\n\n<x_0.3682><y_0.5211>OWLETS 81, RUSK 0<x_0.585><y_0.5352><class_Section-header>\n\n<x_0.2393><y_0.5453>The freshmen ran the gamut of their gridiron tricks in the Rusk game, piling up touchdown after touchdown against the hard-fighting but helpless opposing team. The visitors were on the defensive from the beginning, but their defensive was not quite equal to the strains the slimes put upon it. The freshmen proved that they couldn't be stopped if they ever \"cut loose.\"<x_0.7217><y_0.643><class_Text>\n\n<x_0.2412><y_0.7414><x_0.7227><y_0.8492><class_Picture>",
+  "elapsed_sec": 1.5903139412403107,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 229,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

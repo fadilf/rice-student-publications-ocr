@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        703.8953858136301,
+        247.44,
+        1024.0506058414464,
+        275.52
+      ],
+      "text": "COMPLIMENTS OF"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        345.6961268428373,
+        341.28,
+        1425.9517351877607,
+        395.52
+      ],
+      "text": "ED. SACKS FUEL COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        776.2766086230876,
+        438.71999999999997,
+        984.0555905424201,
+        476.15999999999997
+      ],
+      "text": "3100 Butler"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        340.03829541029205,
+        515.52,
+        519.1379248956886,
+        549.36
+      ],
+      "text": "Taylor 1805"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1245.0962269819192,
+        517.44,
+        1424.1958564673157,
+        547.4399999999999
+      ],
+      "text": "Taylor 1215"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        755.4011616133519,
+        836.16,
+        1012.539845340751,
+        873.8399999999999
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        658.2425390820584,
+        937.44,
+        1109.6984678720446,
+        1006.8
+      ],
+      "text": "# A FRIEND"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        300.0432801112657,
+        1350.0,
+        782.1295376912378,
+        1385.52
+      ],
+      "text": "EDUCATION —"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        751.4992089012517,
+        1430.6399999999999,
+        1464.1908717663423,
+        1520.64
+      ],
+      "text": "BRINGS A GREATER APPRECIATION OF THE VALUE OF HOME OWNERSHIP"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        431.5390865090404,
+        1601.28,
+        1340.3038731571628,
+        1668.72
+      ],
+      "text": "Carterbilt Homes are easy to buy"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        296.14132739916556,
+        1760.64,
+        1460.2889190542421,
+        1828.0800000000002
+      ],
+      "text": "W. T. Carter Lumber & Building Co."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        652.3896100139082,
+        1865.52,
+        1121.2092283727397,
+        2141.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4287><y_0.1031>COMPLIMENTS OF<x_0.5928><y_0.1148><class_Caption>\n\n<x_0.2451><y_0.1422>ED. SACKS FUEL COMPANY<x_0.7988><y_0.1648><class_Caption>\n\n<x_0.4658><y_0.1828>3100 Butler<x_0.5723><y_0.1984><class_Caption>\n\n<x_0.2422><y_0.2148>Taylor 1805<x_0.334><y_0.2289><class_Caption>\n\n<x_0.7061><y_0.2156>Taylor 1215<x_0.7979><y_0.2281><class_Caption>\n\n<x_0.4551><y_0.3484>_Compliments of_<x_0.5869><y_0.3641><class_Caption>\n\n<x_0.4053><y_0.3906># A FRIEND<x_0.6367><y_0.4195><class_Caption>\n\n<x_0.2217><y_0.5625>EDUCATION —<x_0.4688><y_0.5773><class_Caption>\n\n<x_0.4531><y_0.5961>BRINGS A GREATER APPRECIATION OF THE VALUE OF HOME OWNERSHIP<x_0.8184><y_0.6336><class_Caption>\n\n<x_0.2891><y_0.6672>Carterbilt Homes are easy to buy<x_0.7549><y_0.6953><class_Caption>\n\n<x_0.2197><y_0.7336>W. T. Carter Lumber & Building Co.<x_0.8164><y_0.7617><class_Caption>\n\n<x_0.4023><y_0.7773><x_0.6426><y_0.8922><class_Picture>",
+  "elapsed_sec": 1.573165774345398,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 406,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

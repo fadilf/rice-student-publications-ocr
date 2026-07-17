@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        56.143645929018774,
+        2174.88,
+        798.7105358385525,
+        2302.56
+      ],
+      "text": "CORINNE CLARKE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.87127849686846,
+        2017.44,
+        556.908292275574,
+        2109.36
+      ],
+      "text": "MISS"
+    }
+  ],
+  "raw_text": "<x_0.0967><y_0.9062>CORINNE CLARKE<x_0.4775><y_0.9594><class_Caption>\n\n<x_0.2422><y_0.8406>MISS<x_0.3535><y_0.8789><class_Caption>",
+  "elapsed_sec": 1.6830286085605621,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 211,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

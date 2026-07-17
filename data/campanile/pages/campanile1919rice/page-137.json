@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        327.10065536723164,
+        418.08,
+        790.0099435028247,
+        1098.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        866.283661016949,
+        420.0,
+        1319.634350282486,
+        1096.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        334.70851977401134,
+        1256.1599999999999,
+        791.9606779661017,
+        1935.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        869.990056497175,
+        1261.92,
+        1332.8993446327684,
+        1936.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        296.66919774011296,
+        1126.8,
+        786.1084745762711,
+        1188.72
+      ],
+      "text": "GRIFFITH CONRAD EVANS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        854.7743276836159,
+        1128.72,
+        1369.1830056497174,
+        1186.8
+      ],
+      "text": "ALBERT LEON GUERARD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        289.0613333333334,
+        1961.2800000000002,
+        1361.575141242938,
+        2028.72
+      ],
+      "text": "Arthur Llewelyn Hughes Harry Boyer Weiser"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1742><x_0.4795><y_0.4578><class_Picture>\n\n<x_0.5186><y_0.175><x_0.751><y_0.457><class_Picture>\n\n<x_0.2461><y_0.5234><x_0.4805><y_0.8063><class_Picture>\n\n<x_0.5205><y_0.5258><x_0.7578><y_0.807><class_Picture>\n\n<x_0.2266><y_0.4695>GRIFFITH CONRAD EVANS<x_0.4775><y_0.4953><class_Caption>\n\n<x_0.5127><y_0.4703>ALBERT LEON GUERARD<x_0.7764><y_0.4945><class_Caption>\n\n<x_0.2227><y_0.8172>Arthur Llewelyn Hughes Harry Boyer Weiser<x_0.7725><y_0.8453><class_Caption>",
+  "elapsed_sec": 1.6727552115917206,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 137,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

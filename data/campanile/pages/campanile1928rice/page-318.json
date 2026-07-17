@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        451.42834285714287,
+        367.44000000000005,
+        1346.8717714285715,
+        480.0
+      ],
+      "text": "# De Old College Inn"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        843.9408000000001,
+        588.72,
+        960.2118857142857,
+        620.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        504.8818285714285,
+        766.8000000000001,
+        1289.7116571428571,
+        941.28
+      ],
+      "text": "It is more than an eating place \nIt is part of our college days"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        419.0441142857143,
+        1441.92,
+        836.3324571428572,
+        1520.64
+      ],
+      "text": "_Patronize_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        662.9012571428572,
+        1633.2,
+        1125.8396571428573,
+        1740.0
+      ],
+      "text": "_Campanile_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        840.2341714285714,
+        1824.48,
+        1365.9901714285716,
+        1908.72
+      ],
+      "text": "Advertisers"
+    }
+  ],
+  "raw_text": "<x_0.2939><y_0.1531># De Old College Inn<x_0.7529><y_0.2><class_Title>\n\n<x_0.4951><y_0.2453><x_0.5547><y_0.2586><class_Picture>\n\n<x_0.3213><y_0.3195>It is more than an eating place \nIt is part of our college days<x_0.7236><y_0.3922><class_Caption>\n\n<x_0.2773><y_0.6008>_Patronize_<x_0.4912><y_0.6336><class_Caption>\n\n<x_0.4023><y_0.6805>_Campanile_<x_0.6396><y_0.725><class_Caption>\n\n<x_0.4932><y_0.7602>Advertisers<x_0.7627><y_0.7953><class_Caption>",
+  "elapsed_sec": 1.712572991847992,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 318,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

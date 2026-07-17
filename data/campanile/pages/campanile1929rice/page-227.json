@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        591.5796965901183,
+        2116.8,
+        951.7667974947808,
+        2148.72
+      ],
+      "text": "# MARJOORIE NICKS"
+    }
+  ],
+  "raw_text": "<x_0.3711><y_0.882># MARJOORIE NICKS<x_0.5557><y_0.8953><class_Title>",
+  "elapsed_sec": 0.9252178072929382,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 227,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

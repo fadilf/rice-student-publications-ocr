@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 172,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "Baseball games are by far the most popular sport of the dormitory student, and many a Sunday morning nap is disturbed by the noise from these frays. But some prefer the less strenuous, yet equally interesting game of washers, or still better to lie in the shade of the trees on Main Street and watch the cars go by late in the evening.\n"
+    }
+  ],
+  "raw_text": "Baseball games are by far the most popular sport of the dormitory student, and many a Sunday morning nap is disturbed by the noise from these frays. But some prefer the less strenuous, yet equally interesting game of washers, or still better to lie in the shade of the trees on Main Street and watch the cars go by late in the evening.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

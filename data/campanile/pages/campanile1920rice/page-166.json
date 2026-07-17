@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        516.3414577259474,
+        573.84,
+        1173.5680932944606,
+        705.12
+      ],
+      "text": "THE TRACK SQUAD OF 1919"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.4838250728863,
+        798.7199999999999,
+        1434.3134973760934,
+        1745.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        249.7453714285714,
+        1794.48,
+        413.5644734693878,
+        1813.1999999999998
+      ],
+      "text": "Left to right:"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        297.330920116618,
+        1814.8799999999999,
+        1417.3465189504373,
+        1854.48
+      ],
+      "text": "First Row. McKeane, Sewall, Winsborough, Cunningham, Klotz, Moore, Hargis, Squyres, Pollard, Bell."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        293.62548804664726,
+        1856.1599999999999,
+        1417.3465189504373,
+        1897.4399999999998
+      ],
+      "text": "Second Row. Powell, Beckers, McCorquodale, Alexander, Kingsland, Moler, Lamar, Harlan, Coleman, Coach Arbuckle."
+    }
+  ],
+  "raw_text": "<x_0.3525><y_0.2391>THE TRACK SQUAD OF 1919<x_0.6895><y_0.2938><class_Title>\n\n<x_0.209><y_0.3328><x_0.8232><y_0.7273><class_Picture>\n\n<x_0.2158><y_0.7477>Left to right:<x_0.2998><y_0.7555><class_Caption>\n\n<x_0.2402><y_0.7562>First Row. McKeane, Sewall, Winsborough, Cunningham, Klotz, Moore, Hargis, Squyres, Pollard, Bell.<x_0.8145><y_0.7727><class_Caption>\n\n<x_0.2383><y_0.7734>Second Row. Powell, Beckers, McCorquodale, Alexander, Kingsland, Moler, Lamar, Harlan, Coleman, Coach Arbuckle.<x_0.8145><y_0.7906><class_Caption>",
+  "elapsed_sec": 1.7867241501808167,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 166,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

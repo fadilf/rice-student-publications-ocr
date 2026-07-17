@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        1327.948457142857,
+        457.44,
+        1407.9335999999998,
+        485.52000000000004
+      ],
+      "text": "_Cheer_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.16994285714287,
+        1659.3600000000001,
+        478.1550857142857,
+        1726.8000000000002
+      ],
+      "text": "_Angle Theta_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        718.3056,
+        1995.1200000000001,
+        1192.5589714285713,
+        2021.28
+      ],
+      "text": "_Christmas Cheer! Christmas Oxel_"
+    }
+  ],
+  "raw_text": "<x_0.7432><y_0.1906>_Cheer_<x_0.7842><y_0.2023><class_Caption>\n\n<x_0.2666><y_0.6914>_Angle Theta_<x_0.3076><y_0.7195><class_Caption>\n\n<x_0.4307><y_0.8313>_Christmas Cheer! Christmas Oxel_<x_0.6738><y_0.8422><class_Caption>",
+  "elapsed_sec": 0.8793210685253143,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 118,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

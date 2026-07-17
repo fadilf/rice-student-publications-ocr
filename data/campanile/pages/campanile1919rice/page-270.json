@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        298.3451668508287,
+        215.52,
+        1411.1674607734808,
+        256.8
+      ],
+      "text": "J. L. Tryon **S. F. Carter, Jr.**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        559.4281458563537,
+        333.84000000000003,
+        1150.0844817679558,
+        363.84000000000003
+      ],
+      "text": "\"EVERYTHING'S PRETTY\""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        336.39537679558015,
+        468.72,
+        1374.8734143646407,
+        543.84
+      ],
+      "text": "TRYON & CARTER"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        585.9657281767957,
+        601.9200000000001,
+        1125.3030629834252,
+        733.1999999999999
+      ],
+      "text": "Long Leaf Yellow Pine LUMBER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        498.35268066298346,
+        841.92,
+        1212.9161104972375,
+        871.9200000000001
+      ],
+      "text": "906-907 CARTER BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        218.34216132596686,
+        958.08,
+        713.7754077348065,
+        991.92
+      ],
+      "text": "S. W. Phone; Preston 704"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1186.3785281767955,
+        960.0,
+        1491.1704662983425,
+        993.84
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        359.22550276243095,
+        1053.84,
+        1353.9945812154697,
+        1091.28
+      ],
+      "text": "Representing Mills With Over a Million Feet Per Day Capacity"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.8310364640884,
+        1291.92,
+        805.0959116022099,
+        1996.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        321.17529281767963,
+        2028.72,
+        723.1416132596686,
+        2094.48
+      ],
+      "text": "A MEMBER OF THE \"CHILD CULTURE CLASS\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1102.4729370165746,
+        1485.1200000000001,
+        1489.219173480663,
+        1736.16
+      ],
+      "text": "Rice students appreciate good eats, cleanliness and courteous treatment. That is why they patronize"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        934.6617546961326,
+        1891.92,
+        1462.6815911602212,
+        1964.8799999999999
+      ],
+      "text": "McKinnon’s Cafe"
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.0898>J. L. Tryon **S. F. Carter, Jr.**<x_0.7881><y_0.107><class_Caption>\n\n<x_0.3516><y_0.1391>\"EVERYTHING'S PRETTY\"<x_0.6543><y_0.1516><class_Caption>\n\n<x_0.2373><y_0.1953>TRYON & CARTER<x_0.7695><y_0.2266><class_Title>\n\n<x_0.3652><y_0.2508>Long Leaf Yellow Pine LUMBER<x_0.6416><y_0.3055><class_Title>\n\n<x_0.3203><y_0.3508>906-907 CARTER BUILDING<x_0.6865><y_0.3633><class_Text>\n\n<x_0.1768><y_0.3992>S. W. Phone; Preston 704<x_0.4307><y_0.4133><class_Caption>\n\n<x_0.6729><y_0.4>Houston, Texas<x_0.8291><y_0.4141><class_Caption>\n\n<x_0.249><y_0.4391>Representing Mills With Over a Million Feet Per Day Capacity<x_0.7588><y_0.4547><class_Caption>\n\n<x_0.1914><y_0.5383><x_0.4775><y_0.832><class_Picture>\n\n<x_0.2295><y_0.8453>A MEMBER OF THE \"CHILD CULTURE CLASS\"<x_0.4355><y_0.8727><class_Caption>\n\n<x_0.6299><y_0.6188>Rice students appreciate good eats, cleanliness and courteous treatment. That is why they patronize<x_0.8281><y_0.7234><class_Caption>\n\n<x_0.5439><y_0.7883>McKinnon’s Cafe<x_0.8145><y_0.8187><class_Caption>",
+  "elapsed_sec": 1.4115023612976074,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 270,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

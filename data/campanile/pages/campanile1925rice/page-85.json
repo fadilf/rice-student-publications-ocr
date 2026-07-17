@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        440.31089353233835,
+        103.19999999999999,
+        935.4675036247335,
+        150.0
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        434.6553040511727,
+        251.28,
+        941.3181134328357,
+        288.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        99.41536204690833,
+        367.44000000000005,
+        573.7047971570718,
+        961.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        802.2686203269368,
+        369.36,
+        1272.6576488983653,
+        960.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.7389395877754,
+        999.36,
+        533.7256301350391,
+        1063.2
+      ],
+      "text": "**William Quinton Wright Cleveland, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        97.66017910447762,
+        1070.64,
+        438.5557105899076,
+        1098.72
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        807.9242098081023,
+        997.44,
+        1183.1433188343995,
+        1064.8799999999999
+      ],
+      "text": "**John Barry York Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        805.9740065387349,
+        1068.72,
+        1133.6081557924663,
+        1096.8
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        457.4726823027719,
+        1286.16,
+        929.8119141435677,
+        1856.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        516.5638413646055,
+        1893.8400000000001,
+        859.4095761194029,
+        1959.3600000000001
+      ],
+      "text": "**ROSALYN STERN ZUCHT San Antonio, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        451.81709282160625,
+        1964.8799999999999,
+        924.1563246624022,
+        2124.48
+      ],
+      "text": "Candidate for B. .A. degree; Dramatic Club '22-'25; P.A.L.S. '23-'25; Program Committee '24-'25; Business Manager Co-ed Thresher '24-\"25; Campanile Staff '24-’25; R and Quill Association; Y.W.C.A. Play '24- '25."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1354.5661862117981,
+        106.8,
+        1533.5948463397299,
+        2236.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3027><y_0.043># COMPANIES<x_0.5566><y_0.0625><class_Title>\n\n<x_0.2998><y_0.1047><x_0.5596><y_0.1203><class_Picture>\n\n<x_0.1279><y_0.1531><x_0.3711><y_0.4008><class_Picture>\n\n<x_0.4883><y_0.1539><x_0.7295><y_0.4><class_Picture>\n\n<x_0.1455><y_0.4164>**William Quinton Wright Cleveland, Texas**<x_0.3506><y_0.443><class_Caption>\n\n<x_0.127><y_0.4461>Candidate for B.A. degree.<x_0.3018><y_0.4578><class_Caption>\n\n<x_0.4912><y_0.4156>**John Barry York Houston, Texas**<x_0.6836><y_0.4437><class_Caption>\n\n<x_0.4902><y_0.4453>Candidate for B. A. degree.<x_0.6582><y_0.457><class_Caption>\n\n<x_0.3115><y_0.5359><x_0.5537><y_0.7734><class_Picture>\n\n<x_0.3418><y_0.7891>**ROSALYN STERN ZUCHT San Antonio, Texas**<x_0.5176><y_0.8164><class_Caption>\n\n<x_0.3086><y_0.8187>Candidate for B. .A. degree; Dramatic Club '22-'25; P.A.L.S. '23-'25; Program Committee '24-'25; Business Manager Co-ed Thresher '24-\"25; Campanile Staff '24-’25; R and Quill Association; Y.W.C.A. Play '24- '25.<x_0.5508><y_0.8852><class_Caption>\n\n<x_0.7715><y_0.0445><x_0.8633><y_0.932><class_Picture>",
+  "elapsed_sec": 1.9720498025417328,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 85,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

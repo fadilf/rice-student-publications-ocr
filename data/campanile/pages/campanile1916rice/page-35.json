@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        21.62824386825509,
+        95.52000000000001,
+        1507.7906051857042,
+        258.72
+      ],
+      "text": "THE CAMPANLEER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        19.872473160476527,
+        714.48,
+        1513.448088577435,
+        1657.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        471.30063069376314,
+        1689.36,
+        1069.433185143658,
+        1708.08
+      ],
+      "text": "THE NORTH TOWER OF THE RESIDENTIAL HALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        23.579100210231246,
+        1865.52,
+        1517.1547156271902,
+        2308.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.082><y_0.0398>THE CAMPANLEER<x_0.8438><y_0.1078><class_Title>\n\n<x_0.0811><y_0.2977><x_0.8467><y_0.6906><class_Picture>\n\n<x_0.3125><y_0.7039>THE NORTH TOWER OF THE RESIDENTIAL HALL<x_0.6191><y_0.7117><class_Caption>\n\n<x_0.083><y_0.7773><x_0.8486><y_0.9617><class_Picture>",
+  "elapsed_sec": 1.6383259892463684,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 35,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

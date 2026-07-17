@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        131.5392,
+        270.0,
+        1438.4447999999998,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        129.58830344827584,
+        1981.9199999999998,
+        1430.8363034482759,
+        2008.08
+      ],
+      "text": "Some champions: Hjertberg, Bracey, Leeland, Cranz; some spectators; and the great Dr. Gaylord Johnson, financier"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        125.68651034482755,
+        2051.28,
+        1428.8854068965516,
+        2126.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1143><y_0.1125><x_0.7842><y_0.8156><class_Picture>\n\n<x_0.1133><y_0.8258>Some champions: Hjertberg, Bracey, Leeland, Cranz; some spectators; and the great Dr. Gaylord Johnson, financier<x_0.7803><y_0.8367><class_Caption>\n\n<x_0.1113><y_0.8547><x_0.7793><y_0.8859><class_Picture>",
+  "elapsed_sec": 0.8583885431289673,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

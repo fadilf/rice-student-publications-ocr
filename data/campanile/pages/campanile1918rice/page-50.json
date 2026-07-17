@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        505.4156755400697,
+        1040.7334,
+        1182.1506765156794,
+        1091.8375999999998
+      ],
+      "text": "# SENIOR CLASS OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        324.6642263414634,
+        1161.8334,
+        861.2085608362371,
+        1199.6166
+      ],
+      "text": "Joseph Pickens Coleman, _President_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        488.0887392334495,
+        1216.5706,
+        1016.9540905923344,
+        1252.6584
+      ],
+      "text": "Alline Marie Ellis, _Vice-President_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        651.5132521254355,
+        1267.6748,
+        1239.8414985365855,
+        1307.3955999999998
+      ],
+      "text": "Florence Betsy McAllister, _Secretary_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        814.9377650174216,
+        1320.7166,
+        1361.1300526829268,
+        1360.4374
+      ],
+      "text": "John Broadus Hathorn, _Treasurer_"
+    }
+  ],
+  "raw_text": "<x_0.3252><y_0.4297># SENIOR CLASS OFFICERS<x_0.6689><y_0.4508><class_Section-header>\n\n<x_0.2334><y_0.4797>Joseph Pickens Coleman, _President_<x_0.5059><y_0.4953><class_Text>\n\n<x_0.3164><y_0.5023>Alline Marie Ellis, _Vice-President_<x_0.585><y_0.5172><class_Text>\n\n<x_0.3994><y_0.5234>Florence Betsy McAllister, _Secretary_<x_0.6982><y_0.5398><class_Text>\n\n<x_0.4824><y_0.5453>John Broadus Hathorn, _Treasurer_<x_0.7598><y_0.5617><class_Text>",
+  "elapsed_sec": 2.8234951496124268,
+  "image_size": [
+    1698,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.56",
+  "page": 50,
+  "render_size": [
+    1698,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.56",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

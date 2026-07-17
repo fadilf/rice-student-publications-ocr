@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        360.55865201465195,
+        343.2,
+        604.3681758241758,
+        1168.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        400.5434139194139,
+        1194.48,
+        558.727032967033,
+        1220.64
+      ],
+      "text": "_Leslie Mann_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1063.5102710622712,
+        538.08,
+        1410.10989010989,
+        1666.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1154.7925567765567,
+        1700.64,
+        1343.4036043956046,
+        1728.72
+      ],
+      "text": "_J. H. Rafferty_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.4900805860806,
+        1760.64,
+        695.8455091575091,
+        1976.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        349.2458901098901,
+        2004.48,
+        613.9255091575092,
+        2034.48
+      ],
+      "text": "_Taylor and Nicholas_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        671.0744615384616,
+        425.52000000000004,
+        1415.7662710622712,
+        521.28
+      ],
+      "text": "MANN-Leslie Mann, heavy hitting outfielder for the Cardinals, was in charge of the physical"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        673.0249377289377,
+        530.64,
+        987.2466520146521,
+        826.8
+      ],
+      "text": "education department of the Institute. He was not with us the full season, as he received an appointment as fo ot b a l1 coach at the University of Wisconsin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.5891282051282,
+        1456.8,
+        989.1971282051283,
+        1651.92
+      ],
+      "text": "RAFFERTY-\"Jack\" Rafferty, voluntary track coach, was the man who discovered Coleman as a half-miler, and developed Preacher to his best in the century. He is undoubtedly the best loved coach that ever sent his men on the field at Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        745.3876043956044,
+        1766.16,
+        1414.0108424908426,
+        1959.3600000000001
+      ],
+      "text": "TAYLOR AND NICHOLAS-\"Push\" Taylor and H. O. Nicholas rendered able assistance to Arbuckle in sending the freshmen through a victorious season on the gridiron in the fall of '21."
+    }
+  ],
+  "raw_text": "<x_0.2744><y_0.143><x_0.3994><y_0.4867><class_Picture>\n\n<x_0.2949><y_0.4977>_Leslie Mann_<x_0.376><y_0.5086><class_Caption>\n\n<x_0.6348><y_0.2242><x_0.8125><y_0.6945><class_Picture>\n\n<x_0.6816><y_0.7086>_J. H. Rafferty_<x_0.7783><y_0.7203><class_Caption>\n\n<x_0.2354><y_0.7336><x_0.4463><y_0.8234><class_Picture>\n\n<x_0.2686><y_0.8352>_Taylor and Nicholas_<x_0.4043><y_0.8477><class_Caption>\n\n<x_0.4336><y_0.1773>MANN-Leslie Mann, heavy hitting outfielder for the Cardinals, was in charge of the physical<x_0.8154><y_0.2172><class_Text>\n\n<x_0.4346><y_0.2211>education department of the Institute. He was not with us the full season, as he received an appointment as fo ot b a l1 coach at the University of Wisconsin.<x_0.5957><y_0.3445><class_Text>\n\n<x_0.2334><y_0.607>RAFFERTY-\"Jack\" Rafferty, voluntary track coach, was the man who discovered Coleman as a half-miler, and developed Preacher to his best in the century. He is undoubtedly the best loved coach that ever sent his men on the field at Rice.<x_0.5967><y_0.6883><class_Text>\n\n<x_0.4717><y_0.7359>TAYLOR AND NICHOLAS-\"Push\" Taylor and H. O. Nicholas rendered able assistance to Arbuckle in sending the freshmen through a victorious season on the gridiron in the fall of '21.<x_0.8145><y_0.8164><class_Text>",
+  "elapsed_sec": 2.6034440398216248,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 196,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

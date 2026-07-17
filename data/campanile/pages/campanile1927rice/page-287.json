@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        250.4673684210526,
+        307.44,
+        1393.336803827751,
+        776.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        755.2883444976077,
+        804.48,
+        882.8590239234451,
+        821.28
+      ],
+      "text": "SLIME GOLF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.30189473684212,
+        984.48,
+        1406.6010334928228,
+        1177.44
+      ],
+      "text": "Under the expert coaching of Ernie Hjertberg, something new was tried at Rice this year in the way of a Freshman Cross-Country team. One meet was arranged for the team during the season, in which the Frosh easily triumphed over the Allen Academy team by a score of 26 to 28. It is expected that this branch of Freshman athletics will develop in time to one of the most interesting of the Sime sports."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.30189473684212,
+        1181.28,
+        1404.8454736842107,
+        1288.08
+      ],
+      "text": "Marshall Willis was appointed captain of the team this year by Coach Hjertberg. The members of the team were Arnold, Fouts, Lathrop, Thompson, Wilmoth, and Battlesin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.30189473684212,
+        1299.36,
+        1406.6010334928228,
+        1374.48
+      ],
+      "text": "Since the Varsity Cross-Country team will be hard hit by graduation this year, it is hoped that the freshmen harriers will be of material assistance to next year’s team."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.00807655502396,
+        1558.08,
+        1397.23804784689,
+        2073.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        751.3871004784689,
+        2101.92,
+        928.5035789473684,
+        2118.7200000000003
+      ],
+      "text": "CROSS-COUNTRY"
+    }
+  ],
+  "raw_text": "<x_0.1885><y_0.1281><x_0.7744><y_0.3234><class_Picture>\n\n<x_0.4473><y_0.3352>SLIME GOLF<x_0.5127><y_0.3422><class_Caption>\n\n<x_0.1797><y_0.4102>Under the expert coaching of Ernie Hjertberg, something new was tried at Rice this year in the way of a Freshman Cross-Country team. One meet was arranged for the team during the season, in which the Frosh easily triumphed over the Allen Academy team by a score of 26 to 28. It is expected that this branch of Freshman athletics will develop in time to one of the most interesting of the Sime sports.<x_0.7812><y_0.4906><class_Text>\n\n<x_0.1797><y_0.4922>Marshall Willis was appointed captain of the team this year by Coach Hjertberg. The members of the team were Arnold, Fouts, Lathrop, Thompson, Wilmoth, and Battlesin.<x_0.7803><y_0.5367><class_Text>\n\n<x_0.1797><y_0.5414>Since the Varsity Cross-Country team will be hard hit by graduation this year, it is hoped that the freshmen harriers will be of material assistance to next year’s team.<x_0.7812><y_0.5727><class_Text>\n\n<x_0.1816><y_0.6492><x_0.7764><y_0.8641><class_Picture>\n\n<x_0.4453><y_0.8758>CROSS-COUNTRY<x_0.5361><y_0.8828><class_Caption>",
+  "elapsed_sec": 1.3845356702804565,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 287,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

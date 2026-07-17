@@ -1,0 +1,109 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        222.1405714285714,
+        292.776,
+        1538.4576,
+        944.592
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.136,
+        973.6320000000001,
+        1295.2834285714287,
+        1004.52
+      ],
+      "text": "_Left to Right:_ Illig, Talley, Sturgis, Baker, Smith, Greenwood, Cohn."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        720.9373714285714,
+        1163.184,
+        1037.5145142857143,
+        1214.9279999999999
+      ],
+      "text": "GOLF 1927"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.28685714285717,
+        1251.888,
+        1540.6038857142858,
+        1334.5199999999998
+      ],
+      "text": "The second golf team to represent Rice was composed of Captain James Greenwood, Dan Smith, Malcom Baker, Robert Byrnes, James Branard, and H. J. Cohn."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.1405714285714,
+        1340.592,
+        1540.6038857142858,
+        1511.9279999999999
+      ],
+      "text": "The Rice mashie wielders won their first dual meet from A. & M. at the Bryan Country Club, taking five out of six matches. Smith and Baker, and Greenwood and Byrnes as teams won their matches. Smith, Baker, and Byrnes won their twosomes while Captain Greenwood dropped his to Brammer of A. & M"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.1405714285714,
+        1515.8880000000001,
+        1542.5355428571427,
+        1635.4800000000002
+      ],
+      "text": "The Blue and Grey did not fare so well in the dual meet with Texas at River Oaks Country Club and won only two of the six matches. Smith and Baker, and Captain Greenwood won their matches."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.1405714285714,
+        1647.888,
+        1544.6818285714285,
+        1775.9279999999999
+      ],
+      "text": "The Conference meet was held at Brookhollow Country Club of Dallas. Texas A. & M, tied for first with 342’s each while Rice came in with a 344. Texas defeated A. & M in the play off for the title."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.1405714285714,
+        1779.8880000000001,
+        1544.6818285714285,
+        1864.632
+      ],
+      "text": "Byrnes of Rice was the second individual star, closely pressing Jimmie Wilson of T.C.U. Byrnes was awarded a letter."
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.1109><x_0.7793><y_0.3578><class_Picture>\n\n<x_0.248><y_0.3688>_Left to Right:_ Illig, Talley, Sturgis, Baker, Smith, Greenwood, Cohn.<x_0.666><y_0.3805><class_Caption>\n\n<x_0.3984><y_0.4406>GOLF 1927<x_0.5459><y_0.4602><class_Section-header>\n\n<x_0.167><y_0.4742>The second golf team to represent Rice was composed of Captain James Greenwood, Dan Smith, Malcom Baker, Robert Byrnes, James Branard, and H. J. Cohn.<x_0.7803><y_0.5055><class_Text>\n\n<x_0.166><y_0.5078>The Rice mashie wielders won their first dual meet from A. & M. at the Bryan Country Club, taking five out of six matches. Smith and Baker, and Greenwood and Byrnes as teams won their matches. Smith, Baker, and Byrnes won their twosomes while Captain Greenwood dropped his to Brammer of A. & M<x_0.7803><y_0.5727><class_Text>\n\n<x_0.166><y_0.5742>The Blue and Grey did not fare so well in the dual meet with Texas at River Oaks Country Club and won only two of the six matches. Smith and Baker, and Captain Greenwood won their matches.<x_0.7812><y_0.6195><class_Text>\n\n<x_0.166><y_0.6242>The Conference meet was held at Brookhollow Country Club of Dallas. Texas A. & M, tied for first with 342’s each while Rice came in with a 344. Texas defeated A. & M in the play off for the title.<x_0.7822><y_0.6727><class_Text>\n\n<x_0.166><y_0.6742>Byrnes of Rice was the second individual star, closely pressing Jimmie Wilson of T.C.U. Byrnes was awarded a letter.<x_0.7822><y_0.7063><class_Text>",
+  "elapsed_sec": 7.510776042938232,
+  "image_size": [
+    1878,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 233,
+  "render_size": [
+    1878,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.71",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

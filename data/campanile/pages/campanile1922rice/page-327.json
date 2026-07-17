@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        171.94760439560437,
+        300.0,
+        1347.3045567765569,
+        427.44
+      ],
+      "text": "BURKHART'S"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        419.6580805860807,
+        500.64000000000004,
+        1095.8881758241757,
+        528.72
+      ],
+      "text": "\"WE TREAT YOUR CLOTHES WHITE\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        575.8912234432233,
+        613.2,
+        935.7540805860806,
+        635.52
+      ],
+      "text": "THE DAYLIGHT PLANT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.68436630036626,
+        804.48,
+        1354.911413919414,
+        1623.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        170.19217582417582,
+        1785.1200000000001,
+        1343.4036043956046,
+        1865.52
+      ],
+      "text": "LAUNDRY & DYE WORKS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        490.070271062271,
+        1948.08,
+        1017.6740805860805,
+        1976.16
+      ],
+      "text": "SHIP TO US BY PARCEL POST"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        166.2912234432235,
+        2064.48,
+        518.7422710622711,
+        2094.48
+      ],
+      "text": "AGENTS SOLICITED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1023.5255091575091,
+        2070.0,
+        1341.4531282051282,
+        2103.84
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.125>BURKHART'S<x_0.7803><y_0.1781><class_Title>\n\n<x_0.3047><y_0.2086>\"WE TREAT YOUR CLOTHES WHITE\"<x_0.6514><y_0.2203><class_Text>\n\n<x_0.3848><y_0.2555>THE DAYLIGHT PLANT<x_0.5693><y_0.2648><class_Text>\n\n<x_0.1709><y_0.3352><x_0.7842><y_0.6766><class_Picture>\n\n<x_0.1768><y_0.7438>LAUNDRY & DYE WORKS<x_0.7783><y_0.7773><class_Section-header>\n\n<x_0.3408><y_0.8117>SHIP TO US BY PARCEL POST<x_0.6113><y_0.8234><class_Text>\n\n<x_0.1748><y_0.8602>AGENTS SOLICITED<x_0.3555><y_0.8727><class_Text>\n\n<x_0.6143><y_0.8625>HOUSTON, TEXAS<x_0.7773><y_0.8766><class_Text>",
+  "elapsed_sec": 1.4847153425216675,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 327,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

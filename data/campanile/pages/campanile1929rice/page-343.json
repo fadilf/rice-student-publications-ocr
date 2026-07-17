@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        206.61265970772448,
+        316.8,
+        1380.4401781489212,
+        494.88
+      ],
+      "text": "The reason why Most Cities in Texas are Called \"Smokeless\" is Because the Dominating Fuel Used is:"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        503.97189144050094,
+        588.72,
+        1081.3248879610298,
+        763.2
+      ],
+      "text": "Natural Gas<br> NATURE’S GIFT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.8566012526096,
+        920.64,
+        1382.39135421016,
+        1072.56
+      ],
+      "text": "Natural Gas is Clean, Safe, Low in Cost. You do not order it months in advance. You pay for gas after you have used it. It does not require storage space on one's premises."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        422.0224968684761,
+        1243.2,
+        1168.9326931106473,
+        1336.8000000000002
+      ],
+      "text": "The leading Distributor of Natural Gas in South Texas is:"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.56383576896312,
+        1539.36,
+        1368.928239387613,
+        1884.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        240.95335838552538,
+        1901.28,
+        1340.4410688935282,
+        1995.1200000000001
+      ],
+      "text": "(Serving Houston through the Houston Gas & fuel CO.) Esperson Building Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1738><y_0.132>The reason why Most Cities in Texas are Called \"Smokeless\" is Because the Dominating Fuel Used is:<x_0.7754><y_0.2062><class_Text>\n\n<x_0.3262><y_0.2453>Natural Gas<br> NATURE’S GIFT<x_0.6221><y_0.318><class_Section-header>\n\n<x_0.1729><y_0.3836>Natural Gas is Clean, Safe, Low in Cost. You do not order it months in advance. You pay for gas after you have used it. It does not require storage space on one's premises.<x_0.7764><y_0.4469><class_Text>\n\n<x_0.2842><y_0.518>The leading Distributor of Natural Gas in South Texas is:<x_0.667><y_0.557><class_Text>\n\n<x_0.1748><y_0.6414><x_0.7695><y_0.7852><class_Picture>\n\n<x_0.1914><y_0.7922>(Serving Houston through the Houston Gas & fuel CO.) Esperson Building Houston, Texas<x_0.7549><y_0.8313><class_Page-footer>",
+  "elapsed_sec": 2.043832302093506,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 343,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

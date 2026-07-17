@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.08174663072782,
+        277.44,
+        1367.3229541778976,
+        328.08
+      ],
+      "text": "# NEEDA LAUNDRY AND CLEANING CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        565.2458005390836,
+        431.28,
+        999.5498005390837,
+        468.72
+      ],
+      "text": "Cleaners and Pressers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        448.96314824797844,
+        584.88,
+        1115.8324528301887,
+        658.08
+      ],
+      "text": "\"There is a Difference\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        603.2912991913747,
+        781.92,
+        967.1623504043125,
+        825.12
+      ],
+      "text": "Phone Preston 3115"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.13069541778975,
+        944.88,
+        666.1151482479785,
+        997.44
+      ],
+      "text": "712-720 Smith Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1045.2043989218328,
+        948.7199999999999,
+        1371.0299514824799,
+        993.84
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        307.9021455525607,
+        1338.7199999999998,
+        1264.307450134771,
+        1417.44
+      ],
+      "text": "Bonds for Investment"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        393.7483989218329,
+        1573.1999999999998,
+        1171.0472021563344,
+        1608.72
+      ],
+      "text": "GOVERNMENT Railroad"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        397.45539622641496,
+        1670.64,
+        1172.9982533692723,
+        1708.08
+      ],
+      "text": "MUNICIPAL INDUSTRIAL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        445.06104582210247,
+        1865.52,
+        1121.490501347709,
+        1925.52
+      ],
+      "text": "NEUHAUS & CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        670.0172506738545,
+        2019.3600000000001,
+        892.8272991913749,
+        2051.28
+      ],
+      "text": "HOUSTON"
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.1156># NEEDA LAUNDRY AND CLEANING CO.<x_0.7549><y_0.1367><class_Caption>\n\n<x_0.3438><y_0.1797>Cleaners and Pressers<x_0.5664><y_0.1953><class_Caption>\n\n<x_0.2842><y_0.2437>\"There is a Difference\"<x_0.626><y_0.2742><class_Caption>\n\n<x_0.3633><y_0.3258>Phone Preston 3115<x_0.5498><y_0.3438><class_Caption>\n\n<x_0.1582><y_0.3937>712-720 Smith Street<x_0.3955><y_0.4156><class_Caption>\n\n<x_0.5898><y_0.3953>Houston, Texas<x_0.7568><y_0.4141><class_Caption>\n\n<x_0.2119><y_0.5578>Bonds for Investment<x_0.7021><y_0.5906><class_Caption>\n\n<x_0.2559><y_0.6555>GOVERNMENT Railroad<x_0.6543><y_0.6703><class_Caption>\n\n<x_0.2578><y_0.6961>MUNICIPAL INDUSTRIAL<x_0.6553><y_0.7117><class_Caption>\n\n<x_0.2822><y_0.7773>NEUHAUS & CO.<x_0.6289><y_0.8023><class_Caption>\n\n<x_0.3975><y_0.8414>HOUSTON<x_0.5117><y_0.8547><class_Caption>",
+  "elapsed_sec": 1.4471282958984375,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 359,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

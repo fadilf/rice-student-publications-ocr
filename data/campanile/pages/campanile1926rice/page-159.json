@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        636.3503191011235,
+        120.0,
+        882.0871280898875,
+        151.92
+      ],
+      "text": "# DORM LIFE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.0907415730337,
+        191.27999999999997,
+        1426.8037213483146,
+        759.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        137.46559101123597,
+        787.44,
+        1384.872440449438,
+        836.16
+      ],
+      "text": "**After dinner, a Bull Pen gathers to discuss the future of the race and to consider plans for its salvation**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        95.53431011235956,
+        961.92,
+        598.3196224719101,
+        1655.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        145.07173033707863,
+        1674.48,
+        535.5202157303371,
+        1726.8000000000002
+      ],
+      "text": "The unwelcome alarm clock begins the morning bath rush"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        904.9055460674158,
+        963.84,
+        1436.3601528089887,
+        1451.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        962.0491056179775,
+        1477.44,
+        1392.4785797752809,
+        1530.0
+      ],
+      "text": "Almost the last stage in the business of dressing for a date"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        97.48460224719099,
+        1854.48,
+        687.8380314606742,
+        2158.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        148.77728539325844,
+        2193.84,
+        653.5128898876403,
+        2248.08
+      ],
+      "text": "Somebody got a haircut! Posed by a gang getting \"rinctums\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        903.1502831460675,
+        1657.44,
+        1434.409860674157,
+        2150.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.3932584269663,
+        2171.2799999999997,
+        1388.7730247191012,
+        2220.0
+      ],
+      "text": "Constantly the halls are filled with some sort of musical efforts"
+    }
+  ],
+  "raw_text": "<x_0.3984><y_0.05># DORM LIFE<x_0.5244><y_0.0633><class_Title>\n\n<x_0.126><y_0.0797><x_0.8037><y_0.3164><class_Picture>\n\n<x_0.1426><y_0.3281>**After dinner, a Bull Pen gathers to discuss the future of the race and to consider plans for its salvation**<x_0.7822><y_0.3484><class_Text>\n\n<x_0.1211><y_0.4008><x_0.3789><y_0.6898><class_Picture>\n\n<x_0.1465><y_0.6977>The unwelcome alarm clock begins the morning bath rush<x_0.3467><y_0.7195><class_Caption>\n\n<x_0.5361><y_0.4016><x_0.8086><y_0.6047><class_Picture>\n\n<x_0.5654><y_0.6156>Almost the last stage in the business of dressing for a date<x_0.7861><y_0.6375><class_Caption>\n\n<x_0.1221><y_0.7727><x_0.4248><y_0.8992><class_Picture>\n\n<x_0.1484><y_0.9141>Somebody got a haircut! Posed by a gang getting \"rinctums\"<x_0.4072><y_0.9367><class_Caption>\n\n<x_0.5352><y_0.6906><x_0.8076><y_0.8961><class_Picture>\n\n<x_0.5625><y_0.9047>Constantly the halls are filled with some sort of musical efforts<x_0.7842><y_0.925><class_Caption>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 159,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

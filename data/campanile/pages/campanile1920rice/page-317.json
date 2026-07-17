@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        63.10860874635567,
+        148.07999999999998,
+        1480.1438413994167,
+        318.72
+      ],
+      "text": "OFFICERS and DIRECTORS OF\nMACK MANUFACTURING CO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        61.15838134110788,
+        301.92,
+        1520.1235032069972,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        82.22083731778424,
+        2120.6400000000003,
+        1495.35561516035,
+        2201.28
+      ],
+      "text": "Under the leadership of Mr. J. O. Mack, these representative business men of Houston originally backed their faith with their money and started the Mack Manufacturing Co. on the road to success. Since then these officers and directors of the Company have been instrumental in inducing some five hundred of their friends to join them as shareholders. We believe the co-operation existing today among the stockholders, directors and officers of this company is without parallel in this section of the country."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.71593702623906,
+        2204.88,
+        1285.9011918367346,
+        2233.2
+      ],
+      "text": "THIS STOCK IS NOW SELLING FOR $150.00 PER SHARE, SUBJECT TO A RAISE WITHOUT NOTICE Write us for further Information"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        318.3933760932945,
+        2238.72,
+        668.8492408163265,
+        2298.72
+      ],
+      "text": "OFFICE 407 Fannin Street; Phone Preston 4941"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        857.2412081632654,
+        2240.64,
+        1224.8590740524783,
+        2302.56
+      ],
+      "text": "PLANT Mack Street, Houston, Texas; Phone Preston 364"
+    }
+  ],
+  "raw_text": "<x_0.1201><y_0.0617>OFFICERS and DIRECTORS OF\nMACK MANUFACTURING CO.<x_0.8467><y_0.1328><class_Caption>\n\n<x_0.1191><y_0.1258><x_0.8672><y_0.8758><class_Picture>\n\n<x_0.1299><y_0.8836>Under the leadership of Mr. J. O. Mack, these representative business men of Houston originally backed their faith with their money and started the Mack Manufacturing Co. on the road to success. Since then these officers and directors of the Company have been instrumental in inducing some five hundred of their friends to join them as shareholders. We believe the co-operation existing today among the stockholders, directors and officers of this company is without parallel in this section of the country.<x_0.8545><y_0.9172><class_Text>\n\n<x_0.1963><y_0.9187>THIS STOCK IS NOW SELLING FOR $150.00 PER SHARE, SUBJECT TO A RAISE WITHOUT NOTICE Write us for further Information<x_0.7471><y_0.9305><class_Text>\n\n<x_0.251><y_0.9328>OFFICE 407 Fannin Street; Phone Preston 4941<x_0.4307><y_0.9578><class_Caption>\n\n<x_0.5273><y_0.9336>PLANT Mack Street, Houston, Texas; Phone Preston 364<x_0.7158><y_0.9594><class_Caption>",
+  "elapsed_sec": 1.3649353086948395,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 317,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

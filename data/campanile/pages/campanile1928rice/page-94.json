@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.33965714285716,
+        254.88,
+        1461.192,
+        1601.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        291.4580571428572,
+        1672.56,
+        735.4731428571429,
+        1995.1200000000001
+      ],
+      "text": "McAfee McLaughlin Massin Mecom Mills Moore, T. Moreland"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.8499428571429,
+        1674.48,
+        983.0369142857144,
+        1993.2
+      ],
+      "text": "Morrison Navarro Nelson, A. Nelson, D. Nisbett Norvell"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1042.1478857142858,
+        1674.48,
+        1190.8032,
+        1996.8
+      ],
+      "text": "Oliver Olivier Owen Parish Penfield Reed, V. Rieger"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1247.7682285714286,
+        1670.64,
+        1447.9261714285713,
+        1995.1200000000001
+      ],
+      "text": "RIley Rolloson Sakowitz, A. Sandler Ford Sandlin Schirmer"
+    }
+  ],
+  "raw_text": "<x_0.2021><y_0.1062><x_0.8115><y_0.6672><class_Picture>\n\n<x_0.2119><y_0.6969>McAfee McLaughlin Massin Mecom Mills Moore, T. Moreland<x_0.4395><y_0.8313><class_Text>\n\n<x_0.4766><y_0.6977>Morrison Navarro Nelson, A. Nelson, D. Nisbett Norvell<x_0.5664><y_0.8305><class_Text>\n\n<x_0.5967><y_0.6977>Oliver Olivier Owen Parish Penfield Reed, V. Rieger<x_0.6729><y_0.832><class_Text>\n\n<x_0.7021><y_0.6961>RIley Rolloson Sakowitz, A. Sandler Ford Sandlin Schirmer<x_0.8047><y_0.8313><class_Text>",
+  "elapsed_sec": 1.1786860823631287,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 94,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

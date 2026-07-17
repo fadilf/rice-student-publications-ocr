@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        319.18993183978273,
+        268.08,
+        759.3209819416156,
+        682.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        498.285811269518,
+        684.48,
+        595.4423994568907,
+        701.2800000000001
+      ],
+      "text": "HERTING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1083.1762758995246,
+        266.15999999999997,
+        1494.6285740665312,
+        680.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1224.2289129667345,
+        703.1999999999999,
+        1349.8691595383573,
+        720.0
+      ],
+      "text": "SCHROEDER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        563.0568700610999,
+        813.84,
+        1243.1529873727088,
+        847.44
+      ],
+      "text": "_Texas Christian University, Non-Conference Teams_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.4831543788187,
+        870.0,
+        1496.5795095723015,
+        1138.08
+      ],
+      "text": "In the only game of the season with the T.C.U. Horned Frogs, the Owls came out behind in a fast and interesting contest. To all appearances the teams were evenly matched. When the game reached the half-way mark, the score stood 13 to 13, but the presence of the two jinx-like figures had no effect on the Christians, and they came back after the half to play a cautious game that ended in their favor. Once obtaining the lead, the T. C. U. players skillfully stalled off any further Rice scoring and gave the Owls but few chances at the basket."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.5322188730482,
+        1147.44,
+        1496.5795095723015,
+        1342.56
+      ],
+      "text": "Several non-conference teams were included on the Rice schedule, and these teams proved to be the bright spots of the season. An even break resulted from the two preseason games with the Sam Houston Normal Bearkats; the Fort Worth Y.M.C.A. left with the little end of the score in their game; the Houston Triangles, a group of former university stars, managed to split a two game series with the Owls."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.2389963340122,
+        1453.2,
+        1492.8727321113372,
+        2045.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        763.0277594025798,
+        2070.0,
+        1047.08396904277,
+        2086.8
+      ],
+      "text": "HERTING AND SCHROEDER"
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.1117><x_0.4463><y_0.2844><class_Picture>\n\n<x_0.3125><y_0.2852>HERTING<x_0.3623><y_0.2922><class_Caption>\n\n<x_0.6123><y_0.1109><x_0.8232><y_0.2836><class_Picture>\n\n<x_0.6846><y_0.293>SCHROEDER<x_0.749><y_0.3><class_Caption>\n\n<x_0.3457><y_0.3391>_Texas Christian University, Non-Conference Teams_<x_0.6943><y_0.3531><class_Section-header>\n\n<x_0.2188><y_0.3625>In the only game of the season with the T.C.U. Horned Frogs, the Owls came out behind in a fast and interesting contest. To all appearances the teams were evenly matched. When the game reached the half-way mark, the score stood 13 to 13, but the presence of the two jinx-like figures had no effect on the Christians, and they came back after the half to play a cautious game that ended in their favor. Once obtaining the lead, the T. C. U. players skillfully stalled off any further Rice scoring and gave the Owls but few chances at the basket.<x_0.8242><y_0.4742><class_Text>\n\n<x_0.2178><y_0.4781>Several non-conference teams were included on the Rice schedule, and these teams proved to be the bright spots of the season. An even break resulted from the two preseason games with the Sam Houston Normal Bearkats; the Fort Worth Y.M.C.A. left with the little end of the score in their game; the Houston Triangles, a group of former university stars, managed to split a two game series with the Owls.<x_0.8242><y_0.5594><class_Text>\n\n<x_0.2197><y_0.6055><x_0.8223><y_0.8523><class_Picture>\n\n<x_0.4482><y_0.8625>HERTING AND SCHROEDER<x_0.5938><y_0.8695><class_Caption>",
+  "elapsed_sec": 1.5665058493614197,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 250,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

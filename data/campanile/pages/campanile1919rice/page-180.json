@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        708.9147794661191,
+        550.5206000000001,
+        1127.922963449692,
+        601.6248
+      ],
+      "text": "# LES HIBUX"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        812.6335737166326,
+        635.775,
+        1018.2998735112935,
+        667.9875999999999
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.8324960985626,
+        684.9416,
+        876.2031572895279,
+        713.279
+      ],
+      "text": "_President:_ GEORGIA COMFORT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        482.18982505133476,
+        724.6624,
+        1147.2103293634495,
+        754.9373999999999
+      ],
+      "text": "_Vice-President:_ MARGARET ATKINSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        668.5687589322381,
+        766.3208000000001,
+        1058.6458940451746,
+        796.5958
+      ],
+      "text": "_Secretary:_ MAY SPEER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        904.9373963039013,
+        806.0416,
+        1402.669522792608,
+        840.1918
+      ],
+      "text": "_Treasurer:_ J. L. C. McFADDIN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        810.8622850102669,
+        877.975,
+        1020.2679720739219,
+        908.25
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        391.85410102669397,
+        932.9544,
+        901.1980090349075,
+        1623.4666
+      ],
+      "text": "MARGARET ATKINS ON J. L. BONNER MAUDE CAMPBELL GEORGIA COMTORT HENRY DROUILHET GEORGE MARSHALL DUKES OLIVE ERKEL ELLAMARYE FAILOR G. C. GAINES INEZ GOODMAN JULIAR HOLLARD KATHERINE HURT MARGUERITE JOHN BERYL KNICKERBOCKER LUCIUS LAMAR ANNA BETH LOCKETT MALCOLM LOVETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        949.2196139630391,
+        936.5874,
+        1366.2596993839836,
+        1630.9748
+      ],
+      "text": "DENOAILLES McCARTY J. L. C, McFADDIN E. B, MIDDLETON MAURINE MILLS RENEE MOECHEL LILLIAN NICHOLSON FRANCES PATTON CHARLES O. POLLARD MILDRED PORTER HELEN REDFIELD ST. CLAIR SHERWOOD ELIZABETH SNODDY RUBY SOUTH MAY SPEER THELMA THOMAS PENDER TURNBULL DOROTHY WILSON WILLET WILSON"
+    }
+  ],
+  "raw_text": "<x_0.4209><y_0.2273># LES HIBUX<x_0.6338><y_0.2484><class_Title>\n\n<x_0.4736><y_0.2625>OFFICERS<x_0.5781><y_0.2758><class_Section-header>\n\n<x_0.2354><y_0.2828>_President:_ GEORGIA COMFORT<x_0.5059><y_0.2945><class_Text>\n\n<x_0.3057><y_0.2992>_Vice-President:_ MARGARET ATKINSON<x_0.6436><y_0.3117><class_Text>\n\n<x_0.4004><y_0.3164>_Secretary:_ MAY SPEER<x_0.5986><y_0.3289><class_Text>\n\n<x_0.5205><y_0.3328>_Treasurer:_ J. L. C. McFADDIN<x_0.7734><y_0.3469><class_Text>\n\n<x_0.4727><y_0.3625>MEMBERS<x_0.5791><y_0.375><class_Section-header>\n\n<x_0.2598><y_0.3852>MARGARET ATKINS ON J. L. BONNER MAUDE CAMPBELL GEORGIA COMTORT HENRY DROUILHET GEORGE MARSHALL DUKES OLIVE ERKEL ELLAMARYE FAILOR G. C. GAINES INEZ GOODMAN JULIAR HOLLARD KATHERINE HURT MARGUERITE JOHN BERYL KNICKERBOCKER LUCIUS LAMAR ANNA BETH LOCKETT MALCOLM LOVETT<x_0.5186><y_0.6703><class_Text>\n\n<x_0.543><y_0.3867>DENOAILLES McCARTY J. L. C, McFADDIN E. B, MIDDLETON MAURINE MILLS RENEE MOECHEL LILLIAN NICHOLSON FRANCES PATTON CHARLES O. POLLARD MILDRED PORTER HELEN REDFIELD ST. CLAIR SHERWOOD ELIZABETH SNODDY RUBY SOUTH MAY SPEER THELMA THOMAS PENDER TURNBULL DOROTHY WILSON WILLET WILSON<x_0.7549><y_0.6734><class_Text>",
+  "elapsed_sec": 7.034405469894409,
+  "image_size": [
+    1728,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.67",
+  "page": 180,
+  "render_size": [
+    1728,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.67",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

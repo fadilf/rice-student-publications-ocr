@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        109.14227106227105,
+        363.84000000000003,
+        1450.0946520146517,
+        960.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        162.5853186813187,
+        1216.8,
+        705.4028424908424,
+        1364.8799999999999
+      ],
+      "text": "# Everything Electrical"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        217.78379487179484,
+        1438.08,
+        648.2538901098901,
+        1561.92
+      ],
+      "text": "**Barden Electric and Contracting Co.**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        293.85236630036627,
+        1595.52,
+        573.9407472527472,
+        1661.2800000000002
+      ],
+      "text": "111 MAIN STREET Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        861.4409377289377,
+        1214.8799999999999,
+        1408.159413919414,
+        1291.92
+      ],
+      "text": "Thos. Goggan & Bro."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1069.166652014652,
+        1336.8000000000002,
+        1202.5792234432233,
+        1368.72
+      ],
+      "text": "Pianos"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1044.3956043956043,
+        1402.5600000000002,
+        1225.399794871795,
+        1434.48
+      ],
+      "text": "Victrolas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        924.4413186813186,
+        1468.0800000000002,
+        1347.3045567765569,
+        1500.0
+      ],
+      "text": "Musical Instruments"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1006.3613186813186,
+        1533.84,
+        1263.4340805860804,
+        1565.52
+      ],
+      "text": "of All Kinds"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        977.6893186813186,
+        1597.4399999999998,
+        1295.8119853479855,
+        1627.44
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1071.1171282051282,
+        1642.56,
+        1196.727794871795,
+        1664.8799999999999
+      ],
+      "text": "Est. 1866"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        364.4596043956043,
+        1846.8,
+        1183.4645567765567,
+        1929.36
+      ],
+      "text": "Dissen & Schneider"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.37960439560453,
+        1987.4399999999998,
+        1114.807794871795,
+        2019.3600000000001
+      ],
+      "text": "Distributors Fruits and Produce"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        623.4828424908426,
+        2086.8,
+        933.9986520146522,
+        2126.16
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1455><y_0.1516><x_0.833><y_0.4><class_Picture>\n\n<x_0.1729><y_0.507># Everything Electrical<x_0.4512><y_0.5687><class_Caption>\n\n<x_0.2012><y_0.5992>**Barden Electric and Contracting Co.**<x_0.4219><y_0.6508><class_Caption>\n\n<x_0.2402><y_0.6648>111 MAIN STREET Houston, Texas<x_0.3838><y_0.6922><class_Caption>\n\n<x_0.5312><y_0.5062>Thos. Goggan & Bro.<x_0.8115><y_0.5383><class_Caption>\n\n<x_0.6377><y_0.557>Pianos<x_0.7061><y_0.5703><class_Caption>\n\n<x_0.625><y_0.5844>Victrolas<x_0.7178><y_0.5977><class_Caption>\n\n<x_0.5635><y_0.6117>Musical Instruments<x_0.7803><y_0.625><class_Caption>\n\n<x_0.6055><y_0.6391>of All Kinds<x_0.7373><y_0.6523><class_Caption>\n\n<x_0.5908><y_0.6656>HOUSTON, TEXAS<x_0.7539><y_0.6781><class_Caption>\n\n<x_0.6387><y_0.6844>Est. 1866<x_0.7031><y_0.6937><class_Caption>\n\n<x_0.2764><y_0.7695>Dissen & Schneider<x_0.6963><y_0.8039><class_Caption>\n\n<x_0.3184><y_0.8281>Distributors Fruits and Produce<x_0.6611><y_0.8414><class_Caption>\n\n<x_0.4092><y_0.8695>Houston, Texas<x_0.5684><y_0.8859><class_Caption>",
+  "elapsed_sec": 2.2089417576789856,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 361,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

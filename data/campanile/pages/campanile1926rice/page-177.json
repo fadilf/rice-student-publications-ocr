@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        211.7717213483146,
+        86.16,
+        1314.4668943820222,
+        157.44000000000003
+      ],
+      "text": "# Rice Inshibute can"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        179.39687191011234,
+        198.72,
+        1348.7920359550562,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.44657977528087,
+        939.36,
+        744.981591011236,
+        1016.16
+      ],
+      "text": "was made spectacular by the bril- liant robes and turbans of the guests."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        177.44657977528087,
+        1020.0,
+        746.9318831460673,
+        1291.92
+      ],
+      "text": "Mr. Arrants was general chair- man; Claude E. Hooten, chairman of decorations; J. I. Campbell, finance; C. A. Johnson, refreshments; Oliver C. Winston, bids and invitations; Eugene Werlin, programs; and Sol Slaughter, music. Lee's Owls played."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        784.962579775281,
+        937.44,
+        1352.497591011236,
+        1293.8400000000001
+      ],
+      "text": "Patrons: James A. Baker, Sr., John Bute, W. T. Carter, Don L. Cave, E. L. Crain, Robt. J. Cum- mins, John W. Dehnert, A. B. Ellis, Joseph Finger, Alfred C. Finn, Don Hall, L.W. Macatee, C. H. Neb- lett, E.A.Peden, The Texas Blue Print Company."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.15213483146067,
+        1336.8000000000002,
+        1350.5472988764045,
+        2002.5600000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.0359># Rice Inshibute can<x_0.7461><y_0.0656><class_Title>\n\n<x_0.1641><y_0.0828><x_0.7637><y_0.3617><class_Picture>\n\n<x_0.1631><y_0.3914>was made spectacular by the bril- liant robes and turbans of the guests.<x_0.4541><y_0.4234><class_Text>\n\n<x_0.1631><y_0.425>Mr. Arrants was general chair- man; Claude E. Hooten, chairman of decorations; J. I. Campbell, finance; C. A. Johnson, refreshments; Oliver C. Winston, bids and invitations; Eugene Werlin, programs; and Sol Slaughter, music. Lee's Owls played.<x_0.4551><y_0.5383><class_Text>\n\n<x_0.4746><y_0.3906>Patrons: James A. Baker, Sr., John Bute, W. T. Carter, Don L. Cave, E. L. Crain, Robt. J. Cum- mins, John W. Dehnert, A. B. Ellis, Joseph Finger, Alfred C. Finn, Don Hall, L.W. Macatee, C. H. Neb- lett, E.A.Peden, The Texas Blue Print Company.<x_0.7656><y_0.5391><class_Text>\n\n<x_0.165><y_0.557><x_0.7646><y_0.8344><class_Picture>",
+  "elapsed_sec": 2.531225770711899,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 177,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        488.1355601337793,
+        1456.8,
+        1426.8906766555185,
+        1516.8
+      ],
+      "text": "SENIORS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        132.05603317725752,
+        1807.44,
+        265.2445966555184,
+        1983.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        120.55072535117057,
+        2060.64,
+        1411.6802696989967,
+        2133.84
+      ],
+      "text": "CSAIPANTILE DRAO"
+    }
+  ],
+  "raw_text": "<x_0.3008><y_0.607>SENIORS<x_0.7822><y_0.632><class_Title>\n\n<x_0.1182><y_0.7531><x_0.1865><y_0.8266><class_Picture>\n\n<x_0.1123><y_0.8586>CSAIPANTILE DRAO<x_0.7744><y_0.8891><class_Text>",
+  "elapsed_sec": 3.424343019723892,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 47,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        239.9554285714286,
+        172.56,
+        874.3741714285716,
+        427.44
+      ],
+      "text": "NEAR EVERY GREAT UNIVERSITY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        676.3621714285714,
+        470.64,
+        1156.4681142857144,
+        703.1999999999999
+      ],
+      "text": "It is more than mere coincidence that within the shadow of almost every great university there is an envied printing establishment which has built its reputation on true quality and sincere service."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        676.3621714285714,
+        721.9200000000001,
+        1154.5172571428573,
+        836.16
+      ],
+      "text": "Oxford, Harvard, Princeton-one after another you will find a worthy printer near at hand."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        674.4113142857143,
+        855.12,
+        1158.2238857142856,
+        1286.16
+      ],
+      "text": "Rice Institute is no exception! Scarcely had Rice taken her deserved place among educational leaders before it became apparent to quality-minded folk that here too-in the shadow of a great university-there had gathered together in one organization a group of men whose chief desire was to do good printing exceptionally well."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        674.4113142857143,
+        1306.8,
+        1156.4681142857144,
+        1573.1999999999998
+      ],
+      "text": "And so, from the very beginning, Rice Institute and her students have automatically turned to this establishment-knowing that the quality of the printing would in all ways measure up to the ideals of their institution."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        678.3130285714286,
+        1638.7199999999998,
+        1160.1747428571427,
+        1873.1999999999998
+      ],
+      "text": "For many years the _Campanile_, the _Owl_ and the \"_R_\" _Book_-in addition to countless programs, announcements, et cetera-have been printed in the type shop of The Rein Company."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1209.726514285714,
+        1972.56,
+        1497.477942857143,
+        2006.1599999999999
+      ],
+      "text": "Advertising . Printing"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1217.3348571428571,
+        1728.72,
+        1491.6253714285715,
+        1974.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.0719>NEAR EVERY GREAT UNIVERSITY<x_0.5107><y_0.1781><class_Title>\n\n<x_0.4092><y_0.1961>It is more than mere coincidence that within the shadow of almost every great university there is an envied printing establishment which has built its reputation on true quality and sincere service.<x_0.6553><y_0.293><class_Text>\n\n<x_0.4092><y_0.3008>Oxford, Harvard, Princeton-one after another you will find a worthy printer near at hand.<x_0.6543><y_0.3484><class_Text>\n\n<x_0.4082><y_0.3563>Rice Institute is no exception! Scarcely had Rice taken her deserved place among educational leaders before it became apparent to quality-minded folk that here too-in the shadow of a great university-there had gathered together in one organization a group of men whose chief desire was to do good printing exceptionally well.<x_0.6562><y_0.5359><class_Text>\n\n<x_0.4082><y_0.5445>And so, from the very beginning, Rice Institute and her students have automatically turned to this establishment-knowing that the quality of the printing would in all ways measure up to the ideals of their institution.<x_0.6553><y_0.6555><class_Text>\n\n<x_0.4102><y_0.6828>For many years the _Campanile_, the _Owl_ and the \"_R_\" _Book_-in addition to countless programs, announcements, et cetera-have been printed in the type shop of The Rein Company.<x_0.6572><y_0.7805><class_Text>\n\n<x_0.6826><y_0.8219>Advertising . Printing<x_0.8301><y_0.8359><class_Caption>\n\n<x_0.6865><y_0.7203><x_0.8271><y_0.8227><class_Picture>",
+  "elapsed_sec": 1.5551307499408722,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 350,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        485.9179102040816,
+        742.5600000000001,
+        1242.021075218659,
+        798.7199999999999
+      ],
+      "text": "THE THRESHER STAFF"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        689.7166740524781,
+        883.1999999999999,
+        1032.5666518950438,
+        916.8000000000001
+      ],
+      "text": "EDITORS-IN-CHIEF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        546.9600279883382,
+        961.92,
+        684.0610145772595,
+        984.48
+      ],
+      "text": "Paul BoB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        939.1507591836735,
+        963.84,
+        1127.7377492711373,
+        982.56
+      ],
+      "text": "Lucius Lamar"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        662.9985586005831,
+        1046.16,
+        1061.0399720116618,
+        1081.9199999999998
+      ],
+      "text": "BUSINESS MANAGER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        729.6963358600582,
+        1121.28,
+        992.5869900874636,
+        1141.92
+      ],
+      "text": "CALDWELL MCFADDIN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        621.0686693877551,
+        1207.44,
+        1099.264429154519,
+        1239.36
+      ],
+      "text": "EDITORIAL ASSOCIATES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        466.8056816326531,
+        1278.72,
+        1238.315643148688,
+        1571.28
+      ],
+      "text": "James L. Autry Managing Editor HILL C. GRESHAM Managing Editor HFLEN SOUTH Associate Editor Robert W'inSBOROUGH Athletic Editor Louise Moore Society Editor Edgar A. Cain Exchange Editor B. F. Payne Exchange Editor A. B. Cain Circulation Manager E. O. Arnold Asst. Circulation Manager"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        744.9081096209911,
+        1629.36,
+        979.1304209912537,
+        1664.8799999999999
+      ],
+      "text": "REPORTERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        522.192139941691,
+        1704.48,
+        773.5764524781341,
+        1796.1599999999999
+      ],
+      "text": "Louise FoREMAN ROSALEE HEMPHILL J. FRANK JUNGMAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        914.3828711370261,
+        1702.5600000000002,
+        1139.244090962099,
+        1792.56
+      ],
+      "text": "W. M. DARLING LOUIS EHRENFELD W. A. McELROY"
+    }
+  ],
+  "raw_text": "<x_0.3369><y_0.3094>THE THRESHER STAFF<x_0.7246><y_0.3328><class_Section-header>\n\n<x_0.4414><y_0.368>EDITORS-IN-CHIEF<x_0.6172><y_0.382><class_Section-header>\n\n<x_0.3682><y_0.4008>Paul BoB<x_0.4385><y_0.4102><class_Text>\n\n<x_0.5693><y_0.4016>Lucius Lamar<x_0.666><y_0.4094><class_Text>\n\n<x_0.4277><y_0.4359>BUSINESS MANAGER<x_0.6318><y_0.4508><class_Section-header>\n\n<x_0.4619><y_0.4672>CALDWELL MCFADDIN<x_0.5967><y_0.4758><class_Text>\n\n<x_0.4062><y_0.5031>EDITORIAL ASSOCIATES<x_0.6514><y_0.5164><class_Section-header>\n\n<x_0.3271><y_0.5328>James L. Autry Managing Editor HILL C. GRESHAM Managing Editor HFLEN SOUTH Associate Editor Robert W'inSBOROUGH Athletic Editor Louise Moore Society Editor Edgar A. Cain Exchange Editor B. F. Payne Exchange Editor A. B. Cain Circulation Manager E. O. Arnold Asst. Circulation Manager<x_0.7227><y_0.6547><class_Text>\n\n<x_0.4697><y_0.6789>REPORTERS<x_0.5898><y_0.6937><class_Section-header>\n\n<x_0.3555><y_0.7102>Louise FoREMAN ROSALEE HEMPHILL J. FRANK JUNGMAN<x_0.4844><y_0.7484><class_Text>\n\n<x_0.5566><y_0.7094>W. M. DARLING LOUIS EHRENFELD W. A. McELROY<x_0.6719><y_0.7469><class_Text>",
+  "elapsed_sec": 2.076254040002823,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 198,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        726.1717566197183,
+        139.876,
+        1223.7535752112676,
+        198.44
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        866.454807887324,
+        805.376,
+        1073.8297532394365,
+        843.1279999999999
+      ],
+      "text": "VETERANS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        505.22103211267597,
+        879.186,
+        1440.9660416901409,
+        1355.684
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        647.2748371830986,
+        1372.624,
+        1264.087411830986,
+        1404.81
+      ],
+      "text": "Hale, Nash, Heflin, Chambers, Ray, Morgan, Smith"
+    }
+  ],
+  "raw_text": "<x_0.4424><y_0.0578># Campanile<x_0.6953><y_0.082><class_Title>\n\n<x_0.5137><y_0.3328>VETERANS<x_0.6191><y_0.3484><class_Text>\n\n<x_0.3301><y_0.3633><x_0.8057><y_0.5602><class_Picture>\n\n<x_0.4023><y_0.5672>Hale, Nash, Heflin, Chambers, Ray, Morgan, Smith<x_0.7158><y_0.5805><class_Caption>",
+  "elapsed_sec": 1.560591697692871,
+  "image_size": [
+    1679,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.58",
+  "page": 250,
+  "render_size": [
+    1679,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.58",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

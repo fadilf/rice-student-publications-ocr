@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        636.3695999999999,
+        103.19999999999999,
+        1537.4705142857142,
+        125.52
+      ],
+      "text": "JUDGIN' LIFE 21"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        796.3398857142857,
+        254.88,
+        1276.4458285714286,
+        536.16
+      ],
+      "text": "MORE MUSH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        62.81760000000001,
+        176.16000000000003,
+        1503.1354285714285,
+        2139.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3887><y_0.043>JUDGIN' LIFE 21<x_0.8506><y_0.0523><class_Page-header>\n\n<x_0.4707><y_0.1062>MORE MUSH<x_0.7168><y_0.2234><class_Caption>\n\n<x_0.0947><y_0.0734><x_0.833><y_0.8914><class_Picture>",
+  "elapsed_sec": 4.8756406009197235,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 265,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        252.72265337243405,
+        361.91999999999996,
+        1414.7464328445749,
+        974.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        704.3065126099707,
+        1151.28,
+        955.7499659824047,
+        1196.16
+      ],
+      "text": "HUNT, HELEN MAR Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        283.34842697947215,
+        1263.84,
+        508.0674791788857,
+        1310.64
+      ],
+      "text": "HUMBER, JASON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        283.34842697947215,
+        1376.16,
+        597.6039765395896,
+        1423.1999999999998
+      ],
+      "text": "KALB, ELVA MARGARET Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.4743671554253,
+        1261.92,
+        1378.658737829912,
+        1308.72
+      ],
+      "text": "JONES, HERBERT SENNINGSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1062.4525020527858,
+        1374.48,
+        1376.7080516129033,
+        1421.28
+      ],
+      "text": "KEILIN, LOUIS RICHARD Wharton, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.01634956011728,
+        1593.8400000000001,
+        1411.0401290322582,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1508><x_0.8154><y_0.4062><class_Picture>\n\n<x_0.4512><y_0.4797>HUNT, HELEN MAR Houston, Texas<x_0.5801><y_0.4984><class_Caption>\n\n<x_0.2354><y_0.5266>HUMBER, JASON Houston, Texas<x_0.3506><y_0.5461><class_Caption>\n\n<x_0.2354><y_0.5734>KALB, ELVA MARGARET Houston, Texas<x_0.3965><y_0.593><class_Caption>\n\n<x_0.5938><y_0.5258>JONES, HERBERT SENNINGSON Houston, Texas<x_0.7969><y_0.5453><class_Caption>\n\n<x_0.6348><y_0.5727>KEILIN, LOUIS RICHARD Wharton, Texas<x_0.7959><y_0.5922><class_Caption>\n\n<x_0.2178><y_0.6641><x_0.8135><y_0.8617><class_Picture>",
+  "elapsed_sec": 0.9686844050884247,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 83,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

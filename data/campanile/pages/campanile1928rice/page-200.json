@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.4089142857143,
+        271.92,
+        1487.918742857143,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        765.9065142857143,
+        780.0,
+        1053.4628571428573,
+        813.84
+      ],
+      "text": "_Line Play at Loyola_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.35977142857143,
+        898.0799999999999,
+        1476.4086857142856,
+        1376.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        762.0047999999999,
+        1406.1599999999999,
+        1045.8545142857142,
+        1438.08
+      ],
+      "text": "_Spud Makes Tackle_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.1155428571428,
+        1526.16,
+        1484.0170285714285,
+        2004.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        813.5074285714285,
+        2032.56,
+        992.5961142857143,
+        2060.64
+      ],
+      "text": "_Around End_"
+    }
+  ],
+  "raw_text": "<x_0.2129><y_0.1133><x_0.8252><y_0.3133><class_Picture>\n\n<x_0.4551><y_0.325>_Line Play at Loyola_<x_0.6025><y_0.3391><class_Caption>\n\n<x_0.2139><y_0.3742><x_0.8193><y_0.5734><class_Picture>\n\n<x_0.4531><y_0.5859>_Spud Makes Tackle_<x_0.5986><y_0.5992><class_Caption>\n\n<x_0.2148><y_0.6359><x_0.8232><y_0.8352><class_Picture>\n\n<x_0.4795><y_0.8469>_Around End_<x_0.5713><y_0.8586><class_Caption>",
+  "elapsed_sec": 1.7897862195968628,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 200,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

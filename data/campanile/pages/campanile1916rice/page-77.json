@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        8.958615405968086,
+        114.48,
+        1496.5126051353227,
+        281.28
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        475.4892491325469,
+        350.64000000000004,
+        1024.1308346981264,
+        399.35999999999996
+      ],
+      "text": "HONOR COUNCIL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        176.49616321998613,
+        442.56,
+        1319.4182006939625,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        46.99100402498267,
+        2019.3600000000001,
+        555.6498220680083,
+        2053.2000000000003
+      ],
+      "text": "Chairman Fall Term, David Ball"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        633.6649782095766,
+        2021.28,
+        1433.71040444136,
+        2054.88
+      ],
+      "text": "Chairman Winter and Spring Terms, Carl M. Knapp"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        7.0082365024288755,
+        2118.7200000000003,
+        1488.9061274115195,
+        2321.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0713><y_0.0477>THE CAMPANILE<x_0.834><y_0.1172><class_Caption>\n\n<x_0.3105><y_0.1461>HONOR COUNCIL<x_0.5918><y_0.1664><class_Caption>\n\n<x_0.1572><y_0.1844><x_0.7432><y_0.8172><class_Picture>\n\n<x_0.0908><y_0.8414>Chairman Fall Term, David Ball<x_0.3516><y_0.8555><class_Caption>\n\n<x_0.3916><y_0.8422>Chairman Winter and Spring Terms, Carl M. Knapp<x_0.8018><y_0.8562><class_Caption>\n\n<x_0.0703><y_0.8828><x_0.8301><y_0.9672><class_Picture>",
+  "elapsed_sec": 3.588309943675995,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 77,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        504.1980212672979,
+        386.15999999999997,
+        1218.2949558630735,
+        427.44
+      ],
+      "text": "# PRESIDENT A. LAWRENCE LOWELL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.9507659140568,
+        478.08,
+        986.0477005098326,
+        1488.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1054.4933651857248,
+        476.15999999999997,
+        1458.3422869628553,
+        793.2
+      ],
+      "text": "The Herbert Godwin Lectureship on Public Affairs brought to Rice no less man than Dr. A. Lawrence Lowell, president of Harvard University, on the days of April 24th, 25th, and 26th."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1060.34342199563,
+        802.56,
+        1460.0973040058266,
+        1477.44
+      ],
+      "text": "Dr. Lowell's first appearance was in the faculty chamber, where he addressed the students and faculty of Rice. After a short talk, he was conducted to the Commons, where a luncheon had been prepared in his honor. Some four hundred men, representatives of Houston, of students and of the entire faculty were present. After an informal buffet lunch, Dr. Lowell addressed the gathering from the high table of the hall."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.70578295702836,
+        1486.8000000000002,
+        1456.3922680262199,
+        1719.3600000000001
+      ],
+      "text": "In the evening he delivered the first of three public lectures at the City Auditorium, the general subject of which was \"Public Opinion in Peace and War,\" and he dealt, in turn, with each of the following aspects, \"Why People Agree and Disagree,\" \"Opinion and Politics,\" and lastly, \"Public Opinion During and After War.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.70578295702836,
+        1738.08,
+        1454.4422490895847,
+        1933.2
+      ],
+      "text": "On Wednesday afternoon, from four-thirty to six-thirty, the academic court was the scene of a garden party given by the trustees in honor of the noted visitor and his wife. Hundreds of Houstonians, out-of-town people, and the Senior Class were given the privilege of meeting Doctor and Mrs. Lowell informally. Throughout the afternoon selections were played by the Rice Band."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.70578295702836,
+        1946.1599999999999,
+        1452.4922301529496,
+        2064.48
+      ],
+      "text": "It was with deep regret that we heard the closing remarks of Doctor Lowell's last lecture Wednesday night, realizing, as we did, that the great privilege which was ours in having this truly great man with us was about to end."
+    }
+  ],
+  "raw_text": "<x_0.3457><y_0.1609># PRESIDENT A. LAWRENCE LOWELL<x_0.7119><y_0.1781><class_Title>\n\n<x_0.2266><y_0.1992><x_0.5928><y_0.6203><class_Picture>\n\n<x_0.6279><y_0.1984>The Herbert Godwin Lectureship on Public Affairs brought to Rice no less man than Dr. A. Lawrence Lowell, president of Harvard University, on the days of April 24th, 25th, and 26th.<x_0.835><y_0.3305><class_Text>\n\n<x_0.6309><y_0.3344>Dr. Lowell's first appearance was in the faculty chamber, where he addressed the students and faculty of Rice. After a short talk, he was conducted to the Commons, where a luncheon had been prepared in his honor. Some four hundred men, representatives of Houston, of students and of the entire faculty were present. After an informal buffet lunch, Dr. Lowell addressed the gathering from the high table of the hall.<x_0.8359><y_0.6156><class_Text>\n\n<x_0.2275><y_0.6195>In the evening he delivered the first of three public lectures at the City Auditorium, the general subject of which was \"Public Opinion in Peace and War,\" and he dealt, in turn, with each of the following aspects, \"Why People Agree and Disagree,\" \"Opinion and Politics,\" and lastly, \"Public Opinion During and After War.\"<x_0.834><y_0.7164><class_Text>\n\n<x_0.2275><y_0.7242>On Wednesday afternoon, from four-thirty to six-thirty, the academic court was the scene of a garden party given by the trustees in honor of the noted visitor and his wife. Hundreds of Houstonians, out-of-town people, and the Senior Class were given the privilege of meeting Doctor and Mrs. Lowell informally. Throughout the afternoon selections were played by the Rice Band.<x_0.833><y_0.8055><class_Text>\n\n<x_0.2275><y_0.8109>It was with deep regret that we heard the closing remarks of Doctor Lowell's last lecture Wednesday night, realizing, as we did, that the great privilege which was ours in having this truly great man with us was about to end.<x_0.832><y_0.8602><class_Text>",
+  "elapsed_sec": 1.808471143245697,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 136,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

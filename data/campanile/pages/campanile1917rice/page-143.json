@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        379.8516110716821,
+        733.502,
+        1251.7226572036905,
+        795.9380000000001
+      ],
+      "text": "THE BASEBALL TEAM OF 1916"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        220.5788218594748,
+        839.4979999999999,
+        1395.6580667139815,
+        1614.624
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.62463023420867,
+        1637.3719999999998,
+        1386.0230461320084,
+        1692.064
+      ],
+      "text": "TOP ROW: CUMMINGS (ASSISTANT COACH), WOOTEN, MCFARLAND, HODGES, CHANDLER, FOUTS, ARBUCKLE (COACH) BOTTOM ROW: WHITESIDES, GRIPON, CLYCE (CAPTAIN), HEYWOOD, LONGLEY, HATHORN"
+    }
+  ],
+  "raw_text": "<x_0.2695><y_0.3031>THE BASEBALL TEAM OF 1916<x_0.7129><y_0.3289><class_Section-header>\n\n<x_0.1885><y_0.3469><x_0.7861><y_0.6672><class_Picture>\n\n<x_0.2109><y_0.6766>TOP ROW: CUMMINGS (ASSISTANT COACH), WOOTEN, MCFARLAND, HODGES, CHANDLER, FOUTS, ARBUCKLE (COACH) BOTTOM ROW: WHITESIDES, GRIPON, CLYCE (CAPTAIN), HEYWOOD, LONGLEY, HATHORN<x_0.7812><y_0.6992><class_Text>",
+  "elapsed_sec": 2.2534427642822266,
+  "image_size": [
+    1665,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 143,
+  "render_size": [
+    1665,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.70",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

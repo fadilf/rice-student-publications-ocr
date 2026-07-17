@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.2947683535281,
+        298.08,
+        1402.343857448325,
+        1260.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.66526585887385,
+        1295.52,
+        1209.778258018532,
+        1331.28
+      ],
+      "text": "JACK GLENN .....Editor-in-Chief"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.66526585887385,
+        1336.8000000000002,
+        1209.778258018532,
+        1368.72
+      ],
+      "text": "J. Lawrence Moore .....Managing Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        411.61628510335,
+        1376.16,
+        1209.778258018532,
+        1410.0
+      ],
+      "text": "Robert Vaden LogSDon .....Business Manager"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        647.8847156094084,
+        1456.8,
+        977.4118660014256,
+        1485.1200000000001
+      ],
+      "text": "EDITORIAL STAFF"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.66526585887385,
+        1516.8,
+        1208.0223406985033,
+        1550.64
+      ],
+      "text": "Geraldine Jennings .....Society Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.66526585887385,
+        1558.08,
+        1208.0223406985033,
+        1586.16
+      ],
+      "text": "Hazel Cannan .....Co-ed Feature Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.66526585887385,
+        1597.4399999999998,
+        1206.0713214540272,
+        1627.44
+      ],
+      "text": "SARAH LANE .....Ex-Studes Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        411.61628510335,
+        1636.8000000000002,
+        1208.0223406985033,
+        1672.56
+      ],
+      "text": "R. T. Wilbanks .....Sports Editor"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        607.6937191732003,
+        1717.44,
+        1009.7987854597292,
+        1743.8400000000001
+      ],
+      "text": "BUSINESS ASSOCIATES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.66526585887385,
+        1777.44,
+        1208.0223406985033,
+        1811.2800000000002
+      ],
+      "text": "Hal Hannan .....Circulation Manager"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        409.66526585887385,
+        1818.72,
+        1208.0223406985033,
+        1852.5600000000002
+      ],
+      "text": "G. W. Martin .....Advertising"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        632.471663578047,
+        1897.4399999999998,
+        973.5098275124731,
+        1923.84
+      ],
+      "text": "STAFF REPORTERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        413.37220242337844,
+        1957.44,
+        1209.778258018532,
+        2111.28
+      ],
+      "text": "Mary Louise Ford, Fanny Bess Emery, Martha Frances Hill, Katherine Wood, Ben Duggan, George Williams, Ray Rountree, Julian Muench, May Hickey, Lottie Gray"
+    }
+  ],
+  "raw_text": "<x_0.1895><y_0.1242><x_0.7969><y_0.525><class_Picture>\n\n<x_0.2881><y_0.5398>JACK GLENN .....Editor-in-Chief<x_0.6982><y_0.5547><class_List-item>\n\n<x_0.2881><y_0.557>J. Lawrence Moore .....Managing Editor<x_0.6982><y_0.5703><class_List-item>\n\n<x_0.2891><y_0.5734>Robert Vaden LogSDon .....Business Manager<x_0.6982><y_0.5875><class_List-item>\n\n<x_0.4102><y_0.607>EDITORIAL STAFF<x_0.5791><y_0.6188><class_Section-header>\n\n<x_0.2881><y_0.632>Geraldine Jennings .....Society Editor<x_0.6973><y_0.6461><class_List-item>\n\n<x_0.2881><y_0.6492>Hazel Cannan .....Co-ed Feature Editor<x_0.6973><y_0.6609><class_List-item>\n\n<x_0.2881><y_0.6656>SARAH LANE .....Ex-Studes Editor<x_0.6963><y_0.6781><class_List-item>\n\n<x_0.2891><y_0.682>R. T. Wilbanks .....Sports Editor<x_0.6973><y_0.6969><class_List-item>\n\n<x_0.3896><y_0.7156>BUSINESS ASSOCIATES<x_0.5957><y_0.7266><class_Section-header>\n\n<x_0.2881><y_0.7406>Hal Hannan .....Circulation Manager<x_0.6973><y_0.7547><class_List-item>\n\n<x_0.2881><y_0.7578>G. W. Martin .....Advertising<x_0.6973><y_0.7719><class_List-item>\n\n<x_0.4023><y_0.7906>STAFF REPORTERS<x_0.5771><y_0.8016><class_Section-header>\n\n<x_0.29><y_0.8156>Mary Louise Ford, Fanny Bess Emery, Martha Frances Hill, Katherine Wood, Ben Duggan, George Williams, Ray Rountree, Julian Muench, May Hickey, Lottie Gray<x_0.6982><y_0.8797><class_Text>",
+  "elapsed_sec": 1.3993821144104004,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 183,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

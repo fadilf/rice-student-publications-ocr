@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        306.52641014799156,
+        371.28000000000003,
+        872.0636053558844,
+        530.64
+      ],
+      "text": "CO-EDS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        456.8812989429175,
+        941.28,
+        576.8141868921775,
+        978.72
+      ],
+      "text": "RAPID"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        685.4363309372799,
+        943.2,
+        837.7413479915434,
+        982.56
+      ],
+      "text": "TRANSIT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1016.7631221987315,
+        963.84,
+        1226.2068972515856,
+        1003.1999999999999
+      ],
+      "text": "DARADE REST"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        715.8583317829457,
+        1376.16,
+        906.3858627202255,
+        1449.36
+      ],
+      "text": "HORSHIP OR AMBITION?"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.0481544749824,
+        1574.88,
+        573.1089431994362,
+        1608.72
+      ],
+      "text": "CAMPUS FLOWERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        416.90366962649756,
+        1980.0,
+        723.4638319943623,
+        2019.3600000000001
+      ],
+      "text": "ACTORS ???"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        891.1748622973926,
+        1993.2,
+        1308.1122841437632,
+        2054.88
+      ],
+      "text": "\"HE SAID THAT SHE SAID.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        18.88249189570119,
+        76.8,
+        1570.9895735024668,
+        2328.7200000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.1547>CO-EDS<x_0.5205><y_0.2211><class_Caption>\n\n<x_0.3076><y_0.3922>RAPID<x_0.3691><y_0.4078><class_Caption>\n\n<x_0.4248><y_0.393>TRANSIT<x_0.5029><y_0.4094><class_Caption>\n\n<x_0.5947><y_0.4016>DARADE REST<x_0.7021><y_0.418><class_Caption>\n\n<x_0.4404><y_0.5734>HORSHIP OR AMBITION?<x_0.5381><y_0.6039><class_Caption>\n\n<x_0.2441><y_0.6562>CAMPUS FLOWERS<x_0.3672><y_0.6703><class_Caption>\n\n<x_0.2871><y_0.825>ACTORS ???<x_0.4443><y_0.8414><class_Caption>\n\n<x_0.5303><y_0.8305>\"HE SAID THAT SHE SAID.\"<x_0.7441><y_0.8562><class_Caption>\n\n<x_0.083><y_0.032><x_0.8789><y_0.9703><class_Picture>",
+  "elapsed_sec": 1.8968282341957092,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 289,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

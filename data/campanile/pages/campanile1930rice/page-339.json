@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        409.5419586206896,
+        390.0,
+        1198.2894344827587,
+        639.36
+      ],
+      "text": "43 years old...but young in spirit"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        403.8843586206897,
+        710.64,
+        1200.2403310344828,
+        1110.0
+      ],
+      "text": "Paradoxical? No-modern! Age is no longer a bar to youthfulness. Age is wisdom. And wisdom, in this case is youthfulness. Levy's is modern- young in spirit. Today Levy's caters to folks like you at Rice. You folks who are the up-an-doors of the future. Back of Levy's youthful spirit is one of America's beautiful stores, the most modern store in Houston."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        401.9334620689656,
+        1186.8,
+        1196.5336275862066,
+        1436.16
+      ],
+      "text": "Levy's gives you the service you expect of a modern store. Levy's expert style organization, whose representatives comb New York constantly, presents you with fashion-right merchandise at all times and at reasonable prices."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        403.8843586206897,
+        1503.8400000000001,
+        1196.5336275862066,
+        1595.52
+      ],
+      "text": "Levy's is your store today--just as it was your grandmother's and your mother's in the past."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        384.7655724137931,
+        1790.6399999999999,
+        1213.5064275862069,
+        2083.2
+      ],
+      "text": "LEVY BROS, DRY GOODS CO."
+    }
+  ],
+  "raw_text": "<x_0.2568><y_0.1625>43 years old...but young in spirit<x_0.6611><y_0.2664><class_Title>\n\n<x_0.2539><y_0.2961>Paradoxical? No-modern! Age is no longer a bar to youthfulness. Age is wisdom. And wisdom, in this case is youthfulness. Levy's is modern- young in spirit. Today Levy's caters to folks like you at Rice. You folks who are the up-an-doors of the future. Back of Levy's youthful spirit is one of America's beautiful stores, the most modern store in Houston.<x_0.6621><y_0.4625><class_Text>\n\n<x_0.2529><y_0.4945>Levy's gives you the service you expect of a modern store. Levy's expert style organization, whose representatives comb New York constantly, presents you with fashion-right merchandise at all times and at reasonable prices.<x_0.6602><y_0.5984><class_Text>\n\n<x_0.2539><y_0.6266>Levy's is your store today--just as it was your grandmother's and your mother's in the past.<x_0.6602><y_0.6648><class_Text>\n\n<x_0.2441><y_0.7461>LEVY BROS, DRY GOODS CO.<x_0.6689><y_0.868><class_Caption>",
+  "elapsed_sec": 1.505646973848343,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 339,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

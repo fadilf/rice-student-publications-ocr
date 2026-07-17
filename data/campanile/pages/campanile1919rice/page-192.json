@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        475.5225546961326,
+        245.52,
+        1199.6473193370166,
+        292.56
+      ],
+      "text": "THE OFFICERS' CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        124.87523535911599,
+        339.36,
+        1552.2459314917128,
+        2021.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        366.83554475138124,
+        2045.52,
+        1327.2618696132595,
+        2152.56
+      ],
+      "text": "First row: J. R. Baty, J. C. Benson, H. Brevard, E. A. Cain, S. P. Coleman,<br> Second: K. W. Cunningham, H. T. Dodge, J. E. Fruit, J. L. Gillman, Jr.<br> Third: J. F. Jungman, Paul King, W. H. Moore, R. B. Landram, Jr.<br� Fourth: J. F. Parker, L. M. Kingsland, A. L. Thomas, C. P. Wilson, Jr."
+    }
+  ],
+  "raw_text": "<x_0.3086><y_0.1023>THE OFFICERS' CLUB<x_0.6797><y_0.1219><class_Title>\n\n<x_0.1289><y_0.1414><x_0.8604><y_0.8422><class_Picture>\n\n<x_0.2529><y_0.8523>First row: J. R. Baty, J. C. Benson, H. Brevard, E. A. Cain, S. P. Coleman,<br> Second: K. W. Cunningham, H. T. Dodge, J. E. Fruit, J. L. Gillman, Jr.<br> Third: J. F. Jungman, Paul King, W. H. Moore, R. B. Landram, Jr.<br� Fourth: J. F. Parker, L. M. Kingsland, A. L. Thomas, C. P. Wilson, Jr.<x_0.7451><y_0.8969><class_Caption>",
+  "elapsed_sec": 1.340956300497055,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 192,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

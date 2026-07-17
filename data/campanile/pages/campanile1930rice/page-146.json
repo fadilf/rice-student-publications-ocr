@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        343.0163862068966,
+        294.48,
+        1627.0964965517244,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        341.0654896551724,
+        1985.52,
+        1638.4116965517244,
+        2010.0
+      ],
+      "text": "Home life of the great--dorm men in their hairs. Dodge (with light) is seeking not an honest man but his pants."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        341.0654896551724,
+        2060.64,
+        1636.4608,
+        2135.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.1227><x_0.8809><y_0.8172><class_Picture>\n\n<x_0.2217><y_0.8273>Home life of the great--dorm men in their hairs. Dodge (with light) is seeking not an honest man but his pants.<x_0.8867><y_0.8375><class_Caption>\n\n<x_0.2217><y_0.8586><x_0.8857><y_0.8898><class_Picture>",
+  "elapsed_sec": 0.8399570882320404,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 146,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

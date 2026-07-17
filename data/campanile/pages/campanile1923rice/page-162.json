@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        308.76145777777776,
+        326.15999999999997,
+        1468.7700622222221,
+        832.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        491.5305955555556,
+        909.36,
+        1291.6576,
+        963.84
+      ],
+      "text": "The _Winter Term Production_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        293.54695111111107,
+        1012.56,
+        1476.3773155555557,
+        1111.92
+      ],
+      "text": "The second Dramatic Club bill was presented to crowded houses on the nights of February 7 and 8. The plays selected for this production were of a decidedly varied character."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        293.54695111111107,
+        1117.44,
+        1476.3773155555557,
+        1282.56
+      ],
+      "text": "A comedy, _The Pot Boiler_, proved an excellent curtain raiser. It was supposed to be the rehearsal of one of the plays from the pen of _Mr. Sud_, a successful play-wright-played with much gusto by W. M. Darling. He graciously consents to have Mr. _Houldby_-George Red-an aspiring young author, look on and learn the technique of play writing."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        293.54695111111107,
+        1288.08,
+        1478.3278933333333,
+        1537.4399999999998
+      ],
+      "text": "The cast showed excellent spirit. Guy Rall's _Mr. Inkwell_, the villain, and Gertrude Kellogg's _Miss Pencil_, the vampire, were all that could be desired in the \"deep dyed\" line. _Miss Ivory_, the heroine, \"always white and cool\" was very well done by Bessie Smith. _Mr. Ivory_, the father, played by Franklyn Miller, and _Mr. Ruler_, the hero, played with much dignity by Jack Glenn, contributed much to the success of the comedy. The farce got over exceedingly well, and its directors, Baldwin Maxwell and K. T. Rowe, are to be congratulated."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        312.4675555555556,
+        1601.28,
+        1465.0639644444445,
+        2088.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2256><y_0.1359><x_0.8203><y_0.3469><class_Picture>\n\n<x_0.3193><y_0.3789>The _Winter Term Production_<x_0.7295><y_0.4016><class_Section-header>\n\n<x_0.2178><y_0.4219>The second Dramatic Club bill was presented to crowded houses on the nights of February 7 and 8. The plays selected for this production were of a decidedly varied character.<x_0.8242><y_0.4633><class_Text>\n\n<x_0.2178><y_0.4656>A comedy, _The Pot Boiler_, proved an excellent curtain raiser. It was supposed to be the rehearsal of one of the plays from the pen of _Mr. Sud_, a successful play-wright-played with much gusto by W. M. Darling. He graciously consents to have Mr. _Houldby_-George Red-an aspiring young author, look on and learn the technique of play writing.<x_0.8242><y_0.5344><class_Text>\n\n<x_0.2178><y_0.5367>The cast showed excellent spirit. Guy Rall's _Mr. Inkwell_, the villain, and Gertrude Kellogg's _Miss Pencil_, the vampire, were all that could be desired in the \"deep dyed\" line. _Miss Ivory_, the heroine, \"always white and cool\" was very well done by Bessie Smith. _Mr. Ivory_, the father, played by Franklyn Miller, and _Mr. Ruler_, the hero, played with much dignity by Jack Glenn, contributed much to the success of the comedy. The farce got over exceedingly well, and its directors, Baldwin Maxwell and K. T. Rowe, are to be congratulated.<x_0.8252><y_0.6406><class_Text>\n\n<x_0.2275><y_0.6672><x_0.8184><y_0.8703><class_Picture>",
+  "elapsed_sec": 1.364001840353012,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 162,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

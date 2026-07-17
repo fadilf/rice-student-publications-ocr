@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        190.89085962373372,
+        796.8000000000001,
+        242.38575976845152,
+        1621.9199999999998
+      ],
+      "text": "SOPHOMORE ENGINEERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.3228943560058,
+        390.0,
+        1400.4358437047758,
+        2023.1999999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.332>SOPHOMORE ENGINEERS<x_0.209><y_0.6758><class_Title>\n\n<x_0.2305><y_0.1625><x_0.8027><y_0.843><class_Picture>",
+  "elapsed_sec": 1.50942662358284,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 74,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

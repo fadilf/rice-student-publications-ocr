@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        301.2901303370786,
+        95.52000000000001,
+        1415.492026966292,
+        166.8
+      ],
+      "text": "The 1925 Campuile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.6208359550562,
+        208.07999999999998,
+        1443.9662921348315,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        514.4570606741572,
+        757.4399999999999,
+        1202.1300674157303,
+        794.88
+      ],
+      "text": "_Stephen F. Austin — Sam Houston Normal_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.6705438202248,
+        817.44,
+        840.1558471910113,
+        971.28
+      ],
+      "text": "Rice opened her 1925 season on Rice Field September 26th, by soundly defeating Stephen F. Austin, 33-0."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.6705438202248,
+        974.88,
+        838.4005842696629,
+        1162.56
+      ],
+      "text": "Due to intensive and thorough pre-season training, the Owls were in splendid condition: in short, this is what was responsible for the large score."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.6705438202248,
+        1170.0,
+        840.1558471910113,
+        1438.08
+      ],
+      "text": "The playing of the green backfield was a source of much gratification and hope to the Rice supporters, their steady, consistent work far surpassing that of the more seasoned line, whose playing lacked cohesion and effectiveness."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        880.1368359550562,
+        815.52,
+        1449.622139325843,
+        1091.28
+      ],
+      "text": "Sam Houston Normal lost 6-0, to Heisman-strategy and nothing else, in a bitterly fought game on Rice Field, October 3rd. They brought to Houston one of the best and most determined teams they had developed in years."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        878.3815730337078,
+        1093.2,
+        1447.8668764044944,
+        1327.44
+      ],
+      "text": "The Owls resorted almost wholly to straight offensive football, though it was a clever pass from Herting to Smiley, in the last quarter, that gave them a chance to make the only score of the game."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        878.3815730337078,
+        1329.36,
+        1447.8668764044944,
+        1445.52
+      ],
+      "text": "It was again a case of steady play by Herting, Smiley, Murray, Ogg, and Capt. Underwood."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.5711280898876,
+        1477.44,
+        1451.5724314606744,
+        2028.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.0398>The 1925 Campuile<x_0.7979><y_0.0695><class_Title>\n\n<x_0.2119><y_0.0867><x_0.8125><y_0.3133><class_Picture>\n\n<x_0.3359><y_0.3156>_Stephen F. Austin — Sam Houston Normal_<x_0.6885><y_0.3312><class_Caption>\n\n<x_0.2109><y_0.3406>Rice opened her 1925 season on Rice Field September 26th, by soundly defeating Stephen F. Austin, 33-0.<x_0.5029><y_0.4047><class_Text>\n\n<x_0.2109><y_0.4062>Due to intensive and thorough pre-season training, the Owls were in splendid condition: in short, this is what was responsible for the large score.<x_0.502><y_0.4844><class_Text>\n\n<x_0.2109><y_0.4875>The playing of the green backfield was a source of much gratification and hope to the Rice supporters, their steady, consistent work far surpassing that of the more seasoned line, whose playing lacked cohesion and effectiveness.<x_0.5029><y_0.5992><class_Text>\n\n<x_0.5234><y_0.3398>Sam Houston Normal lost 6-0, to Heisman-strategy and nothing else, in a bitterly fought game on Rice Field, October 3rd. They brought to Houston one of the best and most determined teams they had developed in years.<x_0.8154><y_0.4547><class_Text>\n\n<x_0.5225><y_0.4555>The Owls resorted almost wholly to straight offensive football, though it was a clever pass from Herting to Smiley, in the last quarter, that gave them a chance to make the only score of the game.<x_0.8145><y_0.5531><class_Text>\n\n<x_0.5225><y_0.5539>It was again a case of steady play by Herting, Smiley, Murray, Ogg, and Capt. Underwood.<x_0.8145><y_0.6023><class_Text>\n\n<x_0.2129><y_0.6156><x_0.8164><y_0.8453><class_Picture>",
+  "elapsed_sec": 2.978682219982147,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 254,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

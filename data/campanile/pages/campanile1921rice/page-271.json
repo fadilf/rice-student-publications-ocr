@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        571.5541605095541,
+        493.2,
+        1032.3782929936308,
+        530.64
+      ],
+      "text": "# TO BE CONTINUED"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        344.9449171974522,
+        605.5200000000001,
+        1268.5433477707006,
+        1820.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        575.2594751592358,
+        1843.2,
+        1047.5895847133756,
+        1869.3600000000001
+      ],
+      "text": "\"O wad some pow'r the giftie gie us"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        577.2096407643312,
+        1876.8000000000002,
+        998.0553783439491,
+        1897.4399999999998
+      ],
+      "text": "To see oursels as others see us.!\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        975.2384407643314,
+        1916.16,
+        1154.263643312102,
+        1938.7199999999998
+      ],
+      "text": "Robert Burns."
+    }
+  ],
+  "raw_text": "<x_0.3682><y_0.2055># TO BE CONTINUED<x_0.6045><y_0.2211><class_Title>\n\n<x_0.252><y_0.2523><x_0.7256><y_0.7586><class_Picture>\n\n<x_0.3701><y_0.768>\"O wad some pow'r the giftie gie us<x_0.6123><y_0.7789><class_Text>\n\n<x_0.3711><y_0.782>To see oursels as others see us.!\"<x_0.5869><y_0.7906><class_Text>\n\n<x_0.5752><y_0.7984>Robert Burns.<x_0.667><y_0.8078><class_Text>",
+  "elapsed_sec": 1.4663454592227936,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 271,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

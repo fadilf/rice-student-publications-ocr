@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        218.087043062201,
+        294.48,
+        589.4854736842105,
+        705.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        374.3318660287081,
+        712.56,
+        461.9147942583732,
+        727.4399999999999
+      ],
+      "text": "BILLUPS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1090.4052057416268,
+        301.92,
+        1366.6132822966508,
+        706.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1166.6745263157895,
+        714.48,
+        1229.4845550239236,
+        725.52
+      ],
+      "text": "DAVIS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        559.0557703349283,
+        821.28,
+        1052.368076555024,
+        853.1999999999999
+      ],
+      "text": "_Texas, Southern Methodist University_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        879.36,
+        1391.3861818181817,
+        1110.0
+      ],
+      "text": "Speedy passing, accurate shooting, and an air tight five-man defense, permitted Texas to gain such a lead that the Owls were unable to win the first game of the series. Despite the fact that the game was fast and remarkably well played, thirty fouls marred the records when the game was ended. In the second game, Rice took an early lead and held it until the second half. Texas reserve men entered the game, and their freshness enabled them to take the lead and score a safe margin of points."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.087043062201,
+        1113.84,
+        1393.336803827751,
+        1344.48
+      ],
+      "text": "Ragged indeed was the playing of the Rice team in the first game of the S. M. U. series, and the Ponies, against little organized resistance, were enabled to score almost at will. Schroeder played a great passing game for the Owls that was only overshadowed by the offensive work of the Pony center and right forward, each one scoring nineteen points. The other game with S.M.U. closed the Rice season. The Rice offense was again unable to function effectively."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        1460.64,
+        1387.6799999999998,
+        2047.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        701.8413014354068,
+        2075.52,
+        915.2393492822965,
+        2090.64
+      ],
+      "text": "BILLUPS AND DAVIS"
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1227><x_0.3623><y_0.2938><class_Picture>\n\n<x_0.252><y_0.2969>BILLUPS<x_0.2969><y_0.3031><class_Caption>\n\n<x_0.6191><y_0.1258><x_0.7607><y_0.2945><class_Picture>\n\n<x_0.6582><y_0.2977>DAVIS<x_0.6904><y_0.3023><class_Caption>\n\n<x_0.3467><y_0.3422>_Texas, Southern Methodist University_<x_0.5996><y_0.3555><class_Section-header>\n\n<x_0.1719><y_0.3664>Speedy passing, accurate shooting, and an air tight five-man defense, permitted Texas to gain such a lead that the Owls were unable to win the first game of the series. Despite the fact that the game was fast and remarkably well played, thirty fouls marred the records when the game was ended. In the second game, Rice took an early lead and held it until the second half. Texas reserve men entered the game, and their freshness enabled them to take the lead and score a safe margin of points.<x_0.7734><y_0.4625><class_Text>\n\n<x_0.1719><y_0.4641>Ragged indeed was the playing of the Rice team in the first game of the S. M. U. series, and the Ponies, against little organized resistance, were enabled to score almost at will. Schroeder played a great passing game for the Owls that was only overshadowed by the offensive work of the Pony center and right forward, each one scoring nineteen points. The other game with S.M.U. closed the Rice season. The Rice offense was again unable to function effectively.<x_0.7744><y_0.5602><class_Text>\n\n<x_0.1748><y_0.6086><x_0.7715><y_0.8531><class_Picture>\n\n<x_0.4199><y_0.8648>BILLUPS AND DAVIS<x_0.5293><y_0.8711><class_Page-footer>",
+  "elapsed_sec": 1.5665058493614197,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 249,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

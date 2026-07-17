@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        255.33964362081255,
+        309.35999999999996,
+        1444.2907712045617,
+        639.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        659.2006272273699,
+        751.9200000000001,
+        1047.8436607270135,
+        793.2
+      ],
+      "text": "## Conference Meet"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.43760513186027,
+        836.16,
+        1446.04668852459,
+        1029.36
+      ],
+      "text": "With the odds against them a handful of Rice track men went to the South-western Conference meet and valiantly fought to bring home honors for Rice, but due to the fact that the Owls were heavily outclassed by Texas, Texas A. & M. and other members of the conference the best that the OWL cinder men could do was to place sixth."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.43760513186027,
+        1036.8,
+        1446.04668852459,
+        1149.36
+      ],
+      "text": "Captain Burt Hinkley, wearing the Owl uniform for the last time, made a brilliant end of his career as a track man for Rice by being the only Owl that took a first place in the meet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.68168781183178,
+        1155.1200000000001,
+        1442.3397519600858,
+        1269.3600000000001
+      ],
+      "text": "Texas University took the Conference by scoring 52 points, Texas A. \\& M. was second, with Oklahoma A. & M,, Baylor, S. M. U,, Rice, T. C. U,, and Arkansas finishing in the order named."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.68168781183178,
+        1274.88,
+        1444.2907712045617,
+        1470.0
+      ],
+      "text": "Many a record was broken in this meet. Both hurdle marks fell beneath Frazier, the Baylor flash. The shot put record went to Keen of A. & M, Stan- cliff placing second in this event. T.C.U. won the mile relay in 3 minutes and 24 seconds, Reese, of Texas, lowered the half-mile record by four-fifths of a second and Trout, of the Longhorn team, lowered the record in the two-mile run."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.38862437633637,
+        1545.1200000000001,
+        1440.3887327156096,
+        2011.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.209><y_0.1289><x_0.8184><y_0.2664><class_Picture>\n\n<x_0.416><y_0.3133>## Conference Meet<x_0.6152><y_0.3305><class_Section-header>\n\n<x_0.207><y_0.3484>With the odds against them a handful of Rice track men went to the South-western Conference meet and valiantly fought to bring home honors for Rice, but due to the fact that the Owls were heavily outclassed by Texas, Texas A. & M. and other members of the conference the best that the OWL cinder men could do was to place sixth.<x_0.8193><y_0.4289><class_Text>\n\n<x_0.207><y_0.432>Captain Burt Hinkley, wearing the Owl uniform for the last time, made a brilliant end of his career as a track man for Rice by being the only Owl that took a first place in the meet.<x_0.8193><y_0.4789><class_Text>\n\n<x_0.2061><y_0.4813>Texas University took the Conference by scoring 52 points, Texas A. \\& M. was second, with Oklahoma A. & M,, Baylor, S. M. U,, Rice, T. C. U,, and Arkansas finishing in the order named.<x_0.8174><y_0.5289><class_Text>\n\n<x_0.2061><y_0.5312>Many a record was broken in this meet. Both hurdle marks fell beneath Frazier, the Baylor flash. The shot put record went to Keen of A. & M, Stan- cliff placing second in this event. T.C.U. won the mile relay in 3 minutes and 24 seconds, Reese, of Texas, lowered the half-mile record by four-fifths of a second and Trout, of the Longhorn team, lowered the record in the two-mile run.<x_0.8184><y_0.6125><class_Text>\n\n<x_0.208><y_0.6438><x_0.8164><y_0.8383><class_Picture>",
+  "elapsed_sec": 1.8897568583488464,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

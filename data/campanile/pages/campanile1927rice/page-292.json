@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        122.92581995926678,
+        63.839999999999996,
+        1178.381928581127,
+        95.52000000000001
+      ],
+      "text": "1278 _THE SATURDAY EVENING BOAST_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        117.26810699253225,
+        176.16000000000003,
+        1666.1158050237611,
+        2190.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1201><y_0.0266>1278 _THE SATURDAY EVENING BOAST_<x_0.6611><y_0.0398><class_Page-header>\n\n<x_0.1172><y_0.0734><x_0.9111><y_0.9125><class_Picture>",
+  "elapsed_sec": 2.5952649414539337,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 292,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

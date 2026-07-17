@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        405.14544505263154,
+        537.4418,
+        1239.7090560000001,
+        631.8998
+      ],
+      "text": "DEDICATION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        403.3735477894736,
+        656.6042,
+        1241.480953263158,
+        1220.4458
+      ],
+      "text": "PRESENTED with the noble task of helping to make a grand idea become a magnifi- cent reality, one man in particular responded with all the energy of his being, with more ability than is possessed by many men, and with as much unwavering devotion as is the heritage of any man. :: The story of his untiring application to the task is the record of the early history of the William Marsh Rice endowment. :: The monument to the merited success that crowned his efforts is the William Marsh Rice Institute."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        395.69532631578954,
+        1241.2749999999999,
+        1243.449728,
+        1755.95
+      ],
+      "text": "To the man who, more than any other, filled the latter years of the life of the founder with judicious counsel and a noble, thoughtful friendship, to the man who, as Chairman of the Board of Trustees since the founding of the institution, has given his entire heart to the welfare of this university: to James Addison Baker, known wherever Rice Institute is known, and loved by all who know him, we, the Class of 1918, have the honor to dedicate the third volume of The Campanile."
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.2219>DEDICATION<x_0.7012><y_0.2609><class_Title>\n\n<x_0.2764><y_0.2711>PRESENTED with the noble task of helping to make a grand idea become a magnifi- cent reality, one man in particular responded with all the energy of his being, with more ability than is possessed by many men, and with as much unwavering devotion as is the heritage of any man. :: The story of his untiring application to the task is the record of the early history of the William Marsh Rice endowment. :: The monument to the merited success that crowned his efforts is the William Marsh Rice Institute.<x_0.7021><y_0.5039><class_Text>\n\n<x_0.2725><y_0.5125>To the man who, more than any other, filled the latter years of the life of the founder with judicious counsel and a noble, thoughtful friendship, to the man who, as Chairman of the Board of Trustees since the founding of the institution, has given his entire heart to the welfare of this university: to James Addison Baker, known wherever Rice Institute is known, and loved by all who know him, we, the Class of 1918, have the honor to dedicate the third volume of The Campanile.<x_0.7031><y_0.725><class_Text>",
+  "elapsed_sec": 5.672925233840942,
+  "image_size": [
+    1686,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 17,
+  "render_size": [
+    1686,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.72",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

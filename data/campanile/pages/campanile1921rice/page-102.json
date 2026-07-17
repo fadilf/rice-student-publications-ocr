@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        127.09846099706745,
+        298.08,
+        885.1351249266862,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        951.8485935483869,
+        423.84000000000003,
+        1266.2992117302051,
+        470.64
+      ],
+      "text": "KINNEAR, REGINALD A. Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        913.8102123167156,
+        626.1600000000001,
+        1142.4306369501464,
+        673.2
+      ],
+      "text": "KOCHAN, MILLIE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1018.5620621700879,
+        751.9200000000001,
+        1306.2882791788854,
+        798.7199999999999
+      ],
+      "text": "LaBAUVE, WILLIAM B. Edna, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        915.7608985337242,
+        984.48,
+        1212.850409384164,
+        1031.28
+      ],
+      "text": "LACK, GEORGE JOSEPH Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1016.611375953079,
+        1110.0,
+        1308.0438967741936,
+        1156.8
+      ],
+      "text": "LANGE, FREDERICK W. Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        915.7608985337242,
+        1338.7199999999998,
+        1228.0657618768328,
+        1385.52
+      ],
+      "text": "LAY, COURTENAY MARY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1083.32484457478,
+        1464.48,
+        1306.2882791788854,
+        1513.1999999999998
+      ],
+      "text": "LEE, KATHERYN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        917.5165161290322,
+        1749.36,
+        1258.691535483871,
+        1796.1599999999999
+      ],
+      "text": "LEFTWICH, JAMES BROOKS Oklahoma City, Oklahoma"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        980.5236809384165,
+        1873.1999999999998,
+        1306.2882791788854,
+        1920.0
+      ],
+      "text": "LEVERKUHN, WILLIAM E. Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1553><y_0.1242><x_0.5439><y_0.8539><class_Picture>\n\n<x_0.5781><y_0.1766>KINNEAR, REGINALD A. Beaumont, Texas<x_0.7393><y_0.1961><class_Text>\n\n<x_0.5586><y_0.2609>KOCHAN, MILLIE Houston, Texas<x_0.6758><y_0.2805><class_Text>\n\n<x_0.6123><y_0.3133>LaBAUVE, WILLIAM B. Edna, Texas<x_0.7598><y_0.3328><class_Text>\n\n<x_0.5596><y_0.4102>LACK, GEORGE JOSEPH Beaumont, Texas<x_0.7119><y_0.4297><class_Text>\n\n<x_0.6113><y_0.4625>LANGE, FREDERICK W. Dallas, Texas<x_0.7607><y_0.482><class_Text>\n\n<x_0.5596><y_0.5578>LAY, COURTENAY MARY Houston, Texas<x_0.7197><y_0.5773><class_Text>\n\n<x_0.6455><y_0.6102>LEE, KATHERYN Houston, Texas<x_0.7598><y_0.6305><class_Text>\n\n<x_0.5605><y_0.7289>LEFTWICH, JAMES BROOKS Oklahoma City, Oklahoma<x_0.7354><y_0.7484><class_Text>\n\n<x_0.5928><y_0.7805>LEVERKUHN, WILLIAM E. Houston, Texas<x_0.7598><y_0.8><class_Text>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 102,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

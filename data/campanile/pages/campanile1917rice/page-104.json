@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        274.7651287988422,
+        1010.64,
+        329.96610130246023,
+        1436.16
+      ],
+      "text": "COMPANY A"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        379.51043704775685,
+        395.52,
+        1072.936081041968,
+        2040.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1095.757684515195,
+        457.44,
+        1164.222494934877,
+        1968.72
+      ],
+      "text": "TOP ROW: ROE, CARSON, WEST, TYSON, BROOKING, HATHORN, ANDREWS, KILLOUGH, KRAMER, MEHARG, MOORE, SKILLES, CAIN, PETERSON, DUGGAN, BREVARD <br>\nBOTTOM ROW: SAUNDERS, MCCRUMMEN, SPROLES, WHEELER, DOUGHTIE, CASON, GARBRECHT, WATERS (CAP- <br>\nTAIN), GEE, HAYES, LUEKE, JACKSON, KRAUSE, BROWN, MCILHENNY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1228.9812329956587,
+        1209.3600000000001,
+        1259.6050940665702,
+        1226.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1328.0699044862517,
+        1098.72,
+        1370.0070390738063,
+        1359.3600000000001
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1417.6008104196817,
+        1485.1200000000001,
+        1451.9307438494934,
+        1792.56
+      ],
+      "text": "_Captain, J. S. Waters_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1409.9936092619391,
+        624.48,
+        1444.3235426917513,
+        1123.2
+      ],
+      "text": "_First Lieutenant, J. G. DRUMOND_"
+    }
+  ],
+  "raw_text": "<x_0.2256><y_0.4211>COMPANY A<x_0.2539><y_0.5984><class_Title>\n\n<x_0.2793><y_0.1648><x_0.6348><y_0.85><class_Picture>\n\n<x_0.6465><y_0.1906>TOP ROW: ROE, CARSON, WEST, TYSON, BROOKING, HATHORN, ANDREWS, KILLOUGH, KRAMER, MEHARG, MOORE, SKILLES, CAIN, PETERSON, DUGGAN, BREVARD <br>\nBOTTOM ROW: SAUNDERS, MCCRUMMEN, SPROLES, WHEELER, DOUGHTIE, CASON, GARBRECHT, WATERS (CAP- <br>\nTAIN), GEE, HAYES, LUEKE, JACKSON, KRAUSE, BROWN, MCILHENNY<x_0.6816><y_0.8203><class_Text>\n\n<x_0.7148><y_0.5039><x_0.7305><y_0.5109><class_Picture>\n\n<x_0.7656><y_0.4578>OFFICERS<x_0.7871><y_0.5664><class_Caption>\n\n<x_0.8115><y_0.6188>_Captain, J. S. Waters_<x_0.8291><y_0.7469><class_Caption>\n\n<x_0.8076><y_0.2602>_First Lieutenant, J. G. DRUMOND_<x_0.8252><y_0.468><class_Caption>",
+  "elapsed_sec": 2.176657348871231,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 104,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

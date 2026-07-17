@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        196.71865201465204,
+        350.64000000000004,
+        1158.693509157509,
+        408.72
+      ],
+      "text": "DOESN'T IT GRIPE YOUR SOUL."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        149.12703296703296,
+        930.0,
+        737.7807472527473,
+        1166.16
+      ],
+      "text": "ON A SUNNY MORNING WHEN YOU’RE FEELING GOOD AND YOU TRIP DOWN THE HALL THINKING OF THAT PRETTY CO-ED THAT FOR SOME REASON YOU’VE NEVER NOTICED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        760.6013186813185,
+        999.36,
+        1307.3197948717948,
+        1164.48
+      ],
+      "text": "BEFORE AN YOU STOP CASUALLY TO GET A DRINK AND SHE PASSES AN YOU FORGET ABOUT THE DRINK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        137.8142710622711,
+        1754.8799999999999,
+        705.4028424908424,
+        1848.72
+      ],
+      "text": "AN THEN YOU UNCONSCLOUSLY TURN ON THE WATER AN!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        730.1738901098901,
+        1760.64,
+        1303.4188424908425,
+        1904.8799999999999
+      ],
+      "text": "YOUR CLOTHES ARE DRENCHED AN THERE IS AN OILEMULSION IN YOUR HAIR AN'SHE GIGGLES AN !"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        731.9293186813186,
+        1912.5600000000002,
+        1311.0256996336998,
+        1995.1200000000001
+      ],
+      "text": "OH GEE! DOESN'T IT CRIPE YOUR SOL!!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        432.92131868131867,
+        1953.8400000000001,
+        606.318652014652,
+        1996.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1461>DOESN'T IT GRIPE YOUR SOUL.<x_0.6836><y_0.1703><class_Title>\n\n<x_0.166><y_0.3875>ON A SUNNY MORNING WHEN YOU’RE FEELING GOOD AND YOU TRIP DOWN THE HALL THINKING OF THAT PRETTY CO-ED THAT FOR SOME REASON YOU’VE NEVER NOTICED<x_0.4678><y_0.4859><class_Text>\n\n<x_0.4795><y_0.4164>BEFORE AN YOU STOP CASUALLY TO GET A DRINK AND SHE PASSES AN YOU FORGET ABOUT THE DRINK<x_0.7598><y_0.4852><class_Text>\n\n<x_0.1602><y_0.7312>AN THEN YOU UNCONSCLOUSLY TURN ON THE WATER AN!<x_0.4512><y_0.7703><class_Text>\n\n<x_0.4639><y_0.7336>YOUR CLOTHES ARE DRENCHED AN THERE IS AN OILEMULSION IN YOUR HAIR AN'SHE GIGGLES AN !<x_0.7578><y_0.7937><class_Text>\n\n<x_0.4648><y_0.7969>OH GEE! DOESN'T IT CRIPE YOUR SOL!!<x_0.7617><y_0.8313><class_Text>\n\n<x_0.3115><y_0.8141><x_0.4004><y_0.832><class_Picture>",
+  "elapsed_sec": 1.504521667957306,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 311,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

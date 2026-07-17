@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.12169351389872,
+        258.72,
+        695.4895851746259,
+        885.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.9213799002139,
+        271.92,
+        1425.1707826086954,
+        474.47999999999996
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        964.1449351389879,
+        555.12,
+        1259.3341468282254,
+        620.64
+      ],
+      "text": "LOTTIE ANNA GRAY\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        792.6503435495367,
+        641.28,
+        1430.8287384176763,
+        691.92
+      ],
+      "text": "Candidate for B.A. degree; Y.W.C.A. '21-'24;\nCabinet '23-'24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        973.5098275124731,
+        847.44,
+        1427.1218018531717,
+        1454.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        356.2073385602281,
+        1087.44,
+        756.3613856022808,
+        1151.28
+      ],
+      "text": "FRANCES LOUISE HARFORD\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        238.17067426942262,
+        1171.92,
+        752.6544490377761,
+        1200.0
+      ],
+      "text": "Candidate for B. A. degree; May Fete '24."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.26863578047042,
+        1428.72,
+        693.5385659301497,
+        2041.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        983.0698218104062,
+        1668.72,
+        1242.1651774768354,
+        1734.48
+      ],
+      "text": "ROTZIEN HARLAN\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        796.3572801140413,
+        1753.2,
+        1306.9390163934427,
+        1783.2
+      ],
+      "text": "Candidate for B. a. degree; May Fette '24."
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1078><x_0.4346><y_0.3688><class_Picture>\n\n<x_0.4707><y_0.1133><x_0.8086><y_0.1977><class_Picture>\n\n<x_0.5723><y_0.2313>LOTTIE ANNA GRAY\nHouston, Texas<x_0.7236><y_0.2586><class_Caption>\n\n<x_0.4844><y_0.2672>Candidate for B.A. degree; Y.W.C.A. '21-'24;\nCabinet '23-'24.<x_0.8115><y_0.2883><class_Caption>\n\n<x_0.5771><y_0.3531><x_0.8096><y_0.6062><class_Picture>\n\n<x_0.2607><y_0.4531>FRANCES LOUISE HARFORD\nHouston, Texas<x_0.4658><y_0.4797><class_Caption>\n\n<x_0.2002><y_0.4883>Candidate for B. A. degree; May Fete '24.<x_0.4639><y_0.5><class_Caption>\n\n<x_0.1982><y_0.5953><x_0.4336><y_0.8508><class_Picture>\n\n<x_0.582><y_0.6953>ROTZIEN HARLAN\nHouston, Texas<x_0.7148><y_0.7227><class_Caption>\n\n<x_0.4863><y_0.7305>Candidate for B. a. degree; May Fette '24.<x_0.748><y_0.743><class_Caption>",
+  "elapsed_sec": 1.633929193019867,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 62,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

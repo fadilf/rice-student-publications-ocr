@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.04761273885345,
+        283.2,
+        954.371668789809,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1053.2450649681527,
+        510.0,
+        1302.866262420382,
+        553.2
+      ],
+      "text": "HAMMOND, JANICE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        980.8939210191082,
+        667.44,
+        1217.0589757961784,
+        708.72
+      ],
+      "text": "HARLAN, ROTZEIN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1125.5962089171976,
+        766.8000000000001,
+        1375.217406369427,
+        810.0
+      ],
+      "text": "HARPER, JUVANTA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1095.1736254777072,
+        894.4799999999999,
+        1264.6430165605097,
+        933.84
+      ],
+      "text": "HARRIS, JOY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.8440866242038,
+        1050.0,
+        1352.4004687898089,
+        1093.2
+      ],
+      "text": "JEANER, WILLIAM EARNEST Laredo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1074.3068535031848,
+        1149.36,
+        1378.9227210191082,
+        1192.56
+      ],
+      "text": "HEARD, ARTHUR FEILD McKinney, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1079.962333757962,
+        1274.88,
+        1281.8044738853503,
+        1318.0800000000002
+      ],
+      "text": "HEISIG, DORRIS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.7942522292993,
+        1430.6399999999999,
+        1365.6615949044585,
+        1477.44
+      ],
+      "text": "HENDERSON, JOSEPH CALVIN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.7942522292993,
+        1530.0,
+        1380.8728866242036,
+        1576.8000000000002
+      ],
+      "text": "HENNING, CHARLES HERBERT Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.7444178343949,
+        1773.84,
+        1268.5433477707006,
+        1816.8
+      ],
+      "text": "HENRY, THOMAS, JR. Simpson, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1076.2570191082802,
+        1873.1999999999998,
+        1378.9227210191082,
+        1918.0800000000002
+      ],
+      "text": "HAROLD, VICTOR HUGO Corpus Christi, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.118><x_0.5645><y_0.8516><class_Picture>\n\n<x_0.6152><y_0.2125>HAMMOND, JANICE Houston, Texas<x_0.7432><y_0.2305><class_Caption>\n\n<x_0.5781><y_0.2781>HARLAN, ROTZEIN Houston, Texas<x_0.6992><y_0.2953><class_Caption>\n\n<x_0.6523><y_0.3195>HARPER, JUVANTA Houston, Texas<x_0.7803><y_0.3375><class_Caption>\n\n<x_0.6367><y_0.3727>HARRIS, JOY Houston, Texas<x_0.7236><y_0.3891><class_Caption>\n\n<x_0.5791><y_0.4375>JEANER, WILLIAM EARNEST Laredo, Texas<x_0.7686><y_0.4555><class_Caption>\n\n<x_0.626><y_0.4789>HEARD, ARTHUR FEILD McKinney, Texas<x_0.7822><y_0.4969><class_Caption>\n\n<x_0.6289><y_0.5312>HEISIG, DORRIS Houston, Texas<x_0.7324><y_0.5492><class_Caption>\n\n<x_0.5801><y_0.5961>HENDERSON, JOSEPH CALVIN Houston, Texas<x_0.7754><y_0.6156><class_Caption>\n\n<x_0.5801><y_0.6375>HENNING, CHARLES HERBERT Dallas, Texas<x_0.7832><y_0.657><class_Caption>\n\n<x_0.5811><y_0.7391>HENRY, THOMAS, JR. Simpson, Texas<x_0.7256><y_0.757><class_Caption>\n\n<x_0.627><y_0.7805>HAROLD, VICTOR HUGO Corpus Christi, Texas<x_0.7822><y_0.7992><class_Caption>",
+  "elapsed_sec": 1.1039117872714996,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 118,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

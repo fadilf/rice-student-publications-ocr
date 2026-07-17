@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        199.96285714285713,
+        210.0,
+        1404.0318857142856,
+        1904.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        516.1967999999999,
+        1983.84,
+        1087.7979428571427,
+        2028.72
+      ],
+      "text": "_Engravers for the Rice Campanile_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        371.4432,
+        2092.56,
+        1232.551542857143,
+        2131.92
+      ],
+      "text": "PARKE ENGRAVING COMPANY"
+    }
+  ],
+  "raw_text": "<x_0.165><y_0.0875><x_0.7822><y_0.7937><class_Picture>\n\n<x_0.3271><y_0.8266>_Engravers for the Rice Campanile_<x_0.6201><y_0.8453><class_Caption>\n\n<x_0.2529><y_0.8719>PARKE ENGRAVING COMPANY<x_0.6943><y_0.8883><class_Caption>",
+  "elapsed_sec": 1.9513720870018005,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 281,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        469.63119276270004,
+        408.72,
+        1304.1491941544884,
+        480.0
+      ],
+      "text": "THE WRITING CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.2443423799583,
+        283.2,
+        410.51055810716764,
+        418.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        372.46262491301326,
+        1768.0800000000002,
+        460.07043006263046,
+        1921.9199999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3086><y_0.1703>THE WRITING CLUB<x_0.7363><y_0.2><class_Title>\n\n<x_0.2305><y_0.118><x_0.2783><y_0.1742><class_Picture>\n\n<x_0.2588><y_0.7367><x_0.3037><y_0.8008><class_Picture>",
+  "elapsed_sec": 2.5601762533187866,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 220,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

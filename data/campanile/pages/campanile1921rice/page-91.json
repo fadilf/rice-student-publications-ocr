@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.24263460410558,
+        301.92,
+        1389.9727178885632,
+        922.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        628.0346815249268,
+        1096.8,
+        972.9160046920821,
+        1143.8400000000001
+      ],
+      "text": "TIDWELL, WYATT RODNEY<br>\nMexia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        254.67333958944283,
+        1211.2800000000002,
+        612.819329032258,
+        1258.08
+      ],
+      "text": "TAYLOR, HAROLD SPENCER<br>\nOrange, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        256.62402580645164,
+        1323.84,
+        521.3321454545455,
+        1370.64
+      ],
+      "text": "WALL, HILDA JOYCE<br>\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1012.9050721407626,
+        1209.3600000000001,
+        1351.9343366568914,
+        1256.1599999999999
+      ],
+      "text": "TRUSSELL, HUGHIE DUNN<br>\nMount Calm, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        980.5236809384165,
+        1321.9199999999998,
+        1353.8850228739002,
+        1368.72
+      ],
+      "text": "WATERS, WILLIAM ALPHEUS<br>\nGalveston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.19332082111436,
+        1543.2,
+        1391.9234041055718,
+        2019.3600000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1258><x_0.8027><y_0.3844><class_Picture>\n\n<x_0.4121><y_0.457>TIDWELL, WYATT RODNEY<br>\nMexia, Texas<x_0.5889><y_0.4766><class_Caption>\n\n<x_0.2207><y_0.5047>TAYLOR, HAROLD SPENCER<br>\nOrange, Texas<x_0.4043><y_0.5242><class_Caption>\n\n<x_0.2217><y_0.5516>WALL, HILDA JOYCE<br>\nHouston, Texas<x_0.3574><y_0.5711><class_Caption>\n\n<x_0.6094><y_0.5039>TRUSSELL, HUGHIE DUNN<br>\nMount Calm, Texas<x_0.7832><y_0.5234><class_Caption>\n\n<x_0.5928><y_0.5508>WATERS, WILLIAM ALPHEUS<br>\nGalveston, Texas<x_0.7842><y_0.5703><class_Caption>\n\n<x_0.2061><y_0.643><x_0.8037><y_0.8414><class_Picture>",
+  "elapsed_sec": 1.1203775703907013,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 91,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.87793819241983,
+        337.44,
+        1388.6781760932943,
+        1685.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        617.3632373177842,
+        1760.64,
+        1023.0105376093294,
+        1796.1599999999999
+      ],
+      "text": "STOCKTON AXSON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        670.6044454810495,
+        1816.8,
+        965.8688746355684,
+        1843.2
+      ],
+      "text": "Professor of English Literature"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.71593702623906,
+        1861.92,
+        592.5953492711369,
+        1888.08
+      ],
+      "text": "Sketched from life by Margaret Brisbine"
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1406><x_0.7998><y_0.7023><class_Picture>\n\n<x_0.4043><y_0.7336>STOCKTON AXSON<x_0.6123><y_0.7484><class_Caption>\n\n<x_0.4316><y_0.757>Professor of English Literature<x_0.583><y_0.768><class_Caption>\n\n<x_0.1963><y_0.7758>Sketched from life by Margaret Brisbine<x_0.3916><y_0.7867><class_Caption>",
+  "elapsed_sec": 0.836749792098999,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 12,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

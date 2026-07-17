@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        299.8959075852471,
+        264.48,
+        1309.2252726513568,
+        356.16
+      ],
+      "text": "THE INTERURBAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.94516576200417,
+        442.56,
+        1390.9310307585247,
+        635.52
+      ],
+      "text": "COOL CLEAN COMFORTABLE SERVICE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        221.70018204592904,
+        699.36,
+        1389.1760144746,
+        731.2800000000001
+      ],
+      "text": "TRAINS EVERY HOUR ON THE HOUR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        514.9829032707028,
+        763.2,
+        1086.3382045929018,
+        828.72
+      ],
+      "text": "Apply to the Passenger Department for Information and Rates"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        509.3278508002783,
+        913.2,
+        1105.44838190675,
+        956.16
+      ],
+      "text": "Reduced Rates for Special Parties"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        358.98145581071674,
+        1020.0,
+        1248.1897063326373,
+        1111.92
+      ],
+      "text": "TO GALVESTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        648.3641408489909,
+        1646.1599999999999,
+        968.3621099512874,
+        1698.72
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        431.3271270702853,
+        1745.52,
+        1191.0541762004177,
+        1814.8799999999999
+      ],
+      "text": "Anderson Clayton & Co."
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.1102>THE INTERURBAN<x_0.7393><y_0.1484><class_Caption>\n\n<x_0.1807><y_0.1844>COOL CLEAN COMFORTABLE SERVICE<x_0.7812><y_0.2648><class_Caption>\n\n<x_0.1816><y_0.2914>TRAINS EVERY HOUR ON THE HOUR<x_0.7803><y_0.3047><class_Caption>\n\n<x_0.332><y_0.318>Apply to the Passenger Department for Information and Rates<x_0.625><y_0.3453><class_Caption>\n\n<x_0.3291><y_0.3805>Reduced Rates for Special Parties<x_0.6348><y_0.3984><class_Caption>\n\n<x_0.252><y_0.425>TO GALVESTON<x_0.708><y_0.4633><class_Title>\n\n<x_0.4004><y_0.6859>_Compliments of_<x_0.5645><y_0.7078><class_Caption>\n\n<x_0.2891><y_0.7273>Anderson Clayton & Co.<x_0.6787><y_0.7562><class_Caption>",
+  "elapsed_sec": 1.7464168071746826,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 339,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

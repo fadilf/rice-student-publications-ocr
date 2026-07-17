@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.80422348650623,
+        1205.52,
+        994.6436831509847,
+        1533.84
+      ],
+      "text": "# EDIOR"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.52611057622178,
+        307.44,
+        1364.056295258935,
+        2238.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.5023># EDIOR<x_0.5977><y_0.6391><class_Caption>\n\n<x_0.1562><y_0.1281><x_0.7871><y_0.9328><class_Picture>",
+  "elapsed_sec": 3.021976947784424,
+  "image_size": [
+    1607,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 39,
+  "render_size": [
+    1607,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        324.4748424908425,
+        320.64,
+        815.7997948717948,
+        480.0
+      ],
+      "text": "# FOX STUDIO 1014<sup>1</sup> Capitol Preston 2101"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        512.8908424908424,
+        1188.72,
+        1130.0215091575092,
+        1241.28
+      ],
+      "text": "_\"Your kind of studio\"_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        840.5708424908424,
+        1964.8799999999999,
+        1312.976175824176,
+        2058.72
+      ],
+      "text": "FOX on your portraits lends distinction"
+    }
+  ],
+  "raw_text": "<x_0.2559><y_0.1336># FOX STUDIO 1014<sup>1</sup> Capitol Preston 2101<x_0.5078><y_0.2><class_Title>\n\n<x_0.3525><y_0.4953>_\"Your kind of studio\"_<x_0.6689><y_0.5172><class_Caption>\n\n<x_0.5205><y_0.8187>FOX on your portraits lends distinction<x_0.7627><y_0.8578><class_Caption>",
+  "elapsed_sec": 1.4213359355926514,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 374,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

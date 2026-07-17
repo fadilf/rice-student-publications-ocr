@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.0910333560245,
+        264.48,
+        1488.308774948945,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        686.4236634445201,
+        2004.48,
+        1015.8773130020421,
+        2051.28
+      ],
+      "text": "_Chemistry Building_"
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.1102><x_0.8213><y_0.8172><class_Picture>\n\n<x_0.4102><y_0.8352>_Chemistry Building_<x_0.5791><y_0.8547><class_Caption>",
+  "elapsed_sec": 0.7293175160884857,
+  "image_size": [
+    1722,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 16,
+  "render_size": [
+    1722,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

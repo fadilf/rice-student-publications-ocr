@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        430.94991783937456,
+        103.19999999999999,
+        927.8617108742003,
+        153.84
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.34473233830846,
+        328.08,
+        608.0283746979388,
+        382.55999999999995
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        177.618513148543,
+        451.92,
+        577.41018336887,
+        525.12
+      ],
+      "text": "AUSTIN, EDWARD HERBERT<br> San Antonio, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        179.3736960909737,
+        571.9200000000001,
+        575.6550004264392,
+        643.2
+      ],
+      "text": "AYRES, DOROTHY VIRGINIA<br> Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        213.6972736318408,
+        806.16,
+        541.3314228855721,
+        877.4399999999999
+      ],
+      "text": "BECKER, CLARA JULIA<br> Houston , Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        227.15367619047618,
+        924.48,
+        528.0700406538735,
+        997.44
+      ],
+      "text": "BENTON, FRED FOX<br> Pine Bluff, Arkansas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        215.64747690120825,
+        1160.6399999999999,
+        539.3812196162046,
+        1233.84
+      ],
+      "text": "BLAIR, LYMAN CURTIS<br> Clarksville, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        219.54788343994312,
+        1280.6399999999999,
+        537.4310163468372,
+        1351.92
+      ],
+      "text": "BOBB, CLARA GLADYS<br> Houston,Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        208.0416841506752,
+        1522.56,
+        550.8874189054726,
+        1593.8400000000001
+      ],
+      "text": "BOBB, Ruth Marjorie<br> Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        202.3860946695096,
+        1640.6399999999999,
+        556.5430083866382,
+        1713.84
+      ],
+      "text": "BULL, CLYDE FERGUSON<br> Houston, texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        204.14127761194032,
+        1874.88,
+        558.4932116560057,
+        1948.08
+      ],
+      "text": "BURDICK, ROLLA FRANK<br> Houston, TXas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        716.459676474769,
+        271.92,
+        1251.7904739161336,
+        2111.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1348.9105967306325,
+        104.88000000000001,
+        1529.694439800995,
+        2231.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.043># COMPANIES<x_0.5527><y_0.0641><class_Title>\n\n<x_0.1494><y_0.1367><x_0.3887><y_0.1594><class_Picture>\n\n<x_0.168><y_0.1883>AUSTIN, EDWARD HERBERT<br> San Antonio, Texas<x_0.373><y_0.2188><class_List-item>\n\n<x_0.1689><y_0.2383>AYRES, DOROTHY VIRGINIA<br> Houston, Texas<x_0.3721><y_0.268><class_List-item>\n\n<x_0.1865><y_0.3359>BECKER, CLARA JULIA<br> Houston , Texas<x_0.3545><y_0.3656><class_List-item>\n\n<x_0.1934><y_0.3852>BENTON, FRED FOX<br> Pine Bluff, Arkansas<x_0.3477><y_0.4156><class_List-item>\n\n<x_0.1875><y_0.4836>BLAIR, LYMAN CURTIS<br> Clarksville, Texas<x_0.3535><y_0.5141><class_List-item>\n\n<x_0.1895><y_0.5336>BOBB, CLARA GLADYS<br> Houston,Texas<x_0.3525><y_0.5633><class_List-item>\n\n<x_0.1836><y_0.6344>BOBB, Ruth Marjorie<br> Houston, Texas<x_0.3594><y_0.6641><class_List-item>\n\n<x_0.1807><y_0.6836>BULL, CLYDE FERGUSON<br> Houston, texas<x_0.3623><y_0.7141><class_List-item>\n\n<x_0.1816><y_0.7812>BURDICK, ROLLA FRANK<br> Houston, TXas<x_0.3633><y_0.8117><class_List-item>\n\n<x_0.4443><y_0.1133><x_0.7188><y_0.8797><class_Picture>\n\n<x_0.7686><y_0.0437><x_0.8613><y_0.9297><class_Picture>",
+  "elapsed_sec": 1.6597495377063751,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 89,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        400.24355555555564,
+        481.92,
+        1331.6444444444444,
+        1882.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        657.3297066666667,
+        1929.36,
+        1097.3800533333333,
+        1974.48
+      ],
+      "text": "_Capt. M. H. Alexander_"
+    }
+  ],
+  "raw_text": "<x_0.2725><y_0.2008><x_0.75><y_0.7844><class_Picture>\n\n<x_0.4043><y_0.8039>_Capt. M. H. Alexander_<x_0.6299><y_0.8227><class_Caption>",
+  "elapsed_sec": 1.666628360748291,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 256,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

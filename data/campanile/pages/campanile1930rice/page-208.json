@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        350.6248827586207,
+        279.36,
+        1646.0201931034483,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1219.3591172413794,
+        1978.0800000000002,
+        1647.9710896551724,
+        1998.72
+      ],
+      "text": "ROWENA MACLAUGHLIN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        365.84187586206895,
+        2060.64,
+        1649.9219862068967,
+        2135.52
+      ],
+      "text": "ALICIE INSTRIBUTIR"
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1164><x_0.8906><y_0.8156><class_Picture>\n\n<x_0.6719><y_0.8242>ROWENA MACLAUGHLIN<x_0.8916><y_0.8328><class_Caption>\n\n<x_0.2344><y_0.8586>ALICIE INSTRIBUTIR<x_0.8926><y_0.8898><class_Caption>",
+  "elapsed_sec": 0.8007934391498566,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 208,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

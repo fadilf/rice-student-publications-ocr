@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        454.66754027676626,
+        315.12,
+        1246.9602342316095,
+        361.91999999999996
+      ],
+      "text": "# DEDICATION OF AUTRY HOUSE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        256.7406182083029,
+        506.16,
+        847.0113503277495,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        930.8621646030589,
+        393.84,
+        1444.887156300073,
+        810.0
+      ],
+      "text": "Immediately following the Bac- calaureate Services on Sunday morning, June 5, 1921, a form of service for the laying of the corner stone of Autry House was held on the ground opposite the Insti- tute. Autry House is a memorial to James Lockhart Autry and pre sented to the Protestant Episcopal Church in the Diocese of Texas by Mrs. James Lockhart Autry,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        262.3956731245448,
+        815.52,
+        1442.9371373634376,
+        909.36
+      ],
+      "text": "James Lockhart Autry, Jr., and Allie May Autry, for a \"Community House to be used and enjoyed by the student body and Faculty of Rice Institute.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        260.44565418790967,
+        931.92,
+        1446.837175236708,
+        1168.0800000000002
+      ],
+      "text": "The memorial services were held by Rev. Harris Masterson, Jr., Head of Autry House, and the music was under the direction of Mrs. H. M. Garwood. After hymns, readings, and prayers, the corner stone was laid by James Lockhart Autry. Jr., of the Rice Class of 1921 with these words, \"In the faith of Jesus Christ we place this corner stone in the name of God the Father, God the Son and God the Holy Ghost. Amen.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.34569206117993,
+        1192.56,
+        1448.787194173343,
+        1310.64
+      ],
+      "text": "Addresses were made by Rev. Harris MastersON, Mr. C. H. Atkinson, Rice 1921 and Rev. Peter Gray Sears. Prayers were read and the services closed with a hymn."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        262.3956731245448,
+        1344.48,
+        1446.837175236708,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3203><y_0.1313># DEDICATION OF AUTRY HOUSE<x_0.7266><y_0.1508><class_Title>\n\n<x_0.2188><y_0.2109><x_0.5215><y_0.3352><class_Picture>\n\n<x_0.5645><y_0.1641>Immediately following the Bac- calaureate Services on Sunday morning, June 5, 1921, a form of service for the laying of the corner stone of Autry House was held on the ground opposite the Insti- tute. Autry House is a memorial to James Lockhart Autry and pre sented to the Protestant Episcopal Church in the Diocese of Texas by Mrs. James Lockhart Autry,<x_0.8281><y_0.3375><class_Text>\n\n<x_0.2217><y_0.3398>James Lockhart Autry, Jr., and Allie May Autry, for a \"Community House to be used and enjoyed by the student body and Faculty of Rice Institute.\"<x_0.8271><y_0.3789><class_Text>\n\n<x_0.2207><y_0.3883>The memorial services were held by Rev. Harris Masterson, Jr., Head of Autry House, and the music was under the direction of Mrs. H. M. Garwood. After hymns, readings, and prayers, the corner stone was laid by James Lockhart Autry. Jr., of the Rice Class of 1921 with these words, \"In the faith of Jesus Christ we place this corner stone in the name of God the Father, God the Son and God the Holy Ghost. Amen.\"<x_0.8291><y_0.4867><class_Text>\n\n<x_0.2227><y_0.4969>Addresses were made by Rev. Harris MastersON, Mr. C. H. Atkinson, Rice 1921 and Rev. Peter Gray Sears. Prayers were read and the services closed with a hymn.<x_0.8301><y_0.5461><class_Text>\n\n<x_0.2217><y_0.5602><x_0.8291><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.2991756200790405,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 122,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

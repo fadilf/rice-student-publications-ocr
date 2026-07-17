@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        244.1465707865169,
+        80.64,
+        1348.7920359550562,
+        144.48
+      ],
+      "text": "# Rice University"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.1655820224719,
+        258.72,
+        1375.316008988764,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        685.8877393258427,
+        796.8000000000001,
+        893.5938516853934,
+        832.56
+      ],
+      "text": "SAMMY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.21528988764047,
+        853.1999999999999,
+        767.8000089887639,
+        1046.16
+      ],
+      "text": "The night before the A. and M. game, November thirteenth, marked the return of an old figure to Rice: Sammy was back again after eight years."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.21528988764047,
+        1048.08,
+        769.7503011235954,
+        1395.1200000000001
+      ],
+      "text": "In body, he was not the Sammy that the Owl Protective Associa- tion back in 1917 had rescued from the Aggie cadets, after the latter had kidnapped him; but he was the same in spirit, reincarnated under the direction of the Rally Club by John Clark Tidden and a group of architects."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.7809977528091,
+        851.2800000000001,
+        1379.216593258427,
+        1237.4399999999998
+      ],
+      "text": "That night in the commons, Sam- my was put in the spotlight, the band played \"For Rice's Honor,\" and the greatest rally in the short history of Rice ended just before the great parade began. The next day the Aggies invaded Rice, and Sammy made a majestic debut upon the field, while all Rice stood, uncovered, and cheered his return."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        809.7312898876404,
+        1245.1200000000001,
+        1379.216593258427,
+        1400.64
+      ],
+      "text": "Two veterans--T. P. Jackson and J. S. Waters, a former O. P. A.-- were at Rice this year to witness the return of Sammy."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.7717213483146,
+        1432.56,
+        1377.2663011235957,
+        1974.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        617.4324853932584,
+        2008.08,
+        963.999397752809,
+        2028.72
+      ],
+      "text": "SAMMY AND THE O.P.A.’S. 1917"
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.0336># Rice University<x_0.7637><y_0.0602><class_Title>\n\n<x_0.1768><y_0.1078><x_0.7773><y_0.3156><class_Picture>\n\n<x_0.4238><y_0.332>SAMMY<x_0.5303><y_0.3469><class_Section-header>\n\n<x_0.1758><y_0.3555>The night before the A. and M. game, November thirteenth, marked the return of an old figure to Rice: Sammy was back again after eight years.<x_0.4658><y_0.4359><class_Text>\n\n<x_0.1758><y_0.4367>In body, he was not the Sammy that the Owl Protective Associa- tion back in 1917 had rescued from the Aggie cadets, after the latter had kidnapped him; but he was the same in spirit, reincarnated under the direction of the Rally Club by John Clark Tidden and a group of architects.<x_0.4668><y_0.5813><class_Text>\n\n<x_0.4863><y_0.3547>That night in the commons, Sam- my was put in the spotlight, the band played \"For Rice's Honor,\" and the greatest rally in the short history of Rice ended just before the great parade began. The next day the Aggies invaded Rice, and Sammy made a majestic debut upon the field, while all Rice stood, uncovered, and cheered his return.<x_0.7793><y_0.5156><class_Text>\n\n<x_0.4873><y_0.5188>Two veterans--T. P. Jackson and J. S. Waters, a former O. P. A.-- were at Rice this year to witness the return of Sammy.<x_0.7793><y_0.5836><class_Text>\n\n<x_0.1807><y_0.5969><x_0.7783><y_0.8227><class_Picture>\n\n<x_0.3887><y_0.8367>SAMMY AND THE O.P.A.’S. 1917<x_0.5664><y_0.8453><class_Page-footer>",
+  "elapsed_sec": 1.9932179152965546,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 139,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

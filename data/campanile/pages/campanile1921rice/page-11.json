@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 11,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1641,
+        2400
+      ],
+      "text": "Foreword\n\nThis book is the students' record of the past year. The editors have tried to make it a true account of, as well as a companion ready to carry you back to the moments of work and play that have made this a year worthy to be remembered.\n\nAll the activities and events could not be recorded; but the editors hope that, in their selection of those that they considered the most characteristic of Rice, they have won your approval for the\n\nCampanile '21\n"
+    }
+  ],
+  "raw_text": "Foreword\n\nThis book is the students' record of the past year. The editors have tried to make it a true account of, as well as a companion ready to carry you back to the moments of work and play that have made this a year worthy to be remembered.\n\nAll the activities and events could not be recorded; but the editors hope that, in their selection of those that they considered the most characteristic of Rice, they have won your approval for the\n\nCampanile '21\n",
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.69",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

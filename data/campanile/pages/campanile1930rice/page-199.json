@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        112.42041379310345,
+        286.8,
+        895.5102896551725,
+        701.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        939.210372413793,
+        281.28,
+        1415.6193103448275,
+        309.35999999999996
+      ],
+      "text": "THE WRITING CLUB"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1005.9310344827586,
+        397.44,
+        1344.9968551724137,
+        425.52000000000004
+      ],
+      "text": "_THE PICTURES_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        937.2594758620689,
+        474.47999999999996,
+        1320.2204689655173,
+        498.72
+      ],
+      "text": "Top: Ayson, Seaborn (President)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        941.1612689655171,
+        637.44,
+        1417.3751172413793,
+        697.44
+      ],
+      "text": "Bottom: Felder, Drake; Griffin (Secretary-Treasurer), Mattson; Talbot, Wright"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        891.6084965517241,
+        766.8000000000001,
+        1413.6684137931034,
+        1980.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.37131034482758,
+        2062.56,
+        1424.9836137931036,
+        2143.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1045><y_0.1195><x_0.5059><y_0.2922><class_Picture>\n\n<x_0.5283><y_0.1172>THE WRITING CLUB<x_0.7725><y_0.1289><class_Section-header>\n\n<x_0.5625><y_0.1656>_THE PICTURES_<x_0.7363><y_0.1773><class_Section-header>\n\n<x_0.5273><y_0.1977>Top: Ayson, Seaborn (President)<x_0.7236><y_0.2078><class_Text>\n\n<x_0.5293><y_0.2656>Bottom: Felder, Drake; Griffin (Secretary-Treasurer), Mattson; Talbot, Wright<x_0.7734><y_0.2906><class_Text>\n\n<x_0.5039><y_0.3195><x_0.7715><y_0.825><class_Picture>\n\n<x_0.1055><y_0.8594><x_0.7773><y_0.893><class_Picture>",
+  "elapsed_sec": 5.210190773010254,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 199,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

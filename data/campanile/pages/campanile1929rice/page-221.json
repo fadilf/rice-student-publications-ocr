@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        197.05189700765484,
+        213.84,
+        1384.147412665275,
+        1867.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        422.0224968684761,
+        1935.1200000000001,
+        1159.3719304105778,
+        1996.8
+      ],
+      "text": "VANITY FAIR"
+    }
+  ],
+  "raw_text": "<x_0.1689><y_0.0891><x_0.7773><y_0.7781><class_Picture>\n\n<x_0.2842><y_0.8063>VANITY FAIR<x_0.6621><y_0.832><class_Caption>",
+  "elapsed_sec": 2.5601762533187866,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 221,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

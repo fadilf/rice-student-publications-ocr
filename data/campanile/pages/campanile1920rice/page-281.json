@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        592.5953492711369,
+        406.8,
+        1028.666197084548,
+        446.16
+      ],
+      "text": "OPPOSITE RICE HOTEL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        116.54483965014576,
+        448.08,
+        1447.7700664723031,
+        965.52
+      ],
+      "text": "CARROLL FLORIST 922 TEXAS AVE PHONE PRES. 3988"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.31058192419823,
+        1331.28,
+        529.7980268221575,
+        1368.72
+      ],
+      "text": "_Compliments_"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        139.36250029154522,
+        1432.56,
+        724.0406763848397,
+        1522.56
+      ],
+      "text": "MAHDEEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.1598227405248,
+        1586.16,
+        659.2931265306123,
+        1678.0800000000002
+      ],
+      "text": "The GUARANTEED Dandruff Remedy"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        213.66616443148692,
+        2045.52,
+        644.0813527696794,
+        2079.3599999999997
+      ],
+      "text": "KNOWN EVERYWHERE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        819.2117737609329,
+        1398.72,
+        1118.1816349854228,
+        1574.88
+      ],
+      "text": "Lively Styles for Young Men"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        817.261546355685,
+        1625.52,
+        1135.3436361516035,
+        1886.16
+      ],
+      "text": "Styles of distinction and snap--just what the college chap wants--with the prices down to low- est levels."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        847.8801166180758,
+        2077.44,
+        1426.7076104956268,
+        2139.36
+      ],
+      "text": "_NATHAN’S_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        956.312760349854,
+        2173.2,
+        1310.6690798833818,
+        2255.52
+      ],
+      "text": "QUALITY SHOP MAIN and CAPITOL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1238.315643148688,
+        1254.48,
+        1445.8198390670555,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3916><y_0.1695>OPPOSITE RICE HOTEL<x_0.6152><y_0.1859><class_Caption>\n\n<x_0.1475><y_0.1867>CARROLL FLORIST 922 TEXAS AVE PHONE PRES. 3988<x_0.8301><y_0.4023><class_Caption>\n\n<x_0.2607><y_0.5547>_Compliments_<x_0.3594><y_0.5703><class_Caption>\n\n<x_0.1592><y_0.5969>MAHDEEN<x_0.459><y_0.6344><class_Title>\n\n<x_0.1914><y_0.6609>The GUARANTEED Dandruff Remedy<x_0.4258><y_0.6992><class_Text>\n\n<x_0.1973><y_0.8523>KNOWN EVERYWHERE<x_0.418><y_0.8664><class_Text>\n\n<x_0.5078><y_0.5828>Lively Styles for Young Men<x_0.6611><y_0.6562><class_Section-header>\n\n<x_0.5068><y_0.6773>Styles of distinction and snap--just what the college chap wants--with the prices down to low- est levels.<x_0.6699><y_0.7859><class_Text>\n\n<x_0.5225><y_0.8656>_NATHAN’S_<x_0.8193><y_0.8914><class_Text>\n\n<x_0.5781><y_0.9055>QUALITY SHOP MAIN and CAPITOL<x_0.7598><y_0.9398><class_Text>\n\n<x_0.7227><y_0.5227><x_0.8291><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.1820738911628723,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 281,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

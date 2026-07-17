@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        444.2113000710733,
+        133.2,
+        939.3679101634684,
+        181.92000000000002
+      ],
+      "text": "# Camping"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        97.66017910447762,
+        459.35999999999996,
+        1230.728278606965,
+        699.36
+      ],
+      "text": "# A. R.C."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.1491047619047,
+        384.48,
+        920.2559181236674,
+        703.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.62694754797437,
+        811.92,
+        1236.3838680881308,
+        1297.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.57715081734186,
+        1170.0,
+        1232.6784818763324,
+        1541.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        112.8717646055437,
+        1608.72,
+        1228.7780753375976,
+        1985.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1354.5661862117981,
+        136.8,
+        1537.3002325515283,
+        2266.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.0555># Camping<x_0.5586><y_0.0758><class_Title>\n\n<x_0.127><y_0.1914># A. R.C.<x_0.708><y_0.2914><class_Text>\n\n<x_0.2939><y_0.1602><x_0.5488><y_0.293><class_Picture>\n\n<x_0.1357><y_0.3383><x_0.7109><y_0.5406><class_Picture>\n\n<x_0.1367><y_0.4875><x_0.709><y_0.6422><class_Picture>\n\n<x_0.1348><y_0.6703><x_0.707><y_0.8273><class_Picture>\n\n<x_0.7715><y_0.057><x_0.8652><y_0.9445><class_Picture>",
+  "elapsed_sec": 2.0909639298915863,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 247,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

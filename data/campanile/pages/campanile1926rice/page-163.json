@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        640.2509033707864,
+        150.0,
+        895.3491146067415,
+        181.92000000000002
+      ],
+      "text": "# DIVERSIONS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        118.35272808988763,
+        217.44,
+        1428.754013483146,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.42756853932585,
+        796.8000000000001,
+        1327.7288808988765,
+        823.2
+      ],
+      "text": "Rice’s one-hole course gives ample opportunity for practice to embryonic golfers"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        116.40243595505619,
+        990.0,
+        577.4514966292135,
+        1668.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        156.3834247191011,
+        1702.5600000000002,
+        546.8319101123594,
+        1754.8799999999999
+      ],
+      "text": "At odd times, amid the quiet of study, a radio blares out"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        110.74658876404492,
+        1897.4399999999998,
+        685.8877393258427,
+        2169.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        145.07173033707863,
+        2197.44,
+        653.5128898876403,
+        2250.0
+      ],
+      "text": "In the late afternoon, all Rice gathers along the boulevard for an airing"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        908.8061303370788,
+        1029.36,
+        1438.3104449438201,
+        1473.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        963.999397752809,
+        1496.1599999999999,
+        1394.4288719101125,
+        1548.72
+      ],
+      "text": "Most anybody’s car may become a palace for \"auto bridge\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        906.8558382022472,
+        1672.56,
+        1440.0657078651684,
+        2167.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        965.9496898876405,
+        2191.92,
+        1396.379164044944,
+        2242.56
+      ],
+      "text": "The Scullions’ Ball was called a diversion"
+    }
+  ],
+  "raw_text": "<x_0.4004><y_0.0625># DIVERSIONS<x_0.5312><y_0.0758><class_Title>\n\n<x_0.1328><y_0.0906><x_0.8047><y_0.3211><class_Picture>\n\n<x_0.1836><y_0.332>Rice’s one-hole course gives ample opportunity for practice to embryonic golfers<x_0.7529><y_0.343><class_Text>\n\n<x_0.1318><y_0.4125><x_0.3682><y_0.6953><class_Picture>\n\n<x_0.1523><y_0.7094>At odd times, amid the quiet of study, a radio blares out<x_0.3525><y_0.7312><class_Caption>\n\n<x_0.1289><y_0.7906><x_0.4238><y_0.9039><class_Picture>\n\n<x_0.1465><y_0.9156>In the late afternoon, all Rice gathers along the boulevard for an airing<x_0.4072><y_0.9375><class_Caption>\n\n<x_0.5381><y_0.4289><x_0.8096><y_0.6141><class_Picture>\n\n<x_0.5664><y_0.6234>Most anybody’s car may become a palace for \"auto bridge\"<x_0.7871><y_0.6453><class_Caption>\n\n<x_0.5371><y_0.6969><x_0.8105><y_0.9031><class_Picture>\n\n<x_0.5674><y_0.9133>The Scullions’ Ball was called a diversion<x_0.7881><y_0.9344><class_Caption>",
+  "elapsed_sec": 1.2617522776126862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 163,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

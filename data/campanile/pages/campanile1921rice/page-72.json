@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        167.0875284457478,
+        358.08,
+        1340.4252879765397,
+        941.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        197.51823343108506,
+        1025.52,
+        485.24445043988266,
+        1046.16
+      ],
+      "text": "**WILLETT WILSON, JR.**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        254.67333958944283,
+        1064.8799999999999,
+        428.0893442815249,
+        1085.52
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        165.13684222873903,
+        1106.1599999999999,
+        517.6258416422288,
+        1186.8
+      ],
+      "text": "Candidate for B. A. degree;<br> Owl Literary Society '17-'18; Les Hiboux '18-'19; Y. M. C. A. '19-'21; Alpha Rho."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        584.1442416422287,
+        1125.12,
+        908.15322228739,
+        1143.8400000000001
+      ],
+      "text": "# LUCY MADALYN ZIMMER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        658.4653865102639,
+        1166.16,
+        831.881391202346,
+        1188.72
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        568.9288891495601,
+        1207.44,
+        919.4672023460411,
+        1387.4399999999998
+      ],
+      "text": "Candidate for B. a. degree; E. B. L. S. '18-’21; Choral Club '18; Hiking Club '19; Y, W. C. A. ’19-’21, Cabinet ’21; Writers’ Club ’20-’21; Life Service Band ’20-’31; Tennis Club ’18-’2I; Assistant in English ’20-’ 21; Associate Editor Thresher ’21; Honor Council ’20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        993.7883472140763,
+        1359.3600000000001,
+        1331.0619941348973,
+        1380.0
+      ],
+      "text": "## CHARLES PATTON WILSON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1077.6678545454545,
+        1398.72,
+        1250.888790615836,
+        1421.28
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        988.1313571847508,
+        1441.92,
+        1336.7189841642228,
+        1500.0
+      ],
+      "text": "Candidate for B. s. degree; Engineering Society: Cl ass Treasurer ’21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        161.43053841642228,
+        1578.72,
+        1329.1113079178883,
+        2032.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.1492><x_0.7773><y_0.3922><class_Picture>\n\n<x_0.1914><y_0.4273>**WILLETT WILSON, JR.**<x_0.3389><y_0.4359><class_Section-header>\n\n<x_0.2207><y_0.4437>Houston, Texas<x_0.3096><y_0.4523><class_Section-header>\n\n<x_0.1748><y_0.4609>Candidate for B. A. degree;<br> Owl Literary Society '17-'18; Les Hiboux '18-'19; Y. M. C. A. '19-'21; Alpha Rho.<x_0.3555><y_0.4945><class_Text>\n\n<x_0.3896><y_0.4688># LUCY MADALYN ZIMMER<x_0.5557><y_0.4766><class_Section-header>\n\n<x_0.4277><y_0.4859>Houston, Texas<x_0.5166><y_0.4953><class_Section-header>\n\n<x_0.3818><y_0.5031>Candidate for B. a. degree; E. B. L. S. '18-’21; Choral Club '18; Hiking Club '19; Y, W. C. A. ’19-’21, Cabinet ’21; Writers’ Club ’20-’21; Life Service Band ’20-’31; Tennis Club ’18-’2I; Assistant in English ’20-’ 21; Associate Editor Thresher ’21; Honor Council ’20.<x_0.5615><y_0.5781><class_Text>\n\n<x_0.5996><y_0.5664>## CHARLES PATTON WILSON<x_0.7725><y_0.575><class_Section-header>\n\n<x_0.6426><y_0.5828>Houston, Texas<x_0.7314><y_0.5922><class_Section-header>\n\n<x_0.5967><y_0.6008>Candidate for B. s. degree; Engineering Society: Cl ass Treasurer ’21.<x_0.7754><y_0.625><class_Text>\n\n<x_0.1729><y_0.6578><x_0.7715><y_0.8469><class_Picture>",
+  "elapsed_sec": 1.2042342126369476,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 72,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

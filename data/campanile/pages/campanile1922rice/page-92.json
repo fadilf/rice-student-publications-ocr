@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        298.4710234522942,
+        446.16,
+        1016.4679959213402,
+        2026.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1105.9738651128916,
+        466.8,
+        1410.566823015295,
+        528.72
+      ],
+      "text": "ROUNTREE, RAY LUNCH Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1113.5789389657682,
+        568.08,
+        1406.8617870356882,
+        628.0799999999999
+      ],
+      "text": "RUSHING, JOHN BRYAN Groveton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1077.3085867443554,
+        669.3599999999999,
+        1444.887156300073,
+        729.36
+      ],
+      "text": "St. John, Rayward Powell Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1092.713736343773,
+        888.72,
+        1433.5770464675893,
+        948.7199999999999
+      ],
+      "text": "Sanders, DeWitt Arthur Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1104.0238461762565,
+        990.0,
+        1414.4668608885652,
+        1051.92
+      ],
+      "text": "Schaler, Charlotte M. Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1065.9984769118716,
+        1093.2,
+        1458.3422869628553,
+        1153.2
+      ],
+      "text": "Schellhardt, John Standish Smithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1100.3188101966496,
+        1312.5600000000002,
+        1425.9719726147125,
+        1380.0
+      ],
+      "text": "Schmidt, Rodney Albert Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1143.999234377276,
+        1419.3600000000001,
+        1382.0965465404224,
+        1479.36
+      ],
+      "text": "SEARS, Alice Gray Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1115.5289579024034,
+        1520.64,
+        1404.911768099053,
+        1584.48
+      ],
+      "text": "Shaner, Ryburn Cass Joplin, Missouri"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1098.3687912600144,
+        1783.2,
+        1427.7269896576838,
+        1843.2
+      ],
+      "text": "SHIPMAN, James Walker Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1100.3188101966496,
+        1884.48,
+        1424.0219536780774,
+        1946.1599999999999
+      ],
+      "text": "Shult, Walter Rudolph El Campo, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.1859><x_0.6084><y_0.8445><class_Picture>\n\n<x_0.6543><y_0.1945>ROUNTREE, RAY LUNCH Dallas, Texas<x_0.8105><y_0.2203><class_Caption>\n\n<x_0.6582><y_0.2367>RUSHING, JOHN BRYAN Groveton, Texas<x_0.8086><y_0.2617><class_Caption>\n\n<x_0.6396><y_0.2789>St. John, Rayward Powell Houston, Texas<x_0.8281><y_0.3039><class_Caption>\n\n<x_0.6475><y_0.3703>Sanders, DeWitt Arthur Houston, Texas<x_0.8223><y_0.3953><class_Caption>\n\n<x_0.6533><y_0.4125>Schaler, Charlotte M. Houston, Texas<x_0.8125><y_0.4383><class_Caption>\n\n<x_0.6338><y_0.4555>Schellhardt, John Standish Smithville, Texas<x_0.835><y_0.4805><class_Caption>\n\n<x_0.6514><y_0.5469>Schmidt, Rodney Albert Houston, Texas<x_0.8184><y_0.575><class_Caption>\n\n<x_0.6738><y_0.5914>SEARS, Alice Gray Houston, Texas<x_0.7959><y_0.6164><class_Caption>\n\n<x_0.6592><y_0.6336>Shaner, Ryburn Cass Joplin, Missouri<x_0.8076><y_0.6602><class_Caption>\n\n<x_0.6504><y_0.743>SHIPMAN, James Walker Houston, Texas<x_0.8193><y_0.768><class_Caption>\n\n<x_0.6514><y_0.7852>Shult, Walter Rudolph El Campo, Texas<x_0.8174><y_0.8109><class_Caption>",
+  "elapsed_sec": 1.0003610849380493,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 92,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

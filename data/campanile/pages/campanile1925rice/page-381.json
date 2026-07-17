@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        209.99188742004264,
+        243.84,
+        1381.2839710021321,
+        296.15999999999997
+      ],
+      "text": "THE WORLD BEFORE YOU"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.14127761194032,
+        324.47999999999996,
+        446.16150334044073,
+        376.8
+      ],
+      "text": "Graduation"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1186.8487050461977,
+        326.15999999999997,
+        1383.039153944563,
+        365.52
+      ],
+      "text": "Vacation"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        324.2737990049751,
+        483.84000000000003,
+        1265.0518561478323,
+        605.5200000000001
+      ],
+      "text": "--and then the entering into the business world. Success the ultimate goal."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.37339246624026,
+        770.64,
+        1263.1016528784648,
+        1181.28
+      ],
+      "text": "You will naturally consider many fields of endeavor. If you hesitate to enter office work with its unaccustomed confinement Life Insurance will keep you on the outside where you can hold the \"old form\" with all the exercise and open air you want."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.3235957356077,
+        1228.0800000000002,
+        1261.1514496090974,
+        1299.36
+      ],
+      "text": "Capital is NOT a necessary qualification-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.3235957356077,
+        1346.1599999999999,
+        1263.1016528784648,
+        1470.0
+      ],
+      "text": "The willingness to labor and study is the only requirement we ask."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        687.9867087420042,
+        1629.36,
+        895.4883366027009,
+        1659.3600000000001
+      ],
+      "text": "ADDRESS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        168.0625171286425,
+        1792.56,
+        1345.0101901918977,
+        1865.52
+      ],
+      "text": "Great Southern Life Insurance Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        518.5140446339731,
+        1890.0,
+        1059.3054112295663,
+        1920.0
+      ],
+      "text": "HOUSTON - TEXAS - DALLAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        436.60550732054014,
+        2064.48,
+        1141.2139485429993,
+        2152.56
+      ],
+      "text": "Insurance in force, over $136,000,000.00 Assets, over ... 16,000.,000."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1352.6159829424305,
+        2289.36,
+        1415.4125282160626,
+        2321.2799999999997
+      ],
+      "text": "[45]"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1016>THE WORLD BEFORE YOU<x_0.7852><y_0.1234><class_Title>\n\n<x_0.1816><y_0.1352>Graduation<x_0.3057><y_0.157><class_Caption>\n\n<x_0.6855><y_0.1359>Vacation<x_0.7861><y_0.1523><class_Caption>\n\n<x_0.2432><y_0.2016>--and then the entering into the business world. Success the ultimate goal.<x_0.7256><y_0.2523><class_Text>\n\n<x_0.2412><y_0.3211>You will naturally consider many fields of endeavor. If you hesitate to enter office work with its unaccustomed confinement Life Insurance will keep you on the outside where you can hold the \"old form\" with all the exercise and open air you want.<x_0.7246><y_0.4922><class_Text>\n\n<x_0.2422><y_0.5117>Capital is NOT a necessary qualification-<x_0.7236><y_0.5414><class_Text>\n\n<x_0.2422><y_0.5609>The willingness to labor and study is the only requirement we ask.<x_0.7246><y_0.6125><class_Text>\n\n<x_0.4297><y_0.6789>ADDRESS<x_0.5361><y_0.6914><class_Caption>\n\n<x_0.1631><y_0.7469>Great Southern Life Insurance Company<x_0.7666><y_0.7773><class_Caption>\n\n<x_0.3428><y_0.7875>HOUSTON - TEXAS - DALLAS<x_0.6201><y_0.8><class_Caption>\n\n<x_0.3008><y_0.8602>Insurance in force, over $136,000,000.00 Assets, over ... 16,000.,000.<x_0.6621><y_0.8969><class_Caption>\n\n<x_0.7705><y_0.9539>[45]<x_0.8027><y_0.9672><class_Page-footer>",
+  "elapsed_sec": 2.543513685464859,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 381,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

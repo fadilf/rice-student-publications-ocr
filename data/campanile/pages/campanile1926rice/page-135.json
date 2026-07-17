@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        230.68955505617978,
+        73.2,
+        1341.1858966292136,
+        144.48
+      ],
+      "text": "# Rice Institute"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.31470561797755,
+        204.48,
+        1367.7098696629214,
+        663.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        466.86993258426963,
+        710.64,
+        1082.1871011235955,
+        761.28
+      ],
+      "text": "COMMENCEMENT 1925"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.65885842696625,
+        774.48,
+        762.1441617977528,
+        1245.1200000000001
+      ],
+      "text": "There were strange thoughts in the minds of the great cap-and- glowed procession that paraded down the endless walk that led to the seats of those honored ones who were to receive the bachelor’s degree of the Rice Institute. The respected men of letters that led the long line must have enjoyed the occasion, too, on which they were giving to the world the products of their long hours of labor."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        800.1748584269664,
+        772.5600000000001,
+        1373.5607460674157,
+        1044.48
+      ],
+      "text": "Each face bore a different expression; there was the face of one who realized why Commencement was held; another who looked forward to further professional training, but on the face of each was the print of culture and of confidence."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        802.1251505617977,
+        1048.08,
+        1371.6104539325843,
+        1243.2
+      ],
+      "text": "These graduates were leaving Rice; they were leaving the home that they had known for four years; they were leaving with the thought that they had left something to Rice."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.26499775280902,
+        1269.3600000000001,
+        1375.316008988764,
+        1993.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.0305># Rice Institute<x_0.7598><y_0.0602><class_Page-header>\n\n<x_0.1738><y_0.0852><x_0.7734><y_0.2766><class_Picture>\n\n<x_0.3115><y_0.2961>COMMENCEMENT 1925<x_0.627><y_0.3172><class_Title>\n\n<x_0.1709><y_0.3227>There were strange thoughts in the minds of the great cap-and- glowed procession that paraded down the endless walk that led to the seats of those honored ones who were to receive the bachelor’s degree of the Rice Institute. The respected men of letters that led the long line must have enjoyed the occasion, too, on which they were giving to the world the products of their long hours of labor.<x_0.4629><y_0.5188><class_Text>\n\n<x_0.4824><y_0.3219>Each face bore a different expression; there was the face of one who realized why Commencement was held; another who looked forward to further professional training, but on the face of each was the print of culture and of confidence.<x_0.7764><y_0.4352><class_Text>\n\n<x_0.4834><y_0.4367>These graduates were leaving Rice; they were leaving the home that they had known for four years; they were leaving with the thought that they had left something to Rice.<x_0.7754><y_0.518><class_Text>\n\n<x_0.1748><y_0.5289><x_0.7773><y_0.8305><class_Picture>",
+  "elapsed_sec": 2.0521001517772675,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 135,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

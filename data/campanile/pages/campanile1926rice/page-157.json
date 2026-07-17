@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        670.6754606741572,
+        120.0,
+        903.1502831460675,
+        151.92
+      ],
+      "text": "CLOISTERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.25331235955056,
+        185.51999999999998,
+        1442.016,
+        755.5200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        158.33371685393257,
+        780.0,
+        1405.935595505618,
+        806.16
+      ],
+      "text": "**Cloister courses contribute nothing toward graduation, but they afford a valuable service**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.3030202247191,
+        971.28,
+        613.5319011235955,
+        1659.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        169.84044044943826,
+        1676.16,
+        563.9944808988764,
+        1751.28
+      ],
+      "text": "The Sallyport continues to serve as the center for social life"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        925.9687011235957,
+        961.92,
+        1455.473015730337,
+        1335.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        963.999397752809,
+        1470.0,
+        1396.379164044944,
+        1518.72
+      ],
+      "text": "A new notice on the bulletin board attracts its usual crowd"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        129.85945168539325,
+        1858.08,
+        701.100017977528,
+        2161.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        167.89014831460673,
+        2182.56,
+        674.5760449438203,
+        2236.8
+      ],
+      "text": "Some spend valuable time going to and from the Chem building—"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        927.9189932584271,
+        1657.44,
+        1461.1288629213484,
+        2141.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        975.5061213483147,
+        2165.52,
+        1407.6908584269663,
+        2218.08
+      ],
+      "text": "--while others spend their time more profitably"
+    }
+  ],
+  "raw_text": "<x_0.416><y_0.05>CLOISTERS<x_0.5352><y_0.0633><class_Title>\n\n<x_0.1348><y_0.0773><x_0.8115><y_0.3148><class_Picture>\n\n<x_0.1533><y_0.325>**Cloister courses contribute nothing toward graduation, but they afford a valuable service**<x_0.793><y_0.3359><class_Text>\n\n<x_0.1338><y_0.4047><x_0.3867><y_0.6914><class_Picture>\n\n<x_0.1592><y_0.6984>The Sallyport continues to serve as the center for social life<x_0.3613><y_0.7297><class_Caption>\n\n<x_0.5469><y_0.4008><x_0.8184><y_0.5563><class_Picture>\n\n<x_0.5664><y_0.6125>A new notice on the bulletin board attracts its usual crowd<x_0.7881><y_0.6328><class_Caption>\n\n<x_0.1387><y_0.7742><x_0.4316><y_0.9008><class_Picture>\n\n<x_0.1582><y_0.9094>Some spend valuable time going to and from the Chem building—<x_0.418><y_0.932><class_Caption>\n\n<x_0.5479><y_0.6906><x_0.8213><y_0.8922><class_Picture>\n\n<x_0.5723><y_0.9023>--while others spend their time more profitably<x_0.7939><y_0.9242><class_Caption>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 157,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

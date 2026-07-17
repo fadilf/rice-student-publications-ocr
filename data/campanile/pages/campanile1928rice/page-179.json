@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        76.27851428571428,
+        138.72,
+        1585.0714285714287,
+        2064.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        666.8029714285714,
+        2107.44,
+        1007.8128,
+        2141.28
+      ],
+      "text": "_Catherine Fondren_"
+    }
+  ],
+  "raw_text": "<x_0.1016><y_0.0578><x_0.875><y_0.8602><class_Picture>\n\n<x_0.4043><y_0.8781>_Catherine Fondren_<x_0.5791><y_0.8922><class_Caption>",
+  "elapsed_sec": 1.9492443203926086,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 179,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

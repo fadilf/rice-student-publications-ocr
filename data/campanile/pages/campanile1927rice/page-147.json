@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        244.61550239234452,
+        254.88,
+        1410.5022775119617,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        865.6935502392345,
+        879.36,
+        1408.5516555023924,
+        1359.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.5661244019139,
+        1432.56,
+        1406.6010334928228,
+        2013.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        332.39349282296655,
+        1014.48,
+        654.246124401914,
+        1203.8400000000001
+      ],
+      "text": "Anight parade greets the Longhorns while Sammy and a faithful rooting section welcome S. M. U."
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1062><x_0.7832><y_0.3383><class_Picture>\n\n<x_0.5039><y_0.3664><x_0.7822><y_0.5664><class_Picture>\n\n<x_0.1865><y_0.5969><x_0.7812><y_0.8391><class_Picture>\n\n<x_0.2305><y_0.4227>Anight parade greets the Longhorns while Sammy and a faithful rooting section welcome S. M. U.<x_0.3955><y_0.5016><class_Caption>",
+  "elapsed_sec": 0.788967102766037,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 147,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

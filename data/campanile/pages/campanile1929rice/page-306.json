@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        412.4617341684064,
+        279.36,
+        1586.2892526096034,
+        851.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        787.8680083507306,
+        901.9200000000001,
+        1184.151866388309,
+        922.5600000000001
+      ],
+      "text": "DORM FOOTBALL CHAMPIONS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        763.0880723729994,
+        1008.72,
+        1206.9806263048017,
+        1035.1200000000001
+      ],
+      "text": "## INTRAMURAL FOOTBALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.9009714683367,
+        1066.8,
+        1572.8261377870565,
+        1295.52
+      ],
+      "text": "Intramural football was postponed this year until spring because of the early start of the basketball season. The league was composed of only two teams, one from the dorms and one from town. It was stipulated before season that each team was to practice at least two weeks, with Bush Jones as coach of the dorm team and Charlie Ward and Nick Hyde the coaches of the town team. Men were called and equipment issued immediately following the exams."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.9009714683367,
+        1303.2,
+        1570.8749617258175,
+        1374.48
+      ],
+      "text": "In the first game the dorm men showed to a good advantage in displaying a good all-round team, especially in running and passing attack. The final score was 20-0."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        404.85214752957546,
+        1483.2,
+        1567.167727209464,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2793><y_0.1164><x_0.8809><y_0.3547><class_Picture>\n\n<x_0.4717><y_0.3758>DORM FOOTBALL CHAMPIONS<x_0.6748><y_0.3844><class_Caption>\n\n<x_0.459><y_0.4203>## INTRAMURAL FOOTBALL<x_0.6865><y_0.4313><class_Section-header>\n\n<x_0.2744><y_0.4445>Intramural football was postponed this year until spring because of the early start of the basketball season. The league was composed of only two teams, one from the dorms and one from town. It was stipulated before season that each team was to practice at least two weeks, with Bush Jones as coach of the dorm team and Charlie Ward and Nick Hyde the coaches of the town team. Men were called and equipment issued immediately following the exams.<x_0.874><y_0.5398><class_Text>\n\n<x_0.2744><y_0.543>In the first game the dorm men showed to a good advantage in displaying a good all-round team, especially in running and passing attack. The final score was 20-0.<x_0.873><y_0.5727><class_Text>\n\n<x_0.2754><y_0.618><x_0.8711><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.7072079479694366,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 306,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

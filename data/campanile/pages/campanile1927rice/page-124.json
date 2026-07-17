@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        803.2170308214528,
+        202.56,
+        879.3035155465037,
+        249.36
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        260.0765860149355,
+        301.92,
+        1443.3189702647658,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        256.3698085539715,
+        907.4399999999999,
+        1448.9766832315001,
+        1389.36
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**ROBERT HIMES Monterey, Mexico** & **ALLEN HOTING Caldwell** & **BESSIE KAPLAN Houston** & **EVELYN KUHN Houston** & \\\\\nGLADYS HOLLAND Houston & FLEMING HOUCHINS Houston & LOLLIE DEE King Houston & ROSLYNE KUMINIR Houston & \\\\\nMARGARET HOOKS Houston & DORIS HUTTON Houston & VICTORIA King Houston & BARNES LATHROP Las Vegas, New Mexico & \\\\\nRUTH HOOKS Kountze & HOLLIS Jacobs Yoakum & WILLIAM KIRKPATRIC Houston & GRACE LAWSON Welsh, La. & \\\\\nLILLIAN HORLOCK Houston & BEATRICE JANTZEN Houston & ETHEL KOeHLER Yorktown & MARY D. LEDWIDGE Houston & \\\\\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        258.32074405974197,
+        1516.8,
+        1445.2699057705363,
+        1995.1200000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4688><y_0.0844>'30<x_0.5078><y_0.1039><class_Caption>\n\n<x_0.1904><y_0.1258><x_0.7969><y_0.3242><class_Picture>\n\n<x_0.1885><y_0.3781>\\begin{tabular}{ccccc}\n**ROBERT HIMES Monterey, Mexico** & **ALLEN HOTING Caldwell** & **BESSIE KAPLAN Houston** & **EVELYN KUHN Houston** & \\\\\nGLADYS HOLLAND Houston & FLEMING HOUCHINS Houston & LOLLIE DEE King Houston & ROSLYNE KUMINIR Houston & \\\\\nMARGARET HOOKS Houston & DORIS HUTTON Houston & VICTORIA King Houston & BARNES LATHROP Las Vegas, New Mexico & \\\\\nRUTH HOOKS Kountze & HOLLIS Jacobs Yoakum & WILLIAM KIRKPATRIC Houston & GRACE LAWSON Welsh, La. & \\\\\nLILLIAN HORLOCK Houston & BEATRICE JANTZEN Houston & ETHEL KOeHLER Yorktown & MARY D. LEDWIDGE Houston & \\\\\\end{tabular}<x_0.7998><y_0.5789><class_Table>\n\n<x_0.1895><y_0.632><x_0.7979><y_0.8313><class_Picture>",
+  "elapsed_sec": 1.270679235458374,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 124,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

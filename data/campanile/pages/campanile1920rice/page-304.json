@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        116.54483965014576,
+        238.07999999999998,
+        508.7355708454811,
+        712.56
+      ],
+      "text": "FREE\nA Genuine\nSEALY\nMATTRESS\nFREE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        114.59461224489793,
+        748.0799999999999,
+        506.98036618075804,
+        875.52
+      ],
+      "text": "Until July 31 we will give\naway absolutely free one\ngenuine Sealy Untufted"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        112.64438483965014,
+        883.1999999999999,
+        1443.8696116618075,
+        1033.2
+      ],
+      "text": "Mattress with every spot cash sale over three hundred Dollars. We always give ten per cent cff\nfor cash, but this will give you almost 15 per cent off. Cash price of Sealy $40.00. We prepay\nexpress charges to any town in America. You positively must mention this offer to our salesman\non day of sale. Every article in our store marked in plain figures every day in the year."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        114.59461224489793,
+        1098.72,
+        228.87793819241983,
+        1130.64
+      ],
+      "text": "_The Rug_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        114.59461224489793,
+        1134.48,
+        249.7453714285714,
+        1164.48
+      ],
+      "text": "_Specialists_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        369.6843568513119,
+        1096.8,
+        1184.879412244898,
+        1156.8
+      ],
+      "text": "Ed. C. Smith Furniture Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1303.0631930029156,
+        1093.2,
+        1401.9397224489794,
+        1119.36
+      ],
+      "text": "_1009_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1301.1129655976677,
+        1132.56,
+        1441.9193842565596,
+        1158.72
+      ],
+      "text": "_Texas Ave._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        118.30004431486881,
+        1252.5600000000002,
+        470.70613644314864,
+        1336.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        605.8568956268222,
+        1254.48,
+        952.6073282798835,
+        1335.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1093.4137469387754,
+        1250.64,
+        1440.164179591837,
+        1333.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        192.6037084548105,
+        1385.52,
+        1365.860515451895,
+        2233.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1475><y_0.0992>FREE\nA Genuine\nSEALY\nMATTRESS\nFREE<x_0.3486><y_0.2969><class_Caption>\n\n<x_0.1465><y_0.3117>Until July 31 we will give\naway absolutely free one\ngenuine Sealy Untufted<x_0.3477><y_0.3648><class_Caption>\n\n<x_0.1455><y_0.368>Mattress with every spot cash sale over three hundred Dollars. We always give ten per cent cff\nfor cash, but this will give you almost 15 per cent off. Cash price of Sealy $40.00. We prepay\nexpress charges to any town in America. You positively must mention this offer to our salesman\non day of sale. Every article in our store marked in plain figures every day in the year.<x_0.8281><y_0.4305><class_Caption>\n\n<x_0.1465><y_0.4578>_The Rug_<x_0.2051><y_0.4711><class_Caption>\n\n<x_0.1465><y_0.4727>_Specialists_<x_0.2158><y_0.4852><class_Caption>\n\n<x_0.2773><y_0.457>Ed. C. Smith Furniture Co.<x_0.6953><y_0.482><class_Caption>\n\n<x_0.7559><y_0.4555>_1009_<x_0.8066><y_0.4664><class_Caption>\n\n<x_0.7549><y_0.4719>_Texas Ave._<x_0.8271><y_0.4828><class_Caption>\n\n<x_0.1484><y_0.5219><x_0.3291><y_0.557><class_Picture>\n\n<x_0.3984><y_0.5227><x_0.5762><y_0.5563><class_Picture>\n\n<x_0.6484><y_0.5211><x_0.8262><y_0.5555><class_Picture>\n\n<x_0.1865><y_0.5773><x_0.7881><y_0.9305><class_Picture>",
+  "elapsed_sec": 1.4496753811836243,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 304,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

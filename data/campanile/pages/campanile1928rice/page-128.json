@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.1430857142857,
+        249.36,
+        1484.0170285714285,
+        853.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        710.6972571428572,
+        875.52,
+        1045.8545142857142,
+        894.4799999999999
+      ],
+      "text": "CONFERRING OF DEGREES"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        552.4827428571429,
+        980.6400000000001,
+        1202.1181714285715,
+        1029.36
+      ],
+      "text": "COMMENCEMENT 1927"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.89885714285714,
+        1081.9199999999998,
+        1476.4086857142856,
+        1276.8000000000002
+      ],
+      "text": "In its Commencement Exercises the Rice Institute in no way falls short of the very high ideal of its general policy. These exercises are, indeed, fitting to be the last impressions of an institute which for several years has attempted to place before those now leaving it the highest standards of a well rounded education, and most impressive to the friends of the Institute to whom the graduates are proudly presented as finished products."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.84971428571424,
+        1280.6399999999999,
+        1474.6529142857146,
+        1514.8799999999999
+      ],
+      "text": "The Commencement ceremonies began Sunday morning, June the fifth. The bacca- laureate sermon was delivered by Right Reverend David Sessums, The Episcopal Bishop of Louisiana. In expounding his subject, \"The Love of God, The First and Great Commandment,\" he reminded the graduates of the part that God was to play in their lives and of the necessity of heeding this commandment. The music for the occasion was furnished by the Trinity Episcopal Church choir."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        285.80057142857146,
+        1520.64,
+        1478.359542857143,
+        1745.52
+      ],
+      "text": "On Monday morning the graduates met in their last official assembly in the Academic Court. Baron de Cartier de Marchienne, Belgian ambassador to the United States, was to be the speaker of the day but due to illness his regrets were extended and his address read by Robert Silvercruys, counsellor of the Belgian embassy. In his address, \"The Historical Association of Belgium and Texas,\" the Baron told of the friendship which exists between these two states."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.84971428571424,
+        1758.72,
+        1480.3104,
+        2032.56
+      ],
+      "text": "After an address by Dr. Lovett one hundred and sixty graduates filed by to receive their degrees. Of this number one hundred and twenty-three received the degree of Bachelor of Arts; twelve were Bachelors of Science, ten were Civil Engineers, seven were Chemical Engineers, six were Architects, and two were Doctors of Philosophy. After the procession of graduates had passed scholarships were announced. With the reading of the Hundredth Psalm and the singing of America the Commencement Exercise of the eleventh graduating class came to an end."
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1039><x_0.8232><y_0.3555><class_Picture>\n\n<x_0.4268><y_0.3648>CONFERRING OF DEGREES<x_0.5986><y_0.3727><class_Caption>\n\n<x_0.3457><y_0.4086>COMMENCEMENT 1927<x_0.6787><y_0.4289><class_Title>\n\n<x_0.207><y_0.4508>In its Commencement Exercises the Rice Institute in no way falls short of the very high ideal of its general policy. These exercises are, indeed, fitting to be the last impressions of an institute which for several years has attempted to place before those now leaving it the highest standards of a well rounded education, and most impressive to the friends of the Institute to whom the graduates are proudly presented as finished products.<x_0.8193><y_0.532><class_Text>\n\n<x_0.208><y_0.5336>The Commencement ceremonies began Sunday morning, June the fifth. The bacca- laureate sermon was delivered by Right Reverend David Sessums, The Episcopal Bishop of Louisiana. In expounding his subject, \"The Love of God, The First and Great Commandment,\" he reminded the graduates of the part that God was to play in their lives and of the necessity of heeding this commandment. The music for the occasion was furnished by the Trinity Episcopal Church choir.<x_0.8184><y_0.6312><class_Text>\n\n<x_0.209><y_0.6336>On Monday morning the graduates met in their last official assembly in the Academic Court. Baron de Cartier de Marchienne, Belgian ambassador to the United States, was to be the speaker of the day but due to illness his regrets were extended and his address read by Robert Silvercruys, counsellor of the Belgian embassy. In his address, \"The Historical Association of Belgium and Texas,\" the Baron told of the friendship which exists between these two states.<x_0.8203><y_0.7273><class_Text>\n\n<x_0.208><y_0.7328>After an address by Dr. Lovett one hundred and sixty graduates filed by to receive their degrees. Of this number one hundred and twenty-three received the degree of Bachelor of Arts; twelve were Bachelors of Science, ten were Civil Engineers, seven were Chemical Engineers, six were Architects, and two were Doctors of Philosophy. After the procession of graduates had passed scholarships were announced. With the reading of the Hundredth Psalm and the singing of America the Commencement Exercise of the eleventh graduating class came to an end.<x_0.8213><y_0.8469><class_Text>",
+  "elapsed_sec": 1.9107607901096344,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 128,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        225.03370786516854,
+        63.839999999999996,
+        1333.5797573033708,
+        142.56
+      ],
+      "text": "600 Rice Institute 200"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.60915056179775,
+        176.16000000000003,
+        1384.872440449438,
+        1931.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0266>600 Rice Institute 200<x_0.7559><y_0.0594><class_Title>\n\n<x_0.1719><y_0.0734><x_0.7822><y_0.8047><class_Picture>",
+  "elapsed_sec": 3.6699566543102264,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 199,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

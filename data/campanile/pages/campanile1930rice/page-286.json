@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        358.23337931034484,
+        318.72,
+        1638.4116965517244,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        868.7830068965517,
+        2011.92,
+        1162.197848275862,
+        2032.56
+      ],
+      "text": "WITHOUT COMMENT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        365.84187586206895,
+        2088.72,
+        1649.9219862068967,
+        2163.8399999999997
+      ],
+      "text": "ILLIEIC INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.1328><x_0.8867><y_0.8289><class_Picture>\n\n<x_0.4922><y_0.8383>WITHOUT COMMENT<x_0.6426><y_0.8469><class_Section-header>\n\n<x_0.2344><y_0.8703>ILLIEIC INSTITUTE<x_0.8926><y_0.9016><class_Text>",
+  "elapsed_sec": 2.993463099002838,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 286,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

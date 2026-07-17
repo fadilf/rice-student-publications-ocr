@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        240.0,
+        1419.512826799715,
+        344.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.00170491803277,
+        376.8,
+        998.28777191732,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1106.9595438346398,
+        455.52,
+        1385.174888096935,
+        515.52
+      ],
+      "text": "HOWZE, MARY Louise Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1116.519538132573,
+        555.12,
+        1375.6148937990022,
+        614.88
+      ],
+      "text": "HUTTS, JESSE BOONE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1135.639526728439,
+        654.48,
+        1356.494905203136,
+        714.48
+      ],
+      "text": "JACKSON, MOLLIE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1114.5685188880968,
+        886.8,
+        1377.565913043478,
+        944.88
+      ],
+      "text": "JANES, ROSA LENORE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1108.910563079116,
+        986.16,
+        1383.223868852459,
+        1044.48
+      ],
+      "text": "JENNINGS, GERALDINE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.9636493228795,
+        1085.52,
+        1427.1218018531717,
+        1145.52
+      ],
+      "text": "JENSEN, ESTHER FREDERIKKE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1084.1326186742695,
+        1297.4399999999998,
+        1409.9528325017818,
+        1355.52
+      ],
+      "text": "JOEKEL, HARRIETT MARIE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1068.9146685673556,
+        1395.1200000000001,
+        1425.1707826086954,
+        1454.8799999999999
+      ],
+      "text": "JOHNSON, CLARENCE Alfred El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.9636493228795,
+        1496.1599999999999,
+        1423.2197633642193,
+        1554.48
+      ],
+      "text": "JOHNSON, WILLIAM ALISTER Navasota, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1078.4746628652888,
+        1708.08,
+        1413.6597690662866,
+        1766.16
+      ],
+      "text": "JONES, THEIMA ELIZABETH PALESTINE, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1114.5685188880968,
+        1807.44,
+        1379.5169322879542,
+        1865.52
+      ],
+      "text": "KINSER, Joe HARLAN Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1106.9595438346398,
+        1906.8,
+        1387.1259073414112,
+        1966.8
+      ],
+      "text": "LANE, EDWARD ARNIM Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1><x_0.8057><y_0.1437><class_Picture>\n\n<x_0.1914><y_0.157><x_0.5898><y_0.8594><class_Picture>\n\n<x_0.6455><y_0.1898>HOWZE, MARY Louise Houston, Texas<x_0.7881><y_0.2148><class_Caption>\n\n<x_0.6504><y_0.2313>HUTTS, JESSE BOONE Houston, Texas<x_0.7832><y_0.2562><class_Caption>\n\n<x_0.6602><y_0.2727>JACKSON, MOLLIE Houston, Texas<x_0.7734><y_0.2977><class_Caption>\n\n<x_0.6494><y_0.3695>JANES, ROSA LENORE Houston, Texas<x_0.7842><y_0.3937><class_Caption>\n\n<x_0.6465><y_0.4109>JENNINGS, GERALDINE Houston, Texas<x_0.7871><y_0.4352><class_Caption>\n\n<x_0.625><y_0.4523>JENSEN, ESTHER FREDERIKKE Houston, Texas<x_0.8096><y_0.4773><class_Caption>\n\n<x_0.6338><y_0.5406>JOEKEL, HARRIETT MARIE Houston, Texas<x_0.8008><y_0.5648><class_Caption>\n\n<x_0.626><y_0.5813>JOHNSON, CLARENCE Alfred El Campo, Texas<x_0.8086><y_0.6062><class_Caption>\n\n<x_0.625><y_0.6234>JOHNSON, WILLIAM ALISTER Navasota, Texas<x_0.8076><y_0.6477><class_Caption>\n\n<x_0.6309><y_0.7117>JONES, THEIMA ELIZABETH PALESTINE, Texas<x_0.8027><y_0.7359><class_Caption>\n\n<x_0.6494><y_0.7531>KINSER, Joe HARLAN Dallas, Texas<x_0.7852><y_0.7773><class_Caption>\n\n<x_0.6455><y_0.7945>LANE, EDWARD ARNIM Houston, Texas<x_0.7891><y_0.8195><class_Caption>",
+  "elapsed_sec": 1.470353752374649,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 88,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

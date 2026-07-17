@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        699.2978877043355,
+        133.2,
+        1190.7491115849325,
+        178.08
+      ],
+      "text": "# DROPANIE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        356.64717327647475,
+        395.52,
+        1529.694439800995,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        693.6422982231699,
+        916.8000000000001,
+        1196.4047010660981,
+        950.64
+      ],
+      "text": "LONGHORNS WIN EASILY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        354.6969700071073,
+        995.52,
+        1527.9392568585645,
+        1261.92
+      ],
+      "text": "The Texas University Longhorns swooped down upon Rice's Owl roost in the opening meet of the 1924 season, April fifth, and ran away with the dual meet by the overwhelming score of 103 to 14. Rice placed in four events, one of which was a first honor. Three second places added the remaining nine counters. Altho the Rice men did not loaf on the job, they could not compare with the rangy Texas men. The University took both the distance races with no opposition; the events being merely races between themselves for first places."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.64717327647475,
+        1267.44,
+        1529.694439800995,
+        1413.84
+      ],
+      "text": "Lonnie Thomas who hurled a mean javelin throughout the season, brought in the initial place when he tossed the spear a distance of one hundred and sixty-six feet, five inches. Bruce Shearer, Houston product, gave Texas second place in this event."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.64717327647475,
+        1425.12,
+        1527.9392568585645,
+        1535.52
+      ],
+      "text": "Sam Fitch took second place in the 100 yard dash. This race was won by Jackson, of Texas. Fitch did not do so well in the longer sprint and Texas took both places."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        326.02898194740584,
+        1571.28,
+        756.4388434968016,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1074.5169967306326,
+        1653.8400000000001,
+        1396.4955565031985,
+        1706.1599999999999
+      ],
+      "text": "CAPTAIN FRED STANCLIFF<br> El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        945.023499644634,
+        1723.1999999999998,
+        1533.5948463397299,
+        1880.6399999999999
+      ],
+      "text": "Stancliff was the backbone of Rice Insti- tute's shorthanded track and field aggregation. He was always able to place in the weights, usually making first places. Stancliff did not take part in the 1925 track season and will therefore be eligible for 1926."
+    }
+  ],
+  "raw_text": "<x_0.4355><y_0.0555># DROPANIE<x_0.6875><y_0.0742><class_Title>\n\n<x_0.2598><y_0.1648><x_0.8613><y_0.3617><class_Picture>\n\n<x_0.4326><y_0.382>LONGHORNS WIN EASILY<x_0.6904><y_0.3961><class_Section-header>\n\n<x_0.2588><y_0.4148>The Texas University Longhorns swooped down upon Rice's Owl roost in the opening meet of the 1924 season, April fifth, and ran away with the dual meet by the overwhelming score of 103 to 14. Rice placed in four events, one of which was a first honor. Three second places added the remaining nine counters. Altho the Rice men did not loaf on the job, they could not compare with the rangy Texas men. The University took both the distance races with no opposition; the events being merely races between themselves for first places.<x_0.8604><y_0.5258><class_Text>\n\n<x_0.2598><y_0.5281>Lonnie Thomas who hurled a mean javelin throughout the season, brought in the initial place when he tossed the spear a distance of one hundred and sixty-six feet, five inches. Bruce Shearer, Houston product, gave Texas second place in this event.<x_0.8613><y_0.5891><class_Text>\n\n<x_0.2598><y_0.5938>Sam Fitch took second place in the 100 yard dash. This race was won by Jackson, of Texas. Fitch did not do so well in the longer sprint and Texas took both places.<x_0.8604><y_0.6398><class_Text>\n\n<x_0.2441><y_0.6547><x_0.4648><y_0.8156><class_Picture>\n\n<x_0.6279><y_0.6891>CAPTAIN FRED STANCLIFF<br> El Campo, Texas<x_0.793><y_0.7109><class_Caption>\n\n<x_0.5615><y_0.718>Stancliff was the backbone of Rice Insti- tute's shorthanded track and field aggregation. He was always able to place in the weights, usually making first places. Stancliff did not take part in the 1925 track season and will therefore be eligible for 1926.<x_0.8633><y_0.7836><class_Caption>",
+  "elapsed_sec": 2.3069494366645813,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        493.48117333333334,
+        254.88,
+        1215.390008888889,
+        1207.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        417.21358222222227,
+        1226.16,
+        1320.1360355555555,
+        1293.8400000000001
+      ],
+      "text": "The Young Man Knows"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        419.16416000000004,
+        1321.9199999999998,
+        1327.743288888889,
+        1477.44
+      ],
+      "text": "BOSTONIANS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        624.9501155555555,
+        1470.0,
+        1122.152391111111,
+        1513.1999999999998
+      ],
+      "text": "Famous Shoes for Men"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        285.9396977777778,
+        1569.3600000000001,
+        960.2544355555556,
+        1638.7199999999998
+      ],
+      "text": "They have the Style—"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        501.08842666666663,
+        1646.1599999999999,
+        1246.01408,
+        1715.52
+      ],
+      "text": "They have the Quality—"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        602.1283555555555,
+        1723.1999999999998,
+        1461.162808888889,
+        1796.1599999999999
+      ],
+      "text": "They’re reasonably Priced—"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        569.7487644444444,
+        1845.1200000000001,
+        1179.30432,
+        1890.0
+      ],
+      "text": "HOSIER) OF ALL KINDS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        304.86030222222223,
+        1918.0800000000002,
+        1451.6049777777778,
+        2088.72
+      ],
+      "text": "TUFFLY&SCOGGING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        405.900231111111,
+        2100.0,
+        1453.5555555555557,
+        2218.08
+      ],
+      "text": "524 MAIN ST. SHOE CO. GROUND FLOOR RICE HOTEL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        497.3823288888889,
+        2174.88,
+        1251.6707555555554,
+        2221.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3203><y_0.1062><x_0.6904><y_0.5031><class_Picture>\n\n<x_0.2812><y_0.5109>The Young Man Knows<x_0.7441><y_0.5391><class_Caption>\n\n<x_0.2822><y_0.5508>BOSTONIANS<x_0.748><y_0.6156><class_Title>\n\n<x_0.3877><y_0.6125>Famous Shoes for Men<x_0.6426><y_0.6305><class_Text>\n\n<x_0.2139><y_0.6539>They have the Style—<x_0.5596><y_0.6828><class_Text>\n\n<x_0.3242><y_0.6859>They have the Quality—<x_0.7061><y_0.7148><class_Text>\n\n<x_0.376><y_0.718>They’re reasonably Priced—<x_0.8164><y_0.7484><class_Text>\n\n<x_0.3594><y_0.7688>HOSIER) OF ALL KINDS<x_0.6719><y_0.7875><class_Text>\n\n<x_0.2236><y_0.7992>TUFFLY&SCOGGING<x_0.8115><y_0.8703><class_Caption>\n\n<x_0.2754><y_0.875>524 MAIN ST. SHOE CO. GROUND FLOOR RICE HOTEL<x_0.8125><y_0.9242><class_Caption>\n\n<x_0.3223><y_0.9062><x_0.709><y_0.9258><class_Picture>",
+  "elapsed_sec": 1.4397392868995667,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 374,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

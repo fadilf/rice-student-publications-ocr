@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        324.1419828531272,
+        489.36,
+        613.5951921293043,
+        560.64
+      ],
+      "text": "# HELEN EMMA SHRINER Academic Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        986.9196143359098,
+        491.28,
+        1305.04507547435,
+        562.56
+      ],
+      "text": "**WILLIAM SIDNEY SKILES** Academic Richardson, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        466.91809416725226,
+        933.84,
+        661.1872292340128,
+        1005.12
+      ],
+      "text": "# LEATA SMITH<br> Academic Wolfe City, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        973.6562597329587,
+        935.52,
+        1152.711546872804,
+        1006.8
+      ],
+      "text": "# HELEN SOUTII<br> Academic Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.7835266338721,
+        1396.8,
+        569.9041416725229,
+        1468.0800000000002
+      ],
+      "text": "# BEN IVER STILL<br> Engineering Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        659.4317852424456,
+        1395.1200000000001,
+        926.0642226282504,
+        1466.16
+      ],
+      "text": "# ESTELLE STREETMAN<br> Academic Houston. Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        988.8701076598734,
+        1396.8,
+        1310.7015061138438,
+        1470.0
+      ],
+      "text": "# GEORGE OTTO SUMAN, Jr. Engineering Hollywood, California"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        341.3063241040056,
+        1839.36,
+        611.6446988053408,
+        1910.64
+      ],
+      "text": "# ROY ALFRED TAYLOR<br> Engineering Houston. Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        644.0228879831342,
+        1837.4399999999998,
+        990.8206009838369,
+        1908.72
+      ],
+      "text": "# ALBERT LANGSTON THOMAS<br> Academic Nacogdoches, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1034.5116514406184,
+        1839.36,
+        1306.9955687983133,
+        1942.56
+      ],
+      "text": "# KATHILEEN TIMINS<br> Academic Houston , Texas (Secretary, First Term) (Vice-President, Second Term)"
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.2039># HELEN EMMA SHRINER Academic Houston, Texas<x_0.3867><y_0.2336><class_Text>\n\n<x_0.5781><y_0.2047>**WILLIAM SIDNEY SKILES** Academic Richardson, Texas<x_0.7412><y_0.2344><class_Text>\n\n<x_0.3115><y_0.3891># LEATA SMITH<br> Academic Wolfe City, Texas<x_0.4111><y_0.4188><class_Text>\n\n<x_0.5713><y_0.3898># HELEN SOUTII<br> Academic Houston, Texas<x_0.6631><y_0.4195><class_Text>\n\n<x_0.2617><y_0.582># BEN IVER STILL<br> Engineering Houston, Texas<x_0.3643><y_0.6117><class_Text>\n\n<x_0.4102><y_0.5813># ESTELLE STREETMAN<br> Academic Houston. Texas<x_0.5469><y_0.6109><class_Text>\n\n<x_0.5791><y_0.582># GEORGE OTTO SUMAN, Jr. Engineering Hollywood, California<x_0.7441><y_0.6125><class_Text>\n\n<x_0.2471><y_0.7664># ROY ALFRED TAYLOR<br> Engineering Houston. Texas<x_0.3857><y_0.7961><class_Text>\n\n<x_0.4023><y_0.7656># ALBERT LANGSTON THOMAS<br> Academic Nacogdoches, Texas<x_0.5801><y_0.7953><class_Text>\n\n<x_0.6025><y_0.7664># KATHILEEN TIMINS<br> Academic Houston , Texas (Secretary, First Term) (Vice-President, Second Term)<x_0.7422><y_0.8094><class_Text>",
+  "elapsed_sec": 1.4088033139705658,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 100,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

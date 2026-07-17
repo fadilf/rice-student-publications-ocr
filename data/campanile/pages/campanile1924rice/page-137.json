@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.27274126870986,
+        275.52,
+        1398.4418189593728,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        495.3150106913756,
+        1168.0800000000002,
+        1053.6967184604418,
+        1222.56
+      ],
+      "text": "_Top Row:_ Ford, Davis, Denniston, Hill.<br> _Bottom Row:_ Wood, Sproule, Cannan, Zucht."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        562.039868852459,
+        1303.2,
+        1034.576729864576,
+        1342.56
+      ],
+      "text": "The Co-Ed Thresher"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.88171632216682,
+        1385.52,
+        1400.392838203849,
+        1541.28
+      ],
+      "text": "For the first time in the history of Rice Institute and the Thresher, the supposedly poor, down-trodden co-eds put out an edition of the \"great weakly\" alone and unaided. This momentous event took place on Friday morning, February 8th, 1924."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.83273556664292,
+        1546.8,
+        1402.343857448325,
+        1700.64
+      ],
+      "text": "The opportunity was offered the girls as a joke, but the boys have certainly learned that girls can take a joke, for they actually took this one. The regular editors lived in sweet anticipation of the mud that was to be slung at them. But when the great day dawned--not a particle of mud. All was serene."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.83273556664292,
+        1708.08,
+        1400.392838203849,
+        1814.8799999999999
+      ],
+      "text": "The famous edition contained eight pages of solid reading--sometimes a bit too solid. There was enough copy left over to fill two more issues. The general verdict was \"Good.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.78375481111902,
+        1826.16,
+        1400.392838203849,
+        2077.44
+      ],
+      "text": "Co-eds responsible for the paper were: Sybilmarie Denniston, Editor-in-Chief; Marie Longino Davis, Business Manager; Martha Frances Hill, Associate Editor; Hazel Cannan, Society Editor; Mary Louis Ford, Feature Editor; Sarah Lane, Ex-studies Editor; Katherine Woods, Sport Editor; Rosalyn Zucht, Advertising Manager. A large number of reporters worked with this staff. The paper, in fact, received the cooperation of every woman student in the Institute."
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.1148><x_0.7949><y_0.4789><class_Picture>\n\n<x_0.332><y_0.4867>_Top Row:_ Ford, Davis, Denniston, Hill.<br> _Bottom Row:_ Wood, Sproule, Cannan, Zucht.<x_0.6182><y_0.5094><class_Caption>\n\n<x_0.3662><y_0.543>The Co-Ed Thresher<x_0.6084><y_0.5594><class_Section-header>\n\n<x_0.1816><y_0.5773>For the first time in the history of Rice Institute and the Thresher, the supposedly poor, down-trodden co-eds put out an edition of the \"great weakly\" alone and unaided. This momentous event took place on Friday morning, February 8th, 1924.<x_0.7959><y_0.6422><class_Text>\n\n<x_0.1826><y_0.6445>The opportunity was offered the girls as a joke, but the boys have certainly learned that girls can take a joke, for they actually took this one. The regular editors lived in sweet anticipation of the mud that was to be slung at them. But when the great day dawned--not a particle of mud. All was serene.<x_0.7969><y_0.7086><class_Text>\n\n<x_0.1826><y_0.7117>The famous edition contained eight pages of solid reading--sometimes a bit too solid. There was enough copy left over to fill two more issues. The general verdict was \"Good.\"<x_0.7959><y_0.7562><class_Text>\n\n<x_0.1836><y_0.7609>Co-eds responsible for the paper were: Sybilmarie Denniston, Editor-in-Chief; Marie Longino Davis, Business Manager; Martha Frances Hill, Associate Editor; Hazel Cannan, Society Editor; Mary Louis Ford, Feature Editor; Sarah Lane, Ex-studies Editor; Katherine Woods, Sport Editor; Rosalyn Zucht, Advertising Manager. A large number of reporters worked with this staff. The paper, in fact, received the cooperation of every woman student in the Institute.<x_0.7959><y_0.8656><class_Text>",
+  "elapsed_sec": 11.993634432554245,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 137,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

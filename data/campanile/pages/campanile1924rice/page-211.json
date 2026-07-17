@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        615.4977961511048,
+        343.2,
+        1352.7879686386314,
+        1357.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        386.83834069850315,
+        1659.3600000000001,
+        809.8193129009267,
+        1691.28
+      ],
+      "text": "TO HOWARD F. YERGES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        127.74298503207413,
+        1713.84,
+        380.9852829650748,
+        1882.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        388.59425801853166,
+        1711.92,
+        1002.1898104062723,
+        1749.36
+      ],
+      "text": "SSISTANT football coach, a real man,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.056290805417,
+        1756.8,
+        1000.2387911617961,
+        1792.56
+      ],
+      "text": "loved by all the squad, and respected as"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        400.1052715609408,
+        1796.1599999999999,
+        998.28777191732,
+        1835.52
+      ],
+      "text": "a football authority, whose whole being"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.056290805417,
+        1839.36,
+        1000.2387911617961,
+        1873.1999999999998
+      ],
+      "text": "has been consumed, the short time he"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        125.79196578759802,
+        1880.6399999999999,
+        996.5318545972914,
+        1918.0800000000002
+      ],
+      "text": "has been with us, in teaching men to fight for Rice,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        127.74298503207413,
+        1920.0,
+        996.5318545972914,
+        1976.16
+      ],
+      "text": "cleanly and to their utmost, we dedicate this book."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        127.74298503207413,
+        1978.0800000000002,
+        994.5808353528154,
+        2017.44
+      ],
+      "text": "Yerges leaves Rice this year, and we feel that a valuable"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        127.74298503207413,
+        2021.28,
+        834.5972573057734,
+        2056.8
+      ],
+      "text": "coach and a wonderful spirit are being lost."
+    }
+  ],
+  "raw_text": "<x_0.3936><y_0.143><x_0.7715><y_0.5656><class_Picture>\n\n<x_0.2764><y_0.6914>TO HOWARD F. YERGES<x_0.4932><y_0.7047><class_Section-header>\n\n<x_0.1436><y_0.7141><x_0.2734><y_0.7844><class_Picture>\n\n<x_0.2773><y_0.7133>SSISTANT football coach, a real man,<x_0.5918><y_0.7289><class_Text>\n\n<x_0.2842><y_0.732>loved by all the squad, and respected as<x_0.5908><y_0.7469><class_Text>\n\n<x_0.2832><y_0.7484>a football authority, whose whole being<x_0.5898><y_0.7648><class_Text>\n\n<x_0.2842><y_0.7664>has been consumed, the short time he<x_0.5908><y_0.7805><class_Text>\n\n<x_0.1426><y_0.7836>has been with us, in teaching men to fight for Rice,<x_0.5889><y_0.7992><class_Text>\n\n<x_0.1436><y_0.8>cleanly and to their utmost, we dedicate this book.<x_0.5889><y_0.8234><class_Text>\n\n<x_0.1436><y_0.8242>Yerges leaves Rice this year, and we feel that a valuable<x_0.5879><y_0.8406><class_Text>\n\n<x_0.1436><y_0.8422>coach and a wonderful spirit are being lost.<x_0.5059><y_0.857><class_Text>",
+  "elapsed_sec": 2.594492793083191,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 211,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

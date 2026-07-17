@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.4130509164969,
+        290.64,
+        1469.8516931432453,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        808.8747437881874,
+        796.8000000000001,
+        953.6341583163612,
+        811.92
+      ],
+      "text": "BECKENBACH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        296.3639864222675,
+        937.44,
+        1468.0958511880513,
+        1410.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        846.9179861507129,
+        1434.48,
+        917.3467579090292,
+        1449.36
+      ],
+      "text": "WHITE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        290.70627345553294,
+        1580.6399999999999,
+        1460.4872027155466,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        846.9179861507129,
+        2083.2,
+        902.129460964019,
+        2098.08
+      ],
+      "text": "BARR"
+    }
+  ],
+  "raw_text": "<x_0.208><y_0.1211><x_0.8105><y_0.3211><class_Picture>\n\n<x_0.4717><y_0.332>BECKENBACH<x_0.5459><y_0.3383><class_Caption>\n\n<x_0.209><y_0.3906><x_0.8096><y_0.5875><class_Picture>\n\n<x_0.4912><y_0.5977>WHITE<x_0.5273><y_0.6039><class_Caption>\n\n<x_0.2061><y_0.6586><x_0.8057><y_0.8578><class_Picture>\n\n<x_0.4912><y_0.868>BARR<x_0.5195><y_0.8742><class_Caption>",
+  "elapsed_sec": 1.289975643157959,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 276,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

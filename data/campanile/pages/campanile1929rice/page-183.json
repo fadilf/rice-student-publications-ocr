@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.7095802739726,
+        275.52,
+        1044.6820997260274,
+        1359.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        331.90473643835617,
+        1398.72,
+        1046.6333106849315,
+        1460.64
+      ],
+      "text": "MISS ROWENA MCLAUGHLIN AND CHARLES WARD, LEADERS OF THE GRAND MARCH"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        511.0259024657534,
+        1511.2800000000002,
+        871.219445479452,
+        1539.36
+      ],
+      "text": "SOPHOMORE DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.51463452054793,
+        1563.84,
+        1086.6331353424657,
+        2026.8000000000002
+      ],
+      "text": "The Sophomores were unusually fortunate in the selection of the date for their dance-the final night of final exams, February seventh-held at River Oaks Country Club. The ballroom was cleverly transformed into a Spanish scene, a hacienda forming the central decoration at one end of the room, with a pavillion festooned with Spanish moss and smilax entwined on the trellis-work. It was from this pavillion that the orchestras, Ralph Britt’s and Lee’s Owls, furnished the music. At midnight a delicious Mexican supper further carried out the theme of the dance. Bill Murphy was general chairman for the dance."
+    }
+  ],
+  "raw_text": "<x_0.2354><y_0.1148><x_0.5967><y_0.5664><class_Picture>\n\n<x_0.2314><y_0.5828>MISS ROWENA MCLAUGHLIN AND CHARLES WARD, LEADERS OF THE GRAND MARCH<x_0.5977><y_0.6086><class_Caption>\n\n<x_0.3232><y_0.6297>SOPHOMORE DANCE<x_0.5078><y_0.6414><class_Section-header>\n\n<x_0.2148><y_0.6516>The Sophomores were unusually fortunate in the selection of the date for their dance-the final night of final exams, February seventh-held at River Oaks Country Club. The ballroom was cleverly transformed into a Spanish scene, a hacienda forming the central decoration at one end of the room, with a pavillion festooned with Spanish moss and smilax entwined on the trellis-work. It was from this pavillion that the orchestras, Ralph Britt’s and Lee’s Owls, furnished the music. At midnight a delicious Mexican supper further carried out the theme of the dance. Bill Murphy was general chairman for the dance.<x_0.6182><y_0.8445><class_Text>",
+  "elapsed_sec": 2.1256279945373535,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 183,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

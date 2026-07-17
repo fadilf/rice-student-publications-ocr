@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        371.73401995783547,
+        322.56,
+        1404.1301363316938,
+        395.52
+      ],
+      "text": "\\*Thomas King Whipple, Ph.D. (Princeton), of Schenectady, New York; Instructor in English at Union College; Instructor in English."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.7835266338721,
+        444.48,
+        1406.0806296556573,
+        555.12
+      ],
+      "text": "Frank Clifford Whitmore, Ph.D.(Harvard), of Cambridge, Massachusetts; Assistant in Chemistry at Harvard University and Instructor in Organic Chemistry in Williams College; Instructor iChemistry."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        367.8330333099086,
+        605.5200000000001,
+        1407.8360736472243,
+        753.84
+      ],
+      "text": "Harold Albert Wilson, F.R.S., M.A. (Cambridge), D.Sc. (London), of Montreal, Canada; Fellow of Trinity College, Cambridge University; formerly Professor in King's College, London; Research Professor of Physics in McGill University; Professor of Physics."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        367.8330333099086,
+        804.48,
+        1409.7865669711875,
+        990.0
+      ],
+      "text": "Benjamin Mather Woodbridge, Ph.D.\n(Harvard), o Austin, Texas; formerly Instructor in Romance Languages at George Washington University; later Instructor in Romane Languages at Colorado College; Adjunct Professor of Romance Languages in the University of Texas; Assistant Professor of Romance Languages."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        421.27655038650744,
+        1048.08,
+        750.7148728039354,
+        1074.48
+      ],
+      "text": "\\*Absent in war service."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        826.9791617709066,
+        1470.0,
+        943.2285638791286,
+        1586.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2627><y_0.1344>\\*Thomas King Whipple, Ph.D. (Princeton), of Schenectady, New York; Instructor in English at Union College; Instructor in English.<x_0.792><y_0.1648><class_Text>\n\n<x_0.2617><y_0.1852>Frank Clifford Whitmore, Ph.D.(Harvard), of Cambridge, Massachusetts; Assistant in Chemistry at Harvard University and Instructor in Organic Chemistry in Williams College; Instructor iChemistry.<x_0.793><y_0.2313><class_Text>\n\n<x_0.2607><y_0.2523>Harold Albert Wilson, F.R.S., M.A. (Cambridge), D.Sc. (London), of Montreal, Canada; Fellow of Trinity College, Cambridge University; formerly Professor in King's College, London; Research Professor of Physics in McGill University; Professor of Physics.<x_0.7939><y_0.3141><class_Text>\n\n<x_0.2607><y_0.3352>Benjamin Mather Woodbridge, Ph.D.\n(Harvard), o Austin, Texas; formerly Instructor in Romance Languages at George Washington University; later Instructor in Romane Languages at Colorado College; Adjunct Professor of Romance Languages in the University of Texas; Assistant Professor of Romance Languages.<x_0.7949><y_0.4125><class_Text>\n\n<x_0.2881><y_0.4367>\\*Absent in war service.<x_0.457><y_0.4477><class_Text>\n\n<x_0.4961><y_0.6125><x_0.5557><y_0.6609><class_Picture>",
+  "elapsed_sec": 2.4727174937725067,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.66",
+  "page": 24,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

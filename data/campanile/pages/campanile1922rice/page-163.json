@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        669.8951466666667,
+        427.44,
+        894.6480092753624,
+        465.12
+      ],
+      "text": "E. B. L. S."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        694.6725889855072,
+        530.64,
+        871.8215466666667,
+        556.8000000000001
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        429.92464231884065,
+        603.84,
+        1052.872463768116,
+        631.92
+      ],
+      "text": "Ila Brown.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        431.68052405797096,
+        650.64,
+        1132.8626318840581,
+        678.72
+      ],
+      "text": "Augusta Breed.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        431.68052405797096,
+        699.36,
+        1050.9214840579712,
+        733.1999999999999
+      ],
+      "text": "Mary Shacklett.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        433.6315037681159,
+        746.16,
+        1060.4812846376815,
+        774.48
+      ],
+      "text": "Marion Eaton.....Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        692.7216092753623,
+        858.72,
+        873.7725263768117,
+        886.8
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.0423466666667,
+        935.52,
+        622.2912417391303,
+        2002.5600000000002
+      ],
+      "text": "Virginia Attwell Dorothy Bradshaw Augusta Breed Ila Brown Catherine Dutton Sara Davison Dixie Dawson Marion Eaton Martha Filson Lula Higgins Luddye Kennerly Gessner Lane Anah Marie Leland Mary MacKenzie Louise Moore Alma Nemir Tannie Lee Oliphant Julia Pleasants Bessie Smith Grace Smith Mary Shacklett Janice Thibodeaux Hilda Wall"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        942.4470121739132,
+        933.84,
+        1273.9184649275362,
+        2000.64
+      ],
+      "text": "Kate Woodruff Mary Fall Mildred Schwejkart Naomi Bradshaw Gladys Stewart Mildred Dargan Janice Hammond Jane Laughlin Alice Gray Sears Allie May Autry Mary Killingsworth Pauline Jordon Louie Lee Berry Dorothy Dennieu Minnie Kate Sewell Dorothy Porter Frances Van Zant Mamie Collins Corinne Clark Dorothy Mathews Julia Kirk Mayo Gene Dunlap Mary Louise Howze"
+    }
+  ],
+  "raw_text": "<x_0.4287><y_0.1781>E. B. L. S.<x_0.5439><y_0.1938><class_Text>\n\n<x_0.4414><y_0.2211>OFFICERS<x_0.5322><y_0.232><class_Text>\n\n<x_0.3057><y_0.2516>Ila Brown.....President<x_0.625><y_0.2633><class_List-item>\n\n<x_0.3066><y_0.2711>Augusta Breed.....Vice President<x_0.666><y_0.2828><class_List-item>\n\n<x_0.3066><y_0.2914>Mary Shacklett.....Secretary<x_0.624><y_0.3055><class_List-item>\n\n<x_0.3076><y_0.3109>Marion Eaton.....Treasurer<x_0.6289><y_0.3227><class_List-item>\n\n<x_0.4404><y_0.3578>MEMBERS<x_0.5332><y_0.3695><class_Section-header>\n\n<x_0.2217><y_0.3898>Virginia Attwell Dorothy Bradshaw Augusta Breed Ila Brown Catherine Dutton Sara Davison Dixie Dawson Marion Eaton Martha Filson Lula Higgins Luddye Kennerly Gessner Lane Anah Marie Leland Mary MacKenzie Louise Moore Alma Nemir Tannie Lee Oliphant Julia Pleasants Bessie Smith Grace Smith Mary Shacklett Janice Thibodeaux Hilda Wall<x_0.4043><y_0.8344><class_Text>\n\n<x_0.5684><y_0.3891>Kate Woodruff Mary Fall Mildred Schwejkart Naomi Bradshaw Gladys Stewart Mildred Dargan Janice Hammond Jane Laughlin Alice Gray Sears Allie May Autry Mary Killingsworth Pauline Jordon Louie Lee Berry Dorothy Dennieu Minnie Kate Sewell Dorothy Porter Frances Van Zant Mamie Collins Corinne Clark Dorothy Mathews Julia Kirk Mayo Gene Dunlap Mary Louise Howze<x_0.7383><y_0.8336><class_Text>",
+  "elapsed_sec": 1.1078141629695892,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 163,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

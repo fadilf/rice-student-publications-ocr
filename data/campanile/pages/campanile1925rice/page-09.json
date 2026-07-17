@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        69.3779574589579,
+        393.84,
+        1467.31088993576,
+        840.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.64204082798,
+        1042.56,
+        1330.0139054960744,
+        1531.9199999999998
+      ],
+      "text": "B EING the Annual of the Students of the Rice Institute at Houston Texas, for the year now."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        75.03365710206997,
+        1779.36,
+        775.9503645967167,
+        1938.7199999999998
+      ],
+      "text": "MICMXXV"
+    }
+  ],
+  "raw_text": "<x_0.1143><y_0.1641><x_0.8311><y_0.35><class_Picture>\n\n<x_0.1934><y_0.4344>B EING the Annual of the Students of the Rice Institute at Houston Texas, for the year now.<x_0.7607><y_0.6383><class_Text>\n\n<x_0.1172><y_0.7414>MICMXXV<x_0.4766><y_0.8078><class_Text>",
+  "elapsed_sec": 1.3824396133422852,
+  "image_size": [
+    1642,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 9,
+  "render_size": [
+    1642,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

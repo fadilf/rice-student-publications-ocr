@@ -1,0 +1,59 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        699.7057777777777,
+        952.776,
+        1116.5152592592594,
+        1078.704
+      ],
+      "text": "FOREWORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        693.4847407407407,
+        1117.776,
+        1127.0266666666669,
+        1631.52
+      ],
+      "text": "TO RECORD AND PERPETUATE THE PASSING YEAR WITH THE BACKGROUND OF THE YEARS SINCE THE FOUNDING, IN WHICH LIG THE ROOTS OF OUR TRADITIONS, IS THE PURPOSE OF THIS DAGERRIAL VOLUME OF THE AMPANILE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        848.3671111111112,
+        1658.184,
+        955.1973333333333,
+        1802.5919999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4043><y_0.3609>FOREWORD<x_0.5986><y_0.4086><class_Title>\n\n<x_0.4014><y_0.4234>TO RECORD AND PERPETUATE THE PASSING YEAR WITH THE BACKGROUND OF THE YEARS SINCE THE FOUNDING, IN WHICH LIG THE ROOTS OF OUR TRADITIONS, IS THE PURPOSE OF THIS DAGERRIAL VOLUME OF THE AMPANILE<x_0.6035><y_0.618><class_Text>\n\n<x_0.4736><y_0.6281><x_0.5234><y_0.6828><class_Picture>",
+  "elapsed_sec": 1.7604992389678955,
+  "image_size": [
+    1810,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.68",
+  "page": 8,
+  "render_size": [
+    1810,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.61",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

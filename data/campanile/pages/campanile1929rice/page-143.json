@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        -0.5740368098159461,
+        258.72,
+        1542.647012951602,
+        1848.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        502.3872610770279,
+        1910.64,
+        963.4026012269939,
+        1955.52
+      ],
+      "text": "# SALYPORT"
+    }
+  ],
+  "raw_text": "<x_0.0586><y_0.1078><x_0.8496><y_0.7703><class_Picture>\n\n<x_0.3164><y_0.7961># SALYPORT<x_0.5527><y_0.8148><class_Caption>",
+  "elapsed_sec": 1.8868255615234375,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

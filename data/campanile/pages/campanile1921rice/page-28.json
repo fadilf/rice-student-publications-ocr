@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        151.88720914285716,
+        258.72,
+        1338.5383817142856,
+        1198.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        525.2025188571429,
+        1447.4399999999998,
+        1018.6652845714286,
+        1528.0800000000002
+      ],
+      "text": "_The Commons_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        605.1707931428572,
+        1574.88,
+        1458.490793142857,
+        1770.0
+      ],
+      "text": "_Where friendships are formed, moulded and cast, that endure all the stress of time._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        56.705458285714286,
+        1814.8799999999999,
+        370.9222628571429,
+        2244.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.1078><x_0.7656><y_0.4992><class_Picture>\n\n<x_0.3486><y_0.6031>_The Commons_<x_0.6016><y_0.6367><class_Section-header>\n\n<x_0.3896><y_0.6562>_Where friendships are formed, moulded and cast, that endure all the stress of time._<x_0.8271><y_0.7375><class_Text>\n\n<x_0.1084><y_0.7562><x_0.2695><y_0.9352><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 28,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

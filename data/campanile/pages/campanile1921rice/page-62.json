@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        186.00918475073317,
+        390.0,
+        1361.4926991202346,
+        971.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        189.91055718475073,
+        1033.2,
+        591.946986510264,
+        1057.44
+      ],
+      "text": "## ALBERT WILLIAM McWHORTER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.2317020527859,
+        1074.48,
+        515.6751554252198,
+        1096.8
+      ],
+      "text": "**Kansas City, Missouri**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        214.68427214076243,
+        1113.84,
+        563.2718991202346,
+        1155.1200000000001
+      ],
+      "text": "Candidate for B. A. degree: Business Club '20-'21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        614.770015249267,
+        1186.8,
+        940.5346134897361,
+        1207.44
+      ],
+      "text": "# GLORIA IRENE NORVELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        690.84677771261,
+        1228.0800000000002,
+        864.2627824046922,
+        1248.72
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        601.3102803519062,
+        1267.44,
+        951.8485935483869,
+        1391.28
+      ],
+      "text": "Candidate for B.A. degree; E.B.L.S. '17-'21; Y.W.C.A. '17'21; Les Hiboux '18-'21; Woman's Council '18-\"19; Ten- mis Club '17-\"18; Honor Coun- cil '20-\"21, Secretary '21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        957.7006521994134,
+        1400.64,
+        1346.277346627566,
+        1425.12
+      ],
+      "text": "# BERT MARSH MUTERSBAUGH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1028.120424633431,
+        1441.92,
+        1298.6806029325514,
+        1464.48
+      ],
+      "text": "**Lake Charles, Louisiana**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        978.5729947214074,
+        1481.28,
+        1327.1606217008796,
+        1565.52
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '17-21; Louisiana Club, President '21; \"Chain Gang.\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        187.95987096774195,
+        1614.48,
+        1344.3266604105572,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1625><x_0.7881><y_0.4047><class_Picture>\n\n<x_0.1875><y_0.4305>## ALBERT WILLIAM McWHORTER<x_0.3936><y_0.4406><class_Section-header>\n\n<x_0.2256><y_0.4477>**Kansas City, Missouri**<x_0.3545><y_0.457><class_Text>\n\n<x_0.2002><y_0.4641>Candidate for B. A. degree: Business Club '20-'21.<x_0.3789><y_0.4813><class_Text>\n\n<x_0.4053><y_0.4945># GLORIA IRENE NORVELL<x_0.5723><y_0.5031><class_Section-header>\n\n<x_0.4443><y_0.5117>Houston, Texas<x_0.5332><y_0.5203><class_Text>\n\n<x_0.3984><y_0.5281>Candidate for B.A. degree; E.B.L.S. '17-'21; Y.W.C.A. '17'21; Les Hiboux '18-'21; Woman's Council '18-\"19; Ten- mis Club '17-\"18; Honor Coun- cil '20-\"21, Secretary '21.<x_0.5781><y_0.5797><class_Text>\n\n<x_0.5811><y_0.5836># BERT MARSH MUTERSBAUGH<x_0.7803><y_0.5938><class_Section-header>\n\n<x_0.6172><y_0.6008>**Lake Charles, Louisiana**<x_0.7559><y_0.6102><class_Text>\n\n<x_0.5918><y_0.6172>Candidate for B. S. degree; Engineering Society '17-21; Louisiana Club, President '21; \"Chain Gang.\"<x_0.7705><y_0.6523><class_Text>\n\n<x_0.1865><y_0.6727><x_0.7793><y_0.8594><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 62,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

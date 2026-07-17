@@ -1,0 +1,109 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        709.1863823933976,
+        373.296,
+        1033.8466299862448,
+        457.776
+      ],
+      "text": "# To Rice"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.6072902338377,
+        305.18399999999997,
+        612.6251719394774,
+        468.07200000000006
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1130.1932599724896,
+        307.296,
+        1505.2799174690508,
+        470.184
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        541.3844566712518,
+        501.072,
+        1199.5027510316368,
+        561.0
+      ],
+      "text": "# nineteen Twenty-Seben"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.26478679504817,
+        631.224,
+        1446.6994497936726,
+        1266.4080000000001
+      ],
+      "text": "One of my heroes among Greek philosophers said that he envied above all men the one who first stumbled on the idea that man has a mind. For four years every member of the Rice Class of 1927 has been engaged here in the discovery and cultivation of mind. For each of you this adventure in discipline and discovery has been a determining personal experience, emotional as well as intellectual in character. A striking thing about the cultivated mind in your day is that almost without exception it begins as an individual mind and ends as an international mind. Such mind thinks in terms of the planet, all the people of the planet, and seeks to survey the whole of time and existence in terms of civilizations and their history. It implies the national mind even as the national mind implies the provincial mind, but it would transform patriotism into a passion for humankind. It sees mankind the world over as one great family, its dominating idea being the essential unity of civilization. Its power is persuasion. Its appeal is to reason. Its purpose is harmony and peace, among men and among nations."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.41059147180187,
+        1274.592,
+        1450.9910591471803,
+        1825.296
+      ],
+      "text": "With well-trained individual minds you are about to enter the larger world of men and nations. That world in our day seems destined to become more and more a dominion of some form or other of international mind, under a cosmopolitan spirit that shall mold, and in turn be molded of, world opinion. Of such mind and spirit the newer manifestations are full of promise as sunrise on mountain or prairie. They are, however, in their earliest stages and call for all the nurture our natures are capable of. Their planetary aspects doubly enhance the power of all educational enterprise, not only to educate the public opinion of a people, but to enlighten the public opinion of a planet on which no people longer lives alone. From their partial fulfillment among men we may well take heart, and towards their further promotion among nations we do well to press on, impelled by high hope for still larger conquests of righteousness, justice, and truth on the part alike of individual and of international mind."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        926.9855570839064,
+        1881.0,
+        1235.12310866575,
+        1967.5919999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1054.875515818432,
+        1975.7759999999998,
+        1411.0790921595599,
+        2091.408
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3936><y_0.1414># To Rice<x_0.5449><y_0.1734><class_Title>\n\n<x_0.1729><y_0.1156><x_0.3486><y_0.1773><class_Picture>\n\n<x_0.5898><y_0.1164><x_0.7646><y_0.1781><class_Picture>\n\n<x_0.3154><y_0.1898># nineteen Twenty-Seben<x_0.6221><y_0.2125><class_Section-header>\n\n<x_0.2021><y_0.2391>One of my heroes among Greek philosophers said that he envied above all men the one who first stumbled on the idea that man has a mind. For four years every member of the Rice Class of 1927 has been engaged here in the discovery and cultivation of mind. For each of you this adventure in discipline and discovery has been a determining personal experience, emotional as well as intellectual in character. A striking thing about the cultivated mind in your day is that almost without exception it begins as an individual mind and ends as an international mind. Such mind thinks in terms of the planet, all the people of the planet, and seeks to survey the whole of time and existence in terms of civilizations and their history. It implies the national mind even as the national mind implies the provincial mind, but it would transform patriotism into a passion for humankind. It sees mankind the world over as one great family, its dominating idea being the essential unity of civilization. Its power is persuasion. Its appeal is to reason. Its purpose is harmony and peace, among men and among nations.<x_0.7373><y_0.4797><class_Text>\n\n<x_0.2031><y_0.4828>With well-trained individual minds you are about to enter the larger world of men and nations. That world in our day seems destined to become more and more a dominion of some form or other of international mind, under a cosmopolitan spirit that shall mold, and in turn be molded of, world opinion. Of such mind and spirit the newer manifestations are full of promise as sunrise on mountain or prairie. They are, however, in their earliest stages and call for all the nurture our natures are capable of. Their planetary aspects doubly enhance the power of all educational enterprise, not only to educate the public opinion of a people, but to enlighten the public opinion of a planet on which no people longer lives alone. From their partial fulfillment among men we may well take heart, and towards their further promotion among nations we do well to press on, impelled by high hope for still larger conquests of righteousness, justice, and truth on the part alike of individual and of international mind.<x_0.7393><y_0.6914><class_Text>\n\n<x_0.4951><y_0.7125><x_0.6387><y_0.7453><class_Picture>\n\n<x_0.5547><y_0.7484><x_0.7207><y_0.7922><class_Picture>",
+  "elapsed_sec": 3.7263989448547363,
+  "image_size": [
+    1875,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 33,
+  "render_size": [
+    1875,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

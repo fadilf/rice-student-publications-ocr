@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.95068615170493,
+        313.2,
+        1033.716192066806,
+        451.92
+      ],
+      "text": "J.J. Sweeney Jewelry Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        380.0722115518441,
+        453.84,
+        1010.6923145441892,
+        474.47999999999996
+      ],
+      "text": "700 MAIN STREET CORNER CAPITOL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        663.9683284620738,
+        823.2,
+        1448.9264578983996,
+        952.56
+      ],
+      "text": "Need more be said of a gift than -- It came from Sweeney's?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        311.39081419624216,
+        1269.3600000000001,
+        1062.2033625608906,
+        1380.0
+      ],
+      "text": "Only such Perfection could win so many friends"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        343.7803368128045,
+        1432.56,
+        902.2069255393181,
+        1835.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        673.5290911621435,
+        1803.8400000000001,
+        797.4287710508004,
+        1940.6399999999999
+      ],
+      "text": "FOR EVERY BAKING PURPOSE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        953.5228559498955,
+        1428.72,
+        1447.1703994432844,
+        1961.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        721.1377870563674,
+        2004.48,
+        1450.8776339596382,
+        2086.8
+      ],
+      "text": "AMERICAN MAID FLOUR MILLS HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1305>J.J. Sweeney Jewelry Co.<x_0.5977><y_0.1883><class_Caption>\n\n<x_0.2627><y_0.1891>700 MAIN STREET CORNER CAPITOL<x_0.5859><y_0.1977><class_Caption>\n\n<x_0.4082><y_0.343>Need more be said of a gift than -- It came from Sweeney's?<x_0.8105><y_0.3969><class_Text>\n\n<x_0.2275><y_0.5289>Only such Perfection could win so many friends<x_0.6123><y_0.575><class_Text>\n\n<x_0.2441><y_0.5969><x_0.5303><y_0.7648><class_Picture>\n\n<x_0.4131><y_0.7516>FOR EVERY BAKING PURPOSE<x_0.4766><y_0.8086><class_Text>\n\n<x_0.5566><y_0.5953><x_0.8096><y_0.8172><class_Picture>\n\n<x_0.4375><y_0.8352>AMERICAN MAID FLOUR MILLS HOUSTON, TEXAS<x_0.8115><y_0.8695><class_Text>",
+  "elapsed_sec": 2.355528801679611,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 352,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

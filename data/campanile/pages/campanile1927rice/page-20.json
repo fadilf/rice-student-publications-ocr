@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.6983112321307,
+        254.88,
+        1492.0148846834581,
+        1951.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        779.6615820285909,
+        2015.52,
+        926.3455041524848,
+        2047.4399999999998
+      ],
+      "text": "_The Oak_"
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1062><x_0.8232><y_0.8133><class_Picture>\n\n<x_0.458><y_0.8398>_The Oak_<x_0.5332><y_0.8531><class_Caption>",
+  "elapsed_sec": 0.7247829437255859,
+  "image_size": [
+    1722,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 20,
+  "render_size": [
+    1722,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

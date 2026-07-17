@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.95157689631174,
+        309.35999999999996,
+        1266.101260960334,
+        1717.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        475.2896033402923,
+        1786.8000000000002,
+        1115.4704690327071,
+        1828.0800000000002
+      ],
+      "text": "KEYSTONE STUDIO"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        677.2363256784968,
+        1845.1200000000001,
+        919.3772748782186,
+        1863.84
+      ],
+      "text": "JULIA ANNE CONLEY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        498.11836325678496,
+        1880.6399999999999,
+        1094.5928851774531,
+        1899.36
+      ],
+      "text": "PORTRAITURE PHOTOGRAPHERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        717.2354349338901,
+        1925.52,
+        873.5246374391091,
+        1944.48
+      ],
+      "text": "FOR THE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        543.9710006958943,
+        1974.48,
+        1058.4961280445373,
+        2017.44
+      ],
+      "text": "'25, 26,'27,'29 Campaniles"
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1289><x_0.7168><y_0.7156><class_Picture>\n\n<x_0.3115><y_0.7445>KEYSTONE STUDIO<x_0.6396><y_0.7617><class_Caption>\n\n<x_0.415><y_0.7688>JULIA ANNE CONLEY<x_0.5391><y_0.7766><class_Caption>\n\n<x_0.3232><y_0.7836>PORTRAITURE PHOTOGRAPHERS<x_0.6289><y_0.7914><class_Caption>\n\n<x_0.4355><y_0.8023>FOR THE<x_0.5156><y_0.8102><class_Caption>\n\n<x_0.3467><y_0.8227>'25, 26,'27,'29 Campaniles<x_0.6104><y_0.8406><class_Caption>",
+  "elapsed_sec": 1.8642094433307648,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 403,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

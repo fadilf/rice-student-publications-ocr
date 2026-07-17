@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        86.15397981520967,
+        103.19999999999999,
+        1503.1716753375977,
+        1020.0
+      ],
+      "text": "# Yellow Cab"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        289.95022146410804,
+        1314.48,
+        1301.13061663113,
+        1385.52
+      ],
+      "text": "\"_Its Flavor Tells the Whole Story_\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        329.92938848614074,
+        1514.8799999999999,
+        1272.6576488983653,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        248.02085117270792,
+        2060.64,
+        1350.665779673063,
+        2114.88
+      ],
+      "text": "WM. D. CLEVELAND & SONS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        600.4225819474058,
+        2145.12,
+        1009.7702481876332,
+        2184.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1339.354600710732,
+        2311.92,
+        1409.756938734897,
+        2345.52
+      ],
+      "text": "[83]"
+    }
+  ],
+  "raw_text": "<x_0.1211><y_0.043># Yellow Cab<x_0.8477><y_0.425><class_Title>\n\n<x_0.2256><y_0.5477>\"_Its Flavor Tells the Whole Story_\"<x_0.7441><y_0.5773><class_Caption>\n\n<x_0.2461><y_0.6312><x_0.7295><y_0.8289><class_Picture>\n\n<x_0.2041><y_0.8586>WM. D. CLEVELAND & SONS<x_0.7695><y_0.8812><class_Caption>\n\n<x_0.3848><y_0.8938>HOUSTON, TEXAS<x_0.5947><y_0.9102><class_Caption>\n\n<x_0.7637><y_0.9633>[83]<x_0.7998><y_0.9773><class_Page-footer>",
+  "elapsed_sec": 2.968634933233261,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 419,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

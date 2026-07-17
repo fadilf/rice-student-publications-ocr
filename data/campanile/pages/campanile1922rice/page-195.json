@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        242.55484249084247,
+        339.36,
+        752.9944615384616,
+        695.52
+      ],
+      "text": "HILTY-Leonard Hilty, all- American tackle, spent his first season at Rice as line coach last fall. He developed a line that held its heaviest opponents consistently and could be relied upon at all times to open up holes on the offensive. Hilty will have the line in charge in the fall of '22."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        880.5556043956045,
+        343.2,
+        1233.006652014652,
+        1147.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        973.9834139194138,
+        1186.8,
+        1113.0523663003662,
+        1213.1999999999998
+      ],
+      "text": "_L. F. Hilty_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        255.81808058608058,
+        1087.44,
+        598.711794871795,
+        1966.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        328.1807472527472,
+        2002.5600000000002,
+        501.57808058608066,
+        2025.12
+      ],
+      "text": "_Pete Cawthon_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        699.5514139194139,
+        1404.48,
+        1248.2203663003665,
+        1638.7199999999998
+      ],
+      "text": "CAWTHON-Pete Cawthon accomplished wonders by turning out a successful baseball team at Rice. While they lacked much of being champions, the nine, under Pete’s guidance made a most creditable showing."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        701.50189010989,
+        1653.8400000000001,
+        1246.2698901098904,
+        1963.1999999999998
+      ],
+      "text": "Pete gained the friendship and confidence of everyone with whom he came in contact. He did not come back in 1921, and though we congratulate Terrell School on securing such a successful coach and thorough gentleman, we deeply regret his absence from Rice."
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1414>HILTY-Leonard Hilty, all- American tackle, spent his first season at Rice as line coach last fall. He developed a line that held its heaviest opponents consistently and could be relied upon at all times to open up holes on the offensive. Hilty will have the line in charge in the fall of '22.<x_0.4756><y_0.2898><class_Text>\n\n<x_0.541><y_0.143><x_0.7217><y_0.4781><class_Picture>\n\n<x_0.5889><y_0.4945>_L. F. Hilty_<x_0.6602><y_0.5055><class_Caption>\n\n<x_0.2207><y_0.4531><x_0.3965><y_0.8195><class_Picture>\n\n<x_0.2578><y_0.8344>_Pete Cawthon_<x_0.3467><y_0.8438><class_Caption>\n\n<x_0.4482><y_0.5852>CAWTHON-Pete Cawthon accomplished wonders by turning out a successful baseball team at Rice. While they lacked much of being champions, the nine, under Pete’s guidance made a most creditable showing.<x_0.7295><y_0.6828><class_Text>\n\n<x_0.4492><y_0.6891>Pete gained the friendship and confidence of everyone with whom he came in contact. He did not come back in 1921, and though we congratulate Terrell School on securing such a successful coach and thorough gentleman, we deeply regret his absence from Rice.<x_0.7285><y_0.818><class_Text>",
+  "elapsed_sec": 2.6034440398216248,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 195,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

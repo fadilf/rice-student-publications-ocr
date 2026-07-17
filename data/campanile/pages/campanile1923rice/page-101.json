@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.94516576200417,
+        264.48,
+        1387.2259963813501,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.2669316631871,
+        855.12,
+        688.3395117606124,
+        914.88
+      ],
+      "text": "THOMAS EARL HICKECY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.6118791927627,
+        978.72,
+        695.9445823242868,
+        1038.72
+      ],
+      "text": "MARTHA FRANCES Hill Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        442.6372320111343,
+        1102.56,
+        655.9692114126652,
+        1164.48
+      ],
+      "text": "YERGER HILL Smithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        408.3169135699373,
+        1228.0800000000002,
+        690.2895298538622,
+        1288.08
+      ],
+      "text": "RAY HAUTON HILLYER Rosenberg, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        408.3169135699373,
+        1351.92,
+        686.3894936673626,
+        1410.0
+      ],
+      "text": "FRANK DEXTER HINES Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        387.45171997216426,
+        1475.52,
+        711.1547234516354,
+        1535.52
+      ],
+      "text": "WESLEY HERBERT HITSON Carlsbad, New Mexico"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        937.746825887265,
+        856.8,
+        1193.0041942936675,
+        916.8000000000001
+      ],
+      "text": "MOSE DEAN HODGES Hull, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        869.3011908141963,
+        980.6400000000001,
+        1263.3998474599862,
+        1040.6399999999999
+      ],
+      "text": "RAYMOND RHALAND HOLLENSBE Spiceland, Indiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        918.8316503827419,
+        1104.48,
+        1212.1143716075155,
+        1166.16
+      ],
+      "text": "FRED GASSIE HOLLINS Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        907.3265436325679,
+        1230.0,
+        1223.4244765483645,
+        1290.0
+      ],
+      "text": "WILLIE EVERETT HUGHES Kempner, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        903.4265074460682,
+        1353.8400000000001,
+        1229.0795290187893,
+        1411.92
+      ],
+      "text": "MARJORIE EVELYN ILFREY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        964.4620737647878,
+        1477.44,
+        1168.2389645093947,
+        1533.84
+      ],
+      "text": "AILENE DEL IVY Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        206.4900409185804,
+        1599.36,
+        1406.3361736951983,
+        2137.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1102><x_0.7793><y_0.3211><class_Picture>\n\n<x_0.2783><y_0.3563>THOMAS EARL HICKECY Houston, Texas<x_0.4209><y_0.3812><class_Caption>\n\n<x_0.2754><y_0.4078>MARTHA FRANCES Hill Houston, Texas<x_0.4248><y_0.4328><class_Caption>\n\n<x_0.2949><y_0.4594>YERGER HILL Smithville, Texas<x_0.4043><y_0.4852><class_Caption>\n\n<x_0.2773><y_0.5117>RAY HAUTON HILLYER Rosenberg, Texas<x_0.4219><y_0.5367><class_Caption>\n\n<x_0.2773><y_0.5633>FRANK DEXTER HINES Houston, Texas<x_0.4199><y_0.5875><class_Caption>\n\n<x_0.2666><y_0.6148>WESLEY HERBERT HITSON Carlsbad, New Mexico<x_0.4326><y_0.6398><class_Caption>\n\n<x_0.5488><y_0.357>MOSE DEAN HODGES Hull, Texas<x_0.6797><y_0.382><class_Caption>\n\n<x_0.5137><y_0.4086>RAYMOND RHALAND HOLLENSBE Spiceland, Indiana<x_0.7158><y_0.4336><class_Caption>\n\n<x_0.5391><y_0.4602>FRED GASSIE HOLLINS Lake Charles, Louisiana<x_0.6895><y_0.4859><class_Caption>\n\n<x_0.5332><y_0.5125>WILLIE EVERETT HUGHES Kempner, Texas<x_0.6953><y_0.5375><class_Caption>\n\n<x_0.5312><y_0.5641>MARJORIE EVELYN ILFREY Houston, Texas<x_0.6982><y_0.5883><class_Caption>\n\n<x_0.5625><y_0.6156>AILENE DEL IVY Houston, Texas<x_0.667><y_0.6391><class_Caption>\n\n<x_0.1738><y_0.6664><x_0.7891><y_0.8906><class_Picture>",
+  "elapsed_sec": 1.2418855726718903,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 101,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

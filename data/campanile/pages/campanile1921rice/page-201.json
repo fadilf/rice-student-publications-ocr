@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 201,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1656,
+        2400
+      ],
+      "text": "THE THRESHER\n\nSTAFF\n\nHILL C. GRESHAM................Editor\nFRED D. HARGIS..................Business Manager\nR. B. UPSHAW....................Managing Editor\n\nEDITORIAL DEPARTMENT\n\nA. D. BAYLER....................News Editor\nLUCY ZIMMER.....................Associate Editor\nMARGARET BLACKWELL..............Assistant Editor\nB. F. PAYNE.....................Exchange Editor\nANAH MARIE LELAND...............Society Editor\nE. O. ARNOLD....................Feature Editor\n\nBUSINESS DEPARTMENT\n\nR. F. MAYER.....................Circulation Manager\nF. H. GUITT.....................Asst. Circulation Manager\nCLINTON L. DUTTON...............Advertising\nJAKE HENRY......................Advertising\n\nREPORTERS\n\nALMA NEMIR\n\nVIRGINIA ATTWELL          L. EHRENFELD          CHAS. SIGABET\nMARGUERITE JOHN           R. S. BICKFORD        E. S. WELDON\n"
+    }
+  ],
+  "raw_text": "THE THRESHER\n\nSTAFF\n\nHILL C. GRESHAM................Editor\nFRED D. HARGIS..................Business Manager\nR. B. UPSHAW....................Managing Editor\n\nEDITORIAL DEPARTMENT\n\nA. D. BAYLER....................News Editor\nLUCY ZIMMER.....................Associate Editor\nMARGARET BLACKWELL..............Assistant Editor\nB. F. PAYNE.....................Exchange Editor\nANAH MARIE LELAND...............Society Editor\nE. O. ARNOLD....................Feature Editor\n\nBUSINESS DEPARTMENT\n\nR. F. MAYER.....................Circulation Manager\nF. H. GUITT.....................Asst. Circulation Manager\nCLINTON L. DUTTON...............Advertising\nJAKE HENRY......................Advertising\n\nREPORTERS\n\nALMA NEMIR\n\nVIRGINIA ATTWELL          L. EHRENFELD          CHAS. SIGABET\nMARGUERITE JOHN           R. S. BICKFORD        E. S. WELDON\n",
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        102.24233401499656,
+        283.2,
+        1275.9487607361962,
+        892.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        584.3282017723245,
+        948.7199999999999,
+        780.5962644853444,
+        976.8
+      ],
+      "text": "MAY FETE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        90.92668029993182,
+        1006.8,
+        1273.9977859577368,
+        1128.72
+      ],
+      "text": "The most perfect of Rice’s beautiful May fetes was presented in 1928. It was planned on a much larger and more elaborate scale and was executed with greater ease and smoothness than ever before."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        92.68255760054534,
+        1145.52,
+        1277.8997355146555,
+        1312.5600000000002
+      ],
+      "text": "At this fete Queen Marjorie of the House of Lockman was crowned queen of the May, and, together with King Claude of the House of Hooton ruled the court of splendor that day. She was attended by Princess Matilda of the House of Hood and Princess Catherine of the House of Fondren."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.9757055214724,
+        1329.36,
+        1272.0468111792775,
+        1543.2
+      ],
+      "text": "Then followed in order The Duke and Duchess of the House of Freshman, Allan Haberly and Martha Stewart; the Duke and Duchess ofthe House of Sopho-more, Elmo Coon and Bernice Ludeau; the Duke and Duches of the House of Junior, Lawrence Hamilton and Charlotte Williams; and the Duke and Duchessof the House of Senior, Walter Boone and Mildred Stowe."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.9757055214724,
+        1558.08,
+        1272.0468111792775,
+        1728.72
+      ],
+      "text": "Each class, besides its duke and duchess, was represented by a number of maids and was distinguished by its particular color of dress. When all the court had taken their places at the throne, they presented a scene of extravagant splendor toned to a harmonious beauty."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.9757055214724,
+        1741.92,
+        1272.0468111792775,
+        1912.5600000000002
+      ],
+      "text": "The assembled court was entertained by a dance by Miss Edythe Westerfield and by an unusually charming Maypole dance performed by eight girls from the Institute. The fete was brought to a close by the grand march, which was led by the king and queen."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.9757055214724,
+        1923.84,
+        1272.0468111792775,
+        2004.48
+      ],
+      "text": "Miss Marjorie Lockman, president of the Woman’s Council, was largely responsible for the success of this May fete."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        87.02473074301294,
+        2013.84,
+        1270.290933878664,
+        2088.72
+      ],
+      "text": "Miss Helen Clarke was awarded the cup given each year to the best all-round co-ed."
+    }
+  ],
+  "raw_text": "<x_0.1113><y_0.118><x_0.7129><y_0.3719><class_Picture>\n\n<x_0.3584><y_0.3953>MAY FETE<x_0.459><y_0.407><class_Section-header>\n\n<x_0.1055><y_0.4195>The most perfect of Rice’s beautiful May fetes was presented in 1928. It was planned on a much larger and more elaborate scale and was executed with greater ease and smoothness than ever before.<x_0.7119><y_0.4703><class_Text>\n\n<x_0.1064><y_0.4773>At this fete Queen Marjorie of the House of Lockman was crowned queen of the May, and, together with King Claude of the House of Hooton ruled the court of splendor that day. She was attended by Princess Matilda of the House of Hood and Princess Catherine of the House of Fondren.<x_0.7139><y_0.5469><class_Text>\n\n<x_0.1045><y_0.5539>Then followed in order The Duke and Duchess of the House of Freshman, Allan Haberly and Martha Stewart; the Duke and Duchess ofthe House of Sopho-more, Elmo Coon and Bernice Ludeau; the Duke and Duches of the House of Junior, Lawrence Hamilton and Charlotte Williams; and the Duke and Duchessof the House of Senior, Walter Boone and Mildred Stowe.<x_0.7109><y_0.643><class_Text>\n\n<x_0.1045><y_0.6492>Each class, besides its duke and duchess, was represented by a number of maids and was distinguished by its particular color of dress. When all the court had taken their places at the throne, they presented a scene of extravagant splendor toned to a harmonious beauty.<x_0.7109><y_0.7203><class_Text>\n\n<x_0.1045><y_0.7258>The assembled court was entertained by a dance by Miss Edythe Westerfield and by an unusually charming Maypole dance performed by eight girls from the Institute. The fete was brought to a close by the grand march, which was led by the king and queen.<x_0.7109><y_0.7969><class_Text>\n\n<x_0.1045><y_0.8016>Miss Marjorie Lockman, president of the Woman’s Council, was largely responsible for the success of this May fete.<x_0.7109><y_0.8352><class_Text>\n\n<x_0.1035><y_0.8391>Miss Helen Clarke was awarded the cup given each year to the best all-round co-ed.<x_0.71><y_0.8703><class_Text>",
+  "elapsed_sec": 1.8868255615234375,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 137,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

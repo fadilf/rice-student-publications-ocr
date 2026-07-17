@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        714.7044935323383,
+        138.72,
+        1209.8611036247335,
+        183.84
+      ],
+      "text": "# CHAPANIE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        695.5925014925373,
+        266.15999999999997,
+        1204.0104938166312,
+        301.92
+      ],
+      "text": "SENIORS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        369.90855550817344,
+        390.0,
+        842.2477873489696,
+        978.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1063.2058177683014,
+        393.84,
+        1537.3002325515283,
+        982.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        362.3027627576403,
+        1021.9200000000001,
+        832.6917913290689,
+        1147.44
+      ],
+      "text": "EDWIN MARION CHAPMAN New Orleans, Louisiana Candidate for B.S. in M.E.; Engineering Society."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1072.7618137882018,
+        1023.8399999999999,
+        1421.2631380241648,
+        1121.28
+      ],
+      "text": "IKE COHEN Houston, Texas Candidate for B.A. degree"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.95835223880596,
+        1325.52,
+        836.5921978678039,
+        1912.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1064.9610007107322,
+        1323.84,
+        1539.2504358208955,
+        1916.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        366.00814896943854,
+        1946.1599999999999,
+        834.6419945984363,
+        2070.0
+      ],
+      "text": "DOROTHY CANNADAY DENNIE Houston, Texas Candidate for **B.A. degree; E.B.L.S. '21-'25; Y.W.C.A."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1091.6787855010662,
+        1944.48,
+        1544.906025302061,
+        2146.7999999999997
+      ],
+      "text": "JAMES BRADSHAW EARTHMAN Houston, Texas Candidate for b.A. degree; Spanish Club '21-’22; Architectural Society '22-'25; Dramatic Club '24-'25; Treasurer '25; Editor Architects \"Owl\"; Manager Rice Collegians."
+    }
+  ],
+  "raw_text": "<x_0.4434><y_0.0578># CHAPANIE<x_0.6973><y_0.0766><class_Title>\n\n<x_0.4336><y_0.1109>SENIORS<x_0.6943><y_0.1258><class_Section-header>\n\n<x_0.2666><y_0.1625><x_0.5088><y_0.4078><class_Picture>\n\n<x_0.6221><y_0.1641><x_0.8652><y_0.4094><class_Picture>\n\n<x_0.2627><y_0.4258>EDWIN MARION CHAPMAN New Orleans, Louisiana Candidate for B.S. in M.E.; Engineering Society.<x_0.5039><y_0.4781><class_Caption>\n\n<x_0.627><y_0.4266>IKE COHEN Houston, Texas Candidate for B.A. degree<x_0.8057><y_0.4672><class_Caption>\n\n<x_0.2656><y_0.5523><x_0.5059><y_0.7969><class_Picture>\n\n<x_0.623><y_0.5516><x_0.8662><y_0.7984><class_Picture>\n\n<x_0.2646><y_0.8109>DOROTHY CANNADAY DENNIE Houston, Texas Candidate for **B.A. degree; E.B.L.S. '21-'25; Y.W.C.A.<x_0.5049><y_0.8625><class_Caption>\n\n<x_0.6367><y_0.8102>JAMES BRADSHAW EARTHMAN Houston, Texas Candidate for b.A. degree; Spanish Club '21-’22; Architectural Society '22-'25; Dramatic Club '24-'25; Treasurer '25; Editor Architects \"Owl\"; Manager Rice Collegians.<x_0.8691><y_0.8945><class_Caption>",
+  "elapsed_sec": 3.429808884859085,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 58,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

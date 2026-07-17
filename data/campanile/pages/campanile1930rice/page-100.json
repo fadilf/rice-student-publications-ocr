@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        377.56760187290973,
+        292.56,
+        806.1890696989966,
+        360.0
+      ],
+      "text": "May Louise Thomson Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        375.81255491638797,
+        382.55999999999995,
+        804.2390175250836,
+        450.0
+      ],
+      "text": "Eleanor Thornell Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.51765404682277,
+        474.47999999999996,
+        804.2390175250836,
+        540.0
+      ],
+      "text": "Aileen Thorstenberg Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.56760187290973,
+        616.8000000000001,
+        807.9441166555183,
+        684.48
+      ],
+      "text": "Henry Louis Trost Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.56760187290973,
+        708.72,
+        806.1890696989966,
+        774.48
+      ],
+      "text": "John Lawrence Tryon Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.56760187290973,
+        798.7199999999999,
+        809.8941688294314,
+        864.48
+      ],
+      "text": "Edna May Vaughan Houston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        853.7703427424749,
+        286.8,
+        1592.645111438127,
+        963.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.4310731772575,
+        956.16,
+        817.4993723076923,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        876.5859531772576,
+        1040.6399999999999,
+        1537.458634916388,
+        1085.52
+      ],
+      "text": "Harry Vinock Beaumont"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        878.5360053511705,
+        1196.16,
+        1537.458634916388,
+        1241.28
+      ],
+      "text": "Fritz Paul Volkmer Edna"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        876.5859531772576,
+        1391.28,
+        1539.2136818729098,
+        1436.16
+      ],
+      "text": "Laurine Elizabeth Wade Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        876.5859531772576,
+        1548.72,
+        1541.1637340468226,
+        1591.92
+      ],
+      "text": "C. A. Wall Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        880.4860575250835,
+        1741.92,
+        1541.1637340468226,
+        1786.8000000000002
+      ],
+      "text": "Katie Emma Walter Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        878.5360053511705,
+        1897.4399999999998,
+        1543.1137862207358,
+        1942.56
+      ],
+      "text": "Therman Ward Hico"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        322.3811253511705,
+        2040.0,
+        1598.3002627424748,
+        2113.2
+      ],
+      "text": "THE INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2441><y_0.1219>May Louise Thomson Houston<x_0.4639><y_0.15><class_Text>\n\n<x_0.2432><y_0.1594>Eleanor Thornell Houston<x_0.4629><y_0.1875><class_Text>\n\n<x_0.2451><y_0.1977>Aileen Thorstenberg Houston<x_0.4629><y_0.225><class_Text>\n\n<x_0.2441><y_0.257>Henry Louis Trost Houston<x_0.4648><y_0.2852><class_Text>\n\n<x_0.2441><y_0.2953>John Lawrence Tryon Houston<x_0.4639><y_0.3227><class_Text>\n\n<x_0.2441><y_0.3328>Edna May Vaughan Houston<x_0.4658><y_0.3602><class_Text>\n\n<x_0.4883><y_0.1195><x_0.8672><y_0.4016><class_Picture>\n\n<x_0.2148><y_0.3984><x_0.4697><y_0.8211><class_Picture>\n\n<x_0.5><y_0.4336>Harry Vinock Beaumont<x_0.8389><y_0.4523><class_Text>\n\n<x_0.501><y_0.4984>Fritz Paul Volkmer Edna<x_0.8389><y_0.5172><class_Text>\n\n<x_0.5><y_0.5797>Laurine Elizabeth Wade Houston<x_0.8398><y_0.5984><class_Text>\n\n<x_0.5><y_0.6453>C. A. Wall Houston<x_0.8408><y_0.6633><class_Text>\n\n<x_0.502><y_0.7258>Katie Emma Walter Houston<x_0.8408><y_0.7445><class_Text>\n\n<x_0.501><y_0.7906>Therman Ward Hico<x_0.8418><y_0.8094><class_Text>\n\n<x_0.2158><y_0.85>THE INSTITUTE<x_0.8701><y_0.8805><class_Caption>",
+  "elapsed_sec": 1.8045842349529266,
+  "image_size": [
+    1752,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 100,
+  "render_size": [
+    1752,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

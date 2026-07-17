@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.18332799999996,
+        256.8,
+        1441.5219154285717,
+        1194.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        171.00157714285717,
+        1490.6399999999999,
+        765.3023862857144,
+        1571.28
+      ],
+      "text": "_The Second Gate_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        279.6414034285715,
+        1606.8,
+        1104.2898514285712,
+        1794.48
+      ],
+      "text": "Through which, daily, pilgrims enter to visit the southern shrine of Letters, Science and Art."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1249.0129234285714,
+        1861.92,
+        1567.1306194285717,
+        2285.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2158><y_0.107><x_0.8184><y_0.4977><class_Picture>\n\n<x_0.167><y_0.6211>_The Second Gate_<x_0.4717><y_0.6547><class_Section-header>\n\n<x_0.2227><y_0.6695>Through which, daily, pilgrims enter to visit the southern shrine of Letters, Science and Art.<x_0.6455><y_0.7477><class_Text>\n\n<x_0.7197><y_0.7758><x_0.8828><y_0.9523><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 27,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

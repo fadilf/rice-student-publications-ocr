@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Table",
+      "bbox": [
+        306.88703440233235,
+        399.35999999999996,
+        1413.4460641399417,
+        2111.28
+      ],
+      "text": "\\begin{tabular}{ccccc}\n**TRACK** & & & **KINGSLAND OVER** & \\\\\nGRUNT, POLLARD! & & \\multicolumn{3}{c}{} \\\\\nBIG ALEX TRIES & HARLAN LEADS & \\mulolumn{2}{c}{BECKERS HEAVES} & \\\\\nDEPRATO CLEARS & & - & & \\\\\nALEX THOWS & TRUE FORM & & 10 & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.2451><y_0.1664>\\begin{tabular}{ccccc}\n**TRACK** & & & **KINGSLAND OVER** & \\\\\nGRUNT, POLLARD! & & \\multicolumn{3}{c}{} \\\\\nBIG ALEX TRIES & HARLAN LEADS & \\mulolumn{2}{c}{BECKERS HEAVES} & \\\\\nDEPRATO CLEARS & & - & & \\\\\nALEX THOWS & TRUE FORM & & 10 & \\\\\n\\end{tabular}<x_0.8125><y_0.8797><class_Table>",
+  "elapsed_sec": 1.7867241501808167,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 164,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

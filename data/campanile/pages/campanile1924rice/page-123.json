@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        203.83273556664292,
+        241.92000000000002,
+        1398.4418189593728,
+        348.72
+      ],
+      "text": "# Freshmen"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        222.95272416250887,
+        573.84,
+        531.6039686386315,
+        635.52
+      ],
+      "text": "Strong, Beeman Ewell Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        253.38862437633637,
+        674.88,
+        518.3370377761939,
+        736.8
+      ],
+      "text": "Sublett, Exa Belle Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        240.12169351389872,
+        808.08,
+        529.6529493941555,
+        870.0
+      ],
+      "text": "Studert, Bernard P. Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        217.2947683535281,
+        982.56,
+        556.3819130434782,
+        1042.56
+      ],
+      "text": "Swindler, Thomas Duane Tulsa, Oklahoma"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        207.73477405559512,
+        1081.9199999999998,
+        565.9419073414113,
+        1141.92
+      ],
+      "text": "Taylor, Virginia Beatrice Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        245.77964932287958,
+        1214.8799999999999,
+        531.6039686386315,
+        1274.88
+      ],
+      "text": "Tanner, Hazel Edith Malakiff, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        251.43760513186027,
+        1385.52,
+        525.9460128296508,
+        1447.4399999999998
+      ],
+      "text": "Teague, R. Clifford Sugarland, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        226.65966072701355,
+        1486.8000000000002,
+        560.088849607983,
+        1546.8
+      ],
+      "text": "Thomas, Mary Elizabeth Graham, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        226.65966072701355,
+        1620.0,
+        552.4798745545261,
+        1680.0
+      ],
+      "text": "Thomas, Helen Mildred St. Louis, Missouri"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        224.90374340698497,
+        1811.2800000000002,
+        552.4798745545261,
+        1871.28
+      ],
+      "text": "Thompson, Katherine O. Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        221.00170491803277,
+        1910.64,
+        558.3329322879545,
+        1970.64
+      ],
+      "text": "Thompson, Charles Duke Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1008># Freshmen<x_0.7949><y_0.1453><class_Title>\n\n<x_0.1924><y_0.2391>Strong, Beeman Ewell Houston, Texas<x_0.3506><y_0.2648><class_List-item>\n\n<x_0.208><y_0.2812>Sublett, Exa Belle Houston, Texas<x_0.3438><y_0.307><class_List-item>\n\n<x_0.2012><y_0.3367>Studert, Bernard P. Houston, Texas<x_0.3496><y_0.3625><class_List-item>\n\n<x_0.1895><y_0.4094>Swindler, Thomas Duane Tulsa, Oklahoma<x_0.3633><y_0.4344><class_List-item>\n\n<x_0.1846><y_0.4508>Taylor, Virginia Beatrice Houston, Texas<x_0.3682><y_0.4758><class_List-item>\n\n<x_0.2041><y_0.5062>Tanner, Hazel Edith Malakiff, Texas<x_0.3506><y_0.5312><class_List-item>\n\n<x_0.207><y_0.5773>Teague, R. Clifford Sugarland, Texas<x_0.3477><y_0.6031><class_List-item>\n\n<x_0.1943><y_0.6195>Thomas, Mary Elizabeth Graham, Texas<x_0.3652><y_0.6445><class_List-item>\n\n<x_0.1943><y_0.675>Thomas, Helen Mildred St. Louis, Missouri<x_0.3613><y_0.7><class_List-item>\n\n<x_0.1934><y_0.7547>Thompson, Katherine O. Houston, Texas<x_0.3613><y_0.7797><class_List-item>\n\n<x_0.1914><y_0.7961>Thompson, Charles Duke Houston, Texas<x_0.3643><y_0.8211><class_List-item>",
+  "elapsed_sec": 1.8197056651115417,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 123,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

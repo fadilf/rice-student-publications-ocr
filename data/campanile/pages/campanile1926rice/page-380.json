@@ -1,0 +1,89 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        1171.1781626129255,
+        303.072,
+        1617.3475580264071,
+        484.704
+      ],
+      "text": "_Compliments of_<br> SABINE LUMBER CO. 2nd Nat'l. Bank Bldg."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        513.292808895066,
+        505.296,
+        657.8688533703961,
+        585.8159999999999
+      ],
+      "text": "THIS SPACE CLEANED BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.6626212647672,
+        643.368,
+        785.7135455177206,
+        756.888
+      ],
+      "text": "PANTITORIUM LAUNDRY KLASSY KLEANERS & DYFRS Phone Preston 4700"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1150.156719944406,
+        600.072,
+        1623.568189020153,
+        693.0
+      ],
+      "text": "Manufacturers of YELLOW PINE LUMBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1234.0279861014592,
+        1006.3679999999999,
+        1629.7888200138987,
+        1122.0
+      ],
+      "text": "J. D. Ferguson, President J. W. Reynolds, _Vice-President_ J. P. Towery, _Treasurer_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        861.2191355107715,
+        1598.5200000000002,
+        1129.349781792912,
+        2019.0720000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.6133><y_0.1148>_Compliments of_<br> SABINE LUMBER CO. 2nd Nat'l. Bank Bldg.<x_0.8213><y_0.1836><class_Caption>\n\n<x_0.3066><y_0.1914>THIS SPACE CLEANED BY<x_0.374><y_0.2219><class_Caption>\n\n<x_0.2471><y_0.2437>PANTITORIUM LAUNDRY KLASSY KLEANERS & DYFRS Phone Preston 4700<x_0.4336><y_0.2867><class_Caption>\n\n<x_0.6035><y_0.2273>Manufacturers of YELLOW PINE LUMBER<x_0.8242><y_0.2625><class_Caption>\n\n<x_0.6426><y_0.3812>J. D. Ferguson, President J. W. Reynolds, _Vice-President_ J. P. Towery, _Treasurer_<x_0.8271><y_0.425><class_Caption>\n\n<x_0.4688><y_0.6055><x_0.5938><y_0.7648><class_Picture>",
+  "elapsed_sec": 3.1890668869018555,
+  "image_size": [
+    1855,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 380,
+  "render_size": [
+    1855,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

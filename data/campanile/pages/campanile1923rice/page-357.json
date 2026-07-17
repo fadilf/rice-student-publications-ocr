@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        655.9692114126652,
+        258.72,
+        972.0671443284621,
+        738.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        372.2415788448156,
+        858.72,
+        1250.1397244258872,
+        1055.52
+      ],
+      "text": "For Food Environment and Service"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        212.34009519832986,
+        1291.92,
+        715.054759638135,
+        1443.8400000000001
+      ],
+      "text": "Central Coal & Wood Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.835712178149,
+        1567.44,
+        654.0191933194154,
+        1931.28
+      ],
+      "text": "_Wholesale and Retail Dealers in_\nCOAL AND\nWOOD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.1053249826026,
+        2064.48,
+        684.4394755741126,
+        2098.08
+      ],
+      "text": "Phones: Preston 422 and 1166"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.78500654140572,
+        2141.28,
+        724.6098482950591,
+        2216.16
+      ],
+      "text": "YARDS\nCorner Tenth and Railroad Streets"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        994.8823560194849,
+        1293.8400000000001,
+        1290.1150953375088,
+        1436.16
+      ],
+      "text": "A man I like\nIs Harry Quinn\nHe has a quart\nOf Gordon Gin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        994.8823560194849,
+        1526.16,
+        1379.6209258176755,
+        1678.0800000000002
+      ],
+      "text": "A girl I hate\nIs Nellie Haughty\nShe got my fellow\nAt a petting paughty."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        941.6468620737646,
+        1803.8400000000001,
+        1368.1158190675017,
+        1929.36
+      ],
+      "text": "Spencer-Sauer\nLumber Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        943.5968801670144,
+        2013.84,
+        1366.360802783577,
+        2107.44
+      ],
+      "text": "Building Materials\nfor Homes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        861.696120250522,
+        2195.52,
+        1444.3615265135697,
+        2225.52
+      ],
+      "text": "McKinney and Dowling Phone Preston 1535"
+    }
+  ],
+  "raw_text": "<x_0.4043><y_0.1078><x_0.5664><y_0.3078><class_Picture>\n\n<x_0.2588><y_0.3578>For Food Environment and Service<x_0.709><y_0.4398><class_Caption>\n\n<x_0.1768><y_0.5383>Central Coal & Wood Company<x_0.4346><y_0.6016><class_Title>\n\n<x_0.2109><y_0.6531>_Wholesale and Retail Dealers in_\nCOAL AND\nWOOD<x_0.4033><y_0.8047><class_Text>\n\n<x_0.1895><y_0.8602>Phones: Preston 422 and 1166<x_0.4189><y_0.8742><class_Text>\n\n<x_0.1719><y_0.8922>YARDS\nCorner Tenth and Railroad Streets<x_0.4395><y_0.9234><class_Text>\n\n<x_0.5781><y_0.5391>A man I like\nIs Harry Quinn\nHe has a quart\nOf Gordon Gin.<x_0.7295><y_0.5984><class_Text>\n\n<x_0.5781><y_0.6359>A girl I hate\nIs Nellie Haughty\nShe got my fellow\nAt a petting paughty.<x_0.7754><y_0.6992><class_Text>\n\n<x_0.5508><y_0.7516>Spencer-Sauer\nLumber Co.<x_0.7695><y_0.8039><class_Text>\n\n<x_0.5518><y_0.8391>Building Materials\nfor Homes<x_0.7686><y_0.8781><class_Text>\n\n<x_0.5098><y_0.9148>McKinney and Dowling Phone Preston 1535<x_0.8086><y_0.9273><class_Text>",
+  "elapsed_sec": 1.4157003164291382,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 357,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

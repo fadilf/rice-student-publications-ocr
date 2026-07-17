@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        254.79059927166787,
+        500.64000000000004,
+        601.3089643117262,
+        560.64
+      ],
+      "text": "TAYLOR, ELEANOR Kendrick Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        228.07533983976694,
+        600.0,
+        628.0242237436272,
+        661.92
+      ],
+      "text": "THIBODEAUX, JANICE ELIZABETH Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.23550648215587,
+        701.2800000000001,
+        612.8140760378732,
+        763.2
+      ],
+      "text": "TODD, WALLACE WAINWRIGHT Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.8659495994174,
+        1038.72,
+        563.2835950473416,
+        1098.72
+      ],
+      "text": "TURNBULL, MARGARET Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.70578295702836,
+        1138.08,
+        565.2336139839766,
+        1198.08
+      ],
+      "text": "UHL, ALFRED WALLACE Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        285.2108946831755,
+        1239.36,
+        566.9886310269483,
+        1299.36
+      ],
+      "text": "WALTON, GERARD Ray Fort Worth, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.1007091041515,
+        1576.8000000000002,
+        576.5437238164603,
+        1638.7199999999998
+      ],
+      "text": "WARN, RICHARD EDWARD Pecos, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.8159685360525,
+        1678.0800000000002,
+        551.7784833211945,
+        1740.0
+      ],
+      "text": "WATT, JAMES SILAS El Campo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.3108568099053,
+        1777.44,
+        559.3835571740714,
+        1839.36
+      ],
+      "text": "WELLBORN, CHRISTINE Alvin, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1041.233236416606,
+        292.56,
+        1265.87541791697,
+        371.28000000000003
+      ],
+      "text": "CLOSE 73"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        780.3207026948289,
+        271.92,
+        1254.5653080844868,
+        2083.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.2086>TAYLOR, ELEANOR Kendrick Houston, Texas<x_0.3955><y_0.2336><class_Text>\n\n<x_0.2041><y_0.25>THIBODEAUX, JANICE ELIZABETH Houston, Texas<x_0.4092><y_0.2758><class_Text>\n\n<x_0.2129><y_0.2922>TODD, WALLACE WAINWRIGHT Houston, Texas<x_0.4014><y_0.318><class_Text>\n\n<x_0.2363><y_0.4328>TURNBULL, MARGARET Houston, Texas<x_0.376><y_0.4578><class_Text>\n\n<x_0.2275><y_0.4742>UHL, ALFRED WALLACE Dallas, Texas<x_0.377><y_0.4992><class_Text>\n\n<x_0.2334><y_0.5164>WALTON, GERARD Ray Fort Worth, Texas<x_0.3779><y_0.5414><class_Text>\n\n<x_0.2236><y_0.657>WARN, RICHARD EDWARD Pecos, Texas<x_0.3828><y_0.6828><class_Text>\n\n<x_0.2373><y_0.6992>WATT, JAMES SILAS El Campo, Texas<x_0.3701><y_0.725><class_Text>\n\n<x_0.2314><y_0.7406>WELLBORN, CHRISTINE Alvin, Texas<x_0.374><y_0.7664><class_Text>\n\n<x_0.6211><y_0.1219>CLOSE 73<x_0.7363><y_0.1547><class_Caption>\n\n<x_0.4873><y_0.1133><x_0.7305><y_0.868><class_Picture>",
+  "elapsed_sec": 1.071872740983963,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

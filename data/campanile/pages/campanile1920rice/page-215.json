@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.78604781341113,
+        474.47999999999996,
+        1354.354173760933,
+        1921.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        432.6767020408163,
+        1955.52,
+        1104.9200886297378,
+        2002.5600000000002
+      ],
+      "text": "_The poor fish who waited for an Institute car_"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1977><x_0.7822><y_0.8008><class_Picture>\n\n<x_0.3096><y_0.8148>_The poor fish who waited for an Institute car_<x_0.6543><y_0.8344><class_Caption>",
+  "elapsed_sec": 1.445770412683487,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 215,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

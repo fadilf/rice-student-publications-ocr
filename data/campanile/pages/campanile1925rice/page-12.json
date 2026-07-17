@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        337.80598280166436,
+        111.6542,
+        1447.1366235783632,
+        1941.4751999999999
+      ],
+      "text": "TO RADOSLAV ANDRETA TSANOFF NOSE service to the cause of the advancement of knowledge has brought fame to this University in the same measure that it has enhanced his own reputation,this tenth volume of the Campanile is dedicated. www.nwm.com for his scholarship,ac respect him; for his success in the field of writing,ac admire him; for the inspiration that lies within his teachings of philosophy,ac offer this dedication as a testimony of our appreciation."
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.0461>TO RADOSLAV ANDRETA TSANOFF NOSE service to the cause of the advancement of knowledge has brought fame to this University in the same measure that it has enhanced his own reputation,this tenth volume of the Campanile is dedicated. www.nwm.com for his scholarship,ac respect him; for his success in the field of writing,ac admire him; for the inspiration that lies within his teachings of philosophy,ac offer this dedication as a testimony of our appreciation.<x_0.8018><y_0.8016><class_Text>",
+  "elapsed_sec": 2.566321611404419,
+  "image_size": [
+    1706,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 12,
+  "render_size": [
+    1706,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.80",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

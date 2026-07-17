@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 12,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1720,
+        2400
+      ],
+      "text": "Decorations by\nEVELYN BYERS BESSELL\n\nPhotography by\nTHE KEYSTONE STUDIO\n\nEngraving by\nTHE PARKE ENGRAVING CO.\n\nPrinted by\nTHE REIN COMPANY\n"
+    }
+  ],
+  "raw_text": "Decorations by\nEVELYN BYERS BESSELL\n\nPhotography by\nTHE KEYSTONE STUDIO\n\nEngraving by\nTHE PARKE ENGRAVING CO.\n\nPrinted by\nTHE REIN COMPANY\n",
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.70",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

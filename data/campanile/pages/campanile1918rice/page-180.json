@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        304.576281888654,
+        286.8,
+        1411.0790562367865,
+        898.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        346.5040394644115,
+        926.1600000000001,
+        1384.362299083862,
+        1050.0
+      ],
+      "text": "**McFARLAND.--Captain McFarland drew his fourth letter as a Rice player when the 1917 season ended. One of the lightest men on the team, \" Mac\" was practically invincible; playing a strenuous game, he was unaffected by the severest punishment. As a guard, he went up against some very heavy men, but the 145 pounder was all strength, and he never failed to hold his own. He is in the service now, having left soon after the football season ended. Mac came to Rice from Brownwood, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        348.4541677237491,
+        1327.44,
+        1382.4121708245243,
+        1451.28
+      ],
+      "text": "**RUDD.--When the final whistle blew at the Thanksgiving game, Charlie Rudd had completed a brilliant college football career. This ended his fourth year with the Owls, and during the four years, he played in nearly every game. As a right end, he was a perfect running mate for Brick, for Rudd was speedy, a reliable tackler, and excellent at receiving passes. Charlie was an old star on the team of Temple High School. He now wears a Signal Corps uniform.**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.52641014799156,
+        1597.4399999999998,
+        1413.0291844961241,
+        2094.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2295><y_0.1195><x_0.7969><y_0.3742><class_Picture>\n\n<x_0.251><y_0.3859>**McFARLAND.--Captain McFarland drew his fourth letter as a Rice player when the 1917 season ended. One of the lightest men on the team, \" Mac\" was practically invincible; playing a strenuous game, he was unaffected by the severest punishment. As a guard, he went up against some very heavy men, but the 145 pounder was all strength, and he never failed to hold his own. He is in the service now, having left soon after the football season ended. Mac came to Rice from Brownwood, Texas.**<x_0.7832><y_0.4375><class_Text>\n\n<x_0.252><y_0.5531>**RUDD.--When the final whistle blew at the Thanksgiving game, Charlie Rudd had completed a brilliant college football career. This ended his fourth year with the Owls, and during the four years, he played in nearly every game. As a right end, he was a perfect running mate for Brick, for Rudd was speedy, a reliable tackler, and excellent at receiving passes. Charlie was an old star on the team of Temple High School. He now wears a Signal Corps uniform.**<x_0.7822><y_0.6047><class_Text>\n\n<x_0.2305><y_0.6656><x_0.7979><y_0.8727><class_Picture>",
+  "elapsed_sec": 3.123220443725586,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 180,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

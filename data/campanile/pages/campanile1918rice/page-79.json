@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.94794394904457,
+        254.88,
+        1424.7516127388535,
+        438.71999999999997
+      ],
+      "text": "SOPHOMORE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        163.96954904458605,
+        513.84,
+        1449.518715923567,
+        2233.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.1062>SOPHOMORE<x_0.8057><y_0.1828><class_Caption>\n\n<x_0.1592><y_0.2141><x_0.8184><y_0.9305><class_Picture>",
+  "elapsed_sec": 1.4220420718193054,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

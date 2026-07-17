@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        334.416688172043,
+        573.84,
+        1280.88736344086,
+        622.5600000000001
+      ],
+      "text": "THE BASKETBALL TEAM OF 1917"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.88555698924733,
+        682.56,
+        1393.2234666666666,
+        1777.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        353.33439999999996,
+        1824.48,
+        1260.0193720430107,
+        1843.2
+      ],
+      "text": "TOP ROW. DELLA VALLE, DORMANT, KINGSLAND, TOMFOHRDE (CAPTAIN), CUMMINGS (COACH)"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        659.9183483870967,
+        1846.8,
+        957.1409548387098,
+        1861.92
+      ],
+      "text": "BOTTOM ROW: VANCE, DODGE"
+    }
+  ],
+  "raw_text": "<x_0.252><y_0.2391>THE BASKETBALL TEAM OF 1917<x_0.7373><y_0.2594><class_Title>\n\n<x_0.1943><y_0.2844><x_0.7949><y_0.7406><class_Picture>\n\n<x_0.2617><y_0.7602>TOP ROW. DELLA VALLE, DORMANT, KINGSLAND, TOMFOHRDE (CAPTAIN), CUMMINGS (COACH)<x_0.7266><y_0.768><class_Caption>\n\n<x_0.4189><y_0.7695>BOTTOM ROW: VANCE, DODGE<x_0.5713><y_0.7758><class_Caption>",
+  "elapsed_sec": 2.370229870080948,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 135,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

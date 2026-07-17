@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.4181333333333,
+        292.56,
+        842.0494222222222,
+        941.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        931.5809422222223,
+        294.48,
+        1457.456711111111,
+        367.44000000000005
+      ],
+      "text": "_Commencement 1922_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        895.4952533333333,
+        397.44,
+        1487.8857244444446,
+        826.8
+      ],
+      "text": "Somewhat apprehensively--for the clouds that hid the sun threatened rain momentarily--the Class of ’22 gathered in the Academic Court to receive the reward for the years they had spent at Rice. Years that were not unmixed with disappointment, for they covered the period when Rice was recovering from the effects of the War and the S. A. T. C., and new adjustments--always painful--were necessary."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        897.2507733333333,
+        851.2800000000001,
+        1485.9351466666667,
+        961.92
+      ],
+      "text": "So, as all graduating classes before them had been, and all that may come after them will be, this class of ’22 was"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.86030222222223,
+        967.44,
+        1489.8363022222222,
+        1044.48
+      ],
+      "text": "moved by mixed emotions at its Commencement, regret that pleasant associa-tions must be ended, hope for the future it was entering upon."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        535.4185955555555,
+        1162.56,
+        1262.9841066666668,
+        1220.64
+      ],
+      "text": "_The Baccalaureate Sermon_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.1047822222223,
+        1286.16,
+        1483.9845688888888,
+        1395.1200000000001
+      ],
+      "text": "Led by Dr. Lovett, Bishop Quin, and Dr. Wilson, the traditional Academic Procession made its accustomed way from the Physics Building to the Quadrangle to take its seat amidst the friends that had assembled for the occasion."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.1542044444445,
+        1423.1999999999998,
+        1487.8857244444446,
+        1533.84
+      ],
+      "text": "Bishop Quin, Bishop Coadjutor of the Episcopal Church for the Diocese of Texas, preached the Baccalaureate sermon, taking as his subject _The Choice of an Ideal._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.1542044444445,
+        1561.92,
+        1483.9845688888888,
+        1636.8000000000002
+      ],
+      "text": "After the singing of the _Hundredth Psalm_ and _America_--Rice commencement hymns since the beginning--Bishop Quin closed the service with the benediction."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        299.20362666666665,
+        1730.6399999999999,
+        1480.278471111111,
+        2086.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2285><y_0.1219><x_0.499><y_0.3922><class_Picture>\n\n<x_0.5449><y_0.1227>_Commencement 1922_<x_0.8145><y_0.1531><class_Section-header>\n\n<x_0.5264><y_0.1656>Somewhat apprehensively--for the clouds that hid the sun threatened rain momentarily--the Class of ’22 gathered in the Academic Court to receive the reward for the years they had spent at Rice. Years that were not unmixed with disappointment, for they covered the period when Rice was recovering from the effects of the War and the S. A. T. C., and new adjustments--always painful--were necessary.<x_0.8301><y_0.3445><class_Text>\n\n<x_0.5273><y_0.3547>So, as all graduating classes before them had been, and all that may come after them will be, this class of ’22 was<x_0.8291><y_0.4008><class_Text>\n\n<x_0.2236><y_0.4031>moved by mixed emotions at its Commencement, regret that pleasant associa-tions must be ended, hope for the future it was entering upon.<x_0.8311><y_0.4352><class_Text>\n\n<x_0.3418><y_0.4844>_The Baccalaureate Sermon_<x_0.7148><y_0.5086><class_Section-header>\n\n<x_0.2227><y_0.5359>Led by Dr. Lovett, Bishop Quin, and Dr. Wilson, the traditional Academic Procession made its accustomed way from the Physics Building to the Quadrangle to take its seat amidst the friends that had assembled for the occasion.<x_0.8281><y_0.5813><class_Text>\n\n<x_0.2217><y_0.593>Bishop Quin, Bishop Coadjutor of the Episcopal Church for the Diocese of Texas, preached the Baccalaureate sermon, taking as his subject _The Choice of an Ideal._<x_0.8301><y_0.6391><class_Text>\n\n<x_0.2217><y_0.6508>After the singing of the _Hundredth Psalm_ and _America_--Rice commencement hymns since the beginning--Bishop Quin closed the service with the benediction.<x_0.8281><y_0.682><class_Text>\n\n<x_0.2207><y_0.7211><x_0.8262><y_0.8695><class_Picture>",
+  "elapsed_sec": 2.0074011087417603,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 144,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

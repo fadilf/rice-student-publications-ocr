@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        479.142909596662,
+        247.44,
+        1323.135281223922,
+        356.16
+      ],
+      "text": "Sylvan Beach Park"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        549.5731560500697,
+        408.72,
+        1256.4118898470097,
+        459.35999999999996
+      ],
+      "text": "Eat — Swim — Dance"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        536.3065168289291,
+        523.2,
+        1269.8736267037552,
+        596.16
+      ],
+      "text": "Port Houston’s Playground"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        376.1313579972184,
+        757.4399999999999,
+        1431.804664255911,
+        864.48
+      ],
+      "text": "Harris-Hahlo Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        665.8513468706537,
+        892.5600000000001,
+        1132.5248912378304,
+        924.48
+      ],
+      "text": "\"HEART OF HOUSTON\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        538.2574931849791,
+        967.44,
+        1254.4609134909597,
+        1856.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        509.57814075104307,
+        1891.92,
+        1300.3088578581362,
+        1964.8799999999999
+      ],
+      "text": "Houston’s Nevest Big Store"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        522.8447799721836,
+        1989.36,
+        1271.6295054242003,
+        2113.2
+      ],
+      "text": "Six Floors, Mezzanine and Basement Devoted Exclusively to Serving the Wants of Women and Children"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        711.5041936022253,
+        2139.36,
+        1096.4318286509042,
+        2171.2799999999997
+      ],
+      "text": "MAIN AT TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.3135><y_0.1031>Sylvan Beach Park<x_0.7461><y_0.1484><class_Title>\n\n<x_0.3496><y_0.1703>Eat — Swim — Dance<x_0.7119><y_0.1914><class_Caption>\n\n<x_0.3428><y_0.218>Port Houston’s Playground<x_0.7188><y_0.2484><class_Caption>\n\n<x_0.2607><y_0.3156>Harris-Hahlo Company<x_0.8018><y_0.3602><class_Title>\n\n<x_0.4092><y_0.3719>\"HEART OF HOUSTON\"<x_0.6484><y_0.3852><class_Caption>\n\n<x_0.3438><y_0.4031><x_0.7109><y_0.7734><class_Picture>\n\n<x_0.3291><y_0.7883>Houston’s Nevest Big Store<x_0.7344><y_0.8187><class_Caption>\n\n<x_0.3359><y_0.8289>Six Floors, Mezzanine and Basement Devoted Exclusively to Serving the Wants of Women and Children<x_0.7197><y_0.8805><class_Caption>\n\n<x_0.4326><y_0.8914>MAIN AT TEXAS<x_0.6299><y_0.9047><class_Caption>",
+  "elapsed_sec": 1.432409405708313,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 398,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

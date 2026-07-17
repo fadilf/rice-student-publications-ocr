@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        292.46211541072637,
+        283.2,
+        1464.1939801765104,
+        751.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        681.0884681602172,
+        781.92,
+        1071.6657564154787,
+        796.8000000000001
+      ],
+      "text": "**COMSTOCK PLUNGES MUSTANG LINE**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        290.70627345553294,
+        926.1600000000001,
+        1466.144915682281,
+        1396.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        624.1211513917176,
+        1426.8000000000002,
+        1048.8398109979632,
+        1443.8400000000001
+      ],
+      "text": "A THRUST AT THE S. M. U. GOAL FAILS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.4130509164969,
+        1571.28,
+        1468.0958511880513,
+        2043.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        627.8279288526816,
+        2075.52,
+        1128.8281667345555,
+        2092.56
+      ],
+      "text": "HOCHULI TAKES A PASS IN THE BAYLOR GAME"
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.118><x_0.8076><y_0.3133><class_Picture>\n\n<x_0.4062><y_0.3258>**COMSTOCK PLUNGES MUSTANG LINE**<x_0.6064><y_0.332><class_Caption>\n\n<x_0.2061><y_0.3859><x_0.8086><y_0.582><class_Picture>\n\n<x_0.377><y_0.5945>A THRUST AT THE S. M. U. GOAL FAILS<x_0.5947><y_0.6016><class_Caption>\n\n<x_0.208><y_0.6547><x_0.8096><y_0.8516><class_Picture>\n\n<x_0.3789><y_0.8648>HOCHULI TAKES A PASS IN THE BAYLOR GAME<x_0.6357><y_0.8719><class_Caption>",
+  "elapsed_sec": 1.3924603760242462,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 244,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

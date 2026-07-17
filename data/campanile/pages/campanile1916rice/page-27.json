@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        21.62824386825509,
+        90.0,
+        1507.7906051857042,
+        253.2
+      ],
+      "text": "# THE CAMPANLEEN!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        15.970760476524177,
+        450.0,
+        1509.546375893483,
+        1657.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        516.9506690960056,
+        1685.52,
+        999.0072711983181,
+        1706.1599999999999
+      ],
+      "text": "AN ARCADE OF THE ACADEMIC COURT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        8.362420742817102,
+        1843.2,
+        1501.9380361597757,
+        2287.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.082><y_0.0375># THE CAMPANLEEN!<x_0.8438><y_0.1055><class_Title>\n\n<x_0.0791><y_0.1875><x_0.8447><y_0.6906><class_Picture>\n\n<x_0.3359><y_0.7023>AN ARCADE OF THE ACADEMIC COURT<x_0.583><y_0.7109><class_Caption>\n\n<x_0.0752><y_0.768><x_0.8408><y_0.9531><class_Picture>",
+  "elapsed_sec": 0.8490042686462402,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 27,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

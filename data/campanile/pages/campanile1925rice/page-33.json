@@ -1,0 +1,89 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        447.0571380849532,
+        143.748,
+        942.5671072714183,
+        196.74599999999998
+      ],
+      "text": "# CHOPADILE"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        383.5201313174946,
+        427.372,
+        977.1878911447085,
+        546.436
+      ],
+      "text": "**TO RICE**<br> NINETEEN TWENTY-FIVE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.749750323974,
+        586.124,
+        1213.4353992800577,
+        862.246
+      ],
+      "text": "OR RICE, I am proud of your worth and your faith and your will. I rejoice in your youth and your strength and your hope. However greatly I may regret the occasion, I welcome the opportunity of writing a word of well-wishing as you advance a stage further towards the workshop of the world."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        135.86350122390212,
+        856.438,
+        1207.7308383009358,
+        1820.566
+      ],
+      "text": "I trust that before proposing to enter the workshop, all of you will be prepared for the practice of a profession, and this hope for you I can entertain all the more confidently, because, even since you entered college, the range of the learned professions, old and new, has widened, and indeed may be expected constantly to widen with the diversification of civilization if not with the unification of peoples. Such specialized preparation I wish for you not only because it will increase your usefulness in the workshop of the world, but because consciousness on your part of intensive skill will enhance your satisfaction in working in the world. And when you enter that workshop you will enter with the same spirit that has animated you here, for there as here, you will be willing to learn, you will master your work, and you will take responsibility that only willingness to learn and master in work can bring. There as here, you will find adaption and adjustment antecedent to successful adventure. There as here, competition will be relieved by comradeship, individual triumph tempered to the trials of the team. There as here, You will find a good name, friends, and the captaincy of your own soul, priceless byond all price. There as here,you will rejoice in the youth and the strength and the hope, and be proud of the worth and the faith and the will, of Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        472.03918099352046,
+        1839.684,
+        817.6568927285819,
+        1873.564
+      ],
+      "text": "EDGAR ODELL LOVETT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1338.3456138228944,
+        155.122,
+        1543.9065180705543,
+        2285.69
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3096><y_0.0594># CHOPADILE<x_0.5615><y_0.0813><class_Page-header>\n\n<x_0.2773><y_0.1766>**TO RICE**<br> NINETEEN TWENTY-FIVE<x_0.5791><y_0.2258><class_Title>\n\n<x_0.2764><y_0.2422>OR RICE, I am proud of your worth and your faith and your will. I rejoice in your youth and your strength and your hope. However greatly I may regret the occasion, I welcome the opportunity of writing a word of well-wishing as you advance a stage further towards the workshop of the world.<x_0.6992><y_0.3563><class_Text>\n\n<x_0.1514><y_0.3539>I trust that before proposing to enter the workshop, all of you will be prepared for the practice of a profession, and this hope for you I can entertain all the more confidently, because, even since you entered college, the range of the learned professions, old and new, has widened, and indeed may be expected constantly to widen with the diversification of civilization if not with the unification of peoples. Such specialized preparation I wish for you not only because it will increase your usefulness in the workshop of the world, but because consciousness on your part of intensive skill will enhance your satisfaction in working in the world. And when you enter that workshop you will enter with the same spirit that has animated you here, for there as here, you will be willing to learn, you will master your work, and you will take responsibility that only willingness to learn and master in work can bring. There as here, you will find adaption and adjustment antecedent to successful adventure. There as here, competition will be relieved by comradeship, individual triumph tempered to the trials of the team. There as here, You will find a good name, friends, and the captaincy of your own soul, priceless byond all price. There as here,you will rejoice in the youth and the strength and the hope, and be proud of the worth and the faith and the will, of Rice.<x_0.6963><y_0.7523><class_Text>\n\n<x_0.3223><y_0.7602>EDGAR ODELL LOVETT<x_0.498><y_0.7742><class_Text>\n\n<x_0.7627><y_0.0641><x_0.8672><y_0.9445><class_Picture>",
+  "elapsed_sec": 7.827445030212402,
+  "image_size": [
+    1642,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 33,
+  "render_size": [
+    1642,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.78",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        181.29238950437318,
+        264.48,
+        1430.6080653061224,
+        517.44
+      ],
+      "text": "TRY THE Houston Ice Cream Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        729.6963358600582,
+        603.84,
+        880.2538915451895,
+        631.92
+      ],
+      "text": "FOR THE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        445.9382483965015,
+        665.52,
+        1167.717411078717,
+        806.16
+      ],
+      "text": "BEST ICE CREAM SERVICE UNSURPASSED"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        512.6360256559767,
+        937.44,
+        1137.2938635568512,
+        986.16
+      ],
+      "text": "SULLIVAN'S PURITY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        139.36250029154522,
+        1102.56,
+        594.5455766763848,
+        1134.48
+      ],
+      "text": "Phones Preston 787 and 3780"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1144.8997504373176,
+        1104.48,
+        1472.5379545189505,
+        1138.08
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        202.1598227405248,
+        1351.92,
+        1413.4460641399417,
+        1584.48
+      ],
+      "text": "TEXAS BLUE PRINT & SUPPLY CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.6970402332362,
+        1689.36,
+        1192.4852991253645,
+        1901.28
+      ],
+      "text": "Architects’ and Draftmen’s Materials and Supplies"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        666.8990134110787,
+        1981.9199999999998,
+        941.1009865889213,
+        2008.08
+      ],
+      "text": "Phone Preston 4907"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        219.32182390670553,
+        2092.56,
+        508.7355708454811,
+        2124.48
+      ],
+      "text": "514 Fannin Street"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1061.0399720116618,
+        2090.64,
+        1394.3338355685132,
+        2128.08
+      ],
+      "text": "HOUSTON, T EXAS"
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1102>TRY THE Houston Ice Cream Company<x_0.8213><y_0.2156><class_Title>\n\n<x_0.4619><y_0.2516>FOR THE<x_0.5391><y_0.2633><class_Text>\n\n<x_0.3164><y_0.2773>BEST ICE CREAM SERVICE UNSURPASSED<x_0.6865><y_0.3359><class_Section-header>\n\n<x_0.3506><y_0.3906>SULLIVAN'S PURITY<x_0.6709><y_0.4109><class_Section-header>\n\n<x_0.1592><y_0.4594>Phones Preston 787 and 3780<x_0.3926><y_0.4727><class_Text>\n\n<x_0.6748><y_0.4602>HOUSTON, TEXAS<x_0.8428><y_0.4742><class_Text>\n\n<x_0.1914><y_0.5633>TEXAS BLUE PRINT & SUPPLY CO.<x_0.8125><y_0.6602><class_Caption>\n\n<x_0.2891><y_0.7039>Architects’ and Draftmen’s Materials and Supplies<x_0.6992><y_0.7922><class_Caption>\n\n<x_0.4297><y_0.8258>Phone Preston 4907<x_0.5703><y_0.8367><class_Text>\n\n<x_0.2002><y_0.8719>514 Fannin Street<x_0.3486><y_0.8852><class_Text>\n\n<x_0.6318><y_0.8711>HOUSTON, T EXAS<x_0.8027><y_0.8867><class_Text>",
+  "elapsed_sec": 1.2726895809173584,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 293,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

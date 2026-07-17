@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        463.92529401947155,
+        189.35999999999999,
+        1307.9176656467314,
+        275.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        509.57814075104307,
+        300.0,
+        1265.971673991655,
+        442.56
+      ],
+      "text": "O. HILL MUSIC HOUSE<br> Musical Instruments, String and Trimmings<br> HIGH GRADE REPAIR WORK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        585.8613162726008,
+        465.12,
+        1195.5414275382475,
+        571.9200000000001
+      ],
+      "text": "Special agents State of Texas for Robert Clarinets, King-Band Instruments \"_Visit the Hills and view the scenery_\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        300.0432801112657,
+        584.88,
+        568.6927243393602,
+        618.7199999999999
+      ],
+      "text": "3101⁄2 Main Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1245.0962269819192,
+        586.8,
+        1473.5555582753825,
+        622.5600000000001
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        494.3605251738525,
+        755.5200000000001,
+        1275.5314581363002,
+        821.28
+      ],
+      "text": "HAMILTON BROS."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        747.7923538247566,
+        855.12,
+        1031.6594136300419,
+        898.0799999999999
+      ],
+      "text": "510 Main Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        663.9003705146037,
+        960.0,
+        1115.3562993045898,
+        1044.48
+      ],
+      "text": "Shirt Makers Tailors Men's Furnishers"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        301.9942564673157,
+        1113.84,
+        1475.5065346314327,
+        1149.36
+      ],
+      "text": "THE WELL DRESSED MAN KNOWS HAMILTON QUALITY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        517.1869485396385,
+        1471.9199999999998,
+        1254.4609134909597,
+        1571.28
+      ],
+      "text": "Teolin Pilot Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        580.0083872044507,
+        1723.1999999999998,
+        1193.5904511821975,
+        1880.6399999999999
+      ],
+      "text": "Books, Fine Stationery Engraving"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        301.9942564673157,
+        2058.72,
+        743.8904011126565,
+        2150.64
+      ],
+      "text": "1014 Texas Avenue<br> Sixty Steps from Main Street"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1124.916083449235,
+        2092.56,
+        1471.7996795549373,
+        2141.28
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3057><y_0.0789><x_0.7383><y_0.1148><class_Picture>\n\n<x_0.3291><y_0.125>O. HILL MUSIC HOUSE<br> Musical Instruments, String and Trimmings<br> HIGH GRADE REPAIR WORK<x_0.7168><y_0.1844><class_Caption>\n\n<x_0.3682><y_0.1938>Special agents State of Texas for Robert Clarinets, King-Band Instruments \"_Visit the Hills and view the scenery_\"<x_0.6807><y_0.2383><class_Caption>\n\n<x_0.2217><y_0.2437>3101⁄2 Main Street<x_0.3594><y_0.2578><class_Caption>\n\n<x_0.7061><y_0.2445>Houston, Texas<x_0.8232><y_0.2594><class_Caption>\n\n<x_0.3213><y_0.3148>HAMILTON BROS.<x_0.7217><y_0.3422><class_Caption>\n\n<x_0.4512><y_0.3563>510 Main Street<x_0.5967><y_0.3742><class_Caption>\n\n<x_0.4082><y_0.4>Shirt Makers Tailors Men's Furnishers<x_0.6396><y_0.4352><class_Caption>\n\n<x_0.2227><y_0.4641>THE WELL DRESSED MAN KNOWS HAMILTON QUALITY<x_0.8242><y_0.4789><class_Caption>\n\n<x_0.333><y_0.6133>Teolin Pilot Co.<x_0.7109><y_0.6547><class_Caption>\n\n<x_0.3652><y_0.718>Books, Fine Stationery Engraving<x_0.6797><y_0.7836><class_Caption>\n\n<x_0.2227><y_0.8578>1014 Texas Avenue<br> Sixty Steps from Main Street<x_0.4492><y_0.8961><class_Caption>\n\n<x_0.6445><y_0.8719>Houston, Texas<x_0.8223><y_0.8922><class_Caption>",
+  "elapsed_sec": 1.7875052392482758,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 370,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

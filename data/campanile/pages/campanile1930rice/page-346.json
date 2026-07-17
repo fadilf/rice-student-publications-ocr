@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1930rice",
+  "page": 346,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1768,
+        2400
+      ],
+      "text": "CLASSMATES\n\nAs the years roll by, each month of May will be an anniversary bringing cherished memories of class-days and commencement. For us, each May Day is an anniversary too, rounding out another year of trust and banking service faithfully performed.\n\nTHE HOUSTON LAND & TRUST COMPANY\n\nFounded May 1, 1875\n\nMAIN AT FRANKLIN                    HOUSTON, TEXAS\n\nCompliments\n\nof\n\na Friend\n"
+    }
+  ],
+  "raw_text": "CLASSMATES\n\nAs the years roll by, each month of May will be an anniversary bringing cherished memories of class-days and commencement. For us, each May Day is an anniversary too, rounding out another year of trust and banking service faithfully performed.\n\nTHE HOUSTON LAND & TRUST COMPANY\n\nFounded May 1, 1875\n\nMAIN AT FRANKLIN                    HOUSTON, TEXAS\n\nCompliments\n\nof\n\na Friend\n",
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

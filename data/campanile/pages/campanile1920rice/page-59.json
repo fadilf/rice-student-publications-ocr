@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        154.5742740524782,
+        376.8,
+        1423.0021784256562,
+        946.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        196.50416326530612,
+        1051.92,
+        523.9473446064139,
+        1072.56
+      ],
+      "text": "EDWARD YOUNG NELSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.9571451895044,
+        1093.2,
+        455.4943626822157,
+        1113.84
+      ],
+      "text": "Pittsburg, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        164.13038833819243,
+        1132.56,
+        556.3211195335277,
+        1173.84
+      ],
+      "text": "Candidate for B.A. degree;Chemis- try Assistant '17-'19."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        602.1514635568514,
+        1230.0,
+        981.0806483965014,
+        1248.72
+      ],
+      "text": "LILLIAN LOUISE NICHOLSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        695.3723335276968,
+        1271.28,
+        887.8597784256559,
+        1291.92
+      ],
+      "text": "Galveston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        596.4958040816327,
+        1310.64,
+        988.6865352769679,
+        1395.1200000000001
+      ],
+      "text": "Candidate for B. A. degree; Les Hi- boux '17-’19; E.B. L.S. '18-’20; Re- porter E.B. L S. '19; Y. W. C.A. '18~ '19; Assistant in English '18-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1043.877970845481,
+        1445.52,
+        1407.790404664723,
+        1464.48
+      ],
+      "text": "HERVIN WOLFE NUSSBAUM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.4264303206996,
+        1486.8000000000002,
+        1333.4867405247812,
+        1507.44
+      ],
+      "text": "Eagle Lake, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1028.666197084548,
+        1526.16,
+        1421.0519510204083,
+        1569.3600000000001
+      ],
+      "text": "Candidate for B. Sc. degree in E.E.; Engineering Society '16-'20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        143.06793236151606,
+        1906.8,
+        1432.55829271137,
+        2259.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        118.30004431486881,
+        2326.8,
+        135.46204548104959,
+        2340.0
+      ],
+      "text": "D"
+    }
+  ],
+  "raw_text": "<x_0.167><y_0.157><x_0.8174><y_0.3945><class_Picture>\n\n<x_0.1885><y_0.4383>EDWARD YOUNG NELSON<x_0.3564><y_0.4469><class_Section-header>\n\n<x_0.2236><y_0.4555>Pittsburg, Texas.<x_0.3213><y_0.4641><class_Text>\n\n<x_0.1719><y_0.4719>Candidate for B.A. degree;Chemis- try Assistant '17-'19.<x_0.373><y_0.4891><class_Text>\n\n<x_0.3965><y_0.5125>LILLIAN LOUISE NICHOLSON<x_0.5908><y_0.5203><class_Section-header>\n\n<x_0.4443><y_0.5297>Galveston, Texas.<x_0.543><y_0.5383><class_Text>\n\n<x_0.3936><y_0.5461>Candidate for B. A. degree; Les Hi- boux '17-’19; E.B. L.S. '18-’20; Re- porter E.B. L S. '19; Y. W. C.A. '18~ '19; Assistant in English '18-'20.<x_0.5947><y_0.5813><class_Text>\n\n<x_0.623><y_0.6023>HERVIN WOLFE NUSSBAUM<x_0.8096><y_0.6102><class_Section-header>\n\n<x_0.6602><y_0.6195>Eagle Lake, Texas.<x_0.7715><y_0.6281><class_Text>\n\n<x_0.6152><y_0.6359>Candidate for B. Sc. degree in E.E.; Engineering Society '16-'20.<x_0.8164><y_0.6539><class_Text>\n\n<x_0.1611><y_0.7945><x_0.8223><y_0.9414><class_Picture>\n\n<x_0.1484><y_0.9695>D<x_0.1572><y_0.975><class_Page-footer>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 59,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        247.8521258426966,
+        97.44,
+        1348.7920359550562,
+        166.8
+      ],
+      "text": "# Rice University 20"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.7717213483146,
+        354.48,
+        1373.5607460674157,
+        761.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        440.34595955056176,
+        800.64,
+        529.8643685393258,
+        830.6400000000001
+      ],
+      "text": "_Texas_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.21528988764047,
+        858.72,
+        765.8497168539325,
+        1014.48
+      ],
+      "text": "In the first meet of the year, held at Austin, April 4, the Texas Long-horns smothered the Owls under a score of 98 to 19."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.21528988764047,
+        1016.16,
+        764.0944539325842,
+        1288.08
+      ],
+      "text": "Rice placed five times. The work of Smiley and Luckie brightened up the performance of the Rice team. Two firsts by Smiley and a first and a second by Luckie, together with a tie for second by Goodrich, gave the Owls their points."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.26499775280902,
+        1290.0,
+        764.0944539325842,
+        1440.0
+      ],
+      "text": "Smiley took first place in the high jump and the broad jump. Luckie was first in the 100-yard dash and second in the 220. Goodrich tied"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        807.7809977528091,
+        798.7199999999999,
+        1371.6104539325843,
+        838.08
+      ],
+      "text": "for second place in the high jump."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        806.0257348314607,
+        840.0,
+        1375.316008988764,
+        1035.1200000000001
+      ],
+      "text": "Composed almost solely of inex-perienced men, the Rice team could hardly be expected to make any great impression against the seasoned Longhorns."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1038.3055280898877,
+        1036.8,
+        1135.4300764044945,
+        1074.48
+      ],
+      "text": "_Baylor_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        804.0754426966291,
+        1094.8799999999999,
+        1377.2663011235957,
+        1447.4399999999998
+      ],
+      "text": "The Baylor Bears found the Owls not such easy pluckings, and the green Rice group gave the Bruins a tough fight. The final score was 67 to 50, with Baylor on top. This meet was held April 18, at Rice. Madden, Cottingham, Luckie, Smiley, Good- rich, Hannon, Morgan, Webb and Calvin did good work for Rice."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.82142921348316,
+        1475.52,
+        1369.6601617977526,
+        2017.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.0406># Rice University 20<x_0.7637><y_0.0695><class_Title>\n\n<x_0.1807><y_0.1477><x_0.7764><y_0.3172><class_Picture>\n\n<x_0.2979><y_0.3336>_Texas_<x_0.3438><y_0.3461><class_Section-header>\n\n<x_0.1758><y_0.3578>In the first meet of the year, held at Austin, April 4, the Texas Long-horns smothered the Owls under a score of 98 to 19.<x_0.4648><y_0.4227><class_Text>\n\n<x_0.1758><y_0.4234>Rice placed five times. The work of Smiley and Luckie brightened up the performance of the Rice team. Two firsts by Smiley and a first and a second by Luckie, together with a tie for second by Goodrich, gave the Owls their points.<x_0.4639><y_0.5367><class_Text>\n\n<x_0.1748><y_0.5375>Smiley took first place in the high jump and the broad jump. Luckie was first in the 100-yard dash and second in the 220. Goodrich tied<x_0.4639><y_0.6><class_Text>\n\n<x_0.4863><y_0.3328>for second place in the high jump.<x_0.7754><y_0.3492><class_Text>\n\n<x_0.4854><y_0.35>Composed almost solely of inex-perienced men, the Rice team could hardly be expected to make any great impression against the seasoned Longhorns.<x_0.7773><y_0.4313><class_Text>\n\n<x_0.6045><y_0.432>_Baylor_<x_0.6543><y_0.4477><class_Section-header>\n\n<x_0.4844><y_0.4562>The Baylor Bears found the Owls not such easy pluckings, and the green Rice group gave the Bruins a tough fight. The final score was 67 to 50, with Baylor on top. This meet was held April 18, at Rice. Madden, Cottingham, Luckie, Smiley, Good- rich, Hannon, Morgan, Webb and Calvin did good work for Rice.<x_0.7783><y_0.6031><class_Text>\n\n<x_0.1797><y_0.6148><x_0.7744><y_0.8406><class_Picture>",
+  "elapsed_sec": 1.9563479125499725,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 283,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

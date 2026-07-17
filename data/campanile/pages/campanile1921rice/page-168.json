@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.65325859872613,
+        333.84000000000003,
+        1398.0343439490448,
+        2092.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1388.4785324840764,
+        1051.92,
+        1424.7516127388535,
+        1357.44
+      ],
+      "text": "THE TATTLERS"
+    }
+  ],
+  "raw_text": "<x_0.1816><y_0.1391><x_0.792><y_0.8719><class_Picture>\n\n<x_0.7871><y_0.4383>THE TATTLERS<x_0.8057><y_0.5656><class_Section-header>",
+  "elapsed_sec": 1.5373339653015137,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 168,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

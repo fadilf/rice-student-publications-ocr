@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        662.9012571428572,
+        193.20000000000002,
+        1110.6229714285714,
+        273.84
+      ],
+      "text": "_Our Motto_\n_Service and Dependability_"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        476.20422857142853,
+        335.52000000000004,
+        1301.2217142857146,
+        388.08000000000004
+      ],
+      "text": "S. L. RICHARDS CORP."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        527.7068571428572,
+        434.88,
+        1242.110742857143,
+        519.36
+      ],
+      "text": "SODA FOUNTAINS<br> FOUNTAIN AND JANITOR SUPPLIES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        289.50720000000007,
+        564.48,
+        542.9235428571428,
+        630.0
+      ],
+      "text": "Phones:<br> Preston 2060-0611"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1186.9014857142856,
+        562.56,
+        1482.2612571428572,
+        635.52
+      ],
+      "text": "110-112 Travis Street Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        316.23394285714284,
+        759.36,
+        1453.5836571428572,
+        825.12
+      ],
+      "text": "# BEARD & STONE ELECTRIC CO., INC."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.29577142857147,
+        903.84,
+        1390.766057142857,
+        1005.12
+      ],
+      "text": "Largest Automotive Electric House in the South Distributors of \"Bosch Radio\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        285.80057142857146,
+        1080.0,
+        449.6725714285714,
+        1108.08
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1379.2559999999999,
+        1081.9199999999998,
+        1478.359542857143,
+        1110.0
+      ],
+      "text": "WACO"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        803.9482285714287,
+        1393.2,
+        1381.206857142857,
+        1576.8000000000002
+      ],
+      "text": "_A Sign of Travel Comfort_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        440.11337142857144,
+        1702.5600000000002,
+        1476.4086857142856,
+        2011.92
+      ],
+      "text": "--The \"Missouri Pacific\" Seal! A sign to be trusted because it is the mark of a railroad that signifies the last word in transportation. It assures the traveler the highest degree of safety, comfort and convenience. It signifies above all, a service of quality and is the proof of personal integrity which means that wherever you go, there is no better way than the"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        678.3130285714286,
+        2056.8,
+        1470.7512000000002,
+        2107.44
+      ],
+      "text": "**MISSURI PACIFIC LINES**"
+    }
+  ],
+  "raw_text": "<x_0.4023><y_0.0805>_Our Motto_\n_Service and Dependability_<x_0.6318><y_0.1141><class_Caption>\n\n<x_0.3066><y_0.1398>S. L. RICHARDS CORP.<x_0.7295><y_0.1617><class_Title>\n\n<x_0.333><y_0.1812>SODA FOUNTAINS<br> FOUNTAIN AND JANITOR SUPPLIES<x_0.6992><y_0.2164><class_Section-header>\n\n<x_0.2109><y_0.2352>Phones:<br> Preston 2060-0611<x_0.3408><y_0.2625><class_Caption>\n\n<x_0.6709><y_0.2344>110-112 Travis Street Houston, Texas<x_0.8223><y_0.2648><class_Caption>\n\n<x_0.2246><y_0.3164># BEARD & STONE ELECTRIC CO., INC.<x_0.8076><y_0.3438><class_Section-header>\n\n<x_0.2559><y_0.3766>Largest Automotive Electric House in the South Distributors of \"Bosch Radio\"<x_0.7754><y_0.4188><class_Text>\n\n<x_0.209><y_0.45>HOUSTON<x_0.293><y_0.4617><class_Caption>\n\n<x_0.7695><y_0.4508>WACO<x_0.8203><y_0.4625><class_Caption>\n\n<x_0.4746><y_0.5805>_A Sign of Travel Comfort_<x_0.7705><y_0.657><class_Section-header>\n\n<x_0.2881><y_0.7094>--The \"Missouri Pacific\" Seal! A sign to be trusted because it is the mark of a railroad that signifies the last word in transportation. It assures the traveler the highest degree of safety, comfort and convenience. It signifies above all, a service of quality and is the proof of personal integrity which means that wherever you go, there is no better way than the<x_0.8193><y_0.8383><class_Text>\n\n<x_0.4102><y_0.857>**MISSURI PACIFIC LINES**<x_0.8164><y_0.8781><class_Section-header>",
+  "elapsed_sec": 2.1042270958423615,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 294,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

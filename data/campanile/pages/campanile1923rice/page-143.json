@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        196.9349522616562,
+        284.88,
+        1372.0158552540013,
+        823.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        579.7235039665971,
+        911.28,
+        992.932337926235,
+        980.6400000000001
+      ],
+      "text": "_The May Fete_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.17993597773142,
+        1012.56,
+        1373.9658733472513,
+        1243.2
+      ],
+      "text": "A bit of sunshine, after a stretch of bad weather which had caused its post- ponement twice before, called to the students of the Rice Institute to forsake their studies and dance on the Campus in observance of the age-old custom of May Day. The stately trees and picturesque shrubs of the lower campus formed an ideal setting for the celebration, which took place in the soft glow just pre- ceding twilight."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        193.2299178844816,
+        1254.48,
+        1370.0658371607515,
+        1445.52
+      ],
+      "text": "Silvery trumpets proclaimed the approach of the Royal procession. His Majesty, the King, Mr. Ernest Robertson, entered alone and ascended the throne to greet his retinue. Dainty maids followed, curtsying low before taking their places around him. Stately Dukes and charming Duchesses were next announced, followed by the diminutive cushion and crown bearers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.17993597773142,
+        1456.8,
+        1368.1158190675017,
+        1530.0
+      ],
+      "text": "Treading on scattered rose petals, Her Royal Highness, the Queen, Miss Ila Brown, approached the dais, to be crowned by her royal consort."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        193.2299178844816,
+        1543.2,
+        1364.410784690327,
+        1610.64
+      ],
+      "text": "Group and individual dancing closed the festival, the second annual May Fete of the Rice Institute."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        195.17993597773142,
+        1681.9199999999998,
+        1358.5607304105777,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1689><y_0.1187><x_0.7715><y_0.343><class_Picture>\n\n<x_0.3652><y_0.3797>_The May Fete_<x_0.5771><y_0.4086><class_Section-header>\n\n<x_0.168><y_0.4219>A bit of sunshine, after a stretch of bad weather which had caused its post- ponement twice before, called to the students of the Rice Institute to forsake their studies and dance on the Campus in observance of the age-old custom of May Day. The stately trees and picturesque shrubs of the lower campus formed an ideal setting for the celebration, which took place in the soft glow just pre- ceding twilight.<x_0.7725><y_0.518><class_Text>\n\n<x_0.167><y_0.5227>Silvery trumpets proclaimed the approach of the Royal procession. His Majesty, the King, Mr. Ernest Robertson, entered alone and ascended the throne to greet his retinue. Dainty maids followed, curtsying low before taking their places around him. Stately Dukes and charming Duchesses were next announced, followed by the diminutive cushion and crown bearers.<x_0.7705><y_0.6023><class_Text>\n\n<x_0.168><y_0.607>Treading on scattered rose petals, Her Royal Highness, the Queen, Miss Ila Brown, approached the dais, to be crowned by her royal consort.<x_0.7695><y_0.6375><class_Text>\n\n<x_0.167><y_0.643>Group and individual dancing closed the festival, the second annual May Fete of the Rice Institute.<x_0.7676><y_0.6711><class_Text>\n\n<x_0.168><y_0.7008><x_0.7646><y_0.8891><class_Picture>",
+  "elapsed_sec": 2.0074011087417603,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 143,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

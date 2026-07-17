@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        220.341262170088,
+        399.35999999999996,
+        1393.8740903225805,
+        984.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        227.94893841642227,
+        1057.44,
+        576.5365653958944,
+        1076.16
+      ],
+      "text": "JOSEPH CHAFFIN BENSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.7007882697947,
+        1100.64,
+        471.78471554252195,
+        1119.36
+      ],
+      "text": "Mart, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.19332082111436,
+        1140.0,
+        578.4872516129032,
+        1200.0
+      ],
+      "text": "Candidate for B. A degree; Hall Committee '21: Business Club."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        683.2391014662757,
+        1196.16,
+        934.6825548387096,
+        1214.8799999999999
+      ],
+      "text": "GERTRUDE BOXLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        704.3065126099707,
+        1237.4399999999998,
+        913.8102123167156,
+        1258.08
+      ],
+      "text": "Harrisburg, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        633.6916715542521,
+        1276.8000000000002,
+        984.229984750733,
+        1378.0800000000002
+      ],
+      "text": "Candidate for B.A. degree; Biology Assistant '20-'21: Y. W.C.A. '19-'21; Tennis Club '20-’21; Spanish Club '20.'21; E.B.L.S. '20-\"21"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1054.8448258064518,
+        1395.1200000000001,
+        1363.4433853372434,
+        1413.84
+      ],
+      "text": "JOHN JOSEPH BESHARA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1096.58951085044,
+        1436.16,
+        1323.454317888563,
+        1456.8
+      ],
+      "text": "Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1033.7774146627564,
+        1475.52,
+        1384.3157278592373,
+        1554.48
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society; Port Arthur Club; St. Paul's Rice Club."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        222.2919483870968,
+        1623.84,
+        1389.9727178885632,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1664><x_0.8047><y_0.4102><class_Picture>\n\n<x_0.207><y_0.4406>JOSEPH CHAFFIN BENSON<x_0.3857><y_0.4484><class_Section-header>\n\n<x_0.2607><y_0.4586>Mart, Texas<x_0.332><y_0.4664><class_Text>\n\n<x_0.2061><y_0.475>Candidate for B. A degree; Hall Committee '21: Business Club.<x_0.3867><y_0.5><class_Text>\n\n<x_0.4404><y_0.4984>GERTRUDE BOXLEY<x_0.5693><y_0.5062><class_Section-header>\n\n<x_0.4512><y_0.5156>Harrisburg, Texas<x_0.5586><y_0.5242><class_Text>\n\n<x_0.415><y_0.532>Candidate for B.A. degree; Biology Assistant '20-'21: Y. W.C.A. '19-'21; Tennis Club '20-’21; Spanish Club '20.'21; E.B.L.S. '20-\"21<x_0.5947><y_0.5742><class_Text>\n\n<x_0.6309><y_0.5813>JOHN JOSEPH BESHARA<x_0.7891><y_0.5891><class_Section-header>\n\n<x_0.6523><y_0.5984>Port Arthur, Texas<x_0.7686><y_0.607><class_Text>\n\n<x_0.6201><y_0.6148>Candidate for B. S. degree; Engineering Society; Port Arthur Club; St. Paul's Rice Club.<x_0.7998><y_0.6477><class_Text>\n\n<x_0.2041><y_0.6766><x_0.8027><y_0.8648><class_Picture>",
+  "elapsed_sec": 1.1912886798381805,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 49,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

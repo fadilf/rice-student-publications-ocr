@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.30189473684212,
+        284.88,
+        1404.8454736842107,
+        755.5200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        545.5964784688995,
+        781.92,
+        1092.355827751196,
+        798.7199999999999
+      ],
+      "text": "SCHOEDER MAKES FIRST DOWN AGAINST TRINITY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.25251674641146,
+        924.48,
+        1398.9936076555025,
+        1404.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        547.5471004784689,
+        1434.48,
+        1084.7484019138756,
+        1449.36
+      ],
+      "text": "SOUTHWESTERN FAILS TO BREAK UP A RICE PASS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.00807655502396,
+        1574.88,
+        1402.8948516746411,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        564.7125741626794,
+        2077.44,
+        1067.5829282296652,
+        2094.48
+      ],
+      "text": "AN S. M. U. BACK IS SMOTHERED AT THE LINE"
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.1187><x_0.7803><y_0.3148><class_Picture>\n\n<x_0.3398><y_0.3258>SCHOEDER MAKES FIRST DOWN AGAINST TRINITY<x_0.6201><y_0.3328><class_Caption>\n\n<x_0.1807><y_0.3852><x_0.7773><y_0.5852><class_Picture>\n\n<x_0.3408><y_0.5977>SOUTHWESTERN FAILS TO BREAK UP A RICE PASS<x_0.6162><y_0.6039><class_Caption>\n\n<x_0.1816><y_0.6562><x_0.7793><y_0.8539><class_Picture>\n\n<x_0.3496><y_0.8656>AN S. M. U. BACK IS SMOTHERED AT THE LINE<x_0.6074><y_0.8727><class_Caption>",
+  "elapsed_sec": 1.3924603760242462,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 243,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

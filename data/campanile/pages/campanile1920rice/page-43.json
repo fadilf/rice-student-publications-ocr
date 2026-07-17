@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        141.31272769679305,
+        376.8,
+        1424.952405830904,
+        960.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        188.89827638483965,
+        1068.72,
+        505.0301387755103,
+        1085.52
+      ],
+      "text": "LUCILLE AGNES BRAND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.3014857142857,
+        1108.08,
+        440.28258892128275,
+        1128.72
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        152.6240466472303,
+        1149.36,
+        545.0098005830904,
+        1207.44
+      ],
+      "text": "Candidate for B.A. degree; Y.W.C.\nA. '16-'17-'19-'20; Gymnasium Class\n'19-'30."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        615.4130099125364,
+        1245.1200000000001,
+        948.7068734693878,
+        1261.92
+      ],
+      "text": "HORACE EDDY BREVARD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        678.2103323615161,
+        1286.16,
+        887.8597784256559,
+        1304.8799999999999
+      ],
+      "text": "San Marcos, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        584.9894623906705,
+        1325.52,
+        977.3752163265306,
+        1383.84
+      ],
+      "text": "Candidate for B.Sc. degree in C.E.;\nEngineering Society '16-\"19; Offi-\ncers' Club '19."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1051.6788804664723,
+        1432.56,
+        1381.072289212828,
+        1453.2
+      ],
+      "text": "JULIA ARTHUR BURREL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1118.1816349854228,
+        1473.84,
+        1312.424284548105,
+        1492.56
+      ],
+      "text": "Calveston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1019.3051055393587,
+        1514.8799999999999,
+        1413.4460641399417,
+        1573.1999999999998
+      ],
+      "text": "Candidate for B. A. degree; Y. W.C.\nA '17-'20; P.A.L.S.1920; Student As-\nsistant in Mathematics."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        131.7566134110787,
+        1914.48,
+        1428.6578379008747,
+        2266.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1602><y_0.157><x_0.8184><y_0.4><class_Picture>\n\n<x_0.1846><y_0.4453>LUCILLE AGNES BRAND<x_0.3467><y_0.4523><class_Section-header>\n\n<x_0.2207><y_0.4617>Houston, Texas.<x_0.3135><y_0.4703><class_Text>\n\n<x_0.166><y_0.4789>Candidate for B.A. degree; Y.W.C.\nA. '16-'17-'19-'20; Gymnasium Class\n'19-'30.<x_0.3672><y_0.5031><class_Text>\n\n<x_0.4033><y_0.5188>HORACE EDDY BREVARD<x_0.5742><y_0.5258><class_Section-header>\n\n<x_0.4355><y_0.5359>San Marcos, Texas.<x_0.543><y_0.5437><class_Text>\n\n<x_0.3877><y_0.5523>Candidate for B.Sc. degree in C.E.;\nEngineering Society '16-\"19; Offi-\ncers' Club '19.<x_0.5889><y_0.5766><class_Text>\n\n<x_0.627><y_0.5969>JULIA ARTHUR BURREL<x_0.7959><y_0.6055><class_Section-header>\n\n<x_0.6611><y_0.6141>Calveston, Texas.<x_0.7607><y_0.6219><class_Text>\n\n<x_0.6104><y_0.6312>Candidate for B. A. degree; Y. W.C.\nA '17-'20; P.A.L.S.1920; Student As-\nsistant in Mathematics.<x_0.8125><y_0.6555><class_Text>\n\n<x_0.1553><y_0.7977><x_0.8203><y_0.9445><class_Picture>",
+  "elapsed_sec": 1.3358919024467468,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 43,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

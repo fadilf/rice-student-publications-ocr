@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        791.1700280462899,
+        2004.48,
+        953.0685059223963,
+        2038.08
+      ],
+      "text": "_The Gate_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        227.2561731790334,
+        253.2,
+        1505.4739147719536,
+        1938.7199999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4639><y_0.8352>_The Gate_<x_0.5469><y_0.8492><class_Caption>\n\n<x_0.1748><y_0.1055><x_0.8301><y_0.8078><class_Picture>",
+  "elapsed_sec": 0.7460809648036957,
+  "image_size": [
+    1722,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 30,
+  "render_size": [
+    1722,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

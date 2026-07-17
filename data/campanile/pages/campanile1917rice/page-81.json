@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        514.6845499276411,
+        384.48,
+        1070.985516642547,
+        433.2
+      ],
+      "text": "HONOR COUNCIL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        324.3094645441389,
+        480.0,
+        1267.2122952243126,
+        1980.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        208.05582633863966,
+        2019.3600000000001,
+        1373.9081678726484,
+        2051.28
+      ],
+      "text": "_Chairman,_ Robert Porter Forrest _Secretary,_ Isabell Mary John"
+    }
+  ],
+  "raw_text": "<x_0.3486><y_0.1602>HONOR COUNCIL<x_0.6338><y_0.1805><class_Caption>\n\n<x_0.251><y_0.2><x_0.7344><y_0.825><class_Picture>\n\n<x_0.1914><y_0.8414>_Chairman,_ Robert Porter Forrest _Secretary,_ Isabell Mary John<x_0.7891><y_0.8547><class_Page-footer>",
+  "elapsed_sec": 2.8040135204792023,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 81,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

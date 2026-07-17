@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        529.0016723163843,
+        170.64,
+        1085.351141242938,
+        1108.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        174.7482937853107,
+        1021.9200000000001,
+        437.5122259887006,
+        1128.72
+      ],
+      "text": "_Every Can Guaranteed_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1167.281988700565,
+        1020.0,
+        1452.8695141242938,
+        1140.0
+      ],
+      "text": "_Houston Packing Co._"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        287.11059887005655,
+        1284.48,
+        1022.3424180790961,
+        1445.52
+      ],
+      "text": "RICE & BELK GENERAL INSURANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        637.6575819209039,
+        1574.88,
+        1332.8993446327684,
+        1621.9199999999998
+      ],
+      "text": "CHRONICLE BUILDING"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.1991864406779,
+        1833.84,
+        639.413242937853,
+        1861.92
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.11181920903957,
+        1895.52,
+        763.2848813559322,
+        1987.4399999999998
+      ],
+      "text": "_Hooper Cotton Co._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        879.5486553672316,
+        1816.8,
+        1403.3208587570623,
+        1891.92
+      ],
+      "text": "**Foley & Courtney**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        936.7051751412429,
+        1963.1999999999998,
+        1352.0165423728813,
+        2011.92
+      ],
+      "text": "Furnishings for Men"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        833.9014689265537,
+        2047.4399999999998,
+        1451.1138531073448,
+        2088.72
+      ],
+      "text": "New Store New Stock"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        831.9507344632768,
+        2131.92,
+        1449.163118644068,
+        2176.8
+      ],
+      "text": "522 Main, Under Rice Hotel"
+    }
+  ],
+  "raw_text": "<x_0.3457><y_0.0711><x_0.6309><y_0.4617><class_Picture>\n\n<x_0.1641><y_0.4258>_Every Can Guaranteed_<x_0.2988><y_0.4703><class_Caption>\n\n<x_0.6729><y_0.425>_Houston Packing Co._<x_0.8193><y_0.475><class_Caption>\n\n<x_0.2217><y_0.5352>RICE & BELK GENERAL INSURANCE<x_0.5986><y_0.6023><class_Title>\n\n<x_0.4014><y_0.6562>CHRONICLE BUILDING<x_0.7578><y_0.6758><class_Text>\n\n<x_0.2402><y_0.7641>_Compliments of_<x_0.4023><y_0.7758><class_Text>\n\n<x_0.1689><y_0.7898>_Hooper Cotton Co._<x_0.4658><y_0.8281><class_Text>\n\n<x_0.5254><y_0.757>**Foley & Courtney**<x_0.7939><y_0.7883><class_Text>\n\n<x_0.5547><y_0.818>Furnishings for Men<x_0.7676><y_0.8383><class_Text>\n\n<x_0.502><y_0.8531>New Store New Stock<x_0.8184><y_0.8703><class_Text>\n\n<x_0.501><y_0.8883>522 Main, Under Rice Hotel<x_0.8174><y_0.907><class_Text>",
+  "elapsed_sec": 1.6766673624515533,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 235,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

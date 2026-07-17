@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        690.5276937799043,
+        270.0,
+        959.1283444976075,
+        382.55999999999995
+      ],
+      "text": "C.B.L.S.\nSocials"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.00807655502396,
+        459.35999999999996,
+        1410.5022775119617,
+        727.4399999999999
+      ],
+      "text": "The twenty-second of October was the date chosen by the Elizabeth Baldwin Liter-\nary Society to give their card party at the Warwick. It has become the annual custom\nto give this party in order to raise money for the scholarship which is presented yearly.\nA record crowd was in attendance, filling the large ball room and the smaller rooms\nadjoining. Each table was given a prize, and larger prizes were donated by Houston\nmerchants. Pledges sold candy and chances on some of the prizes during the afternoon.\nTea, sandwiches, and wafers were served."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.25251674641146,
+        735.12,
+        1412.452899521531,
+        881.2800000000001
+      ],
+      "text": "The E.B.L. S. pledges were entertained with a box party at the Palace on the after-\nnoon of November sixteenth. After the show, the members and pledges met at the\nFondren home where the pledges were presented with silver vanities. An elaborate\nrefreshment course was served."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.25251674641146,
+        892.5600000000001,
+        1412.452899521531,
+        1042.56
+      ],
+      "text": "The annual E.B.L .S. Alumnae Breakfast was held at the Warwick on Thanksgiving\nmorning. Mrs. E. O. Lovett said grace. Miss Sarah Lane spoke for the alumnae and\nMiss Gene Rhodes for the present organization. Dr. Stockton Axson gave one of his\nwell known talks, which brought the breakfast to a close."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.25251674641146,
+        1050.0,
+        1412.452899521531,
+        1155.1200000000001
+      ],
+      "text": "An informal tea to which the Owen Wister and Pallas Athene Literary Societies\nwere invited was given at the home of Miss Frances Sara Gieseke on the tenth of\nDecember."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.30189473684212,
+        1166.16,
+        1408.5516555023924,
+        1278.72
+      ],
+      "text": "The pledges were initiated on March the ninth at the Fondren home. After an ex-\nciting but rather strenuous afternoon, the girls were welcomed into the Society as full-\nfledged members."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.9586985645933,
+        251.28,
+        587.5348516746411,
+        395.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1061.926124401914,
+        249.36,
+        1408.5516555023924,
+        397.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.25251674641146,
+        1432.56,
+        1406.6010334928228,
+        2026.8000000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4141><y_0.1125>C.B.L.S.\nSocials<x_0.5518><y_0.1594><class_Title>\n\n<x_0.1816><y_0.1914>The twenty-second of October was the date chosen by the Elizabeth Baldwin Liter-\nary Society to give their card party at the Warwick. It has become the annual custom\nto give this party in order to raise money for the scholarship which is presented yearly.\nA record crowd was in attendance, filling the large ball room and the smaller rooms\nadjoining. Each table was given a prize, and larger prizes were donated by Houston\nmerchants. Pledges sold candy and chances on some of the prizes during the afternoon.\nTea, sandwiches, and wafers were served.<x_0.7832><y_0.3031><class_Text>\n\n<x_0.1807><y_0.3063>The E.B.L. S. pledges were entertained with a box party at the Palace on the after-\nnoon of November sixteenth. After the show, the members and pledges met at the\nFondren home where the pledges were presented with silver vanities. An elaborate\nrefreshment course was served.<x_0.7842><y_0.3672><class_Text>\n\n<x_0.1807><y_0.3719>The annual E.B.L .S. Alumnae Breakfast was held at the Warwick on Thanksgiving\nmorning. Mrs. E. O. Lovett said grace. Miss Sarah Lane spoke for the alumnae and\nMiss Gene Rhodes for the present organization. Dr. Stockton Axson gave one of his\nwell known talks, which brought the breakfast to a close.<x_0.7842><y_0.4344><class_Text>\n\n<x_0.1807><y_0.4375>An informal tea to which the Owen Wister and Pallas Athene Literary Societies\nwere invited was given at the home of Miss Frances Sara Gieseke on the tenth of\nDecember.<x_0.7842><y_0.4813><class_Text>\n\n<x_0.1797><y_0.4859>The pledges were initiated on March the ninth at the Fondren home. After an ex-\nciting but rather strenuous afternoon, the girls were welcomed into the Society as full-\nfledged members.<x_0.7822><y_0.5328><class_Text>\n\n<x_0.1826><y_0.1047><x_0.3613><y_0.1648><class_Picture>\n\n<x_0.6045><y_0.1039><x_0.7822><y_0.1656><class_Picture>\n\n<x_0.1807><y_0.5969><x_0.7812><y_0.8445><class_Picture>",
+  "elapsed_sec": 1.385368674993515,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 167,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

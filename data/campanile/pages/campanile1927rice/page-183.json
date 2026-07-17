@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.52899521531103,
+        253.2,
+        555.1545263157894,
+        401.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        665.7547942583731,
+        273.84,
+        917.1899712918661,
+        393.84
+      ],
+      "text": "# Special Threshers"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1027.5951770334927,
+        254.88,
+        1374.2207081339714,
+        403.20000000000005
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.87219138755978,
+        465.12,
+        1378.12195215311,
+        654.48
+      ],
+      "text": "The Class _Threshers_ made their appearance during the four weeks of April, in the order of the seniority of classes. Their policies were directed by Paul Hochuli, editor of the Senior issue; Tom Daley, of the Junior; J. C. McNeill, of the Sophomore; and John Mortimer, of the Freshman issue. All journalistically inclined members of each class were allowed, even implored, to work on these issues."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.87219138755978,
+        661.92,
+        1378.12195215311,
+        890.64
+      ],
+      "text": "The idea of the class _Threshers<sup>a</sup>_ had its origin in an attempt to bring out talent in each of the classes that had hitherto had no chance to be revealed. Whatever success this idea may have had, it is certain that it has been a means of a much-enjoyed rest for the members of the regular staff, and an invaluable chance of expression of class opinions. There was much rivalry this year between the respective staffs as to which could put out the best paper, and many novel ideas were worked out."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        200.92156937799044,
+        896.16,
+        1378.12195215311,
+        1048.08
+      ],
+      "text": "The Co-ed editions of the _Thresher_, edited solely by the girls, appeared on February 25. Its staff consisted of Lura Duff, editor; Irene Ward, Business Manager; Beverly Fonville, Managing Editor; Gene Rhodes, Features; Margie Thiel, Society; Rachel Waples, Humor; Betty Moody, Sports; fifteen other co-eds assisted in the work."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.62775119617226,
+        1053.84,
+        1378.12195215311,
+        1128.72
+      ],
+      "text": "The girls tried to stick as closely as possible to straight journalism from a feminine viewpoint, and made no attempt to put out a \"freak\" issue."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        206.5783732057416,
+        1464.48,
+        1376.1713301435407,
+        2030.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        322.83544497607653,
+        2058.72,
+        1239.0426028708134,
+        2077.44
+      ],
+      "text": "**HOCHULI DALEY MONEILL DUFF**"
+    }
+  ],
+  "raw_text": "<x_0.167><y_0.1055><x_0.3447><y_0.1672><class_Picture>\n\n<x_0.4014><y_0.1141># Special Threshers<x_0.5303><y_0.1641><class_Section-header>\n\n<x_0.5869><y_0.1062><x_0.7646><y_0.168><class_Picture>\n\n<x_0.1641><y_0.1938>The Class _Threshers_ made their appearance during the four weeks of April, in the order of the seniority of classes. Their policies were directed by Paul Hochuli, editor of the Senior issue; Tom Daley, of the Junior; J. C. McNeill, of the Sophomore; and John Mortimer, of the Freshman issue. All journalistically inclined members of each class were allowed, even implored, to work on these issues.<x_0.7666><y_0.2727><class_Text>\n\n<x_0.1641><y_0.2758>The idea of the class _Threshers<sup>a</sup>_ had its origin in an attempt to bring out talent in each of the classes that had hitherto had no chance to be revealed. Whatever success this idea may have had, it is certain that it has been a means of a much-enjoyed rest for the members of the regular staff, and an invaluable chance of expression of class opinions. There was much rivalry this year between the respective staffs as to which could put out the best paper, and many novel ideas were worked out.<x_0.7666><y_0.3711><class_Text>\n\n<x_0.1631><y_0.3734>The Co-ed editions of the _Thresher_, edited solely by the girls, appeared on February 25. Its staff consisted of Lura Duff, editor; Irene Ward, Business Manager; Beverly Fonville, Managing Editor; Gene Rhodes, Features; Margie Thiel, Society; Rachel Waples, Humor; Betty Moody, Sports; fifteen other co-eds assisted in the work.<x_0.7666><y_0.4367><class_Text>\n\n<x_0.165><y_0.4391>The girls tried to stick as closely as possible to straight journalism from a feminine viewpoint, and made no attempt to put out a \"freak\" issue.<x_0.7666><y_0.4703><class_Text>\n\n<x_0.166><y_0.6102><x_0.7656><y_0.8461><class_Picture>\n\n<x_0.2256><y_0.8578>**HOCHULI DALEY MONEILL DUFF**<x_0.6953><y_0.8656><class_Page-footer>",
+  "elapsed_sec": 1.4994313716888428,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 183,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        332.4562932790224,
+        268.08,
+        768.8805659198914,
+        656.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1083.1762758995246,
+        284.88,
+        1492.8727321113372,
+        658.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        488.7262272912423,
+        673.2,
+        641.0942902919212,
+        712.56
+      ],
+      "text": "S. DA CAMARA _Captain_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1212.7183934826885,
+        671.28,
+        1344.2114465716224,
+        710.64
+      ],
+      "text": "ABLES _Captain-Elect_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        776.4892143923964,
+        794.88,
+        1041.231162525458,
+        826.8
+      ],
+      "text": "_Centenary, T. C. U._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.1408673455533,
+        853.1999999999999,
+        1498.530445078072,
+        1005.12
+      ],
+      "text": "Two games with Centenary College furnished excellent tests for the Varsity nine before the Conference season opened. The first game, a warmly contested affair, went to Centenary after ten innings of play. Rice won the second game rather easily. Bob Ables pitched shut-out ball in all but the sixth inning."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        319.18993183978273,
+        1010.64,
+        1496.5795095723015,
+        1125.12
+      ],
+      "text": "The Owls also broke even in their two-game series with Texas Christian University. The first game played at Houston resulted in a victory for Rice. Wood pitched well, allowing only four hits, while Carson, star hurler for the Frogs, was hit frequently."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.2389963340122,
+        1130.64,
+        1496.5795095723015,
+        1235.52
+      ],
+      "text": "Fielding perfectly behind Carson, the Frogs took the second game which was played at Fort Worth. Wood was touched for eleven hits, and was poorly supported by the Owl infielders."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        315.4831543788187,
+        1481.28,
+        1490.921796605567,
+        2026.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        814.5324567549219,
+        2051.28,
+        984.0687522063816,
+        2066.16
+      ],
+      "text": "ROGERS AT BAT"
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.1117><x_0.4512><y_0.2734><class_Picture>\n\n<x_0.6123><y_0.1187><x_0.8223><y_0.2742><class_Picture>\n\n<x_0.3076><y_0.2805>S. DA CAMARA _Captain_<x_0.3857><y_0.2969><class_Caption>\n\n<x_0.6787><y_0.2797>ABLES _Captain-Elect_<x_0.7461><y_0.2961><class_Caption>\n\n<x_0.4551><y_0.3312>_Centenary, T. C. U._<x_0.5908><y_0.3445><class_Section-header>\n\n<x_0.2217><y_0.3555>Two games with Centenary College furnished excellent tests for the Varsity nine before the Conference season opened. The first game, a warmly contested affair, went to Centenary after ten innings of play. Rice won the second game rather easily. Bob Ables pitched shut-out ball in all but the sixth inning.<x_0.8252><y_0.4188><class_Text>\n\n<x_0.2207><y_0.4211>The Owls also broke even in their two-game series with Texas Christian University. The first game played at Houston resulted in a victory for Rice. Wood pitched well, allowing only four hits, while Carson, star hurler for the Frogs, was hit frequently.<x_0.8242><y_0.4688><class_Text>\n\n<x_0.2197><y_0.4711>Fielding perfectly behind Carson, the Frogs took the second game which was played at Fort Worth. Wood was touched for eleven hits, and was poorly supported by the Owl infielders.<x_0.8242><y_0.5148><class_Text>\n\n<x_0.2188><y_0.6172><x_0.8213><y_0.8445><class_Picture>\n\n<x_0.4746><y_0.8547>ROGERS AT BAT<x_0.5615><y_0.8609><class_Caption>",
+  "elapsed_sec": 1.5665058493614197,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 254,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

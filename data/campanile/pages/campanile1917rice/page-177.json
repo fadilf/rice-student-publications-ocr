@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        479.12743225806446,
+        373.2,
+        1117.0638795698926,
+        1018.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.3039483870968,
+        1076.16,
+        1172.2567913978494,
+        1248.72
+      ],
+      "text": "Jimmie’s blonde head you would choose in a group As a noodle that seldom would get into soup. But everywhere debutantes chance to appear It’s fifty to one that Jimmie is near."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.3536688172043,
+        1278.72,
+        1278.9370838709676,
+        1451.28
+      ],
+      "text": "Now Jimmie, be careful-and be not misled By what seers have seen and sayers have said, That the world's full of girls with the sweetest of smiles, And girls full of lies, and most lovable wiles."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        311.4033892473118,
+        1479.36,
+        1145.732989247312,
+        1653.8400000000001
+      ],
+      "text": "And if man go not wisely-and dareth to vaunt That of knowledge of women he is without want, Ere long he'll discover that he is ignorant f the deep, latent powers of a sweet debutante."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        536.2706236559139,
+        1708.08,
+        1065.7715268817205,
+        2006.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        686.6371784946238,
+        2023.1999999999998,
+        966.6973247311829,
+        2036.16
+      ],
+      "text": "DEDICATED TO PAT PATILLO"
+    }
+  ],
+  "raw_text": "<x_0.3262><y_0.1555><x_0.6533><y_0.4242><class_Picture>\n\n<x_0.2422><y_0.4484>Jimmie’s blonde head you would choose in a group As a noodle that seldom would get into soup. But everywhere debutantes chance to appear It’s fifty to one that Jimmie is near.<x_0.6816><y_0.5203><class_Text>\n\n<x_0.2412><y_0.5328>Now Jimmie, be careful-and be not misled By what seers have seen and sayers have said, That the world's full of girls with the sweetest of smiles, And girls full of lies, and most lovable wiles.<x_0.7363><y_0.6047><class_Text>\n\n<x_0.2402><y_0.6164>And if man go not wisely-and dareth to vaunt That of knowledge of women he is without want, Ere long he'll discover that he is ignorant f the deep, latent powers of a sweet debutante.<x_0.668><y_0.6891><class_Text>\n\n<x_0.3555><y_0.7117><x_0.627><y_0.8359><class_Picture>\n\n<x_0.4326><y_0.843>DEDICATED TO PAT PATILLO<x_0.5762><y_0.8484><class_Page-footer>",
+  "elapsed_sec": 1.9280340075492859,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 177,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

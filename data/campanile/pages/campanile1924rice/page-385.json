@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        224.90374340698497,
+        208.07999999999998,
+        1423.2197633642193,
+        241.92000000000002
+      ],
+      "text": "PHONE PRESTON 3267 STALL 21 CITY MARKET"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        207.73477405559512,
+        343.2,
+        1442.3397519600858,
+        403.20000000000005
+      ],
+      "text": "MAGNOLIA FISH & OYSTER CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        573.5508823948682,
+        440.64000000000004,
+        1068.9146685673556,
+        470.64
+      ],
+      "text": "JULIUS GENITEMPO & SON, Props."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        451.6121796151105,
+        584.88,
+        1204.120302209551,
+        673.2
+      ],
+      "text": "_Sea Foods of all Kinds_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        624.8626885245901,
+        686.16,
+        1019.3587797576622,
+        710.64
+      ],
+      "text": "WHOLESALE AND RETAIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        708.7565160370634,
+        774.48,
+        948.9269850320742,
+        819.3599999999999
+      ],
+      "text": "_Free Delivery_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.95272416250887,
+        903.84,
+        663.1026657163222,
+        984.48
+      ],
+      "text": "Owners<br> CORPUS FISH COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        310.55348823948685,
+        1008.72,
+        577.2578189593728,
+        1038.72
+      ],
+      "text": "_Operating Eight Boats_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        257.29066286528865,
+        1053.84,
+        632.471663578047,
+        1085.52
+      ],
+      "text": "CORPUS CHRISTI, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1135.639526728439,
+        976.8,
+        1425.1707826086954,
+        1018.08
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        340.98938845331435,
+        1376.16,
+        1306.9390163934427,
+        2079.3599999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1388.8818246614399,
+        2323.2,
+        1459.5087213114755,
+        2356.8
+      ],
+      "text": "[65]"
+    }
+  ],
+  "raw_text": "<x_0.1934><y_0.0867>PHONE PRESTON 3267 STALL 21 CITY MARKET<x_0.8076><y_0.1008><class_Page-header>\n\n<x_0.1846><y_0.143>MAGNOLIA FISH & OYSTER CO.<x_0.8174><y_0.168><class_Title>\n\n<x_0.3721><y_0.1836>JULIUS GENITEMPO & SON, Props.<x_0.626><y_0.1961><class_Caption>\n\n<x_0.3096><y_0.2437>_Sea Foods of all Kinds_<x_0.6953><y_0.2805><class_Section-header>\n\n<x_0.3984><y_0.2859>WHOLESALE AND RETAIL<x_0.6006><y_0.2961><class_Text>\n\n<x_0.4414><y_0.3227>_Free Delivery_<x_0.5645><y_0.3414><class_Text>\n\n<x_0.1924><y_0.3766>Owners<br> CORPUS FISH COMPANY<x_0.418><y_0.4102><class_Text>\n\n<x_0.2373><y_0.4203>_Operating Eight Boats_<x_0.374><y_0.4328><class_Text>\n\n<x_0.21><y_0.4391>CORPUS CHRISTI, TEXAS<x_0.4023><y_0.4523><class_Text>\n\n<x_0.6602><y_0.407>Houston, Texas<x_0.8086><y_0.4242><class_Text>\n\n<x_0.2529><y_0.5734><x_0.748><y_0.8664><class_Picture>\n\n<x_0.79><y_0.968>[65]<x_0.8262><y_0.982><class_Page-footer>",
+  "elapsed_sec": 1.825114518404007,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 385,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

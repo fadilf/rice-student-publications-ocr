@@ -1,0 +1,176 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        245.87650445859867,
+        418.08,
+        1439.9629044585988,
+        1423.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        661.0667617834396,
+        1488.7199999999998,
+        1022.8224815286624,
+        1516.8
+      ],
+      "text": "WOMAN'S COUNCIL"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        607.6322242038217,
+        1561.92,
+        1188.5865579617835,
+        1588.08
+      ],
+      "text": "Roselle Hurley .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        607.6322242038217,
+        1603.2,
+        1186.6363923566878,
+        1631.28
+      ],
+      "text": "Moselle Hilswick .....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        609.5823898089172,
+        1642.56,
+        1194.2420382165606,
+        1666.8
+      ],
+      "text": "Catherine Dutton .....Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        295.41071082802546,
+        1725.12,
+        594.3710980891719,
+        1753.2
+      ],
+      "text": "Senior Representatives:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        348.65023184713374,
+        1770.0,
+        558.0980178343949,
+        1828.0800000000002
+      ],
+      "text": "Roselle Hurley\nInez Goodman"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        295.41071082802546,
+        1869.3600000000001,
+        653.4611159235669,
+        1897.4399999999998
+      ],
+      "text": "Sophomore Representatives:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        350.60039745222934,
+        1918.0800000000002,
+        600.026578343949,
+        1976.16
+      ],
+      "text": "Catherine Dutton\nFannie Black"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1003.710858598726,
+        1723.1999999999998,
+        1300.9160968152867,
+        1749.36
+      ],
+      "text": "Junior Representatives:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1059.0955617834395,
+        1756.8,
+        1304.621411464968,
+        1814.8799999999999
+      ],
+      "text": "MOSelle Hilswick\nGessner Lane"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1005.6610242038216,
+        1835.52,
+        1335.2390114649681,
+        1863.84
+      ],
+      "text": "Freshman Representative:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1060.8507108280253,
+        1871.28,
+        1264.6430165605097,
+        1895.52
+      ],
+      "text": "Marjorie Lewis"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1007.6111898089172,
+        1916.16,
+        1239.8759133757962,
+        1944.48
+      ],
+      "text": "Member-at-Large:"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1060.8507108280253,
+        1951.92,
+        1306.5715770700635,
+        1974.48
+      ],
+      "text": "MARGARET COGHLAN"
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1742><x_0.8135><y_0.593><class_Picture>\n\n<x_0.4141><y_0.6203>WOMAN'S COUNCIL<x_0.5996><y_0.632><class_Title>\n\n<x_0.3867><y_0.6508>Roselle Hurley .....President<x_0.6846><y_0.6617><class_List-item>\n\n<x_0.3867><y_0.668>Moselle Hilswick .....Secretary<x_0.6836><y_0.6797><class_List-item>\n\n<x_0.3877><y_0.6844>Catherine Dutton .....Treasurer<x_0.6875><y_0.6945><class_List-item>\n\n<x_0.2266><y_0.7188>Senior Representatives:<x_0.3799><y_0.7305><class_Section-header>\n\n<x_0.2539><y_0.7375>Roselle Hurley\nInez Goodman<x_0.3613><y_0.7617><class_Text>\n\n<x_0.2266><y_0.7789>Sophomore Representatives:<x_0.4102><y_0.7906><class_Section-header>\n\n<x_0.2549><y_0.7992>Catherine Dutton\nFannie Black<x_0.3828><y_0.8234><class_Text>\n\n<x_0.5898><y_0.718>Junior Representatives:<x_0.7422><y_0.7289><class_Section-header>\n\n<x_0.6182><y_0.732>MOSelle Hilswick\nGessner Lane<x_0.7441><y_0.7562><class_Text>\n\n<x_0.5908><y_0.7648>Freshman Representative:<x_0.7598><y_0.7766><class_Section-header>\n\n<x_0.6191><y_0.7797>Marjorie Lewis<x_0.7236><y_0.7898><class_Text>\n\n<x_0.5918><y_0.7984>Member-at-Large:<x_0.7109><y_0.8102><class_Section-header>\n\n<x_0.6191><y_0.8133>MARGARET COGHLAN<x_0.7451><y_0.8227><class_Text>",
+  "elapsed_sec": 3.3247441947460175,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 155,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

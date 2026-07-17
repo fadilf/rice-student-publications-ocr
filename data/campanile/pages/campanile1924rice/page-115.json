@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        179.05479116179615,
+        260.64,
+        1373.663874554526,
+        380.64
+      ],
+      "text": "# Freshmen 9"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        215.343749109052,
+        538.08,
+        502.92398574483246,
+        598.08
+      ],
+      "text": "FLOWER, THEODORE R. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.2947683535281,
+        637.44,
+        501.168068424804,
+        697.44
+      ],
+      "text": "FLEMING, PINCKNEY F. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.00170491803277,
+        738.72,
+        495.3150106913756,
+        798.7199999999999
+      ],
+      "text": "FONDREN, SUSIE ELLA Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        190.56580470420528,
+        939.36,
+        523.9949935851746,
+        997.44
+      ],
+      "text": "FONDREN, WALTER W., JR. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.4417106200998,
+        1038.72,
+        504.8750049893086,
+        1098.72
+      ],
+      "text": "FOWLER, ANOREW IVAN Ennis, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        209.4906913756237,
+        1140.0,
+        508.7770434782608,
+        1198.08
+      ],
+      "text": "FRALEY, ETHELDA DEL. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        188.61478545972918,
+        1340.6399999999999,
+        525.9460128296508,
+        1398.72
+      ],
+      "text": "FRANCISCO, John Whitley Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.83273556664292,
+        1440.0,
+        483.9990990734141,
+        1500.0
+      ],
+      "text": "FREEMAN, ANNIE MAY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        205.78375481111902,
+        1539.36,
+        508.7770434782608,
+        1599.36
+      ],
+      "text": "FULTON, MILORED King Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        179.05479116179615,
+        1740.0,
+        535.3109052031361,
+        1798.08
+      ],
+      "text": "FUQUA, CLAUDE TAYLOR, Jr. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.73066856735568,
+        1839.36,
+        468.7811489665005,
+        1897.4399999999998
+      ],
+      "text": "GARNER, JAUNITA Bonham, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.17477975766215,
+        1938.7199999999998,
+        518.3370377761939,
+        1996.8
+      ],
+      "text": "GARRISON, RANALD MCD. Corpus Christi, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1086># Freshmen 9<x_0.7822><y_0.1586><class_Title>\n\n<x_0.1885><y_0.2242>FLOWER, THEODORE R. Houston, Texas<x_0.3359><y_0.2492><class_Text>\n\n<x_0.1895><y_0.2656>FLEMING, PINCKNEY F. Houston, Texas<x_0.335><y_0.2906><class_Text>\n\n<x_0.1914><y_0.3078>FONDREN, SUSIE ELLA Houston, Texas<x_0.332><y_0.3328><class_Text>\n\n<x_0.1758><y_0.3914>FONDREN, WALTER W., JR. Houston, Texas<x_0.3467><y_0.4156><class_Text>\n\n<x_0.1865><y_0.4328>FOWLER, ANOREW IVAN Ennis, Texas<x_0.3369><y_0.4578><class_Text>\n\n<x_0.1855><y_0.475>FRALEY, ETHELDA DEL. Houston, Texas<x_0.3389><y_0.4992><class_Text>\n\n<x_0.1748><y_0.5586>FRANCISCO, John Whitley Dallas, Texas<x_0.3477><y_0.5828><class_Text>\n\n<x_0.1826><y_0.6>FREEMAN, ANNIE MAY Houston, Texas<x_0.3262><y_0.625><class_Text>\n\n<x_0.1836><y_0.6414>FULTON, MILORED King Houston, Texas<x_0.3389><y_0.6664><class_Text>\n\n<x_0.1699><y_0.725>FUQUA, CLAUDE TAYLOR, Jr. Houston, Texas<x_0.3525><y_0.7492><class_Text>\n\n<x_0.2051><y_0.7664>GARNER, JAUNITA Bonham, Texas<x_0.3184><y_0.7906><class_Text>\n\n<x_0.1797><y_0.8078>GARRISON, RANALD MCD. Corpus Christi, Texas<x_0.3438><y_0.832><class_Text>",
+  "elapsed_sec": 1.4112955927848816,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 115,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        659.3637662921349,
+        131.28,
+        906.8558382022472,
+        166.8
+      ],
+      "text": "# GREETINGS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        118.35272808988763,
+        198.72,
+        1249.7171955056178,
+        770.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        223.08341573033712,
+        794.88,
+        1352.497591011236,
+        823.2
+      ],
+      "text": "The rounds of handshakes and greetings mark the formal opening of campus life"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        114.64717303370783,
+        980.6400000000001,
+        600.2699146067416,
+        1663.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        165.9398561797753,
+        1683.84,
+        556.3883415730337,
+        1738.08
+      ],
+      "text": "**Boulevard Service begins on the first day**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        95.53431011235956,
+        1871.28,
+        693.4938786516855,
+        2169.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        141.17114606741572,
+        2191.92,
+        649.8073348314607,
+        2270.6400000000003
+      ],
+      "text": "**Bare legs and scanty costumes appear for the traditional Slime Niteshirt Parade**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        918.3625617977527,
+        974.88,
+        1442.016,
+        1458.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        954.4429662921348,
+        1485.1200000000001,
+        1382.9221483146066,
+        1539.36
+      ],
+      "text": "**The business of unpacking becomes a pleasure**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        916.4122696629215,
+        1672.56,
+        1445.916584269663,
+        2154.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.3932584269663,
+        2178.7200000000003,
+        1386.8227325842695,
+        2233.2
+      ],
+      "text": "**Freshmen learn Math early-- the angle theta**"
+    }
+  ],
+  "raw_text": "<x_0.4102><y_0.0547># GREETINGS<x_0.5371><y_0.0695><class_Title>\n\n<x_0.1328><y_0.0828><x_0.7129><y_0.3211><class_Picture>\n\n<x_0.1865><y_0.3312>The rounds of handshakes and greetings mark the formal opening of campus life<x_0.7656><y_0.343><class_Caption>\n\n<x_0.1309><y_0.4086><x_0.3799><y_0.693><class_Picture>\n\n<x_0.1572><y_0.7016>**Boulevard Service begins on the first day**<x_0.3574><y_0.7242><class_Caption>\n\n<x_0.1211><y_0.7797><x_0.4277><y_0.9039><class_Picture>\n\n<x_0.1445><y_0.9133>**Bare legs and scanty costumes appear for the traditional Slime Niteshirt Parade**<x_0.4053><y_0.9461><class_Caption>\n\n<x_0.543><y_0.4062><x_0.8115><y_0.6078><class_Picture>\n\n<x_0.5615><y_0.6188>**The business of unpacking becomes a pleasure**<x_0.7812><y_0.6414><class_Caption>\n\n<x_0.542><y_0.6969><x_0.8135><y_0.8977><class_Picture>\n\n<x_0.5625><y_0.9078>**Freshmen learn Math early-- the angle theta**<x_0.7832><y_0.9305><class_Caption>",
+  "elapsed_sec": 1.2685482800006866,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 147,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

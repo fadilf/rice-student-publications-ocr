@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        232.51271846044193,
+        241.92000000000002,
+        1428.8777191732001,
+        761.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        643.9826771204563,
+        798.7199999999999,
+        1015.4567412687101,
+        849.36
+      ],
+      "text": "Tumbling Team"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.56169921596575,
+        868.08,
+        1430.8287384176763,
+        1020.0
+      ],
+      "text": "Ashcraft is to be congratulated on the formation of a creditable tumbling team, the first that Rice has ever seen. He issued a call for men for this new Owl sport during basketball season, and six freshmen responded, Paul G. Perry, who was elected captain, Murdock, Wallis, Baird, Pearce, and Godsey."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.56169921596575,
+        1027.44,
+        1430.8287384176763,
+        1254.48
+      ],
+      "text": "The Owl tumblers made their first public appearance at the Autry House between plays at a Dramatic Club performance. They appeared later between halves at a Rice-Texas Aggie basketball game at the Auditorium. Both performances were enthusiastically greeted, and they really showed some remarkable \"stuff.\" That's the spirit, we trust the institution has become a permanent one at Rice."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.56169921596575,
+        1308.72,
+        1432.7797576621526,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.1008><x_0.8105><y_0.3172><class_Picture>\n\n<x_0.4082><y_0.3328>Tumbling Team<x_0.5986><y_0.3539><class_Section-header>\n\n<x_0.1963><y_0.3617>Ashcraft is to be congratulated on the formation of a creditable tumbling team, the first that Rice has ever seen. He issued a call for men for this new Owl sport during basketball season, and six freshmen responded, Paul G. Perry, who was elected captain, Murdock, Wallis, Baird, Pearce, and Godsey.<x_0.8115><y_0.425><class_Text>\n\n<x_0.1963><y_0.4281>The Owl tumblers made their first public appearance at the Autry House between plays at a Dramatic Club performance. They appeared later between halves at a Rice-Texas Aggie basketball game at the Auditorium. Both performances were enthusiastically greeted, and they really showed some remarkable \"stuff.\" That's the spirit, we trust the institution has become a permanent one at Rice.<x_0.8115><y_0.5227><class_Text>\n\n<x_0.1963><y_0.5453><x_0.8125><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.8897568583488464,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 278,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

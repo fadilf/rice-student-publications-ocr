@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        179.05479116179615,
+        254.88,
+        1377.565913043478,
+        601.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.00581040627225,
+        633.84,
+        1379.5169322879542,
+        785.52
+      ],
+      "text": "Campbell received a similar injury in the first quarter but did not retire until the last minute of play when the injured member was again twisted. These injuries affected Swartz's usefulness to a great extent in the A. & M. game the following week and kept Campbell out of that classic altogether."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.9568296507484,
+        793.2,
+        1383.223868852459,
+        1565.52
+      ],
+      "text": "We lost a beautiful chance to score in the last quarter when Bill Simpson, the \"wild bull of the campus,\" carried the ball single-handed for 50 yards to the 5-yard line, by a series of terrific line smashes, averaging 6 yards to the smash. Just after Simpson's sensational advance of the ball down the field and with only five yards between us and another seemingly inevitable touchdown, our center, an absolutely new man, unluckily chose this time to make a bad pass. A Pirate tore through and taking advantage of the fumble fell on the ball for a loss to Rice of fifteen yards, giving the ball to the Pirates on their twenty-yard line. Then things began,to happen for Southwestern, Kidd gained eight yards around right end and was followed by a two-yard smash by Mateer. Royal failed at the line and a Pirate pass was grounded. Then Gunn, the speed demon from Georgetown, broke through the line and was bound for the goal. He turned, side-stepped, twisted, and eluding at least eight Rice men, who dived at him--and missed, it seemed that he was almost superhuman. Could nobody stop that flying halfback? He,had all but crossed the goal line when Simpson, not satisfied with his plunging earlier in the game, overtook and downed him on the 5-yard fine. The same Gunn added four more yards putting the ball on the 1-yard line. Four more downs, an extra one by a penalty, only netted the Pirates a 5-yard loss, and the game ended, our ball on the 6-yard line."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        184.90784889522453,
+        1601.28,
+        1385.174888096935,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1062><x_0.7842><y_0.2508><class_Picture>\n\n<x_0.1709><y_0.2641>Campbell received a similar injury in the first quarter but did not retire until the last minute of play when the injured member was again twisted. These injuries affected Swartz's usefulness to a great extent in the A. & M. game the following week and kept Campbell out of that classic altogether.<x_0.7852><y_0.3273><class_Text>\n\n<x_0.1719><y_0.3305>We lost a beautiful chance to score in the last quarter when Bill Simpson, the \"wild bull of the campus,\" carried the ball single-handed for 50 yards to the 5-yard line, by a series of terrific line smashes, averaging 6 yards to the smash. Just after Simpson's sensational advance of the ball down the field and with only five yards between us and another seemingly inevitable touchdown, our center, an absolutely new man, unluckily chose this time to make a bad pass. A Pirate tore through and taking advantage of the fumble fell on the ball for a loss to Rice of fifteen yards, giving the ball to the Pirates on their twenty-yard line. Then things began,to happen for Southwestern, Kidd gained eight yards around right end and was followed by a two-yard smash by Mateer. Royal failed at the line and a Pirate pass was grounded. Then Gunn, the speed demon from Georgetown, broke through the line and was bound for the goal. He turned, side-stepped, twisted, and eluding at least eight Rice men, who dived at him--and missed, it seemed that he was almost superhuman. Could nobody stop that flying halfback? He,had all but crossed the goal line when Simpson, not satisfied with his plunging earlier in the game, overtook and downed him on the 5-yard fine. The same Gunn added four more yards putting the ball on the 1-yard line. Four more downs, an extra one by a penalty, only netted the Pirates a 5-yard loss, and the game ended, our ball on the 6-yard line.<x_0.7871><y_0.6523><class_Text>\n\n<x_0.1729><y_0.6672><x_0.7881><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.7791071236133575,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 237,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

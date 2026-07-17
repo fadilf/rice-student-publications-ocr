@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        78.03428571428572,
+        133.2,
+        1585.0714285714287,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        727.6697142857143,
+        2114.88,
+        946.9460571428573,
+        2154.48
+      ],
+      "text": "_Lynn Foster_"
+    }
+  ],
+  "raw_text": "<x_0.1025><y_0.0555><x_0.875><y_0.8617><class_Picture>\n\n<x_0.4355><y_0.8812>_Lynn Foster_<x_0.5479><y_0.8977><class_Caption>",
+  "elapsed_sec": 1.9492443203926086,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 181,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

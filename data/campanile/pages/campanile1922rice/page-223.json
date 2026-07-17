@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.8142710622711,
+        320.64,
+        1320.5830329670328,
+        793.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        145.42112820512816,
+        950.64,
+        1318.6325567765568,
+        1104.48
+      ],
+      "text": "The Owls were rather ashamed to admit that the A. & M. touchdown, scored in the first quarter, was unearned. Some misunderstanding arose in the back- field and Barrett snapped the ball from the 20-yard line into the open ozone. Wilson of A. & M1 recovered it and crossed the goal line almost unimpeded."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        145.42112820512816,
+        1117.44,
+        1318.6325567765568,
+        1304.8799999999999
+      ],
+      "text": "All in all, it was a great game. While the Aggies may not have been playing up to form, the Owl showing was wonderful and the '21 team won its spurs for the season on it alone. Swartz made some long gains, Chambers got off some pretty punts, Boettcher specialized in breaking up passes, and Kennedy did his best work of the season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        147.17655677655677,
+        1325.52,
+        1318.6325567765568,
+        1438.08
+      ],
+      "text": "The affair was witnessed by one of the largest crowds ever assembled on Rice field. The block of cadet khaki, the blue and white patch of Rice co-eds, the struggling men on the field, made up a great spectacle."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        139.56969963369966,
+        1586.16,
+        1316.6820805860807,
+        2054.88
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1602><y_0.1336><x_0.7666><y_0.3305><class_Picture>\n\n<x_0.1641><y_0.3961>The Owls were rather ashamed to admit that the A. & M. touchdown, scored in the first quarter, was unearned. Some misunderstanding arose in the back- field and Barrett snapped the ball from the 20-yard line into the open ozone. Wilson of A. & M1 recovered it and crossed the goal line almost unimpeded.<x_0.7656><y_0.4602><class_Text>\n\n<x_0.1641><y_0.4656>All in all, it was a great game. While the Aggies may not have been playing up to form, the Owl showing was wonderful and the '21 team won its spurs for the season on it alone. Swartz made some long gains, Chambers got off some pretty punts, Boettcher specialized in breaking up passes, and Kennedy did his best work of the season.<x_0.7656><y_0.5437><class_Text>\n\n<x_0.165><y_0.5523>The affair was witnessed by one of the largest crowds ever assembled on Rice field. The block of cadet khaki, the blue and white patch of Rice co-eds, the struggling men on the field, made up a great spectacle.<x_0.7656><y_0.5992><class_Text>\n\n<x_0.1611><y_0.6609><x_0.7646><y_0.8562><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 223,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

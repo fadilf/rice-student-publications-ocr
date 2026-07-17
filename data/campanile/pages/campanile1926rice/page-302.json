@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        304.9956853932584,
+        82.56,
+        1424.8534292134832,
+        157.44000000000003
+      ],
+      "text": "The 1926 Campeonile"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        322.1582561797753,
+        335.52000000000004,
+        1238.2104719101123,
+        555.12
+      ],
+      "text": "# Record"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        533.5699235955057,
+        661.92,
+        1167.8049258426965,
+        1183.2
+      ],
+      "text": "\"Give me liberty or give me death.\" These immortal words of Little Red Riding Hood we have taken to heart, and, craving one or the other, we chose the \"liberty.\" Like Steve Brodie, we are taking a chanct. May this volume of the Calomel bring to your mind in future years a faint inkling, a shadowy remin- iscence, of mornings after and nights before. \"In Hoc Signo Vinces: By This Sign They Whimper.\" But the carpen- ter does not always hit the nail on the cabeza."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        424.9386516853932,
+        1284.48,
+        1352.497591011236,
+        1754.8799999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2285><y_0.0344>The 1926 Campeonile<x_0.8027><y_0.0656><class_Page-header>\n\n<x_0.2373><y_0.1398># Record<x_0.707><y_0.2313><class_Title>\n\n<x_0.3457><y_0.2758>\"Give me liberty or give me death.\" These immortal words of Little Red Riding Hood we have taken to heart, and, craving one or the other, we chose the \"liberty.\" Like Steve Brodie, we are taking a chanct. May this volume of the Calomel bring to your mind in future years a faint inkling, a shadowy remin- iscence, of mornings after and nights before. \"In Hoc Signo Vinces: By This Sign They Whimper.\" But the carpen- ter does not always hit the nail on the cabeza.<x_0.6709><y_0.493><class_Text>\n\n<x_0.29><y_0.5352><x_0.7656><y_0.7312><class_Picture>",
+  "elapsed_sec": 5.406561851501465,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 302,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.73",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

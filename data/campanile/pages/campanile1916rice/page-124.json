@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.8696916030534,
+        204.48,
+        1486.9557485079806,
+        870.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.96893379597503,
+        973.2,
+        1500.2183250520472,
+        1278.72
+      ],
+      "text": "FULWIER: \"Pig\" came to us from Abilene, where he had played for several years. He had played fullback but his fighting was needed on the line. He has now played three years at guard and is one of the brightest spots in our line. He weighs only about a hundred and sixty pounds but his opponents will admit that he was the toughest hundred and sixty pounds in Texas football. We will probably have him back again for another year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        867.9054845246358,
+        1374.48,
+        902.2321532269257,
+        1406.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        269.91931269951425,
+        1498.08,
+        1502.1687039555861,
+        1805.52
+      ],
+      "text": "FENDLEY: Fendley was one of the three-year veterans of the team. He only weighed a hundred and sixty pounds But this merely surprised the opposing linemen so much the more when he hit them. Against L. S. U.’s hundred-and-ninety-pound line his bucks gained as much as half- back end runs, often going for fifteen and twenty yards. Fendley’s specialty was being knocked crazy in a game. However, he never had his football sense spilled out of him and the rest didn’t matter."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        867.9054845246358,
+        1899.36,
+        900.2817743233865,
+        1931.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        271.8696916030534,
+        2023.1999999999998,
+        1500.2183250520472,
+        2238.72
+      ],
+      "text": "CLYCE: \"Pep\" didn’t have too much himself but he could get all there was out of his men, and for that reason was picked by some for all-state quarter. He was also a good broken-field runner and pulled out of some tight places with his quarter-back runs. Pep will be missed a great deal next year."
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.0852><x_0.8291><y_0.3625><class_Picture>\n\n<x_0.2041><y_0.4055>FULWIER: \"Pig\" came to us from Abilene, where he had played for several years. He had played fullback but his fighting was needed on the line. He has now played three years at guard and is one of the brightest spots in our line. He weighs only about a hundred and sixty pounds but his opponents will admit that he was the toughest hundred and sixty pounds in Texas football. We will probably have him back again for another year.<x_0.8359><y_0.5328><class_Text>\n\n<x_0.5117><y_0.5727><x_0.5293><y_0.5859><class_Picture>\n\n<x_0.2051><y_0.6242>FENDLEY: Fendley was one of the three-year veterans of the team. He only weighed a hundred and sixty pounds But this merely surprised the opposing linemen so much the more when he hit them. Against L. S. U.’s hundred-and-ninety-pound line his bucks gained as much as half- back end runs, often going for fifteen and twenty yards. Fendley’s specialty was being knocked crazy in a game. However, he never had his football sense spilled out of him and the rest didn’t matter.<x_0.8369><y_0.7523><class_Text>\n\n<x_0.5117><y_0.7914><x_0.5283><y_0.8047><class_Picture>\n\n<x_0.2061><y_0.843>CLYCE: \"Pep\" didn’t have too much himself but he could get all there was out of his men, and for that reason was picked by some for all-state quarter. He was also a good broken-field runner and pulled out of some tight places with his quarter-back runs. Pep will be missed a great deal next year.<x_0.8359><y_0.9328><class_Text>",
+  "elapsed_sec": 1.434344619512558,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 124,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

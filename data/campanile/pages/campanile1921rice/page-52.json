@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        159.4798521994135,
+        354.48,
+        1332.8176117302053,
+        937.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        180.35219472140764,
+        1001.2800000000001,
+        506.1167929618769,
+        1021.9200000000001
+      ],
+      "text": "**CLARENCE LEON CARSON**"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        243.16429090909085,
+        1042.56,
+        441.3540105571848,
+        1063.2
+      ],
+      "text": "**Texarkana, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        167.0875284457478,
+        1081.9199999999998,
+        517.6258416422288,
+        1162.56
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society, Secretary '19: Glee Club '20: Masonic Club."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        542.3995565982405,
+        1198.08,
+        957.7006521994134,
+        1218.72
+      ],
+      "text": "# MARGARET BEATRICE COGHLAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        666.0730627565982,
+        1239.36,
+        841.4397536656892,
+        1260.0
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        576.5365653958944,
+        1280.6399999999999,
+        930.9762510263929,
+        1301.28
+      ],
+      "text": "Candidate for B. A degree;"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        999.4453372434019,
+        1312.5600000000002,
+        1296.7299167155427,
+        1333.2
+      ],
+      "text": "DICK KENDALL CASON"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1037.6787870967742,
+        1353.8400000000001,
+        1262.3978392961876,
+        1374.48
+      ],
+      "text": "Nacogdoches, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        972.9160046920821,
+        1393.2,
+        1325.2099354838708,
+        1514.8799999999999
+      ],
+      "text": "Candidate for B. s. degree; Engineering Society Treasurer '20: President '21: Y M.C.A.; Congessional Club; Business Club; Representative at large, Students’ Council '21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        174.69520469208211,
+        1590.0,
+        1331.0619941348973,
+        2019.3600000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1477><x_0.7734><y_0.3906><class_Picture>\n\n<x_0.1826><y_0.4172>**CLARENCE LEON CARSON**<x_0.3496><y_0.4258><class_Section-header>\n\n<x_0.2148><y_0.4344>**Texarkana, Texas**<x_0.3164><y_0.443><class_Section-header>\n\n<x_0.1758><y_0.4508>Candidate for B. S. degree; Engineering Society, Secretary '19: Glee Club '20: Masonic Club.<x_0.3555><y_0.4844><class_Text>\n\n<x_0.3682><y_0.4992># MARGARET BEATRICE COGHLAN<x_0.5811><y_0.5078><class_Section-header>\n\n<x_0.4316><y_0.5164>Houston, Texas<x_0.5215><y_0.525><class_Section-header>\n\n<x_0.3857><y_0.5336>Candidate for B. A degree;<x_0.5674><y_0.5422><class_Text>\n\n<x_0.6025><y_0.5469>DICK KENDALL CASON<x_0.7549><y_0.5555><class_Section-header>\n\n<x_0.6221><y_0.5641>Nacogdoches, Texas<x_0.7373><y_0.5727><class_Section-header>\n\n<x_0.5889><y_0.5805>Candidate for B. s. degree; Engineering Society Treasurer '20: President '21: Y M.C.A.; Congessional Club; Business Club; Representative at large, Students’ Council '21.<x_0.7695><y_0.6312><class_Text>\n\n<x_0.1797><y_0.6625><x_0.7725><y_0.8414><class_Picture>",
+  "elapsed_sec": 1.1912886798381805,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 52,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

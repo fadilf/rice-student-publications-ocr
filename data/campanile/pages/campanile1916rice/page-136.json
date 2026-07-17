@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1916rice",
+  "page": 136,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1689,
+        2400
+      ],
+      "text": "THE CAMPANILE\n\nTHE BASKET BALL TEAM OF 1916\n\nTOP: ARBUCKLE (DIRECTOR OF ATHLETICS), KALB, KINGSLAND, BROWN, CUMMINGS (COACH)\nBOTTOM: DELLA VALLE, TOMFOHRDE (CAPTAIN), DARLING\n"
+    }
+  ],
+  "raw_text": "THE CAMPANILE\n\nTHE BASKET BALL TEAM OF 1916\n\nTOP: ARBUCKLE (DIRECTOR OF ATHLETICS), KALB, KINGSLAND, BROWN, CUMMINGS (COACH)\nBOTTOM: DELLA VALLE, TOMFOHRDE (CAPTAIN), DARLING\n",
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.75",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

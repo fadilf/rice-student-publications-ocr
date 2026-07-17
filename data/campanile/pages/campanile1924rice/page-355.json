@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.12169351389872,
+        230.64000000000001,
+        1446.04668852459,
+        1036.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.0686072701355,
+        1125.12,
+        1154.5644133998574,
+        1501.92
+      ],
+      "text": "Among the many things for which this great jewelry store is famous, by no means the least in importance is the creation of the official ring of the RICE GRADUATE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        676.3695965787598,
+        1531.9199999999998,
+        752.6544490377761,
+        1659.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        380.9852829650748,
+        1728.72,
+        1055.4526357804705,
+        1895.52
+      ],
+      "text": "Jewels, Platinum, and Gold Jewelry Watches, Silver, Crystal, China and Art Wares"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        474.4391047754811,
+        1993.2,
+        958.2918774055595,
+        2191.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1385.174888096935,
+        2326.8,
+        1457.5577020669994,
+        2360.64
+      ],
+      "text": "[37]"
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.0961><x_0.8193><y_0.432><class_Picture>\n\n<x_0.2227><y_0.4688>Among the many things for which this great jewelry store is famous, by no means the least in importance is the creation of the official ring of the RICE GRADUATE<x_0.6699><y_0.6258><class_Text>\n\n<x_0.4248><y_0.6383><x_0.4639><y_0.6914><class_Picture>\n\n<x_0.2734><y_0.7203>Jewels, Platinum, and Gold Jewelry Watches, Silver, Crystal, China and Art Wares<x_0.6191><y_0.7898><class_Text>\n\n<x_0.3213><y_0.8305><x_0.5693><y_0.9133><class_Picture>\n\n<x_0.7881><y_0.9695>[37]<x_0.8252><y_0.9836><class_Page-footer>",
+  "elapsed_sec": 2.1357250809669495,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 355,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

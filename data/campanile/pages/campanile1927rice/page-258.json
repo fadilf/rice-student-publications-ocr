@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        292.46211541072637,
+        301.92,
+        1464.1939801765104,
+        720.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        843.2112086897488,
+        821.28,
+        919.2976934147996,
+        847.44
+      ],
+      "text": "_Texas_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.70627345553294,
+        879.36,
+        1469.8516931432453,
+        993.84
+      ],
+      "text": "Rice lost the only game of the season played against the Texas University nine. A regular two-game series was scheduled against the Longhorns, but the game that was to have been played in Houston was cancelled on account of rain."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.46211541072637,
+        999.36,
+        1471.8026286490156,
+        1151.28
+      ],
+      "text": "Playing the Longhorns at Austin, the Owls suffered the worst defeat of the year. It was one of those games in which the whole team suffers a letdown in all departments of play. The Rice pitchers, Wood and Ables, seemed to have lost all their cunning, while the Texas players enjoyed a big day at bat making fourteen hits."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        294.4130509164969,
+        1156.8,
+        1471.8026286490156,
+        1230.0
+      ],
+      "text": "If the Rice boxmen were ineffective, Cox of Texas was just the opposite. The Owls could hit safely only four times, but Wood got his third home run in the last two games."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        296.3639864222675,
+        1524.48,
+        1466.144915682281,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        723.0335815342838,
+        2081.2799999999997,
+        1045.1330335369994,
+        2098.08
+      ],
+      "text": "DA CAMARA SCORES FOR RICE"
+    }
+  ],
+  "raw_text": "<x_0.207><y_0.1258><x_0.8076><y_0.3><class_Picture>\n\n<x_0.4893><y_0.3422>_Texas_<x_0.5283><y_0.3531><class_Section-header>\n\n<x_0.2061><y_0.3664>Rice lost the only game of the season played against the Texas University nine. A regular two-game series was scheduled against the Longhorns, but the game that was to have been played in Houston was cancelled on account of rain.<x_0.8105><y_0.4141><class_Text>\n\n<x_0.207><y_0.4164>Playing the Longhorns at Austin, the Owls suffered the worst defeat of the year. It was one of those games in which the whole team suffers a letdown in all departments of play. The Rice pitchers, Wood and Ables, seemed to have lost all their cunning, while the Texas players enjoyed a big day at bat making fourteen hits.<x_0.8115><y_0.4797><class_Text>\n\n<x_0.208><y_0.482>If the Rice boxmen were ineffective, Cox of Texas was just the opposite. The Owls could hit safely only four times, but Wood got his third home run in the last two games.<x_0.8115><y_0.5125><class_Text>\n\n<x_0.209><y_0.6352><x_0.8086><y_0.8594><class_Picture>\n\n<x_0.4277><y_0.8672>DA CAMARA SCORES FOR RICE<x_0.5928><y_0.8742><class_Caption>",
+  "elapsed_sec": 1.1902114152908325,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

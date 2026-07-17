@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        236.21965502494652,
+        249.36,
+        1425.1707826086954,
+        350.64000000000004
+      ],
+      "text": "Lophomores 9"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.00170491803277,
+        373.2,
+        1015.4567412687101,
+        2073.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1074.5726243763365,
+        566.16,
+        1415.6107883107627,
+        628.0799999999999
+      ],
+      "text": "Hanrick, Ripley Edward Waco, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1133.688507483963,
+        667.44,
+        1358.4459244476122,
+        727.4399999999999
+      ],
+      "text": "Harris, ALTON B. Palestine, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1106.9595438346398,
+        798.7199999999999,
+        1387.1259073414112,
+        860.64
+      ],
+      "text": "Harless, Charles M. Gulfport, Mississippi"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1127.8354497505345,
+        978.72,
+        1369.9569379900215,
+        1038.72
+      ],
+      "text": "Harris, Elizabeth Cuero, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1101.3015880256594,
+        1078.08,
+        1398.4418189593728,
+        1138.08
+      ],
+      "text": "Harrison, Beatrice Y. Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1072.6216051318604,
+        1211.2800000000002,
+        1428.8777191732001,
+        1271.28
+      ],
+      "text": "Harris, William Randolph Henderson, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1108.910563079116,
+        1389.36,
+        1396.4907997148969,
+        1449.36
+      ],
+      "text": "Haynes, Laura Ellen Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1105.0085245901637,
+        1486.8000000000002,
+        1402.343857448325,
+        1548.72
+      ],
+      "text": "Helmle, Edward Carl Dallas, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1097.3995495367071,
+        1621.9199999999998,
+        1411.903851746258,
+        1681.9199999999998
+      ],
+      "text": "Haynes, Robert Briley Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1105.0085245901637,
+        1798.08,
+        1406.0507940128296,
+        1860.0
+      ],
+      "text": "Hertzberg, Edward T. San Antonio, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1110.8615823235923,
+        1899.36,
+        1404.2948766928012,
+        1961.2800000000002
+      ],
+      "text": "heyck, Joseph Giraud Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1039>Lophomores 9<x_0.8086><y_0.1461><class_Title>\n\n<x_0.1914><y_0.1555><x_0.5986><y_0.8641><class_Picture>\n\n<x_0.6289><y_0.2359>Hanrick, Ripley Edward Waco, Texas<x_0.8037><y_0.2617><class_List-item>\n\n<x_0.6592><y_0.2781>Harris, ALTON B. Palestine, Texas<x_0.7744><y_0.3031><class_List-item>\n\n<x_0.6455><y_0.3328>Harless, Charles M. Gulfport, Mississippi<x_0.7891><y_0.3586><class_List-item>\n\n<x_0.6562><y_0.4078>Harris, Elizabeth Cuero, Texas<x_0.7803><y_0.4328><class_List-item>\n\n<x_0.6426><y_0.4492>Harrison, Beatrice Y. Houston, Texas<x_0.7949><y_0.4742><class_List-item>\n\n<x_0.6279><y_0.5047>Harris, William Randolph Henderson, Texas<x_0.8105><y_0.5297><class_List-item>\n\n<x_0.6465><y_0.5789>Haynes, Laura Ellen Houston, Texas<x_0.7939><y_0.6039><class_List-item>\n\n<x_0.6445><y_0.6195>Helmle, Edward Carl Dallas, Texas<x_0.7969><y_0.6453><class_List-item>\n\n<x_0.6406><y_0.6758>Haynes, Robert Briley Houston, Texas<x_0.8018><y_0.7008><class_List-item>\n\n<x_0.6445><y_0.7492>Hertzberg, Edward T. San Antonio, Texas<x_0.7988><y_0.775><class_List-item>\n\n<x_0.6475><y_0.7914>heyck, Joseph Giraud Houston, Texas<x_0.7979><y_0.8172><class_List-item>",
+  "elapsed_sec": 1.4155532717704773,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 100,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

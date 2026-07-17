@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        298.3451668508287,
+        226.8,
+        1456.8277127071822,
+        1001.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        244.87974364640883,
+        1059.3600000000001,
+        938.5643403314918,
+        1128.72
+      ],
+      "text": "L. LECHENGER,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        357.2742099447514,
+        1138.08,
+        721.3854497237569,
+        1168.0800000000002
+      ],
+      "text": "415 MAIN STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        976.6145502762431,
+        1055.52,
+        1512.049299447514,
+        1173.84
+      ],
+      "text": "THE SOUTH'S MOST WON- DERFUL JEWELRY STORE HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.9065016574586,
+        1364.8799999999999,
+        1433.9975867403314,
+        2015.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        361.1767955801105,
+        2040.0,
+        1357.702037569061,
+        2056.8
+      ],
+      "text": "EAGLE’S PILE IS SLOW BUT HE IS ACUSED OF BEING A GOOD MOTH SHARK."
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.0945><x_0.8115><y_0.4172><class_Picture>\n\n<x_0.1904><y_0.4414>L. LECHENGER,<x_0.5459><y_0.4703><class_Title>\n\n<x_0.248><y_0.4742>415 MAIN STREET<x_0.4346><y_0.4867><class_Text>\n\n<x_0.5654><y_0.4398>THE SOUTH'S MOST WON- DERFUL JEWELRY STORE HOUSTON, TEXAS<x_0.8398><y_0.4891><class_Text>\n\n<x_0.2227><y_0.5687><x_0.7998><y_0.8398><class_Picture>\n\n<x_0.25><y_0.85>EAGLE’S PILE IS SLOW BUT HE IS ACUSED OF BEING A GOOD MOTH SHARK.<x_0.7607><y_0.857><class_Page-footer>",
+  "elapsed_sec": 1.2495824694633484,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

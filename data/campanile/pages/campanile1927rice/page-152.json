@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        321.1408673455533,
+        279.36,
+        1490.921796605567,
+        826.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        323.09180285132385,
+        909.36,
+        866.037154107264,
+        1383.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        321.1408673455533,
+        1470.0,
+        1487.0199255940256,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1083.1762758995246,
+        1038.72,
+        1471.8026286490156,
+        1276.8000000000002
+      ],
+      "text": "\"In the spring a young man's fancy\" tritely but annually turns to Tug-o-War, or Golf, or classcutting in the sunshine."
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.1164><x_0.8213><y_0.3445><class_Picture>\n\n<x_0.2227><y_0.3789><x_0.501><y_0.5766><class_Picture>\n\n<x_0.2217><y_0.6125><x_0.8193><y_0.8539><class_Picture>\n\n<x_0.6123><y_0.4328>\"In the spring a young man's fancy\" tritely but annually turns to Tug-o-War, or Golf, or classcutting in the sunshine.<x_0.8115><y_0.532><class_Text>",
+  "elapsed_sec": 0.788967102766037,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 152,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        360.1889528089887,
+        731.2800000000001,
+        1318.1724494382022,
+        806.16
+      ],
+      "text": "Candidates for Advanced Degrees"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        400.16994157303367,
+        892.5600000000001,
+        1276.436197752809,
+        926.1600000000001
+      ],
+      "text": "BARNES, BENTLEY TIFFANY..... Indiana, Pennsylvania"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        653.5128898876403,
+        950.64,
+        1017.4374022471911,
+        984.48
+      ],
+      "text": "B.A., Park College, 1917"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        398.41467865168534,
+        1048.08,
+        1278.1914606741573,
+        1081.9199999999998
+      ],
+      "text": "JOHNSON, GAYLORD..... Houston, Texas"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        722.1631730337078,
+        1108.08,
+        960.2938426966292,
+        1140.0
+      ],
+      "text": "B.A., Rice, 1921"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        402.12023370786517,
+        1205.52,
+        1278.1914606741573,
+        1237.4399999999998
+      ],
+      "text": "MARIA, ALFRED JOSEPH..... Norfolk, Virginia"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        468.82022471910113,
+        1265.52,
+        1213.4417617977529,
+        1297.4399999999998
+      ],
+      "text": "B.S., Massachusetts Institute of Technology, 1922"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        402.12023370786517,
+        1363.1999999999998,
+        1280.141752808989,
+        1395.1200000000001
+      ],
+      "text": "MICHAL, ARISTOTLE..... Springfield, Massachusetts"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        655.463182022472,
+        1421.28,
+        1032.6496808988763,
+        1453.2
+      ],
+      "text": "B.A., Clark College, 1920"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        621.1380404494381,
+        1479.36,
+        1053.517806741573,
+        1511.2800000000002
+      ],
+      "text": "M.A., Clark University, 1923"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        402.12023370786517,
+        1576.8000000000002,
+        1278.1914606741573,
+        1608.72
+      ],
+      "text": "UNDERWOOD, PATRICK HENRY..... Galveston, Texas"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        724.1134651685394,
+        1636.8000000000002,
+        962.0491056179775,
+        1668.72
+      ],
+      "text": "B.A., Rica, 1915"
+    }
+  ],
+  "raw_text": "<x_0.2568><y_0.3047>Candidates for Advanced Degrees<x_0.748><y_0.3359><class_Title>\n\n<x_0.2773><y_0.3719>BARNES, BENTLEY TIFFANY..... Indiana, Pennsylvania<x_0.7266><y_0.3859><class_Bibliography>\n\n<x_0.4072><y_0.3961>B.A., Park College, 1917<x_0.5938><y_0.4102><class_Bibliography>\n\n<x_0.2764><y_0.4367>JOHNSON, GAYLORD..... Houston, Texas<x_0.7275><y_0.4508><class_Bibliography>\n\n<x_0.4424><y_0.4617>B.A., Rice, 1921<x_0.5645><y_0.475><class_Bibliography>\n\n<x_0.2783><y_0.5023>MARIA, ALFRED JOSEPH..... Norfolk, Virginia<x_0.7275><y_0.5156><class_Bibliography>\n\n<x_0.3125><y_0.5273>B.S., Massachusetts Institute of Technology, 1922<x_0.6943><y_0.5406><class_Bibliography>\n\n<x_0.2783><y_0.568>MICHAL, ARISTOTLE..... Springfield, Massachusetts<x_0.7285><y_0.5813><class_Bibliography>\n\n<x_0.4082><y_0.5922>B.A., Clark College, 1920<x_0.6016><y_0.6055><class_Bibliography>\n\n<x_0.3906><y_0.6164>M.A., Clark University, 1923<x_0.6123><y_0.6297><class_Bibliography>\n\n<x_0.2783><y_0.657>UNDERWOOD, PATRICK HENRY..... Galveston, Texas<x_0.7275><y_0.6703><class_Bibliography>\n\n<x_0.4434><y_0.682>B.A., Rica, 1915<x_0.5654><y_0.6953><class_Bibliography>",
+  "elapsed_sec": 1.966127723455429,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.70",
+  "page": 38,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

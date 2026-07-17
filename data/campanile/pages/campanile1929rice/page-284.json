@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.9736729297147,
+        264.48,
+        1595.654897703549,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        561.1413500347948,
+        841.92,
+        683.089853862213,
+        864.48
+      ],
+      "text": "HERTING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        968.9371468336813,
+        843.84,
+        1043.0818371607515,
+        862.56
+      ],
+      "text": "HYDE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1311.7587807933194,
+        845.52,
+        1489.1206847599167,
+        860.64
+      ],
+      "text": "BLACKSTONE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        753.5273096729297,
+        909.36,
+        1298.4907835768963,
+        941.28
+      ],
+      "text": "THE TRINITY GAME (continued)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.72973138482956,
+        948.7199999999999,
+        1601.508425887265,
+        1179.36
+      ],
+      "text": "This running attack was enhanced by the first show of a Rice passing attack for the 1928 season, and with Allnoch and Ables doing some accurate passing, the Rice receivers had little difficulty in catching several long ones for very helpful gains. The 20 to 6 victory of the Owls over the Trinity team somewhat compensated the Rice supporters for the miserable showing in the Saint Edwards game and enthusiasm ran high for a victory over S.M.U. in Dallas the following week."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        860.2566402226862,
+        1213.1999999999998,
+        1170.8838691718859,
+        1237.4399999999998
+      ],
+      "text": "THE S.M.U . GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.72973138482956,
+        1252.5600000000002,
+        1599.5572498260265,
+        1514.8799999999999
+      ],
+      "text": "The Mustangs not only told the world through their coach and the newspapers that they considered Rice a set-up, but they proved it by defeating the Owls very impressively 53 to 13 at Dallas on October 20. The Rice team, resentful of the very uncomplimentary remarks made about them by the S.M.U, coach, went on the field to tackle the Mustangs an angry and fiercely-determined squad, but this determination and resoluteness was soon dampened by effortless scoring by the Ponies. Remember once when Rice defeated the S.M. U. team 146 to 3?"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        418.12014474599863,
+        1554.48,
+        1603.2644843423798,
+        2079.3599999999997
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        774.4048935281837,
+        2118.7200000000003,
+        1235.6629144050105,
+        2150.64
+      ],
+      "text": "Stoppel gains around Texas’ end"
+    }
+  ],
+  "raw_text": "<x_0.2852><y_0.1102><x_0.8857><y_0.3352><class_Picture>\n\n<x_0.3555><y_0.3508>HERTING<x_0.418><y_0.3602><class_Caption>\n\n<x_0.5645><y_0.3516>HYDE<x_0.6025><y_0.3594><class_Caption>\n\n<x_0.7402><y_0.3523>BLACKSTONE<x_0.8311><y_0.3586><class_Caption>\n\n<x_0.4541><y_0.3789>THE TRINITY GAME (continued)<x_0.7334><y_0.3922><class_Section-header>\n\n<x_0.2861><y_0.3953>This running attack was enhanced by the first show of a Rice passing attack for the 1928 season, and with Allnoch and Ables doing some accurate passing, the Rice receivers had little difficulty in catching several long ones for very helpful gains. The 20 to 6 victory of the Owls over the Trinity team somewhat compensated the Rice supporters for the miserable showing in the Saint Edwards game and enthusiasm ran high for a victory over S.M.U. in Dallas the following week.<x_0.8887><y_0.4914><class_Text>\n\n<x_0.5088><y_0.5055>THE S.M.U . GAME<x_0.668><y_0.5156><class_Section-header>\n\n<x_0.2861><y_0.5219>The Mustangs not only told the world through their coach and the newspapers that they considered Rice a set-up, but they proved it by defeating the Owls very impressively 53 to 13 at Dallas on October 20. The Rice team, resentful of the very uncomplimentary remarks made about them by the S.M.U, coach, went on the field to tackle the Mustangs an angry and fiercely-determined squad, but this determination and resoluteness was soon dampened by effortless scoring by the Ponies. Remember once when Rice defeated the S.M. U. team 146 to 3?<x_0.8877><y_0.6312><class_Text>\n\n<x_0.2822><y_0.6477><x_0.8896><y_0.8664><class_Picture>\n\n<x_0.4648><y_0.8828>Stoppel gains around Texas’ end<x_0.7012><y_0.8961><class_Caption>",
+  "elapsed_sec": 1.7037435173988342,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 284,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

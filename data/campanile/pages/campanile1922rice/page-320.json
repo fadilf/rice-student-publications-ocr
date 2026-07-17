@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        909.2276043956043,
+        247.44,
+        1457.7015091575092,
+        588.72
+      ],
+      "text": "Matching\nYour Tastes\nWith Ours"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1217.7929377289377,
+        639.36,
+        1267.335032967033,
+        676.8
+      ],
+      "text": "IN"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1071.1171282051282,
+        718.08,
+        1421.6176996336997,
+        926.1600000000001
+      ],
+      "text": "-Clothes\nthat everyone\nwill admire"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        912.9335091575092,
+        1036.8,
+        1375.7815091575092,
+        1111.92
+      ],
+      "text": "Green & Bridges\nLUTHING FURNISHINGS & HATE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        151.07750915750918,
+        1190.6399999999999,
+        1522.4573186813186,
+        2150.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        589.1544615384615,
+        2161.92,
+        1095.8881758241757,
+        2195.52
+      ],
+      "text": "BRAZOS GREENHOUSES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        558.727032967033,
+        2206.8,
+        1122.4146520146521,
+        2233.2
+      ],
+      "text": "Corner Main Street and McGowen Avenue"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.22646153846154,
+        2250.0,
+        537.6618901098902,
+        2280.0
+      ],
+      "text": "Phone Hadley 2634, 391"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        644.3529377289377,
+        2248.08,
+        1017.6740805860805,
+        2276.16
+      ],
+      "text": "EVERYTHING IN FLOWERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1118.7087472527471,
+        2244.48,
+        1474.8656996336995,
+        2274.48
+      ],
+      "text": "Night Phone Preston 8955"
+    }
+  ],
+  "raw_text": "<x_0.5557><y_0.1031>Matching\nYour Tastes\nWith Ours<x_0.8369><y_0.2453><class_Title>\n\n<x_0.7139><y_0.2664>IN<x_0.7393><y_0.282><class_Caption>\n\n<x_0.6387><y_0.2992>-Clothes\nthat everyone\nwill admire<x_0.8184><y_0.3859><class_List-item>\n\n<x_0.5576><y_0.432>Green & Bridges\nLUTHING FURNISHINGS & HATE<x_0.7949><y_0.4633><class_Caption>\n\n<x_0.167><y_0.4961><x_0.8701><y_0.8961><class_Picture>\n\n<x_0.3916><y_0.9008>BRAZOS GREENHOUSES<x_0.6514><y_0.9148><class_Caption>\n\n<x_0.376><y_0.9195>Corner Main Street and McGowen Avenue<x_0.665><y_0.9305><class_Caption>\n\n<x_0.1963><y_0.9375>Phone Hadley 2634, 391<x_0.3652><y_0.95><class_Caption>\n\n<x_0.4199><y_0.9367>EVERYTHING IN FLOWERS<x_0.6113><y_0.9484><class_Caption>\n\n<x_0.6631><y_0.9352>Night Phone Preston 8955<x_0.8457><y_0.9477><class_Caption>",
+  "elapsed_sec": 1.9810472130775452,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 320,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

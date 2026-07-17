@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        301.3212109627547,
+        504.48,
+        596.4308508784259,
+        579.36
+      ],
+      "text": "**JACK ALBERTUS TRIGG**\nAcademic\nNacogdoches, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        977.3621970484893,
+        506.16,
+        1308.946062122277,
+        581.28
+      ],
+      "text": "**JAMES MUELLER VANSTON**\nEngineering\nTexarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        367.8330333099086,
+        967.44,
+        725.9436075895994,
+        1021.9200000000001
+      ],
+      "text": "**JOHN WILLIAM WATRIP, Jr.**\nAcademic\nMart, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        950.8354878425862,
+        969.3599999999999,
+        1141.2036362614194,
+        1023.8399999999999
+      ],
+      "text": "**ZULEIKA WARE**\nAcademic\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.0271482782853,
+        1411.92,
+        602.2823308503163,
+        1483.2
+      ],
+      "text": "# HUGH CLAYTON WELSHI\nAcademic\nHaskell, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        642.267443991567,
+        1413.84,
+        916.5068053408294,
+        1485.1200000000001
+      ],
+      "text": "# NORRIE AUSTIN WEST\nAcademic\nLufkin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1017.5423595221364,
+        1410.0,
+        1276.5678729444835,
+        1481.28
+      ],
+      "text": "# MARY CLARKE WIER\nAcademic\nHoonston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.4855522136332,
+        1854.48,
+        590.7744202389318,
+        1927.44
+      ],
+      "text": "# FREDDIE SYBIL WOLF\nAcademic\nHoston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        657.4812919184822,
+        1856.1599999999999,
+        958.4424118060435,
+        1925.52
+      ],
+      "text": "# CAD CARTER WORTHAM\nAcademic\nHooston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        684.2030504567814,
+        1931.28,
+        912.6058186929024,
+        1953.8400000000001
+      ],
+      "text": "_(Secrelary, Third Term)_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1021.248296837667,
+        1852.5600000000002,
+        1274.61737962052,
+        1929.36
+      ],
+      "text": "# IIENRY FORD ZAMA\nEngineering\nHazlehurst, Mississippi"
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.2102>**JACK ALBERTUS TRIGG**\nAcademic\nNacogdoches, Texas<x_0.3779><y_0.2414><class_Text>\n\n<x_0.5732><y_0.2109>**JAMES MUELLER VANSTON**\nEngineering\nTexarkana, Texas<x_0.7432><y_0.2422><class_Text>\n\n<x_0.2607><y_0.4031>**JOHN WILLIAM WATRIP, Jr.**\nAcademic\nMart, Texas<x_0.4443><y_0.4258><class_Text>\n\n<x_0.5596><y_0.4039>**ZULEIKA WARE**\nAcademic\nHouston, Texas<x_0.6572><y_0.4266><class_Text>\n\n<x_0.2285><y_0.5883># HUGH CLAYTON WELSHI\nAcademic\nHaskell, Texas<x_0.3809><y_0.618><class_Text>\n\n<x_0.4014><y_0.5891># NORRIE AUSTIN WEST\nAcademic\nLufkin, Texas<x_0.542><y_0.6188><class_Text>\n\n<x_0.5938><y_0.5875># MARY CLARKE WIER\nAcademic\nHoonston, Texas<x_0.7266><y_0.6172><class_Text>\n\n<x_0.2354><y_0.7727># FREDDIE SYBIL WOLF\nAcademic\nHoston, Texas<x_0.375><y_0.8031><class_Text>\n\n<x_0.4092><y_0.7734># CAD CARTER WORTHAM\nAcademic\nHooston, Texas<x_0.5635><y_0.8023><class_Text>\n\n<x_0.4229><y_0.8047>_(Secrelary, Third Term)_<x_0.54><y_0.8141><class_Caption>\n\n<x_0.5957><y_0.7719># IIENRY FORD ZAMA\nEngineering\nHazlehurst, Mississippi<x_0.7256><y_0.8039><class_Text>",
+  "elapsed_sec": 1.4088033139705658,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 102,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

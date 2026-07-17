@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        49.11417263157893,
+        76.8,
+        1536.448752280702,
+        243.84
+      ],
+      "text": "THE CAMPANLEEN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        538.587070877193,
+        330.0,
+        1045.0257628070176,
+        376.8
+      ],
+      "text": "THE THRESHIER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        41.508816842105254,
+        427.44,
+        1546.0041992982453,
+        1618.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        368.92913403508766,
+        1648.08,
+        1210.7835171929826,
+        1696.8
+      ],
+      "text": "STANDING: MARKHAM, TOMFOHRDE, McKENZIE, BROOKS SITTING: ROWE, MILLS, SULLIVAN, STANDISH, ROBINSON, WOOTEN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        184.25549473684208,
+        1753.2,
+        1395.457156491228,
+        1814.8799999999999
+      ],
+      "text": "_Editor-in-Chief,_ William M. Standish _Managing Editor,_ Eugene Willis _Associate Editor,_ Ruth Sullivan"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        633.7515228070176,
+        1874.88,
+        953.5664842105263,
+        1906.8
+      ],
+      "text": "Assistant Editors"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        140.57345122807018,
+        1918.0800000000002,
+        1444.9894736842105,
+        1951.92
+      ],
+      "text": "C. H. Wooten, A. Tomfohrde, S. Raymond Brooks, Ruth Robinson, Elsbeth Rowe"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        186.20558596491233,
+        2000.64,
+        708.0499985964913,
+        2034.48
+      ],
+      "text": "_Circulation Manager,_ J. E. Niland"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        900.3289936842106,
+        2002.5600000000002,
+        1460.200185263158,
+        2036.16
+      ],
+      "text": "_Business Manager,_ J. P. Markham,<sup>\\*</sup>Jr."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        56.71952842105261,
+        2075.52,
+        1540.1539256140352,
+        2285.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0967><y_0.032>THE CAMPANLEEN<x_0.8594><y_0.1016><class_Title>\n\n<x_0.3477><y_0.1375>THE THRESHIER<x_0.6074><y_0.157><class_Caption>\n\n<x_0.0928><y_0.1781><x_0.8643><y_0.6742><class_Picture>\n\n<x_0.2607><y_0.6867>STANDING: MARKHAM, TOMFOHRDE, McKENZIE, BROOKS SITTING: ROWE, MILLS, SULLIVAN, STANDISH, ROBINSON, WOOTEN<x_0.6924><y_0.707><class_Caption>\n\n<x_0.166><y_0.7305>_Editor-in-Chief,_ William M. Standish _Managing Editor,_ Eugene Willis _Associate Editor,_ Ruth Sullivan<x_0.7871><y_0.7562><class_Caption>\n\n<x_0.3965><y_0.7812>Assistant Editors<x_0.5605><y_0.7945><class_Section-header>\n\n<x_0.1436><y_0.7992>C. H. Wooten, A. Tomfohrde, S. Raymond Brooks, Ruth Robinson, Elsbeth Rowe<x_0.8125><y_0.8133><class_Text>\n\n<x_0.167><y_0.8336>_Circulation Manager,_ J. E. Niland<x_0.4346><y_0.8477><class_Caption>\n\n<x_0.5332><y_0.8344>_Business Manager,_ J. P. Markham,<sup>\\*</sup>Jr.<x_0.8203><y_0.8484><class_Caption>\n\n<x_0.1006><y_0.8648><x_0.8613><y_0.9523><class_Picture>",
+  "elapsed_sec": 1.7699195444583893,
+  "image_size": [
+    1670,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1670,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

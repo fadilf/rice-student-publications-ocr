@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 150,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1883,
+        2640
+      ],
+      "text": "Gus and Johnny are to be praised for their splendid work as cheer leaders during the year. Nothing was more rousing than the down-town pep parades or the meetings in the amphitheater, during the football season. Nor was anything more impressive than the huge bonfire on the eve of some especially hard-contested game.\n"
+    }
+  ],
+  "raw_text": "Gus and Johnny are to be praised for their splendid work as cheer leaders during the year. Nothing was more rousing than the down-town pep parades or the meetings in the amphitheater, during the football season. Nor was anything more impressive than the huge bonfire on the eve of some especially hard-contested game.\n",
+  "render_size": [
+    1883,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.79",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        298.4710234522942,
+        283.2,
+        1033.6281625637291,
+        2116.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1132.6891245447925,
+        367.44000000000005,
+        1384.0465654770576,
+        429.36
+      ],
+      "text": "BEALL, GORDON ROY<br> Trinity, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1098.3687912600144,
+        468.72,
+        1420.121915804807,
+        528.72
+      ],
+      "text": "BECKENBACH, CHARLIE G.<br> Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1107.9238840495266,
+        570.0,
+        1406.8617870356882,
+        630.0
+      ],
+      "text": "BECKER, EDWIN MARTIN<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1113.5789389657682,
+        750.0,
+        1402.9617491624178,
+        810.0
+      ],
+      "text": "BEMUS, NORMA LEONE<br> Houston, **Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1102.0738272396213,
+        988.08,
+        1416.4168798252003,
+        1048.08
+      ],
+      "text": "BERLETH, NELSON BAGBY<br> Houston,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1115.5289579024034,
+        1091.28,
+        1399.2567131828114,
+        1149.36
+      ],
+      "text": "BERRY, CLAY JOHNSON<br> Mexia, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1143.999234377276,
+        1192.56,
+        1374.4914726875456,
+        1250.64
+      ],
+      "text": "BERRY, LOUIE Lee<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1109.678901092498,
+        1370.64,
+        1408.8118059723233,
+        1430.6399999999999
+      ],
+      "text": "BINYON, MARY SEMMES<br> Houston,**Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1136.3941605243992,
+        1473.84,
+        1380.1465276037873,
+        1531.9199999999998
+      ],
+      "text": "BOCART, CATHERINE<br> Houston,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1143.999234377276,
+        1574.88,
+        1372.5414537509105,
+        1633.2
+      ],
+      "text": "BSTICK, ALDEANE<br> Houston,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1105.9738651128916,
+        1753.2,
+        1412.51684195193,
+        1813.1999999999998
+      ],
+      "text": "BRISCOE, BARNEY WRAY Rockwall, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1147.8992722505461,
+        1854.48,
+        1366.8863988346686,
+        1914.48
+      ],
+      "text": "BAUER, EDWARD<br> El Campo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1145.949253313911,
+        1955.52,
+        1364.9363798980337,
+        2017.44
+      ],
+      "text": "BAUER, WILLIE<br> El CampO, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.118><x_0.6172><y_0.882><class_Picture>\n\n<x_0.668><y_0.1531>BEALL, GORDON ROY<br> Trinity, Texas<x_0.7969><y_0.1789><class_Text>\n\n<x_0.6504><y_0.1953>BECKENBACH, CHARLIE G.<br> Dallas, Texas<x_0.8154><y_0.2203><class_Text>\n\n<x_0.6553><y_0.2375>BECKER, EDWIN MARTIN<br> Houston, Texas<x_0.8086><y_0.2625><class_Text>\n\n<x_0.6582><y_0.3125>BEMUS, NORMA LEONE<br> Houston, **Texas**<x_0.8066><y_0.3375><class_Text>\n\n<x_0.6523><y_0.4117>BERLETH, NELSON BAGBY<br> Houston,<x_0.8135><y_0.4367><class_Text>\n\n<x_0.6592><y_0.4547>BERRY, CLAY JOHNSON<br> Mexia, Texas<x_0.8047><y_0.4789><class_Text>\n\n<x_0.6738><y_0.4969>BERRY, LOUIE Lee<br> Houston, Texas<x_0.792><y_0.5211><class_Text>\n\n<x_0.6562><y_0.5711>BINYON, MARY SEMMES<br> Houston,**Texas**<x_0.8096><y_0.5961><class_Text>\n\n<x_0.6699><y_0.6141>BOCART, CATHERINE<br> Houston,<x_0.7949><y_0.6383><class_Text>\n\n<x_0.6738><y_0.6562>BSTICK, ALDEANE<br> Houston,Texas<x_0.791><y_0.6805><class_Text>\n\n<x_0.6543><y_0.7305>BRISCOE, BARNEY WRAY Rockwall, Texas<x_0.8115><y_0.7555><class_Text>\n\n<x_0.6758><y_0.7727>BAUER, EDWARD<br> El Campo, Texas<x_0.7881><y_0.7977><class_Text>\n\n<x_0.6748><y_0.8148>BAUER, WILLIE<br> El CampO, Texas<x_0.7871><y_0.8406><class_Text>",
+  "elapsed_sec": 1.0949679911136627,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 98,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

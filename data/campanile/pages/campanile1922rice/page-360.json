@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        408.15027106227114,
+        573.84,
+        1223.4493186813188,
+        635.52
+      ],
+      "text": "THE DEVINNE PRESS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        573.9407472527472,
+        708.72,
+        1063.5102710622712,
+        840.0
+      ],
+      "text": "Producers of Fine Printing"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        602.4176996336996,
+        914.88,
+        1034.838271062271,
+        1385.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        665.4180805860806,
+        1449.36,
+        954.8687472527472,
+        1483.2
+      ],
+      "text": "\"The Open Door\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        410.1007472527473,
+        1633.2,
+        1221.4988424908427,
+        1751.28
+      ],
+      "text": "393-399 LAFAYETTE STREET NEW YORK"
+    }
+  ],
+  "raw_text": "<x_0.2988><y_0.2391>THE DEVINNE PRESS<x_0.7168><y_0.2648><class_Title>\n\n<x_0.3838><y_0.2953>Producers of Fine Printing<x_0.6348><y_0.35><class_Section-header>\n\n<x_0.3984><y_0.3812><x_0.6201><y_0.5773><class_Picture>\n\n<x_0.4307><y_0.6039>\"The Open Door\"<x_0.5791><y_0.618><class_Caption>\n\n<x_0.2998><y_0.6805>393-399 LAFAYETTE STREET NEW YORK<x_0.7158><y_0.7297><class_Text>",
+  "elapsed_sec": 1.5517427027225494,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 360,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

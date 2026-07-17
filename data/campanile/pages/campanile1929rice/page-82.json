@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        346.11418132242676,
+        268.08,
+        734.7483571915475,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        832.1019986366734,
+        303.84,
+        1237.9047525562373,
+        373.2
+      ],
+      "text": "MARGARET MATILDA SCOTT _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        833.857875937287,
+        420.0,
+        1542.647012951602,
+        494.88
+      ],
+      "text": "Candidate for B.A. Degree; Writing Club '25-<br> '26; Tennis Club '27-'28-'29; Glee Club '28-'39."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        835.8088507157464,
+        639.36,
+        1232.051828220859,
+        708.72
+      ],
+      "text": "BONNER GARDNER SEWELL _Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        833.857875937287,
+        757.4399999999999,
+        1369.2053551465578,
+        794.88
+      ],
+      "text": "Candidate for B. A. Degree; P.A.L.S."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        835.8088507157464,
+        997.44,
+        1032.0769134287661,
+        1064.8799999999999
+      ],
+      "text": "MARY SHAW _Galveston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        835.8088507157464,
+        1113.84,
+        1546.5489625085208,
+        1186.8
+      ],
+      "text": "Candidate for B. .A. Degree; Rice Galveston Club '26; Y. W.C.A.; French Club '29."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        837.759825494206,
+        1351.92,
+        1180.7411915473756,
+        1426.8000000000002
+      ],
+      "text": "WILLARD HENRY SHAW _Kirbyville_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        837.759825494206,
+        1470.0,
+        1342.672098159509,
+        1505.52
+      ],
+      "text": "Candidate for B. S. Degree in E.E."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        837.759825494206,
+        1648.08,
+        1125.3335078391276,
+        1717.44
+      ],
+      "text": "EDWIN JOE SHIMEK _Weimar_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        839.7108002726653,
+        1745.52,
+        1548.3048398091341,
+        2051.28
+      ],
+      "text": "Candidate for B.S. Degree in E. E.; President Senior Class; Student Council '28: Junior Engineering Scholar '28; A.I.E.E., Engineering Society; Chairman Rally Club Dance '28; Sophomore Ball Committee '27; Assistant in Mathematics '26-'28; Phi Beta Kappa; Dance Committee '28-\"29; Rally Club '28~'29; Managing Editor Senior Thresher '29."
+    }
+  ],
+  "raw_text": "<x_0.2363><y_0.1117><x_0.4355><y_0.8578><class_Picture>\n\n<x_0.4854><y_0.1266>MARGARET MATILDA SCOTT _Houston_<x_0.6934><y_0.1555><class_Section-header>\n\n<x_0.4863><y_0.175>Candidate for B.A. Degree; Writing Club '25-<br> '26; Tennis Club '27-'28-'29; Glee Club '28-'39.<x_0.8496><y_0.2062><class_Text>\n\n<x_0.4873><y_0.2664>BONNER GARDNER SEWELL _Houston_<x_0.6904><y_0.2953><class_Section-header>\n\n<x_0.4863><y_0.3156>Candidate for B. A. Degree; P.A.L.S.<x_0.7607><y_0.3312><class_Text>\n\n<x_0.4873><y_0.4156>MARY SHAW _Galveston_<x_0.5879><y_0.4437><class_Section-header>\n\n<x_0.4873><y_0.4641>Candidate for B. .A. Degree; Rice Galveston Club '26; Y. W.C.A.; French Club '29.<x_0.8516><y_0.4945><class_Text>\n\n<x_0.4883><y_0.5633>WILLARD HENRY SHAW _Kirbyville_<x_0.6641><y_0.5945><class_Section-header>\n\n<x_0.4883><y_0.6125>Candidate for B. S. Degree in E.E.<x_0.7471><y_0.6273><class_Text>\n\n<x_0.4883><y_0.6867>EDWIN JOE SHIMEK _Weimar_<x_0.6357><y_0.7156><class_Section-header>\n\n<x_0.4893><y_0.7273>Candidate for B.S. Degree in E. E.; President Senior Class; Student Council '28: Junior Engineering Scholar '28; A.I.E.E., Engineering Society; Chairman Rally Club Dance '28; Sophomore Ball Committee '27; Assistant in Mathematics '26-'28; Phi Beta Kappa; Dance Committee '28-\"29; Rally Club '28~'29; Managing Editor Senior Thresher '29.<x_0.8525><y_0.8547><class_Text>",
+  "elapsed_sec": 1.989017516374588,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 82,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

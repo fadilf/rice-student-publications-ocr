@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        478.1412280254777,
+        176.16000000000003,
+        664.7720764331209,
+        2218.08
+      ],
+      "text": "Y STORY INCOME"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        927.6543999999999,
+        264.48,
+        1449.518715923567,
+        1173.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        929.6045656050954,
+        1175.52,
+        1436.0625732484077,
+        1196.16
+      ],
+      "text": "REPRODUCTION FROM PAINTING BY FLORENCE ELAINE STOCKWELL"
+    }
+  ],
+  "raw_text": "<x_0.3203><y_0.0734>Y STORY INCOME<x_0.416><y_0.9242><class_Title>\n\n<x_0.5508><y_0.1102><x_0.8184><y_0.4891><class_Picture>\n\n<x_0.5518><y_0.4898>REPRODUCTION FROM PAINTING BY FLORENCE ELAINE STOCKWELL<x_0.8115><y_0.4984><class_Caption>",
+  "elapsed_sec": 1.7638278007507324,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 27,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

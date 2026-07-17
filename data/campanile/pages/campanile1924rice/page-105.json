@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Table",
+      "bbox": [
+        200.12579900213825,
+        264.48,
+        1406.0507940128296,
+        2086.8
+      ],
+      "text": "\\begin{tabular}{cc}\n\\multicolumn{2}{c}{Lophomores 9}\\\\\nNORTHUP, MARY E. Houston, Texas & \\\\\nOLIVER, HELEN MORTIMER Houston, Texas & PASTERNACK, Joe G. Houston, Texas\\\\\nPERRY, MATTIE LOU Houston, Texas & PERRY, MATTIe LOU Houston, Texas\\\\\nPRATHER, EVA TEMPLE Texarkana, Texas & PRATHER, EVA TEMPLE Texarkana, Texas\\\\\nQUALTROUGH, WALTER F. Houston, Texas (1) & QUALITY, WASTE, WASTE, WAISE, WAISE, WAIS\\\\\nQUINBY, LLOYD BYRD Houston, Texas & RADOFF, FREDA Houston, Texas\\\\\nRANEY, EDITH MARTHA Houston, Texas & RAWSON, WILLIAM B. Houston, Texas\\\\ RUSS, MALCOLM Mercedes, Texas & RUSS, MALCOLm Mercedes, Texas\\\\ ROBERTSON, JOHN SNELL Houston, Texas & ROBERTSON, John Snell Houston, Texas\\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1102>\\begin{tabular}{cc}\n\\multicolumn{2}{c}{Lophomores 9}\\\\\nNORTHUP, MARY E. Houston, Texas & \\\\\nOLIVER, HELEN MORTIMER Houston, Texas & PASTERNACK, Joe G. Houston, Texas\\\\\nPERRY, MATTIE LOU Houston, Texas & PERRY, MATTIe LOU Houston, Texas\\\\\nPRATHER, EVA TEMPLE Texarkana, Texas & PRATHER, EVA TEMPLE Texarkana, Texas\\\\\nQUALTROUGH, WALTER F. Houston, Texas (1) & QUALITY, WASTE, WASTE, WAISE, WAISE, WAIS\\\\\nQUINBY, LLOYD BYRD Houston, Texas & RADOFF, FREDA Houston, Texas\\\\\nRANEY, EDITH MARTHA Houston, Texas & RAWSON, WILLIAM B. Houston, Texas\\\\ RUSS, MALCOLM Mercedes, Texas & RUSS, MALCOLm Mercedes, Texas\\\\ ROBERTSON, JOHN SNELL Houston, Texas & ROBERTSON, John Snell Houston, Texas\\\\\n\\end{tabular}<x_0.7988><y_0.8695><class_Table>",
+  "elapsed_sec": 1.3368031084537506,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

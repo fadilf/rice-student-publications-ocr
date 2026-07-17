@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        407.8508088888888,
+        465.12,
+        1339.251697777778,
+        1869.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        704.9238044444445,
+        1916.16,
+        1028.7197155555555,
+        1961.2800000000002
+      ],
+      "text": "Capt. N.C. Willis"
+    }
+  ],
+  "raw_text": "<x_0.2764><y_0.1938><x_0.7539><y_0.7789><class_Picture>\n\n<x_0.4287><y_0.7984>Capt. N.C. Willis<x_0.5947><y_0.8172><class_Caption>",
+  "elapsed_sec": 1.5269304513931274,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 244,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

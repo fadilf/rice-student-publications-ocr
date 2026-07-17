@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        551.7835471698113,
+        99.36,
+        1605.5463072776279,
+        125.52
+      ],
+      "text": "_THE SATURDAY EVENING BOAST_ 129I"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        90.75014555256062,
+        174.48,
+        986.2826522911051,
+        369.36
+      ],
+      "text": "You can fool some of the people some of the time"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.79909433962264,
+        431.28,
+        984.3316010781671,
+        590.64
+      ],
+      "text": "And some of the people some o f the time"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        86.8480431266846,
+        654.48,
+        605.2423504043127,
+        980.6400000000001
+      ],
+      "text": "But you can’t fool some o f the people some o f t the time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        85.09209703504044,
+        1128.72,
+        431.7938975741239,
+        1321.9199999999998
+      ],
+      "text": "FOR USE IN THE SALLY PORT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        185.96144474393535,
+        1486.8000000000002,
+        681.3333477088948,
+        1792.56
+      ],
+      "text": "# Feel Slick Hosiery"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        159.2320431266846,
+        1874.88,
+        704.1606469002695,
+        1910.64
+      ],
+      "text": "SOLD BY COLLEGE MEN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        252.6873962264151,
+        2032.56,
+        624.1675471698113,
+        2199.36
+      ],
+      "text": "They come higher and Run Longer"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        85.09209703504044,
+        2255.52,
+        786.1047978436658,
+        2285.52
+      ],
+      "text": "BETTER AFTER THE DANCE"
+    }
+  ],
+  "raw_text": "<x_0.3369><y_0.0414>_THE SATURDAY EVENING BOAST_ 129I<x_0.877><y_0.0523><class_Page-header>\n\n<x_0.1006><y_0.0727>You can fool some of the people some of the time<x_0.5596><y_0.1539><class_Title>\n\n<x_0.0996><y_0.1797>And some of the people some o f the time<x_0.5586><y_0.2461><class_Text>\n\n<x_0.0986><y_0.2727>But you can’t fool some o f the people some o f t the time.<x_0.3643><y_0.4086><class_Text>\n\n<x_0.0977><y_0.4703>FOR USE IN THE SALLY PORT<x_0.2754><y_0.5508><class_Text>\n\n<x_0.1494><y_0.6195># Feel Slick Hosiery<x_0.4033><y_0.7469><class_Caption>\n\n<x_0.1357><y_0.7812>SOLD BY COLLEGE MEN<x_0.415><y_0.7961><class_Caption>\n\n<x_0.1836><y_0.8469>They come higher and Run Longer<x_0.374><y_0.9164><class_Caption>\n\n<x_0.0977><y_0.9398>BETTER AFTER THE DANCE<x_0.457><y_0.9523><class_Caption>",
+  "elapsed_sec": 2.9293007254600525,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 305,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

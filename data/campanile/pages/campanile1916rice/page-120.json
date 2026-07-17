@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        300.3452235947259,
+        5.52,
+        1481.299649687717,
+        99.36
+      ],
+      "text": "THE COMPANLE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        304.24598140180433,
+        794.88,
+        471.78352921582234,
+        905.5200000000001
+      ],
+      "text": "DEFEA- TING THE ADMY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        506.11019791811236,
+        963.84,
+        688.8607011797363,
+        999.36
+      ],
+      "text": "WHEN BOB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1325.0742995142261,
+        802.56,
+        1467.8420352532962,
+        894.4799999999999
+      ],
+      "text": "RICE 538U-14 REVENGE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1079.326557668286,
+        965.52,
+        1224.0446723108953,
+        1001.2800000000001
+      ],
+      "text": "PLAYED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        353.5905676613463,
+        1558.08,
+        662.1405102012491,
+        1674.48
+      ],
+      "text": "OUR FAVORITE TRICK- BEATING A & M"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1233.6015289382374,
+        1560.0,
+        1410.6959333795974,
+        1670.64
+      ],
+      "text": "SOME INTER-FERENCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        338.37761221374046,
+        2182.56,
+        706.0240355308813,
+        2225.52
+      ],
+      "text": "TAREE TO GET HIM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        986.0984460791118,
+        2184.48,
+        1317.4678217904234,
+        2221.92
+      ],
+      "text": "THE LINE HOLDING"
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.0023>THE COMPANLE<x_0.8262><y_0.0414><class_Title>\n\n<x_0.2227><y_0.3312>DEFEA- TING THE ADMY<x_0.3086><y_0.3773><class_Section-header>\n\n<x_0.3262><y_0.4016>WHEN BOB<x_0.4199><y_0.4164><class_Text>\n\n<x_0.7461><y_0.3344>RICE 538U-14 REVENGE<x_0.8193><y_0.3727><class_Text>\n\n<x_0.6201><y_0.4023>PLAYED<x_0.6943><y_0.4172><class_Text>\n\n<x_0.248><y_0.6492>OUR FAVORITE TRICK- BEATING A & M<x_0.4062><y_0.6977><class_Text>\n\n<x_0.6992><y_0.65>SOME INTER-FERENCE<x_0.79><y_0.6961><class_Text>\n\n<x_0.2402><y_0.9094>TAREE TO GET HIM<x_0.4287><y_0.9273><class_Text>\n\n<x_0.5723><y_0.9102>THE LINE HOLDING<x_0.7422><y_0.9258><class_Text>",
+  "elapsed_sec": 2.3565196692943573,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 120,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

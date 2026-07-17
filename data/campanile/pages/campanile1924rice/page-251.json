@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        491.6080741268709,
+        538.08,
+        725.9254853884534,
+        611.28
+      ],
+      "text": "Fitch, Sam Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        207.73477405559512,
+        635.52,
+        1007.847766215253,
+        930.0
+      ],
+      "text": "Fitch started slow on the basketball court at the beginning of the season but made a terrific comeback -ranking third in point scoring in the Conference just before the last two games of the conference season were played, having chalked up 109 points. Sam's under the goal shots were especially sensational and his floor work was good."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        882.2021268709908,
+        1297.4399999999998,
+        1137.3954440484677,
+        1370.64
+      ],
+      "text": "Hopkins, Jack Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        607.6937191732003,
+        1396.8,
+        1406.0507940128296,
+        1871.28
+      ],
+      "text": "Wearing the Owl basketball suit for the first time Hopkins won himself a sure place at the pivot position and had a very effective season at that important place. Very few opposing centers were able to get the jump on Jack. Although of medium height Hopkins seemed to have springs in his muscles and out-jumped many centers that were taller than he was. Poor vision kept Hopkins out of the fray at the beginning of theseason but this was overcome by wearing glasses fitted in a protecting mask and thus Jack acquired the name of the \"Owl mystery man.\" He was a hard fighting center and was exceptionally good on long shots."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.61478545972918,
+        1192.56,
+        594.4267883107626,
+        1966.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3301><y_0.2242>Fitch, Sam Houston, Texas<x_0.4502><y_0.2547><class_Caption>\n\n<x_0.1846><y_0.2648>Fitch started slow on the basketball court at the beginning of the season but made a terrific comeback -ranking third in point scoring in the Conference just before the last two games of the conference season were played, having chalked up 109 points. Sam's under the goal shots were especially sensational and his floor work was good.<x_0.5947><y_0.3875><class_Text>\n\n<x_0.5303><y_0.5406>Hopkins, Jack Galveston, Texas<x_0.6611><y_0.5711><class_Section-header>\n\n<x_0.3896><y_0.582>Wearing the Owl basketball suit for the first time Hopkins won himself a sure place at the pivot position and had a very effective season at that important place. Very few opposing centers were able to get the jump on Jack. Although of medium height Hopkins seemed to have springs in his muscles and out-jumped many centers that were taller than he was. Poor vision kept Hopkins out of the fray at the beginning of theseason but this was overcome by wearing glasses fitted in a protecting mask and thus Jack acquired the name of the \"Owl mystery man.\" He was a hard fighting center and was exceptionally good on long shots.<x_0.7988><y_0.7797><class_Text>\n\n<x_0.1748><y_0.4969><x_0.3828><y_0.8195><class_Picture>",
+  "elapsed_sec": 2.1805530786514282,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 251,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

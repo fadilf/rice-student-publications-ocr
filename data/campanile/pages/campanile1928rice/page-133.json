@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.64788571428576,
+        277.44,
+        1386.864342857143,
+        883.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        647.6845714285714,
+        903.84,
+        922.1701714285714,
+        922.5600000000001
+      ],
+      "text": "PALMER CHAPEL"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        301.01725714285715,
+        1005.12,
+        1284.0541714285714,
+        1040.6399999999999
+      ],
+      "text": "THE EDWARD ALBERT PALMER CHAPEL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.3545142857143,
+        1094.8799999999999,
+        1394.472685714286,
+        1291.92
+      ],
+      "text": "The Palmer Chapel is the second and principal building of a group of three buildings planned by the Protestant Episcopal Church Corporation for student activities near the Rice Institute Campus. It was erected in memory of Albert Albert Palmer by his sister Mrs. E. L. Neville, and was dedicated Sunday, November the twenty-seventh, nineteen twenty-seven."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        194.30537142857142,
+        1295.52,
+        1396.4235428571428,
+        1770.0
+      ],
+      "text": "It was given fully equipped, along with a fund to provide for music and special speakers. The Chapel was designed with the rigid simplicity of Italian architecture, stucco walls, stone trimmed, tiled roof and early Romanesque campanile. There is a Menelley peal of three bells in the campanile tower. In general proportions the interior reflects the quality of the Little Church of the Miracle at Venice. The polychrome walls have been deeply glazed to a neutral golden value; the high vaulted ceiling was hand decorated with full color and in rich stencil design. The furnishings and woodwork are in oak, carefully finished to a soft, warm, gray hue. At the far end is the raised chancel and sanctuary and a fine Pitcher organ. Behind the altar is hung a dossel of dull green Genoese velvet. The central cross on the altar is of Italian Renaissance design as are the seven-branched candlelabra, made especially to fit the altar. The offering bags are designed after those in the Westminster Abbey."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.20708571428565,
+        1773.84,
+        1398.3744000000002,
+        1968.72
+      ],
+      "text": "The round, arched windows are glazed with gray leaded glass, enriched with heraldic devices. The rose windows bear the arms of York and Canterbury; the north windows, the arms of eight English universities including Oxford, Cambridge, Edinburgh, Trinity College and King's College; and the south windows, the arms of six American Universities, Harvard, Yale, Princeton, Pennsylvania, Texas and Rice."
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.1156><x_0.7734><y_0.368><class_Picture>\n\n<x_0.3945><y_0.3766>PALMER CHAPEL<x_0.5352><y_0.3844><class_Caption>\n\n<x_0.2168><y_0.4188>THE EDWARD ALBERT PALMER CHAPEL<x_0.7207><y_0.4336><class_Title>\n\n<x_0.1611><y_0.4562>The Palmer Chapel is the second and principal building of a group of three buildings planned by the Protestant Episcopal Church Corporation for student activities near the Rice Institute Campus. It was erected in memory of Albert Albert Palmer by his sister Mrs. E. L. Neville, and was dedicated Sunday, November the twenty-seventh, nineteen twenty-seven.<x_0.7773><y_0.5383><class_Text>\n\n<x_0.1621><y_0.5398>It was given fully equipped, along with a fund to provide for music and special speakers. The Chapel was designed with the rigid simplicity of Italian architecture, stucco walls, stone trimmed, tiled roof and early Romanesque campanile. There is a Menelley peal of three bells in the campanile tower. In general proportions the interior reflects the quality of the Little Church of the Miracle at Venice. The polychrome walls have been deeply glazed to a neutral golden value; the high vaulted ceiling was hand decorated with full color and in rich stencil design. The furnishings and woodwork are in oak, carefully finished to a soft, warm, gray hue. At the far end is the raised chancel and sanctuary and a fine Pitcher organ. Behind the altar is hung a dossel of dull green Genoese velvet. The central cross on the altar is of Italian Renaissance design as are the seven-branched candlelabra, made especially to fit the altar. The offering bags are designed after those in the Westminster Abbey.<x_0.7783><y_0.7375><class_Text>\n\n<x_0.1641><y_0.7391>The round, arched windows are glazed with gray leaded glass, enriched with heraldic devices. The rose windows bear the arms of York and Canterbury; the north windows, the arms of eight English universities including Oxford, Cambridge, Edinburgh, Trinity College and King's College; and the south windows, the arms of six American Universities, Harvard, Yale, Princeton, Pennsylvania, Texas and Rice.<x_0.7793><y_0.8203><class_Text>",
+  "elapsed_sec": 1.8802109062671661,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 133,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

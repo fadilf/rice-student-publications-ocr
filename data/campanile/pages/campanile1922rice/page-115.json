@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        142.46950852148584,
+        296.15999999999997,
+        1265.87541791697,
+        2098.08
+      ],
+      "text": "# BOOK II CAMPUS"
+    }
+  ],
+  "raw_text": "<x_0.1602><y_0.1234># BOOK II CAMPUS<x_0.7363><y_0.8742><class_Title>",
+  "elapsed_sec": 1.565881222486496,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 115,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.08125714285714,
+        256.8,
+        1417.4928,
+        873.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        247.7588571428571,
+        918.7199999999999,
+        636.3695999999999,
+        976.8
+      ],
+      "text": "_Standing:_ Daugherity (coach), Zuber, Kendrick, Koenig, Furman"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1019.3228571428571,
+        916.8000000000001,
+        1373.5985142857144,
+        974.88
+      ],
+      "text": "_Sitting:_ Billups, Longcope, Grant, Morgan, Thomas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        781.1231999999999,
+        1151.28,
+        857.4017142857142,
+        1168.0800000000002
+      ],
+      "text": "GRANT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        565.7485714285714,
+        1269.3600000000001,
+        1068.8746285714287,
+        1318.0800000000002
+      ],
+      "text": "BASKETBALL 1928"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        1348.08,
+        1423.150285714286,
+        1625.52
+      ],
+      "text": "The Rice Institute Basketball Team, undaunted by the team's record of the past few seasons, led by an aggressive fighting captain, introducing a new, excellent brand of basketball to the conference, made a fair record for itself and won the plaudits and admiration of all loyal Rice supporters. The team, lacking a regular sized gym, was handicapped by being forced to practice in town. Roy Davis, a letterman from the past season's team was lost to the team, due to leg injuries received in the fall football campaign."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.73874285714282,
+        1627.44,
+        1425.101142857143,
+        2064.48
+      ],
+      "text": "The team finished in fifth place in the Southwestern Conference. After the first Conference game the other coaches of the Conference classed the Owls as a very dan- generous club. Captain Grant, guard, Morgan, forward, Kendricks, guard, received men- tion on several all-conference selections. Morgan, who was diminutive, speedy and evasive, led his club in points scored and was among the high point men of the Con- ference. The defensive guarding of Kendricks was consistent all during the season. Nine letters were awarded, the highest number in several years, to Captain Grant, Kendricks, Furman, Zuber, Longcope, Billups, Thomas, Morgan, and Captain-elect Koenig. Koenig is to lead the destinies of the 1929 Owl quintet, that at present has much potentiality, as only two men will be lost by graduation and the remaining Varsitymen will be strengthened by the addition of the star freshmen team."
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.107><x_0.7891><y_0.3641><class_Picture>\n\n<x_0.1895><y_0.3828>_Standing:_ Daugherity (coach), Zuber, Kendrick, Koenig, Furman<x_0.3887><y_0.407><class_Caption>\n\n<x_0.585><y_0.382>_Sitting:_ Billups, Longcope, Grant, Morgan, Thomas<x_0.7666><y_0.4062><class_Caption>\n\n<x_0.4629><y_0.4797>GRANT<x_0.502><y_0.4867><class_Caption>\n\n<x_0.3525><y_0.5289>BASKETBALL 1928<x_0.6104><y_0.5492><class_Section-header>\n\n<x_0.1768><y_0.5617>The Rice Institute Basketball Team, undaunted by the team's record of the past few seasons, led by an aggressive fighting captain, introducing a new, excellent brand of basketball to the conference, made a fair record for itself and won the plaudits and admiration of all loyal Rice supporters. The team, lacking a regular sized gym, was handicapped by being forced to practice in town. Roy Davis, a letterman from the past season's team was lost to the team, due to leg injuries received in the fall football campaign.<x_0.792><y_0.6773><class_Text>\n\n<x_0.1777><y_0.6781>The team finished in fifth place in the Southwestern Conference. After the first Conference game the other coaches of the Conference classed the Owls as a very dan- generous club. Captain Grant, guard, Morgan, forward, Kendricks, guard, received men- tion on several all-conference selections. Morgan, who was diminutive, speedy and evasive, led his club in points scored and was among the high point men of the Con- ference. The defensive guarding of Kendricks was consistent all during the season. Nine letters were awarded, the highest number in several years, to Captain Grant, Kendricks, Furman, Zuber, Longcope, Billups, Thomas, Morgan, and Captain-elect Koenig. Koenig is to lead the destinies of the 1929 Owl quintet, that at present has much potentiality, as only two men will be lost by graduation and the remaining Varsitymen will be strengthened by the addition of the star freshmen team.<x_0.793><y_0.8602><class_Text>",
+  "elapsed_sec": 1.8240129947662354,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 205,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        189.41289952153113,
+        241.92000000000002,
+        1349.6428708133972,
+        794.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        800.9328995215312,
+        870.0,
+        1355.2996746411484,
+        1335.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        191.36352153110047,
+        1413.84,
+        1357.2502966507177,
+        2002.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        284.7983157894737,
+        988.08,
+        600.9941435406698,
+        1214.8799999999999
+      ],
+      "text": "And then the quar-antine made a prison of West Hall until all diphtheria car-riers were discovered and incarcerated."
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.1008><x_0.752><y_0.3312><class_Picture>\n\n<x_0.4707><y_0.3625><x_0.7549><y_0.5563><class_Picture>\n\n<x_0.1582><y_0.5891><x_0.7559><y_0.8344><class_Picture>\n\n<x_0.2061><y_0.4117>And then the quar-antine made a prison of West Hall until all diphtheria car-riers were discovered and incarcerated.<x_0.3682><y_0.5062><class_Text>",
+  "elapsed_sec": 1.2787851095199585,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 153,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

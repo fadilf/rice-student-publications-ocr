@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        991.7659067501742,
+        148.07999999999998,
+        1041.3257787056368,
+        213.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        427.6809074460682,
+        264.48,
+        1599.5572498260265,
+        794.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        559.1901739735559,
+        836.16,
+        703.967437717467,
+        856.8
+      ],
+      "text": "MCCARBLE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        955.4740320111343,
+        838.08,
+        1073.7153013221991,
+        855.12
+      ],
+      "text": "STOPPEL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1355.66024217119,
+        834.48,
+        1445.2192233820458,
+        858.72
+      ],
+      "text": "ALLEN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        858.3054641614475,
+        946.8000000000001,
+        1165.0303409881697,
+        976.8
+      ],
+      "text": "THE T.C.U. GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.72973138482956,
+        1027.44,
+        1597.6060737647879,
+        1297.4399999999998
+      ],
+      "text": "Rice renewed football relations with T.C.U, in 1928, the year that produced the strongest Horned Frog squad in the history of the school. The Frogs brought to Houston a steam-roller type of game that had swept all opposition before it and piled up a record of victories for the Fort Worth school of which any college could well be proud. The Owls completely stopped this crushing attack and forced the Frogs to resort to a desperate and daring aerial game to nose Rice out in the fourth quarter of the game, 7 to 0."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        423.9736729297147,
+        1308.72,
+        1601.508425887265,
+        1501.92
+      ],
+      "text": "For three quarters the Frogs pounded a stubborn Owl defense, hoping it would crumble or wear down, but when the Rice team stopped them on the Owl two- yard line in three attempts in the third quarter, the Frogs realized the fnility of such an attack against the remarkable defense of the Owls and unloosed a decep- tive passing game that scored their lone touch-down."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        422.0224968684761,
+        1567.44,
+        1595.654897703549,
+        2083.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        783.9656562282531,
+        2118.7200000000003,
+        1237.4189728601252,
+        2152.56
+      ],
+      "text": "_Braden gets loose against Baylor_"
+    }
+  ],
+  "raw_text": "<x_0.5762><y_0.0617><x_0.6016><y_0.0891><class_Picture>\n\n<x_0.2871><y_0.1102><x_0.8877><y_0.3312><class_Picture>\n\n<x_0.3545><y_0.3484>MCCARBLE<x_0.4287><y_0.357><class_Caption>\n\n<x_0.5576><y_0.3492>STOPPEL<x_0.6182><y_0.3563><class_Caption>\n\n<x_0.7627><y_0.3477>ALLEN<x_0.8086><y_0.3578><class_Caption>\n\n<x_0.5078><y_0.3945>THE T.C.U. GAME<x_0.665><y_0.407><class_Section-header>\n\n<x_0.2861><y_0.4281>Rice renewed football relations with T.C.U, in 1928, the year that produced the strongest Horned Frog squad in the history of the school. The Frogs brought to Houston a steam-roller type of game that had swept all opposition before it and piled up a record of victories for the Fort Worth school of which any college could well be proud. The Owls completely stopped this crushing attack and forced the Frogs to resort to a desperate and daring aerial game to nose Rice out in the fourth quarter of the game, 7 to 0.<x_0.8867><y_0.5406><class_Text>\n\n<x_0.2852><y_0.5453>For three quarters the Frogs pounded a stubborn Owl defense, hoping it would crumble or wear down, but when the Rice team stopped them on the Owl two- yard line in three attempts in the third quarter, the Frogs realized the fnility of such an attack against the remarkable defense of the Owls and unloosed a decep- tive passing game that scored their lone touch-down.<x_0.8887><y_0.6258><class_Text>\n\n<x_0.2842><y_0.6531><x_0.8857><y_0.868><class_Picture>\n\n<x_0.4697><y_0.8828>_Braden gets loose against Baylor_<x_0.7021><y_0.8969><class_Caption>",
+  "elapsed_sec": 1.7037435173988342,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 288,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        346.8666962099125,
+        393.84,
+        880.2538915451895,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        994.5372174927113,
+        581.28,
+        1188.7798670553934,
+        616.8000000000001
+      ],
+      "text": "W. A. GALBREATH Wharton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1249.6269620991256,
+        583.1999999999999,
+        1461.0316128279883,
+        618.7199999999999
+      ],
+      "text": "S. TREVIND-GARCIA Monterey, Mexico"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1142.94952303207,
+        720.0,
+        1312.424284548105,
+        755.5200000000001
+      ],
+      "text": "H. D. GIDDINGS Brenham, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        992.5869900874636,
+        875.52,
+        1175.323297959184,
+        911.28
+      ],
+      "text": "J. B. GOOOWIN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1251.5771895043733,
+        877.4399999999999,
+        1424.952405830904,
+        913.2
+      ],
+      "text": "H. F. GOSS JR Abilene, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1154.4558647230322,
+        1016.16,
+        1301.1129655976677,
+        1050.0
+      ],
+      "text": "O. W. GRAFA Cleburne, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        994.5372174927113,
+        1171.92,
+        1209.647300291545,
+        1209.3600000000001
+      ],
+      "text": "W. D. GRANT Fort Worth, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1249.6269620991256,
+        1173.84,
+        1428.6578379008747,
+        1211.2800000000002
+      ],
+      "text": "W. W. HAIR, Jr. Temple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1137.2938635568512,
+        1312.5600000000002,
+        1318.2749667638486,
+        1348.08
+      ],
+      "text": "A. D. HAMPTON Whitewright, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        992.5869900874636,
+        1470.0,
+        1160.1115241982507,
+        1505.52
+      ],
+      "text": "J. HAMPTON Dublin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        992.5869900874636,
+        1901.28,
+        1162.0617516034984,
+        1936.8000000000002
+      ],
+      "text": "A. HARRIS Teague, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1251.5771895043733,
+        1903.2,
+        1440.164179591837,
+        1935.1200000000001
+      ],
+      "text": "C. R. HARRIS Beaumont, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2656><y_0.1641><x_0.5391><y_0.8758><class_Picture>\n\n<x_0.5977><y_0.2422>W. A. GALBREATH Wharton, Texas<x_0.6973><y_0.257><class_Text>\n\n<x_0.7285><y_0.243>S. TREVIND-GARCIA Monterey, Mexico<x_0.8369><y_0.2578><class_Text>\n\n<x_0.6738><y_0.3>H. D. GIDDINGS Brenham, Texas<x_0.7607><y_0.3148><class_Text>\n\n<x_0.5967><y_0.3648>J. B. GOOOWIN Houston, Texas<x_0.6904><y_0.3797><class_Text>\n\n<x_0.7295><y_0.3656>H. F. GOSS JR Abilene, Texas<x_0.8184><y_0.3805><class_Text>\n\n<x_0.6797><y_0.4234>O. W. GRAFA Cleburne, Texas<x_0.7549><y_0.4375><class_Text>\n\n<x_0.5977><y_0.4883>W. D. GRANT Fort Worth, Texas<x_0.708><y_0.5039><class_Text>\n\n<x_0.7285><y_0.4891>W. W. HAIR, Jr. Temple, Texas<x_0.8203><y_0.5047><class_Text>\n\n<x_0.6709><y_0.5469>A. D. HAMPTON Whitewright, Texas<x_0.7637><y_0.5617><class_Text>\n\n<x_0.5967><y_0.6125>J. HAMPTON Dublin, Texas<x_0.6826><y_0.6273><class_Text>\n\n<x_0.5967><y_0.7922>A. HARRIS Teague, Texas<x_0.6836><y_0.807><class_Text>\n\n<x_0.7295><y_0.793>C. R. HARRIS Beaumont, Texas<x_0.8262><y_0.8063><class_Text>",
+  "elapsed_sec": 1.0493001341819763,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 108,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

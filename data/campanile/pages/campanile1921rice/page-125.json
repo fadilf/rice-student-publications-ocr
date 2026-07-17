@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        232.42036178343952,
+        476.15999999999997,
+        525.7252687898089,
+        525.12
+      ],
+      "text": "PITZER, HARRY WADE<br>\nAbilene, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.13100636942676,
+        674.88,
+        529.6256000000001,
+        723.8399999999999
+      ],
+      "text": "POLLARD, EVELYN LOUISE<br>\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.53198471337583,
+        780.0,
+        580.9149554140128,
+        828.72
+      ],
+      "text": "POWER, THELMA MARIE<br>\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.05956687898086,
+        944.88,
+        540.936560509554,
+        993.84
+      ],
+      "text": "RANSOM, SAM HOUSTON<br>\nPort Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.88615541401273,
+        1070.64,
+        582.8651210191083,
+        1121.28
+      ],
+      "text": "RATCLIFF, JULIA WOODWARD<br>\nHoaston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.58181910828023,
+        1177.44,
+        579.1598063694267,
+        1226.16
+      ],
+      "text": "REAGAN, CORDILIA JACK<br>\nBeaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.27085859872616,
+        1323.84,
+        527.6754343949045,
+        1372.56
+      ],
+      "text": "REED, ROBERT CRAIG<br>\nHooston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.83632101910828,
+        1475.52,
+        531.5757656050955,
+        1524.48
+      ],
+      "text": "RHODES, CELESTE ELINOR<br>\nHooston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.9047337579618,
+        1582.56,
+        584.8152866242038,
+        1629.36
+      ],
+      "text": "ROACH, CHARLES NOEL<br>\nDenison, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.7864866242038,
+        1826.16,
+        508.5638114649681,
+        1874.88
+      ],
+      "text": "ROBERTS, ANNIE LAURIE<br>\nTupelo, Mississippi"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.8831286624204,
+        1931.28,
+        586.7654522292994,
+        1980.0
+      ],
+      "text": "ROBERTS, CLINT<br>\nDuncan, Oklahoma"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        619.1382012738853,
+        324.47999999999996,
+        1375.217406369427,
+        2092.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1943><y_0.1984>PITZER, HARRY WADE<br>\nAbilene, Texas<x_0.3447><y_0.2188><class_Text>\n\n<x_0.168><y_0.2812>POLLARD, EVELYN LOUISE<br>\nHouston, Texas<x_0.3467><y_0.3016><class_Text>\n\n<x_0.2041><y_0.325>POWER, THELMA MARIE<br>\nHouston, Texas<x_0.373><y_0.3453><class_Text>\n\n<x_0.1895><y_0.3937>RANSOM, SAM HOUSTON<br>\nPort Arthur, Texas<x_0.3525><y_0.4141><class_Text>\n\n<x_0.1689><y_0.4461>RATCLIFF, JULIA WOODWARD<br>\nHoaston, Texas<x_0.374><y_0.4672><class_Text>\n\n<x_0.2031><y_0.4906>REAGAN, CORDILIA JACK<br>\nBeaumont, Texas<x_0.3721><y_0.5109><class_Text>\n\n<x_0.1973><y_0.5516>REED, ROBERT CRAIG<br>\nHooston, Texas<x_0.3457><y_0.5719><class_Text>\n\n<x_0.1699><y_0.6148>RHODES, CELESTE ELINOR<br>\nHooston, Texas<x_0.3477><y_0.6352><class_Text>\n\n<x_0.2207><y_0.6594>ROACH, CHARLES NOEL<br>\nDenison, Texas<x_0.375><y_0.6789><class_Text>\n\n<x_0.1709><y_0.7609>ROBERTS, ANNIE LAURIE<br>\nTupelo, Mississippi<x_0.3359><y_0.7812><class_Text>\n\n<x_0.2412><y_0.8047>ROBERTS, CLINT<br>\nDuncan, Oklahoma<x_0.376><y_0.825><class_Text>\n\n<x_0.3926><y_0.1352><x_0.7803><y_0.8719><class_Picture>",
+  "elapsed_sec": 1.1153846085071564,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 125,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

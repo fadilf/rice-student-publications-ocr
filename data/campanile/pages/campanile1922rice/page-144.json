@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        574.5937048798252,
+        335.52000000000004,
+        1191.5796964311726,
+        373.2
+      ],
+      "text": "ALUMNI DINNER DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.16091361981063,
+        418.08,
+        1473.552434668609,
+        654.48
+      ],
+      "text": "The Reunion of '21 was brought to a close by a dinner dance in the Commons after the Thanksgiving game. It was indeed a fitting close to the festivities. Each class had a separate table, beautifully decorated with bright colored flowers. The tables were placed along the wall so as to allow a maximum amount of space in which to dance. Each table tried to outdo the others in originality and pep."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.11093255644573,
+        665.52,
+        1471.602415731974,
+        821.28
+      ],
+      "text": "The music for the evening was furnished by the Joy Spreaders, composed of Rice undergraduates. Under the spell of such music as they gave, many of the faculty joined in with the alumni in the merry making. Mr. Beraud outdid himself for service and quality and the dinner was announced a delightful success."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.11093255644573,
+        834.48,
+        1471.602415731974,
+        1029.36
+      ],
+      "text": "Dr. Lovett addressed the gathering, and was followed by members of the various classes. The speakers with one accord predicted great things for Rice in the near future. Those who spoke for the various classes were: Carl Knapps, '16; B. C. Harris, '17; J. B. Hathorn, '18; Tom Rather, '19; Bob Patton, '20; and Gaylord Johnson, '20."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.11093255644573,
+        1044.48,
+        1469.6523967953387,
+        1115.52
+      ],
+      "text": "At midnight the grand finale was enacted in the form of a huge bonfire which was lighted and the Third Annual Reunion came to an end."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        271.9507659140568,
+        1179.36,
+        1496.3676562272396,
+        2092.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3818><y_0.1398>ALUMNI DINNER DANCE<x_0.6982><y_0.1555><class_Title>\n\n<x_0.2344><y_0.1742>The Reunion of '21 was brought to a close by a dinner dance in the Commons after the Thanksgiving game. It was indeed a fitting close to the festivities. Each class had a separate table, beautifully decorated with bright colored flowers. The tables were placed along the wall so as to allow a maximum amount of space in which to dance. Each table tried to outdo the others in originality and pep.<x_0.8428><y_0.2727><class_Text>\n\n<x_0.2354><y_0.2773>The music for the evening was furnished by the Joy Spreaders, composed of Rice undergraduates. Under the spell of such music as they gave, many of the faculty joined in with the alumni in the merry making. Mr. Beraud outdid himself for service and quality and the dinner was announced a delightful success.<x_0.8418><y_0.3422><class_Text>\n\n<x_0.2354><y_0.3477>Dr. Lovett addressed the gathering, and was followed by members of the various classes. The speakers with one accord predicted great things for Rice in the near future. Those who spoke for the various classes were: Carl Knapps, '16; B. C. Harris, '17; J. B. Hathorn, '18; Tom Rather, '19; Bob Patton, '20; and Gaylord Johnson, '20.<x_0.8418><y_0.4289><class_Text>\n\n<x_0.2354><y_0.4352>At midnight the grand finale was enacted in the form of a huge bonfire which was lighted and the Third Annual Reunion came to an end.<x_0.8408><y_0.4648><class_Text>\n\n<x_0.2266><y_0.4914><x_0.8545><y_0.8719><class_Picture>",
+  "elapsed_sec": 1.45619735121727,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 144,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

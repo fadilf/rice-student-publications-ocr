@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        538.5706181818182,
+        928.312,
+        1235.7109818181818,
+        990.7479999999999
+      ],
+      "text": "WRITING CLUB ROLL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        484.8839272727272,
+        1047.376,
+        1251.0500363636363,
+        1648.746
+      ],
+      "text": "Dr. Stockton Anson : Director Mrs. A. C. Bieper Margaret Brisine Leon Bromberg Maude Campbell W. M. Crofton Nancy Dupre Frances Foote Louise Foreman Katherine Ellson Bertha Louise Hellman Law Lawson Lovelace Adelaide Lovett J. P. Markham, Jr. Kathrine Moore Lillian Nicholson Mildred Porter Oscie Sanders Grace Smith Helen South R. B. Upshaw Katherine Waugh Mary Clarke Wier Lucy Zimmer"
+    }
+  ],
+  "raw_text": "<x_0.3574><y_0.3836>WRITING CLUB ROLL<x_0.7119><y_0.4094><class_Title>\n\n<x_0.3301><y_0.4328>Dr. Stockton Anson : Director Mrs. A. C. Bieper Margaret Brisine Leon Bromberg Maude Campbell W. M. Crofton Nancy Dupre Frances Foote Louise Foreman Katherine Ellson Bertha Louise Hellman Law Lawson Lovelace Adelaide Lovett J. P. Markham, Jr. Kathrine Moore Lillian Nicholson Mildred Porter Oscie Sanders Grace Smith Helen South R. B. Upshaw Katherine Waugh Mary Clarke Wier Lucy Zimmer<x_0.7197><y_0.6813><class_Text>",
+  "elapsed_sec": 2.004810333251953,
+  "image_size": [
+    1638,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.68",
+  "page": 178,
+  "render_size": [
+    1638,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.68",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

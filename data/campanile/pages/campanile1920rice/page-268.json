@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        301.23137492711373,
+        268.08,
+        1388.6781760932943,
+        476.15999999999997
+      ],
+      "text": "_There is a Texaco Product for Every Oil Requirement_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        523.9473446064139,
+        598.08,
+        1167.717411078717,
+        701.2800000000001
+      ],
+      "text": "ASK FOR TEXACO WHEN YOU BUY OIL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        409.85904139941687,
+        825.12,
+        1274.3948501457726,
+        1012.56
+      ],
+      "text": "Whether you buy Texaco Products in Europe, China, Australia, or in Houston, Texas, you will always find in them the high quality that has made Texaco Oils and Greases successful all over the world."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        407.9088139941691,
+        1040.6399999999999,
+        1272.444622740525,
+        1168.0800000000002
+      ],
+      "text": "Whether you require light oil for a domestic sewing machine or a heavy lubricant for a huge equipment of an iron and steel mill, we can supply you."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        407.9088139941691,
+        1209.3600000000001,
+        1272.444622740525,
+        1383.84
+      ],
+      "text": "Oil buyers in all parts of the world have come to recognize the Texaco trade-mark, red star and green T, as positive assurance of quality and service in every product bearing it."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        407.9088139941691,
+        1425.12,
+        1272.444622740525,
+        1509.3600000000001
+      ],
+      "text": "Our dealers in your town can supply you with a Texaco product for every purpose."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        407.9088139941691,
+        1548.72,
+        1264.8387358600583,
+        1588.08
+      ],
+      "text": "Call on the Texaco dealer when you need oil or grease"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        790.738453644315,
+        1668.72,
+        893.5154379008746,
+        1768.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.2720513119533,
+        1935.1200000000001,
+        461.15002215743436,
+        2174.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        741.2026775510205,
+        1946.1599999999999,
+        1461.0316128279883,
+        1995.1200000000001
+      ],
+      "text": "THE TEXAS COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        937.3955545189506,
+        2043.8400000000001,
+        1266.788963265306,
+        2077.44
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        832.473320116618,
+        2120.6400000000003,
+        1337.1921725947523,
+        2161.92
+      ],
+      "text": "Distributing Points Everywhere"
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1117>_There is a Texaco Product for Every Oil Requirement_<x_0.7998><y_0.1984><class_Title>\n\n<x_0.3564><y_0.2492>ASK FOR TEXACO WHEN YOU BUY OIL<x_0.6865><y_0.2922><class_Section-header>\n\n<x_0.2979><y_0.3438>Whether you buy Texaco Products in Europe, China, Australia, or in Houston, Texas, you will always find in them the high quality that has made Texaco Oils and Greases successful all over the world.<x_0.7412><y_0.4219><class_Text>\n\n<x_0.2969><y_0.4336>Whether you require light oil for a domestic sewing machine or a heavy lubricant for a huge equipment of an iron and steel mill, we can supply you.<x_0.7402><y_0.4867><class_Text>\n\n<x_0.2969><y_0.5039>Oil buyers in all parts of the world have come to recognize the Texaco trade-mark, red star and green T, as positive assurance of quality and service in every product bearing it.<x_0.7402><y_0.5766><class_Text>\n\n<x_0.2969><y_0.5938>Our dealers in your town can supply you with a Texaco product for every purpose.<x_0.7402><y_0.6289><class_Text>\n\n<x_0.2969><y_0.6453>Call on the Texaco dealer when you need oil or grease<x_0.7363><y_0.6617><class_Text>\n\n<x_0.4932><y_0.6953><x_0.5459><y_0.7367><class_Picture>\n\n<x_0.2012><y_0.8063><x_0.3242><y_0.9062><class_Picture>\n\n<x_0.4678><y_0.8109>THE TEXAS COMPANY<x_0.8369><y_0.8313><class_Caption>\n\n<x_0.5684><y_0.8516>HOUSTON, TEXAS<x_0.7373><y_0.8656><class_Caption>\n\n<x_0.5146><y_0.8836>Distributing Points Everywhere<x_0.7734><y_0.9008><class_Caption>",
+  "elapsed_sec": 1.2824150621891022,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 268,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

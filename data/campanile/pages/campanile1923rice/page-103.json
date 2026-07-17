@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        229.30525260960337,
+        240.0,
+        1404.3861556019485,
+        778.0799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        433.08214335421013,
+        862.56,
+        686.3894936673626,
+        924.48
+      ],
+      "text": "MARION ISAAC LEVY<br> Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        415.9219841336117,
+        986.16,
+        701.5996347947113,
+        1048.08
+      ],
+      "text": "JAMES MILAM LEAVENS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        417.8720022268615,
+        1111.92,
+        703.5496528879611,
+        1171.92
+      ],
+      "text": "ABBE ALZU LEDBETTER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.68721391788443,
+        1235.52,
+        678.7844231036881,
+        1295.52
+      ],
+      "text": "ROSALIE LEVENSON Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        414.16696784968684,
+        1361.2800000000002,
+        705.4996709812109,
+        1419.3600000000001
+      ],
+      "text": "VIRGIL OTIS Lawrence Lolita, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.66186109951286,
+        1483.2,
+        716.8097759220599,
+        1543.2
+      ],
+      "text": "HERMAN JEFFERY Lichte San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        901.6714911621434,
+        858.72,
+        1252.0897425191372,
+        918.7199999999999
+      ],
+      "text": "Benjamin Slayden Lindsey San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        922.5366847599165,
+        982.56,
+        1229.0795290187893,
+        1042.56
+      ],
+      "text": "Helen Cora Livenood Bay City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        941.6468620737646,
+        1106.1599999999999,
+        1210.1643535142657,
+        1164.48
+      ],
+      "text": "Marie Louise Logan Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        937.746825887265,
+        1230.0,
+        1215.8194059846905,
+        1290.0
+      ],
+      "text": "FRANCES MARY LOOCK Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        890.1663844119693,
+        1355.52,
+        1261.4498293667364,
+        1413.84
+      ],
+      "text": "Walter Eugene Lougbridge San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        960.5620375782881,
+        1477.44,
+        1194.9542123869173,
+        1535.52
+      ],
+      "text": "Jo Horace Luckie Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        227.5502363256785,
+        1597.4399999999998,
+        1406.3361736951983,
+        2128.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1><x_0.7881><y_0.3242><class_Picture>\n\n<x_0.29><y_0.3594>MARION ISAAC LEVY<br> Galveston, Texas<x_0.4199><y_0.3852><class_Caption>\n\n<x_0.2812><y_0.4109>JAMES MILAM LEAVENS Houston, Texas<x_0.4277><y_0.4367><class_Caption>\n\n<x_0.2822><y_0.4633>ABBE ALZU LEDBETTER Houston, Texas<x_0.4287><y_0.4883><class_Caption>\n\n<x_0.2939><y_0.5148>ROSALIE LEVENSON Houston, Texas<x_0.416><y_0.5398><class_Caption>\n\n<x_0.2803><y_0.5672>VIRGIL OTIS Lawrence Lolita, Texas<x_0.4297><y_0.5914><class_Caption>\n\n<x_0.2744><y_0.618>HERMAN JEFFERY Lichte San Antonio, Texas<x_0.4355><y_0.643><class_Caption>\n\n<x_0.5303><y_0.3578>Benjamin Slayden Lindsey San Antonio, Texas<x_0.71><y_0.3828><class_Caption>\n\n<x_0.541><y_0.4094>Helen Cora Livenood Bay City, Texas<x_0.6982><y_0.4344><class_Caption>\n\n<x_0.5508><y_0.4609>Marie Louise Logan Houston, Texas<x_0.6885><y_0.4852><class_Caption>\n\n<x_0.5488><y_0.5125>FRANCES MARY LOOCK Houston, Texas<x_0.6914><y_0.5375><class_Caption>\n\n<x_0.5244><y_0.5648>Walter Eugene Lougbridge San Antonio, Texas<x_0.7148><y_0.5891><class_Caption>\n\n<x_0.5605><y_0.6156>Jo Horace Luckie Houston, Texas<x_0.6807><y_0.6398><class_Caption>\n\n<x_0.1846><y_0.6656><x_0.7891><y_0.8867><class_Picture>",
+  "elapsed_sec": 1.2418855726718903,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 103,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

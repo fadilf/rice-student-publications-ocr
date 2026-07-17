@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        327.39310821052635,
+        399.35999999999996,
+        1333.4622214736844,
+        480.0
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        559.7880488421054,
+        573.84,
+        1102.8234138947369,
+        603.84
+      ],
+      "text": "IS THE PRODUCT OF THE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        561.7393077894737,
+        650.64,
+        1104.7746728421052,
+        690.0
+      ],
+      "text": "Hercules Printing and"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        639.7896656842105,
+        695.52,
+        1024.773056,
+        750.0
+      ],
+      "text": "Book Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        433.9318467368421,
+        928.0799999999999,
+        1228.6796160000001,
+        1100.64
+      ],
+      "text": "You are the judge of the\nclass of work we do"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        253.0501423157894,
+        1413.84,
+        1417.3663562105262,
+        1644.48
+      ],
+      "text": "Hercules Printing &\nBook Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        447.3955334736842,
+        1666.8,
+        1222.8258391578947,
+        1726.8000000000002
+      ],
+      "text": "PRINTERS and PUBLISHERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        449.34679242105267,
+        1777.44,
+        1221.069706105263,
+        1809.3600000000001
+      ],
+      "text": "Corner Franklin and Travis : Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        253.0501423157894,
+        2023.1999999999998,
+        1415.4150972631578,
+        2107.44
+      ],
+      "text": "We operate the most complete printing plant in Texas, and can handle anything from an engraved visiting card to a city directory"
+    }
+  ],
+  "raw_text": "<x_0.2393><y_0.1664>THE CAMPANILE<x_0.7549><y_0.2><class_Title>\n\n<x_0.3584><y_0.2391>IS THE PRODUCT OF THE<x_0.6367><y_0.2516><class_Text>\n\n<x_0.3594><y_0.2711>Hercules Printing and<x_0.6377><y_0.2875><class_Text>\n\n<x_0.3994><y_0.2898>Book Company<x_0.5967><y_0.3125><class_Text>\n\n<x_0.2939><y_0.3867>You are the judge of the\nclass of work we do<x_0.7012><y_0.4586><class_Text>\n\n<x_0.2012><y_0.5891>Hercules Printing &\nBook Company<x_0.7979><y_0.6852><class_Text>\n\n<x_0.3008><y_0.6945>PRINTERS and PUBLISHERS<x_0.6982><y_0.7195><class_Text>\n\n<x_0.3018><y_0.7406>Corner Franklin and Travis : Houston<x_0.6973><y_0.7539><class_Text>\n\n<x_0.2012><y_0.843>We operate the most complete printing plant in Texas, and can handle anything from an engraved visiting card to a city directory<x_0.7969><y_0.8781><class_Text>",
+  "elapsed_sec": 1.990774244070053,
+  "image_size": [
+    1671,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 225,
+  "render_size": [
+    1671,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

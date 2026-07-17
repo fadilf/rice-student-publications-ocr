@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        797.3642243041411,
+        275.52,
+        1001.2369846571622,
+        399.35999999999996
+      ],
+      "text": "Cross Country"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        315.4831543788187,
+        254.88,
+        665.871171215207,
+        405.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1138.387750712831,
+        253.2,
+        1485.2640836388325,
+        406.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        319.18993183978273,
+        465.12,
+        1487.0199255940256,
+        1059.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        460.24256890699246,
+        1085.52,
+        1309.8749816700613,
+        1115.52
+      ],
+      "text": "Frazee, Brunson, Greer, Coach Hjertberg, Chitwood, Madden, McKamey"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        309.63034786150706,
+        1235.52,
+        1488.9708610997964,
+        1507.44
+      ],
+      "text": "The second Cross-Country team to be coached by Ernie Hjertberg at Rice was a splendid success, easily outdistancing all rivals to win the Conference championship at College Station. Rice scored 29 points against 44 for A. & M. and 60 for Texas. Considering that only Greer, Frazee, and McKamey had experience in cross-country work, the winning of a Conference Championship was nothing less than phenomenal. To say that only Coach Hjertberg could have accomplished this feat with raw material is not extravagant."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        385.9119261371352,
+        1674.48,
+        702.158571622539,
+        2002.5600000000002
+      ],
+      "text": "_Captain Greer was the only letter man on the squad. Reckoned as one of the most capable men on the Harriers line-up, Greer was han- dicapped at the begin- ning of the season by an especially severe at- tack of mumps. Brun_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        740.2018139850645,
+        1659.3600000000001,
+        1052.7416820095045,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1090.78492437203,
+        1672.56,
+        1408.9825053632044,
+        1964.8799999999999
+      ],
+      "text": "_son and Chitwood, un- der Hjertberg’s coach- ing developed into the two best cross-country men in the Conference. The Squad: Brunson, Chitwood, McKamey, Greer, Fraze, Mad- den, and McDaniels._"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        862.1352830957231,
+        2066.16,
+        932.7591484046164,
+        2081.2799999999997
+      ],
+      "text": "GREER"
+    }
+  ],
+  "raw_text": "<x_0.4658><y_0.1148>Cross Country<x_0.5703><y_0.1664><class_Caption>\n\n<x_0.2188><y_0.1062><x_0.3984><y_0.1688><class_Picture>\n\n<x_0.6406><y_0.1055><x_0.8184><y_0.1695><class_Picture>\n\n<x_0.2207><y_0.1938><x_0.8193><y_0.4414><class_Picture>\n\n<x_0.293><y_0.4523>Frazee, Brunson, Greer, Coach Hjertberg, Chitwood, Madden, McKamey<x_0.7285><y_0.4648><class_Caption>\n\n<x_0.2158><y_0.5148>The second Cross-Country team to be coached by Ernie Hjertberg at Rice was a splendid success, easily outdistancing all rivals to win the Conference championship at College Station. Rice scored 29 points against 44 for A. & M. and 60 for Texas. Considering that only Greer, Frazee, and McKamey had experience in cross-country work, the winning of a Conference Championship was nothing less than phenomenal. To say that only Coach Hjertberg could have accomplished this feat with raw material is not extravagant.<x_0.8203><y_0.6281><class_Text>\n\n<x_0.2549><y_0.6977>_Captain Greer was the only letter man on the squad. Reckoned as one of the most capable men on the Harriers line-up, Greer was han- dicapped at the begin- ning of the season by an especially severe at- tack of mumps. Brun_<x_0.417><y_0.8344><class_Text>\n\n<x_0.4365><y_0.6914><x_0.5967><y_0.8484><class_Picture>\n\n<x_0.6162><y_0.6969>_son and Chitwood, un- der Hjertberg’s coach- ing developed into the two best cross-country men in the Conference. The Squad: Brunson, Chitwood, McKamey, Greer, Fraze, Mad- den, and McDaniels._<x_0.7793><y_0.8187><class_Text>\n\n<x_0.499><y_0.8609>GREER<x_0.5352><y_0.8672><class_Page-footer>",
+  "elapsed_sec": 1.289975643157959,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 278,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

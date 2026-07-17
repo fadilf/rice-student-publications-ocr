@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        742.1607492341357,
+        837.4079999999999,
+        1121.545952443472,
+        897.072
+      ],
+      "text": "Y. M. C. A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        826.0632460977389,
+        967.296,
+        1064.895673231218,
+        1006.3679999999999
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        662.5499401896427,
+        1033.296,
+        1209.5255527352297,
+        1171.368
+      ],
+      "text": "Robert K. Maddrey : President<br> Paul F. Bope : 1'ice-President<br> Arthur B. Cain : Secretary<br> M. H. Alexander : Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        823.9174021881839,
+        1243.704,
+        1060.603985412108,
+        1284.8880000000001
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        503.32832210065646,
+        1332.4080000000001,
+        761.0441756382203,
+        1819.2240000000002
+      ],
+      "text": "M. H. Alexander L. R. Apernathy Paul F. Bope E. A. Cain A. B. Cain D. K. Cason E. F. Carter W. L. Coleman J. I. Cornelson Julian E. Fruit G. C. Francisco Fred D. Hargis Jason Huber"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1062.749829321663,
+        1330.296,
+        1356.086691757841,
+        1815.0
+      ],
+      "text": "R. K. Maddrey J. Vernon Mills A. D. Muckleroy H. R. McKean J. R. Peterson K. T. Rowe W. E. Robertson Joe Shannon J. F. Shaw Wallace Uhl Banks UPShaw R. M. Winsborough G. W. Woods"
+    }
+  ],
+  "raw_text": "<x_0.4336><y_0.3172>Y. M. C. A.<x_0.6104><y_0.3398><class_Title>\n\n<x_0.4727><y_0.3664>OFFICERS<x_0.584><y_0.3812><class_Section-header>\n\n<x_0.3965><y_0.3914>Robert K. Maddrey : President<br> Paul F. Bope : 1'ice-President<br> Arthur B. Cain : Secretary<br> M. H. Alexander : Treasurer<x_0.6514><y_0.4437><class_Text>\n\n<x_0.4717><y_0.4711>MEMBERS<x_0.582><y_0.4867><class_Section-header>\n\n<x_0.3223><y_0.5047>M. H. Alexander L. R. Apernathy Paul F. Bope E. A. Cain A. B. Cain D. K. Cason E. F. Carter W. L. Coleman J. I. Cornelson Julian E. Fruit G. C. Francisco Fred D. Hargis Jason Huber<x_0.4424><y_0.6891><class_Text>\n\n<x_0.583><y_0.5039>R. K. Maddrey J. Vernon Mills A. D. Muckleroy H. R. McKean J. R. Peterson K. T. Rowe W. E. Robertson Joe Shannon J. F. Shaw Wallace Uhl Banks UPShaw R. M. Winsborough G. W. Woods<x_0.7197><y_0.6875><class_Text>",
+  "elapsed_sec": 3.2686197757720947,
+  "image_size": [
+    1768,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.69",
+  "page": 182,
+  "render_size": [
+    1768,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.68",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

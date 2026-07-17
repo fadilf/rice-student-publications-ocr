@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        763.0099694019473,
+        243.84,
+        1018.1976767732963,
+        284.88
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        442.85474937413073,
+        363.84000000000003,
+        1338.3528968011128,
+        401.28
+      ],
+      "text": "SEABOARD LIFE INSURANCE CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        587.6171949930458,
+        496.79999999999995,
+        1204.906114047288,
+        538.08
+      ],
+      "text": "DUDLEY C. JARVIS, Representative"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        418.07734965229486,
+        751.9200000000001,
+        1382.2498648122391,
+        838.08
+      ],
+      "text": "Houston Packing Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        543.9153246175243,
+        930.0,
+        1256.4118898470097,
+        1100.64
+      ],
+      "text": "Beef and Pork Products\nEdible Oils and Shortening"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        435.24594158553543,
+        1314.48,
+        1376.396935744089,
+        1436.16
+      ],
+      "text": "HOTEL BRAZOS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.26089568845623,
+        1473.84,
+        1483.115342420028,
+        1704.48
+      ],
+      "text": "THE NOTE of genuine hospitality that exists between Hotel Brazos and its guests disproves the old theory that a man can have but one home. The Hotel Brazos is exquisitely appointed and favorable in price."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.21187204450626,
+        1732.56,
+        1485.066318776078,
+        1822.56
+      ],
+      "text": "Brazos Court is known throughout the South as one of the most beautiful outdoor dining places in the country."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.21187204450626,
+        1843.2,
+        1487.0172951321279,
+        1929.36
+      ],
+      "text": "We cordially invite all Rice Students to make the Brazos their headquarters."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1008.8329902642558,
+        1951.92,
+        1367.0322492350485,
+        1983.84
+      ],
+      "text": "HOTEL BRAzos"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1064.0456211404728,
+        2002.5600000000002,
+        1365.0812728789986,
+        2028.72
+      ],
+      "text": "HOWARD D. HUDSON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1178.372835605007,
+        2040.0,
+        1368.7881279554936,
+        2062.56
+      ],
+      "text": "Managing Director"
+    }
+  ],
+  "raw_text": "<x_0.459><y_0.1016>_Compliments of_<x_0.5898><y_0.1187><class_Caption>\n\n<x_0.2949><y_0.1516>SEABOARD LIFE INSURANCE CO.<x_0.7539><y_0.1672><class_Caption>\n\n<x_0.3691><y_0.207>DUDLEY C. JARVIS, Representative<x_0.6855><y_0.2242><class_Caption>\n\n<x_0.2822><y_0.3133>Houston Packing Company<x_0.7764><y_0.3492><class_Caption>\n\n<x_0.3467><y_0.3875>Beef and Pork Products\nEdible Oils and Shortening<x_0.7119><y_0.4586><class_Caption>\n\n<x_0.291><y_0.5477>HOTEL BRAZOS<x_0.7734><y_0.5984><class_Title>\n\n<x_0.2295><y_0.6141>THE NOTE of genuine hospitality that exists between Hotel Brazos and its guests disproves the old theory that a man can have but one home. The Hotel Brazos is exquisitely appointed and favorable in price.<x_0.8281><y_0.7102><class_Text>\n\n<x_0.2305><y_0.7219>Brazos Court is known throughout the South as one of the most beautiful outdoor dining places in the country.<x_0.8291><y_0.7594><class_Text>\n\n<x_0.2305><y_0.768>We cordially invite all Rice Students to make the Brazos their headquarters.<x_0.8301><y_0.8039><class_Text>\n\n<x_0.585><y_0.8133>HOTEL BRAzos<x_0.7686><y_0.8266><class_Caption>\n\n<x_0.6133><y_0.8344>HOWARD D. HUDSON<x_0.7676><y_0.8453><class_Caption>\n\n<x_0.6719><y_0.85>Managing Director<x_0.7695><y_0.8594><class_Caption>",
+  "elapsed_sec": 1.436271458864212,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 384,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

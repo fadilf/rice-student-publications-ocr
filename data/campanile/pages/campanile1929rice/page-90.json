@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        368.94058623040223,
+        249.36,
+        761.4767116564417,
+        2041.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.0754792092705,
+        286.8,
+        1163.5726134969325,
+        320.64
+      ],
+      "text": "HENRY WILKENS, JR."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        915.7988166325833,
+        330.0,
+        1045.3435419222903,
+        356.16
+      ],
+      "text": "_Galveston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.0264539877301,
+        406.8,
+        1557.8646162235855,
+        521.28
+      ],
+      "text": "Candidate for B.S. Degree in Mechanical Engineering; Engineering Society '26-'29; A.S.M.E. Student Chapter '28-'29."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.0754792092705,
+        723.8399999999999,
+        1315.9437436946148,
+        751.9200000000001
+      ],
+      "text": "CHARLOTTE GWYNE WILLIAMS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        917.7497914110429,
+        763.2,
+        1032.0769134287661,
+        791.28
+      ],
+      "text": "_Houston_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.0264539877301,
+        841.92,
+        1555.9136414451261,
+        909.36
+      ],
+      "text": "Candidate for B.A. Degree; P.A.L.S.; May Fete '27-'28-'39."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.0264539877301,
+        1158.72,
+        1333.112321745058,
+        1186.8
+      ],
+      "text": "PIERCE MCDONALD WILLIAMSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        919.7007661895024,
+        1200.0,
+        1007.2995337423314,
+        1226.16
+      ],
+      "text": "_Dallas_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.0754792092705,
+        1276.8000000000002,
+        1559.815591002045,
+        1391.28
+      ],
+      "text": "Candidate for B. A. Degree with Honors in Chemistry: Hohenthal Scholar '27-\"28; Phi Lambda Upsilon '28: Phi Beta Kappa '29."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.0264539877301,
+        1593.8400000000001,
+        1161.6216387184732,
+        1623.84
+      ],
+      "text": "JESSE MAJOR WILLIS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        917.7497914110429,
+        1635.1200000000001,
+        1074.0228711656443,
+        1661.2800000000002
+      ],
+      "text": "_Fort Worth_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.0264539877301,
+        1711.92,
+        1557.8646162235855,
+        1786.8000000000002
+      ],
+      "text": "Candidate for B.B. Degree: Letter man CrossCountry '28: Track '29."
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.1039><x_0.4492><y_0.8508><class_Picture>\n\n<x_0.4941><y_0.1195>HENRY WILKENS, JR.<x_0.6553><y_0.1336><class_Text>\n\n<x_0.5283><y_0.1375>_Galveston_<x_0.5947><y_0.1484><class_Text>\n\n<x_0.4951><y_0.1695>Candidate for B.S. Degree in Mechanical Engineering; Engineering Society '26-'29; A.S.M.E. Student Chapter '28-'29.<x_0.8574><y_0.2172><class_Text>\n\n<x_0.4941><y_0.3016>CHARLOTTE GWYNE WILLIAMS<x_0.7334><y_0.3133><class_Text>\n\n<x_0.5293><y_0.318>_Houston_<x_0.5879><y_0.3297><class_Text>\n\n<x_0.4951><y_0.3508>Candidate for B.A. Degree; P.A.L.S.; May Fete '27-'28-'39.<x_0.8564><y_0.3789><class_Text>\n\n<x_0.4951><y_0.4828>PIERCE MCDONALD WILLIAMSON<x_0.7422><y_0.4945><class_Text>\n\n<x_0.5303><y_0.5>_Dallas_<x_0.5752><y_0.5109><class_Text>\n\n<x_0.4941><y_0.532>Candidate for B. A. Degree with Honors in Chemistry: Hohenthal Scholar '27-\"28; Phi Lambda Upsilon '28: Phi Beta Kappa '29.<x_0.8584><y_0.5797><class_Text>\n\n<x_0.4951><y_0.6641>JESSE MAJOR WILLIS<x_0.6543><y_0.6766><class_Text>\n\n<x_0.5293><y_0.6813>_Fort Worth_<x_0.6094><y_0.6922><class_Text>\n\n<x_0.4951><y_0.7133>Candidate for B.B. Degree: Letter man CrossCountry '28: Track '29.<x_0.8574><y_0.7445><class_Text>",
+  "elapsed_sec": 1.9517279863357544,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 90,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.5238668596237,
+        418.08,
+        1303.2977366136038,
+        1025.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1069.0349522431259,
+        1368.72,
+        1259.6050940665702,
+        1389.36
+      ],
+      "text": "HARRY VICTOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1147.252584659913,
+        1398.72,
+        1183.3380260492042,
+        1415.52
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1084.2493545586108,
+        1423.1999999999998,
+        1246.1461997105646,
+        1443.8400000000001
+      ],
+      "text": "ODESSA, RUSSIA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        968.1907727930534,
+        1460.64,
+        1360.4492735166425,
+        1509.3600000000001
+      ],
+      "text": "Riceonian Literary Society; Engineering Society; Memorah Society."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1042.3122199710563,
+        1670.64,
+        1286.1327698986975,
+        1689.36
+      ],
+      "text": "ADELE WAGGAMAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1145.302020260492,
+        1702.5600000000002,
+        1185.2885904486252,
+        1715.52
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1070.985516642547,
+        1725.12,
+        1242.4401273516642,
+        1741.92
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        969.9462807525325,
+        1762.5600000000002,
+        1362.3998379160637,
+        1940.6399999999999
+      ],
+      "text": "Class Secretary '15-'16; Elizabeth Baldwin Literary Society, Vice-President '16-'17; Goethe-Verein, Treasurer '14-'15; Young Women's Christian Association, President '15-’16, Cabinet Member '14-’15; Tennis Club; Choral Club; Campanile Business Staff."
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.1742><x_0.7529><y_0.4273><class_Picture>\n\n<x_0.6328><y_0.5703>HARRY VICTOR<x_0.7305><y_0.5789><class_Section-header>\n\n<x_0.6729><y_0.5828>B.A.<x_0.6914><y_0.5898><class_Text>\n\n<x_0.6406><y_0.593>ODESSA, RUSSIA<x_0.7236><y_0.6016><class_Text>\n\n<x_0.5811><y_0.6086>Riceonian Literary Society; Engineering Society; Memorah Society.<x_0.7822><y_0.6289><class_Text>\n\n<x_0.6191><y_0.6961>ADELE WAGGAMAN<x_0.7441><y_0.7039><class_Section-header>\n\n<x_0.6719><y_0.7094>B.A.<x_0.6924><y_0.7148><class_Text>\n\n<x_0.6338><y_0.7188>HOUSTON, TEXAS<x_0.7217><y_0.7258><class_Text>\n\n<x_0.582><y_0.7344>Class Secretary '15-'16; Elizabeth Baldwin Literary Society, Vice-President '16-'17; Goethe-Verein, Treasurer '14-'15; Young Women's Christian Association, President '15-’16, Cabinet Member '14-’15; Tennis Club; Choral Club; Campanile Business Staff.<x_0.7832><y_0.8086><class_Text>",
+  "elapsed_sec": 1.3163343369960785,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 60,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

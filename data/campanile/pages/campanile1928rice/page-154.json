@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.5838857142857,
+        281.28,
+        1476.4086857142856,
+        883.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        653.537142857143,
+        993.84,
+        1112.5738285714285,
+        1029.36
+      ],
+      "text": "THE RICE BAND"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        281.89885714285714,
+        1074.48,
+        1411.6402285714287,
+        1800.0
+      ],
+      "text": "\\begin{tabular}{ccccc}\n_Trumpets_ & Marshall, C. & _Sax_ & & \\\\\nKreimeyer, J. H. & Stancliff, L. R. & Gintz, W. & Clarinets & BLAIR, J. M.\\\\\nTooLEy, H.C. & Jay & Buhler, C. H. & Buhler, c. H. & Carothers, D.\\\\\nLA Tour, P. & Lewis, A.W. & Lyon, T. & Craig, F. L. & Diamond, J.\\\\\nBadeaux, L. C. & Manuel, B. & Moebes, A. & Eagle, J. H.. & Finkelstein\\\\\nBlocher, G. D. & Poole, F. M. & Sakowitz, A. H. & Franklin, W. & Griffin, W. R.\\\\\nconnell, W. D. & Sanderford, R. & Saragua, J. B. & Harris, A. B. & Hooton, C.E.\\\\\nRose, J. & Wright, R. & Oboe & Lay, R. & May, D.\\\\\nAltos & Ennis, C. W. & OLIVER, J. & Miller & Sanderford; J.\\\\\nMoore, H. C. & & & \\multicolumn{2}{c}{}\\\\\nMoore, T. & & Piccolo & & -\\\\\nStack, T. F. & & TALley, R. & &\\\\\nTrombones & & **OFFICERS** & & 4\\\\\nBlackstone, F. B. & & Office & & 1\\\\\nCLUGSTON, A. J. & & Officer & & 3\\\\\nEwing, M. & & Vice President & & 5\\\\\nFields, W. & & Secretary-Treasurer & & 6\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        432.50502857142857,
+        1882.56,
+        1322.0958857142857,
+        2079.3599999999997
+      ],
+      "text": "\\begin{tabular{cc}\nLee R. CHATHAM..... & Director\\\\\nH. S. Hoffman..... & President\\\\\nBob TALley..... & Vice President\\\\\nH. C. Moore..... & Geo. Downs..... Drum Major\\\\\n\\end{array}"
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1172><x_0.8193><y_0.368><class_Picture>\n\n<x_0.3975><y_0.4141>THE RICE BAND<x_0.6328><y_0.4289><class_Title>\n\n<x_0.207><y_0.4477>\\begin{tabular}{ccccc}\n_Trumpets_ & Marshall, C. & _Sax_ & & \\\\\nKreimeyer, J. H. & Stancliff, L. R. & Gintz, W. & Clarinets & BLAIR, J. M.\\\\\nTooLEy, H.C. & Jay & Buhler, C. H. & Buhler, c. H. & Carothers, D.\\\\\nLA Tour, P. & Lewis, A.W. & Lyon, T. & Craig, F. L. & Diamond, J.\\\\\nBadeaux, L. C. & Manuel, B. & Moebes, A. & Eagle, J. H.. & Finkelstein\\\\\nBlocher, G. D. & Poole, F. M. & Sakowitz, A. H. & Franklin, W. & Griffin, W. R.\\\\\nconnell, W. D. & Sanderford, R. & Saragua, J. B. & Harris, A. B. & Hooton, C.E.\\\\\nRose, J. & Wright, R. & Oboe & Lay, R. & May, D.\\\\\nAltos & Ennis, C. W. & OLIVER, J. & Miller & Sanderford; J.\\\\\nMoore, H. C. & & & \\multicolumn{2}{c}{}\\\\\nMoore, T. & & Piccolo & & -\\\\\nStack, T. F. & & TALley, R. & &\\\\\nTrombones & & **OFFICERS** & & 4\\\\\nBlackstone, F. B. & & Office & & 1\\\\\nCLUGSTON, A. J. & & Officer & & 3\\\\\nEwing, M. & & Vice President & & 5\\\\\nFields, W. & & Secretary-Treasurer & & 6\\\\\n\\end{tabular}<x_0.7861><y_0.75><class_Table>\n\n<x_0.2842><y_0.7844>\\begin{tabular{cc}\nLee R. CHATHAM..... & Director\\\\\nH. S. Hoffman..... & President\\\\\nBob TALley..... & Vice President\\\\\nH. C. Moore..... & Geo. Downs..... Drum Major\\\\\n\\end{array}<x_0.7402><y_0.8664><class_Table>",
+  "elapsed_sec": 2.6171990633010864,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 154,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

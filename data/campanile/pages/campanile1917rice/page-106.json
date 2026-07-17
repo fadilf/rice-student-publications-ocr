@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        377.5598726483357,
+        365.52,
+        1312.855502170767,
+        416.15999999999997
+      ],
+      "text": "THE WOMAN'S TENNIS CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.55072648335744,
+        480.0,
+        1432.8152127351664,
+        1265.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        263.2567988422576,
+        1310.64,
+        1425.2080115774243,
+        1406.1599999999999
+      ],
+      "text": "TOP ROW: BAYER, FOOTE, GEMMER, WARE, WHITE, LEE, HOLLEY, PENMAN, DAUGHERTY, RICKETTS, ELLIS SECOND ROW: MCCARTY, COTRILL, ERKEL, TURNBULL, LANE, MICHAUX, PATTERSON-SMYTH, BORUM, O’LEARY, MANTOOTH, PEARSON, DOWNS, PFEUFFER, PUTNAM, GRUNEWALD, FILSON, SOUTH THIRD ROW: WAGGAMAN (A.), WORLEY, MORGAN, WEINBERG, WAGGAMAN, (C.) HRSCH, PATTERSON, FAILOR, BARBER FOURTH ROW: WOLF, WARD, COTTINGHAM, PORTER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        832.8216034732274,
+        1584.48,
+        865.2009725036179,
+        1616.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        718.5185296671491,
+        1803.8400000000001,
+        979.504046309696,
+        1841.28
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        267.1579276410999,
+        1888.08,
+        720.4690940665702,
+        1916.16
+      ],
+      "text": "President, CAMILLE Waggaman"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        461.43414182344424,
+        1927.44,
+        1124.2359247467439,
+        1953.8400000000001
+      ],
+      "text": "Vice-President, Helen Celestine Weinberg"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        659.611484804631,
+        1966.8,
+        1160.5164225759768,
+        1995.1200000000001
+      ],
+      "text": "Secretary, Tillie Pauline Hirsch"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        861.4949001447177,
+        2004.48,
+        1303.2977366136038,
+        2034.48
+      ],
+      "text": "Treasurer, Katherine Filson"
+    }
+  ],
+  "raw_text": "<x_0.2783><y_0.1523>THE WOMAN'S TENNIS CLUB<x_0.7578><y_0.1734><class_Title>\n\n<x_0.2178><y_0.2><x_0.8193><y_0.5273><class_Picture>\n\n<x_0.2197><y_0.5461>TOP ROW: BAYER, FOOTE, GEMMER, WARE, WHITE, LEE, HOLLEY, PENMAN, DAUGHERTY, RICKETTS, ELLIS SECOND ROW: MCCARTY, COTRILL, ERKEL, TURNBULL, LANE, MICHAUX, PATTERSON-SMYTH, BORUM, O’LEARY, MANTOOTH, PEARSON, DOWNS, PFEUFFER, PUTNAM, GRUNEWALD, FILSON, SOUTH THIRD ROW: WAGGAMAN (A.), WORLEY, MORGAN, WEINBERG, WAGGAMAN, (C.) HRSCH, PATTERSON, FAILOR, BARBER FOURTH ROW: WOLF, WARD, COTTINGHAM, PORTER<x_0.8154><y_0.5859><class_Caption>\n\n<x_0.5117><y_0.6602><x_0.5283><y_0.6734><class_Picture>\n\n<x_0.4531><y_0.7516>OFFICERS<x_0.5869><y_0.7672><class_Section-header>\n\n<x_0.2217><y_0.7867>President, CAMILLE Waggaman<x_0.4541><y_0.7984><class_Text>\n\n<x_0.3213><y_0.8031>Vice-President, Helen Celestine Weinberg<x_0.6611><y_0.8141><class_Text>\n\n<x_0.4229><y_0.8195>Secretary, Tillie Pauline Hirsch<x_0.6797><y_0.8313><class_Text>\n\n<x_0.5264><y_0.8352>Treasurer, Katherine Filson<x_0.7529><y_0.8477><class_Text>",
+  "elapsed_sec": 2.221105933189392,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 106,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

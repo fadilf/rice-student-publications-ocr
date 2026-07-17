@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        755.7611771841156,
+        1111.748,
+        980.3656144404332,
+        1157.002
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        344.7075223104693,
+        1213.872,
+        922.739432202166,
+        1251.624
+      ],
+      "text": "_President, George Hamilton Taylor_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.344842166065,
+        1259.126,
+        940.0469545126355,
+        1300.75
+      ],
+      "text": "_Vice-President, Isabel Mary John_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        505.9821620216606,
+        1306.3159999999998,
+        1097.5847428158845,
+        1346.246
+      ],
+      "text": "_Secretary, Helen Cellestine Weinberg_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        607.8605319855595,
+        1353.748,
+        1141.8369305415163,
+        1393.436
+      ],
+      "text": "_Treasurer, Robert Porter Forrest_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        690.4646157400722,
+        1400.9379999999999,
+        1383.7488901083034,
+        1444.498
+      ],
+      "text": "_Sergeant-at-Arms, Voelian Winton Whitfield_"
+    }
+  ],
+  "raw_text": "<x_0.4678><y_0.4594>OFFICERS<x_0.582><y_0.4781><class_Section-header>\n\n<x_0.2588><y_0.5016>_President, George Hamilton Taylor_<x_0.5527><y_0.5172><class_Text>\n\n<x_0.2998><y_0.5203>_Vice-President, Isabel Mary John_<x_0.5615><y_0.5375><class_Text>\n\n<x_0.3408><y_0.5398>_Secretary, Helen Cellestine Weinberg_<x_0.6416><y_0.5563><class_Text>\n\n<x_0.3926><y_0.5594>_Treasurer, Robert Porter Forrest_<x_0.6641><y_0.5758><class_Text>\n\n<x_0.4346><y_0.5789>_Sergeant-at-Arms, Voelian Winton Whitfield_<x_0.7871><y_0.5969><class_Text>",
+  "elapsed_sec": 1.9174375534057617,
+  "image_size": [
+    1637,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.60",
+  "page": 40,
+  "render_size": [
+    1637,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.59",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

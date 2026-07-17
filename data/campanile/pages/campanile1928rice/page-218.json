@@ -1,0 +1,100 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.25543542234334,
+        274.4126,
+        1495.4027051771118,
+        1104.9164
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        733.8261776566756,
+        1124.0502000000001,
+        1010.8525929155314,
+        1150.45
+      ],
+      "text": "COACH E. W. HJERTBERG"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        406.9861994550409,
+        910.1876000000001,
+        660.7794114441417,
+        938.525
+      ],
+      "text": "THE CONFER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1112.6455258855585,
+        915.7582,
+        1405.0294822888284,
+        946.0332
+      ],
+      "text": "ENCE IN CAMP"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        293.5766648501362,
+        1282.9334,
+        1491.4648741144415,
+        1451.2623999999998
+      ],
+      "text": "Coach Ernie W. Hjertberg has done more for track and the development of stars than any of his predecessors at Rice. The February examinations left him with only a few good performers, and it was he who developed a strong conference team, only to lose it in the last minutes by injuries."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        324.2917471389646,
+        1441.8166,
+        1251.0602877384197,
+        1487.3501999999999
+      ],
+      "text": "He has certainly deserved his title of the \"Swedish Wonder Coach.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.8357253405995,
+        1483.4750000000001,
+        1487.7239346049046,
+        1731.2456
+      ],
+      "text": "It was with great regret that Rice students saw a man of such outstanding ability as a track coach, and one who was so universally well-liked by track men and students, leave the Institute. During his short stay here, Coach Hjertberg developed the cross country squad until, in the 1926 season, it walked away with the only Conference championship that has graced the Owl banners in a number of years; and his development of the track squad brought it up from a negligible quantity to a contender for honors."
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1133><x_0.8184><y_0.4562><class_Picture>\n\n<x_0.4316><y_0.4641>COACH E. W. HJERTBERG<x_0.5723><y_0.475><class_Caption>\n\n<x_0.2656><y_0.3758>THE CONFER<x_0.3945><y_0.3875><class_Caption>\n\n<x_0.624><y_0.3781>ENCE IN CAMP<x_0.7725><y_0.3906><class_Caption>\n\n<x_0.208><y_0.5297>Coach Ernie W. Hjertberg has done more for track and the development of stars than any of his predecessors at Rice. The February examinations left him with only a few good performers, and it was he who developed a strong conference team, only to lose it in the last minutes by injuries.<x_0.8164><y_0.5992><class_Text>\n\n<x_0.2236><y_0.5953>He has certainly deserved his title of the \"Swedish Wonder Coach.\"<x_0.6943><y_0.6141><class_Text>\n\n<x_0.2061><y_0.6125>It was with great regret that Rice students saw a man of such outstanding ability as a track coach, and one who was so universally well-liked by track men and students, leave the Institute. During his short stay here, Coach Hjertberg developed the cross country squad until, in the 1926 season, it walked away with the only Conference championship that has graced the Owl banners in a number of years; and his development of the track squad brought it up from a negligible quantity to a contender for honors.<x_0.8145><y_0.7148><class_Text>",
+  "elapsed_sec": 3.621720790863037,
+  "image_size": [
+    1737,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 218,
+  "render_size": [
+    1737,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.71",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

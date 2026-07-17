@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.2109681159421,
+        343.2,
+        1471.9429055072465,
+        1304.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        479.4795269565218,
+        1395.1200000000001,
+        1230.0214214492755,
+        1428.72
+      ],
+      "text": "HILL C. GRESHAM.....Editor-in-Chief"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        481.23540869565215,
+        1441.92,
+        1273.9184649275362,
+        1477.44
+      ],
+      "text": "FRED D. HARGIS.....Business Manager"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        649.019663768116,
+        1516.8,
+        1094.8185275362316,
+        1545.1200000000001
+      ],
+      "text": "EDITORIAL ASSOCIATES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        479.4795269565218,
+        1571.28,
+        1251.0920023188407,
+        1599.36
+      ],
+      "text": "Dorothy Dawson.....Associate Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        479.4795269565218,
+        1618.0800000000002,
+        1170.9067362318842,
+        1646.1599999999999
+      ],
+      "text": "Thomas Stell.....Art Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        477.5285472463768,
+        1664.8799999999999,
+        1209.1459385507246,
+        1698.72
+      ],
+      "text": "W. M. Darling.....Sports Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        479.4795269565218,
+        1711.92,
+        1228.0704417391305,
+        1745.52
+      ],
+      "text": "Ed. McCullough.....Campus Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        479.4795269565218,
+        1758.72,
+        1222.41260057971,
+        1788.7199999999998
+      ],
+      "text": "R. M. Winnsborough.....Humor Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        479.4795269565218,
+        1805.52,
+        1220.4616208695652,
+        1839.36
+      ],
+      "text": "Virginia Attwell.....Society Editor"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        479.4795269565218,
+        1852.5600000000002,
+        1291.0870863768116,
+        1886.16
+      ],
+      "text": "Bessie Smith.....Staff Photographer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        660.3353460869565,
+        1927.44,
+        1079.6008857971015,
+        1953.8400000000001
+      ],
+      "text": "BUSINESS ASSOCIATES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        437.5334631884058,
+        1980.0,
+        1308.255707826087,
+        2008.08
+      ],
+      "text": "E. R. DUGAN W. H. Winn M. N. Aitkin"
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.143><x_0.8398><y_0.5437><class_Picture>\n\n<x_0.3311><y_0.5813>HILL C. GRESHAM.....Editor-in-Chief<x_0.7158><y_0.5953><class_List-item>\n\n<x_0.332><y_0.6008>FRED D. HARGIS.....Business Manager<x_0.7383><y_0.6156><class_List-item>\n\n<x_0.418><y_0.632>EDITORIAL ASSOCIATES<x_0.6465><y_0.6438><class_Section-header>\n\n<x_0.3311><y_0.6547>Dorothy Dawson.....Associate Editor<x_0.7266><y_0.6664><class_List-item>\n\n<x_0.3311><y_0.6742>Thomas Stell.....Art Editor<x_0.6855><y_0.6859><class_List-item>\n\n<x_0.3301><y_0.6937>W. M. Darling.....Sports Editor<x_0.7051><y_0.7078><class_List-item>\n\n<x_0.3311><y_0.7133>Ed. McCullough.....Campus Editor<x_0.7148><y_0.7273><class_List-item>\n\n<x_0.3311><y_0.7328>R. M. Winnsborough.....Humor Editor<x_0.7119><y_0.7453><class_List-item>\n\n<x_0.3311><y_0.7523>Virginia Attwell.....Society Editor<x_0.7109><y_0.7664><class_List-item>\n\n<x_0.3311><y_0.7719>Bessie Smith.....Staff Photographer<x_0.7471><y_0.7859><class_List-item>\n\n<x_0.4238><y_0.8031>BUSINESS ASSOCIATES<x_0.6387><y_0.8141><class_Section-header>\n\n<x_0.3096><y_0.825>E. R. DUGAN W. H. Winn M. N. Aitkin<x_0.7559><y_0.8367><class_List-item>",
+  "elapsed_sec": 2.150185853242874,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 172,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

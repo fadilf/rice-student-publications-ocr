@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.6969700071073,
+        300.0,
+        489.8460565742715,
+        331.92
+      ],
+      "text": "405 Main"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1089.7285822316987,
+        301.92,
+        1287.8692343994314,
+        333.84000000000003
+      ],
+      "text": "Scanlan Bldg."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        628.8955496801706,
+        335.52000000000004,
+        1008.0150652452025,
+        363.84000000000003
+      ],
+      "text": "HEADQUARTERS FOR"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        522.2194308457711,
+        388.08000000000004,
+        1135.5583590618337,
+        457.44
+      ],
+      "text": "Young Men’s Clothes"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        455.5224790334044,
+        466.8,
+        1190.7491115849325,
+        491.28
+      ],
+      "text": "TAILORED WITH PLENTY OF DASH AND PEP AND"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        648.0075417199716,
+        515.52,
+        1008.0150652452025,
+        543.84
+      ],
+      "text": "PRICED FOR LESS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        484.1904670931059,
+        566.16,
+        1162.2761438521677,
+        609.36
+      ],
+      "text": "The House of Kuppenheimer Good Clothes"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.51465188343994,
+        770.64,
+        1415.4125282160626,
+        1558.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        585.2109964463397,
+        1781.28,
+        1063.2058177683014,
+        1852.5600000000002
+      ],
+      "text": "_SPECIALISTS_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.46455152807397,
+        1878.72,
+        1261.1514496090974,
+        1929.36
+      ],
+      "text": "Athletic Knitted Wear for Every Sport"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        470.9290848614073,
+        2056.8,
+        1162.2761438521677,
+        2124.48
+      ],
+      "text": "O'Shea Knitting Mills"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        482.2402638237384,
+        2148.72,
+        849.8535800995026,
+        2182.56
+      ],
+      "text": "2414 N. Sacramento Ave."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        916.5505319118694,
+        2150.64,
+        1152.7201478322672,
+        2184.48
+      ],
+      "text": "Chicago, Illinois"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        196.53548486140724,
+        2274.48,
+        249.97105444207534,
+        2304.48
+      ],
+      "text": "[ 8 ]"
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.125>405 Main<x_0.3281><y_0.1383><class_Caption>\n\n<x_0.6357><y_0.1258>Scanlan Bldg.<x_0.7373><y_0.1391><class_Caption>\n\n<x_0.3994><y_0.1398>HEADQUARTERS FOR<x_0.5938><y_0.1516><class_Caption>\n\n<x_0.3447><y_0.1617>Young Men’s Clothes<x_0.6592><y_0.1906><class_Title>\n\n<x_0.3105><y_0.1945>TAILORED WITH PLENTY OF DASH AND PEP AND<x_0.6875><y_0.2047><class_Text>\n\n<x_0.4092><y_0.2148>PRICED FOR LESS<x_0.5938><y_0.2266><class_Text>\n\n<x_0.3252><y_0.2359>The House of Kuppenheimer Good Clothes<x_0.6729><y_0.2539><class_Text>\n\n<x_0.1982><y_0.3211><x_0.8027><y_0.6492><class_Picture>\n\n<x_0.377><y_0.7422>_SPECIALISTS_<x_0.6221><y_0.7719><class_Section-header>\n\n<x_0.2715><y_0.7828>Athletic Knitted Wear for Every Sport<x_0.7236><y_0.8039><class_Text>\n\n<x_0.3184><y_0.857>O'Shea Knitting Mills<x_0.6729><y_0.8852><class_Text>\n\n<x_0.3242><y_0.8953>2414 N. Sacramento Ave.<x_0.5127><y_0.9094><class_Text>\n\n<x_0.5469><y_0.8961>Chicago, Illinois<x_0.668><y_0.9102><class_Text>\n\n<x_0.1777><y_0.9477>[ 8 ]<x_0.2051><y_0.9602><class_Page-footer>",
+  "elapsed_sec": 1.8870267271995544,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 342,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

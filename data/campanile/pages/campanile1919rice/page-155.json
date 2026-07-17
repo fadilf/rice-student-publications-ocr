@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.64049825052484,
+        448.5544,
+        538.2019650104969,
+        1055.7498
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.67257662701192,
+        1071.0084,
+        536.234043386984,
+        1485.4125999999999
+      ],
+      "text": "**BROWN - Van cap- tained the Owl quintet through its strenous season this year. The great stride that he found as guard on the championship team of ’18 never left him. Guarding was his posi- tion, but he counted in no the scoring in al most every game. His work at all times was steady and score build- ing -- n e v e r erratic. Brown should make a mainstay of the invin- cible basketball team that will fight for \"blue and grey\" next year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        668.8719608117565,
+        603.5624,
+        955.2045570328901,
+        1260.1666
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        666.9040391882436,
+        1275.4252,
+        949.3007921623513,
+        1667.0626
+      ],
+      "text": "KINGSLAND. \\(\\bullet\\)‘Ding’ came back from Ft. Monroe just in time to shed his officer's uni- form in favor of the gym suit. However, his late start w o r k e d against him and his form never attained the quality of past seasons. Because of his very \"rep\", he was more closely guarded than any other man on the floor. This year's has- ketball letter was the fourth in the sport Kingsland has cornered in his trophy chase."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1085.8745528341497,
+        785.2124,
+        1375.946200139958,
+        1443.7541999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1083.9066312106368,
+        1458.7705999999998,
+        1366.3033841847446,
+        1825.9458
+      ],
+      "text": "BELL-Won his first basketball letter with the team this season. This \"R\" made Bell the second four letter man of Rice. Enter Monsieur Jinx: Leroy-after four years of colege athletes without injuries -- sus- tained a painful broken shoulder while playing guard in one of the earlier games this year. He came back before the season closed, and played the same hard game-on the offensive most of the time."
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1852><x_0.3438><y_0.4359><class_Picture>\n\n<x_0.1982><y_0.4422>**BROWN - Van cap- tained the Owl quintet through its strenous season this year. The great stride that he found as guard on the championship team of ’18 never left him. Guarding was his posi- tion, but he counted in no the scoring in al most every game. His work at all times was steady and score build- ing -- n e v e r erratic. Brown should make a mainstay of the invin- cible basketball team that will fight for \"blue and grey\" next year.<x_0.3428><y_0.6133><class_Text>\n\n<x_0.4102><y_0.2492><x_0.5557><y_0.5203><class_Picture>\n\n<x_0.4092><y_0.5266>KINGSLAND. \\(\\bullet\\)‘Ding’ came back from Ft. Monroe just in time to shed his officer's uni- form in favor of the gym suit. However, his late start w o r k e d against him and his form never attained the quality of past seasons. Because of his very \"rep\", he was more closely guarded than any other man on the floor. This year's has- ketball letter was the fourth in the sport Kingsland has cornered in his trophy chase.<x_0.5527><y_0.6883><class_Text>\n\n<x_0.6221><y_0.3242><x_0.7695><y_0.5961><class_Picture>\n\n<x_0.6211><y_0.6023>BELL-Won his first basketball letter with the team this season. This \"R\" made Bell the second four letter man of Rice. Enter Monsieur Jinx: Leroy-after four years of colege athletes without injuries -- sus- tained a painful broken shoulder while playing guard in one of the earlier games this year. He came back before the season closed, and played the same hard game-on the offensive most of the time.<x_0.7646><y_0.7539><class_Text>",
+  "elapsed_sec": 8.070909261703491,
+  "image_size": [
+    1690,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 155,
+  "render_size": [
+    1690,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

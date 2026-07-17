@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        333.8672301013025,
+        433.2,
+        1305.2483010130247,
+        1057.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        968.1907727930534,
+        1423.1999999999998,
+        1360.4492735166425,
+        1498.08
+      ],
+      "text": "PATRICK HENRY UNDERWOOD B.SC IN E.E. GALVESTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        969.9462807525325,
+        1514.8799999999999,
+        1118.5792879884225,
+        1537.4399999999998
+      ],
+      "text": "Goethe-Verein."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        969.9462807525325,
+        1786.8000000000002,
+        1362.3998379160637,
+        1861.92
+      ],
+      "text": "FRANCIS JOSEPH UNDERWOOD B,SC, IN E.E. Galveston, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        969.9462807525325,
+        1878.72,
+        1116.6287235890013,
+        1901.28
+      ],
+      "text": "Goethe-Verei."
+    }
+  ],
+  "raw_text": "<x_0.2559><y_0.1805><x_0.7539><y_0.4406><class_Picture>\n\n<x_0.5811><y_0.593>PATRICK HENRY UNDERWOOD B.SC IN E.E. GALVESTON, TEXAS<x_0.7822><y_0.6242><class_Text>\n\n<x_0.582><y_0.6312>Goethe-Verein.<x_0.6582><y_0.6406><class_Text>\n\n<x_0.582><y_0.7445>FRANCIS JOSEPH UNDERWOOD B,SC, IN E.E. Galveston, TEXAS<x_0.7832><y_0.7758><class_Text>\n\n<x_0.582><y_0.7828>Goethe-Verei.<x_0.6572><y_0.7922><class_Text>",
+  "elapsed_sec": 1.3163343369960785,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 58,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

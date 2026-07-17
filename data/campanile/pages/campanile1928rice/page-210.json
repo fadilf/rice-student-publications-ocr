@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.6562285714285,
+        301.224,
+        1582.4564571428568,
+        967.296
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        574.3460571428571,
+        994.2239999999999,
+        656.1195428571428,
+        1018.7760000000001
+      ],
+      "text": "THE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1182.1741714285713,
+        998.184,
+        1314.1707428571428,
+        1023.0
+      ],
+      "text": "FIELD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        815.3739428571429,
+        1251.888,
+        1056.4018285714285,
+        1274.592
+      ],
+      "text": "COACH JOE BEDENK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.6562285714285,
+        1344.8159999999998,
+        1592.9732571428572,
+        1602.48
+      ],
+      "text": "When Coach Joe Bedenk left Rice to assume new responsibilities as head baseball coach and assistant football coach at the University of Florida, one of the most capable of collegiate baseball coaches in the South was lost to the Owls. Not only was Coach Bedenk thoroughly familiar with the fine points of the game, but he possessed the personality to make his players want to work and give their utmost for their team. As baseball is more a game of individual skill, this quality in a baseball coach is very valuable."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.80251428571427,
+        1606.7040000000002,
+        1595.1195428571427,
+        1734.48
+      ],
+      "text": "Coach Bedenk’s ability as a baseball coach was well attested by the fact that from one of the smallest squads in the history of the school, he turned out a team that was feared by every member of the Southwestern Conference."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.9488,
+        1740.816,
+        1597.0511999999999,
+        1821.072
+      ],
+      "text": "His enduring good humor gained for him the esteem of his men, and made him one of the most popular coaches ever to be on the Rice Campus."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.9488,
+        1827.4080000000001,
+        1595.1195428571427,
+        1953.0720000000001
+      ],
+      "text": "During Coach Bedenk’ s period tutorship at Rice, several players were developed, who not only were rated with the best in the conference, but were closely watched by big league scouts as prospective material."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.88045714285715,
+        1957.2959999999998,
+        1595.1195428571427,
+        2076.888
+      ],
+      "text": "Clifford Tolle was one Owl player whose play drew many comments from critics, and it is probable that he will be given an opportunity to show his wares in faster company, if he should choose to do so."
+    }
+  ],
+  "raw_text": "<x_0.1914><y_0.1141><x_0.7998><y_0.3664><class_Picture>\n\n<x_0.3301><y_0.3766>THE<x_0.3682><y_0.3859><class_Caption>\n\n<x_0.6133><y_0.3781>FIELD<x_0.6748><y_0.3875><class_Caption>\n\n<x_0.4424><y_0.4742>COACH JOE BEDENK<x_0.5547><y_0.4828><class_Caption>\n\n<x_0.1914><y_0.5094>When Coach Joe Bedenk left Rice to assume new responsibilities as head baseball coach and assistant football coach at the University of Florida, one of the most capable of collegiate baseball coaches in the South was lost to the Owls. Not only was Coach Bedenk thoroughly familiar with the fine points of the game, but he possessed the personality to make his players want to work and give their utmost for their team. As baseball is more a game of individual skill, this quality in a baseball coach is very valuable.<x_0.8047><y_0.607><class_Text>\n\n<x_0.1924><y_0.6086>Coach Bedenk’s ability as a baseball coach was well attested by the fact that from one of the smallest squads in the history of the school, he turned out a team that was feared by every member of the Southwestern Conference.<x_0.8057><y_0.657><class_Text>\n\n<x_0.1934><y_0.6594>His enduring good humor gained for him the esteem of his men, and made him one of the most popular coaches ever to be on the Rice Campus.<x_0.8066><y_0.6898><class_Text>\n\n<x_0.1934><y_0.6922>During Coach Bedenk’ s period tutorship at Rice, several players were developed, who not only were rated with the best in the conference, but were closely watched by big league scouts as prospective material.<x_0.8057><y_0.7398><class_Text>\n\n<x_0.1943><y_0.7414>Clifford Tolle was one Owl player whose play drew many comments from critics, and it is probable that he will be given an opportunity to show his wares in faster company, if he should choose to do so.<x_0.8057><y_0.7867><class_Text>",
+  "elapsed_sec": 6.245262384414673,
+  "image_size": [
+    1878,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 210,
+  "render_size": [
+    1878,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

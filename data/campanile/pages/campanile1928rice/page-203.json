@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.08125714285714,
+        284.88,
+        1425.101142857143,
+        1754.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.24880000000002,
+        1867.44,
+        350.5690285714286,
+        1942.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        369.68742857142854,
+        1869.3600000000001,
+        1264.9357714285713,
+        1961.2800000000002
+      ],
+      "text": "BASKETBALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1278.3966857142857,
+        1882.56,
+        1390.766057142857,
+        1940.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1187><x_0.793><y_0.7312><class_Picture>\n\n<x_0.1836><y_0.7781><x_0.2422><y_0.8094><class_Picture>\n\n<x_0.252><y_0.7789>BASKETBALL<x_0.7109><y_0.8172><class_Caption>\n\n<x_0.7178><y_0.7844><x_0.7754><y_0.8086><class_Picture>",
+  "elapsed_sec": 1.8240129947662354,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 203,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        44.0180864553314,
+        86.16,
+        1541.045636887608,
+        256.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        45.77355850144092,
+        331.92,
+        1533.4385913544668,
+        914.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        47.724082997118145,
+        1001.2800000000001,
+        643.9994213256484,
+        2011.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        44.0180864553314,
+        2092.56,
+        1535.389115850144,
+        2298.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        687.6911700288184,
+        1006.8,
+        1537.3396403458214,
+        1224.48
+      ],
+      "text": "from the addresses which, delivered morning and afternoon by members of the eminent visiting group of foreign scholars and scientists, formed the most notable and impressive part of the first two days."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        685.9356979827089,
+        1263.84,
+        1537.3396403458214,
+        2021.28
+      ],
+      "text": "This week of Academic Festival,--or feast of language, as it might be called,--culminated in the final dedicatory rites of Saturday morning, October 12,--one of the most picturesque and striking pages in the Institute’s history, and one which really deserves its place there and in our memory. Those students who were present on the campus that morning are probably carrying about with them yet, tucked away in closed drawers of their minds, little photographic images of scenes and incidents of the day;--people stream- ing in through the gates or along the newly-gravelled walks between rows of new and rather shaky- looking shrubs; the brilliant sun upon the still half-unfamiliar faces of the buildings; small groups of students hanging over the balconies of library and dormitory windows; a member of the faculty,"
+    }
+  ],
+  "raw_text": "<x_0.1055><y_0.0359><x_0.873><y_0.107><class_Picture>\n\n<x_0.1064><y_0.1383><x_0.8691><y_0.3812><class_Picture>\n\n<x_0.1074><y_0.4172><x_0.4131><y_0.8383><class_Picture>\n\n<x_0.1055><y_0.8719><x_0.8701><y_0.9578><class_Picture>\n\n<x_0.4355><y_0.4195>from the addresses which, delivered morning and afternoon by members of the eminent visiting group of foreign scholars and scientists, formed the most notable and impressive part of the first two days.<x_0.8711><y_0.5102><class_Text>\n\n<x_0.4346><y_0.5266>This week of Academic Festival,--or feast of language, as it might be called,--culminated in the final dedicatory rites of Saturday morning, October 12,--one of the most picturesque and striking pages in the Institute’s history, and one which really deserves its place there and in our memory. Those students who were present on the campus that morning are probably carrying about with them yet, tucked away in closed drawers of their minds, little photographic images of scenes and incidents of the day;--people stream- ing in through the gates or along the newly-gravelled walks between rows of new and rather shaky- looking shrubs; the brilliant sun upon the still half-unfamiliar faces of the buildings; small groups of students hanging over the balconies of library and dormitory windows; a member of the faculty,<x_0.8711><y_0.8422><class_Text>",
+  "elapsed_sec": 3.1681436896324158,
+  "image_size": [
+    1627,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 43,
+  "render_size": [
+    1627,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

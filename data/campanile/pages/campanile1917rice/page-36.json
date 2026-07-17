@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        564.836410140845,
+        720.4340000000001,
+        1156.4649307042255,
+        826.188
+      ],
+      "text": "GRADUATE STUDENTS 1916-17"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        378.3170095774648,
+        881.122,
+        1333.3435605633802,
+        1767.8100000000002
+      ],
+      "text": "BESSIE WALKER BANKHEAD ..... Phoenix, Arizona James Lee Bramlette Tolar, Texas Harry Marshall Bullbrook Greenville, Texas Walter Perrin Clyce Sherman, Texas Alice Crowell Dean Houston, Texas Lenard Gabert Houston, Texas Oscar Frederick Green Houston, Texas Opal Josephine Hall Houston, Texas Hildegarde Elizabeth Kalb Bellaire, Texas Ervin Frederic Kalb Houston, Texas William Perry Houston, Texas Everett Ellis Porter Hughes Springs, Texas Ruth Robinson Clarendon, Texas Rollin Montfort Rolfe Dallas, Texas William Marion Standish Houston, Texas Herbert Wray Wilbur Kingsville, Texas Helen May Wood Bellaire, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3604><y_0.2977>GRADUATE STUDENTS 1916-17<x_0.6611><y_0.3414><class_Section-header>\n\n<x_0.2656><y_0.3641>BESSIE WALKER BANKHEAD ..... Phoenix, Arizona James Lee Bramlette Tolar, Texas Harry Marshall Bullbrook Greenville, Texas Walter Perrin Clyce Sherman, Texas Alice Crowell Dean Houston, Texas Lenard Gabert Houston, Texas Oscar Frederick Green Houston, Texas Opal Josephine Hall Houston, Texas Hildegarde Elizabeth Kalb Bellaire, Texas Ervin Frederic Kalb Houston, Texas William Perry Houston, Texas Everett Ellis Porter Hughes Springs, Texas Ruth Robinson Clarendon, Texas Rollin Montfort Rolfe Dallas, Texas William Marion Standish Houston, Texas Herbert Wray Wilbur Kingsville, Texas Helen May Wood Bellaire, Texas<x_0.751><y_0.7305><class_Text>",
+  "elapsed_sec": 2.842700719833374,
+  "image_size": [
+    1679,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 36,
+  "render_size": [
+    1679,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.73",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

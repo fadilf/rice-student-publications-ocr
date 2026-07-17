@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.2567988422576,
+        403.20000000000005,
+        1223.3245962373371,
+        1012.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        307.144497829233,
+        1344.48,
+        512.9290419681622,
+        1363.1999999999998
+      ],
+      "text": "MAUD MICHAUX"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        389.06820260492043,
+        1374.48,
+        427.10420839363246,
+        1389.36
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.3589001447178,
+        1396.8,
+        495.7640752532561,
+        1417.44
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        213.71246309696093,
+        1436.16,
+        604.215455861071,
+        1558.08
+      ],
+      "text": "Honor Council, '13-'14; Class Secretary '13-’14; Goethe-Verein, President '17; Young Women's Christian Association Cabinet Member '14, '15, '17; Tennis Club."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        387.1176382054993,
+        1627.44,
+        425.1536439942113,
+        1644.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        248.0423965267728,
+        1710.0,
+        564.2288856729378,
+        1726.8000000000002
+      ],
+      "text": "EUGENE RUSSELL MILLIS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        387.1176382054993,
+        1740.0,
+        423.3981360347323,
+        1754.8799999999999
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.40833574529665,
+        1762.5600000000002,
+        491.8629464544139,
+        1781.28
+      ],
+      "text": "HOUSTON, TTEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        210.0063907380608,
+        1800.0,
+        600.5093835021706,
+        1923.84
+      ],
+      "text": "Owl Literary Society, Vice-President '14, President '15; Inter-Society Debate '14, ’15, ’16; Assistant in Mathematics; Managing Editor Thresher ’16; Editor-in-Chief Thresher ’10-’17."
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.168><x_0.7119><y_0.4219><class_Picture>\n\n<x_0.2422><y_0.5602>MAUD MICHAUX<x_0.3477><y_0.568><class_Section-header>\n\n<x_0.2842><y_0.5727>B.A.<x_0.3037><y_0.5789><class_Text>\n\n<x_0.25><y_0.582>HOUSTON, TEXAS<x_0.3389><y_0.5906><class_Text>\n\n<x_0.1943><y_0.5984>Honor Council, '13-'14; Class Secretary '13-’14; Goethe-Verein, President '17; Young Women's Christian Association Cabinet Member '14, '15, '17; Tennis Club.<x_0.3945><y_0.6492><class_Text>\n\n<x_0.2832><y_0.6781><x_0.3027><y_0.6852><class_Picture>\n\n<x_0.2119><y_0.7125>EUGENE RUSSELL MILLIS<x_0.374><y_0.7195><class_Section-header>\n\n<x_0.2832><y_0.725>B.A.<x_0.3018><y_0.7312><class_Text>\n\n<x_0.249><y_0.7344>HOUSTON, TTEXAS<x_0.3369><y_0.7422><class_Text>\n\n<x_0.1924><y_0.75>Owl Literary Society, Vice-President '14, President '15; Inter-Society Debate '14, ’15, ’16; Assistant in Mathematics; Managing Editor Thresher ’16; Editor-in-Chief Thresher ’10-’17.<x_0.3926><y_0.8016><class_Text>",
+  "elapsed_sec": 1.4302878081798553,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 51,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

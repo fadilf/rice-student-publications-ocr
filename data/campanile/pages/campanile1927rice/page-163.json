@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        225.69446889952155,
+        309.35999999999996,
+        572.3199999999999,
+        453.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        724.6635789473684,
+        324.47999999999996,
+        894.3676937799042,
+        444.48
+      ],
+      "text": "# Junior Prom"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1046.711272727273,
+        303.84,
+        1393.336803827751,
+        451.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.74384688995218,
+        515.52,
+        1398.9936076555025,
+        588.72
+      ],
+      "text": "The Prom of the Class of Nineteen Twenty-eight proved this year, as formerly, to be one of the most outstanding events of the year."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.74384688995218,
+        594.48,
+        1400.9442296650718,
+        898.0799999999999
+      ],
+      "text": "The decorative scheme was distinctive as well as most effective in its simplicity. The entire dance hall of the River Oaks Country Club was disguised by a wealth of springtime blossoms which were placed in every available spot. At one end of the hall was a garden. On a mat of velvety grass with a banking of palms for a background were tall pedestal baskets filled with pink and white carnations, Easter lilies, and ferns. Wall baskets filled with the pink and white blossoms were hung on the walls along the entire length of the ballroom, and every chandelier was graced by clusters of pink carnations and ferns which were tied to it."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.6450909090909,
+        909.36,
+        1400.9442296650718,
+        1021.9200000000001
+      ],
+      "text": "The dance was given on the first of March, the hours being from ten o'clock until three. Two orchestras furnished the music for the occasion. First, Lee's Owls played, and, later in the evening, Vaughn's Virginians."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.6450909090909,
+        1027.44,
+        1400.9442296650718,
+        1140.0
+      ],
+      "text": "At midnight, Mr. Walter Boone, president of the class, led the grand march accompanied by Miss Dorothy Barnes, vice president. Almost immediately after the grand march, supper was served."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.6450909090909,
+        1143.8400000000001,
+        1400.9442296650718,
+        1256.1599999999999
+      ],
+      "text": "The committees for the Prom had for their general chairman Mr. Jack Ogg. Mr. C. W. Canterberry had charge of the finance; Mr. Harry Painter of the music; Miss Catherine Fondren of the refreshments; and Miss Helen Clarke of the decorations."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        229.40065071770331,
+        1496.1599999999999,
+        1391.3861818181817,
+        2083.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.1289><x_0.3535><y_0.1891><class_Picture>\n\n<x_0.4316><y_0.1352># Junior Prom<x_0.5186><y_0.1852><class_Section-header>\n\n<x_0.5967><y_0.1266><x_0.7744><y_0.1883><class_Picture>\n\n<x_0.1748><y_0.2148>The Prom of the Class of Nineteen Twenty-eight proved this year, as formerly, to be one of the most outstanding events of the year.<x_0.7773><y_0.2453><class_Text>\n\n<x_0.1748><y_0.2477>The decorative scheme was distinctive as well as most effective in its simplicity. The entire dance hall of the River Oaks Country Club was disguised by a wealth of springtime blossoms which were placed in every available spot. At one end of the hall was a garden. On a mat of velvety grass with a banking of palms for a background were tall pedestal baskets filled with pink and white carnations, Easter lilies, and ferns. Wall baskets filled with the pink and white blossoms were hung on the walls along the entire length of the ballroom, and every chandelier was graced by clusters of pink carnations and ferns which were tied to it.<x_0.7783><y_0.3742><class_Text>\n\n<x_0.1768><y_0.3789>The dance was given on the first of March, the hours being from ten o'clock until three. Two orchestras furnished the music for the occasion. First, Lee's Owls played, and, later in the evening, Vaughn's Virginians.<x_0.7783><y_0.4258><class_Text>\n\n<x_0.1768><y_0.4281>At midnight, Mr. Walter Boone, president of the class, led the grand march accompanied by Miss Dorothy Barnes, vice president. Almost immediately after the grand march, supper was served.<x_0.7783><y_0.475><class_Text>\n\n<x_0.1768><y_0.4766>The committees for the Prom had for their general chairman Mr. Jack Ogg. Mr. C. W. Canterberry had charge of the finance; Mr. Harry Painter of the music; Miss Catherine Fondren of the refreshments; and Miss Helen Clarke of the decorations.<x_0.7783><y_0.5234><class_Text>\n\n<x_0.1777><y_0.6234><x_0.7734><y_0.868><class_Picture>",
+  "elapsed_sec": 1.385368674993515,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 163,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

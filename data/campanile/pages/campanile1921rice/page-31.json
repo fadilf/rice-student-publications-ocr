@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        262.47748114285713,
+        296.15999999999997,
+        1441.5219154285717,
+        1235.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        159.49394742857143,
+        1522.56,
+        700.5475885714285,
+        1599.36
+      ],
+      "text": "_The Mess Hall_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        268.1337737142857,
+        1657.44,
+        1087.125929142857,
+        1833.84
+      ],
+      "text": "_Where memories of dances and dim- med lights were formed and legends of love were told._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1239.4557394285714,
+        1867.44,
+        1553.8675885714285,
+        2293.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.1234><x_0.8184><y_0.5148><class_Picture>\n\n<x_0.1611><y_0.6344>_The Mess Hall_<x_0.4385><y_0.6664><class_Section-header>\n\n<x_0.2168><y_0.6906>_Where memories of dances and dim- med lights were formed and legends of love were told._<x_0.6367><y_0.7641><class_Text>\n\n<x_0.7148><y_0.7781><x_0.876><y_0.9555><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 31,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

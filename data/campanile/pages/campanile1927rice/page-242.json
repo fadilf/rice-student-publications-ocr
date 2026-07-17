@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        309.63034786150706,
+        296.15999999999997,
+        1485.2640836388325,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        622.1702158859471,
+        793.2,
+        1159.4578541751528,
+        813.84
+      ],
+      "text": "THE OWLS FIND A HOLE IN SAM HOUSTON’S LINE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        311.58128336727765,
+        926.1600000000001,
+        1483.3131481330618,
+        1398.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        673.4798196877122,
+        1430.6399999999999,
+        1104.0512858112695,
+        1445.52
+      ],
+      "text": "ST. EDS, FAIL TO STOP THE RICE BACKS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        1574.88,
+        1481.3622126272912,
+        2053.2000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        732.5931655125595,
+        2085.12,
+        1054.692617515275,
+        2100.0
+      ],
+      "text": "TRINITY STOPS AN OWL BUCK"
+    }
+  ],
+  "raw_text": "<x_0.2158><y_0.1234><x_0.8184><y_0.3195><class_Picture>\n\n<x_0.376><y_0.3305>THE OWLS FIND A HOLE IN SAM HOUSTON’S LINE<x_0.6514><y_0.3391><class_Caption>\n\n<x_0.2168><y_0.3859><x_0.8174><y_0.5828><class_Picture>\n\n<x_0.4023><y_0.5961>ST. EDS, FAIL TO STOP THE RICE BACKS<x_0.623><y_0.6023><class_Caption>\n\n<x_0.2148><y_0.6562><x_0.8164><y_0.8555><class_Picture>\n\n<x_0.4326><y_0.8688>TRINITY STOPS AN OWL BUCK<x_0.5977><y_0.875><class_Caption>",
+  "elapsed_sec": 1.3924603760242462,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 242,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

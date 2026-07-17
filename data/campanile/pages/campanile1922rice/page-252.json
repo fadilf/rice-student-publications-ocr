@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        480.5129377289377,
+        318.72,
+        1211.941509157509,
+        365.52
+      ],
+      "text": "VARSITY TRACK SQUAD, 1921"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.719032967033,
+        399.35999999999996,
+        1440.5373186813185,
+        1323.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        257.7685567765568,
+        1357.44,
+        1436.831413919414,
+        1419.3600000000001
+      ],
+      "text": "_Top Row-Shelburne, Elliott, McCorquodale, Goss, Alexander, Lindsey (C), Coleman, Dyer, Hargis, Coach Rafferty, Coach Arbuckle_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        332.0816996336996,
+        1438.08,
+        1360.5677948717948,
+        1500.0
+      ],
+      "text": "_Bottom Row-Trainer Shelton, McGee, Hair, DePrato, Thomas, Winn, Lowman, Aitken, Athletic Manager Cain_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        691.9445567765569,
+        1715.52,
+        1006.3613186813186,
+        1741.92
+      ],
+      "text": "SEASON RECORD."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        455.74189010989016,
+        1775.52,
+        912.9335091575092,
+        1809.3600000000001
+      ],
+      "text": "Apr. 2-Baylor, 40; Rice, 77."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        455.74189010989016,
+        1822.56,
+        914.8839853479852,
+        1854.48
+      ],
+      "text": "Apr. 9-Texas, 66; Rice, 51."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        455.74189010989016,
+        1867.44,
+        1061.5597948717948,
+        1903.2
+      ],
+      "text": "Apr. 16-L. S. U., 681/6; Rice, 485 6."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        457.69236630036625,
+        1916.16,
+        952.9182710622708,
+        1950.0
+      ],
+      "text": "Apr. 22-S. M. U., 43; Rice, 74."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        457.69236630036625,
+        1963.1999999999998,
+        939.6550329670331,
+        1996.8
+      ],
+      "text": "Apr. 30-A. & M., 83; Rice, 34."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        457.69236630036625,
+        2006.1599999999999,
+        1091.9872234432235,
+        2041.92
+      ],
+      "text": "May 6-(T. I. A. A.); Rice first, 601/3."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        453.98646153846147,
+        2053.2000000000003,
+        1389.2397948717949,
+        2088.72
+      ],
+      "text": "May 13-14-(Conference): A. & M. first, 54; Rice second, 32."
+    }
+  ],
+  "raw_text": "<x_0.3359><y_0.1328>VARSITY TRACK SQUAD, 1921<x_0.7109><y_0.1523><class_Caption>\n\n<x_0.2227><y_0.1664><x_0.8281><y_0.5516><class_Picture>\n\n<x_0.2217><y_0.5656>_Top Row-Shelburne, Elliott, McCorquodale, Goss, Alexander, Lindsey (C), Coleman, Dyer, Hargis, Coach Rafferty, Coach Arbuckle_<x_0.8262><y_0.5914><class_Caption>\n\n<x_0.2598><y_0.5992>_Bottom Row-Trainer Shelton, McGee, Hair, DePrato, Thomas, Winn, Lowman, Aitken, Athletic Manager Cain_<x_0.7871><y_0.625><class_Caption>\n\n<x_0.4443><y_0.7148>SEASON RECORD.<x_0.6055><y_0.7258><class_Section-header>\n\n<x_0.3232><y_0.7398>Apr. 2-Baylor, 40; Rice, 77.<x_0.5576><y_0.7539><class_List-item>\n\n<x_0.3232><y_0.7594>Apr. 9-Texas, 66; Rice, 51.<x_0.5586><y_0.7727><class_List-item>\n\n<x_0.3232><y_0.7781>Apr. 16-L. S. U., 681/6; Rice, 485 6.<x_0.6338><y_0.793><class_List-item>\n\n<x_0.3242><y_0.7984>Apr. 22-S. M. U., 43; Rice, 74.<x_0.5781><y_0.8125><class_List-item>\n\n<x_0.3242><y_0.818>Apr. 30-A. & M., 83; Rice, 34.<x_0.5713><y_0.832><class_List-item>\n\n<x_0.3242><y_0.8359>May 6-(T. I. A. A.); Rice first, 601/3.<x_0.6494><y_0.8508><class_List-item>\n\n<x_0.3223><y_0.8555>May 13-14-(Conference): A. & M. first, 54; Rice second, 32.<x_0.8018><y_0.8703><class_List-item>",
+  "elapsed_sec": 1.405182272195816,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 252,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        201.88171632216682,
+        275.52,
+        863.0821382751247,
+        480.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        325.7714383464006,
+        579.36,
+        718.3165103349965,
+        646.8000000000001
+      ],
+      "text": "Charles Yancey Swartz<br> San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.83273556664292,
+        665.52,
+        842.2062323592303,
+        746.16
+      ],
+      "text": "Candidate for B.A. degree; Football '20-'23; Cap- tain '23; Basketball '22-'23-'24; Baseball '22-\"23- '24; R Association."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.12579900213825,
+        870.0,
+        666.8096022808269,
+        1501.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        950.6829023521026,
+        1672.56,
+        1402.343857448325,
+        2075.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        914.5890463292945,
+        1125.12,
+        1261.2851660727013,
+        1190.6399999999999
+      ],
+      "text": "Lillian Sidney Sweet Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        769.8234183891661,
+        1211.2800000000002,
+        1257.5782295081965,
+        1237.4399999999998
+      ],
+      "text": "Candidate for B. A. degree; Les Hiboux."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.1542523164647,
+        1689.36,
+        657.2496079828937,
+        1756.8
+      ],
+      "text": "Lonnie Thomas Greenville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.73477405559512,
+        1775.52,
+        847.8641881682112,
+        1828.0800000000002
+      ],
+      "text": "Candidate for B. . degree; Track '23-'14; R Asso- ciation."
+    }
+  ],
+  "raw_text": "<x_0.1816><y_0.1148><x_0.5205><y_0.2><class_Picture>\n\n<x_0.2451><y_0.2414>Charles Yancey Swartz<br> San Antonio, Texas<x_0.4463><y_0.2695><class_Caption>\n\n<x_0.1826><y_0.2773>Candidate for B.A. degree; Football '20-'23; Cap- tain '23; Basketball '22-'23-'24; Baseball '22-\"23- '24; R Association.<x_0.5098><y_0.3109><class_Caption>\n\n<x_0.1807><y_0.3625><x_0.4199><y_0.6258><class_Picture>\n\n<x_0.5654><y_0.6969><x_0.7969><y_0.8648><class_Picture>\n\n<x_0.5469><y_0.4688>Lillian Sidney Sweet Houston, Texas<x_0.7246><y_0.4961><class_Caption>\n\n<x_0.4727><y_0.5047>Candidate for B. A. degree; Les Hiboux.<x_0.7227><y_0.5156><class_Caption>\n\n<x_0.2822><y_0.7039>Lonnie Thomas Greenville, Texas<x_0.415><y_0.732><class_Caption>\n\n<x_0.1846><y_0.7398>Candidate for B. . degree; Track '23-'14; R Asso- ciation.<x_0.5127><y_0.7617><class_Caption>",
+  "elapsed_sec": 1.3997585773468018,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

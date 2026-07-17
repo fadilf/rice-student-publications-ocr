@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        229.44141962421716,
+        258.72,
+        1407.1712901878916,
+        885.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        347.6826889352819,
+        918.7199999999999,
+        1229.8093862212945,
+        1023.8399999999999
+      ],
+      "text": "SCHWARTZ, AUSTIN, DICKINSON, RODGERS, MORGAN, GRANT KNIPPEL, CARROLL, BARNES, RODGERS. MCKINNEY. DACAMARA FURMAN, SMITH. BEISSNER, KEITH, TOLLE, ALLNOCH, ABLES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        231.39259568545583,
+        1091.28,
+        1405.2201141266528,
+        1243.2
+      ],
+      "text": "At the start of the season, the 1928 baseball team seemed the most promising Rice had witnessed in a number of years, but several heart-breaking reverses early in the year dealt a blow to the spirit of the team which could not be overcome until the SMU-TCU trip late in the season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.3437717466945,
+        1254.48,
+        1407.1712901878916,
+        1406.1599999999999
+      ],
+      "text": "\"Wee\" Dick Kerr, one of the greatest heroes of the game, coached the Owls during the first part of the season, but left in the middle of the year to take over a semiprofessional team. He was ably succeeded by Charley Schwartz, a popular \"R\" man of a few years ago."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        599.1892832289492,
+        1470.0,
+        1039.374602644398,
+        1496.1599999999999
+      ],
+      "text": "# RESUME OF THE SEASON"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        231.39259568545583,
+        1548.72,
+        1361.3186527487821,
+        1678.0800000000002
+      ],
+      "text": "A & M-12, Rice-1<br> SMU- 2, Rice-4<br> Texas- 2, Rice--1<br> A \\& M-12. Rice-1<br{ SMU-10. Rice-7<br> Texas-10. Rice--9<br> A & M- 9, Rice-5<br> SMU 9, Rice-4<tbc>"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        231.39259568545583,
+        1704.48,
+        1359.3674766875436,
+        2013.84
+      ],
+      "text": "A \\& M- 4, Rice-1<sub>SMU- 5, Rice-6</sub><br> Texas-3, Rice-2<br> TCU- 8, Rice-10<br> Baylor-15. Rice- 1<br> TCU 3, Rice- 7<br> Baylor=24, Rice-11<br> TCu- 5, Rice 6<br> Baylor 6, Rice- 0<br> TCU~ 9, Rice-11 Baylor- 7, Rice- 1"
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1078><x_0.7891><y_0.3688><class_Picture>\n\n<x_0.2461><y_0.3828>SCHWARTZ, AUSTIN, DICKINSON, RODGERS, MORGAN, GRANT KNIPPEL, CARROLL, BARNES, RODGERS. MCKINNEY. DACAMARA FURMAN, SMITH. BEISSNER, KEITH, TOLLE, ALLNOCH, ABLES<x_0.6982><y_0.4266><class_Caption>\n\n<x_0.1865><y_0.4547>At the start of the season, the 1928 baseball team seemed the most promising Rice had witnessed in a number of years, but several heart-breaking reverses early in the year dealt a blow to the spirit of the team which could not be overcome until the SMU-TCU trip late in the season.<x_0.7881><y_0.518><class_Text>\n\n<x_0.1875><y_0.5227>\"Wee\" Dick Kerr, one of the greatest heroes of the game, coached the Owls during the first part of the season, but left in the middle of the year to take over a semiprofessional team. He was ably succeeded by Charley Schwartz, a popular \"R\" man of a few years ago.<x_0.7891><y_0.5859><class_Text>\n\n<x_0.375><y_0.6125># RESUME OF THE SEASON<x_0.6006><y_0.6234><class_Section-header>\n\n<x_0.1865><y_0.6453>A & M-12, Rice-1<br> SMU- 2, Rice-4<br> Texas- 2, Rice--1<br> A \\& M-12. Rice-1<br{ SMU-10. Rice-7<br> Texas-10. Rice--9<br> A & M- 9, Rice-5<br> SMU 9, Rice-4<tbc><x_0.7656><y_0.6992><class_List-item>\n\n<x_0.1865><y_0.7102>A \\& M- 4, Rice-1<sub>SMU- 5, Rice-6</sub><br> Texas-3, Rice-2<br> TCU- 8, Rice-10<br> Baylor-15. Rice- 1<br> TCU 3, Rice- 7<br> Baylor=24, Rice-11<br> TCu- 5, Rice 6<br> Baylor 6, Rice- 0<br> TCU~ 9, Rice-11 Baylor- 7, Rice- 1<x_0.7646><y_0.8391><class_List-item>",
+  "elapsed_sec": 2.1167193949222565,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 247,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

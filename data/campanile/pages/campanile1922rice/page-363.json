@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        185.4058901098901,
+        217.44,
+        1370.1251282051285,
+        999.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        183.45541391941393,
+        1021.9200000000001,
+        1356.86189010989,
+        1113.84
+      ],
+      "text": "A Jewelry Store Famous for its Jewels 415 MAIN STREET HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        265.37541391941386,
+        1395.1200000000001,
+        1269.0904615384616,
+        1546.8
+      ],
+      "text": "Long and Short Leaf Yellow Pine Southern Hardwoods"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        335.7876043956044,
+        1618.0800000000002,
+        1204.334652014652,
+        1661.2800000000002
+      ],
+      "text": "LUMBER - TIMBERS - PILING - TIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        337.73808058608057,
+        1845.1200000000001,
+        1196.727794871795,
+        1923.84
+      ],
+      "text": "Kirby-Bonner Lumber Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        608.2691282051281,
+        1940.6399999999999,
+        924.4413186813186,
+        1976.16
+      ],
+      "text": "HOUSTON, TEXas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        339.68855677655677,
+        2096.16,
+        1194.7773186813188,
+        2146.7999999999997
+      ],
+      "text": "Ask your retail dealer for “Kirby’s Stock”"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.0906><x_0.792><y_0.4164><class_Picture>\n\n<x_0.1836><y_0.4258>A Jewelry Store Famous for its Jewels 415 MAIN STREET HOUSTON, TEXAS<x_0.7852><y_0.4641><class_Caption>\n\n<x_0.2256><y_0.5813>Long and Short Leaf Yellow Pine Southern Hardwoods<x_0.7402><y_0.6445><class_Title>\n\n<x_0.2617><y_0.6742>LUMBER - TIMBERS - PILING - TIES<x_0.707><y_0.6922><class_Text>\n\n<x_0.2627><y_0.7688>Kirby-Bonner Lumber Company<x_0.7031><y_0.8016><class_Text>\n\n<x_0.4014><y_0.8086>HOUSTON, TEXas<x_0.5635><y_0.8234><class_Text>\n\n<x_0.2637><y_0.8734>Ask your retail dealer for “Kirby’s Stock”<x_0.7021><y_0.8945><class_Text>",
+  "elapsed_sec": 2.2089417576789856,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 363,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

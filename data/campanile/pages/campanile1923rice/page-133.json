@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        520.8329575504524,
+        476.15999999999997,
+        1109.153416283925,
+        551.28
+      ],
+      "text": "_The Fireside of Rice_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.99514766875436,
+        596.16,
+        1392.8810488517745,
+        750.0
+      ],
+      "text": "Across from the third entrance to the campus is located a building whose architecture is in keeping with that of the rest of the Institute and which we point out as the Autry House. We all make use of it, with little thought to the part it plays in our college existence, and not every one knows of its origin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.99514766875436,
+        772.5600000000001,
+        1392.8810488517745,
+        924.48
+      ],
+      "text": "The Autry House represents the beginning of a Community Center which, when completed, will have a Women's Dormitory, and a Church as well as the present students' union. It is at once a memorial to the late Judge James L. Autry of Houston, and a students' general gathering place."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        216.04512957550455,
+        948.7199999999999,
+        1394.8310669450243,
+        1687.4399999999998
+      ],
+      "text": "The idea of such a place was started in 1919, when Dr. Masterson and Mrs. Blake, under the auspices of the Episcopal Church, opened the Community House. Polly, famous scrambler of eggs and builder of chocolate pies, came with them, knowing the true way to convert heathen. The house was a dark-green ‘L’ shaped building that had served as a Hostess House at Camp Logan, and it suffered somewhat in transplanting. One side housed the Cafeteria, the Canteen, and a rest room, sometimes devoted to club meetings or banquets, and the other was a large room where Chapel was held on Sundays and dances on the other days. The floor was not ideal for either purpose, for it had some monstrous cracks--quite deadly to high heels and sinuous movements as to devout knees. The walls were not entirely tight, for at times during the winter a fine breeze could be had in some of the corners. It had a big iron stove, kept red hot in the winter time, where co-eds could toast their toes before labs and the eds gathered in the festive bull pen. In wet weather we had to reach the door by nimbly leaping from rock to rock after the fashion of the mountain Goat, for there was a low place between it and Main Street, and the Hermann Park drive was not in good condition then. The roof leaked in one or two small spots, but we didn't care. Like all old and somewhat imperfect things, it was dear to our hearts in those days."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        217.99514766875436,
+        1711.92,
+        1392.8810488517745,
+        1940.6399999999999
+      ],
+      "text": "In 1921 the new building was built, thanks to the zeal of Dr. Masterson and the beneficence of Mrs. Autry, and the name was changed through usage, rather than by intention, to Autry House. We have better equipment here and more luxurious furnishings, but even though there were no overstuffed chairs nor comfortable fireplaces in the old place, those of us who knew it will always hold some affection for the old Community House."
+    }
+  ],
+  "raw_text": "<x_0.335><y_0.1984>_The Fireside of Rice_<x_0.6367><y_0.2297><class_Title>\n\n<x_0.1797><y_0.2484>Across from the third entrance to the campus is located a building whose architecture is in keeping with that of the rest of the Institute and which we point out as the Autry House. We all make use of it, with little thought to the part it plays in our college existence, and not every one knows of its origin.<x_0.7822><y_0.3125><class_Text>\n\n<x_0.1797><y_0.3219>The Autry House represents the beginning of a Community Center which, when completed, will have a Women's Dormitory, and a Church as well as the present students' union. It is at once a memorial to the late Judge James L. Autry of Houston, and a students' general gathering place.<x_0.7822><y_0.3852><class_Text>\n\n<x_0.1787><y_0.3953>The idea of such a place was started in 1919, when Dr. Masterson and Mrs. Blake, under the auspices of the Episcopal Church, opened the Community House. Polly, famous scrambler of eggs and builder of chocolate pies, came with them, knowing the true way to convert heathen. The house was a dark-green ‘L’ shaped building that had served as a Hostess House at Camp Logan, and it suffered somewhat in transplanting. One side housed the Cafeteria, the Canteen, and a rest room, sometimes devoted to club meetings or banquets, and the other was a large room where Chapel was held on Sundays and dances on the other days. The floor was not ideal for either purpose, for it had some monstrous cracks--quite deadly to high heels and sinuous movements as to devout knees. The walls were not entirely tight, for at times during the winter a fine breeze could be had in some of the corners. It had a big iron stove, kept red hot in the winter time, where co-eds could toast their toes before labs and the eds gathered in the festive bull pen. In wet weather we had to reach the door by nimbly leaping from rock to rock after the fashion of the mountain Goat, for there was a low place between it and Main Street, and the Hermann Park drive was not in good condition then. The roof leaked in one or two small spots, but we didn't care. Like all old and somewhat imperfect things, it was dear to our hearts in those days.<x_0.7832><y_0.7031><class_Text>\n\n<x_0.1797><y_0.7133>In 1921 the new building was built, thanks to the zeal of Dr. Masterson and the beneficence of Mrs. Autry, and the name was changed through usage, rather than by intention, to Autry House. We have better equipment here and more luxurious furnishings, but even though there were no overstuffed chairs nor comfortable fireplaces in the old place, those of us who knew it will always hold some affection for the old Community House.<x_0.7822><y_0.8086><class_Text>",
+  "elapsed_sec": 1.9554500579833984,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 133,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        546.2472195121952,
+        679.3710000000001,
+        1334.3906731707318,
+        826.8707999999999
+      ],
+      "text": "# Order of Roots"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        842.293112195122,
+        910.1876000000001,
+        1219.0430048780486,
+        1334.0375999999999
+      ],
+      "text": "University Campus Vanity Fair Sports The Rack"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        542.3104390243902,
+        546.8876,
+        1338.1306146341462,
+        1661.2497999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.334><y_0.2805># Order of Roots<x_0.7344><y_0.3414><class_Title>\n\n<x_0.4844><y_0.3758>University Campus Vanity Fair Sports The Rack<x_0.6758><y_0.5508><class_Caption>\n\n<x_0.332><y_0.2258><x_0.7363><y_0.6859><class_Picture>",
+  "elapsed_sec": 1.4082424640655518,
+  "image_size": [
+    1746,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.69",
+  "page": 12,
+  "render_size": [
+    1746,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.55",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

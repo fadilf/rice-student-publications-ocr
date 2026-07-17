@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        520.4642479033405,
+        202.56,
+        1164.0313267945983,
+        253.2
+      ],
+      "text": "GRADUATES"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        505.0576420753376,
+        288.72,
+        1175.5375260838664,
+        343.2
+      ],
+      "text": "After Graduation—WHAT?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.9212577114428,
+        374.88,
+        1424.968524235963,
+        483.84000000000003
+      ],
+      "text": "Up to the present time, as a student, you have been a consumer only."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.97105444207534,
+        498.72,
+        1423.0183209665956,
+        596.16
+      ],
+      "text": "You must now prepare to make your contribution to the world."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        248.02085117270792,
+        622.5600000000001,
+        1423.0183209665956,
+        731.2800000000001
+      ],
+      "text": "Equipped with health, energy, enthusiasm and education, life now calls upon you to produce."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        316.66800625444205,
+        763.2,
+        1356.5163894811656,
+        806.16
+      ],
+      "text": "\"If you would be sure you are beginning right, begin to save.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        246.07064790334042,
+        828.72,
+        1421.2631380241648,
+        914.88
+      ],
+      "text": "A banking connection with this institution will assist you to become a producer"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        375.56414498933907,
+        946.8000000000001,
+        1297.425230419332,
+        1051.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.51434825870655,
+        1091.28,
+        1284.1638481876332,
+        1134.48
+      ],
+      "text": "\"In the very center of things - Serving all Houston\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        682.3311192608387,
+        1530.0,
+        979.347077185501,
+        1561.92
+      ],
+      "text": "Established 1868"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        666.9245134328357,
+        1710.0,
+        996.5088659559345,
+        1736.16
+      ],
+      "text": "COMPLIMENTS OF"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        451.81709282160625,
+        1786.8000000000002,
+        1219.2220793176973,
+        1837.4399999999998
+      ],
+      "text": "THEO KELLER CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        646.0573384506041,
+        1874.88,
+        1019.3262442075338,
+        1925.52
+      ],
+      "text": "Wholesale Grocers"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        208.0416841506752,
+        2295.12,
+        278.4440221748401,
+        2326.8
+      ],
+      "text": "[32]"
+    }
+  ],
+  "raw_text": "<x_0.3438><y_0.0844>GRADUATES<x_0.6738><y_0.1055><class_Title>\n\n<x_0.3359><y_0.1203>After Graduation—WHAT?<x_0.6797><y_0.143><class_Section-header>\n\n<x_0.2061><y_0.1562>Up to the present time, as a student, you have been a consumer only.<x_0.8076><y_0.2016><class_Text>\n\n<x_0.2051><y_0.2078>You must now prepare to make your contribution to the world.<x_0.8066><y_0.2484><class_Text>\n\n<x_0.2041><y_0.2594>Equipped with health, energy, enthusiasm and education, life now calls upon you to produce.<x_0.8066><y_0.3047><class_Text>\n\n<x_0.2393><y_0.318>\"If you would be sure you are beginning right, begin to save.\"<x_0.7725><y_0.3359><class_Text>\n\n<x_0.2031><y_0.3453>A banking connection with this institution will assist you to become a producer<x_0.8057><y_0.3812><class_Text>\n\n<x_0.2695><y_0.3945><x_0.7422><y_0.4383><class_Picture>\n\n<x_0.2705><y_0.4547>\"In the very center of things - Serving all Houston\"<x_0.7354><y_0.4727><class_Text>\n\n<x_0.4268><y_0.6375>Established 1868<x_0.5791><y_0.6508><class_Caption>\n\n<x_0.4189><y_0.7125>COMPLIMENTS OF<x_0.5879><y_0.7234><class_Caption>\n\n<x_0.3086><y_0.7445>THEO KELLER CO.<x_0.7021><y_0.7656><class_Caption>\n\n<x_0.4082><y_0.7812>Wholesale Grocers<x_0.5996><y_0.8023><class_Caption>\n\n<x_0.1836><y_0.9563>[32]<x_0.2197><y_0.9695><class_Page-footer>",
+  "elapsed_sec": 2.085130453109741,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 366,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

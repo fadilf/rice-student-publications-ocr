@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        404.8107104311543,
+        461.28000000000003,
+        1227.9276350486787,
+        851.2800000000001
+      ],
+      "text": "Among the many things for which this\ngreat jewelry store is famous, by no\nmeans the least in importance is\nthe creation of the official\nring of the"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        576.3015321279555,
+        914.88,
+        1058.3877897079278,
+        974.88
+      ],
+      "text": "RICE GRADUATE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        780.1785613351879,
+        1093.2,
+        856.2666392211405,
+        1228.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        519.1379248956886,
+        1385.52,
+        1126.867059805285,
+        1563.84
+      ],
+      "text": "Jewels, Platinum and Gold Jewelry,\nWatches, Silver, Crystal, China\nand Art Wares"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        400.9087577190542,
+        1740.0,
+        1254.4609134909597,
+        1807.44
+      ],
+      "text": "L. LECHENGER, Jeweler"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        631.5141630041725,
+        1845.1200000000001,
+        1018.1976767732963,
+        1867.44
+      ],
+      "text": "POST-DISPATCH BUILDING"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        719.1130013908206,
+        1923.84,
+        932.5498147426982,
+        1951.92
+      ],
+      "text": "PRESTON 0103"
+    }
+  ],
+  "raw_text": "<x_0.2754><y_0.1922>Among the many things for which this\ngreat jewelry store is famous, by no\nmeans the least in importance is\nthe creation of the official\nring of the<x_0.6973><y_0.3547><class_Text>\n\n<x_0.3633><y_0.3812>RICE GRADUATE<x_0.6104><y_0.4062><class_Title>\n\n<x_0.4678><y_0.4555><x_0.5068><y_0.5117><class_Picture>\n\n<x_0.334><y_0.5773>Jewels, Platinum and Gold Jewelry,\nWatches, Silver, Crystal, China\nand Art Wares<x_0.6455><y_0.6516><class_Caption>\n\n<x_0.2734><y_0.725>L. LECHENGER, Jeweler<x_0.7109><y_0.7531><class_Caption>\n\n<x_0.3916><y_0.7688>POST-DISPATCH BUILDING<x_0.5898><y_0.7781><class_Caption>\n\n<x_0.4365><y_0.8016>PRESTON 0103<x_0.5459><y_0.8133><class_Caption>",
+  "elapsed_sec": 1.702899843454361,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 449,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.55393586005832,
+        337.44,
+        1457.3261807580175,
+        909.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        223.02725597667637,
+        1012.56,
+        560.2215743440233,
+        1033.2
+      ],
+      "text": "## WILLIAM HENRY MOLER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.1689189504373,
+        1051.92,
+        503.07991137026244,
+        1074.48
+      ],
+      "text": "**Browusville, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        192.6037084548105,
+        1091.28,
+        590.6451218658892,
+        1196.16
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '17-'20; Glee Club '20; Thresher Staff '19-'20; Congressional Club '19-’20; Track '19-\"20; Assistant in English '17-18."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        720.140221574344,
+        1168.0800000000002,
+        921.9887580174928,
+        1188.72
+      ],
+      "text": "# RITA MORALES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        731.6465632653061,
+        1207.44,
+        914.3828711370261,
+        1230.0
+      ],
+      "text": "**Houston, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        655.3926717201166,
+        1246.8,
+        967.8191020408163,
+        1271.28
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1055.3843125364433,
+        1344.48,
+        1447.7700664723031,
+        1363.1999999999998
+      ],
+      "text": "## WILLARD HOUGHTON MOORE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1173.5680932944606,
+        1383.84,
+        1329.5862857142856,
+        1404.48
+      ],
+      "text": "**Dallas, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1053.4340851311956,
+        1423.1999999999998,
+        1449.720293877551,
+        1528.0800000000002
+      ],
+      "text": "Candidate for B.S. degree; Y.M.C. A. 16-'20 Engineering Society; Dal-las Club; The Glee Club '30; Bas-ke:ball and Track '18-'20; Assistant in Chemistry '19-20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        181.29238950437318,
+        1865.52,
+        1476.2433865889213,
+        2218.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1406><x_0.835><y_0.3789><class_Picture>\n\n<x_0.2021><y_0.4219>## WILLIAM HENRY MOLER<x_0.375><y_0.4305><class_Section-header>\n\n<x_0.2314><y_0.4383>**Browusville, Texas.**<x_0.3457><y_0.4477><class_Text>\n\n<x_0.1865><y_0.4547>Candidate for B. S. degree; Engineering Society '17-'20; Glee Club '20; Thresher Staff '19-'20; Congressional Club '19-’20; Track '19-\"20; Assistant in English '17-18.<x_0.3906><y_0.4984><class_Text>\n\n<x_0.457><y_0.4867># RITA MORALES<x_0.5605><y_0.4953><class_Section-header>\n\n<x_0.4629><y_0.5031>**Houston, Texas.**<x_0.5566><y_0.5125><class_Text>\n\n<x_0.4238><y_0.5195>Candidate for B.A. degree.<x_0.584><y_0.5297><class_Text>\n\n<x_0.6289><y_0.5602>## WILLARD HOUGHTON MOORE<x_0.8301><y_0.568><class_Section-header>\n\n<x_0.6895><y_0.5766>**Dallas, Texas.**<x_0.7695><y_0.5852><class_Text>\n\n<x_0.6279><y_0.593>Candidate for B.S. degree; Y.M.C. A. 16-'20 Engineering Society; Dal-las Club; The Glee Club '30; Bas-ke:ball and Track '18-'20; Assistant in Chemistry '19-20.<x_0.8311><y_0.6367><class_Text>\n\n<x_0.1807><y_0.7773><x_0.8447><y_0.9242><class_Picture>",
+  "elapsed_sec": 1.3092797100543976,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 58,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

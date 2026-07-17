@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        691.3197518952446,
+        715.2166,
+        944.9821596140592,
+        760.7502
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        501.22053866299115,
+        900.7418,
+        1116.1895255685733,
+        1008.5208
+      ],
+      "text": "Jesse H. Jones"
+    }
+  ],
+  "raw_text": "<x_0.415><y_0.2953>Compliments of<x_0.5439><y_0.3141><class_Caption>\n\n<x_0.3184><y_0.3719>Jesse H. Jones<x_0.6309><y_0.4164><class_Caption>",
+  "elapsed_sec": 1.616772174835205,
+  "image_size": [
+    1716,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.42",
+  "page": 379,
+  "render_size": [
+    1716,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.42",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

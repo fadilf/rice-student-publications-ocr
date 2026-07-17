@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        313.5322188730482,
+        284.88,
+        664.1153292600137,
+        433.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        793.6574468431771,
+        300.0,
+        1008.8456331296675,
+        425.52000000000004
+      ],
+      "text": "# Reserve Football"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1140.3386862186014,
+        283.2,
+        1485.2640836388325,
+        434.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        315.4831543788187,
+        496.79999999999995,
+        1481.3622126272912,
+        1089.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        700.2076361167684,
+        1117.44,
+        1087.0781469110657,
+        1136.16
+      ],
+      "text": "A GROUP INCLUDING RESERVE MEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        309.63034786150706,
+        1239.36,
+        1488.9708610997964,
+        1430.6399999999999
+      ],
+      "text": "To add interest to the season as far as the squad was concerned, a game was scheduled for those varsity players who through illness or other causes had been unable to see much service. This game, played well toward the close of the regular season, was staged on Rice Field with the Houston Athletic Club providing the opposition and Ashcraft the coaching."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.67941235573653,
+        1436.16,
+        1487.0199255940256,
+        1550.64
+      ],
+      "text": "It seemed evident that many potential stars had been warming the Varsity bench all season and probable that these same stars would get their big chance sooner, since they had an opportunity to play full a game."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        382.010055125594,
+        1725.12,
+        704.1095071283096,
+        2025.12
+      ],
+      "text": "_It is the usual thing for the Reserve squad to bear the brunt of daily scrimmage during the season. They suffer quiet- ly, nursing broken bones, charley-horses, bruises, and hurt feelings, while they never receive any of_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1092.7358598778005,
+        1726.8000000000002,
+        1410.933440868975,
+        1826.16
+      ],
+      "text": "_the glory that will always be linked with college football._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1090.78492437203,
+        1828.0800000000002,
+        1408.9825053632044,
+        1991.28
+      ],
+      "text": "_The glory here was not in the 12 to 0 defeat of the II. .I.C. but in the mere fact that a game was played._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        736.4950365241004,
+        1657.44,
+        1058.399394976239,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        843.2112086897488,
+        2081.2799999999997,
+        953.6341583163612,
+        2098.08
+      ],
+      "text": "ASHCRAFT"
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.1187><x_0.3975><y_0.1805><class_Picture>\n\n<x_0.4639><y_0.125># Reserve Football<x_0.5742><y_0.1773><class_Title>\n\n<x_0.6416><y_0.118><x_0.8184><y_0.1812><class_Picture>\n\n<x_0.2188><y_0.207><x_0.8164><y_0.4539><class_Picture>\n\n<x_0.416><y_0.4656>A GROUP INCLUDING RESERVE MEN<x_0.6143><y_0.4734><class_Caption>\n\n<x_0.2158><y_0.5164>To add interest to the season as far as the squad was concerned, a game was scheduled for those varsity players who through illness or other causes had been unable to see much service. This game, played well toward the close of the regular season, was staged on Rice Field with the Houston Athletic Club providing the opposition and Ashcraft the coaching.<x_0.8203><y_0.5961><class_Text>\n\n<x_0.2148><y_0.5984>It seemed evident that many potential stars had been warming the Varsity bench all season and probable that these same stars would get their big chance sooner, since they had an opportunity to play full a game.<x_0.8193><y_0.6461><class_Text>\n\n<x_0.2529><y_0.7188>_It is the usual thing for the Reserve squad to bear the brunt of daily scrimmage during the season. They suffer quiet- ly, nursing broken bones, charley-horses, bruises, and hurt feelings, while they never receive any of_<x_0.418><y_0.8438><class_Text>\n\n<x_0.6172><y_0.7195>_the glory that will always be linked with college football._<x_0.7803><y_0.7609><class_Text>\n\n<x_0.6162><y_0.7617>_The glory here was not in the 12 to 0 defeat of the II. .I.C. but in the mere fact that a game was played._<x_0.7793><y_0.8297><class_Text>\n\n<x_0.4346><y_0.6906><x_0.5996><y_0.8562><class_Picture>\n\n<x_0.4893><y_0.8672>ASHCRAFT<x_0.5459><y_0.8742><class_Page-footer>",
+  "elapsed_sec": 1.289975643157959,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 280,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

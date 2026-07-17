@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        183.67482922755738,
+        230.64000000000001,
+        1358.5607304105777,
+        764.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.89663131524003,
+        832.56,
+        655.9692114126652,
+        890.64
+      ],
+      "text": "Roy Richard Ramsey Mercedes, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        374.1915969380654,
+        956.16,
+        659.6742457898399,
+        1016.16
+      ],
+      "text": "Edith Martha Rainey Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        345.526330967293,
+        1081.9199999999998,
+        688.3395117606124,
+        1140.0
+      ],
+      "text": "William Branton Rawson Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.7364720946416,
+        1205.52,
+        673.1293706332638,
+        1263.84
+      ],
+      "text": "Nell Elisabeth Rhodes Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        324.66113736951985,
+        1329.36,
+        709.2047053583855,
+        1389.36
+      ],
+      "text": "Wentworth Arnold Riemann Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.6118791927627,
+        1454.8799999999999,
+        629.2539635351426,
+        1513.1999999999998
+      ],
+      "text": "Vivian P. Ringer Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        859.7461021572722,
+        834.48,
+        1208.214335421016,
+        892.5600000000001
+      ],
+      "text": "Mary Randolph Roberson Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        884.5113319415449,
+        958.08,
+        1183.449105636743,
+        1018.08
+      ],
+      "text": "John Snell Robertson Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        871.0562070981209,
+        1080.0,
+        1198.6592467640917,
+        1141.92
+      ],
+      "text": "James Bradley Robnett Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        912.9815961029925,
+        1207.44,
+        1156.7338577592207,
+        1265.52
+      ],
+      "text": "Roberta Robinson Waco, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        934.0417915100907,
+        1331.28,
+        1135.8686641614472,
+        1387.4399999999998
+      ],
+      "text": "Adelle Rosench Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        876.9062613778705,
+        1453.2,
+        1191.0541762004177,
+        1514.8799999999999
+      ],
+      "text": "Edward Burns Rosench Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        185.6248473208072,
+        1580.6399999999999,
+        1356.805714126653,
+        2111.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1621><y_0.0961><x_0.7646><y_0.3187><class_Picture>\n\n<x_0.2617><y_0.3469>Roy Richard Ramsey Mercedes, Texas<x_0.4043><y_0.3711><class_Caption>\n\n<x_0.2598><y_0.3984>Edith Martha Rainey Houston, Texas<x_0.4062><y_0.4234><class_Caption>\n\n<x_0.2451><y_0.4508>William Branton Rawson Houston, Texas<x_0.4209><y_0.475><class_Caption>\n\n<x_0.2529><y_0.5023>Nell Elisabeth Rhodes Houston, Texas<x_0.4131><y_0.5266><class_Caption>\n\n<x_0.2344><y_0.5539>Wentworth Arnold Riemann Houston, Texas<x_0.4316><y_0.5789><class_Caption>\n\n<x_0.2754><y_0.6062>Vivian P. Ringer Houston, Texas<x_0.3906><y_0.6305><class_Caption>\n\n<x_0.5088><y_0.3477>Mary Randolph Roberson Houston, Texas<x_0.6875><y_0.3719><class_Caption>\n\n<x_0.5215><y_0.3992>John Snell Robertson Houston, Texas<x_0.6748><y_0.4242><class_Caption>\n\n<x_0.5146><y_0.45>James Bradley Robnett Houston, Texas<x_0.6826><y_0.4758><class_Caption>\n\n<x_0.5361><y_0.5031>Roberta Robinson Waco, Texas<x_0.6611><y_0.5273><class_Caption>\n\n<x_0.5469><y_0.5547>Adelle Rosench Houston, Texas<x_0.6504><y_0.5781><class_Caption>\n\n<x_0.5176><y_0.6055>Edward Burns Rosench Houston, Texas<x_0.6787><y_0.6312><class_Caption>\n\n<x_0.1631><y_0.6586><x_0.7637><y_0.8797><class_Picture>",
+  "elapsed_sec": 1.078770250082016,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 107,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

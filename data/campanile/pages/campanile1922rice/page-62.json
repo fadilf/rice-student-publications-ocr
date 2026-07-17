@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        298.4710234522942,
+        253.2,
+        555.6785211944647,
+        350.64000000000004
+      ],
+      "text": "CLASS 28"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        810.7409981063364,
+        510.0,
+        1235.4551225054624,
+        536.16
+      ],
+      "text": "MARION RANDALL RANDLETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        898.4918502549162,
+        556.8000000000001,
+        1149.8492911871813,
+        586.8
+      ],
+      "text": "Lancaster, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        654.739483175528,
+        609.36,
+        1189.824679388201,
+        637.44
+      ],
+      "text": "Candidate for B. A. degree; Alpha Rho."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        831.8012026219957,
+        948.7199999999999,
+        1212.6399009468316,
+        980.6400000000001
+      ],
+      "text": "JOHN CASPAR REINHARDT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        888.9367574654043,
+        995.52,
+        1155.5043461034231,
+        1025.52
+      ],
+      "text": "Texarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        652.789464238893,
+        1048.08,
+        1016.4679959213402,
+        1076.16
+      ],
+      "text": "Candidate for B.A. degree."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        858.321460160233,
+        1383.84,
+        1178.319567662054,
+        1410.0
+      ],
+      "text": "MARIE ROSE REMMEL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        906.0969241077931,
+        1430.6399999999999,
+        1136.3941605243992,
+        1460.64
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        650.8394453022579,
+        1485.1200000000001,
+        1014.5179769847051,
+        1511.2800000000002
+      ],
+      "text": "Candidate for B. **A. degree.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        818.3460719592134,
+        1798.08,
+        1218.2949558630735,
+        1826.16
+      ],
+      "text": "CAMPBELL WILEY RIDDICK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        904.1469051711579,
+        1845.1200000000001,
+        1134.444141587764,
+        1874.88
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        650.8394453022579,
+        1897.4399999999998,
+        1193.529715367808,
+        1925.52
+      ],
+      "text": "Candidate for B.**A. degree; Alpha Rho**"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.1055>CLASS 28<x_0.3721><y_0.1461><class_Caption>\n\n<x_0.5029><y_0.2125>MARION RANDALL RANDLETT<x_0.7207><y_0.2234><class_Text>\n\n<x_0.5479><y_0.232>Lancaster, Texas<x_0.6768><y_0.2445><class_Text>\n\n<x_0.4229><y_0.2539>Candidate for B. A. degree; Alpha Rho.<x_0.6973><y_0.2656><class_Text>\n\n<x_0.5137><y_0.3953>JOHN CASPAR REINHARDT<x_0.709><y_0.4086><class_Text>\n\n<x_0.543><y_0.4148>Texarkana, Texas<x_0.6797><y_0.4273><class_Text>\n\n<x_0.4219><y_0.4367>Candidate for B.A. degree.<x_0.6084><y_0.4484><class_Text>\n\n<x_0.5273><y_0.5766>MARIE ROSE REMMEL<x_0.6914><y_0.5875><class_Text>\n\n<x_0.5518><y_0.5961>Houston, Texas<x_0.6699><y_0.6086><class_Text>\n\n<x_0.4209><y_0.6188>Candidate for B. **A. degree.**<x_0.6074><y_0.6297><class_Text>\n\n<x_0.5068><y_0.7492>CAMPBELL WILEY RIDDICK<x_0.7119><y_0.7609><class_Text>\n\n<x_0.5508><y_0.7688>Houston, Texas<x_0.6689><y_0.7812><class_Text>\n\n<x_0.4209><y_0.7906>Candidate for B.**A. degree; Alpha Rho**<x_0.6992><y_0.8023><class_Text>",
+  "elapsed_sec": 1.3727590143680573,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 62,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

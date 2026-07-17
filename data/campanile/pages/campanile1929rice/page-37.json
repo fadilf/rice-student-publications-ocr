@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 37,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1720,
+        2400
+      ],
+      "text": "ALUMNI ASSOCIATION\n\nCLARENCE E. WADEMAN.....................President\n\nALLIE MAE AUTRY......................Vice-President\n\nERVIN F. KALB.....................Secretary-Treasurer\n\nWELDON B. CABANISS...............Executive Secretary\n\n\nExecutive Committee\n\nALSTON RANKIN KENNEDY\n\nJAMES LEWIS C. MCFADDIN\n\nWALTER LESLIE COLEMAN\n\nJAMES IRA CAMPBELL\n\nMRS. ANAH MARIE LELAND STREETMAN\n\nEDWIN DALE SHEPHERD\n"
+    }
+  ],
+  "raw_text": "ALUMNI ASSOCIATION\n\nCLARENCE E. WADEMAN.....................President\n\nALLIE MAE AUTRY......................Vice-President\n\nERVIN F. KALB.....................Secretary-Treasurer\n\nWELDON B. CABANISS...............Executive Secretary\n\n\nExecutive Committee\n\nALSTON RANKIN KENNEDY\n\nJAMES LEWIS C. MCFADDIN\n\nWALTER LESLIE COLEMAN\n\nJAMES IRA CAMPBELL\n\nMRS. ANAH MARIE LELAND STREETMAN\n\nEDWIN DALE SHEPHERD\n",
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.64",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

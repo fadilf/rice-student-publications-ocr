@@ -1,0 +1,79 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        570.2979935709294,
+        849.6376,
+        1141.209300349406,
+        1534.5792000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        697.0796768693222,
+        1562.9166,
+        1004.7811846261355,
+        1583.7458000000001
+      ],
+      "text": "ALSTON HARDY DUGGAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        779.7633833682739,
+        1591.2540000000001,
+        920.1288184486374,
+        1612.0832
+      ],
+      "text": "Cadet Major"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        729.7594275331936,
+        1621.529,
+        968.1641146051712,
+        1644.2957999999999
+      ],
+      "text": "(Absent in War Service)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        83.84218700209644,
+        2136.204,
+        1589.2762431865829,
+        2306.4706
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3594><y_0.3508><x_0.6494><y_0.6336><class_Picture>\n\n<x_0.4238><y_0.6453>ALSTON HARDY DUGGAN<x_0.5801><y_0.6539><class_Caption>\n\n<x_0.4658><y_0.657>Cadet Major<x_0.5371><y_0.6656><class_Caption>\n\n<x_0.4404><y_0.6695>(Absent in War Service)<x_0.5615><y_0.6789><class_Caption>\n\n<x_0.1123><y_0.882><x_0.877><y_0.9523><class_Picture>",
+  "elapsed_sec": 1.7648112773895264,
+  "image_size": [
+    1693,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 168,
+  "render_size": [
+    1693,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.68",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

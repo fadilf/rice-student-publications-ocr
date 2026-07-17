@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        693.5297142857144,
+        296.15999999999997,
+        1068.8746285714287,
+        346.79999999999995
+      ],
+      "text": "## TO RICE 1928"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        367.73657142857144,
+        376.8,
+        1407.9335999999998,
+        1068.72
+      ],
+      "text": "For nearly four years you have been living in this institution under a triple imperative to govern yourselves, to educate your-selves, and to work out your own salvation. It has been a gay if arduous adventure in an austere but joyful faith. The advancement you have made towards usefulness to human society is gratifying alike to your families and to the life-long friends you have made here. Few of you, if any, will ever again have such years of plenty of time and opportunity for study and research. To most of you, earning a livelihood now assumes first importance and takes precedence over leisure for learning. Yet I should like to think that every one of you will turn from time to time to scholarly interests, for next to the resources of religion, I know of no retreat from the wear of work quite so restoring as some corner of knowledge that you may call your own in history, philosophy, literature, science, or art."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.68742857142854,
+        1074.48,
+        1405.9827428571427,
+        1719.3600000000001
+      ],
+      "text": "These spiritual disciplines make men and nations great and free. Our devotion to them is the true measure of our own civilization. They alone can justify its freedom, its gold, its speed, its hope. Only they can vindicate its ideal, whether ethical, social, and popular, or aesthetical, individual, and personal. They alone can evaluate its principles, integrate its processes, estimate its progress, vitality, and culture. Whatever their verdict respecting current civilization, the significant thing for us at the moment is that these spiritual disciplines--letters and history, science and philosophy, religion and art--are informing and animating our material prosperity with increasing power to do good, to seek beauty, to know truth. A considerable measure of such threefold power this place has offered you. We who keep the place confidently expect you to make good use of the power."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        880.2267428571429,
+        1754.8799999999999,
+        1169.733942857143,
+        1843.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        998.2536,
+        1845.1200000000001,
+        1337.3125714285716,
+        1955.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.418><y_0.1234>## TO RICE 1928<x_0.6104><y_0.1445><class_Title>\n\n<x_0.251><y_0.157>For nearly four years you have been living in this institution under a triple imperative to govern yourselves, to educate your-selves, and to work out your own salvation. It has been a gay if arduous adventure in an austere but joyful faith. The advancement you have made towards usefulness to human society is gratifying alike to your families and to the life-long friends you have made here. Few of you, if any, will ever again have such years of plenty of time and opportunity for study and research. To most of you, earning a livelihood now assumes first importance and takes precedence over leisure for learning. Yet I should like to think that every one of you will turn from time to time to scholarly interests, for next to the resources of religion, I know of no retreat from the wear of work quite so restoring as some corner of knowledge that you may call your own in history, philosophy, literature, science, or art.<x_0.7842><y_0.4453><class_Text>\n\n<x_0.252><y_0.4477>These spiritual disciplines make men and nations great and free. Our devotion to them is the true measure of our own civilization. They alone can justify its freedom, its gold, its speed, its hope. Only they can vindicate its ideal, whether ethical, social, and popular, or aesthetical, individual, and personal. They alone can evaluate its principles, integrate its processes, estimate its progress, vitality, and culture. Whatever their verdict respecting current civilization, the significant thing for us at the moment is that these spiritual disciplines--letters and history, science and philosophy, religion and art--are informing and animating our material prosperity with increasing power to do good, to seek beauty, to know truth. A considerable measure of such threefold power this place has offered you. We who keep the place confidently expect you to make good use of the power.<x_0.7832><y_0.7164><class_Text>\n\n<x_0.5137><y_0.7312><x_0.6621><y_0.768><class_Picture>\n\n<x_0.5742><y_0.7688><x_0.748><y_0.8148><class_Picture>",
+  "elapsed_sec": 1.666208654642105,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 22,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

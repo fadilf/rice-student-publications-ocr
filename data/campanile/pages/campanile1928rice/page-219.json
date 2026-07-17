@@ -1,0 +1,98 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.29794285714289,
+        268.08,
+        1432.7094857142858,
+        868.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        255.36719999999994,
+        907.4399999999999,
+        630.5170285714286,
+        1010.64
+      ],
+      "text": "_Standing:_ Kreimeyer, Cates, Yarbrough, Reynolds, Meyers, Herting, Chitwood, Hamilton, Frazee."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1009.763657142857,
+        911.28,
+        1409.884457142857,
+        1018.08
+      ],
+      "text": "_Sitting:_ Mucke, Barber, Mc- Kamey, Greer, Smiley (_Capt.) Hjertberg (_Coach),Weichert, Brun- son, Madden, Boone, Cabaniss."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        708.7464,
+        1140.0,
+        920.2193142857144,
+        1158.72
+      ],
+      "text": "CAPT. BILL SMILEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.68960000000004,
+        1265.52,
+        1426.8569142857143,
+        1460.64
+      ],
+      "text": "Captain Smiley was one of the outstanding performers in the Conference and was a most dependable winner until he was handicapped by injuries. Smiley is one of the greatest natural born athletes that Rice has ever known, and had it not been for defective eyesight, he would have undoubtedly excelled his even now excellent record. Further than that, he is a hard worker. a good sport, and an excellent leader."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        605.7411428571429,
+        1586.16,
+        1026.9312,
+        1618.0800000000002
+      ],
+      "text": "Track Scores for the ’27 Season"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        573.3569142857142,
+        1664.8799999999999,
+        1078.2387428571428,
+        1880.6399999999999
+      ],
+      "text": "\\begin{tabular}{ccccc}\nRice & 91 & T. C. U. & 24 & \\\\\nRice &  81 & Baylor & 36 & \\\\\nMice & 55 & A. \\& M. & 62 & \\\\\nPrice & 40 & Texas & 77 & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1117><x_0.7969><y_0.3617><class_Picture>\n\n<x_0.1934><y_0.3781>_Standing:_ Kreimeyer, Cates, Yarbrough, Reynolds, Meyers, Herting, Chitwood, Hamilton, Frazee.<x_0.3857><y_0.4211><class_Caption>\n\n<x_0.5801><y_0.3797>_Sitting:_ Mucke, Barber, Mc- Kamey, Greer, Smiley (_Capt.) Hjertberg (_Coach),Weichert, Brun- son, Madden, Boone, Cabaniss.<x_0.7852><y_0.4242><class_Caption>\n\n<x_0.4258><y_0.475>CAPT. BILL SMILEY<x_0.5342><y_0.4828><class_Caption>\n\n<x_0.1787><y_0.5273>Captain Smiley was one of the outstanding performers in the Conference and was a most dependable winner until he was handicapped by injuries. Smiley is one of the greatest natural born athletes that Rice has ever known, and had it not been for defective eyesight, he would have undoubtedly excelled his even now excellent record. Further than that, he is a hard worker. a good sport, and an excellent leader.<x_0.7939><y_0.6086><class_Text>\n\n<x_0.373><y_0.6609>Track Scores for the ’27 Season<x_0.5889><y_0.6742><class_Section-header>\n\n<x_0.3564><y_0.6937>\\begin{tabular}{ccccc}\nRice & 91 & T. C. U. & 24 & \\\\\nRice &  81 & Baylor & 36 & \\\\\nMice & 55 & A. \\& M. & 62 & \\\\\nPrice & 40 & Texas & 77 & \\\\\n\\end{tabular}<x_0.6152><y_0.7836><class_Table>",
+  "elapsed_sec": 1.6167535781860352,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 219,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        22.952421902017303,
+        108.72,
+        1522.1255492795387,
+        279.36
+      ],
+      "text": "THE CAMPANLEEN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        17.295900864553317,
+        344.88,
+        1518.2245002881843,
+        1128.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        13.394851873198846,
+        1218.72,
+        1514.5185037463975,
+        1704.48
+      ],
+      "text": "Chief among the exercises that followed were the dedicatory ode read by Henry Van Dyke, and addresses by Chief Justice Brown of Texas, the Bishop of Tennessee, and Dr. Lovett. With head bared in the sun he told us again the story of the Institute’s founding, and of William Marsh Rice,-\"the man of millions and the man in a million,\"- told how \"for this fair day we have worked and prayed and waited,\" and how he could visualize in these towers of the Texas prairie, the Parthenon of the Attic plain; reminded us that, in the spiritual life of the Institute now beginning, there were to be just three things,-and the first of these is-Scholarship, and the second of these is-Scholarship, and the third is-Scholarship; and ended by repeating again the Scriptural passage-\"Wisdom hath builder her house\"-etc. With this, and fitting spiritual music, the inaugural ceremonies of the Rice Institute came to an end."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        15.345376368876098,
+        1747.4399999999998,
+        1512.5679792507206,
+        1916.16
+      ],
+      "text": "But the impression must not be left that the entire festival was austerely academic in its nature. Within those few days there had been compressed so many severely taxing social events that, it is rumored, a number of the guests were seriously incapacitated toward the close."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        17.295900864553317,
+        1957.44,
+        1510.6174547550434,
+        2043.8400000000001
+      ],
+      "text": "On both Thursday and Friday mornings they were most sumptuously breakfast at the Bender Hotel,-along with the usual oratorical accessories. They were tendered"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        21.196949855907754,
+        2114.88,
+        1510.6174547550434,
+        2321.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0947><y_0.0453>THE CAMPANLEEN<x_0.8633><y_0.1164><class_Title>\n\n<x_0.0918><y_0.1437><x_0.8613><y_0.4703><class_Picture>\n\n<x_0.0898><y_0.5078>Chief among the exercises that followed were the dedicatory ode read by Henry Van Dyke, and addresses by Chief Justice Brown of Texas, the Bishop of Tennessee, and Dr. Lovett. With head bared in the sun he told us again the story of the Institute’s founding, and of William Marsh Rice,-\"the man of millions and the man in a million,\"- told how \"for this fair day we have worked and prayed and waited,\" and how he could visualize in these towers of the Texas prairie, the Parthenon of the Attic plain; reminded us that, in the spiritual life of the Institute now beginning, there were to be just three things,-and the first of these is-Scholarship, and the second of these is-Scholarship, and the third is-Scholarship; and ended by repeating again the Scriptural passage-\"Wisdom hath builder her house\"-etc. With this, and fitting spiritual music, the inaugural ceremonies of the Rice Institute came to an end.<x_0.8594><y_0.7102><class_Text>\n\n<x_0.0908><y_0.7281>But the impression must not be left that the entire festival was austerely academic in its nature. Within those few days there had been compressed so many severely taxing social events that, it is rumored, a number of the guests were seriously incapacitated toward the close.<x_0.8584><y_0.7984><class_Text>\n\n<x_0.0918><y_0.8156>On both Thursday and Friday mornings they were most sumptuously breakfast at the Bender Hotel,-along with the usual oratorical accessories. They were tendered<x_0.8574><y_0.8516><class_Text>\n\n<x_0.0938><y_0.8812><x_0.8574><y_0.9672><class_Picture>",
+  "elapsed_sec": 3.1681436896324158,
+  "image_size": [
+    1627,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 45,
+  "render_size": [
+    1627,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

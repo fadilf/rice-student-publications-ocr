@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.0738285714285,
+        277.44,
+        1447.9261714285713,
+        870.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        524.0002285714286,
+        916.8000000000001,
+        642.0270857142857,
+        939.36
+      ],
+      "text": "SLIME"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1074.5321142857142,
+        914.88,
+        1179.293142857143,
+        937.44
+      ],
+      "text": "TEAM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.8573714285716,
+        1149.36,
+        962.1627428571428,
+        1164.48
+      ],
+      "text": "CAPTAIN MORGAN"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        544.8743999999999,
+        1213.1999999999998,
+        1182.9997714285714,
+        1248.72
+      ],
+      "text": "FRESHMAN FOOTBALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.0246857142857,
+        1293.8400000000001,
+        1457.4853714285712,
+        1438.08
+      ],
+      "text": "While Coach H. O. Nicholas’ freshman football team, led by Captain Morgan, did not set the world afire with its play, it did indicate that next year Coach Rothgeb would have a well-trained and likely-looking crew of sophomores from which to pick his varsity additions."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        262.9755428571429,
+        1451.28,
+        1455.5345142857143,
+        1565.52
+      ],
+      "text": "A fine spirit was manifested throughout the year, especially when the varsity was scrimmaged. In this connection, it might be well to commend the frosh for their attitude and for the way in which they conducted themselves on the field of play."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.7313142857143,
+        1571.28,
+        1455.5345142857143,
+        1764.48
+      ],
+      "text": "The slimes started the year with Edinburg Junior college and emerged with a 6 to 6 tie on a mucky field. Schreiner Institute of Kerrville came to Houston and repeated their 1926 victory of 3 too. Allen Academy upset the dope and took a game from the yearlings, 18 too. The Slimes finished the season by swamping the new Houston Junior college in a farcical game, 45 too."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        754.3964571428572,
+        1790.6399999999999,
+        965.8693714285714,
+        1816.8
+      ],
+      "text": "_Season's Record_"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        483.81257142857146,
+        1848.72,
+        1206.0198857142857,
+        2064.48
+      ],
+      "text": "\\begin{tabular}{ccccc}\nFreshmen & 6 & & Edinburg & 6\\\\\nFreshmen 0 & & Schreiner & & 3\\\\\nFreshmen O & & Allen Academy & & 18\\\\\nFreshmen  48 & & Junior College & & 0\\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1156><x_0.8047><y_0.3625><class_Picture>\n\n<x_0.3311><y_0.382>SLIME<x_0.3916><y_0.3914><class_Caption>\n\n<x_0.6133><y_0.3812>TEAM<x_0.667><y_0.3906><class_Caption>\n\n<x_0.4561><y_0.4789>CAPTAIN MORGAN<x_0.5557><y_0.4852><class_Caption>\n\n<x_0.3418><y_0.5055>FRESHMAN FOOTBALL<x_0.6689><y_0.5203><class_Title>\n\n<x_0.1963><y_0.5391>While Coach H. O. Nicholas’ freshman football team, led by Captain Morgan, did not set the world afire with its play, it did indicate that next year Coach Rothgeb would have a well-trained and likely-looking crew of sophomores from which to pick his varsity additions.<x_0.8096><y_0.5992><class_Text>\n\n<x_0.1973><y_0.6047>A fine spirit was manifested throughout the year, especially when the varsity was scrimmaged. In this connection, it might be well to commend the frosh for their attitude and for the way in which they conducted themselves on the field of play.<x_0.8086><y_0.6523><class_Text>\n\n<x_0.1982><y_0.6547>The slimes started the year with Edinburg Junior college and emerged with a 6 to 6 tie on a mucky field. Schreiner Institute of Kerrville came to Houston and repeated their 1926 victory of 3 too. Allen Academy upset the dope and took a game from the yearlings, 18 too. The Slimes finished the season by swamping the new Houston Junior college in a farcical game, 45 too.<x_0.8086><y_0.7352><class_Text>\n\n<x_0.4492><y_0.7461>_Season's Record_<x_0.5576><y_0.757><class_Section-header>\n\n<x_0.3105><y_0.7703>\\begin{tabular}{ccccc}\nFreshmen & 6 & & Edinburg & 6\\\\\nFreshmen 0 & & Schreiner & & 3\\\\\nFreshmen O & & Allen Academy & & 18\\\\\nFreshmen  48 & & Junior College & & 0\\\\\n\\end{tabular}<x_0.6807><y_0.8602><class_Table>",
+  "elapsed_sec": 2.263075739145279,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 236,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

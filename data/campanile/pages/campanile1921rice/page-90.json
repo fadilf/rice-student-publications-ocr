@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        174.69520469208211,
+        354.48,
+        1338.6696703812315,
+        971.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        586.0949278592375,
+        1141.92,
+        921.4178885630498,
+        1188.72
+      ],
+      "text": "SMITH, GRACE CRAWFORD Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.027282111437,
+        1252.5600000000002,
+        570.8795753665689,
+        1299.36
+      ],
+      "text": "SOUTH, DUDLEY PRITCHETT San Marcos, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1009.0036997067449,
+        1254.48,
+        1300.4362205278592,
+        1301.28
+      ],
+      "text": "STREUSAND, BERNARD Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.07659589442812,
+        1364.8799999999999,
+        498.5091167155426,
+        1411.92
+      ],
+      "text": "STUART, JAMES BLAIR Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        908.15322228739,
+        1366.8,
+        1298.6806029325514,
+        1413.84
+      ],
+      "text": "SWINFORD, JEROME KENNETH Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        170.7938322580645,
+        1574.88,
+        1331.0619941348973,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.1477><x_0.7764><y_0.4047><class_Picture>\n\n<x_0.3906><y_0.4758>SMITH, GRACE CRAWFORD Houston, Texas<x_0.5625><y_0.4953><class_Caption>\n\n<x_0.1973><y_0.5219>SOUTH, DUDLEY PRITCHETT San Marcos, Texas<x_0.3828><y_0.5414><class_Caption>\n\n<x_0.6074><y_0.5227>STREUSAND, BERNARD Houston, Texas<x_0.7568><y_0.5422><class_Caption>\n\n<x_0.1963><y_0.5687>STUART, JAMES BLAIR Houston, Texas<x_0.3457><y_0.5883><class_Caption>\n\n<x_0.5557><y_0.5695>SWINFORD, JEROME KENNETH Houston, Texas<x_0.7559><y_0.5891><class_Caption>\n\n<x_0.1777><y_0.6562><x_0.7725><y_0.8539><class_Picture>",
+  "elapsed_sec": 1.1203775703907013,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 90,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

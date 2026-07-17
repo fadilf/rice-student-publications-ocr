@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        188.89827638483965,
+        1925.52,
+        320.3436034985422,
+        1950.0
+      ],
+      "text": "THE OWL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.44170728862971,
+        307.44,
+        1495.35561516035,
+        1942.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.8023>THE OWL<x_0.252><y_0.8125><class_Caption>\n\n<x_0.1777><y_0.1281><x_0.8545><y_0.8094><class_Picture>",
+  "elapsed_sec": 1.942261278629303,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 28,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        609.7039448275862,
+        305.52,
+        1326.0731586206896,
+        337.44
+      ],
+      "text": "THE LEGEND OF THE PLOWMAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.24,
+        384.48,
+        1642.3134896551726,
+        2011.92
+      ],
+      "text": "In the sweet by and by old Rowe Drake, hick farmer and ex-A&M student, was plowing in his garden and absentmindedly broke thru the crust of the earth. Following the passage that was thus revealed, he came at length to a huge set of jaws that wagged incessantly. \"Hello, Rowe! Guess you don't recognize me. I'm the remains of Carmen Lewis. This is one of the realms of the Hereafter, where all you have left is that part of your body that you used on earth.\" It was sad to see Carmen thus reduced, but really, all that was important about her was still intact. She kindly offered to point out some of Rowe's old class mates at Rice. First he came to a shoulder that he found to be quite cold. \"That's Margaret Dunn. The eyes that keep rolling around every time someone passes are Marjorie Nicks. The big ears yonder belong to Durell Carothers. He was always hunting dirt for the Rack.\" There was a sudden commotion as a pair of legs ran by, and Rowe recognized Claude Bracey without having to be told. \"And this nicely combed set of hair is sheik Nelson Russell. That neck there is Mary Hallie Berry. The sharp nose is Carl Illig. He used to go snooping around the Campanile office trying to find his picture. That stomaeh is Smokey Klearner and the cranium is Barnes Lathrop. The hand that bobs up and down is Handshaker Ridley, and the two tightly closed mouths are the two presidents, Calvin Coolidge and Eddie Lovett.\""
+    }
+  ],
+  "raw_text": "<x_0.3594><y_0.1273>THE LEGEND OF THE PLOWMAN<x_0.7266><y_0.1406><class_Title>\n\n<x_0.21><y_0.1602>In the sweet by and by old Rowe Drake, hick farmer and ex-A&M student, was plowing in his garden and absentmindedly broke thru the crust of the earth. Following the passage that was thus revealed, he came at length to a huge set of jaws that wagged incessantly. \"Hello, Rowe! Guess you don't recognize me. I'm the remains of Carmen Lewis. This is one of the realms of the Hereafter, where all you have left is that part of your body that you used on earth.\" It was sad to see Carmen thus reduced, but really, all that was important about her was still intact. She kindly offered to point out some of Rowe's old class mates at Rice. First he came to a shoulder that he found to be quite cold. \"That's Margaret Dunn. The eyes that keep rolling around every time someone passes are Marjorie Nicks. The big ears yonder belong to Durell Carothers. He was always hunting dirt for the Rack.\" There was a sudden commotion as a pair of legs ran by, and Rowe recognized Claude Bracey without having to be told. \"And this nicely combed set of hair is sheik Nelson Russell. That neck there is Mary Hallie Berry. The sharp nose is Carl Illig. He used to go snooping around the Campanile office trying to find his picture. That stomaeh is Smokey Klearner and the cranium is Barnes Lathrop. The hand that bobs up and down is Handshaker Ridley, and the two tightly closed mouths are the two presidents, Calvin Coolidge and Eddie Lovett.\"<x_0.8887><y_0.8383><class_Text>",
+  "elapsed_sec": 1.7143014073371887,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 298,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

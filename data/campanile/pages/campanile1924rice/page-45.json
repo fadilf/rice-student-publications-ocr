@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        546.1923218066338,
+        487.872,
+        1116.6143401552577,
+        544.5
+      ],
+      "text": "Graduate Students"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        413.6183768525054,
+        625.812,
+        1227.9449823570926,
+        886.688
+      ],
+      "text": "ANDER, HANS FREDRICH..... Houston, Texas<br>\nBELANGER, ALBERT BRANN. Morgan City, Louisiana<br>\nBRADLEY, GENEVIVE HARRIS  Austin, Texas<br>  COOPERMAN, EVA ELLA  Houston, Texas<br$\nCOTTINGHAM, MARY CASSIDY  Houston, Texas<tbc>"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        425.02681721947766,
+        905.564,
+        1226.1747071277348,
+        947.1880000000001
+      ],
+      "text": "DUNLAY, EDWARD ERIK  Houston, Texas<sup>1</sup>"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        423.25654199012,
+        966.064,
+        1224.2077346506703,
+        1024.628
+      ],
+      "text": "DUTTON, CATHERINE ELIZABETH  Houston, Texas<sub>2</sub>"
+    },
+    {
+      "cls": "Bibliography",
+      "bbox": [
+        421.2895695130558,
+        1047.376,
+        1222.240762173606,
+        1890.504
+      ],
+      "text": "GILLMAN, JOSEPH LEVINESS, Jr. Atlanta, Georgia<br>\nHaralson, MARGUERITE  Bastrop, Texas<br> JOHNSON, GAYLORD  Houston, Texas</br>\nJONES, ANITA EDGAR  Houston, Texas<<br>\nMACKENZIE, MARY LEE  Houston, Texas<u>MARIA, ALFRED JOSEPH  Norfolk, Virginia</u><br>\nMoORE, THOMAS WILLIAM LONG  Houston, Texas<o>Roos, CHARLES FREDERICK Houston, Texas</u><u>RUSSELL, REBECCA PEARL Houston, Texas</o><br>\nSHULT, ERNEST LEONARD  El Campo, Texas<br> VAughAN, WILLIAM SCOTT Nashville, Tennessee<br> WATT, James SILAS  El Campo, Texas<br> Wells, Nicholas Weekes Houston, Texas<br{WILLIAMS GEORGE GUION Bellaire, Texas<tbc}"
+    }
+  ],
+  "raw_text": "<x_0.3516><y_0.2016>Graduate Students<x_0.6416><y_0.225><class_Title>\n\n<x_0.2842><y_0.2586>ANDER, HANS FREDRICH..... Houston, Texas<br>\nBELANGER, ALBERT BRANN. Morgan City, Louisiana<br>\nBRADLEY, GENEVIVE HARRIS  Austin, Texas<br>  COOPERMAN, EVA ELLA  Houston, Texas<br$\nCOTTINGHAM, MARY CASSIDY  Houston, Texas<tbc><x_0.6982><y_0.3664><class_Bibliography>\n\n<x_0.29><y_0.3742>DUNLAY, EDWARD ERIK  Houston, Texas<sup>1</sup><x_0.6973><y_0.3914><class_Bibliography>\n\n<x_0.2891><y_0.3992>DUTTON, CATHERINE ELIZABETH  Houston, Texas<sub>2</sub><x_0.6963><y_0.4234><class_Bibliography>\n\n<x_0.2881><y_0.4328>GILLMAN, JOSEPH LEVINESS, Jr. Atlanta, Georgia<br>\nHaralson, MARGUERITE  Bastrop, Texas<br> JOHNSON, GAYLORD  Houston, Texas</br>\nJONES, ANITA EDGAR  Houston, Texas<<br>\nMACKENZIE, MARY LEE  Houston, Texas<u>MARIA, ALFRED JOSEPH  Norfolk, Virginia</u><br>\nMoORE, THOMAS WILLIAM LONG  Houston, Texas<o>Roos, CHARLES FREDERICK Houston, Texas</u><u>RUSSELL, REBECCA PEARL Houston, Texas</o><br>\nSHULT, ERNEST LEONARD  El Campo, Texas<br> VAughAN, WILLIAM SCOTT Nashville, Tennessee<br> WATT, James SILAS  El Campo, Texas<br> Wells, Nicholas Weekes Houston, Texas<br{WILLIAMS GEORGE GUION Bellaire, Texas<tbc}<x_0.6953><y_0.7812><class_Bibliography>",
+  "elapsed_sec": 9.330361604690552,
+  "image_size": [
+    1675,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 45,
+  "render_size": [
+    1675,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.77",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

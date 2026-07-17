@@ -1,0 +1,89 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.496296507484,
+        532.56,
+        703.0985602280826,
+        605.5200000000001
+      ],
+      "text": "CAMPBELL, \"_Bubba_\" Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        188.61478545972918,
+        631.92,
+        908.7359885958662,
+        1027.44
+      ],
+      "text": "\" Bubba,\" too, played his last game for the Gray and Blue on Thanksgiving day, even if it was for only one play. He received a twisted ankle in the Southwestern game which rendered him valueless for the rest of the season. This made \" Bubba's\" third year at end, he played a hard, consistent game, driving all the time. A fast man and a good tackler, it was rare, indeed, when the opposing team made a gain around his wing."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        889.8111019244476,
+        1329.36,
+        1150.857476835353,
+        1400.64
+      ],
+      "text": "WILLIS, \"_Norah_\" Denton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        666.8096022808269,
+        1428.72,
+        1388.8818246614399,
+        1882.56
+      ],
+      "text": "Another senior lineman, weighing only 170, but tough as a bull and as hard to move as a brick wall. \"Cap\" played the position of left tackle, and played with his head up. He had a natural love for man-sized football and practiced on each opposing tackle, much to the latter's discomfort. He showed the same fight on the gridiron as he did on the basketball court, and made as enviable a reputation for himself as a footballer as he did as captain of the basketball team for two years."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        998.28777191732,
+        373.2,
+        1387.1259073414112,
+        1168.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.27274126870986,
+        1213.1999999999998,
+        497.2660299358518,
+        1993.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2793><y_0.2219>CAMPBELL, \"_Bubba_\" Houston, Texas<x_0.4385><y_0.2523><class_Caption>\n\n<x_0.1748><y_0.2633>\" Bubba,\" too, played his last game for the Gray and Blue on Thanksgiving day, even if it was for only one play. He received a twisted ankle in the Southwestern game which rendered him valueless for the rest of the season. This made \" Bubba's\" third year at end, he played a hard, consistent game, driving all the time. A fast man and a good tackler, it was rare, indeed, when the opposing team made a gain around his wing.<x_0.5439><y_0.4281><class_Text>\n\n<x_0.5342><y_0.5539>WILLIS, \"_Norah_\" Denton, Texas<x_0.668><y_0.5836><class_Caption>\n\n<x_0.4199><y_0.5953>Another senior lineman, weighing only 170, but tough as a bull and as hard to move as a brick wall. \"Cap\" played the position of left tackle, and played with his head up. He had a natural love for man-sized football and practiced on each opposing tackle, much to the latter's discomfort. He showed the same fight on the gridiron as he did on the basketball court, and made as enviable a reputation for himself as a footballer as he did as captain of the basketball team for two years.<x_0.79><y_0.7844><class_Text>\n\n<x_0.5898><y_0.1555><x_0.7891><y_0.4867><class_Picture>\n\n<x_0.1777><y_0.5055><x_0.333><y_0.8305><class_Picture>",
+  "elapsed_sec": 5.942361354827881,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 225,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        214.43957569060777,
+        374.88,
+        559.4281458563537,
+        757.4399999999999
+      ],
+      "text": "College Young Men!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.34216132596686,
+        892.5600000000001,
+        730.9467845303867,
+        1141.92
+      ],
+      "text": "HERE you'll find Clothes that will give you lots of real pleasure in college life; they assure you the greatest amount of enjoyment at all times."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        220.09832486187844,
+        1216.8,
+        732.7029480662984,
+        1569.3600000000001
+      ],
+      "text": "Sakowitz College Clothes are designed for younger young men. Suits with new style ideas in pockets and lapels, close-fitting styles and waist- seam models. You'll like the fabrics and patterns."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        805.0959116022099,
+        307.44,
+        1485.511717127072,
+        1685.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        454.64372154696133,
+        1856.1599999999999,
+        1272.0402828729282,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        452.69242872928174,
+        2002.5600000000002,
+        744.2155756906078,
+        2026.8000000000002
+      ],
+      "text": "ON MAIN AT PRESTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1052.9100994475139,
+        2000.64,
+        1270.0889900552488,
+        2028.72
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1562>College Young Men!<x_0.3516><y_0.3156><class_Title>\n\n<x_0.1768><y_0.3719>HERE you'll find Clothes that will give you lots of real pleasure in college life; they assure you the greatest amount of enjoyment at all times.<x_0.4395><y_0.4758><class_Text>\n\n<x_0.1777><y_0.507>Sakowitz College Clothes are designed for younger young men. Suits with new style ideas in pockets and lapels, close-fitting styles and waist- seam models. You'll like the fabrics and patterns.<x_0.4404><y_0.6539><class_Text>\n\n<x_0.4775><y_0.1281><x_0.8262><y_0.7023><class_Picture>\n\n<x_0.2979><y_0.7734><x_0.7168><y_0.8305><class_Picture>\n\n<x_0.2969><y_0.8344>ON MAIN AT PRESTON<x_0.4463><y_0.8445><class_Caption>\n\n<x_0.6045><y_0.8336>HOUSTON, TEXAS<x_0.7158><y_0.8453><class_Caption>",
+  "elapsed_sec": 1.2495824694633484,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 264,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

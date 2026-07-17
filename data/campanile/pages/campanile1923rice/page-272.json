@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        674.4947911111111,
+        673.2,
+        1080.2149688888887,
+        710.64
+      ],
+      "text": "_Freshman Baseball_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.43128888888884,
+        776.1600000000001,
+        1533.5292444444447,
+        1038.72
+      ],
+      "text": "The Slime baseball squad doesn't get the publicity that the football squad does, and consequently everyone is not sure of its existence, but there was one, and it was a good one. Made up of Irvine, Bloxsom, Asbury, Moore, Hill, Hale, Speer, Fisher, Lindsey, Wilford, King, DaCamara, and coached by Hathorne and Nicholas, there was some doubt at times as to whether or not it was better than the regular squad."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.43128888888884,
+        1064.8799999999999,
+        1533.5292444444447,
+        1188.72
+      ],
+      "text": "It did not have a regular schedule arranged, but was combined with the first squad in the pre-season practice games, and worked out with them in the after- noons, serving as a second team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.4807111111111,
+        1216.8,
+        1533.5292444444447,
+        1563.84
+      ],
+      "text": "The Green Owls, or Owlets, as they were variously known, played three games as a Freshman team. Sam Houston Normal beat them in two good games, in which Hale, Wilford, and Irvine made promising showings. The third was with St. Thomas Academy, a prep school which usually has good athletic teams. The Slimes won eight to nothing, displaying excellent team work and a good knowledge of inside baseball. Wilford and King did the pitch- ing for the Slimes, and the rest of the team rendered errorless support besides making six hits."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        276.38186666666667,
+        1590.0,
+        1533.5292444444447,
+        1715.52
+      ],
+      "text": "The '22 freshman squad has supplied some stars to the '23 Owl team, who have admirably filled the places left by the three letter men who did not return to school this year."
+    }
+  ],
+  "raw_text": "<x_0.4131><y_0.2805>_Freshman Baseball_<x_0.6211><y_0.2961><class_Section-header>\n\n<x_0.208><y_0.3234>The Slime baseball squad doesn't get the publicity that the football squad does, and consequently everyone is not sure of its existence, but there was one, and it was a good one. Made up of Irvine, Bloxsom, Asbury, Moore, Hill, Hale, Speer, Fisher, Lindsey, Wilford, King, DaCamara, and coached by Hathorne and Nicholas, there was some doubt at times as to whether or not it was better than the regular squad.<x_0.8535><y_0.4328><class_Text>\n\n<x_0.208><y_0.4437>It did not have a regular schedule arranged, but was combined with the first squad in the pre-season practice games, and worked out with them in the after- noons, serving as a second team.<x_0.8535><y_0.4953><class_Text>\n\n<x_0.207><y_0.507>The Green Owls, or Owlets, as they were variously known, played three games as a Freshman team. Sam Houston Normal beat them in two good games, in which Hale, Wilford, and Irvine made promising showings. The third was with St. Thomas Academy, a prep school which usually has good athletic teams. The Slimes won eight to nothing, displaying excellent team work and a good knowledge of inside baseball. Wilford and King did the pitch- ing for the Slimes, and the rest of the team rendered errorless support besides making six hits.<x_0.8535><y_0.6516><class_Text>\n\n<x_0.209><y_0.6625>The '22 freshman squad has supplied some stars to the '23 Owl team, who have admirably filled the places left by the three letter men who did not return to school this year.<x_0.8535><y_0.7148><class_Text>",
+  "elapsed_sec": 1.7783313393592834,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 272,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

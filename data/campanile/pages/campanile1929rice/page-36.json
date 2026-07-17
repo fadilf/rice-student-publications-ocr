@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        380.45133742331285,
+        268.08,
+        1586.5439454669392,
+        1108.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        548.0400708929789,
+        1153.2,
+        767.1345385139741,
+        1214.8799999999999
+      ],
+      "text": "CHAPMAN SIMPSON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        801.4716946148603,
+        1155.1200000000001,
+        1020.5661622358555,
+        1213.1999999999998
+      ],
+      "text": "WEICHERT SMITH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1083.5826475800952,
+        1156.8,
+        1445.4884689843216,
+        1216.8
+      ],
+      "text": "ALLEN RICHTER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        818.6402726653032,
+        1406.1599999999999,
+        1152.0618623040218,
+        1432.56
+      ],
+      "text": "HALL COMMITTEE"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        565.2086489434221,
+        1485.1200000000001,
+        1409.200338104976,
+        1513.1999999999998
+      ],
+      "text": "TOM CHAPMAN .....Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        567.1596237218814,
+        1550.64,
+        1411.1513128834356,
+        1584.48
+      ],
+      "text": "RUDOLPH WEICHERT .....Secretary"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        873.8528588957056,
+        1642.56,
+        1049.2454914792095,
+        1670.64
+      ],
+      "text": "JOHN SMITH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        875.8038336741649,
+        1710.0,
+        1117.7247062031356,
+        1734.48
+      ],
+      "text": "HERBERT ALEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        877.7548084526246,
+        1773.84,
+        1092.9473265167007,
+        1800.0
+      ],
+      "text": "BYRON BassEL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        873.8528588957056,
+        1839.36,
+        1081.631672801636,
+        1867.44
+      ],
+      "text": "JOHN SIMPSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        872.0969815950921,
+        1904.8799999999999,
+        1077.729723244717,
+        1931.28
+      ],
+      "text": "J. Lewis GiddINGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        873.8528588957056,
+        1970.64,
+        1186.3990184049082,
+        1996.8
+      ],
+      "text": "MICHAEL KENDRICKS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        875.8038336741649,
+        2036.16,
+        1190.105870483981,
+        2062.56
+      ],
+      "text": "WILL SCOTT RICHTER"
+    }
+  ],
+  "raw_text": "<x_0.2539><y_0.1117><x_0.8721><y_0.4617><class_Picture>\n\n<x_0.3398><y_0.4805>CHAPMAN SIMPSON<x_0.4521><y_0.5062><class_Caption>\n\n<x_0.4697><y_0.4813>WEICHERT SMITH<x_0.582><y_0.5055><class_Caption>\n\n<x_0.6143><y_0.482>ALLEN RICHTER<x_0.7998><y_0.507><class_Caption>\n\n<x_0.4785><y_0.5859>HALL COMMITTEE<x_0.6494><y_0.5969><class_Section-header>\n\n<x_0.3486><y_0.6188>TOM CHAPMAN .....Chairman<x_0.7812><y_0.6305><class_List-item>\n\n<x_0.3496><y_0.6461>RUDOLPH WEICHERT .....Secretary<x_0.7822><y_0.6602><class_List-item>\n\n<x_0.5068><y_0.6844>JOHN SMITH<x_0.5967><y_0.6961><class_Text>\n\n<x_0.5078><y_0.7125>HERBERT ALEN<x_0.6318><y_0.7227><class_Text>\n\n<x_0.5088><y_0.7391>BYRON BassEL<x_0.6191><y_0.75><class_Text>\n\n<x_0.5068><y_0.7664>JOHN SIMPSON<x_0.6133><y_0.7781><class_Text>\n\n<x_0.5059><y_0.7937>J. Lewis GiddINGS<x_0.6113><y_0.8047><class_Text>\n\n<x_0.5068><y_0.8211>MICHAEL KENDRICKS<x_0.667><y_0.832><class_Text>\n\n<x_0.5078><y_0.8484>WILL SCOTT RICHTER<x_0.6689><y_0.8594><class_Text>",
+  "elapsed_sec": 3.0327091217041016,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 36,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

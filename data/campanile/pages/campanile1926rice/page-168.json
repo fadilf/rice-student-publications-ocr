@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        603.9754696629213,
+        151.92,
+        1053.517806741573,
+        183.84
+      ],
+      "text": "# SOUTHWEST RELAYS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.9398561797753,
+        219.35999999999999,
+        1489.6031280898876,
+        774.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        255.45826516853933,
+        798.7199999999999,
+        1396.379164044944,
+        826.8
+      ],
+      "text": "The big relay receives more interest from the spectators than any other one event"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        150.7275775280899,
+        864.48,
+        693.4938786516855,
+        1488.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        207.8711370786517,
+        1501.92,
+        640.2509033707864,
+        1531.9199999999998
+      ],
+      "text": "Adrian Paulen poses for a shot"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        148.77728539325844,
+        1678.0800000000002,
+        689.7883235955056,
+        2165.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        205.92084494382019,
+        2184.48,
+        638.300611235955,
+        2214.48
+      ],
+      "text": "Charles Paddock gets on the line"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1005.9306786516853,
+        1141.92,
+        1491.553420224719,
+        1696.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1036.3552359550563,
+        1725.12,
+        1428.754013483146,
+        1777.44
+      ],
+      "text": "Pole vaulters take wings in the Relays"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        895.3491146067415,
+        1882.56,
+        1495.4540044943822,
+        2167.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        941.1809797752809,
+        2190.0,
+        1449.622139325843,
+        2238.72
+      ],
+      "text": "The high school hurdles attract unusual attention"
+    }
+  ],
+  "raw_text": "<x_0.3818><y_0.0633># SOUTHWEST RELAYS<x_0.6123><y_0.0766><class_Title>\n\n<x_0.1572><y_0.0914><x_0.8359><y_0.3227><class_Picture>\n\n<x_0.2031><y_0.3328>The big relay receives more interest from the spectators than any other one event<x_0.7881><y_0.3445><class_Text>\n\n<x_0.1494><y_0.3602><x_0.4277><y_0.6203><class_Picture>\n\n<x_0.1787><y_0.6258>Adrian Paulen poses for a shot<x_0.4004><y_0.6383><class_Caption>\n\n<x_0.1484><y_0.6992><x_0.4258><y_0.9023><class_Picture>\n\n<x_0.1777><y_0.9102>Charles Paddock gets on the line<x_0.3994><y_0.9227><class_Caption>\n\n<x_0.5879><y_0.4758><x_0.8369><y_0.707><class_Picture>\n\n<x_0.6035><y_0.7188>Pole vaulters take wings in the Relays<x_0.8047><y_0.7406><class_Caption>\n\n<x_0.5312><y_0.7844><x_0.8389><y_0.9031><class_Picture>\n\n<x_0.5547><y_0.9125>The high school hurdles attract unusual attention<x_0.8154><y_0.9328><class_Caption>",
+  "elapsed_sec": 1.2617522776126862,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 168,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

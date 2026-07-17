@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        152.6240466472303,
+        324.47999999999996,
+        1213.5477551020408,
+        540.0
+      ],
+      "text": "When Normal Times Return—"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        341.21103673469383,
+        654.48,
+        1285.9011918367346,
+        1171.92
+      ],
+      "text": "Every dollar will have a greatly increased buying power. People with vision know this—thousands have opened Savings Accounts with this strong National Bank and are saving their dollars, which would buy very little TODAY—these dollars are growing in purchasing power and at the same time earning four per cent interest."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        339.26080932944603,
+        1205.52,
+        1287.6563965014577,
+        1582.56
+      ],
+      "text": "Think it over seriously and if you are not already a member of our large savings family, we invite you—there never was a better time for you to start than TODAY —there never was a better reason for you to save than TODAY."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        286.0196011661808,
+        1713.84,
+        1339.1424,
+        1920.0
+      ],
+      "text": "South Texas Commercial National Bank"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        644.0813527696794,
+        1983.84,
+        984.9811032069971,
+        2015.52
+      ],
+      "text": "213 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        527.8477994169097,
+        2081.2799999999997,
+        1097.314201749271,
+        2128.08
+      ],
+      "text": "\"Houston’s Bank of Service\""
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.1352>When Normal Times Return—<x_0.71><y_0.225><class_Section-header>\n\n<x_0.2627><y_0.2727>Every dollar will have a greatly increased buying power. People with vision know this—thousands have opened Savings Accounts with this strong National Bank and are saving their dollars, which would buy very little TODAY—these dollars are growing in purchasing power and at the same time earning four per cent interest.<x_0.7471><y_0.4883><class_Text>\n\n<x_0.2617><y_0.5023>Think it over seriously and if you are not already a member of our large savings family, we invite you—there never was a better time for you to start than TODAY —there never was a better reason for you to save than TODAY.<x_0.748><y_0.6594><class_Text>\n\n<x_0.2344><y_0.7141>South Texas Commercial National Bank<x_0.7744><y_0.8><class_Section-header>\n\n<x_0.418><y_0.8266>213 MAIN STREET<x_0.5928><y_0.8398><class_Caption>\n\n<x_0.3584><y_0.8672>\"Houston’s Bank of Service\"<x_0.6504><y_0.8867><class_Caption>",
+  "elapsed_sec": 1.2726895809173584,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 289,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

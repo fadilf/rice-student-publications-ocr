@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        312.57216815286625,
+        200.64,
+        1360.0061146496816,
+        264.48
+      ],
+      "text": "_When Better Automobiles Are Built_"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        407.7402496815287,
+        339.36,
+        1270.4935133757963,
+        412.56
+      ],
+      "text": "**Buick Will Build Them**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        221.10940127388534,
+        513.84,
+        1447.5685503184714,
+        570.0
+      ],
+      "text": "BRAZOS VALLEY BUICK COMPANY, HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        405.7900840764331,
+        592.5600000000001,
+        695.1946598726114,
+        624.48
+      ],
+      "text": "904 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        912.4431082802547,
+        590.64,
+        1272.248662420382,
+        622.5600000000001
+      ],
+      "text": "PHONE PRESTON 5770"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        228.71504713375793,
+        764.88,
+        933.309880254777,
+        976.8
+      ],
+      "text": "# Back on the CAMPUS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        169.62502929936304,
+        1046.16,
+        994.3500636942674,
+        1291.92
+      ],
+      "text": "You can pick the college youths from a crowd--clean cut and well groomed. They typify the whole- some ideals of their Alma Mater."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        236.32069299363056,
+        1359.3600000000001,
+        927.6543999999999,
+        1447.4399999999998
+      ],
+      "text": "Our Young Men's Department is devoted to clothes for the college men."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        371.4671694267516,
+        1522.56,
+        1300.9160968152867,
+        1636.8000000000002
+      ],
+      "text": "Green & Bridges"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        403.8399184713376,
+        1635.1200000000001,
+        1298.9659312101912,
+        1691.28
+      ],
+      "text": "CLOTHING - FURNISHINGS & HATS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        493.35251974522293,
+        1940.6399999999999,
+        1180.980912101911,
+        2062.56
+      ],
+      "text": "Yea Rice!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1043.8842700636944,
+        710.64,
+        1495.1525910828027,
+        1503.8400000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2354><y_0.0836>_When Better Automobiles Are Built_<x_0.7725><y_0.1102><class_Text>\n\n<x_0.2842><y_0.1414>**Buick Will Build Them**<x_0.7266><y_0.1719><class_Title>\n\n<x_0.1885><y_0.2141>BRAZOS VALLEY BUICK COMPANY, HOUSTON, TEXAS<x_0.8174><y_0.2375><class_Caption>\n\n<x_0.2832><y_0.2469>904 MAIN STREET<x_0.4316><y_0.2602><class_Caption>\n\n<x_0.543><y_0.2461>PHONE PRESTON 5770<x_0.7275><y_0.2594><class_Caption>\n\n<x_0.1924><y_0.3187># Back on the CAMPUS<x_0.5537><y_0.407><class_Section-header>\n\n<x_0.1621><y_0.4359>You can pick the college youths from a crowd--clean cut and well groomed. They typify the whole- some ideals of their Alma Mater.<x_0.585><y_0.5383><class_Text>\n\n<x_0.1963><y_0.5664>Our Young Men's Department is devoted to clothes for the college men.<x_0.5508><y_0.6031><class_Text>\n\n<x_0.2656><y_0.6344>Green & Bridges<x_0.7422><y_0.682><class_Caption>\n\n<x_0.2822><y_0.6813>CLOTHING - FURNISHINGS & HATS<x_0.7412><y_0.7047><class_Caption>\n\n<x_0.3281><y_0.8086>Yea Rice!<x_0.6807><y_0.8594><class_Caption>\n\n<x_0.6104><y_0.2961><x_0.8418><y_0.6266><class_Picture>",
+  "elapsed_sec": 1.352780431509018,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 322,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

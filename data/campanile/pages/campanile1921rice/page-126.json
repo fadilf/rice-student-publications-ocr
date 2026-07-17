@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.79311082802553,
+        333.84000000000003,
+        1020.872315923567,
+        2105.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.235414012739,
+        481.92,
+        1407.5901554140128,
+        530.64
+      ],
+      "text": "ROBERTSON, LAURA E. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1064.7510420382164,
+        705.12,
+        1426.5067617834393,
+        753.84
+      ],
+      "text": "FOBINSON, EDWARD PILLEY San Benito, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1119.9407286624203,
+        811.92,
+        1460.8296764331212,
+        858.72
+      ],
+      "text": "ROENSCH, MAX MOSS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1102.7792713375795,
+        958.08,
+        1420.8512815286624,
+        1005.12
+      ],
+      "text": "ROOS, ALBERT EARNEST Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1062.800876433121,
+        1104.48,
+        1365.6615949044585,
+        1151.28
+      ],
+      "text": "DUSHING, JOHN BYRON Groveton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1087.5679796178345,
+        1209.3600000000001,
+        1458.8795108280256,
+        1256.1599999999999
+      ],
+      "text": "St JOHN, RAYWARD POWELL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1114.285248407643,
+        1355.52,
+        1409.5403210191082,
+        1402.5600000000002
+      ],
+      "text": "St. LOUIS, SALLIE LEE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1062.800876433121,
+        1481.28,
+        1340.8944917197455,
+        1528.0800000000002
+      ],
+      "text": "JAMMONS, BONNIE K. Palestine, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1100.829105732484,
+        1586.16,
+        1457.1243617834393,
+        1635.1200000000001
+      ],
+      "text": "SANDERS, DEWITT ARTHUR Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1060.8507108280253,
+        1850.64,
+        1352.4004687898089,
+        1899.36
+      ],
+      "text": "SCHALER, CHARLOTTE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1060.8507108280253,
+        1955.52,
+        1455.174196178344,
+        2006.1599999999999
+      ],
+      "text": "SHELLHARDT, JOHN STANDISH Smithville, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.1391><x_0.5986><y_0.8773><class_Picture>\n\n<x_0.6475><y_0.2008>ROBERTSON, LAURA E. Houston, Texas<x_0.7969><y_0.2211><class_Text>\n\n<x_0.6211><y_0.2938>FOBINSON, EDWARD PILLEY San Benito, Texas<x_0.8066><y_0.3141><class_Text>\n\n<x_0.6494><y_0.3383>ROENSCH, MAX MOSS Houston, Texas<x_0.8242><y_0.3578><class_Text>\n\n<x_0.6406><y_0.3992>ROOS, ALBERT EARNEST Houston, Texas<x_0.8037><y_0.4188><class_Text>\n\n<x_0.6201><y_0.4602>DUSHING, JOHN BYRON Groveton, Texas<x_0.7754><y_0.4797><class_Text>\n\n<x_0.6328><y_0.5039>St JOHN, RAYWARD POWELL Houston, Texas<x_0.8232><y_0.5234><class_Text>\n\n<x_0.6465><y_0.5648>St. LOUIS, SALLIE LEE Houston, Texas<x_0.7979><y_0.5844><class_Text>\n\n<x_0.6201><y_0.6172>JAMMONS, BONNIE K. Palestine, Texas<x_0.7627><y_0.6367><class_Text>\n\n<x_0.6396><y_0.6609>SANDERS, DEWITT ARTHUR Houston, Texas<x_0.8223><y_0.6813><class_Text>\n\n<x_0.6191><y_0.7711>SCHALER, CHARLOTTE Houston, Texas<x_0.7686><y_0.7914><class_Text>\n\n<x_0.6191><y_0.8148>SHELLHARDT, JOHN STANDISH Smithville, Texas<x_0.8213><y_0.8359><class_Text>",
+  "elapsed_sec": 1.1153846085071564,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 126,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

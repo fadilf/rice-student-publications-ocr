@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.81471592356687,
+        320.64,
+        986.7444178343949,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1045.6394191082802,
+        438.71999999999997,
+        1388.4785324840764,
+        487.44
+      ],
+      "text": "MINCEY, WALTER MELVIN Waxahachie, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1022.8224815286624,
+        644.88,
+        1316.1273885350317,
+        691.92
+      ],
+      "text": "MILLS, JAMES VERNOR Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1116.235414012739,
+        768.7199999999999,
+        1413.2456356687896,
+        817.44
+      ],
+      "text": "MOORE, KATHERINE L Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1020.872315923567,
+        1003.1999999999999,
+        1312.2270573248406,
+        1050.0
+      ],
+      "text": "MOORE, MARY TERESE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1127.546374522293,
+        1136.16,
+        1417.1459668789807,
+        1183.2
+      ],
+      "text": "MOORE, MINNIE ELLA Anchor, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1024.772647133758,
+        1368.72,
+        1363.711429299363,
+        1415.52
+      ],
+      "text": "MOORE, WALTER PARKER Anchor, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1121.890894267516,
+        1494.48,
+        1418.901115923567,
+        1543.2
+      ],
+      "text": "MOUNT, ALLEN WADE Corpus Christi, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1066.701207643312,
+        1648.08,
+        1376.9725554140127,
+        1696.8
+      ],
+      "text": "OLIPHINT, TANNIE LEE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1024.772647133758,
+        1813.1999999999998,
+        1405.6399898089173,
+        1861.92
+      ],
+      "text": "MUCKELROY, ALEXANDER D. Nacogdoches, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1123.8410598726114,
+        1940.6399999999999,
+        1420.8512815286624,
+        1987.4399999999998
+      ],
+      "text": "NYE, SELDEN SPENCER San Antonio, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1336><x_0.5811><y_0.8695><class_Picture>\n\n<x_0.6113><y_0.1828>MINCEY, WALTER MELVIN Waxahachie, Texas<x_0.7871><y_0.2031><class_Text>\n\n<x_0.5996><y_0.2687>MILLS, JAMES VERNOR Beaumont, Texas<x_0.75><y_0.2883><class_Text>\n\n<x_0.6475><y_0.3203>MOORE, KATHERINE L Houston, Texas<x_0.7998><y_0.3406><class_Text>\n\n<x_0.5986><y_0.418>MOORE, MARY TERESE Houston, Texas<x_0.748><y_0.4375><class_Text>\n\n<x_0.6533><y_0.4734>MOORE, MINNIE ELLA Anchor, Texas<x_0.8018><y_0.493><class_Text>\n\n<x_0.6006><y_0.5703>MOORE, WALTER PARKER Anchor, Texas<x_0.7744><y_0.5898><class_Text>\n\n<x_0.6504><y_0.6227>MOUNT, ALLEN WADE Corpus Christi, Texas<x_0.8027><y_0.643><class_Text>\n\n<x_0.6221><y_0.6867>OLIPHINT, TANNIE LEE Houston, Texas<x_0.7812><y_0.707><class_Text>\n\n<x_0.6006><y_0.7555>MUCKELROY, ALEXANDER D. Nacogdoches, Texas<x_0.7959><y_0.7758><class_Text>\n\n<x_0.6514><y_0.8086>NYE, SELDEN SPENCER San Antonio, Texas<x_0.8037><y_0.8281><class_Text>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 104,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

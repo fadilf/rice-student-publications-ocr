@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.4503724137931,
+        230.64000000000001,
+        1221.3100137931035,
+        1434.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        523.8644965517242,
+        1479.36,
+        1337.3883586206898,
+        1541.28
+      ],
+      "text": "\"_Dinner at San Jacinto Inn_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.73633103448276,
+        1571.28,
+        1335.4374620689655,
+        1995.1200000000001
+      ],
+      "text": "... where the service is superb and the\nfoods delicious. Oysters, Fish, Shrimp, Chick-\nen ... prepared in the most appetizing way.\nAsk Long Distance for San Jacinto Inn ... say when and how many ... then leave it to\nus ... we’ll do the rest."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        480.16441379310345,
+        2051.28,
+        1131.7638620689654,
+        2111.28
+      ],
+      "text": "San Jacinto Inn"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        539.0814896551724,
+        2148.72,
+        1068.7499034482757,
+        2178.7200000000003
+      ],
+      "text": "AT THE BATTLE GROUND"
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.0961><x_0.6729><y_0.5977><class_Picture>\n\n<x_0.3154><y_0.6164>\"_Dinner at San Jacinto Inn_<x_0.7324><y_0.6422><class_Caption>\n\n<x_0.1836><y_0.6547>... where the service is superb and the\nfoods delicious. Oysters, Fish, Shrimp, Chick-\nen ... prepared in the most appetizing way.\nAsk Long Distance for San Jacinto Inn ... say when and how many ... then leave it to\nus ... we’ll do the rest.<x_0.7314><y_0.8313><class_Text>\n\n<x_0.293><y_0.8547>San Jacinto Inn<x_0.627><y_0.8797><class_Title>\n\n<x_0.3232><y_0.8953>AT THE BATTLE GROUND<x_0.5947><y_0.9078><class_Text>",
+  "elapsed_sec": 3.6757183969020844,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 307,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

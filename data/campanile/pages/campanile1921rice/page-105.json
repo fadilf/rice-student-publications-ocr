@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        327.78345987261145,
+        433.2,
+        600.026578343949,
+        481.92
+      ],
+      "text": "**ORR, FRANCES ANNA<br> Livingston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.743276433121,
+        637.44,
+        522.0199541401274,
+        686.16
+      ],
+      "text": "**PORTER, BOYD, JR. Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.43894012738855,
+        763.2,
+        662.8219108280254,
+        811.92
+      ],
+      "text": "**RAPER, WILLIAM BRYAN Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        268.6934420382166,
+        1006.8,
+        535.2810802547772,
+        1053.84
+      ],
+      "text": "**RATCLIFF, DOROTHY Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        320.17781401273885,
+        1132.56,
+        666.7222420382165,
+        1179.36
+      ],
+      "text": "**RITTER, JOSEPH CROCKER Ferris, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.64360764331207,
+        1368.72,
+        668.6724076433121,
+        1417.44
+      ],
+      "text": "**ROBERTSON, EARNEST MILTON Wichita Falls, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        348.65023184713374,
+        1496.1599999999999,
+        670.427556687898,
+        1545.1200000000001
+      ],
+      "text": "**ROBERTSON WILLIAM E. Mineral Wells, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.39875668789807,
+        1650.0,
+        672.3777222929937,
+        1698.72
+      ],
+      "text": "**SHAKLETT, MARY LEGRANDE Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        285.85489936305737,
+        1811.2800000000002,
+        672.3777222929937,
+        1861.92
+      ],
+      "text": "**SCHWARTZ, FRANCES LOUISE Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.22764840764336,
+        1938.7199999999998,
+        674.3278878980892,
+        1987.4399999999998
+      ],
+      "text": "**SHERRY, FRANK BERTROM Jonesboro, Arkansas**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        701.045156687898,
+        309.35999999999996,
+        1464.730007643312,
+        2085.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2432><y_0.1805>**ORR, FRANCES ANNA<br> Livingston, Texas**<x_0.3828><y_0.2008><class_Text>\n\n<x_0.2119><y_0.2656>**PORTER, BOYD, JR. Houston, Texas**<x_0.3428><y_0.2859><class_Text>\n\n<x_0.2461><y_0.318>**RAPER, WILLIAM BRYAN Houston, Texas**<x_0.415><y_0.3383><class_Text>\n\n<x_0.2129><y_0.4195>**RATCLIFF, DOROTHY Houston, Texas**<x_0.3496><y_0.4391><class_Text>\n\n<x_0.2393><y_0.4719>**RITTER, JOSEPH CROCKER Ferris, Texas**<x_0.417><y_0.4914><class_Text>\n\n<x_0.2139><y_0.5703>**ROBERTSON, EARNEST MILTON Wichita Falls, Texas**<x_0.418><y_0.5906><class_Text>\n\n<x_0.2539><y_0.6234>**ROBERTSON WILLIAM E. Mineral Wells, Texas**<x_0.4189><y_0.6438><class_Text>\n\n<x_0.2148><y_0.6875>**SHAKLETT, MARY LEGRANDE Houston, Texas**<x_0.4199><y_0.7078><class_Text>\n\n<x_0.2217><y_0.7547>**SCHWARTZ, FRANCES LOUISE Houston, Texas**<x_0.4199><y_0.7758><class_Text>\n\n<x_0.2383><y_0.8078>**SHERRY, FRANK BERTROM Jonesboro, Arkansas**<x_0.4209><y_0.8281><class_Text>\n\n<x_0.4346><y_0.1289><x_0.8262><y_0.8688><class_Picture>",
+  "elapsed_sec": 1.108871042728424,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

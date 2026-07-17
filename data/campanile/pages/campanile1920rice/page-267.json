@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        202.1598227405248,
+        718.08,
+        1356.3044011661807,
+        830.6400000000001
+      ],
+      "text": "PATRONZE OUR ADVERTISERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.738453644315,
+        873.8399999999999,
+        1268.7391906705539,
+        988.08
+      ],
+      "text": "THEY MADE THIS BOOK POSSIBLE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        662.9985586005831,
+        1380.0,
+        872.648004664723,
+        1505.52
+      ],
+      "text": "Skirt HALF OFF"
+    }
+  ],
+  "raw_text": "<x_0.1914><y_0.2992>PATRONZE OUR ADVERTISERS<x_0.7832><y_0.3461><class_Title>\n\n<x_0.4932><y_0.3641>THEY MADE THIS BOOK POSSIBLE<x_0.7383><y_0.4117><class_Text>\n\n<x_0.4277><y_0.575>Skirt HALF OFF<x_0.5352><y_0.6273><class_Caption>",
+  "elapsed_sec": 1.2824150621891022,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.63",
+  "page": 267,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

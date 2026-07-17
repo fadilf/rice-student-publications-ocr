@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        143.470652014652,
+        316.8,
+        1324.4839853479853,
+        849.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        320.5738901098901,
+        982.56,
+        1145.430271062271,
+        1014.48
+      ],
+      "text": "SOUTHWESTERN CONFERENCE--Continued"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        147.17655677655677,
+        1048.08,
+        1322.5335091575091,
+        1214.8799999999999
+      ],
+      "text": "Conference records were broken by Dickerson of Oklahoma A. & M. in the mile, 4:28 4/5; Loop of Texas in the two mile, 10:6 2/5; Dieterich of A. & M in the javelin throw, 179 feet 5 inches; and the A. & M team in the mile relay, which was paced off in 3:26 1/5. Coleman broke no records in his event, but the 880 yards were run in beautiful style, with a time of 2:2."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        147.17655677655677,
+        1222.56,
+        1322.5335091575091,
+        1288.08
+      ],
+      "text": "Sanders of A. &M. was high point man with 11%, though Lindsey was but a fraction of a point behind him."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        147.17655677655677,
+        1295.52,
+        1320.5830329670328,
+        1363.1999999999998
+      ],
+      "text": "Other teams finished as follows: Baylor, 245/6; Oklahoma A. &M, 17; Texas, 172/3; S. M. U., 8; Arkansas, 4%."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        145.42112820512816,
+        1501.92,
+        1326.239413919414,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1631><y_0.132><x_0.7686><y_0.3539><class_Picture>\n\n<x_0.2539><y_0.4094>SOUTHWESTERN CONFERENCE--Continued<x_0.6768><y_0.4227><class_Section-header>\n\n<x_0.165><y_0.4367>Conference records were broken by Dickerson of Oklahoma A. & M. in the mile, 4:28 4/5; Loop of Texas in the two mile, 10:6 2/5; Dieterich of A. & M in the javelin throw, 179 feet 5 inches; and the A. & M team in the mile relay, which was paced off in 3:26 1/5. Coleman broke no records in his event, but the 880 yards were run in beautiful style, with a time of 2:2.<x_0.7676><y_0.5062><class_Text>\n\n<x_0.165><y_0.5094>Sanders of A. &M. was high point man with 11%, though Lindsey was but a fraction of a point behind him.<x_0.7676><y_0.5367><class_Text>\n\n<x_0.165><y_0.5398>Other teams finished as follows: Baylor, 245/6; Oklahoma A. &M, 17; Texas, 172/3; S. M. U., 8; Arkansas, 4%.<x_0.7666><y_0.568><class_Text>\n\n<x_0.1641><y_0.6258><x_0.7695><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.4643273651599884,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 267,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

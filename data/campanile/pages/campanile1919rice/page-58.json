@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        275.5150408839779,
+        414.47999999999996,
+        614.649732596685,
+        444.48
+      ],
+      "text": "**MAY AURELIA SPEER,**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        399.2270055248619,
+        450.0,
+        641.3824441988951,
+        508.08
+      ],
+      "text": "511 Hathaway St. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.12658563535916,
+        515.52,
+        772.7044508287293,
+        727.4399999999999
+      ],
+      "text": "Candidate for B. A. degree. Class Vice-President second term '15-'16; Honor Council '16-'17; Secretary Woman's Council second and third terms '17-'18; Y. W. C. A. '16-’19; Les Hiboux '16-\"18; Vice President '18-'19; Tennis Club, Secretary '16-18; Choral Club '16- '17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        620.3084817679558,
+        768.7199999999999,
+        1079.6428110497238,
+        794.88
+      ],
+      "text": "**FRANCES EUDORA SULLIVAN,**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        669.8713193370166,
+        800.64,
+        1119.6443138121547,
+        918.7199999999999
+      ],
+      "text": "2917 Louisiana Street, Houston, Texas Candidate for B. A. degree. Y. W. C: A. '18-’19."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        967.0532154696133,
+        960.0,
+        1277.6990320441987,
+        986.16
+      ],
+      "text": "# PENDER TURNBULL,"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1012.9085966850828,
+        991.92,
+        1464.4377546961327,
+        1162.56
+      ],
+      "text": "2711 Main St. Houston, Texas Candidate for b. A. degree, Y. W. C, A. '10-'19; E, B. L. S. '17-19; Les Hibux '17-\"19; Tennis club '17-’19."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        277.2712044198895,
+        1256.1599999999999,
+        1466.3890475138123,
+        1779.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        319.224,
+        1805.52,
+        1352.04328839779,
+        1833.84
+      ],
+      "text": "# SPEER SULLIVAN TURNBull"
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.1727>**MAY AURELIA SPEER,**<x_0.3799><y_0.1852><class_Section-header>\n\n<x_0.2695><y_0.1875>511 Hathaway St. Houston, Texas<x_0.3936><y_0.2117><class_Text>\n\n<x_0.2305><y_0.2148>Candidate for B. A. degree. Class Vice-President second term '15-'16; Honor Council '16-'17; Secretary Woman's Council second and third terms '17-'18; Y. W. C. A. '16-’19; Les Hiboux '16-\"18; Vice President '18-'19; Tennis Club, Secretary '16-18; Choral Club '16- '17.<x_0.4609><y_0.3031><class_Text>\n\n<x_0.3828><y_0.3203>**FRANCES EUDORA SULLIVAN,**<x_0.6182><y_0.3312><class_Section-header>\n\n<x_0.4082><y_0.3336>2917 Louisiana Street, Houston, Texas Candidate for B. A. degree. Y. W. C: A. '18-’19.<x_0.6387><y_0.3828><class_Text>\n\n<x_0.5605><y_0.4># PENDER TURNBULL,<x_0.7197><y_0.4109><class_Section-header>\n\n<x_0.584><y_0.4133>2711 Main St. Houston, Texas Candidate for b. A. degree, Y. W. C, A. '10-'19; E, B. L. S. '17-19; Les Hibux '17-\"19; Tennis club '17-’19.<x_0.8154><y_0.4844><class_Text>\n\n<x_0.207><y_0.5234><x_0.8164><y_0.7414><class_Picture>\n\n<x_0.2285><y_0.7523># SPEER SULLIVAN TURNBull<x_0.7578><y_0.7641><class_Page-footer>",
+  "elapsed_sec": 4.95723032951355,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 58,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

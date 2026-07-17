@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 244,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1656,
+        2400
+      ],
+      "text": "THE 1921 BASKETBALL SQUAD\n\nKennedy          Alexander,      Lovett,      Timmons,      Stuart.\nDutton                       McKean,                   Brown,                   Todd.\n"
+    }
+  ],
+  "raw_text": "THE 1921 BASKETBALL SQUAD\n\nKennedy          Alexander,      Lovett,      Timmons,      Stuart.\nDutton                       McKean,                   Brown,                   Todd.\n",
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

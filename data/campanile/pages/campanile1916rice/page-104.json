@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        115.64434142956279,
+        90.0,
+        1614.5105287994447,
+        258.72
+      ],
+      "text": "# THE CAMPANLE <unknown>"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        477.4396280360861,
+        344.88,
+        1248.8144843858431,
+        391.92
+      ],
+      "text": "WOMAN'S TENNIS CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        113.6939625260236,
+        465.12,
+        1608.854429979181,
+        1657.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        115.64434142956279,
+        1685.52,
+        1610.8048088827202,
+        1732.56
+      ],
+      "text": "TOP: FLOREA, FORD, WORLEY, MORGAN, RED, TAYLOR, ALDRIDGE, SKINNER, HARRIS (E.), BERAUD, KALB, BARBER, SPEER, FRANKEL, INABNIT, SCALES, LANE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        123.25081915336571,
+        1741.92,
+        1601.2479522553783,
+        1790.6399999999999
+      ],
+      "text": "BOTTOM: HARRIS (F. L.), ROBINON, STRATFORD, WOLF, SCHULTZ, WEINBERG, WAGGAMAN (A.), ELLIS, RICKETTS, HIRSCH, DAUGHERTY, ROWE, MANTOOTH, WAGGAMAN  (C.)"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        372.7042809160305,
+        1800.0,
+        1353.5498315058987,
+        1822.56
+      ],
+      "text": "MEMBERS NOT IN PICTURE: BOART, KENNEDY, MARTIN, MEMILLAN, SWOPE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        740.3507042331713,
+        1861.92,
+        997.4106437196391,
+        1899.36
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        420.29352616238725,
+        1925.52,
+        847.0364302567662,
+        1955.52
+      ],
+      "text": "President, Helen Weinberg"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        584.1253540596808,
+        1964.8799999999999,
+        1166.8985704371962,
+        1993.2
+      ],
+      "text": "Vice-President, Mary Jane Stratford"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        744.0564241498959,
+        2002.5600000000002,
+        1281.1907741845941,
+        2034.48
+      ],
+      "text": "Secretary-Treasurer, Louise Beraud"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        117.59472033310202,
+        2101.92,
+        1606.904051075642,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.126><y_0.0375># THE CAMPANLE <unknown><x_0.8945><y_0.1078><class_Page-header>\n\n<x_0.3115><y_0.1437>WOMAN'S TENNIS CLUB<x_0.707><y_0.1633><class_Title>\n\n<x_0.125><y_0.1938><x_0.8916><y_0.6906><class_Picture>\n\n<x_0.126><y_0.7023>TOP: FLOREA, FORD, WORLEY, MORGAN, RED, TAYLOR, ALDRIDGE, SKINNER, HARRIS (E.), BERAUD, KALB, BARBER, SPEER, FRANKEL, INABNIT, SCALES, LANE<x_0.8926><y_0.7219><class_Caption>\n\n<x_0.1299><y_0.7258>BOTTOM: HARRIS (F. L.), ROBINON, STRATFORD, WOLF, SCHULTZ, WEINBERG, WAGGAMAN (A.), ELLIS, RICKETTS, HIRSCH, DAUGHERTY, ROWE, MANTOOTH, WAGGAMAN  (C.)<x_0.8877><y_0.7461><class_Caption>\n\n<x_0.2578><y_0.75>MEMBERS NOT IN PICTURE: BOART, KENNEDY, MARTIN, MEMILLAN, SWOPE<x_0.7607><y_0.7594><class_Caption>\n\n<x_0.4463><y_0.7758>OFFICERS<x_0.5781><y_0.7914><class_Section-header>\n\n<x_0.2822><y_0.8023>President, Helen Weinberg<x_0.501><y_0.8148><class_Text>\n\n<x_0.3662><y_0.8187>Vice-President, Mary Jane Stratford<x_0.665><y_0.8305><class_Text>\n\n<x_0.4482><y_0.8344>Secretary-Treasurer, Louise Beraud<x_0.7236><y_0.8477><class_Text>\n\n<x_0.127><y_0.8758><x_0.8906><y_0.9602><class_Picture>",
+  "elapsed_sec": 2.635230243206024,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 104,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

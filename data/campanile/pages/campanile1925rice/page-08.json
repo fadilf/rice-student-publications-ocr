@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        666.9099377777777,
+        794.6582,
+        1107.1316533333334,
+        866.5916
+      ],
+      "text": "PRINTING BY\nREIN PRINTING COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        851.5,
+        887.4208,
+        914.8667377777778,
+        912.1252
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        605.5111111111111,
+        932.9544,
+        1157.1165955555555,
+        1004.6456000000001
+      ],
+      "text": "ENGRAVINGS BY\nSOUTHWESTERN ENGRAVING CO."
+    }
+  ],
+  "raw_text": "<x_0.4062><y_0.3281>PRINTING BY\nREIN PRINTING COMPANY<x_0.6299><y_0.3578><class_Caption>\n\n<x_0.5><y_0.3664><x_0.5322><y_0.3766><class_Picture>\n\n<x_0.375><y_0.3852>ENGRAVINGS BY\nSOUTHWESTERN ENGRAVING CO.<x_0.6553><y_0.4148><class_Caption>",
+  "elapsed_sec": 1.4792661666870117,
+  "image_size": [
+    1703,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.41",
+  "page": 8,
+  "render_size": [
+    1703,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.41",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

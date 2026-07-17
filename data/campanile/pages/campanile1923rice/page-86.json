@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        291.73369887640456,
+        270.0,
+        1461.1288629213484,
+        783.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        446.00180674157303,
+        855.12,
+        786.9128719101125,
+        914.88
+      ],
+      "text": "PETE SHERLOCK MULHEARN Monroe, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        472.72080898876396,
+        980.6400000000001,
+        762.1441617977528,
+        1038.72
+      ],
+      "text": "EUGENE PRESTON NEAL Pauls Valley, Oklahoma"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        457.3135011235955,
+        1104.48,
+        777.3564404494383,
+        1162.56
+      ],
+      "text": "EUGENIA MAY NEWBERRY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        434.4950831460674,
+        1226.16,
+        798.2245662921348,
+        1286.16
+      ],
+      "text": "ERNEST McKINLEY NEWLAND Denison, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.1643775280899,
+        1351.92,
+        765.8497168539325,
+        1410.0
+      ],
+      "text": "EUNICE WILKINS OLIVER Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        461.2140853932584,
+        1475.52,
+        767.8000089887639,
+        1533.84
+      ],
+      "text": "ROBERT LEROY O'NEILL Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        990.7183999999999,
+        856.8,
+        1272.535613483146,
+        916.8000000000001
+      ],
+      "text": "CHARLES ALBERT PACE Beaumont, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        979.2116764044946,
+        982.56,
+        1282.0920449438204,
+        1040.6399999999999
+      ],
+      "text": "HOMER GLOVER PATRICK Weatherford, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        941.1809797752809,
+        1106.1599999999999,
+        1284.0423370786518,
+        1160.6399999999999
+      ],
+      "text": "ROLAND WINFIELD PHILLIPS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1002.0300943820225,
+        1228.0800000000002,
+        1257.3233348314607,
+        1284.48
+      ],
+      "text": "JACK CRITZ POLLARD Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.6552449438202,
+        1350.0,
+        1287.7478921348315,
+        1408.08
+      ],
+      "text": "JOSEPH LAURENCE POWER Sour Lake, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1011.5865258426966,
+        1473.84,
+        1247.7669033707864,
+        1531.9199999999998
+      ],
+      "text": "JOHN LEE QUILLEN Temple, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.83311460674156,
+        1621.9199999999998,
+        1455.473015730337,
+        2135.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.1125><x_0.8213><y_0.3266><class_Picture>\n\n<x_0.3008><y_0.3563>PETE SHERLOCK MULHEARN Monroe, Louisiana<x_0.4756><y_0.3812><class_Caption>\n\n<x_0.3145><y_0.4086>EUGENE PRESTON NEAL Pauls Valley, Oklahoma<x_0.4629><y_0.4328><class_Caption>\n\n<x_0.3066><y_0.4602>EUGENIA MAY NEWBERRY Houston, Texas<x_0.4707><y_0.4844><class_Caption>\n\n<x_0.2949><y_0.5109>ERNEST McKINLEY NEWLAND Denison, Texas<x_0.4814><y_0.5359><class_Caption>\n\n<x_0.3096><y_0.5633>EUNICE WILKINS OLIVER Houston, Texas<x_0.4648><y_0.5875><class_Caption>\n\n<x_0.3086><y_0.6148>ROBERT LEROY O'NEILL Houston, Texas<x_0.4658><y_0.6391><class_Caption>\n\n<x_0.5801><y_0.357>CHARLES ALBERT PACE Beaumont, Texas<x_0.7246><y_0.382><class_Caption>\n\n<x_0.5742><y_0.4094>HOMER GLOVER PATRICK Weatherford, Texas<x_0.7295><y_0.4336><class_Caption>\n\n<x_0.5547><y_0.4609>ROLAND WINFIELD PHILLIPS Houston, Texas<x_0.7305><y_0.4836><class_Caption>\n\n<x_0.5859><y_0.5117>JACK CRITZ POLLARD Houston, Texas<x_0.7168><y_0.5352><class_Caption>\n\n<x_0.5693><y_0.5625>JOSEPH LAURENCE POWER Sour Lake, Texas<x_0.7324><y_0.5867><class_Caption>\n\n<x_0.5908><y_0.6141>JOHN LEE QUILLEN Temple, Texas<x_0.7119><y_0.6383><class_Caption>\n\n<x_0.2197><y_0.6758><x_0.8184><y_0.8898><class_Picture>",
+  "elapsed_sec": 1.1682294309139252,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 86,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

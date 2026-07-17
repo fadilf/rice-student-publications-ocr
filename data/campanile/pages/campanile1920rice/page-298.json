@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        226.92771078717203,
+        346.79999999999995,
+        1436.2637247813411,
+        506.16
+      ],
+      "text": "An Evening Newspaper"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        476.3617959183673,
+        635.52,
+        1181.1739801749272,
+        965.52
+      ],
+      "text": "AN ALWAYS WELCOME MESSENGER, IN INSTANT AND CONSTANT READ-INESS, THROUGH WHICH YOU MAY QUICKLY and ECONOMICALLY REACH EVERY WORTH-WHILE HOME, OFFICE, STORE, SHOP AND FACTORY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        228.87793819241983,
+        1130.64,
+        1426.7076104956268,
+        1396.8
+      ],
+      "text": "THE HOUSTON CHRONICLE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        474.6065912536444,
+        1556.1599999999999,
+        1182.9291848396501,
+        1764.48
+      ],
+      "text": "WHOSE MAN AND MECHANICAL POWER IS USED TO FURTHER THE INTERESTS OF HOUSTON AND THE GREAT SOUTHWEST"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.2720513119533,
+        1895.52,
+        1438.213952186589,
+        2064.48
+      ],
+      "text": "FIRST IN SERVICE AND FIRST IN THE MINDS OF THE PEOPLE"
+    }
+  ],
+  "raw_text": "<x_0.2041><y_0.1445>An Evening Newspaper<x_0.8242><y_0.2109><class_Section-header>\n\n<x_0.332><y_0.2648>AN ALWAYS WELCOME MESSENGER, IN INSTANT AND CONSTANT READ-INESS, THROUGH WHICH YOU MAY QUICKLY and ECONOMICALLY REACH EVERY WORTH-WHILE HOME, OFFICE, STORE, SHOP AND FACTORY<x_0.6934><y_0.4023><class_Text>\n\n<x_0.2051><y_0.4711>THE HOUSTON CHRONICLE<x_0.8193><y_0.582><class_Section-header>\n\n<x_0.3311><y_0.6484>WHOSE MAN AND MECHANICAL POWER IS USED TO FURTHER THE INTERESTS OF HOUSTON AND THE GREAT SOUTHWEST<x_0.6943><y_0.7352><class_Text>\n\n<x_0.2012><y_0.7898>FIRST IN SERVICE AND FIRST IN THE MINDS OF THE PEOPLE<x_0.8252><y_0.8602><class_Text>",
+  "elapsed_sec": 1.4496753811836243,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 298,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

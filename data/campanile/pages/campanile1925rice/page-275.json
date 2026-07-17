@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        455.5224790334044,
+        133.2,
+        950.8741094527363,
+        180.0
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        495.6966663823739,
+        365.52,
+        901.3389464108031,
+        414.47999999999996
+      ],
+      "text": "1924 TRACK SQUAD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        107.02115479744137,
+        463.2,
+        1280.2634416488984,
+        1226.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        230.85906240227433,
+        1250.64,
+        1156.4255340440654,
+        1329.36
+      ],
+      "text": "_Top Row:_ Coach Ashcraft, Francisco, Tadlock, Hannon, Thomas, Willis _Kneeling:_ Watt, Austin, Calvin, Bishkin, Cottingham, Riess _Sitting:_ Eiser, Pollard, Stancliff (captain), Goodrich, Webb"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        541.3314228855721,
+        1470.0,
+        840.297584079602,
+        1496.1599999999999
+      ],
+      "text": "SEASON RECORD"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        373.80896204690833,
+        1548.72,
+        825.0859985785359,
+        1582.56
+      ],
+      "text": "Texas University 103; Rice 14."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        375.56414498933907,
+        1608.72,
+        819.4304090973702,
+        1640.6399999999999
+      ],
+      "text": "Baylor University 82; Rice 35."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        371.85875877754086,
+        1666.8,
+        918.5007351812368,
+        1698.72
+      ],
+      "text": "Southwestern University 56; Rice 53."
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        373.80896204690833,
+        1725.12,
+        1028.8822402274343,
+        1760.64
+      ],
+      "text": "Rice placed seventh in the Conference Meet."
+    }
+  ],
+  "raw_text": "<x_0.3105><y_0.0555># COMPANIES<x_0.5645><y_0.075><class_Title>\n\n<x_0.3311><y_0.1523>1924 TRACK SQUAD<x_0.5391><y_0.1727><class_Section-header>\n\n<x_0.1318><y_0.193><x_0.7334><y_0.5109><class_Picture>\n\n<x_0.1953><y_0.5211>_Top Row:_ Coach Ashcraft, Francisco, Tadlock, Hannon, Thomas, Willis _Kneeling:_ Watt, Austin, Calvin, Bishkin, Cottingham, Riess _Sitting:_ Eiser, Pollard, Stancliff (captain), Goodrich, Webb<x_0.6699><y_0.5539><class_Caption>\n\n<x_0.3545><y_0.6125>SEASON RECORD<x_0.5078><y_0.6234><class_Section-header>\n\n<x_0.2686><y_0.6453>Texas University 103; Rice 14.<x_0.5><y_0.6594><class_List-item>\n\n<x_0.2695><y_0.6703>Baylor University 82; Rice 35.<x_0.4971><y_0.6836><class_List-item>\n\n<x_0.2676><y_0.6945>Southwestern University 56; Rice 53.<x_0.5479><y_0.7078><class_List-item>\n\n<x_0.2686><y_0.7188>Rice placed seventh in the Conference Meet.<x_0.6045><y_0.7336><class_List-item>",
+  "elapsed_sec": 2.3069494366645813,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 275,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

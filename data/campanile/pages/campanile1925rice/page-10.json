@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        763.1407911111111,
+        800.471,
+        1003.2259466666666,
+        824.9332
+      ],
+      "text": "COPYRIGHTED BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        709.2200266666666,
+        851.5752000000001,
+        1060.8857422222222,
+        917.6958000000001
+      ],
+      "text": "CHAUNCEY STEWART THE EDITOR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        693.87032,
+        936.5874,
+        1074.4643288888888,
+        1004.6456000000001
+      ],
+      "text": "LOVETT ABERCROMBIE THE MANAGER"
+    }
+  ],
+  "raw_text": "<x_0.4551><y_0.3305>COPYRIGHTED BY<x_0.5771><y_0.3406><class_Caption>\n\n<x_0.4277><y_0.3516>CHAUNCEY STEWART THE EDITOR<x_0.6064><y_0.3789><class_Caption>\n\n<x_0.4199><y_0.3867>LOVETT ABERCROMBIE THE MANAGER<x_0.6133><y_0.4148><class_Caption>",
+  "elapsed_sec": 1.835150957107544,
+  "image_size": [
+    1703,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.41",
+  "page": 10,
+  "render_size": [
+    1703,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.41",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.26863578047042,
+        249.36,
+        689.6365274411974,
+        860.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        765.9213799002139,
+        254.88,
+        1423.2197633642193,
+        457.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        887.8600826799715,
+        579.36,
+        1331.7169607982896,
+        644.88
+      ],
+      "text": "Charles Middleton Hickey<br> Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        792.6503435495367,
+        663.84,
+        1427.1218018531717,
+        720.0
+      ],
+      "text": "Candidate for B.S. degree; Engineering Society;<br> Chemical Society; Hohenthal Scholar '22-'23."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        971.7539101924448,
+        845.52,
+        1425.1707826086954,
+        1456.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        352.5004019957234,
+        1068.72,
+        754.4103663578047,
+        1134.48
+      ],
+      "text": "VICTORIA ELIZABETH HOLT New Braunfels, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        236.21965502494652,
+        1153.2,
+        725.9254853884534,
+        1183.2
+      ],
+      "text": "Candidate for B.A. degree; Les Hiboux."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.17067426942262,
+        1451.28,
+        691.5875466856735,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        943.0739272986457,
+        1704.48,
+        1284.1120912330719,
+        1770.0
+      ],
+      "text": "Robert Judson James Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        794.6013627940129,
+        1788.7199999999998,
+        1120.2264746970777,
+        1818.72
+      ],
+      "text": "Candidate for B. A. degree."
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1039><x_0.4316><y_0.3586><class_Picture>\n\n<x_0.4707><y_0.1062><x_0.8076><y_0.1906><class_Picture>\n\n<x_0.5332><y_0.2414>Charles Middleton Hickey<br> Houston, Texas<x_0.7607><y_0.2687><class_Caption>\n\n<x_0.4844><y_0.2766>Candidate for B.S. degree; Engineering Society;<br> Chemical Society; Hohenthal Scholar '22-'23.<x_0.8096><y_0.3><class_Caption>\n\n<x_0.5762><y_0.3523><x_0.8086><y_0.607><class_Picture>\n\n<x_0.2588><y_0.4453>VICTORIA ELIZABETH HOLT New Braunfels, Texas<x_0.4648><y_0.4727><class_Caption>\n\n<x_0.1992><y_0.4805>Candidate for B.A. degree; Les Hiboux.<x_0.4502><y_0.493><class_Caption>\n\n<x_0.2002><y_0.6047><x_0.4326><y_0.8562><class_Picture>\n\n<x_0.5615><y_0.7102>Robert Judson James Houston, Texas<x_0.7363><y_0.7375><class_Caption>\n\n<x_0.4854><y_0.7453>Candidate for B. A. degree.<x_0.6523><y_0.7578><class_Caption>",
+  "elapsed_sec": 1.633929193019867,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 64,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

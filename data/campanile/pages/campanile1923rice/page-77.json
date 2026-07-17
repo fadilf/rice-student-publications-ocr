@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        187.43173109243702,
+        268.08,
+        1355.0940907563024,
+        793.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        349.33613445378154,
+        858.72,
+        682.7031529411765,
+        918.7199999999999
+      ],
+      "text": "William Campbell Abbey Del Rio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.8272672268908,
+        984.48,
+        695.9676100840337,
+        1042.56
+      ],
+      "text": "James Paulette Adderhold Del Rio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        421.7054521008404,
+        1108.08,
+        612.2844907563025,
+        1166.16
+      ],
+      "text": "Janet Allen Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        334.12102184873953,
+        1231.9199999999998,
+        699.8689210084034,
+        1290.0
+      ],
+      "text": "Gladys Phyllena Armstrong Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        389.32457142857146,
+        1355.52,
+        644.6653714285713,
+        1413.84
+      ],
+      "text": "Carrie Lou Arnold Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.1965848739496,
+        1479.36,
+        623.5982924369747,
+        1537.4399999999998
+      ],
+      "text": "E. Oren Arnold Henderson, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        867.4302252100838,
+        860.64,
+        1193.189687394958,
+        920.64
+      ],
+      "text": "Edward Bowers ARRANTS Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        911.3199731092437,
+        986.16,
+        1153.2012504201682,
+        1044.48
+      ],
+      "text": "Dora Arthur Nacogdoches, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        901.7617613445378,
+        1110.0,
+        1164.710117647059,
+        1164.48
+      ],
+      "text": "Mame Boyd Autrey Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        916.9768739495798,
+        1233.84,
+        1147.5443495798318,
+        1288.08
+      ],
+      "text": "Allie May Autry Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        903.7124168067228,
+        1357.44,
+        1158.8581512605042,
+        1411.92
+      ],
+      "text": "Avis Albert Bailey Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        897.860450420168,
+        1481.28,
+        1162.759462184874,
+        1535.52
+      ],
+      "text": "Oiuda Izelle Bailey Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        196.9899428571429,
+        1610.64,
+        1360.9460571428572,
+        2126.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.167><y_0.1117><x_0.7656><y_0.3305><class_Picture>\n\n<x_0.25><y_0.3578>William Campbell Abbey Del Rio, Texas<x_0.4209><y_0.3828><class_Caption>\n\n<x_0.2441><y_0.4102>James Paulette Adderhold Del Rio, Texas<x_0.4277><y_0.4344><class_Caption>\n\n<x_0.2871><y_0.4617>Janet Allen Houston, Texas<x_0.3848><y_0.4859><class_Caption>\n\n<x_0.2422><y_0.5133>Gladys Phyllena Armstrong Houston, Texas<x_0.4297><y_0.5375><class_Caption>\n\n<x_0.2705><y_0.5648>Carrie Lou Arnold Houston, Texas<x_0.4014><y_0.5891><class_Caption>\n\n<x_0.2812><y_0.6164>E. Oren Arnold Henderson, Texas<x_0.3906><y_0.6406><class_Caption>\n\n<x_0.5156><y_0.3586>Edward Bowers ARRANTS Houston, Texas<x_0.6826><y_0.3836><class_Caption>\n\n<x_0.5381><y_0.4109>Dora Arthur Nacogdoches, Texas<x_0.6621><y_0.4352><class_Caption>\n\n<x_0.5332><y_0.4625>Mame Boyd Autrey Houston, Texas<x_0.668><y_0.4852><class_Caption>\n\n<x_0.541><y_0.5141>Allie May Autry Houston, Texas<x_0.6592><y_0.5367><class_Caption>\n\n<x_0.5342><y_0.5656>Avis Albert Bailey Houston, Texas<x_0.665><y_0.5883><class_Caption>\n\n<x_0.5312><y_0.6172>Oiuda Izelle Bailey Houston, Texas<x_0.667><y_0.6398><class_Caption>\n\n<x_0.1719><y_0.6711><x_0.7686><y_0.8859><class_Picture>",
+  "elapsed_sec": 1.048909068107605,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 77,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

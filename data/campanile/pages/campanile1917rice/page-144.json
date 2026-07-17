@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        256.21047741935485,
+        382.55999999999995,
+        492.3893333333334,
+        1081.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        254.26019784946237,
+        1351.92,
+        490.4390537634408,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        566.6949849462366,
+        547.4399999999999,
+        747.6809290322581,
+        577.44
+      ],
+      "text": "WOOTEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        564.7447053763441,
+        605.5200000000001,
+        1427.5483870967741,
+        766.8000000000001
+      ],
+      "text": "Wooten was one of the men carried over from the previous season's pitching staff. The team worked well behind him on defense, but seldom gave him a lead from which to pitch. In most of his games he pitched a winning brand of hall. With the close of the season he also finished his college athletic career."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        835.2484817204303,
+        1031.28,
+        1031.4466064516132,
+        1061.28
+      ],
+      "text": "LONGLEY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        564.7447053763441,
+        1089.3600000000001,
+        1033.3968860215055,
+        1340.6399999999999
+      ],
+      "text": "Jimmie held down the right garden in a very creditable fashion, showing especial ability at dodging gullies and post holes when after a long one. His batting was not of the highest variety, but he usually delivered in a pinch. He also will be among those missing in next season's work-out."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        566.6949849462366,
+        1672.56,
+        703.7996387096774,
+        1700.64
+      ],
+      "text": "CLYCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        562.7944258064515,
+        1728.72,
+        1419.9422967741934,
+        1886.16
+      ],
+      "text": "\"Pep\" was brought in from his outfield position of last year and put behind the bat to fill the vacancy left there by \"Pop\" Coan's withdrawal. Peter received well the entire season and captained his team with the true ability of a leader. The baseball season marked his final appearance in college athletics."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1115.1136000000001,
+        832.56,
+        1421.892576344086,
+        1546.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1594><x_0.333><y_0.4508><class_Picture>\n\n<x_0.2109><y_0.5633><x_0.332><y_0.8578><class_Picture>\n\n<x_0.3711><y_0.2281>WOOTEN<x_0.4639><y_0.2406><class_Section-header>\n\n<x_0.3701><y_0.2523>Wooten was one of the men carried over from the previous season's pitching staff. The team worked well behind him on defense, but seldom gave him a lead from which to pitch. In most of his games he pitched a winning brand of hall. With the close of the season he also finished his college athletic career.<x_0.8125><y_0.3195><class_Text>\n\n<x_0.5088><y_0.4297>LONGLEY<x_0.6094><y_0.4422><class_Section-header>\n\n<x_0.3701><y_0.4539>Jimmie held down the right garden in a very creditable fashion, showing especial ability at dodging gullies and post holes when after a long one. His batting was not of the highest variety, but he usually delivered in a pinch. He also will be among those missing in next season's work-out.<x_0.6104><y_0.5586><class_Text>\n\n<x_0.3711><y_0.6969>CLYCE<x_0.4414><y_0.7086><class_Section-header>\n\n<x_0.3691><y_0.7203>\"Pep\" was brought in from his outfield position of last year and put behind the bat to fill the vacancy left there by \"Pop\" Coan's withdrawal. Peter received well the entire season and captained his team with the true ability of a leader. The baseball season marked his final appearance in college athletics.<x_0.8086><y_0.7859><class_Text>\n\n<x_0.6523><y_0.3469><x_0.8096><y_0.6445><class_Picture>",
+  "elapsed_sec": 2.7421859204769135,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 144,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

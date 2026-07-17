@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        150.02366989473683,
+        213.84,
+        1470.6357254736843,
+        249.36
+      ],
+      "text": "B. B. RICE ELIJAH COLES"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        157.63357978947366,
+        333.84000000000003,
+        1472.5869844210526,
+        481.92
+      ],
+      "text": "Rice & CoLES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        584.5690374736843,
+        545.52,
+        1038.0416168421052,
+        588.72
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        420.6632858947369,
+        967.44,
+        1196.288717473684,
+        1059.3600000000001
+      ],
+      "text": "Largest Dealers in the Best Grades of"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        418.7120269473685,
+        1080.0,
+        1203.898627368421,
+        1175.52
+      ],
+      "text": "BITUMINOUS ANTHRACITE COAL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        424.5658037894737,
+        1316.16,
+        1209.5572783157895,
+        1410.0
+      ],
+      "text": "Coke and Wood"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        426.3219368421052,
+        1447.4399999999998,
+        1199.9961094736843,
+        1477.44
+      ],
+      "text": "For DOMESTIC and STEAM PURPOSES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        424.5658037894737,
+        1526.16,
+        1198.0448505263157,
+        1546.8
+      ],
+      "text": "CARLOAD LOTS A SPECIALTY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        754.1334400000002,
+        1655.52,
+        872.3797322105262,
+        1771.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        161.53609768421052,
+        2025.12,
+        493.05499284210526,
+        2071.92
+      ],
+      "text": "Two Yards"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        573.0566096842106,
+        2130.0,
+        1062.8226054736842,
+        2176.8
+      ],
+      "text": "Excellent Service"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1091.506112,
+        2026.8000000000002,
+        1476.2943764210524,
+        2085.12
+      ],
+      "text": "Full Weights"
+    }
+  ],
+  "raw_text": "<x_0.1484><y_0.0891>B. B. RICE ELIJAH COLES<x_0.8252><y_0.1039><class_Page-header>\n\n<x_0.1523><y_0.1391>Rice & CoLES<x_0.8262><y_0.2008><class_Title>\n\n<x_0.3711><y_0.2273>HOUSTON, TEXAS<x_0.6035><y_0.2453><class_Caption>\n\n<x_0.2871><y_0.4031>Largest Dealers in the Best Grades of<x_0.6846><y_0.4414><class_Text>\n\n<x_0.2861><y_0.45>BITUMINOUS ANTHRACITE COAL<x_0.6885><y_0.4898><class_Text>\n\n<x_0.2891><y_0.5484>Coke and Wood<x_0.6914><y_0.5875><class_Section-header>\n\n<x_0.29><y_0.6031>For DOMESTIC and STEAM PURPOSES<x_0.6865><y_0.6156><class_Text>\n\n<x_0.2891><y_0.6359>CARLOAD LOTS A SPECIALTY<x_0.6855><y_0.6445><class_Text>\n\n<x_0.458><y_0.6898><x_0.5186><y_0.7383><class_Picture>\n\n<x_0.1543><y_0.8438>Two Yards<x_0.3242><y_0.8633><class_Text>\n\n<x_0.3652><y_0.8875>Excellent Service<x_0.6162><y_0.907><class_Text>\n\n<x_0.6309><y_0.8445>Full Weights<x_0.8281><y_0.8688><class_Text>",
+  "elapsed_sec": 1.990774244070053,
+  "image_size": [
+    1671,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 227,
+  "render_size": [
+    1671,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

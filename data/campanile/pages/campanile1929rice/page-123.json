@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        612.8124335378324,
+        260.64,
+        1302.6771152010906,
+        2017.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        79.41592910702113,
+        320.64,
+        578.6703749147921,
+        1966.8
+      ],
+      "text": "KATIE LOU COCKE Liberty ROBERT MoreLAND Cole Frederick, Oklahoma. William Beyer Coleman Lake Charles, Louisiana. Majorie Louise Cook Houston Martha M. Cottingham Jesse L. Courtney Humble Thurston Price CBABtree Daisetta William P. Cranz Fort Worth Forrest Sadler Crockett Houston Charles Louis Cunningham Eliasville William W. L. Cunningham Graham Annary Davis Alvin Mary Adeline Davis Houston Blanche Major Delambre Houston David Francis Donochue Houston"
+    }
+  ],
+  "raw_text": "<x_0.373><y_0.1086><x_0.7266><y_0.8406><class_Picture>\n\n<x_0.0996><y_0.1336>KATIE LOU COCKE Liberty ROBERT MoreLAND Cole Frederick, Oklahoma. William Beyer Coleman Lake Charles, Louisiana. Majorie Louise Cook Houston Martha M. Cottingham Jesse L. Courtney Humble Thurston Price CBABtree Daisetta William P. Cranz Fort Worth Forrest Sadler Crockett Houston Charles Louis Cunningham Eliasville William W. L. Cunningham Graham Annary Davis Alvin Mary Adeline Davis Houston Blanche Major Delambre Houston David Francis Donochue Houston<x_0.3555><y_0.8195><class_Caption>",
+  "elapsed_sec": 1.5718010067939758,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 123,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        130.85729687716864,
+        110.64,
+        1627.9681432338652,
+        279.36
+      ],
+      "text": "# THE CAMPANLE <unknown>"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        441.3576183206107,
+        371.28000000000003,
+        1317.4678217904234,
+        420.0
+      ],
+      "text": "ARCHITECTURAL SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        125.20119805690489,
+        489.36,
+        1629.7234842470507,
+        1689.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        591.7318317834837,
+        1730.6399999999999,
+        1174.5050481609992,
+        1777.44
+      ],
+      "text": "TOP: GABERT, WOODRUFF, HODGES, SANFORD BOTTOM: WHITE, ROLFE, FENDLEY, CLYCE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        755.5636596807772,
+        1854.48,
+        1012.623599167245,
+        1891.92
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        443.11295933379597,
+        1920.0,
+        989.8041659958363,
+        1946.1599999999999
+      ],
+      "text": "President, Rollin Montfort Rolfe"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        473.73390811936156,
+        1959.3600000000001,
+        1073.6704588480222,
+        1987.4399999999998
+      ],
+      "text": "Vice-President, Wallace Perrin Clyce"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        568.912398612075,
+        1996.8,
+        1195.5691403192227,
+        2028.72
+      ],
+      "text": "Secretary-Treasurer, Lloyd Young White"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        128.90691797362942,
+        2109.36,
+        1618.4112866065232,
+        2330.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1338><y_0.0461># THE CAMPANLE <unknown><x_0.9014><y_0.1164><class_Caption>\n\n<x_0.293><y_0.1547>ARCHITECTURAL SOCIETY<x_0.7422><y_0.175><class_Caption>\n\n<x_0.1309><y_0.2039><x_0.9023><y_0.7039><class_Picture>\n\n<x_0.3701><y_0.7211>TOP: GABERT, WOODRUFF, HODGES, SANFORD BOTTOM: WHITE, ROLFE, FENDLEY, CLYCE<x_0.6689><y_0.7406><class_Caption>\n\n<x_0.4541><y_0.7727>OFFICERS<x_0.5859><y_0.7883><class_Caption>\n\n<x_0.2939><y_0.8>President, Rollin Montfort Rolfe<x_0.5742><y_0.8109><class_Caption>\n\n<x_0.3096><y_0.8164>Vice-President, Wallace Perrin Clyce<x_0.6172><y_0.8281><class_Caption>\n\n<x_0.3584><y_0.832>Secretary-Treasurer, Lloyd Young White<x_0.6797><y_0.8453><class_Caption>\n\n<x_0.1328><y_0.8789><x_0.8965><y_0.9711><class_Picture>",
+  "elapsed_sec": 2.635230243206024,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 102,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

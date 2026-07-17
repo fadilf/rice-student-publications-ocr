@@ -1,0 +1,158 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        316.23394285714284,
+        290.64,
+        1508.7929142857145,
+        877.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        605.7411428571429,
+        1066.8,
+        1209.726514285714,
+        1102.56
+      ],
+      "text": "# THE CRANMER CLUB"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        786.7806857142856,
+        1168.0800000000002,
+        1028.6869714285715,
+        1194.48
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        849.5982857142858,
+        1248.72,
+        986.9386285714286,
+        1273.1999999999998
+      ],
+      "text": "_Fall Term_"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        472.4976000000001,
+        1306.8,
+        1354.4801142857143,
+        1340.6399999999999
+      ],
+      "text": "William J. Grace.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        474.44845714285725,
+        1366.8,
+        1352.7243428571428,
+        1396.8
+      ],
+      "text": "Dorothy Barnes.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        474.44845714285725,
+        1426.8000000000002,
+        1352.7243428571428,
+        1460.64
+      ],
+      "text": "Laura Taylor.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        474.44845714285725,
+        1486.8000000000002,
+        1356.4309714285714,
+        1520.64
+      ],
+      "text": "Thomas J. Van Zandt.....Treasurer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        821.1157714285714,
+        1565.52,
+        992.5961142857143,
+        1599.36
+      ],
+      "text": "_Spring Term_"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        474.44845714285725,
+        1623.84,
+        1354.4801142857143,
+        1651.92
+      ],
+      "text": "Herman KluMPP.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        474.44845714285725,
+        1685.52,
+        1350.773485714286,
+        1713.84
+      ],
+      "text": "GenEviever White.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        476.20422857142853,
+        1745.52,
+        1354.4801142857143,
+        1779.36
+      ],
+      "text": "Rose Matthews.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        476.20422857142853,
+        1803.8400000000001,
+        1356.4309714285714,
+        1831.9199999999998
+      ],
+      "text": "Bayless Gullette.....Treasurer"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1211><x_0.8359><y_0.3656><class_Picture>\n\n<x_0.373><y_0.4445># THE CRANMER CLUB<x_0.6826><y_0.4594><class_Title>\n\n<x_0.4658><y_0.4867>OFFICERS<x_0.5898><y_0.4977><class_Section-header>\n\n<x_0.498><y_0.5203>_Fall Term_<x_0.5684><y_0.5305><class_Text>\n\n<x_0.3047><y_0.5445>William J. Grace.....President<x_0.7568><y_0.5586><class_List-item>\n\n<x_0.3057><y_0.5695>Dorothy Barnes.....Vice President<x_0.7559><y_0.582><class_List-item>\n\n<x_0.3057><y_0.5945>Laura Taylor.....Secretary<x_0.7559><y_0.6086><class_List-item>\n\n<x_0.3057><y_0.6195>Thomas J. Van Zandt.....Treasurer<x_0.7578><y_0.6336><class_List-item>\n\n<x_0.4834><y_0.6523>_Spring Term_<x_0.5713><y_0.6664><class_Text>\n\n<x_0.3057><y_0.6766>Herman KluMPP.....President<x_0.7568><y_0.6883><class_List-item>\n\n<x_0.3057><y_0.7023>GenEviever White.....Vice President<x_0.7549><y_0.7141><class_List-item>\n\n<x_0.3066><y_0.7273>Rose Matthews.....Secretary<x_0.7568><y_0.7414><class_List-item>\n\n<x_0.3066><y_0.7516>Bayless Gullette.....Treasurer<x_0.7578><y_0.7633><class_List-item>",
+  "elapsed_sec": 2.5562950372695923,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 172,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

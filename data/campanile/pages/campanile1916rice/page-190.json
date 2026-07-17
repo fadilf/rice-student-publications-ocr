@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        216.4789307425399,
+        170.64,
+        1593.6414745315753,
+        230.64000000000001
+      ],
+      "text": "\"PURE AS THE SUN'S RAYS\""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        486.9964846634282,
+        313.2,
+        1357.4505893129772,
+        840.0
+      ],
+      "text": "# PERFECT\nBEER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        414.63742734212354,
+        958.08,
+        1405.0398345593337,
+        1651.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        445.06333823733513,
+        1773.84,
+        1367.0074459403193,
+        1974.48
+      ],
+      "text": "_A Delicious Glass of Beer--Pure, Sparkling and Invigorating. For Luncheon, Dinner, or as a Bracer and Pleasant Beverage, there is nothing like a glass of wholesome, well aged Beer ..._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        220.37968854961832,
+        2068.08,
+        1597.3471944483,
+        2174.88
+      ],
+      "text": "_American Brewing Association_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        698.4175578070784,
+        2191.92,
+        1136.4726595419847,
+        2233.2
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.0711>\"PURE AS THE SUN'S RAYS\"<x_0.8838><y_0.0961><class_Caption>\n\n<x_0.3164><y_0.1305># PERFECT\nBEER<x_0.7627><y_0.35><class_Title>\n\n<x_0.2793><y_0.3992><x_0.7871><y_0.6883><class_Picture>\n\n<x_0.2949><y_0.7391>_A Delicious Glass of Beer--Pure, Sparkling and Invigorating. For Luncheon, Dinner, or as a Bracer and Pleasant Beverage, there is nothing like a glass of wholesome, well aged Beer ..._<x_0.7676><y_0.8227><class_Text>\n\n<x_0.1797><y_0.8617>_American Brewing Association_<x_0.8857><y_0.9062><class_Caption>\n\n<x_0.4248><y_0.9133>HOUSTON, TEXAS<x_0.6494><y_0.9305><class_Caption>",
+  "elapsed_sec": 1.6676287353038788,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 190,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

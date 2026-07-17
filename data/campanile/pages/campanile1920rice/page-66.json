@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.524501457726,
+        330.0,
+        1428.6578379008747,
+        900.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        221.2720513119533,
+        1003.1999999999999,
+        533.5034588921283,
+        1025.52
+      ],
+      "text": "**HENRY A. TILLETT, JR.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.72503323615166,
+        1044.48,
+        465.05047696793,
+        1066.8
+      ],
+      "text": "**Abilene, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        181.29238950437318,
+        1083.84,
+        571.7279160349855,
+        1126.8
+      ],
+      "text": "Candidate for B.S. in M.E.; En- gineering Society."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        702.9782204081633,
+        1160.6399999999999,
+        912.6276664723033,
+        1179.36
+      ],
+      "text": "# ZULEIKA WARE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        718.3850169096211,
+        1200.0,
+        897.4158927113704,
+        1222.56
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        611.7075778425656,
+        1239.36,
+        1002.1431043731778,
+        1299.36
+      ],
+      "text": "Candidate for B.A. degree; Tennis Club '17; E.B.L.S. '17-'18; Y.W.C. A. '18-'20."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1045.8281982507287,
+        1378.0800000000002,
+        1424.952405830904,
+        1400.64
+      ],
+      "text": "JOHN WILLIAM WALTRIP JR."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1164.011979008746,
+        1419.3600000000001,
+        1306.7686250728864,
+        1440.0
+      ],
+      "text": "Mart, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1040.17253877551,
+        1456.8,
+        1432.55829271137,
+        1518.72
+      ],
+      "text": "Candidate for B. A. degree; Member of \"R\" Association; Baseball '17- '18."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.22993352769677,
+        1852.5600000000002,
+        1445.8198390670555,
+        2208.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.1375><x_0.8203><y_0.375><class_Picture>\n\n<x_0.2012><y_0.418>**HENRY A. TILLETT, JR.**<x_0.3613><y_0.4273><class_Text>\n\n<x_0.2363><y_0.4352>**Abilene, Texas.**<x_0.3262><y_0.4445><class_Text>\n\n<x_0.1807><y_0.4516>Candidate for B.S. in M.E.; En- gineering Society.<x_0.3809><y_0.4695><class_Text>\n\n<x_0.4482><y_0.4836># ZULEIKA WARE<x_0.5557><y_0.4914><class_Section-header>\n\n<x_0.4561><y_0.5>Houston, Texas.<x_0.5479><y_0.5094><class_Text>\n\n<x_0.4014><y_0.5164>Candidate for B.A. degree; Tennis Club '17; E.B.L.S. '17-'18; Y.W.C. A. '18-'20.<x_0.6016><y_0.5414><class_Text>\n\n<x_0.624><y_0.5742>JOHN WILLIAM WALTRIP JR.<x_0.8184><y_0.5836><class_Text>\n\n<x_0.6846><y_0.5914>Mart, Texas.<x_0.7578><y_0.6><class_Text>\n\n<x_0.6211><y_0.607>Candidate for B. A. degree; Member of \"R\" Association; Baseball '17- '18.<x_0.8223><y_0.6328><class_Text>\n\n<x_0.1699><y_0.7719><x_0.8291><y_0.9203><class_Picture>",
+  "elapsed_sec": 1.1409987807273865,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 66,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

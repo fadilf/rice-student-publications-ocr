@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        259.8278032235459,
+        135.12,
+        1345.6744431674845,
+        446.16
+      ],
+      "text": "THE CAMPANILE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        578.0124725998598,
+        496.79999999999995,
+        1021.8322903994393,
+        560.64
+      ],
+      "text": "PUBLISHED"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        692.3326542396637,
+        609.36,
+        922.7287882270498,
+        646.8000000000001
+      ],
+      "text": "BY THE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        364.5887887876664,
+        693.84,
+        1271.5419021723894,
+        781.92
+      ],
+      "text": "SENIOR CLASS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        694.2835105816398,
+        826.8,
+        919.0221611772951,
+        868.08
+      ],
+      "text": "OF THE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        356.9804490539594,
+        913.2,
+        1286.7585816398039,
+        1136.16
+      ],
+      "text": "WILLIAM MARSH RICE INSTITUTE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        640.8300468114926,
+        1927.44,
+        972.2805393132446,
+        1980.0
+      ],
+      "text": "VOLUME I"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        737.982692641906,
+        2004.48,
+        877.0787498248072,
+        2058.72
+      ],
+      "text": "1916"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        505.63570231254374,
+        2079.3599999999997,
+        1113.3274528381219,
+        2280.0
+      ],
+      "text": "BEING THE FIRST CLASS OF THE RICE INSTITUE"
+    }
+  ],
+  "raw_text": "<x_0.2041><y_0.0563>THE CAMPANILE<x_0.7607><y_0.1859><class_Title>\n\n<x_0.3672><y_0.207>PUBLISHED<x_0.5947><y_0.2336><class_Text>\n\n<x_0.4258><y_0.2539>BY THE<x_0.5439><y_0.2695><class_Text>\n\n<x_0.2578><y_0.2891>SENIOR CLASS<x_0.7227><y_0.3258><class_Text>\n\n<x_0.4268><y_0.3445>OF THE<x_0.542><y_0.3617><class_Text>\n\n<x_0.2539><y_0.3805>WILLIAM MARSH RICE INSTITUTE<x_0.7305><y_0.4734><class_Text>\n\n<x_0.3994><y_0.8031>VOLUME I<x_0.5693><y_0.825><class_Caption>\n\n<x_0.4492><y_0.8352>1916<x_0.5205><y_0.8578><class_Caption>\n\n<x_0.3301><y_0.8664>BEING THE FIRST CLASS OF THE RICE INSTITUE<x_0.6416><y_0.95><class_Caption>",
+  "elapsed_sec": 1.2009738385677338,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 11,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        240.90932057416268,
+        301.92,
+        589.4854736842105,
+        450.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        740.0734928229665,
+        361.91999999999996,
+        913.2887272727271,
+        410.64
+      ],
+      "text": "**Trifles**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1063.8767464114833,
+        303.84,
+        1410.5022775119617,
+        451.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.25251674641146,
+        513.84,
+        1412.452899521531,
+        862.56
+      ],
+      "text": "In the bills of three one act plays it has been the custom of the Dramatic Club to place a tragedy in the central position on each bill but the Spring Term Production deviated from the rule. In that place it was decided to place \"Trifles\" by Susan Glaspell. This play was fully heavy enough to balance the production and eliminated the danger found so often in amateur performances--that of overacting. \"Trifles\"\" is a subtle drama with an undernote of tragedy running throughout and is concerned with the murder of a New England farmer. The solution is worked out by two neighbor women who from a few simple facts bring to light the whole tragic life and by the concealing of these trifles prevent more unhappiness from entering that life."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.25251674641146,
+        868.08,
+        1408.5516555023924,
+        1216.8
+      ],
+      "text": "Florence Brown, who last season proved herself one of the finest actresses in the club's history, made her first important appearance of the year in a part that might have been written for her--that of Mrs. Hale. Marjorie Long as Mrs. Peters proved a capable actress. The splendid voices of this pair added much to the play. The principal male role was taken by Wilmot Everett who, as Mr. Hale, did a difficult role with skill. Scott Hild made his first appearance as the Sheriff while Patterson Lillard made his last as the officious County Attorney. Even though the roles were minor ones, both made the most possible of them and rounded out the well chosen cast. The direction by Philip B. Gove was of his usual high standard."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.9586985645933,
+        1466.16,
+        1402.8948516746411,
+        2062.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1836><y_0.1258><x_0.3623><y_0.1875><class_Picture>\n\n<x_0.4395><y_0.1508>**Trifles**<x_0.5283><y_0.1711><class_Caption>\n\n<x_0.6055><y_0.1266><x_0.7832><y_0.1883><class_Picture>\n\n<x_0.1807><y_0.2141>In the bills of three one act plays it has been the custom of the Dramatic Club to place a tragedy in the central position on each bill but the Spring Term Production deviated from the rule. In that place it was decided to place \"Trifles\" by Susan Glaspell. This play was fully heavy enough to balance the production and eliminated the danger found so often in amateur performances--that of overacting. \"Trifles\"\" is a subtle drama with an undernote of tragedy running throughout and is concerned with the murder of a New England farmer. The solution is worked out by two neighbor women who from a few simple facts bring to light the whole tragic life and by the concealing of these trifles prevent more unhappiness from entering that life.<x_0.7842><y_0.3594><class_Text>\n\n<x_0.1807><y_0.3617>Florence Brown, who last season proved herself one of the finest actresses in the club's history, made her first important appearance of the year in a part that might have been written for her--that of Mrs. Hale. Marjorie Long as Mrs. Peters proved a capable actress. The splendid voices of this pair added much to the play. The principal male role was taken by Wilmot Everett who, as Mr. Hale, did a difficult role with skill. Scott Hild made his first appearance as the Sheriff while Patterson Lillard made his last as the officious County Attorney. Even though the roles were minor ones, both made the most possible of them and rounded out the well chosen cast. The direction by Philip B. Gove was of his usual high standard.<x_0.7822><y_0.507><class_Text>\n\n<x_0.1826><y_0.6109><x_0.7793><y_0.8594><class_Picture>",
+  "elapsed_sec": 1.3570809960365295,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 175,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

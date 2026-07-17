@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        188.64788571428576,
+        211.92000000000002,
+        1379.2559999999999,
+        549.36
+      ],
+      "text": "From the Heart of Houston to the Heart of Galveston"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        278.1922285714286,
+        365.52,
+        653.537142857143,
+        611.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.18479999999994,
+        643.2,
+        1253.6208,
+        828.72
+      ],
+      "text": "For getting you to Galveston the safest, quickest, most comfortable and most economical way--and we mean landing right in the heart of the business district, no other mode of transportation can compare with the interurban."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        335.35234285714284,
+        890.64,
+        1238.4041142857143,
+        924.48
+      ],
+      "text": "TRAINS EVERY HOUR ON THE HOUR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        239.9554285714286,
+        1008.72,
+        1341.2142857142858,
+        1078.08
+      ],
+      "text": "Galveston-Houston Electric Ry. Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        522.0493714285714,
+        1370.64,
+        1055.4137142857144,
+        1447.4399999999998
+      ],
+      "text": "\"SAXET\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        459.23177142857145,
+        1563.84,
+        1124.0838857142858,
+        1601.28
+      ],
+      "text": "THE CREAM OF TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        634.4187428571428,
+        1700.64,
+        954.5543999999999,
+        1723.1999999999998
+      ],
+      "text": "MANUFACTURED BY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        243.85714285714286,
+        1835.52,
+        1335.5567999999998,
+        1897.4399999999998
+      ],
+      "text": "SAXET ICE & CREAM CO."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        500.9801142857143,
+        1993.2,
+        1103.0146285714288,
+        2038.08
+      ],
+      "text": "PRESTON 3630 HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.0883>From the Heart of Houston to the Heart of Galveston<x_0.7695><y_0.2289><class_Title>\n\n<x_0.2051><y_0.1523><x_0.3975><y_0.2547><class_Picture>\n\n<x_0.2256><y_0.268>For getting you to Galveston the safest, quickest, most comfortable and most economical way--and we mean landing right in the heart of the business district, no other mode of transportation can compare with the interurban.<x_0.7051><y_0.3453><class_Text>\n\n<x_0.2344><y_0.3711>TRAINS EVERY HOUR ON THE HOUR<x_0.6973><y_0.3852><class_Text>\n\n<x_0.1855><y_0.4203>Galveston-Houston Electric Ry. Co.<x_0.75><y_0.4492><class_Text>\n\n<x_0.3301><y_0.5711>\"SAXET\"<x_0.6035><y_0.6031><class_Caption>\n\n<x_0.2979><y_0.6516>THE CREAM OF TEXAS<x_0.6387><y_0.6672><class_Caption>\n\n<x_0.3877><y_0.7086>MANUFACTURED BY<x_0.5518><y_0.718><class_Caption>\n\n<x_0.1875><y_0.7648>SAXET ICE & CREAM CO.<x_0.7471><y_0.7906><class_Caption>\n\n<x_0.3193><y_0.8305>PRESTON 3630 HOUSTON, TEXAS<x_0.6279><y_0.8492><class_Caption>",
+  "elapsed_sec": 2.3434812128543854,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 339,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

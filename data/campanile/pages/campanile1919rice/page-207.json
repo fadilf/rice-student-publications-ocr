@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.98345762711864,
+        320.64,
+        869.990056497175,
+        883.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1031.9010169491526,
+        339.36,
+        1292.9092881355932,
+        371.28000000000003
+      ],
+      "text": "**L-ISH POETRY**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        913.881581920904,
+        376.8,
+        1384.3987344632767,
+        485.52000000000004
+      ],
+      "text": "From the ways of a wicked world I came In pride, with a head held high; I joined the ranks of the freshman class. In the good old school, P. I."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        911.9308474576271,
+        506.16,
+        1256.8207005649717,
+        611.28
+      ],
+      "text": "My spirit spoke of confidence, Less prudently I chose A course in deep Philosophy. An asset to my woes."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        909.9801129943503,
+        631.92,
+        1361.575141242938,
+        740.64
+      ],
+      "text": "For three long months I labored hard, I burned the widnight oit, And practiced wiles of the \"n'th device The aliwise prof. to foil."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        908.0293785310735,
+        753.84,
+        1304.4186214689264,
+        860.64
+      ],
+      "text": "But now, quite ethically, I'm told The book of Job to read, To see the evil from the good In every Scripture deed."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        906.2737175141243,
+        881.2800000000001,
+        1275.7428248587573,
+        988.08
+      ],
+      "text": "Sure Job and others I'd peruse, How great I thought 'twould be To write in hieroglyphics bold An L. L. L., D. D."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        906.2737175141243,
+        1008.72,
+        1376.7908700564972,
+        1115.52
+      ],
+      "text": "But when the girls in my home town, A preacher, heard I'd be, They said, \"That boy's got too much \"L\" To make a good D. D."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1294.86002259887,
+        1113.84,
+        1390.0558644067796,
+        1132.56
+      ],
+      "text": "L. L. L."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        309.9341920903954,
+        1170.0,
+        1405.2715932203391,
+        2017.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        723.294824858757,
+        2011.92,
+        944.3130395480226,
+        2032.56
+      ],
+      "text": "FREELAND 100."
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1336><x_0.5205><y_0.368><class_Picture>\n\n<x_0.6035><y_0.1414>**L-ISH POETRY**<x_0.7373><y_0.1547><class_Section-header>\n\n<x_0.543><y_0.157>From the ways of a wicked world I came In pride, with a head held high; I joined the ranks of the freshman class. In the good old school, P. I.<x_0.7842><y_0.2023><class_Text>\n\n<x_0.542><y_0.2109>My spirit spoke of confidence, Less prudently I chose A course in deep Philosophy. An asset to my woes.<x_0.7188><y_0.2547><class_Text>\n\n<x_0.541><y_0.2633>For three long months I labored hard, I burned the widnight oit, And practiced wiles of the \"n'th device The aliwise prof. to foil.<x_0.7725><y_0.3086><class_Text>\n\n<x_0.54><y_0.3141>But now, quite ethically, I'm told The book of Job to read, To see the evil from the good In every Scripture deed.<x_0.7432><y_0.3586><class_Text>\n\n<x_0.5391><y_0.3672>Sure Job and others I'd peruse, How great I thought 'twould be To write in hieroglyphics bold An L. L. L., D. D.<x_0.7285><y_0.4117><class_Text>\n\n<x_0.5391><y_0.4203>But when the girls in my home town, A preacher, heard I'd be, They said, \"That boy's got too much \"L\" To make a good D. D.<x_0.7803><y_0.4648><class_Text>\n\n<x_0.7383><y_0.4641>L. L. L.<x_0.7871><y_0.4719><class_Text>\n\n<x_0.2334><y_0.4875><x_0.7949><y_0.8406><class_Picture>\n\n<x_0.4453><y_0.8383>FREELAND 100.<x_0.5586><y_0.8469><class_Page-footer>",
+  "elapsed_sec": 1.7156120538711548,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 207,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

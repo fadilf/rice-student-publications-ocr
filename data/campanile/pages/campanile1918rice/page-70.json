@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        492.026679303136,
+        1054.0544,
+        1168.7616802787456,
+        1103.221
+      ],
+      "text": "# JUNIOR CLASS OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.0473031358885,
+        1176.8498,
+        809.2277519163762,
+        1212.9376
+      ],
+      "text": "Harris Taylor Dodge, _President_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        459.34177672473874,
+        1229.8916000000002,
+        864.949603902439,
+        1264.0418
+      ],
+      "text": "Ruby South, _Vice-President_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        605.4393533101045,
+        1280.9958000000001,
+        1347.544159442509,
+        1320.7166
+      ],
+      "text": "Lawrence Myrick Kingsland, _Secretary-Treasurer_"
+    }
+  ],
+  "raw_text": "<x_0.3184><y_0.4352># JUNIOR CLASS OFFICERS<x_0.6621><y_0.4555><class_Section-header>\n\n<x_0.2275><y_0.4859>Harris Taylor Dodge, _President_<x_0.4795><y_0.5008><class_Text>\n\n<x_0.3018><y_0.5078>Ruby South, _Vice-President_<x_0.5078><y_0.5219><class_Text>\n\n<x_0.376><y_0.5289>Lawrence Myrick Kingsland, _Secretary-Treasurer_<x_0.7529><y_0.5453><class_Text>",
+  "elapsed_sec": 2.7306344509124756,
+  "image_size": [
+    1698,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.55",
+  "page": 70,
+  "render_size": [
+    1698,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.54",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

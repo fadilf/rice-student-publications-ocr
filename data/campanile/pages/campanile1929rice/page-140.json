@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        443.27272528970695,
+        283.2,
+        1616.9791520109068,
+        885.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        769.0855132924335,
+        950.64,
+        1313.9927689161555,
+        984.48
+      ],
+      "text": "THE \"R\" FOOTBALL BANQUET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        441.5168479890934,
+        1021.9200000000001,
+        1620.6860040899794,
+        1196.16
+      ],
+      "text": "The \"R\" Association of Rice Institute held its annual banquet for the football team at the Rice Hotel on the night of December 8. More than five hundred persons attended this banquet, which was probably the most memorable and impressive in the athletic history of Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        439.565873210634,
+        1207.44,
+        1622.636978868439,
+        1426.8000000000002
+      ],
+      "text": "The coaches and the football letter men of the five senior high schools of Hon-ton were the special guests of the \"R\" Association. The coaches and football team of Rice, graduates, who in many cases came from distant points for this occasion, and business men interested in Rice made up the largest number of those attending."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        439.565873210634,
+        1438.08,
+        1622.636978868439,
+        1610.64
+      ],
+      "text": "After the letter men for 1923 had been announced, they retired from the hall and elected \"Bush\" Jones and \"Spud\" Braden co-captains for 1929. Danny All-noch was awarded the cup given each year by George Martin to the most valuable player."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        751.9169352419905,
+        1635.1200000000001,
+        1310.2859168370826,
+        1668.72
+      ],
+      "text": "THE \"R\" AND QUILL BANQUET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        437.61489843217447,
+        1708.08,
+        1624.5879536468983,
+        1833.84
+      ],
+      "text": "Members of the staffs of the three publications of Rice are invited each year to attend a banquet given by certain printing and engraving houses of Houston. This year the banquet was held at the College Inn on the night of May 18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        435.6639236537151,
+        1845.1200000000001,
+        1626.5389284253579,
+        2062.56
+      ],
+      "text": "Those who are invited to attend the banquet make up the \"R\" and Quill Asso-ciation of Rice. It is at this banquet that the editors of the publications of Rice award the pin of the association to certain members of their staff and at which the officers of the association for the coming year are elected. Tom Daley was elected president: Rowena MacLaughlin, vice president for 1920."
+    }
+  ],
+  "raw_text": "<x_0.2861><y_0.118><x_0.8877><y_0.3688><class_Picture>\n\n<x_0.4531><y_0.3961>THE \"R\" FOOTBALL BANQUET<x_0.7324><y_0.4102><class_Section-header>\n\n<x_0.2852><y_0.4258>The \"R\" Association of Rice Institute held its annual banquet for the football team at the Rice Hotel on the night of December 8. More than five hundred persons attended this banquet, which was probably the most memorable and impressive in the athletic history of Rice.<x_0.8896><y_0.4984><class_Text>\n\n<x_0.2842><y_0.5031>The coaches and the football letter men of the five senior high schools of Hon-ton were the special guests of the \"R\" Association. The coaches and football team of Rice, graduates, who in many cases came from distant points for this occasion, and business men interested in Rice made up the largest number of those attending.<x_0.8906><y_0.5945><class_Text>\n\n<x_0.2842><y_0.5992>After the letter men for 1923 had been announced, they retired from the hall and elected \"Bush\" Jones and \"Spud\" Braden co-captains for 1929. Danny All-noch was awarded the cup given each year by George Martin to the most valuable player.<x_0.8906><y_0.6711><class_Text>\n\n<x_0.4443><y_0.6813>THE \"R\" AND QUILL BANQUET<x_0.7305><y_0.6953><class_Section-header>\n\n<x_0.2832><y_0.7117>Members of the staffs of the three publications of Rice are invited each year to attend a banquet given by certain printing and engraving houses of Houston. This year the banquet was held at the College Inn on the night of May 18.<x_0.8916><y_0.7641><class_Text>\n\n<x_0.2822><y_0.7688>Those who are invited to attend the banquet make up the \"R\" and Quill Asso-ciation of Rice. It is at this banquet that the editors of the publications of Rice award the pin of the association to certain members of their staff and at which the officers of the association for the coming year are elected. Tom Daley was elected president: Rowena MacLaughlin, vice president for 1920.<x_0.8926><y_0.8594><class_Text>",
+  "elapsed_sec": 1.8868255615234375,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 140,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

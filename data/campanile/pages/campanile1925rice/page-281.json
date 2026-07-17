@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        446.16150334044073,
+        133.2,
+        943.0732963752665,
+        181.92000000000002
+      ],
+      "text": "# Camping"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        95.70997583511016,
+        292.56,
+        1272.6576488983653,
+        862.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        514.6136380952381,
+        943.2,
+        851.80378336887,
+        978.72
+      ],
+      "text": "## Olympic trials"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        97.66017910447762,
+        1023.8399999999999,
+        1276.3630351101635,
+        1488.7199999999998
+      ],
+      "text": "Rice was represented at the Olympic trials by Captain Fred Stancliff, star weight man. Immediately after school in 1924, he went to New Orleans where he won first honors against the best men of the South in the Southern Olympic trials. In the final Olympic trials at Boston, he was slightly outdistanced for first place. During his high school days, Stancliff represented El Campo. Later, he was captain of the '25 freshmen squad. At the conference meet in 1923 he won the Southwestern Conference record in the discus throw with a toss of one hundred thirty-four feet, nine inches. As a sophomore here he made the T.I.A.A. record throw in the discus. This time he hurled the platter one hundred and thirty- four feet, seven and three-quarters inches. Though Captain-elect for 1925, he re- signed and did not take part in any of the meets in order that he might be eligible for 1926 when Owl track prospects seem brighter."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        93.75977256574272,
+        1554.48,
+        1274.607852167733,
+        2096.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1354.5661862117981,
+        135.12,
+        1541.2006390902632,
+        2261.28
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3057><y_0.0555># Camping<x_0.5605><y_0.0758><class_Title>\n\n<x_0.126><y_0.1219><x_0.7295><y_0.3594><class_Picture>\n\n<x_0.3408><y_0.393>## Olympic trials<x_0.5137><y_0.4078><class_Section-header>\n\n<x_0.127><y_0.4266>Rice was represented at the Olympic trials by Captain Fred Stancliff, star weight man. Immediately after school in 1924, he went to New Orleans where he won first honors against the best men of the South in the Southern Olympic trials. In the final Olympic trials at Boston, he was slightly outdistanced for first place. During his high school days, Stancliff represented El Campo. Later, he was captain of the '25 freshmen squad. At the conference meet in 1923 he won the Southwestern Conference record in the discus throw with a toss of one hundred thirty-four feet, nine inches. As a sophomore here he made the T.I.A.A. record throw in the discus. This time he hurled the platter one hundred and thirty- four feet, seven and three-quarters inches. Though Captain-elect for 1925, he re- signed and did not take part in any of the meets in order that he might be eligible for 1926 when Owl track prospects seem brighter.<x_0.7314><y_0.6203><class_Text>\n\n<x_0.125><y_0.6477><x_0.7305><y_0.8734><class_Picture>\n\n<x_0.7715><y_0.0563><x_0.8672><y_0.9422><class_Picture>",
+  "elapsed_sec": 2.4680116772651672,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 281,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

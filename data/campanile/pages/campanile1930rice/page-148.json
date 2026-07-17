@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        341.0654896551724,
+        307.44,
+        1640.3625931034485,
+        1989.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        343.0163862068966,
+        2010.0,
+        1632.7540965517242,
+        2036.16
+      ],
+      "text": "The old Sallyport bid game. Got a dollar bothering you? The gentleman behind the desk will relieve you of that"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        348.67398620689653,
+        2070.0,
+        1638.4116965517244,
+        2145.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.1281><x_0.8877><y_0.8289><class_Picture>\n\n<x_0.2227><y_0.8375>The old Sallyport bid game. Got a dollar bothering you? The gentleman behind the desk will relieve you of that<x_0.8838><y_0.8484><class_Caption>\n\n<x_0.2256><y_0.8625><x_0.8867><y_0.8938><class_Picture>",
+  "elapsed_sec": 0.8399570882320404,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 148,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

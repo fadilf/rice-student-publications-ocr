@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.44005901183024,
+        286.8,
+        1387.2259963813501,
+        999.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        701.5996347947113,
+        1064.8799999999999,
+        876.9062613778705,
+        1093.2
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        400.71184300626305,
+        1123.2,
+        1185.3991237299929,
+        1271.28
+      ],
+      "text": "\\begin{tabular}{cc}\nELIZABETH HARRISON & President\\\\\nEWING BROWN & Vice President\\\\\nANNA MARIE DU PERIER. & Secretary\\\\\nLUDDYE KENNERLY & Treasurer\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        589.2785926235213,
+        1331.28,
+        987.2772854558108,
+        1361.2800000000002
+      ],
+      "text": "HONORARY MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.66186109951286,
+        1393.2,
+        1181.4990875434933,
+        1498.08
+      ],
+      "text": "Mr. A. L. GUERARD Mr. ERWIN ESCHER Mrs. A. L. GuERARD Mrs. ERWIN ESCHER Mr. E. Oberle Mrs. ETHEL LYON HEARD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        650.3141589422407,
+        1509.3600000000001,
+        941.6468620737646,
+        1537.4399999999998
+      ],
+      "text": "Mr. A. P. Pelmont"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        625.5489291579679,
+        1593.8400000000001,
+        954.9069851078635,
+        1620.0
+      ],
+      "text": "ACTIVE MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        398.95682672233823,
+        1653.8400000000001,
+        1145.4237528183717,
+        2011.92
+      ],
+      "text": "Mary Castle Edward E. Dunlay De La Motta Brown R. P. St. John Sadie Brown Gordon R. Beall Maude Stockard Sybilmarie Denniston Mildred Stockard Morgan S. Carson Mary Fall Wm. McCarthy Andre Falligant Alex Brown Mary Killingsworth D. T. McLaughlin Gretchen Steele Hugh Murray PAUL Creekmore"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1195><x_0.7793><y_0.4164><class_Picture>\n\n<x_0.4277><y_0.4437>OFFICERS<x_0.5176><y_0.4555><class_Section-header>\n\n<x_0.2734><y_0.468>\\begin{tabular}{cc}\nELIZABETH HARRISON & President\\\\\nEWING BROWN & Vice President\\\\\nANNA MARIE DU PERIER. & Secretary\\\\\nLUDDYE KENNERLY & Treasurer\\\\\n\\end{tabular}<x_0.6758><y_0.5297><class_Table>\n\n<x_0.3701><y_0.5547>HONORARY MEMBERS<x_0.5742><y_0.5672><class_Section-header>\n\n<x_0.2744><y_0.5805>Mr. A. L. GUERARD Mr. ERWIN ESCHER Mrs. A. L. GuERARD Mrs. ERWIN ESCHER Mr. E. Oberle Mrs. ETHEL LYON HEARD<x_0.6738><y_0.6242><class_Text>\n\n<x_0.4014><y_0.6289>Mr. A. P. Pelmont<x_0.5508><y_0.6406><class_Text>\n\n<x_0.3887><y_0.6641>ACTIVE MEMBERS<x_0.5576><y_0.675><class_Section-header>\n\n<x_0.2725><y_0.6891>Mary Castle Edward E. Dunlay De La Motta Brown R. P. St. John Sadie Brown Gordon R. Beall Maude Stockard Sybilmarie Denniston Mildred Stockard Morgan S. Carson Mary Fall Wm. McCarthy Andre Falligant Alex Brown Mary Killingsworth D. T. McLaughlin Gretchen Steele Hugh Murray PAUL Creekmore<x_0.6553><y_0.8383><class_Text>",
+  "elapsed_sec": 1.4275184869766235,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 199,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

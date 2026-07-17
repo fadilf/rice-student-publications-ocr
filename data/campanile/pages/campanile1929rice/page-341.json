@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        101.83450521920666,
+        178.08,
+        1511.9494446764093,
+        965.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        195.29583855254006,
+        1010.64,
+        1416.5369352818373,
+        1080.0
+      ],
+      "text": "A MERCHANDISE MUSEUM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        220.0757745302714,
+        1250.64,
+        536.3614140570634,
+        1664.8799999999999
+      ],
+      "text": "The interesting crayon sketch above shows a typical corner of the Sidewalk Cafe of the Little Spanish Town on the eighth floor at Foley Bros. In it are served dainty refreshments and lunchons. Many hostesses find it a convenient place for entertaining friends. On the same floor are Terrace lounge rest rooms, children's play-room, Beauty and Barber Shops, and the Town Hall."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        612.4572804453722,
+        1140.0,
+        1397.6105274878219,
+        1357.44
+      ],
+      "text": "JUST as Rice Institute stands out as a quality school of higher education so does Foley Bros. stand forth in Houston as an outstanding retail merchandise establishment."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        614.408456506611,
+        1387.4399999999998,
+        1395.659351426583,
+        1618.0800000000002
+      ],
+      "text": "Markets of the world have been combed by Foley Bros. buyers to bring to Houston the outstanding productions of all lands so that today Foley Bros., is more than a store; it's a museum of world products."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        616.3596325678496,
+        1642.56,
+        1397.6105274878219,
+        1779.36
+      ],
+      "text": "Interesting graduation theses might well be written after a study of Foley Bros. Dry Goods Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        164.6623743910925,
+        2038.08,
+        433.3393180236603,
+        2081.2799999999997
+      ],
+      "text": "407-09 Main St."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        458.1192540013918,
+        1961.2800000000002,
+        1165.0303409881697,
+        2130.0
+      ],
+      "text": "Foley Bros"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1206.9806263048017,
+        2036.16,
+        1437.609636743215,
+        2077.44
+      ],
+      "text": "Super Values"
+    }
+  ],
+  "raw_text": "<x_0.1201><y_0.0742><x_0.8428><y_0.4023><class_Picture>\n\n<x_0.168><y_0.4211>A MERCHANDISE MUSEUM<x_0.7939><y_0.45><class_Title>\n\n<x_0.1807><y_0.5211>The interesting crayon sketch above shows a typical corner of the Sidewalk Cafe of the Little Spanish Town on the eighth floor at Foley Bros. In it are served dainty refreshments and lunchons. Many hostesses find it a convenient place for entertaining friends. On the same floor are Terrace lounge rest rooms, children's play-room, Beauty and Barber Shops, and the Town Hall.<x_0.3428><y_0.6937><class_Caption>\n\n<x_0.3818><y_0.475>JUST as Rice Institute stands out as a quality school of higher education so does Foley Bros. stand forth in Houston as an outstanding retail merchandise establishment.<x_0.7842><y_0.5656><class_Text>\n\n<x_0.3828><y_0.5781>Markets of the world have been combed by Foley Bros. buyers to bring to Houston the outstanding productions of all lands so that today Foley Bros., is more than a store; it's a museum of world products.<x_0.7832><y_0.6742><class_Text>\n\n<x_0.3838><y_0.6844>Interesting graduation theses might well be written after a study of Foley Bros. Dry Goods Co.<x_0.7842><y_0.7414><class_Text>\n\n<x_0.1523><y_0.8492>407-09 Main St.<x_0.29><y_0.8672><class_Caption>\n\n<x_0.3027><y_0.8172>Foley Bros<x_0.665><y_0.8875><class_Caption>\n\n<x_0.6865><y_0.8484>Super Values<x_0.8047><y_0.8656><class_Caption>",
+  "elapsed_sec": 2.043832302093506,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 341,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

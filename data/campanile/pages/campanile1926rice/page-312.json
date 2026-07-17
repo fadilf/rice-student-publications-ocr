@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        304.9956853932584,
+        86.16,
+        1415.492026966292,
+        157.44000000000003
+      ],
+      "text": "The 1925 Campeonile"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        746.9318831460673,
+        206.16,
+        971.6055370786517,
+        243.84
+      ],
+      "text": "CLASSES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.683991011236,
+        365.52,
+        1449.622139325843,
+        980.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        813.6318741573034,
+        1023.8399999999999,
+        927.9189932584271,
+        1044.48
+      ],
+      "text": "SENIORS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.0778516853932,
+        1151.28,
+        1461.1288629213484,
+        1931.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        824.9435685393258,
+        1976.16,
+        943.1312719101123,
+        2000.64
+      ],
+      "text": "JUNIORS"
+    }
+  ],
+  "raw_text": "<x_0.2285><y_0.0359>The 1925 Campeonile<x_0.7979><y_0.0656><class_Title>\n\n<x_0.4551><y_0.0859>CLASSES<x_0.5703><y_0.1016><class_Caption>\n\n<x_0.2227><y_0.1523><x_0.8154><y_0.4086><class_Picture>\n\n<x_0.4893><y_0.4266>SENIORS<x_0.5479><y_0.4352><class_Caption>\n\n<x_0.2188><y_0.4797><x_0.8213><y_0.8047><class_Picture>\n\n<x_0.4951><y_0.8234>JUNIORS<x_0.5557><y_0.8336><class_Caption>",
+  "elapsed_sec": 3.40281480550766,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 312,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

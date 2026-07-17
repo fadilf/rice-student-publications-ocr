@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.5913142857143,
+        264.48,
+        1423.150285714286,
+        883.1999999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        727.6697142857143,
+        903.84,
+        925.8768000000001,
+        924.48
+      ],
+      "text": "THE COURT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        607.692,
+        1008.72,
+        1044.098742857143,
+        1046.16
+      ],
+      "text": "THE MAY FETE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.68960000000004,
+        1091.28,
+        1425.101142857143,
+        1205.52
+      ],
+      "text": "The May Fete, which is presented by the Woman's Council each year has won a permanent place in the life at Rice and is looked forward to by many as an event of great interest and pleasure."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.68960000000004,
+        1211.2800000000002,
+        1426.8569142857143,
+        1320.0
+      ],
+      "text": "Among the trees of the campus in front of the Academic Building on the afternoon of May sixth, nineteen twenty-seven took place the coronation of Queen Susie of the House of Fondren."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.73874285714282,
+        1329.36,
+        1428.8077714285714,
+        1961.2800000000002
+      ],
+      "text": "The Herald, James Atlee, first entered, followed by two jesters, Justine McKenna and Annie Oma Jacobs, and announced with the trumpet the arrival of His Most Gracious Majesty, King John of the House of Sutton. Followed in order Their Graces, The Duke and Duchess of the House of Freshman, David Garrison and Edythe Westerfield, and the Maids of Honor, Homoiselle Haden, Lynn Foster, Bernice Ludeau, and Mary Hallie Berry; Their Graces, The Luke and Duchess of the House of Sophomore, Roland Roberts and Katrina Smith, and the Maids 1 of Honor, Charlotte Williams, Sarah Catherine Arrants, Sherman Nethery, and Frances Sara Gieseke; Their Graces, ThaDuke and Duchess of the Heuse of Junior, Charles Buhler and Marjorie Lockman, and the Maids1 of Honor, Matilda Hood, Dorothy Barnes, Mildred Stowe, and Catherine Fondren; Their Graces, T he Duke and Duchess of thc House of Senior, Lawrence Davis and Celeste Jones, and the Maidsof Honor, Margaret Kimball, Madge Barrick, Martha Morton and Hortense Pye; Their Royal Highnesses, Princess Mary Louise of the House of Britton and Princess Etheldra of the House of Fraley. The Crown Bearer, Allen Cochrum, and the Flower Girls, Betty Jo Manford and Marjorie Weiser, preceded the Queen whose Attendants were Carl Humphrey and Marcel Moraud."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        224.73874285714282,
+        1966.8,
+        1419.2485714285713,
+        2041.92
+      ],
+      "text": "The Loving Cup, presented each year to the Best All Round Co-Ed by the College Women's Club, was awarded to Miss Irene Ward this year."
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1102><x_0.792><y_0.368><class_Picture>\n\n<x_0.4355><y_0.3766>THE COURT<x_0.5371><y_0.3852><class_Caption>\n\n<x_0.374><y_0.4203>THE MAY FETE<x_0.5977><y_0.4359><class_Section-header>\n\n<x_0.1787><y_0.4547>The May Fete, which is presented by the Woman's Council each year has won a permanent place in the life at Rice and is looked forward to by many as an event of great interest and pleasure.<x_0.793><y_0.5023><class_Text>\n\n<x_0.1787><y_0.5047>Among the trees of the campus in front of the Academic Building on the afternoon of May sixth, nineteen twenty-seven took place the coronation of Queen Susie of the House of Fondren.<x_0.7939><y_0.55><class_Text>\n\n<x_0.1777><y_0.5539>The Herald, James Atlee, first entered, followed by two jesters, Justine McKenna and Annie Oma Jacobs, and announced with the trumpet the arrival of His Most Gracious Majesty, King John of the House of Sutton. Followed in order Their Graces, The Duke and Duchess of the House of Freshman, David Garrison and Edythe Westerfield, and the Maids of Honor, Homoiselle Haden, Lynn Foster, Bernice Ludeau, and Mary Hallie Berry; Their Graces, The Luke and Duchess of the House of Sophomore, Roland Roberts and Katrina Smith, and the Maids 1 of Honor, Charlotte Williams, Sarah Catherine Arrants, Sherman Nethery, and Frances Sara Gieseke; Their Graces, ThaDuke and Duchess of the Heuse of Junior, Charles Buhler and Marjorie Lockman, and the Maids1 of Honor, Matilda Hood, Dorothy Barnes, Mildred Stowe, and Catherine Fondren; Their Graces, T he Duke and Duchess of thc House of Senior, Lawrence Davis and Celeste Jones, and the Maidsof Honor, Margaret Kimball, Madge Barrick, Martha Morton and Hortense Pye; Their Royal Highnesses, Princess Mary Louise of the House of Britton and Princess Etheldra of the House of Fraley. The Crown Bearer, Allen Cochrum, and the Flower Girls, Betty Jo Manford and Marjorie Weiser, preceded the Queen whose Attendants were Carl Humphrey and Marcel Moraud.<x_0.7949><y_0.8172><class_Text>\n\n<x_0.1777><y_0.8195>The Loving Cup, presented each year to the Best All Round Co-Ed by the College Women's Club, was awarded to Miss Irene Ward this year.<x_0.79><y_0.8508><class_Text>",
+  "elapsed_sec": 1.9107607901096344,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 127,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        412.4617341684064,
+        281.28,
+        1580.4357244258877,
+        1876.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        582.0189338900487,
+        1910.64,
+        1416.5369352818373,
+        1942.56
+      ],
+      "text": "_Group of pictures explaining why 3000 boys go to A. & M._"
+    }
+  ],
+  "raw_text": "<x_0.2793><y_0.1172><x_0.8779><y_0.782><class_Picture>\n\n<x_0.3662><y_0.7961>_Group of pictures explaining why 3000 boys go to A. & M._<x_0.7939><y_0.8094><class_Caption>",
+  "elapsed_sec": 3.013650953769684,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 314,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

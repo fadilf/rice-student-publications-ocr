@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        483.8711172413793,
+        298.08,
+        1438.4447999999998,
+        1376.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        489.72380689655176,
+        1432.56,
+        1428.8854068965516,
+        1492.56
+      ],
+      "text": "VANITY FAMIC"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        60.91674482758622,
+        1785.1200000000001,
+        285.8551172413793,
+        1974.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        62.86764137931034,
+        2066.16,
+        1444.1024,
+        2143.2
+      ],
+      "text": "CANILPANULE 1920"
+    }
+  ],
+  "raw_text": "<x_0.2949><y_0.1242><x_0.7842><y_0.5734><class_Picture>\n\n<x_0.2979><y_0.5969>VANITY FAMIC<x_0.7793><y_0.6219><class_Caption>\n\n<x_0.0781><y_0.7438><x_0.1934><y_0.8227><class_Picture>\n\n<x_0.0791><y_0.8609>CANILPANULE 1920<x_0.7871><y_0.893><class_Caption>",
+  "elapsed_sec": 0.8007934391498566,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 201,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

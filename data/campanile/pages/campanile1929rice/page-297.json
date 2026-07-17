@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        98.12727070285317,
+        307.44,
+        732.6497258176759,
+        930.0
+      ],
+      "text": "BANNER--This lanky sophomore’s un- erring ability to bunt the ball into the bas- ket from anywhere in the vicinity of the back- board made him a valuable cog in Rice’s scoring machine. The extreme seriousness of Banner’s attitude toward his responsibilities at the center position sometimes led him into nervousness, but in spite of this mental handicap he was an outstanding performer throughout the season. Five days after be- ing consistently outjumped by Caudel at A. & M., he came back in the second game with the Aggies to take the tip-off from the same opponent with equal regularity, and his improvement was largely responsible for Rice’s victory in the second contest."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        877.4269895615867,
+        286.8,
+        1271.7596715379261,
+        1036.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1010.6923145441892,
+        1083.84,
+        1123.2751732776617,
+        1102.56
+      ],
+      "text": "BANNER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        650.7003312456507,
+        1410.0,
+        1277.613199721642,
+        1983.84
+      ],
+      "text": "McCARBLE--One of the fastest men on the squad, the whirlwind rush of Mac’s play spelled trouble for the most able of his op- ponents. It was a delight to the Rice rooters to see him start from a standstill on a flash- ing dribble toward the enemy goal, launching himself into full speed, it seemed, at a single step. The very dash of his tactics often got him into trouble, and the Owl offensive was sometimes weakened when he was evicted on personal fouls. He was second on the squad in individual scoring, with a total of 60 points; against S.M.U. he tallied 16 times, and contributed 14 points to Baylor’s defeat here."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        113.34644398051493,
+        1198.08,
+        507.67912595685453,
+        1968.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        271.39170494084897,
+        2008.08,
+        412.4617341684064,
+        2028.72
+      ],
+      "text": "MCCARBLE"
+    }
+  ],
+  "raw_text": "<x_0.1182><y_0.1281>BANNER--This lanky sophomore’s un- erring ability to bunt the ball into the bas- ket from anywhere in the vicinity of the back- board made him a valuable cog in Rice’s scoring machine. The extreme seriousness of Banner’s attitude toward his responsibilities at the center position sometimes led him into nervousness, but in spite of this mental handicap he was an outstanding performer throughout the season. Five days after be- ing consistently outjumped by Caudel at A. & M., he came back in the second game with the Aggies to take the tip-off from the same opponent with equal regularity, and his improvement was largely responsible for Rice’s victory in the second contest.<x_0.4434><y_0.3875><class_Text>\n\n<x_0.5176><y_0.1195><x_0.7197><y_0.432><class_Picture>\n\n<x_0.5859><y_0.4516>BANNER<x_0.6436><y_0.4594><class_Caption>\n\n<x_0.4014><y_0.5875>McCARBLE--One of the fastest men on the squad, the whirlwind rush of Mac’s play spelled trouble for the most able of his op- ponents. It was a delight to the Rice rooters to see him start from a standstill on a flash- ing dribble toward the enemy goal, launching himself into full speed, it seemed, at a single step. The very dash of his tactics often got him into trouble, and the Owl offensive was sometimes weakened when he was evicted on personal fouls. He was second on the squad in individual scoring, with a total of 60 points; against S.M.U. he tallied 16 times, and contributed 14 points to Baylor’s defeat here.<x_0.7227><y_0.8266><class_Text>\n\n<x_0.126><y_0.4992><x_0.3281><y_0.8203><class_Picture>\n\n<x_0.207><y_0.8367>MCCARBLE<x_0.2793><y_0.8453><class_Caption>",
+  "elapsed_sec": 1.826651692390442,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 297,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

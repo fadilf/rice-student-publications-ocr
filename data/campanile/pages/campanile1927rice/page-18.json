@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        192.92589353301568,
+        253.2,
+        1482.6520811436353,
+        1953.8400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        716.8527749489449,
+        2015.52,
+        977.8409236215111,
+        2047.4399999999998
+      ],
+      "text": "_Academic Court_"
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.1055><x_0.8184><y_0.8141><class_Picture>\n\n<x_0.4258><y_0.8398>_Academic Court_<x_0.5596><y_0.8531><class_Caption>",
+  "elapsed_sec": 0.7247829437255859,
+  "image_size": [
+    1722,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 18,
+  "render_size": [
+    1722,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

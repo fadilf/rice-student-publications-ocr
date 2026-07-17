@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.646843697479,
+        241.92000000000002,
+        1366.6029579831932,
+        783.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        391.2752268907563,
+        922.5600000000001,
+        661.8311394957984,
+        982.56
+      ],
+      "text": "MARIAN EWING SMITH Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.61832605042014,
+        1078.08,
+        669.4386957983194,
+        1138.08
+      ],
+      "text": "ROBERT WILBUR SMITH Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        381.71701512605046,
+        1235.52,
+        673.1449411764705,
+        1293.8400000000001
+      ],
+      "text": "JEAN ACHESON SPROULE Denison, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.5396840336134,
+        1389.36,
+        648.3716168067227,
+        1449.36
+      ],
+      "text": "ELIZABETH STROBEL Chenango, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        884.5959932773109,
+        924.48,
+        1189.4834420168067,
+        980.6400000000001
+      ],
+      "text": "Leola Eileen Student Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        880.8897478991595,
+        1080.0,
+        1198.8465882352941,
+        1140.0
+      ],
+      "text": "Charles Yancey Swartz San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        896.1048605042017,
+        1237.4399999999998,
+        1210.3554554621849,
+        1295.52
+      ],
+      "text": "Harold Spencer Taylor Orange, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        934.1426420168066,
+        1393.2,
+        1143.643038655462,
+        1451.28
+      ],
+      "text": "Lonnie Thomas Greenville, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.5974991596639,
+        1591.92,
+        1360.9460571428572,
+        2124.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1008><x_0.7715><y_0.3266><class_Picture>\n\n<x_0.2715><y_0.3844>MARIAN EWING SMITH Houston, Texas<x_0.4102><y_0.4094><class_Caption>\n\n<x_0.2686><y_0.4492>ROBERT WILBUR SMITH Houston, Texas<x_0.4141><y_0.4742><class_Caption>\n\n<x_0.2666><y_0.5148>JEAN ACHESON SPROULE Denison, Texas<x_0.416><y_0.5391><class_Caption>\n\n<x_0.2783><y_0.5789>ELIZABETH STROBEL Chenango, Texas<x_0.4033><y_0.6039><class_Caption>\n\n<x_0.5244><y_0.3852>Leola Eileen Student Houston, Texas<x_0.6807><y_0.4086><class_Caption>\n\n<x_0.5225><y_0.45>Charles Yancey Swartz San Antonio, Texas<x_0.6855><y_0.475><class_Caption>\n\n<x_0.5303><y_0.5156>Harold Spencer Taylor Orange, Texas<x_0.6914><y_0.5398><class_Caption>\n\n<x_0.5498><y_0.5805>Lonnie Thomas Greenville, Texas<x_0.6572><y_0.6047><class_Caption>\n\n<x_0.1758><y_0.6633><x_0.7686><y_0.8852><class_Picture>",
+  "elapsed_sec": 1.048909068107605,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 73,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

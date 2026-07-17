@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        617.2537134711332,
+        286.8,
+        1026.967754811119,
+        1327.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        542.9198802565929,
+        1370.64,
+        1078.4746628652888,
+        1396.8
+      ],
+      "text": "THE SEASON'S BEST PLAYER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        213.3927298645759,
+        1428.72,
+        1415.6107883107627,
+        1635.1200000000001
+      ],
+      "text": "This is an institution which we inaugurate with the 1924 Campanile, and one which we hope will be continued in the Campaniles to come. We advocate it as desirable for two reasons; to give the athletes something extra to work for, and to give the average student the opinion of \"one who knows,\" regarding the real football man."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        215.343749109052,
+        1646.1599999999999,
+        1417.5618075552388,
+        1921.9199999999998
+      ],
+      "text": "This year we award this highest honor to Harry L. Klotz, 160 pound left guard. We feel that he showed himself worthy of such renown by his superb playing and the wonderful spirit that he showed throughout the whole season. He charged hard, both on offense and defense; and, even though his opponent always outweighed him 20 to 30 pounds, he never failed to open his hole. He was quiet, using his energy to play smart football. He got the jump on his adversary, and broke through time and again for a tackle behind the line of scrimmage."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        287.72656307911615,
+        1948.08,
+        1352.7879686386314,
+        2101.92
+      ],
+      "text": "_The full may punt for fifty yards, the half may buck for five;<br> The quarter’s ‘he brain of every gain, and keeps the team alive. But when the tiers are arock with cheers, and the air’s like a nip of wine, Here’s a toast to souls who open the holes, down in the muck of the line._"
+    }
+  ],
+  "raw_text": "<x_0.3945><y_0.1195><x_0.6045><y_0.5531><class_Picture>\n\n<x_0.3564><y_0.5711>THE SEASON'S BEST PLAYER<x_0.6309><y_0.582><class_Section-header>\n\n<x_0.1875><y_0.5953>This is an institution which we inaugurate with the 1924 Campanile, and one which we hope will be continued in the Campaniles to come. We advocate it as desirable for two reasons; to give the athletes something extra to work for, and to give the average student the opinion of \"one who knows,\" regarding the real football man.<x_0.8037><y_0.6813><class_Text>\n\n<x_0.1885><y_0.6859>This year we award this highest honor to Harry L. Klotz, 160 pound left guard. We feel that he showed himself worthy of such renown by his superb playing and the wonderful spirit that he showed throughout the whole season. He charged hard, both on offense and defense; and, even though his opponent always outweighed him 20 to 30 pounds, he never failed to open his hole. He was quiet, using his energy to play smart football. He got the jump on his adversary, and broke through time and again for a tackle behind the line of scrimmage.<x_0.8047><y_0.8008><class_Text>\n\n<x_0.2256><y_0.8117>_The full may punt for fifty yards, the half may buck for five;<br> The quarter’s ‘he brain of every gain, and keeps the team alive. But when the tiers are arock with cheers, and the air’s like a nip of wine, Here’s a toast to souls who open the holes, down in the muck of the line._<x_0.7715><y_0.8758><class_Text>",
+  "elapsed_sec": 2.2783001363277435,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 229,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

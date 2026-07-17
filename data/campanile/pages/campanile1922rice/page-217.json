@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        135.86379487179494,
+        283.2,
+        1314.926652014652,
+        764.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        528.2996043956043,
+        871.9200000000001,
+        914.8839853479852,
+        905.5200000000001
+      ],
+      "text": "TULANE 7, RICE 6"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        135.86379487179494,
+        943.2,
+        1309.0752234432236,
+        1335.1200000000001
+      ],
+      "text": "To batter through a husky, powerful football team for eleven first downs while holding them to one; to push the ball to the one yard line and see it return to the enemy because of a momentary miscue; to fling runners back for losses time after time only to have one man slip by and block a punt for a touchdown; to fight desperately through a heart-breaking game until the last minute of play, pull a forward pass for a sixty yard gain and touchdown—and then miss goal for the tying point; that is what makes fatalists of football men. Keyed up to win the Tulane game and thereby repay the student body for its loyal welcome after the Baylor episode, the Owls were never the same again."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        137.8142710622711,
+        1350.0,
+        1307.3197948717948,
+        1462.5600000000002
+      ],
+      "text": "Tulane brought down a mighty strong eleven. Unable to best the Owls, they nevertheless staved off defeat, fought hard, and took advantage of the breaks. LeGendre’s punting was really responsible for their victory."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        126.30646153846155,
+        1603.2,
+        1311.0256996336998,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.118><x_0.7637><y_0.3187><class_Picture>\n\n<x_0.3604><y_0.3633>TULANE 7, RICE 6<x_0.5586><y_0.3773><class_Section-header>\n\n<x_0.1592><y_0.393>To batter through a husky, powerful football team for eleven first downs while holding them to one; to push the ball to the one yard line and see it return to the enemy because of a momentary miscue; to fling runners back for losses time after time only to have one man slip by and block a punt for a touchdown; to fight desperately through a heart-breaking game until the last minute of play, pull a forward pass for a sixty yard gain and touchdown—and then miss goal for the tying point; that is what makes fatalists of football men. Keyed up to win the Tulane game and thereby repay the student body for its loyal welcome after the Baylor episode, the Owls were never the same again.<x_0.7607><y_0.5563><class_Text>\n\n<x_0.1602><y_0.5625>Tulane brought down a mighty strong eleven. Unable to best the Owls, they nevertheless staved off defeat, fought hard, and took advantage of the breaks. LeGendre’s punting was really responsible for their victory.<x_0.7598><y_0.6094><class_Text>\n\n<x_0.1543><y_0.668><x_0.7617><y_0.8484><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 217,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

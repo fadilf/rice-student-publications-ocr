@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        699.2978877043355,
+        136.8,
+        1192.6993148543,
+        183.84
+      ],
+      "text": "# Campaile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        74.64778052594173,
+        135.12,
+        261.28223340440655,
+        2255.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.95835223880596,
+        258.72,
+        1504.9268582800285,
+        2182.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        693.6422982231699,
+        2191.92,
+        1181.1931155650318,
+        2236.8
+      ],
+      "text": "Miss Marie Longino-Davis"
+    }
+  ],
+  "raw_text": "<x_0.4355><y_0.057># Campaile<x_0.6885><y_0.0766><class_Title>\n\n<x_0.1152><y_0.0563><x_0.2109><y_0.9398><class_Picture>\n\n<x_0.2656><y_0.1078><x_0.8486><y_0.9094><class_Picture>\n\n<x_0.4326><y_0.9133>Miss Marie Longino-Davis<x_0.6826><y_0.932><class_Caption>",
+  "elapsed_sec": 2.689867317676544,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 134,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

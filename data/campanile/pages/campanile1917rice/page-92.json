@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        542.5729512893981,
+        803.44,
+        1191.8011461318051,
+        862.246
+      ],
+      "text": "# MENORAH SOCIETY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        273.7165616045845,
+        911.372,
+        1451.2170773638968,
+        1508.628
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        473.53959885386814,
+        1542.75,
+        1226.4161604584526,
+        1586.31
+      ],
+      "text": "TOP: MAAS, GROSS, GELLER, SOROKER, RADOFF, BLOCK, SCHLOM<br>\nBOTTOM ROW: BROMBERG, WILLNER, DANNENBAUM, STREUSAND, NUSSBAUM"
+    }
+  ],
+  "raw_text": "<x_0.3564><y_0.332># MENORAH SOCIETY<x_0.6865><y_0.3563><class_Caption>\n\n<x_0.2197><y_0.3766><x_0.8184><y_0.6234><class_Picture>\n\n<x_0.3213><y_0.6375>TOP: MAAS, GROSS, GELLER, SOROKER, RADOFF, BLOCK, SCHLOM<br>\nBOTTOM ROW: BROMBERG, WILLNER, DANNENBAUM, STREUSAND, NUSSBAUM<x_0.7041><y_0.6555><class_Caption>",
+  "elapsed_sec": 1.8262040615081787,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.66",
+  "page": 92,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.65",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

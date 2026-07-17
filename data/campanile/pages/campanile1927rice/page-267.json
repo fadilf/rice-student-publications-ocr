@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        267.6328421052632,
+        262.56,
+        534.2828708133972,
+        682.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.64547368421046,
+        703.1999999999999,
+        473.2284019138756,
+        720.0
+      ],
+      "text": "HOOTON"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1081.0422200956937,
+        286.8,
+        1385.7293779904305,
+        673.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1155.1658564593301,
+        705.12,
+        1244.6994066985649,
+        721.9200000000001
+      ],
+      "text": "MADDEN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        606.650947368421,
+        806.16,
+        989.5580478468898,
+        841.92
+      ],
+      "text": "_Conference Meet (Continued)_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        214.1857990430622,
+        864.48,
+        1391.3861818181817,
+        939.36
+      ],
+      "text": "threw the discus 143 feet and 6 inches for a new Conference record, thus giving the Baylor fans something to brag about."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        212.23517703349285,
+        943.2,
+        1389.6306220095694,
+        1096.8
+      ],
+      "text": "Greer of Rice who won first place in the mile run was the only Institute man to achieve the honor of winning a first place. Cabiness, whose performance has been consistently good this year, took second place in the pole vault. Jesse Madden helped the Owls’ cause by finishing second in the 880 yard run."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        212.23517703349285,
+        1100.64,
+        1389.6306220095694,
+        1214.8799999999999
+      ],
+      "text": "Fred Stancliff closed his notable athletic career at Rice by taking second place in the discus throw and fourth place in the shot put. Fred was forced to finish behind Taylor, the Bear phenomenon in the discus throw."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.47961722488043,
+        1492.56,
+        1387.6799999999998,
+        2041.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        614.2583732057416,
+        2062.56,
+        978.0493779904306,
+        2081.2799999999997
+      ],
+      "text": "RICE TAKES A FIRST AND SECOND"
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.1094><x_0.334><y_0.2844><class_Picture>\n\n<x_0.2578><y_0.293>HOOTON<x_0.3027><y_0.3><class_Caption>\n\n<x_0.6143><y_0.1195><x_0.7705><y_0.2805><class_Picture>\n\n<x_0.6523><y_0.2938>MADDEN<x_0.6982><y_0.3008><class_Caption>\n\n<x_0.3711><y_0.3359>_Conference Meet (Continued)_<x_0.5674><y_0.3508><class_Section-header>\n\n<x_0.1699><y_0.3602>threw the discus 143 feet and 6 inches for a new Conference record, thus giving the Baylor fans something to brag about.<x_0.7734><y_0.3914><class_Text>\n\n<x_0.1689><y_0.393>Greer of Rice who won first place in the mile run was the only Institute man to achieve the honor of winning a first place. Cabiness, whose performance has been consistently good this year, took second place in the pole vault. Jesse Madden helped the Owls’ cause by finishing second in the 880 yard run.<x_0.7725><y_0.457><class_Text>\n\n<x_0.1689><y_0.4586>Fred Stancliff closed his notable athletic career at Rice by taking second place in the discus throw and fourth place in the shot put. Fred was forced to finish behind Taylor, the Bear phenomenon in the discus throw.<x_0.7725><y_0.5062><class_Text>\n\n<x_0.168><y_0.6219><x_0.7715><y_0.8508><class_Picture>\n\n<x_0.375><y_0.8594>RICE TAKES A FIRST AND SECOND<x_0.5615><y_0.8672><class_Caption>",
+  "elapsed_sec": 1.2373585104942322,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 267,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

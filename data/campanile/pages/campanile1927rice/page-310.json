@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        151.18525896414343,
+        82.56,
+        1215.7845046480745,
+        108.72
+      ],
+      "text": "1296 _THE SATURDAY EVENING BOAST_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        290.23256839309425,
+        181.92000000000002,
+        1756.5673784860558,
+        290.64
+      ],
+      "text": "UNTOUCHED BY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        309.3442602921647,
+        418.08,
+        1415.6772005312084,
+        1867.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        617.861572377158,
+        2004.48,
+        1764.1730517928286,
+        2139.36
+      ],
+      "text": "BALM-OLIV"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        484.4697636122177,
+        2199.36,
+        1758.517551128818,
+        2244.48
+      ],
+      "text": "\"RIDE THE STREET CARS AND SHAVE THE DIRECTORS\""
+    }
+  ],
+  "raw_text": "<x_0.125><y_0.0344>1296 _THE SATURDAY EVENING BOAST_<x_0.6709><y_0.0453><class_Page-header>\n\n<x_0.1963><y_0.0758>UNTOUCHED BY<x_0.9482><y_0.1211><class_Caption>\n\n<x_0.2061><y_0.1742><x_0.7734><y_0.7781><class_Picture>\n\n<x_0.3643><y_0.8352>BALM-OLIV<x_0.9521><y_0.8914><class_Title>\n\n<x_0.2959><y_0.9164>\"RIDE THE STREET CARS AND SHAVE THE DIRECTORS\"<x_0.9492><y_0.9352><class_Text>",
+  "elapsed_sec": 2.9293007254600525,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 310,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

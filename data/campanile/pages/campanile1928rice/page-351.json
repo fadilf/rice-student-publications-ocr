@@ -1,0 +1,50 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        420.57171662125353,
+        747.4291999999999,
+        1228.0239760217983,
+        1339.6082000000001
+      ],
+      "text": "WHATEVER you may use these pages for-and we would suggest that you keep the telephone numbers of your best girls on them, or your boot- legger, or you might even collect stamps and put there-however, whatever you do, remember that they hurt us about ten times as bad as they hurt you, since they represent sacrifice on our part so you could have your book on time."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        979.9406190735693,
+        1383.2042000000001,
+        1218.3762899182561,
+        1422.925
+      ],
+      "text": "THE STAFF"
+    }
+  ],
+  "raw_text": "<x_0.2725><y_0.3086>WHATEVER you may use these pages for-and we would suggest that you keep the telephone numbers of your best girls on them, or your boot- legger, or you might even collect stamps and put there-however, whatever you do, remember that they hurt us about ten times as bad as they hurt you, since they represent sacrifice on our part so you could have your book on time.<x_0.6826><y_0.5531><class_Text>\n\n<x_0.5566><y_0.5711>THE STAFF<x_0.6777><y_0.5875><class_Section-header>",
+  "elapsed_sec": 2.944544792175293,
+  "image_size": [
+    1737,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.59",
+  "page": 351,
+  "render_size": [
+    1737,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.59",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

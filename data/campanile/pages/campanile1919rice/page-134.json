@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        259.98847204968945,
+        280.368,
+        350.0856314699793,
+        1427.184
+      ],
+      "text": "HOON SOLUS ROOL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        565.8897799861974,
+        381.47999999999996,
+        1217.3780494133885,
+        426.88800000000003
+      ],
+      "text": "JOSEPH WELDON AYCOCK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        689.4515986197378,
+        459.888,
+        1091.6710603174604,
+        503.18399999999997
+      ],
+      "text": "OTTA LEE CAIN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        620.3771097308488,
+        536.184,
+        1167.1810605935127,
+        579.48
+      ],
+      "text": "THOMAS LEE COATES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        725.0614282953761,
+        616.704,
+        1049.840236300897,
+        657.888
+      ],
+      "text": "LEE HALTOM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        607.9351210489993,
+        695.112,
+        1154.5245548654245,
+        738.408
+      ],
+      "text": "ROY EMBRY LILLARD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        601.4996096618357,
+        771.408,
+        1179.837566321601,
+        816.816
+      ],
+      "text": "FRED PHILIP MANAKER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        528.1347798481712,
+        849.816,
+        1248.9120552104898,
+        895.224
+      ],
+      "text": "CHARLES HAZEN PATTERSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        754.4502636300896,
+        930.072,
+        1024.7417418909592,
+        969.408
+      ],
+      "text": "IRA SOUTH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        180.40264789510007,
+        1668.48,
+        1594.499016701173,
+        2417.1839999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1062>HOON SOLUS ROOL<x_0.2275><y_0.5406><class_Caption>\n\n<x_0.3281><y_0.1445>JOSEPH WELDON AYCOCK<x_0.6318><y_0.1617><class_Text>\n\n<x_0.3857><y_0.1742>OTTA LEE CAIN<x_0.5732><y_0.1906><class_Text>\n\n<x_0.3535><y_0.2031>THOMAS LEE COATES<x_0.6084><y_0.2195><class_Text>\n\n<x_0.4023><y_0.2336>LEE HALTOM<x_0.5537><y_0.2492><class_Text>\n\n<x_0.3477><y_0.2633>ROY EMBRY LILLARD<x_0.6025><y_0.2797><class_Text>\n\n<x_0.3447><y_0.2922>FRED PHILIP MANAKER<x_0.6143><y_0.3094><class_Text>\n\n<x_0.3105><y_0.3219>CHARLES HAZEN PATTERSON<x_0.6465><y_0.3391><class_Text>\n\n<x_0.416><y_0.3523>IRA SOUTH<x_0.542><y_0.3672><class_Text>\n\n<x_0.1484><y_0.632><x_0.8076><y_0.9156><class_Picture>",
+  "elapsed_sec": 3.2284905910491943,
+  "image_size": [
+    1868,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 134,
+  "render_size": [
+    1868,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.70",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

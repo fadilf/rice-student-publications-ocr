@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.05068567355667,
+        245.52,
+        603.9867826086956,
+        999.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        893.5180384889524,
+        401.28,
+        1133.688507483963,
+        474.47999999999996
+      ],
+      "text": "CALVIN, TRAVIS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        615.4977961511048,
+        498.72,
+        1413.6597690662866,
+        774.48
+      ],
+      "text": "Travis proved that it was not necessary to be of huge stature to be a basketball player. For this dim- inutive Owl cager was one of the outstanding forwards on the Rice basketball squad. Calvin was fast, had endurance, and was accurate with both long and short shots at the goal. He will be a valuable asset to the Owl five next year."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        602.0357633642195,
+        1020.0,
+        1013.7008239486814,
+        1046.16
+      ],
+      "text": "INDIVIDUAL RECORDS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.3927298645759,
+        1078.08,
+        1411.903851746258,
+        1153.2
+      ],
+      "text": "Abbreviations: G, games played; F, field goals; FG, foul goals; FM, foul goals missed; P, personal fouls; Pts. total points; Av. average points per game."
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        215.343749109052,
+        1170.0,
+        1417.5618075552388,
+        2040.0
+      ],
+      "text": "\\begin{tabular}{ccccccccc}\n & **G** & **F** & **FG** & **FM** & **P** & **PtS.** & **Av.** & \\\\\nFITCH ..... & 20 & 51 & 19 & 27 & 27. & 121 & 6.05 & \\\\\nWILLIS ..... & & 40 & 11 & 26 & 37 & 91 & 4.55 & \\\\ SWARTZ ..... & 17 & 28 & 19. & 4 & 12 & 75 & 4.41 & \\\\ HOPKINS ..... & |18 & 27' & 5 & 7 & 34 & 59 & 3.28 & \\\\ CALVIN ..... & !9 & 15 & 4 . & 5 . & 112 & 34. & 1.79 & \\\\ MORRIS ..... & I4 & 3 & 1 & 0 & 5 7 & .50 & & \\\\ RAY ..... & .20 & 0 . & 4. & 6 & 25 & 44 & .22 & \\\\ CAMPBELL ..... & ||1 & 0. & 1 . & 3 . & & 1 09 & & .09 \\\\ MCKEAN ..... & 5 0 & 0.0 & 00 & 1 1 & 1 - & 0 0 & .00 & \\\\ \\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1023><x_0.3877><y_0.4164><class_Picture>\n\n<x_0.5361><y_0.1672>CALVIN, TRAVIS Houston, Texas<x_0.6592><y_0.1977><class_Section-header>\n\n<x_0.3936><y_0.2078>Travis proved that it was not necessary to be of huge stature to be a basketball player. For this dim- inutive Owl cager was one of the outstanding forwards on the Rice basketball squad. Calvin was fast, had endurance, and was accurate with both long and short shots at the goal. He will be a valuable asset to the Owl five next year.<x_0.8027><y_0.3227><class_Text>\n\n<x_0.3867><y_0.425>INDIVIDUAL RECORDS<x_0.5977><y_0.4359><class_Section-header>\n\n<x_0.1875><y_0.4492>Abbreviations: G, games played; F, field goals; FG, foul goals; FM, foul goals missed; P, personal fouls; Pts. total points; Av. average points per game.<x_0.8018><y_0.4805><class_Caption>\n\n<x_0.1885><y_0.4875>\\begin{tabular}{ccccccccc}\n & **G** & **F** & **FG** & **FM** & **P** & **PtS.** & **Av.** & \\\\\nFITCH ..... & 20 & 51 & 19 & 27 & 27. & 121 & 6.05 & \\\\\nWILLIS ..... & & 40 & 11 & 26 & 37 & 91 & 4.55 & \\\\ SWARTZ ..... & 17 & 28 & 19. & 4 & 12 & 75 & 4.41 & \\\\ HOPKINS ..... & |18 & 27' & 5 & 7 & 34 & 59 & 3.28 & \\\\ CALVIN ..... & !9 & 15 & 4 . & 5 . & 112 & 34. & 1.79 & \\\\ MORRIS ..... & I4 & 3 & 1 & 0 & 5 7 & .50 & & \\\\ RAY ..... & .20 & 0 . & 4. & 6 & 25 & 44 & .22 & \\\\ CAMPBELL ..... & ||1 & 0. & 1 . & 3 . & & 1 09 & & .09 \\\\ MCKEAN ..... & 5 0 & 0.0 & 00 & 1 1 & 1 - & 0 0 & .00 & \\\\ \\end{tabular}<x_0.8047><y_0.85><class_Table>",
+  "elapsed_sec": 2.1805530786514282,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 252,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

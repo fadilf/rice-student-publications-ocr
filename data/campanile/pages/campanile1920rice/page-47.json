@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        131.7566134110787,
+        380.64,
+        1407.790404664723,
+        958.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        200.20959533527696,
+        1066.8,
+        466.8056816326531,
+        1087.44
+      ],
+      "text": "ELLAMARYE FAILOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.9073725947522,
+        1108.08,
+        400.3029271137026,
+        1130.64
+      ],
+      "text": "Guy, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        135.46204548104959,
+        1149.36,
+        531.7482542274053,
+        1231.9199999999998
+      ],
+      "text": "Candidate for B.A. degree; Tennis Club '16-'19; Les Hiboux '18-'19; Choral Club '17-'18; Writing Club '20; Y.W.C.A. '19-'20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        672.5546728862975,
+        1245.1200000000001,
+        857.2412081632654,
+        1265.52
+      ],
+      "text": "PHILIP FLEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        655.3926717201166,
+        1286.16,
+        878.3036641399417,
+        1306.8
+      ],
+      "text": "Berditchew, Russia."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        567.8274612244898,
+        1325.52,
+        960.2132151603497,
+        1368.72
+      ],
+      "text": "Candidate for B. A. degree; Me- norah Society '16-’20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1068.6458588921284,
+        1383.84,
+        1325.8808536443148,
+        1402.5600000000002
+      ],
+      "text": "KATHERINE FILSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.8703160349855,
+        1423.1999999999998,
+        1287.6563965014577,
+        1443.8400000000001
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1000.19287696793,
+        1464.48,
+        1392.5786309037899,
+        1588.08
+      ],
+      "text": "Candidate for B. a. degree; E.B.L. S. '16-\"20; Tennis Club \"16-\"29, President '18-\"19; Thresher Staff '16- '17; French Club Y. W. C.A. '5-'17; Class Vice President '16-17; Writ- ing Club '20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        127.85615860058307,
+        1897.4399999999998,
+        1419.1017236151606,
+        2255.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1553><y_0.1586><x_0.8096><y_0.3992><class_Picture>\n\n<x_0.1904><y_0.4445>ELLAMARYE FAILOR<x_0.3271><y_0.4531><class_Section-header>\n\n<x_0.2246><y_0.4617>Guy, Texas.<x_0.293><y_0.4711><class_Text>\n\n<x_0.1572><y_0.4789>Candidate for B.A. degree; Tennis Club '16-'19; Les Hiboux '18-'19; Choral Club '17-'18; Writing Club '20; Y.W.C.A. '19-'20.<x_0.3604><y_0.5133><class_Text>\n\n<x_0.4326><y_0.5188>PHILIP FLEET<x_0.5273><y_0.5273><class_Section-header>\n\n<x_0.4238><y_0.5359>Berditchew, Russia.<x_0.5381><y_0.5445><class_Text>\n\n<x_0.3789><y_0.5523>Candidate for B. A. degree; Me- norah Society '16-’20.<x_0.5801><y_0.5703><class_Text>\n\n<x_0.6357><y_0.5766>KATHERINE FILSON<x_0.7676><y_0.5844><class_Section-header>\n\n<x_0.6553><y_0.593>Houston, Texas.<x_0.748><y_0.6016><class_Text>\n\n<x_0.6006><y_0.6102>Candidate for B. a. degree; E.B.L. S. '16-\"20; Tennis Club \"16-\"29, President '18-\"19; Thresher Staff '16- '17; French Club Y. W. C.A. '5-'17; Class Vice President '16-17; Writ- ing Club '20.<x_0.8018><y_0.6617><class_Text>\n\n<x_0.1533><y_0.7906><x_0.8154><y_0.9398><class_Picture>",
+  "elapsed_sec": 1.3358919024467468,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 47,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

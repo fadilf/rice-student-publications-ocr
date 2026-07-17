@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        419.0441142857143,
+        41.28,
+        1196.4606857142858,
+        723.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        384.90411428571423,
+        810.0,
+        542.9235428571428,
+        967.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        544.8743999999999,
+        811.92,
+        1202.1181714285715,
+        965.52
+      ],
+      "text": "righten the Corner where you are-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        382.9532571428571,
+        1010.64,
+        941.0934857142857,
+        1066.8
+      ],
+      "text": "A bright, happy life is best."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        382.9532571428571,
+        1091.28,
+        1200.1673142857144,
+        1140.0
+      ],
+      "text": "So is a bright, cheery, comfortable home."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.8422857142857,
+        1171.92,
+        1284.0541714285714,
+        1280.6399999999999
+      ],
+      "text": "Both go together, and a home where enjoyment reigns has no dark corners."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        321.89142857142855,
+        1310.64,
+        1286.0050285714285,
+        1590.0
+      ],
+      "text": "For over forty-seven years Waddell's have helped brighten corners in homes of Houston and South Texas with furnishings of individuality-of better quality-priced well within sensible limits."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        323.8422857142857,
+        1629.36,
+        1284.0541714285714,
+        1798.08
+      ],
+      "text": "We know you will find it a pleasure to inspect our stock-as it will be a pleasure for us to show it to you."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        384.90411428571423,
+        1830.0,
+        1150.615542857143,
+        1878.72
+      ],
+      "text": "Come in at your earliest convenience."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        552.4827428571429,
+        1951.92,
+        1053.4628571428573,
+        2008.08
+      ],
+      "text": "WADDELL’S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        512.4901714285713,
+        2062.56,
+        1097.357142857143,
+        2085.12
+      ],
+      "text": "PRAIIRIE AVENUE AND FANNIN STREET"
+    }
+  ],
+  "raw_text": "<x_0.2773><y_0.0172><x_0.6758><y_0.3016><class_Picture>\n\n<x_0.2598><y_0.3375><x_0.3408><y_0.4031><class_Picture>\n\n<x_0.3418><y_0.3383>righten the Corner where you are-<x_0.6787><y_0.4023><class_Section-header>\n\n<x_0.2588><y_0.4211>A bright, happy life is best.<x_0.5449><y_0.4445><class_Text>\n\n<x_0.2588><y_0.4547>So is a bright, cheery, comfortable home.<x_0.6777><y_0.475><class_Text>\n\n<x_0.2285><y_0.4883>Both go together, and a home where enjoyment reigns has no dark corners.<x_0.7207><y_0.5336><class_Text>\n\n<x_0.2275><y_0.5461>For over forty-seven years Waddell's have helped brighten corners in homes of Houston and South Texas with furnishings of individuality-of better quality-priced well within sensible limits.<x_0.7217><y_0.6625><class_Text>\n\n<x_0.2285><y_0.6789>We know you will find it a pleasure to inspect our stock-as it will be a pleasure for us to show it to you.<x_0.7207><y_0.7492><class_Text>\n\n<x_0.2598><y_0.7625>Come in at your earliest convenience.<x_0.6523><y_0.7828><class_Text>\n\n<x_0.3457><y_0.8133>WADDELL’S<x_0.6025><y_0.8367><class_Caption>\n\n<x_0.3252><y_0.8594>PRAIIRIE AVENUE AND FANNIN STREET<x_0.625><y_0.8688><class_Caption>",
+  "elapsed_sec": 2.1042270958423615,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 289,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

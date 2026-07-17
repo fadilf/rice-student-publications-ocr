@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        334.70851977401134,
+        346.79999999999995,
+        1374.8401355932203,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.7577853107345,
+        823.2,
+        784.352813559322,
+        930.0
+      ],
+      "text": "The news was out, the girls' first hall Was soon to open wide, Where damsels fair, so debonair, Would pass the eventide!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        330.8070508474577,
+        944.88,
+        767.1863502824858,
+        1048.08
+      ],
+      "text": "Great manly hearts of quickened throb Beat wildly at the news; But Johnnie T. was quick to see, And none the less to choose."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        875.647186440678,
+        826.8,
+        1336.800813559322,
+        928.0799999999999
+      ],
+      "text": "\"Night watchman wanted,\" read the ad, Became the newsboy's cry; A nifty hundred fifty came Before the ink was dry."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        877.5979209039548,
+        946.8000000000001,
+        1317.683615819209,
+        1050.0
+      ],
+      "text": "The dormitories head the list, A hundred, maybe more, Said, \"Sir,\" my work I'll never shirk,\" Who never worked before."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        605.2753898305084,
+        1066.8,
+        1091.0082711864407,
+        1186.8
+      ],
+      "text": "Of older, graver head than we, The trustee (sage and seer) Though erstwhile dumb did then succumb, Said, \"Girls sham't live out here!\" L. L. L."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        336.6592542372881,
+        1228.0800000000002,
+        1367.2322711864406,
+        2017.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2461><y_0.1445><x_0.7793><y_0.3383><class_Picture>\n\n<x_0.2451><y_0.343>The news was out, the girls' first hall Was soon to open wide, Where damsels fair, so debonair, Would pass the eventide!<x_0.4766><y_0.3875><class_Text>\n\n<x_0.2441><y_0.3937>Great manly hearts of quickened throb Beat wildly at the news; But Johnnie T. was quick to see, And none the less to choose.<x_0.4678><y_0.4367><class_Text>\n\n<x_0.5234><y_0.3445>\"Night watchman wanted,\" read the ad, Became the newsboy's cry; A nifty hundred fifty came Before the ink was dry.<x_0.7598><y_0.3867><class_Text>\n\n<x_0.5244><y_0.3945>The dormitories head the list, A hundred, maybe more, Said, \"Sir,\" my work I'll never shirk,\" Who never worked before.<x_0.75><y_0.4375><class_Text>\n\n<x_0.3848><y_0.4445>Of older, graver head than we, The trustee (sage and seer) Though erstwhile dumb did then succumb, Said, \"Girls sham't live out here!\" L. L. L.<x_0.6338><y_0.4945><class_Text>\n\n<x_0.2471><y_0.5117><x_0.7754><y_0.8406><class_Picture>",
+  "elapsed_sec": 3.1275335252285004,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 209,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

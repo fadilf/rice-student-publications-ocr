@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        195.56754721407628,
+        376.8,
+        1371.0510615835778,
+        967.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        205.12590967741934,
+        1038.72,
+        553.7135366568915,
+        1063.2
+      ],
+      "text": "ADDISON STAYTON NUNN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        292.71172082111434,
+        1080.0,
+        470.0290979472141,
+        1104.48
+      ],
+      "text": "Saint Jo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        203.17522346041056,
+        1121.28,
+        557.6149090909091,
+        1226.16
+      ],
+      "text": "Candidate for B. A. degree; Assistant in Architecture '20-'21; President Architectural Society '20-’21; Campanile '21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        597.6039765395896,
+        1231.9199999999998,
+        949.8979073313782,
+        1256.1599999999999
+      ],
+      "text": "JOSEPH TRYON OVERCASH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        689.0911601173021,
+        1274.88,
+        862.3120961876832,
+        1295.52
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        599.5546627565983,
+        1321.9199999999998,
+        951.8485935483869,
+        1363.1999999999998
+      ],
+      "text": "Candidate for B.A. degree; Business Club '20-\"21."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        990.0820434017595,
+        1372.56,
+        1382.3650416422286,
+        1395.1200000000001
+      ],
+      "text": "MELVIN RAYMOND PETERSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1100.4908832844576,
+        1413.84,
+        1283.2701818181818,
+        1436.16
+      ],
+      "text": "Eastland, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1010.9543859237538,
+        1453.2,
+        1363.4433853372434,
+        1556.1599999999999
+      ],
+      "text": "Candidate for B. S. degree; Engineering Society '16-'21: Band '16-\"21; Class Secretary '19-'20; Owl Literary Society '16'18; Business Club '30-'21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.07659589442812,
+        1638.7199999999998,
+        1372.8066791788856,
+        2081.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.157><x_0.793><y_0.4031><class_Picture>\n\n<x_0.1953><y_0.4328>ADDISON STAYTON NUNN<x_0.374><y_0.443><class_Section-header>\n\n<x_0.2402><y_0.45>Saint Jo, Texas<x_0.3311><y_0.4602><class_Text>\n\n<x_0.1943><y_0.4672>Candidate for B. A. degree; Assistant in Architecture '20-'21; President Architectural Society '20-’21; Campanile '21.<x_0.376><y_0.5109><class_Text>\n\n<x_0.3965><y_0.5133>JOSEPH TRYON OVERCASH<x_0.5771><y_0.5234><class_Section-header>\n\n<x_0.4434><y_0.5312>Houston, Texas<x_0.5322><y_0.5398><class_Text>\n\n<x_0.3975><y_0.5508>Candidate for B.A. degree; Business Club '20-\"21.<x_0.5781><y_0.568><class_Text>\n\n<x_0.5977><y_0.5719>MELVIN RAYMOND PETERSON<x_0.7988><y_0.5813><class_Section-header>\n\n<x_0.6543><y_0.5891>Eastland, Texas<x_0.748><y_0.5984><class_Text>\n\n<x_0.6084><y_0.6055>Candidate for B. S. degree; Engineering Society '16-'21: Band '16-\"21; Class Secretary '19-'20; Owl Literary Society '16'18; Business Club '30-'21.<x_0.7891><y_0.6484><class_Text>\n\n<x_0.1963><y_0.6828><x_0.7939><y_0.8672><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 63,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

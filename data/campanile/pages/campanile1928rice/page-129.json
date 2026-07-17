@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.64045714285717,
+        275.52,
+        1419.2485714285713,
+        862.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        682.0196571428571,
+        886.8,
+        960.2118857142857,
+        907.4399999999999
+      ],
+      "text": "GARDEN PARTY"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        420.99497142857143,
+        991.92,
+        1230.7957714285715,
+        1029.36
+      ],
+      "text": "SENIOR SOCIAL ACTIVITIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        226.68960000000004,
+        1072.56,
+        1426.8569142857143,
+        1267.44
+      ],
+      "text": "Early on the morning of June the fourth the Senior Class began its final series of social activities with the Senior American on the roof of the Warwick Hotel. Breakfast was served at nine o'clock and the dancing started soon after. Aroused by the cool June morning, free in an informal attire and fascinated by the irresistible harmony of the orchestra the dancers were interrupted all too soon by the hour to depart."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        230.5913142857143,
+        1271.28,
+        1428.8077714285714,
+        1507.44
+      ],
+      "text": "Mirth and fellowship characterized the Senior Banquet which was held in the court of the Brazos Hotel on the evening of June the fourth. The speaker of the evening was Doctor Axson, who complimented the Senior Class on having been the initial contributor to a Trust Fund to be used after twenty years for some permanent improvement of Rice. In the election of permanent class officers Harvin Moore was chosen president, Susie Fondren, vice president, and Bill Smiley, secretary-treasurer."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.34708571428575,
+        1511.2800000000002,
+        1430.7586285714285,
+        1700.64
+      ],
+      "text": "Surrounded with the beauty of new spring frocks and the buildings and campus of the Institute, the class of graduates and their friends spent the afternoon of June the sixth at a Garden Party in the Academic Court given in honor of the Senior Class by Dr. and Mrs. E. O. Lovett. Few social events can rival the pleasure and colorful charm of these Garden Parties which have become an annual affair at Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.34708571428575,
+        1710.0,
+        1432.7094857142858,
+        1904.8799999999999
+      ],
+      "text": "In the ballroom of the Rice Hotel the Senior Class held its Final Ball on the night of June the sixth. The hall was decorated with green shrubs in keeping with the season of the year. A seldom experienced sadness was blended with the joy of the evening because of the realization that some farewells were permanent, that the companionship and happiness of college days was over."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.29794285714289,
+        1910.64,
+        1430.7586285714285,
+        1985.52
+      ],
+      "text": "And thus the Class of '27 ended its four-year history of anxieties and delights and took its place in the ranks of the Alumni."
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.1148><x_0.79><y_0.3594><class_Picture>\n\n<x_0.4121><y_0.3695>GARDEN PARTY<x_0.5547><y_0.3781><class_Caption>\n\n<x_0.2783><y_0.4133>SENIOR SOCIAL ACTIVITIES<x_0.6934><y_0.4289><class_Title>\n\n<x_0.1787><y_0.4469>Early on the morning of June the fourth the Senior Class began its final series of social activities with the Senior American on the roof of the Warwick Hotel. Breakfast was served at nine o'clock and the dancing started soon after. Aroused by the cool June morning, free in an informal attire and fascinated by the irresistible harmony of the orchestra the dancers were interrupted all too soon by the hour to depart.<x_0.7939><y_0.5281><class_Text>\n\n<x_0.1807><y_0.5297>Mirth and fellowship characterized the Senior Banquet which was held in the court of the Brazos Hotel on the evening of June the fourth. The speaker of the evening was Doctor Axson, who complimented the Senior Class on having been the initial contributor to a Trust Fund to be used after twenty years for some permanent improvement of Rice. In the election of permanent class officers Harvin Moore was chosen president, Susie Fondren, vice president, and Bill Smiley, secretary-treasurer.<x_0.7949><y_0.6281><class_Text>\n\n<x_0.1816><y_0.6297>Surrounded with the beauty of new spring frocks and the buildings and campus of the Institute, the class of graduates and their friends spent the afternoon of June the sixth at a Garden Party in the Academic Court given in honor of the Senior Class by Dr. and Mrs. E. O. Lovett. Few social events can rival the pleasure and colorful charm of these Garden Parties which have become an annual affair at Rice.<x_0.7959><y_0.7086><class_Text>\n\n<x_0.1816><y_0.7125>In the ballroom of the Rice Hotel the Senior Class held its Final Ball on the night of June the sixth. The hall was decorated with green shrubs in keeping with the season of the year. A seldom experienced sadness was blended with the joy of the evening because of the realization that some farewells were permanent, that the companionship and happiness of college days was over.<x_0.7969><y_0.7937><class_Text>\n\n<x_0.1826><y_0.7961>And thus the Class of '27 ended its four-year history of anxieties and delights and took its place in the ranks of the Alumni.<x_0.7959><y_0.8273><class_Text>",
+  "elapsed_sec": 1.8802109062671661,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 129,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

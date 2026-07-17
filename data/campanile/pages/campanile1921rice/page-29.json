@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        258.5765897142857,
+        292.56,
+        1437.621024,
+        1235.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        136.6737325714286,
+        1545.1200000000001,
+        1108.1907428571428,
+        1638.7199999999998
+      ],
+      "text": "_The Road to the Campanile_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.26400457142856,
+        1680.0,
+        1109.946144,
+        1800.0
+      ],
+      "text": "_With the promise of an avenue of shade and loveliness, to be surpassed by none._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1222.4868617142856,
+        1880.6399999999999,
+        1536.7036662857142,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1219><x_0.8164><y_0.5148><class_Picture>\n\n<x_0.1494><y_0.6438>_The Road to the Campanile_<x_0.6475><y_0.6828><class_Section-header>\n\n<x_0.2061><y_0.7>_With the promise of an avenue of shade and loveliness, to be surpassed by none._<x_0.6484><y_0.75><class_Text>\n\n<x_0.7061><y_0.7836><x_0.8672><y_0.9602><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 29,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

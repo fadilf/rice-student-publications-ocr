@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        393.8269494537509,
+        485.52000000000004,
+        728.840202767662,
+        560.64
+      ],
+      "text": "BRITTAIN FORD PAYNE\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        168.98976605972328,
+        583.1999999999999,
+        953.6773861616898,
+        721.9200000000001
+      ],
+      "text": "Candidate for B. A. degree; Masonic Club; Congressional\nClub; Pre-Medical Society; Writing Club; Dramatic Club;\nSecretary-Treasurer \"R and Quill\" Association; Organization\nEditor Campanile, '20; Circulation Manager Campanile, 121;\nThresher Staff, '19-21; Spanish Club."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        353.85156125273124,
+        965.52,
+        770.7656099053169,
+        1042.56
+      ],
+      "text": "JULIA ATKINSON PLEASANTS\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.70502549162418,
+        1063.2,
+        555.6785211944647,
+        1091.28
+      ],
+      "text": "Candidate for B.A: degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        357.556597232338,
+        1338.7199999999998,
+        765.1105549890749,
+        1417.44
+      ],
+      "text": "ALBERT HARRISON POLLARD\nTemple, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        163.3347111434814,
+        1436.16,
+        951.7273672250548,
+        1516.8
+      ],
+      "text": "Candidate for B.S. degree (C.E.); Engineering Society,\n'18-'22, Secretary, '21; Y. M. C. A., '20-'22; Temple Club;\nBand, '21-'22."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        346.05148550619083,
+        1805.52,
+        772.7156288419519,
+        1884.48
+      ],
+      "text": "LA BAUME ELLIOT RANDALL\nDallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        193.75500655498908,
+        1901.28,
+        664.0995740713767,
+        1933.2
+      ],
+      "text": "Candidate for B. S. degree in Ch. E."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1004.962884195193,
+        258.72,
+        1281.0855656227238,
+        2092.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2891><y_0.2023>BRITTAIN FORD PAYNE\nHouston, Texas<x_0.4609><y_0.2336><class_Title>\n\n<x_0.1738><y_0.243>Candidate for B. A. degree; Masonic Club; Congressional\nClub; Pre-Medical Society; Writing Club; Dramatic Club;\nSecretary-Treasurer \"R and Quill\" Association; Organization\nEditor Campanile, '20; Circulation Manager Campanile, 121;\nThresher Staff, '19-21; Spanish Club.<x_0.5762><y_0.3008><class_Text>\n\n<x_0.2686><y_0.4023>JULIA ATKINSON PLEASANTS\nHouston, Texas<x_0.4824><y_0.4344><class_Caption>\n\n<x_0.1875><y_0.443>Candidate for B.A: degree.<x_0.3721><y_0.4547><class_Text>\n\n<x_0.2705><y_0.5578>ALBERT HARRISON POLLARD\nTemple, Texas<x_0.4795><y_0.5906><class_Caption>\n\n<x_0.1709><y_0.5984>Candidate for B.S. degree (C.E.); Engineering Society,\n'18-'22, Secretary, '21; Y. M. C. A., '20-'22; Temple Club;\nBand, '21-'22.<x_0.5752><y_0.632><class_Text>\n\n<x_0.2646><y_0.7523>LA BAUME ELLIOT RANDALL\nDallas, Texas<x_0.4834><y_0.7852><class_Caption>\n\n<x_0.1865><y_0.7922>Candidate for B. S. degree in Ch. E.<x_0.4277><y_0.8055><class_Text>\n\n<x_0.6025><y_0.1078><x_0.7441><y_0.8719><class_Picture>",
+  "elapsed_sec": 1.3727590143680573,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 61,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

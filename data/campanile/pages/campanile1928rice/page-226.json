@@ -1,0 +1,140 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.54035313351494,
+        293.3042,
+        1470.3974779291552,
+        777.7042
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        714.7276970027248,
+        771.8914,
+        1033.8889046321526,
+        1156.0206
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        391.62865831062663,
+        944.0956,
+        659.0073874659402,
+        970.7375999999999
+      ],
+      "text": "BECKENBACH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1102.9978397820162,
+        955.479,
+        1324.1070539509537,
+        980.1834
+      ],
+      "text": "SOCKS ONE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        835.8160021798365,
+        1184.6001999999999,
+        895.4741427792916,
+        1199.6166
+      ],
+      "text": "BRAY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        274.28129264305176,
+        1280.9958000000001,
+        1472.1695019073568,
+        1371.8208
+      ],
+      "text": "Dr. H. E. Bray coached the Rice team with well-planned strategy, and was instru mental in placing tennis on a level with the other major sports at Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.96529046321524,
+        1362.375,
+        1468.4285623978203,
+        1409.6039999999998
+      ],
+      "text": "It is to him we owe credit for making the Rice team a strong Conference contender."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.5092686648502,
+        1402.0957999999998,
+        1468.4285623978203,
+        1490.9832000000001
+      ],
+      "text": "Herbert Sloan, who captained the 1927 tennis squad, was not only a leader of his squad but was also untiring in his efforts to have his team in the best possible physical condition."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.5092686648502,
+        1481.5374000000002,
+        1466.459646866485,
+        1568.7294000000002
+      ],
+      "text": "Morris Appell was the find of the season in the Southwestern Conference and was in only one dual meet."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.5092686648502,
+        1560.9789999999998,
+        1468.4285623978203,
+        1648.171
+      ],
+      "text": "Edwin Beckenbach gave a good account of himself in concentrating his efforts on doubles play. Appell and Beckenbach were paired and were almost unbeatable."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.54035313351494,
+        1640.4206,
+        1464.4907313351498,
+        1729.5502
+      ],
+      "text": "Tom Barr played to the best of his ability throughout the season and gave an excellent account of himself. He was handicapped, however, for most of the time with a split finger."
+    }
+  ],
+  "raw_text": "<x_0.1963><y_0.1211><x_0.8057><y_0.3211><class_Picture>\n\n<x_0.4219><y_0.3187><x_0.584><y_0.4773><class_Picture>\n\n<x_0.2578><y_0.3898>BECKENBACH<x_0.3936><y_0.4008><class_Caption>\n\n<x_0.6191><y_0.3945>SOCKS ONE<x_0.7314><y_0.4047><class_Caption>\n\n<x_0.4834><y_0.4891>BRAY<x_0.5137><y_0.4953><class_Caption>\n\n<x_0.1982><y_0.5289>Dr. H. E. Bray coached the Rice team with well-planned strategy, and was instru mental in placing tennis on a level with the other major sports at Rice.<x_0.8066><y_0.5664><class_Text>\n\n<x_0.2148><y_0.5625>It is to him we owe credit for making the Rice team a strong Conference contender.<x_0.8047><y_0.582><class_Text>\n\n<x_0.1973><y_0.5789>Herbert Sloan, who captained the 1927 tennis squad, was not only a leader of his squad but was also untiring in his efforts to have his team in the best possible physical condition.<x_0.8047><y_0.6156><class_Text>\n\n<x_0.1973><y_0.6117>Morris Appell was the find of the season in the Southwestern Conference and was in only one dual meet.<x_0.8037><y_0.6477><class_Text>\n\n<x_0.1973><y_0.6445>Edwin Beckenbach gave a good account of himself in concentrating his efforts on doubles play. Appell and Beckenbach were paired and were almost unbeatable.<x_0.8047><y_0.6805><class_Text>\n\n<x_0.1963><y_0.6773>Tom Barr played to the best of his ability throughout the season and gave an excellent account of himself. He was handicapped, however, for most of the time with a split finger.<x_0.8027><y_0.7141><class_Text>",
+  "elapsed_sec": 6.669957637786865,
+  "image_size": [
+    1737,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 226,
+  "render_size": [
+    1737,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.71",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        385.7306221294363,
+        268.08,
+        1561.5093166318718,
+        1113.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        524.8494752957549,
+        1160.6399999999999,
+        658.3099178844816,
+        1183.2
+      ],
+      "text": "BEISSNER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1294.588431454419,
+        1162.56,
+        1408.927348643006,
+        1185.1200000000001
+      ],
+      "text": "FURMAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        799.184829505915,
+        1214.8799999999999,
+        1126.9824077940152,
+        1243.2
+      ],
+      "text": "THE A & M SERIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        382.0233876130827,
+        1273.1999999999998,
+        1557.6069645093946,
+        1425.12
+      ],
+      "text": "The first home games were with A & M. The Aggies went on a batting rampage, winning both games by the top-heavy score of 12-1. Joel Hunt featured the two games with his smashing hits and beautiful fielding, robbing the Owl batters of many balls which would have otherwise been safeties."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        380.0722115518441,
+        1430.6399999999999,
+        1555.655788448156,
+        1659.3600000000001
+      ],
+      "text": "At College Station, Rice played much better ball against the Aggies, but the Aggies were again victors in both contests. In the first game, a seven-run rally in the seventh inning turned a 5-2 lead into a 5-9 defeat for the luckless Owls. After allowing four runs in the first three innings of the second game, Cecil Keith pitched no-hit, no-run, baseball for the rest of the game, but Jules Sikes was also \"right,\" and A & M won the tilt, 4 to 1."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        780.2584217118999,
+        1706.1599999999999,
+        1151.7623437717466,
+        1732.56
+      ],
+      "text": "THE BAYLOR SERIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        380.0722115518441,
+        1764.48,
+        1553.899729993041,
+        1876.8000000000002
+      ],
+      "text": "The Bears took all four games by large scores, featuring hard hitting and clever pitching. Baylor had by far the best team in the Conference, and only the spell east over the Bruins by Billy Disch kept the pennant from going to Waco."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        378.1210354906054,
+        1882.56,
+        1553.899729993041,
+        2032.56
+      ],
+      "text": "\"Fuzz\" Douglas got generous in the two games he pitched and let the Owls have one run and seven hits. He is undoubtedly one of the best pitchers the Conference has seen in years, and in Jones, Naylor, and Forehand they had an extremely hard- hitting outfield."
+    }
+  ],
+  "raw_text": "<x_0.2656><y_0.1117><x_0.8682><y_0.4641><class_Picture>\n\n<x_0.3369><y_0.4836>BEISSNER<x_0.4053><y_0.493><class_Caption>\n\n<x_0.7314><y_0.4844>FURMAN<x_0.79><y_0.4938><class_Caption>\n\n<x_0.4775><y_0.5062>THE A & M SERIES<x_0.6455><y_0.518><class_Section-header>\n\n<x_0.2637><y_0.5305>The first home games were with A & M. The Aggies went on a batting rampage, winning both games by the top-heavy score of 12-1. Joel Hunt featured the two games with his smashing hits and beautiful fielding, robbing the Owl batters of many balls which would have otherwise been safeties.<x_0.8662><y_0.5938><class_Text>\n\n<x_0.2627><y_0.5961>At College Station, Rice played much better ball against the Aggies, but the Aggies were again victors in both contests. In the first game, a seven-run rally in the seventh inning turned a 5-2 lead into a 5-9 defeat for the luckless Owls. After allowing four runs in the first three innings of the second game, Cecil Keith pitched no-hit, no-run, baseball for the rest of the game, but Jules Sikes was also \"right,\" and A & M won the tilt, 4 to 1.<x_0.8652><y_0.6914><class_Text>\n\n<x_0.4678><y_0.7109>THE BAYLOR SERIES<x_0.6582><y_0.7219><class_Section-header>\n\n<x_0.2627><y_0.7352>The Bears took all four games by large scores, featuring hard hitting and clever pitching. Baylor had by far the best team in the Conference, and only the spell east over the Bruins by Billy Disch kept the pennant from going to Waco.<x_0.8643><y_0.782><class_Text>\n\n<x_0.2617><y_0.7844>\"Fuzz\" Douglas got generous in the two games he pitched and let the Owls have one run and seven hits. He is undoubtedly one of the best pitchers the Conference has seen in years, and in Jones, Naylor, and Forehand they had an extremely hard- hitting outfield.<x_0.8643><y_0.8469><class_Text>",
+  "elapsed_sec": 2.0445621609687805,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 250,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

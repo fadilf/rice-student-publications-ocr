@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        228.64045714285717,
+        508.08,
+        1409.884457142857,
+        579.36
+      ],
+      "text": "Fleming Dreiser Griffin Cabell Schwartz Eliot Waples"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        230.5913142857143,
+        596.16,
+        1425.101142857143,
+        770.64
+      ],
+      "text": "The Writing Club"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        226.68960000000004,
+        802.56,
+        1423.150285714286,
+        1747.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.08125714285714,
+        1978.0800000000002,
+        1404.0318857142856,
+        2043.8400000000001
+      ],
+      "text": "M. Roberts Sinclair Lamar France MeNeir Sand Blackwell"
+    }
+  ],
+  "raw_text": "<x_0.1797><y_0.2117>Fleming Dreiser Griffin Cabell Schwartz Eliot Waples<x_0.7852><y_0.2414><class_Caption>\n\n<x_0.1807><y_0.2484>The Writing Club<x_0.793><y_0.3211><class_Title>\n\n<x_0.1787><y_0.3344><x_0.792><y_0.7281><class_Picture>\n\n<x_0.1748><y_0.8242>M. Roberts Sinclair Lamar France MeNeir Sand Blackwell<x_0.7822><y_0.8516><class_Caption>",
+  "elapsed_sec": 2.5562950372695923,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 171,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

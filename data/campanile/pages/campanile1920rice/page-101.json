@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        139.36250029154522,
+        283.2,
+        1455.3759533527696,
+        1828.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        295.57571545189506,
+        2071.92,
+        1276.3450775510205,
+        2163.8399999999997
+      ],
+      "text": "FRESH MEN"
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.118><x_0.834><y_0.7617><class_Picture>\n\n<x_0.2393><y_0.8633>FRESH MEN<x_0.7422><y_0.9016><class_Title>",
+  "elapsed_sec": 1.0655317604541779,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 101,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

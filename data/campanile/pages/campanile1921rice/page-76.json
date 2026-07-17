@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        180.35219472140764,
+        339.36,
+        1351.9343366568914,
+        960.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        599.5546627565983,
+        1141.92,
+        911.8595260997068,
+        1160.6399999999999
+      ],
+      "text": "BREED, AGUSTA UGLOW"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        669.9744351906158,
+        1168.0800000000002,
+        843.3904398826978,
+        1186.8
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.73358592375365,
+        1252.5600000000002,
+        711.9141888563049,
+        1271.28
+      ],
+      "text": "BLACKWELL, MARGARET OUTHWAITE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        264.2317020527859,
+        1278.72,
+        443.3046967741935,
+        1297.4399999999998
+      ],
+      "text": "La Porte, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        944.2409173020529,
+        1254.48,
+        1302.3869067448682,
+        1273.1999999999998
+      ],
+      "text": "BROGNIEZ, FRANTZ PHILIP"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1079.6185407624632,
+        1280.6399999999999,
+        1250.888790615836,
+        1299.36
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.73358592375365,
+        1372.56,
+        483.29376422287385,
+        1389.36
+      ],
+      "text": "BROWN, IDA CLOYCE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        262.2810158357771,
+        1398.72,
+        452.8630592375366,
+        1417.44
+      ],
+      "text": "Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        974.67162228739,
+        1370.64,
+        1304.337592961877,
+        1391.28
+      ],
+      "text": "BUSHONG, PAUL DONNER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1033.7774146627564,
+        1396.8,
+        1250.888790615836,
+        1415.52
+      ],
+      "text": "Port Arthur, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        170.7938322580645,
+        1582.56,
+        1342.3759741935485,
+        2060.64
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1414><x_0.7832><y_0.4><class_Picture>\n\n<x_0.3975><y_0.4758>BREED, AGUSTA UGLOW<x_0.5576><y_0.4836><class_Caption>\n\n<x_0.4336><y_0.4867>Houston, Texas<x_0.5225><y_0.4945><class_Caption>\n\n<x_0.1992><y_0.5219>BLACKWELL, MARGARET OUTHWAITE<x_0.4551><y_0.5297><class_Caption>\n\n<x_0.2256><y_0.5328>La Porte, Texas<x_0.3174><y_0.5406><class_Caption>\n\n<x_0.5742><y_0.5227>BROGNIEZ, FRANTZ PHILIP<x_0.7578><y_0.5305><class_Caption>\n\n<x_0.6436><y_0.5336>Houston, Texas<x_0.7314><y_0.5414><class_Caption>\n\n<x_0.1992><y_0.5719>BROWN, IDA CLOYCE<x_0.3379><y_0.5789><class_Caption>\n\n<x_0.2246><y_0.5828>Galveston, Texas<x_0.3223><y_0.5906><class_Caption>\n\n<x_0.5898><y_0.5711>BUSHONG, PAUL DONNER<x_0.7588><y_0.5797><class_Caption>\n\n<x_0.6201><y_0.582>Port Arthur, Texas<x_0.7314><y_0.5898><class_Caption>\n\n<x_0.1777><y_0.6594><x_0.7783><y_0.8586><class_Picture>",
+  "elapsed_sec": 0.9570624828338623,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 76,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

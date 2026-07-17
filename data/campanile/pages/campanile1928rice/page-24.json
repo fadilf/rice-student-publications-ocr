@@ -1,0 +1,128 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        306.67474285714286,
+        240.0,
+        1499.4288,
+        845.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        682.0196571428571,
+        870.0,
+        1129.7413714285715,
+        890.64
+      ],
+      "text": "REAR VIEW OF TRUSTEES"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        714.4038857142857,
+        1072.56,
+        1072.581257142857,
+        1098.72
+      ],
+      "text": "BOARD OF TRUSTEES"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        462.93840000000006,
+        1143.8400000000001,
+        1346.8717714285715,
+        1175.52
+      ],
+      "text": "James Addison Baker.....Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        464.88925714285716,
+        1198.08,
+        1345.116,
+        1230.0
+      ],
+      "text": "William Marsh Rice, Jr......Vice Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        464.88925714285716,
+        1252.5600000000002,
+        1346.8717714285715,
+        1282.56
+      ],
+      "text": "John Thaddeus Scott.....Vice Chairman"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        464.88925714285716,
+        1304.8799999999999,
+        1350.773485714286,
+        1338.7199999999998
+      ],
+      "text": "Benjamin Botts Rice.....Secretary-Treasurer"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        748.7389714285715,
+        1417.44,
+        1057.3645714285715,
+        1443.8400000000001
+      ],
+      "text": "EDGAR ODELL LOVETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        746.7881142857143,
+        1470.0,
+        1084.0913142857141,
+        1496.1599999999999
+      ],
+      "text": "Alexander Cleveland"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        748.7389714285715,
+        1524.48,
+        1097.357142857143,
+        1550.64
+      ],
+      "text": "Edward Andrew Peden"
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1><x_0.8311><y_0.3523><class_Picture>\n\n<x_0.4121><y_0.3625>REAR VIEW OF TRUSTEES<x_0.6416><y_0.3711><class_Caption>\n\n<x_0.4287><y_0.4469>BOARD OF TRUSTEES<x_0.6123><y_0.4578><class_Title>\n\n<x_0.2998><y_0.4766>James Addison Baker.....Chairman<x_0.7529><y_0.4898><class_List-item>\n\n<x_0.3008><y_0.4992>William Marsh Rice, Jr......Vice Chairman<x_0.752><y_0.5125><class_List-item>\n\n<x_0.3008><y_0.5219>John Thaddeus Scott.....Vice Chairman<x_0.7529><y_0.5344><class_List-item>\n\n<x_0.3008><y_0.5437>Benjamin Botts Rice.....Secretary-Treasurer<x_0.7549><y_0.5578><class_List-item>\n\n<x_0.4463><y_0.5906>EDGAR ODELL LOVETT<x_0.6045><y_0.6016><class_Text>\n\n<x_0.4453><y_0.6125>Alexander Cleveland<x_0.6182><y_0.6234><class_Text>\n\n<x_0.4463><y_0.6352>Edward Andrew Peden<x_0.625><y_0.6461><class_Text>",
+  "elapsed_sec": 1.666208654642105,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.65",
+  "page": 24,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

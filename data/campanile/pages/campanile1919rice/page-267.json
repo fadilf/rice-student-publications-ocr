@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        338.4149152542373,
+        260.64,
+        1313.7821468926554,
+        390.0
+      ],
+      "text": "HEADQUARTERS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        780.4513446327684,
+        431.28,
+        877.5979209039548,
+        468.72
+      ],
+      "text": "FOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        189.9640225988701,
+        553.2,
+        1468.085242937853,
+        601.9200000000001
+      ],
+      "text": "HART SCHAEFFNER & MARX CLOTHES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        188.01328813559317,
+        671.28,
+        588.1089265536723,
+        736.8
+      ],
+      "text": "Manhattan Shirts"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1167.281988700565,
+        673.2,
+        1468.085242937853,
+        720.0
+      ],
+      "text": "Wilson Hats"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.0625536723164,
+        946.8000000000001,
+        1464.3788474576272,
+        1008.72
+      ],
+      "text": "HUTCHINSON & MITCHELL CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        494.66874576271186,
+        1040.6399999999999,
+        1165.3312542372882,
+        1080.0
+      ],
+      "text": "THE STORE FOR VALUES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.6604745762712,
+        1374.48,
+        790.0099435028247,
+        1936.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        277.55199999999996,
+        1981.9199999999998,
+        753.7262824858757,
+        2049.36
+      ],
+      "text": "IT CAN'T BE TRUE, BUT SOME SAY THEY DO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        932.8037062146892,
+        1224.48,
+        1409.1730621468928,
+        2165.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.1086>HEADQUARTERS<x_0.748><y_0.1625><class_Title>\n\n<x_0.4746><y_0.1797>FOR<x_0.5244><y_0.1953><class_Section-header>\n\n<x_0.1719><y_0.2305>HART SCHAEFFNER & MARX CLOTHES<x_0.8271><y_0.2508><class_Text>\n\n<x_0.1709><y_0.2797>Manhattan Shirts<x_0.376><y_0.307><class_Text>\n\n<x_0.6729><y_0.2805>Wilson Hats<x_0.8271><y_0.3><class_Text>\n\n<x_0.1699><y_0.3945>HUTCHINSON & MITCHELL CO.<x_0.8252><y_0.4203><class_Text>\n\n<x_0.3281><y_0.4336>THE STORE FOR VALUES<x_0.6719><y_0.45><class_Text>\n\n<x_0.1943><y_0.5727><x_0.4795><y_0.807><class_Picture>\n\n<x_0.2168><y_0.8258>IT CAN'T BE TRUE, BUT SOME SAY THEY DO.<x_0.4609><y_0.8539><class_Caption>\n\n<x_0.5527><y_0.5102><x_0.7969><y_0.9023><class_Picture>",
+  "elapsed_sec": 1.4115023612976074,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 267,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

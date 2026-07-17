@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        361.91135796178344,
+        583.1999999999999,
+        607.6322242038217,
+        603.84
+      ],
+      "text": "# FLORENCE WORLEY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        400.134603821656,
+        622.5600000000001,
+        571.5541605095541,
+        644.88
+      ],
+      "text": "**Houston, Texas**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        291.51037961783436,
+        660.0,
+        679.9833681528663,
+        706.8
+      ],
+      "text": "Choral Club '16-'17; Tennis Club '17-'18."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.56021401273887,
+        764.88,
+        681.9335337579618,
+        894.4799999999999
+      ],
+      "text": "She is one of those elements of this earth which no man can fathom; she stands not often in the sunlight of publicity--nor even then does she cast a very broad shadow."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        742.9737171974522,
+        333.84000000000003,
+        1335.2390114649681,
+        1147.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        274.3489222929936,
+        1803.8400000000001,
+        1378.9227210191082,
+        2083.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2607><y_0.243># FLORENCE WORLEY<x_0.3867><y_0.2516><class_Section-header>\n\n<x_0.2803><y_0.2594>**Houston, Texas**<x_0.3682><y_0.2687><class_Section-header>\n\n<x_0.2246><y_0.275>Choral Club '16-'17; Tennis Club '17-'18.<x_0.4238><y_0.2945><class_Text>\n\n<x_0.2236><y_0.3187>She is one of those elements of this earth which no man can fathom; she stands not often in the sunlight of publicity--nor even then does she cast a very broad shadow.<x_0.4248><y_0.3727><class_Text>\n\n<x_0.4561><y_0.1391><x_0.7598><y_0.4781><class_Picture>\n\n<x_0.2158><y_0.7516><x_0.7822><y_0.868><class_Picture>",
+  "elapsed_sec": 1.6843598783016205,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 67,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

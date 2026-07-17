@@ -1,0 +1,160 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        576.2749399449035,
+        628.2668000000001,
+        1235.835490909091,
+        707.7084
+      ],
+      "text": "# Freshman Class Officers"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        785.956130027548,
+        828.8084,
+        1009.0254148760331,
+        857.1458
+      ],
+      "text": "FIRST TERM"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        501.4591162534436,
+        896.8666000000001,
+        1291.553591184573,
+        936.5874
+      ],
+      "text": "JACK HOPKINS.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        501.4591162534436,
+        951.846,
+        1289.7816374655647,
+        1006.5832
+      ],
+      "text": "FLORA STREETMAN.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        499.49027878787876,
+        1021.8418,
+        1289.7816374655647,
+        1065.1956
+      ],
+      "text": "PERCY L. HARRIS.....Secretary-Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        758.9830567493113,
+        1195.9836,
+        1024.382347107438,
+        1224.321
+      ],
+      "text": "SECOND TERM"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        495.55260385674933,
+        1264.0418,
+        1285.8439625344354,
+        1303.7626
+      ],
+      "text": "TRAVIS CALVIN.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        493.780650137741,
+        1318.779,
+        1283.8751250688706,
+        1354.8668
+      ],
+      "text": "FLORA STREETAN.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        493.780650137741,
+        1371.8208,
+        1283.8751250688706,
+        1413.4792
+      ],
+      "text": "JOSEPH G. Heyck.....Secretary-Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        760.951894214876,
+        1544.0249999999999,
+        999.378111294766,
+        1572.3624
+      ],
+      "text": "THIRD TERM"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        489.8429752066116,
+        1614.0208,
+        1278.1654964187326,
+        1650.1086
+      ],
+      "text": "JOSEPH G, Heyck.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        487.87413774104687,
+        1667.0626,
+        1276.196658953168,
+        1702.9081999999999
+      ],
+      "text": "FLORA STREETM.....Vice President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        487.87413774104687,
+        1720.1044000000002,
+        1278.1654964187326,
+        1761.5205999999998
+      ],
+      "text": "FRANK PAYNE.....Secretary- Treasurer"
+    }
+  ],
+  "raw_text": "<x_0.3564><y_0.2594># Freshman Class Officers<x_0.6914><y_0.2922><class_Title>\n\n<x_0.4629><y_0.3422>FIRST TERM<x_0.5762><y_0.3539><class_Section-header>\n\n<x_0.3184><y_0.3703>JACK HOPKINS.....President<x_0.7197><y_0.3867><class_List-item>\n\n<x_0.3184><y_0.393>FLORA STREETMAN.....Vice President<x_0.7188><y_0.4156><class_List-item>\n\n<x_0.3174><y_0.4219>PERCY L. HARRIS.....Secretary-Treasurer<x_0.7188><y_0.4398><class_List-item>\n\n<x_0.4492><y_0.4938>SECOND TERM<x_0.584><y_0.5055><class_Section-header>\n\n<x_0.3154><y_0.5219>TRAVIS CALVIN.....President<x_0.7168><y_0.5383><class_List-item>\n\n<x_0.3145><y_0.5445>FLORA STREETAN.....Vice President<x_0.7158><y_0.5594><class_List-item>\n\n<x_0.3145><y_0.5664>JOSEPH G. Heyck.....Secretary-Treasurer<x_0.7158><y_0.5836><class_List-item>\n\n<x_0.4502><y_0.6375>THIRD TERM<x_0.5713><y_0.6492><class_Section-header>\n\n<x_0.3125><y_0.6664>JOSEPH G, Heyck.....President<x_0.7129><y_0.6813><class_List-item>\n\n<x_0.3115><y_0.6883>FLORA STREETM.....Vice President<x_0.7119><y_0.7031><class_List-item>\n\n<x_0.3115><y_0.7102>FRANK PAYNE.....Secretary- Treasurer<x_0.7129><y_0.7273><class_List-item>",
+  "elapsed_sec": 3.70249342918396,
+  "image_size": [
+    1718,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 92,
+  "render_size": [
+    1718,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.72",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

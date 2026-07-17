@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        666.3250739957716,
+        350.64000000000004,
+        1053.0355078224102,
+        386.15999999999997
+      ],
+      "text": "## FRESHMAN DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        342.60378294573644,
+        427.44,
+        1380.4620425651867,
+        907.4399999999999
+      ],
+      "text": "The social spirit of the Freshmen could not be repressed for a very long time: hardly had the work of the second term really begun, before careful plans were being made for the dance that made the evening of February second pass very happily for some seventy couples. The simple decorations in blue and gray made the large dining hall a pleasing setting for the excellent music and gay dancers. The midnight hour brought a touch of sadness to an occasion that was convincing evidence of the capability of the Freshmen as hosts; the affair ended with everyone hoping that that class would soon prepare another social event."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        624.5923292459479,
+        982.56,
+        1100.6186373502467,
+        1016.16
+      ],
+      "text": "## RED CROSS DANSANTE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        344.553911205074,
+        1057.44,
+        799.713846934461,
+        1666.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        824.4804758280479,
+        1053.84,
+        1391.9677992952784,
+        1685.52
+      ],
+      "text": "Saturday, February sixteenth, was the date chosen for an afternoon dansante given for the benefit of the Rice chapter of the Red Cross. Many found amusement at the card tables, while others made proper use of the stirring dance music that did much to enliven the occasion; a feature of the afternoon was the program of musical numbers that gave variety to the pleasures of the day. Delicate refreshments in the form of ice cream, cake, and sandwiches"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        350.2092831571529,
+        1693.2,
+        1384.362299083862,
+        1773.84
+      ],
+      "text": "were the other element that completed the entire success of the dansante."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        506.41455673009176,
+        1854.48,
+        1226.2068972515856,
+        1890.0
+      ],
+      "text": "## WASHINGTON’S BIRTHDAY DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        352.1594114164905,
+        1929.36,
+        1382.4121708245243,
+        2053.2000000000003
+      ],
+      "text": "The night before George Washington’s birthday is always the time of a dance; this year, according to custom, the Sopho- more class were hosts at the dance that marked the end of"
+    }
+  ],
+  "raw_text": "<x_0.415><y_0.1461>## FRESHMAN DANCE<x_0.6133><y_0.1609><class_Section-header>\n\n<x_0.249><y_0.1781>The social spirit of the Freshmen could not be repressed for a very long time: hardly had the work of the second term really begun, before careful plans were being made for the dance that made the evening of February second pass very happily for some seventy couples. The simple decorations in blue and gray made the large dining hall a pleasing setting for the excellent music and gay dancers. The midnight hour brought a touch of sadness to an occasion that was convincing evidence of the capability of the Freshmen as hosts; the affair ended with everyone hoping that that class would soon prepare another social event.<x_0.7812><y_0.3781><class_Text>\n\n<x_0.3936><y_0.4094>## RED CROSS DANSANTE<x_0.6377><y_0.4234><class_Section-header>\n\n<x_0.25><y_0.4406><x_0.4834><y_0.6945><class_Picture>\n\n<x_0.4961><y_0.4391>Saturday, February sixteenth, was the date chosen for an afternoon dansante given for the benefit of the Rice chapter of the Red Cross. Many found amusement at the card tables, while others made proper use of the stirring dance music that did much to enliven the occasion; a feature of the afternoon was the program of musical numbers that gave variety to the pleasures of the day. Delicate refreshments in the form of ice cream, cake, and sandwiches<x_0.7871><y_0.7023><class_Text>\n\n<x_0.2529><y_0.7055>were the other element that completed the entire success of the dansante.<x_0.7832><y_0.7391><class_Text>\n\n<x_0.333><y_0.7727>## WASHINGTON’S BIRTHDAY DANCE<x_0.7021><y_0.7875><class_Section-header>\n\n<x_0.2539><y_0.8039>The night before George Washington’s birthday is always the time of a dance; this year, according to custom, the Sopho- more class were hosts at the dance that marked the end of<x_0.7822><y_0.8555><class_Text>",
+  "elapsed_sec": 2.087897837162018,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 160,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

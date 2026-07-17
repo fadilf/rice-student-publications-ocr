@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.13445517241382,
+        780.0,
+        339.11459310344827,
+        926.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        327.60430344827586,
+        888.72,
+        468.6541241379311,
+        1021.9200000000001
+      ],
+      "text": "PLANNING FOR THE TEXAS OF TOMORROW"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        550.5917793103448,
+        258.72,
+        1415.6193103448275,
+        1258.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        222.84115862068967,
+        1265.52,
+        1461.2702896551723,
+        1453.2
+      ],
+      "text": "# POWER SOURCES OF DEPENDABLE electric power"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        659.2567172413793,
+        1481.28,
+        1274.5694896551724,
+        1633.2
+      ],
+      "text": "GREAT electric generators in centrally located stations supply energy to the transmission system of the Texas Power & Light Company. Electric power is thus furnished to over three hundred communities in Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        659.2567172413793,
+        1646.1599999999999,
+        1272.6185931034483,
+        1740.0
+      ],
+      "text": "Transmission line electric service meets these increasing needs of the modern home in a manner impossible to an isolated power plant."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        657.3058206896551,
+        1749.36,
+        1276.5203862068965,
+        1964.8799999999999
+      ],
+      "text": "Transmission line service is flexible, permitting of vast increase in power supply, quickly and economically. It is dependable, making possible more than one source of power supply to a community. It is economical, partaking of the economies of group management together with the greater efficiency and skill possible in an organization with a diversified scope of activity."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        661.012524137931,
+        1972.56,
+        1274.5694896551724,
+        2030.6399999999999
+      ],
+      "text": "The Texas Power & Light Compan y is the pioneer of transmission line electric service in Texas."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        316.28910344827585,
+        2051.28,
+        1371.7241379310344,
+        2109.36
+      ],
+      "text": "TEXAS POWER & LIGHT COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        394.3249655172414,
+        2114.88,
+        1291.7373793103445,
+        2148.72
+      ],
+      "text": "Providing for the Texas of Today--Planning for the Texas of Tomorrow"
+    }
+  ],
+  "raw_text": "<x_0.1592><y_0.325><x_0.2207><y_0.3859><class_Picture>\n\n<x_0.2148><y_0.3703>PLANNING FOR THE TEXAS OF TOMORROW<x_0.2871><y_0.4258><class_Caption>\n\n<x_0.3291><y_0.1078><x_0.7725><y_0.5242><class_Picture>\n\n<x_0.1611><y_0.5273># POWER SOURCES OF DEPENDABLE electric power<x_0.7959><y_0.6055><class_Title>\n\n<x_0.3848><y_0.6172>GREAT electric generators in centrally located stations supply energy to the transmission system of the Texas Power & Light Company. Electric power is thus furnished to over three hundred communities in Texas.<x_0.7002><y_0.6805><class_Text>\n\n<x_0.3848><y_0.6859>Transmission line electric service meets these increasing needs of the modern home in a manner impossible to an isolated power plant.<x_0.6992><y_0.725><class_Text>\n\n<x_0.3838><y_0.7289>Transmission line service is flexible, permitting of vast increase in power supply, quickly and economically. It is dependable, making possible more than one source of power supply to a community. It is economical, partaking of the economies of group management together with the greater efficiency and skill possible in an organization with a diversified scope of activity.<x_0.7012><y_0.8187><class_Text>\n\n<x_0.3857><y_0.8219>The Texas Power & Light Compan y is the pioneer of transmission line electric service in Texas.<x_0.7002><y_0.8461><class_Text>\n\n<x_0.209><y_0.8547>TEXAS POWER & LIGHT COMPANY<x_0.75><y_0.8789><class_Caption>\n\n<x_0.249><y_0.8812>Providing for the Texas of Today--Planning for the Texas of Tomorrow<x_0.709><y_0.8953><class_Caption>",
+  "elapsed_sec": 1.459621012210846,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 347,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

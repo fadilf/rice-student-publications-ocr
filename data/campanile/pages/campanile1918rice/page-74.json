@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.4202243148278,
+        343.2,
+        1343.0796952916376,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.5845655657062,
+        976.8,
+        1345.030188615601,
+        1393.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.4697309908644,
+        1558.08,
+        1341.3242513000703,
+        2008.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        65.11646943078003,
+        95.52000000000001,
+        205.94208742094168,
+        202.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        221.15593534785668,
+        86.16,
+        1423.2449709065354,
+        247.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1432.60733886156,
+        91.92,
+        1575.5784995080814,
+        243.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        63.16597610681659,
+        253.2,
+        215.49950470836265,
+        2145.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.54901138439917,
+        2146.7999999999997,
+        1573.6280061841182,
+        2323.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        388.898361208714,
+        836.16,
+        684.2030504567814,
+        900.0
+      ],
+      "text": "**MINNIE HAMMERSMITH**<br> Academic<br> **Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        971.7057664089951,
+        834.48,
+        1255.5025450456783,
+        898.0799999999999
+      ],
+      "text": "**ALMA BERNICE HANNA**<br> Academic **Houston, TX**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        375.43995727336613,
+        1436.16,
+        701.1723423752635,
+        1500.0
+      ],
+      "text": "**THOMAS OWEN HEYWOOD**<br> Chemical Engineering<br> Mount Vernon, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.4919184820801,
+        1434.48,
+        1259.4035316936051,
+        1498.08
+      ],
+      "text": "**TILLIE PAULINE HIRSCH**<br> Academic Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.2261093464511,
+        2034.48,
+        697.466405059733,
+        2100.0
+      ],
+      "text": "**MARGARET ELEANOR JOHN**<br> Academic\nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        906.9493880534084,
+        2032.56,
+        1306.9955687983133,
+        2098.08
+      ],
+      "text": "**LAWRENCE MYRICK KINGSLAND**<br> Civil Engineering<br> Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.143><x_0.7607><y_0.3383><class_Picture>\n\n<x_0.2334><y_0.407><x_0.7617><y_0.5805><class_Picture>\n\n<x_0.2236><y_0.6492><x_0.7598><y_0.8367><class_Picture>\n\n<x_0.1055><y_0.0398><x_0.1777><y_0.0844><class_Picture>\n\n<x_0.1855><y_0.0359><x_0.8018><y_0.1031><class_Picture>\n\n<x_0.8066><y_0.0383><x_0.8799><y_0.1016><class_Picture>\n\n<x_0.1045><y_0.1055><x_0.1826><y_0.8938><class_Picture>\n\n<x_0.1816><y_0.8945><x_0.8789><y_0.968><class_Picture>\n\n<x_0.2715><y_0.3484>**MINNIE HAMMERSMITH**<br> Academic<br> **Houston, Texas**<x_0.4229><y_0.375><class_Caption>\n\n<x_0.5703><y_0.3477>**ALMA BERNICE HANNA**<br> Academic **Houston, TX**<x_0.7158><y_0.3742><class_Caption>\n\n<x_0.2646><y_0.5984>**THOMAS OWEN HEYWOOD**<br> Chemical Engineering<br> Mount Vernon, Texas<x_0.4316><y_0.625><class_Caption>\n\n<x_0.5625><y_0.5977>**TILLIE PAULINE HIRSCH**<br> Academic Houston, Texas<x_0.7178><y_0.6242><class_Caption>\n\n<x_0.2568><y_0.8477>**MARGARET ELEANOR JOHN**<br> Academic\nHouston, Texas<x_0.4297><y_0.875><class_Caption>\n\n<x_0.5371><y_0.8469>**LAWRENCE MYRICK KINGSLAND**<br> Civil Engineering<br> Houston, Texas<x_0.7422><y_0.8742><class_Caption>",
+  "elapsed_sec": 1.4220420718193054,
+  "image_size": [
+    1668,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 74,
+  "render_size": [
+    1668,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        386.221875600874,
+        296.15999999999997,
+        1022.1230508375819,
+        344.88
+      ],
+      "text": "THE FOOTBALL BANQUET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        108.14917523670795,
+        367.44000000000005,
+        1288.690639475601,
+        523.2
+      ],
+      "text": "The Annual Banquet for the football squad was given in the University Club rooms on the night of December 3rd. The affair this year was sponsored by a group of business men headed by Mr. A. C. Bayless. The guests were members of the football squad, while the freshmen squad served as waiters."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        106.19915630007283,
+        541.92,
+        1290.640658412236,
+        815.52
+      ],
+      "text": "The program for the evening included a number of inspiring talks by prominent Houstonians. Bob Patterson who spoke first is an ex-Vanderbilt man and a close follower of the game. He assured the team of loyal support, regardless of victory or defeat. Eddie Dyer, retiring captain, thanked all Houston for their splendid support. The athletic schedule for the coming year was announced by Coach Arbuckle, and letters were awarded to eighteen men of the squad."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        106.19915630007283,
+        834.48,
+        1290.640658412236,
+        990.0
+      ],
+      "text": "After the banquet the letter men met to elect the captain for the coming year. Fred C. Boettcher, of Houston was chosen to lead the 1922 squad. Freddie promises to be a star fullback and a great leader for the Blue and Grey next year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        102.29911842680261,
+        1057.44,
+        1292.5906773488712,
+        2017.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2852><y_0.1234>THE FOOTBALL BANQUET<x_0.6113><y_0.1437><class_Title>\n\n<x_0.1426><y_0.1531>The Annual Banquet for the football squad was given in the University Club rooms on the night of December 3rd. The affair this year was sponsored by a group of business men headed by Mr. A. C. Bayless. The guests were members of the football squad, while the freshmen squad served as waiters.<x_0.748><y_0.218><class_Text>\n\n<x_0.1416><y_0.2258>The program for the evening included a number of inspiring talks by prominent Houstonians. Bob Patterson who spoke first is an ex-Vanderbilt man and a close follower of the game. He assured the team of loyal support, regardless of victory or defeat. Eddie Dyer, retiring captain, thanked all Houston for their splendid support. The athletic schedule for the coming year was announced by Coach Arbuckle, and letters were awarded to eighteen men of the squad.<x_0.749><y_0.3398><class_Text>\n\n<x_0.1416><y_0.3477>After the banquet the letter men met to elect the captain for the coming year. Fred C. Boettcher, of Houston was chosen to lead the 1922 squad. Freddie promises to be a star fullback and a great leader for the Blue and Grey next year.<x_0.749><y_0.4125><class_Text>\n\n<x_0.1396><y_0.4406><x_0.75><y_0.8406><class_Picture>",
+  "elapsed_sec": 1.2991756200790405,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 127,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        885.9090634354953,
+        626.1600000000001,
+        1276.503116179615,
+        736.8
+      ],
+      "text": "Exclusive Representatives in Houston for"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        883.9580441910192,
+        764.88,
+        1289.9651489665002,
+        999.36
+      ],
+      "text": "# Nettleton and Bostonian Shoes"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        444.0032045616536,
+        1166.16,
+        941.1229080541696,
+        1335.1200000000001
+      ],
+      "text": "The College Man's Shoes-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        396.2032330719886,
+        1376.16,
+        992.6298161083392,
+        1498.08
+      ],
+      "text": "THE COLLEGE MAN is partic ular about his footwear--style and quality count with him."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        398.1542523164647,
+        1505.52,
+        994.5808353528154,
+        1625.52
+      ],
+      "text": "Our years of catering to the collegiate fellow have earned for us a reputation as The Home of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        417.27424091233075,
+        1642.56,
+        969.8028909479688,
+        1721.28
+      ],
+      "text": "Collegiate Footwear"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.7060356379187,
+        1978.0800000000002,
+        1194.560307911618,
+        2167.44
+      ],
+      "text": "TUFFLY&SCOGGINS 524 MAIN ST. SHOE CO. GROUND FLOOR RICE HOTEL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        432.49219101924444,
+        2191.92,
+        1251.7251717747683,
+        2225.52
+      ],
+      "text": "WHERE MOST RICE MEN BUY THEIR SHOES"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1408.0018132573057,
+        2321.2799999999997,
+        1480.38462722737,
+        2353.2000000000003
+      ],
+      "text": "[11]"
+    }
+  ],
+  "raw_text": "<x_0.5322><y_0.2609>Exclusive Representatives in Houston for<x_0.7324><y_0.307><class_Caption>\n\n<x_0.5312><y_0.3187># Nettleton and Bostonian Shoes<x_0.7393><y_0.4164><class_Caption>\n\n<x_0.3057><y_0.4859>The College Man's Shoes-<x_0.5605><y_0.5563><class_Title>\n\n<x_0.2812><y_0.5734>THE COLLEGE MAN is partic ular about his footwear--style and quality count with him.<x_0.5869><y_0.6242><class_Text>\n\n<x_0.2822><y_0.6273>Our years of catering to the collegiate fellow have earned for us a reputation as The Home of<x_0.5879><y_0.6773><class_Text>\n\n<x_0.292><y_0.6844>Collegiate Footwear<x_0.5752><y_0.7172><class_Caption>\n\n<x_0.3281><y_0.8242>TUFFLY&SCOGGINS 524 MAIN ST. SHOE CO. GROUND FLOOR RICE HOTEL<x_0.6904><y_0.9031><class_Caption>\n\n<x_0.2998><y_0.9133>WHERE MOST RICE MEN BUY THEIR SHOES<x_0.7197><y_0.9273><class_Text>\n\n<x_0.7998><y_0.9672>[11]<x_0.8369><y_0.9805><class_Page-footer>",
+  "elapsed_sec": 2.637135148048401,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 327,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

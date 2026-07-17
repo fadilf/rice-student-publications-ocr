@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        701.2480909737029,
+        118.08,
+        1196.4047010660981,
+        165.12
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        352.7467667377398,
+        346.79999999999995,
+        1522.088647050462,
+        1021.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        726.0156724946695,
+        1140.0,
+        1154.475330774698,
+        1173.84
+      ],
+      "text": "THE CRAMNER CLUB"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        863.114962331201,
+        1213.1999999999998,
+        1008.0150652452025,
+        1233.84
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        350.79656346837237,
+        1254.48,
+        1444.080516275764,
+        1393.2
+      ],
+      "text": "\\begin{tabular}{ccccc}\n & **First Term** & **Second Term** & & **Third Term**\\\\\nPresident..... & HUGH MURRAY & SHIRLEY HELM & & SHIRLEy HELM\\\\\nVice President..... & Dorothy West & JANET ALLEN & & JANET ALEN\\\\\nSecretary..... & E. GooorICH & Jack Major & & Jack Major\\\\\nTreasurer..... & W. RIEMANN & Dorothy West' & & Dorothy West\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        807.9242098081023,
+        1434.48,
+        958.4799022032694,
+        1454.8799999999999
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        459.4228855721393,
+        1483.2,
+        750.7832540156361,
+        1950.0
+      ],
+      "text": "Abrahams, A. T.<br> Alexander, Eleanora<br> Autry, Allie May<br> Bailey, Margaret Barnes, Dorothy Black, W. F. Boone, W. G.<br> Branard, J. H. Burns, Katherine Cannan, Hazel Carlisle, Natalie Castellanos, L. J. Duggan, Ed Dunning, Alan Embry, Mary Louise Fariss, John Fisher, Lewis Fitch, Sam"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        809.8744130774699,
+        1481.28,
+        1095.579192039801,
+        1921.9199999999998
+      ],
+      "text": "Fitch, Mary Louise Foote, Dorothy Fuqua, Claude Gallegly, Joseph Greenwood, Jim Hart, Derrick Hayward, Albert K. HuBBell, Marion Jones, Celeste Kinard, Virginia Kirk, Julia Koch, Anna Helen Lyttleton, Margaret McGown, J. A. McPeake, Ruth Masterson, L. C. Melton, B. S."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1139.263745273632,
+        1479.36,
+        1419.3129347547974,
+        1974.48
+      ],
+      "text": "MILLER, Eleanor Morgan, Virginia Morris, Richard Oliver, Henry Prather, Eva Prather, James C. Prescott, Jacqueline Quinby, L. B. Radford, Helen Reed, A. B. Reinhart, P. W. Seaman, Dorothy Shaffer, Austin Sherwood, Elizabeth Spencer, Marion Stopford, Margaret Stowe, Irene M. Street, Virginia Tucker, Nancy"
+    }
+  ],
+  "raw_text": "<x_0.4365><y_0.0492># Campanile<x_0.6904><y_0.0688><class_Title>\n\n<x_0.2578><y_0.1445><x_0.8574><y_0.4258><class_Picture>\n\n<x_0.4492><y_0.475>THE CRAMNER CLUB<x_0.6689><y_0.4891><class_Section-header>\n\n<x_0.5195><y_0.5055>OFFICERS<x_0.5938><y_0.5141><class_Section-header>\n\n<x_0.2568><y_0.5227>\\begin{tabular}{ccccc}\n & **First Term** & **Second Term** & & **Third Term**\\\\\nPresident..... & HUGH MURRAY & SHIRLEY HELM & & SHIRLEy HELM\\\\\nVice President..... & Dorothy West & JANET ALLEN & & JANET ALEN\\\\\nSecretary..... & E. GooorICH & Jack Major & & Jack Major\\\\\nTreasurer..... & W. RIEMANN & Dorothy West' & & Dorothy West\\\\\n\\end{tabular}<x_0.8174><y_0.5805><class_Table>\n\n<x_0.4912><y_0.5977>MEMBERS<x_0.5684><y_0.6062><class_Section-header>\n\n<x_0.3125><y_0.618>Abrahams, A. T.<br> Alexander, Eleanora<br> Autry, Allie May<br> Bailey, Margaret Barnes, Dorothy Black, W. F. Boone, W. G.<br> Branard, J. H. Burns, Katherine Cannan, Hazel Carlisle, Natalie Castellanos, L. J. Duggan, Ed Dunning, Alan Embry, Mary Louise Fariss, John Fisher, Lewis Fitch, Sam<x_0.4619><y_0.8125><class_Text>\n\n<x_0.4922><y_0.6172>Fitch, Mary Louise Foote, Dorothy Fuqua, Claude Gallegly, Joseph Greenwood, Jim Hart, Derrick Hayward, Albert K. HuBBell, Marion Jones, Celeste Kinard, Virginia Kirk, Julia Koch, Anna Helen Lyttleton, Margaret McGown, J. A. McPeake, Ruth Masterson, L. C. Melton, B. S.<x_0.6387><y_0.8008><class_Text>\n\n<x_0.6611><y_0.6164>MILLER, Eleanor Morgan, Virginia Morris, Richard Oliver, Henry Prather, Eva Prather, James C. Prescott, Jacqueline Quinby, L. B. Radford, Helen Reed, A. B. Reinhart, P. W. Seaman, Dorothy Shaffer, Austin Sherwood, Elizabeth Spencer, Marion Stopford, Margaret Stowe, Irene M. Street, Virginia Tucker, Nancy<x_0.8047><y_0.8227><class_Text>",
+  "elapsed_sec": 4.6795913875103,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 180,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

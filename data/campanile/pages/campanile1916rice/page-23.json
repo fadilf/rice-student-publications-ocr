@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        15.970760476524177,
+        82.56,
+        1501.9380361597757,
+        251.28
+      ],
+      "text": "# THE CAMPANLEEN"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        6.411564400840927,
+        836.16,
+        1503.8888925017518,
+        1650.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        372.1971285213735,
+        1670.64,
+        1132.4458449894885,
+        1691.28
+      ],
+      "text": "THE COURT ELEVATION OF THE ADMINISTRATION BUILDING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        4.460708058864752,
+        1837.4399999999998,
+        1499.9871798177996,
+        2295.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0791><y_0.0344># THE CAMPANLEEN<x_0.8408><y_0.1047><class_Title>\n\n<x_0.0742><y_0.3484><x_0.8418><y_0.6875><class_Picture>\n\n<x_0.2617><y_0.6961>THE COURT ELEVATION OF THE ADMINISTRATION BUILDING<x_0.6514><y_0.7047><class_Caption>\n\n<x_0.0732><y_0.7656><x_0.8398><y_0.9563><class_Picture>",
+  "elapsed_sec": 2.6178738474845886,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 23,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

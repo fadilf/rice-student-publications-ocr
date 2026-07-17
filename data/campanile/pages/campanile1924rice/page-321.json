@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        236.21965502494652,
+        228.72,
+        1434.7307769066288,
+        517.44
+      ],
+      "text": "BROOKS CUT\nSUITS!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        773.5303549536707,
+        644.88,
+        895.4690577334284,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        367.71835210263725,
+        890.64,
+        1295.6231047754811,
+        984.48
+      ],
+      "text": "G. HEMPEL"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        487.7060356379187,
+        1031.28,
+        1179.342357804704,
+        1066.8
+      ],
+      "text": "TAILOR AND IMPORTER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        626.8137077690662,
+        1108.08,
+        1036.5277491090521,
+        1134.48
+      ],
+      "text": "1107 CAPITOL AVENUE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        428.78525445473986,
+        1231.9199999999998,
+        1232.80028510335,
+        1299.36
+      ],
+      "text": "\"On Way to the Post Office\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        769.8234183891661,
+        1447.4399999999998,
+        891.7621211689237,
+        1567.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        510.53296079828937,
+        1691.28,
+        1148.906457590877,
+        1942.56
+      ],
+      "text": "We cordially invite you to\ncome in and inspect our fine\nline of grey Oxfords, Scotch\nand Irish Fabrics"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        2111.28,
+        1428.8777191732001,
+        2165.52
+      ],
+      "text": "WE ARE RICE BOOSTERS"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1411.903851746258,
+        2330.64,
+        1469.0687156094082,
+        2362.56
+      ],
+      "text": "[5]"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.0953>BROOKS CUT\nSUITS!<x_0.8135><y_0.2156><class_Title>\n\n<x_0.4746><y_0.2687><x_0.5371><y_0.3195><class_Picture>\n\n<x_0.2666><y_0.3711>G. HEMPEL<x_0.7422><y_0.4102><class_Title>\n\n<x_0.3281><y_0.4297>TAILOR AND IMPORTER<x_0.6826><y_0.4445><class_Section-header>\n\n<x_0.3994><y_0.4617>1107 CAPITOL AVENUE<x_0.6094><y_0.4727><class_Text>\n\n<x_0.2979><y_0.5133>\"On Way to the Post Office\"<x_0.71><y_0.5414><class_Text>\n\n<x_0.4727><y_0.6031><x_0.5352><y_0.6531><class_Picture>\n\n<x_0.3398><y_0.7047>We cordially invite you to\ncome in and inspect our fine\nline of grey Oxfords, Scotch\nand Irish Fabrics<x_0.667><y_0.8094><class_Text>\n\n<x_0.1973><y_0.8797>WE ARE RICE BOOSTERS<x_0.8105><y_0.9023><class_Text>\n\n<x_0.8018><y_0.9711>[5]<x_0.8311><y_0.9844><class_Page-footer>",
+  "elapsed_sec": 2.637135148048401,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 321,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

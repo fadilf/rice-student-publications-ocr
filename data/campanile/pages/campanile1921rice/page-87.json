@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        237.5073008797654,
+        354.48,
+        1407.1387565982404,
+        973.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        660.4160727272728,
+        1153.2,
+        999.4453372434019,
+        1173.84
+      ],
+      "text": "MORRISON, GEORGE LYON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        738.6385900293255,
+        1181.28,
+        909.9088398826977,
+        1200.0
+      ],
+      "text": "El Paso, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        328.99448445747794,
+        1260.0,
+        508.0674791788857,
+        1278.72
+      ],
+      "text": "MOORE, RUTH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        330.94517067448675,
+        1286.16,
+        506.1167929618769,
+        1304.8799999999999
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1165.2536656891496,
+        1261.92,
+        1344.3266604105572,
+        1276.8000000000002
+      ],
+      "text": "NEMIR, ALMA"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1178.5183319648095,
+        1288.08,
+        1323.454317888563,
+        1306.8
+      ],
+      "text": "Waco, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        277.4963683284457,
+        1364.8799999999999,
+        626.0839953079179,
+        1381.9199999999998
+      ],
+      "text": "O'BRIEN, WILLIAM HENRY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        332.7007882697947,
+        1391.28,
+        488.9507542521993,
+        1410.0
+      ],
+      "text": "Dublin, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1056.6004434017595,
+        1366.8,
+        1374.7573653958946,
+        1383.84
+      ],
+      "text": "PAYNE, BRITTAIN FORD"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1157.645989442815,
+        1393.2,
+        1321.503631671554,
+        1411.92
+      ],
+      "text": "Dayton, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.55661466275663,
+        1595.52,
+        1405.1880703812317,
+        2070.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1477><x_0.8115><y_0.4055><class_Picture>\n\n<x_0.4287><y_0.4805>MORRISON, GEORGE LYON<x_0.6025><y_0.4891><class_Caption>\n\n<x_0.4688><y_0.4922>El Paso, Texas<x_0.5566><y_0.5><class_Caption>\n\n<x_0.2588><y_0.525>MOORE, RUTH<x_0.3506><y_0.5328><class_Caption>\n\n<x_0.2598><y_0.5359>Houston, Texas<x_0.3496><y_0.5437><class_Caption>\n\n<x_0.6875><y_0.5258>NEMIR, ALMA<x_0.7793><y_0.532><class_Caption>\n\n<x_0.6943><y_0.5367>Waco, Texas<x_0.7686><y_0.5445><class_Caption>\n\n<x_0.2324><y_0.5687>O'BRIEN, WILLIAM HENRY<x_0.4111><y_0.5758><class_Caption>\n\n<x_0.2607><y_0.5797>Dublin, Texas<x_0.3408><y_0.5875><class_Caption>\n\n<x_0.6318><y_0.5695>PAYNE, BRITTAIN FORD<x_0.7949><y_0.5766><class_Caption>\n\n<x_0.6836><y_0.5805>Dayton, Texas<x_0.7676><y_0.5883><class_Caption>\n\n<x_0.2109><y_0.6648><x_0.8105><y_0.8625><class_Picture>",
+  "elapsed_sec": 0.9686844050884247,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 87,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

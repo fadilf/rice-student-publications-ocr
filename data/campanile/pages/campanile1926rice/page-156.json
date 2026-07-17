@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        636.3503191011235,
+        142.56,
+        977.2613842696632,
+        174.48
+      ],
+      "text": "THE OWL BAND"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.46559101123597,
+        208.07999999999998,
+        1472.4405573033707,
+        780.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.7717213483146,
+        806.16,
+        1407.6908584269663,
+        836.16
+      ],
+      "text": "The newly uniformed band gets off on the right foot by appearing at the opening game"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        139.41588314606742,
+        984.48,
+        676.3313078651685,
+        1471.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        187.00301123595509,
+        1509.3600000000001,
+        619.1877483146068,
+        1588.08
+      ],
+      "text": "Eight thousand people see the band manuevers at the A. & M. game"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        986.817815730337,
+        997.44,
+        1476.3411415730338,
+        1666.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1045.9116674157303,
+        1696.8,
+        1438.3104449438201,
+        1771.9199999999998
+      ],
+      "text": "In the Texas stadium, the Rice musicians perform for the crowd"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        154.62816179775282,
+        1702.5600000000002,
+        670.6754606741572,
+        2158.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        196.55944269662922,
+        2186.1600000000003,
+        630.6944719101125,
+        2238.72
+      ],
+      "text": "Lee's gang broadcasts during the games"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        899.2496988764046,
+        1848.72,
+        1483.9472808988762,
+        2160.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        927.9189932584271,
+        2197.44,
+        1436.3601528089887,
+        2250.0
+      ],
+      "text": "The famous \"Medley\" officially announces the opening of the season"
+    }
+  ],
+  "raw_text": "<x_0.3984><y_0.0594>THE OWL BAND<x_0.5732><y_0.0727><class_Title>\n\n<x_0.1426><y_0.0867><x_0.8271><y_0.325><class_Picture>\n\n<x_0.1807><y_0.3359>The newly uniformed band gets off on the right foot by appearing at the opening game<x_0.7939><y_0.3484><class_Text>\n\n<x_0.1436><y_0.4102><x_0.4189><y_0.6133><class_Picture>\n\n<x_0.168><y_0.6289>Eight thousand people see the band manuevers at the A. & M. game<x_0.3896><y_0.6617><class_Caption>\n\n<x_0.5781><y_0.4156><x_0.8291><y_0.6945><class_Picture>\n\n<x_0.6084><y_0.707>In the Texas stadium, the Rice musicians perform for the crowd<x_0.8096><y_0.7383><class_Caption>\n\n<x_0.1514><y_0.7094><x_0.416><y_0.8992><class_Picture>\n\n<x_0.1729><y_0.9109>Lee's gang broadcasts during the games<x_0.3955><y_0.9328><class_Caption>\n\n<x_0.5332><y_0.7703><x_0.833><y_0.9><class_Picture>\n\n<x_0.5479><y_0.9156>The famous \"Medley\" officially announces the opening of the season<x_0.8086><y_0.9375><class_Caption>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 156,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        92.2737425191371,
+        292.56,
+        1275.6620236604035,
+        1295.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        532.4590619345859,
+        1344.48,
+        841.1351148225469,
+        1370.64
+      ],
+      "text": "THE S.M.U. MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        101.83450521920666,
+        1402.5600000000002,
+        1273.710847599165,
+        1514.8799999999999
+      ],
+      "text": "The first Conference defeat of the season came from the hands of the Mustangs. The matches were all close and for a while the Owl net men seemed to have the advantage, but the tide shifted and the match ended four to two."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        532.4590619345859,
+        1560.0,
+        856.3542881002087,
+        1586.16
+      ],
+      "text": "THE TEXAS MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        99.88332915796799,
+        1610.64,
+        1277.613199721642,
+        1723.1999999999998
+      ],
+      "text": "Texas University, boasting the strongest team in its history, and with several stars of national intercollegiate fame, was responsible for the only overwhelming defeat of the Owl season. The University succeeded in winning all six matches."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        465.72884064022264,
+        1768.0800000000002,
+        917.4260988169798,
+        1794.48
+      ],
+      "text": "THE CONFERENCE MEET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        103.78568128044537,
+        1820.64,
+        1279.3692581767573,
+        2049.36
+      ],
+      "text": "Rice made her best showing of the year in the Conference meet. Beckenbach and Appell went to the semi-finals in double before they were defeated by Ferguson and Dunlop of Texas in a hard-fonght three-set match. Captain-elect Morris Appell won the greatest honors for the Owl going to the singles finals with Berkley Bell, the Texas University ace. It was only after a hard, determined fight that Bell was able to dispose of his adversary."
+    }
+  ],
+  "raw_text": "<x_0.1152><y_0.1219><x_0.7217><y_0.5398><class_Picture>\n\n<x_0.3408><y_0.5602>THE S.M.U. MEET<x_0.499><y_0.5711><class_Section-header>\n\n<x_0.1201><y_0.5844>The first Conference defeat of the season came from the hands of the Mustangs. The matches were all close and for a while the Owl net men seemed to have the advantage, but the tide shifted and the match ended four to two.<x_0.7207><y_0.6312><class_Text>\n\n<x_0.3408><y_0.65>THE TEXAS MEET<x_0.5068><y_0.6609><class_Section-header>\n\n<x_0.1191><y_0.6711>Texas University, boasting the strongest team in its history, and with several stars of national intercollegiate fame, was responsible for the only overwhelming defeat of the Owl season. The University succeeded in winning all six matches.<x_0.7227><y_0.718><class_Text>\n\n<x_0.3066><y_0.7367>THE CONFERENCE MEET<x_0.5381><y_0.7477><class_Section-header>\n\n<x_0.1211><y_0.7586>Rice made her best showing of the year in the Conference meet. Beckenbach and Appell went to the semi-finals in double before they were defeated by Ferguson and Dunlop of Texas in a hard-fonght three-set match. Captain-elect Morris Appell won the greatest honors for the Owl going to the singles finals with Berkley Bell, the Texas University ace. It was only after a hard, determined fight that Bell was able to dispose of his adversary.<x_0.7236><y_0.8539><class_Text>",
+  "elapsed_sec": 2.289494812488556,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 257,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

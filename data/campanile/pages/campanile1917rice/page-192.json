@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        222.4153768421053,
+        213.84,
+        1371.5117709473684,
+        393.84
+      ],
+      "text": "GOOD CHER--"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        689.3516429473684,
+        440.64000000000004,
+        1457.367164631579,
+        487.44
+      ],
+      "text": "HEALTH and HAPPINESS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        824.5738879999999,
+        566.16,
+        1323.901052631579,
+        603.84
+      ],
+      "text": "Come as a Reward to all"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        958.04,
+        611.28,
+        1182.825030736842,
+        648.7199999999999
+      ],
+      "text": "who Drink"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        565.4466997894737,
+        729.36,
+        1575.4183309473685,
+        864.48
+      ],
+      "text": "# PEARL BEER <sup>®</sup>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        660.8632623157895,
+        939.36,
+        1478.245635368421,
+        1108.08
+      ],
+      "text": "It's a food tonic that drives away that languid,\ntired feeling. Gives new life, makes blood and\ntones up your appetite. It's better than a\nvacation."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        563.6905667368421,
+        1350.0,
+        1571.7109389473685,
+        1411.92
+      ],
+      "text": "\"WHO CAN BEAT IT?\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        776.9631696842105,
+        1458.72,
+        1358.2432101052632,
+        1488.7199999999998
+      ],
+      "text": "NO ONE HAS—NO ONE CAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        860.8673044210527,
+        1537.4399999999998,
+        1281.948985263158,
+        1574.88
+      ],
+      "text": "Put up in Brown Bottles"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        620.667328,
+        1616.16,
+        1518.246443789474,
+        1648.08
+      ],
+      "text": "HAVE A CASE SENT TO YOUR HOME TODAY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        868.4772143157895,
+        1695.1200000000001,
+        1272.3878164210528,
+        1734.48
+      ],
+      "text": "_\"For your health's sake\"_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        643.6921835789474,
+        1989.36,
+        1106.7259317894736,
+        2011.92
+      ],
+      "text": "BREWED AND BOTTLED BY THE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        176.7559174736842,
+        2075.52,
+        1573.4670720000004,
+        2152.56
+      ],
+      "text": "SAN ANTONIO BREWING ASSYN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        514.1285894736843,
+        2206.8,
+        1234.3382669473685,
+        2261.28
+      ],
+      "text": "SAN ANTONIO, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.0891>GOOD CHER--<x_0.7744><y_0.1641><class_Caption>\n\n<x_0.4248><y_0.1836>HEALTH and HAPPINESS<x_0.8184><y_0.2031><class_Caption>\n\n<x_0.4941><y_0.2359>Come as a Reward to all<x_0.75><y_0.2516><class_Caption>\n\n<x_0.5625><y_0.2547>who Drink<x_0.6777><y_0.2703><class_Caption>\n\n<x_0.3613><y_0.3039># PEARL BEER <sup>®</sup><x_0.8789><y_0.3602><class_Title>\n\n<x_0.4102><y_0.3914>It's a food tonic that drives away that languid,\ntired feeling. Gives new life, makes blood and\ntones up your appetite. It's better than a\nvacation.<x_0.8291><y_0.4617><class_Text>\n\n<x_0.3604><y_0.5625>\"WHO CAN BEAT IT?\"<x_0.877><y_0.5883><class_Section-header>\n\n<x_0.4697><y_0.6078>NO ONE HAS—NO ONE CAN<x_0.7676><y_0.6203><class_Text>\n\n<x_0.5127><y_0.6406>Put up in Brown Bottles<x_0.7285><y_0.6562><class_Text>\n\n<x_0.3896><y_0.6734>HAVE A CASE SENT TO YOUR HOME TODAY<x_0.8496><y_0.6867><class_Text>\n\n<x_0.5166><y_0.7063>_\"For your health's sake\"_<x_0.7236><y_0.7227><class_Text>\n\n<x_0.4014><y_0.8289>BREWED AND BOTTLED BY THE<x_0.6387><y_0.8383><class_Text>\n\n<x_0.1621><y_0.8648>SAN ANTONIO BREWING ASSYN<x_0.8779><y_0.8969><class_Text>\n\n<x_0.335><y_0.9195>SAN ANTONIO, TEXAS<x_0.7041><y_0.9422><class_Text>",
+  "elapsed_sec": 3.336354583501816,
+  "image_size": [
+    1671,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 192,
+  "render_size": [
+    1671,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

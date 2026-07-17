@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        444.2113000710733,
+        129.36,
+        939.3679101634684,
+        178.08
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.26597185501062,
+        485.52000000000004,
+        1259.3962666666666,
+        881.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        528.0700406538735,
+        1064.8799999999999,
+        836.5921978678039,
+        1098.72
+      ],
+      "text": "Perfect Poise"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        257.5768471926084,
+        1143.8400000000001,
+        1198.3549043354656,
+        1766.16
+      ],
+      "text": "Now I lay me down to sleep, says Ike Sigler as usual<br> This picture was made with a Graflex 24 hour exposure(advt) You can see that he has retained his remarkable composite The camera is not responsible for this illusion His immobility is equalled only by his inertia Monsieur Sigler is no amateur at this indoor sport He holds the record (world's) for staying in a state of coma Id est the domain of Miriam Ferguson He has worn out three mattresses of the finest quality A special one reinforced has been made for him Like its owner it is rapidly becoming dissolute"
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.0539># Campanie<x_0.5586><y_0.0742><class_Title>\n\n<x_0.1309><y_0.2023><x_0.7227><y_0.3672><class_Picture>\n\n<x_0.3477><y_0.4437>Perfect Poise<x_0.5059><y_0.4578><class_Section-header>\n\n<x_0.209><y_0.4766>Now I lay me down to sleep, says Ike Sigler as usual<br> This picture was made with a Graflex 24 hour exposure(advt) You can see that he has retained his remarkable composite The camera is not responsible for this illusion His immobility is equalled only by his inertia Monsieur Sigler is no amateur at this indoor sport He holds the record (world's) for staying in a state of coma Id est the domain of Miriam Ferguson He has worn out three mattresses of the finest quality A special one reinforced has been made for him Like its owner it is rapidly becoming dissolute<x_0.6914><y_0.7359><class_Text>",
+  "elapsed_sec": 4.21553447842598,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.74",
+  "page": 299,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

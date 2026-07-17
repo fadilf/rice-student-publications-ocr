@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 156,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1656,
+        2400
+      ],
+      "text": "Y M C A\n\nR. K. MADDREY\nPres.\n\nE. F. CARTER\nVice Pres.\n\nH. R. McKEAN\nSec.\n\nR. T. ROWE\nTreas.\n\nD. K. CASON\n\nF. D. HARGIS\n\nR. B. UPSHAW\n\nA. B. CAIN\n\nW. L. COLEMAN\n\nTHE CABINET\n"
+    }
+  ],
+  "raw_text": "Y M C A\n\nR. K. MADDREY\nPres.\n\nE. F. CARTER\nVice Pres.\n\nH. R. McKEAN\nSec.\n\nR. T. ROWE\nTreas.\n\nD. K. CASON\n\nF. D. HARGIS\n\nR. B. UPSHAW\n\nA. B. CAIN\n\nW. L. COLEMAN\n\nTHE CABINET\n",
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.73",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

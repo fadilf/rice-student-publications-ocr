@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        724.2042523943662,
+        153.18599999999998,
+        1216.0803087323945,
+        206.184
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        635.8633126760564,
+        654.126,
+        1214.1128045070425,
+        693.8140000000001
+      ],
+      "text": "Sophomore class officers"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        770.2438512676056,
+        771.2539999999999,
+        1079.7322659154927,
+        801.504
+      ],
+      "text": "THE FIRST TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        491.64525295774644,
+        828.124,
+        1354.395855774648,
+        1049.312
+      ],
+      "text": "Jesse Albert Madden of El Campo, Texas....President<br> Susie Fondren of Houston, Texas....Vice President<br> ED Duggan of Belton, Texas Secretary<br> Robert Hoppe of Abilene, Texas Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        745.2565476056337,
+        1124.816,
+        1095.0787988732395,
+        1157.002
+      ],
+      "text": "THE SECOND TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        489.87449915492954,
+        1181.686,
+        1350.6575977464788,
+        1404.81
+      ],
+      "text": "Jesse Madden of El Campe, Texas....President Madge Barrick of Houston, Texas....Veice President John Sutton of Tulsa, Oklahoma Secretary Paul Daugherty of Dallas, Texas Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        741.5182895774648,
+        1480.314,
+        1066.1564867605632,
+        1510.5639999999999
+      ],
+      "text": "THE THIRD TERM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        487.9069949295774,
+        1537.184,
+        1348.6900935211268,
+        1758.372
+      ],
+      "text": "John Stton of Tulsa. Oklahoma....President Florence Eversberg of Breham, Texas....Vice president Robert ABles of Texarkana, Texas Secretary Brian Holden of Mexico City, Mexico...Treasurer"
+    }
+  ],
+  "raw_text": "<x_0.4414><y_0.0633># Campanie<x_0.6914><y_0.0852><class_Title>\n\n<x_0.3965><y_0.2703>Sophomore class officers<x_0.6904><y_0.2867><class_Section-header>\n\n<x_0.4648><y_0.3187>THE FIRST TERM<x_0.6221><y_0.3312><class_Section-header>\n\n<x_0.3232><y_0.3422>Jesse Albert Madden of El Campo, Texas....President<br> Susie Fondren of Houston, Texas....Vice President<br> ED Duggan of Belton, Texas Secretary<br> Robert Hoppe of Abilene, Texas Treasurer<x_0.7617><y_0.4336><class_Text>\n\n<x_0.4521><y_0.4648>THE SECOND TERM<x_0.6299><y_0.4781><class_Section-header>\n\n<x_0.3223><y_0.4883>Jesse Madden of El Campe, Texas....President Madge Barrick of Houston, Texas....Veice President John Sutton of Tulsa, Oklahoma Secretary Paul Daugherty of Dallas, Texas Treasurer<x_0.7598><y_0.5805><class_Text>\n\n<x_0.4502><y_0.6117>THE THIRD TERM<x_0.6152><y_0.6242><class_Section-header>\n\n<x_0.3213><y_0.6352>John Stton of Tulsa. Oklahoma....President Florence Eversberg of Breham, Texas....Vice president Robert ABles of Texarkana, Texas Secretary Brian Holden of Mexico City, Mexico...Treasurer<x_0.7588><y_0.7266><class_Text>",
+  "elapsed_sec": 4.798859357833862,
+  "image_size": [
+    1679,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.73",
+  "page": 102,
+  "render_size": [
+    1679,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.73",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

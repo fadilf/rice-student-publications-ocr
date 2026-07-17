@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        506.128948787062,
+        103.19999999999999,
+        1554.0385552560647,
+        131.28
+      ],
+      "text": "_THE SATURDAY EVENING BOAST_ 1301"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        56.41164420485175,
+        213.84,
+        1555.9896064690026,
+        315.12
+      ],
+      "text": "# FORGING ADDS RENGTH"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        125.08864690026954,
+        453.84,
+        568.9527978436658,
+        525.12
+      ],
+      "text": "Cast IRON!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        85.09209703504044,
+        570.0,
+        612.8514501347709,
+        628.0799999999999
+      ],
+      "text": "What a tragic Phrase!"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        29.68224258760108,
+        703.1999999999999,
+        656.5549973045821,
+        928.0799999999999
+      ],
+      "text": "The ounce of power where performance counts is needed--in fact there must be power to spare."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        27.92629649595687,
+        986.16,
+        500.275795148248,
+        1314.48
+      ],
+      "text": "There's a reason when 4 out of 5 choose Fittingham Forge Products for their family's sake. All the wives of great men endorse it."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        41.193444743935316,
+        2064.48,
+        1521.6511051212935,
+        2201.28
+      ],
+      "text": "**Fittingham Forge Products**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        321.36439892183284,
+        2218.08,
+        1239.724204851752,
+        2281.92
+      ],
+      "text": "\"WHERE QUALITY DISCOUNTS\""
+    }
+  ],
+  "raw_text": "<x_0.3135><y_0.043>_THE SATURDAY EVENING BOAST_ 1301<x_0.8506><y_0.0547><class_Page-header>\n\n<x_0.083><y_0.0891># FORGING ADDS RENGTH<x_0.8516><y_0.1313><class_Title>\n\n<x_0.1182><y_0.1891>Cast IRON!<x_0.3457><y_0.2188><class_Section-header>\n\n<x_0.0977><y_0.2375>What a tragic Phrase!<x_0.3682><y_0.2617><class_Text>\n\n<x_0.0693><y_0.293>The ounce of power where performance counts is needed--in fact there must be power to spare.<x_0.3906><y_0.3867><class_Text>\n\n<x_0.0684><y_0.4109>There's a reason when 4 out of 5 choose Fittingham Forge Products for their family's sake. All the wives of great men endorse it.<x_0.3105><y_0.5477><class_Text>\n\n<x_0.0752><y_0.8602>**Fittingham Forge Products**<x_0.834><y_0.9172><class_Caption>\n\n<x_0.2188><y_0.9242>\"WHERE QUALITY DISCOUNTS\"<x_0.6895><y_0.9508><class_Caption>",
+  "elapsed_sec": 3.375766485929489,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 315,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

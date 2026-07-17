@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        303.18160233236154,
+        410.64,
+        1480.1438413994167,
+        1243.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        642.1311253644313,
+        1271.28,
+        1137.2938635568512,
+        1288.08
+      ],
+      "text": "TOUCHDOWN, RICE! ARKANSAS GAME"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        638.2306705539357,
+        1368.72,
+        1142.94952303207,
+        1402.5600000000002
+      ],
+      "text": "THE ARKANSAS GME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.23137492711373,
+        1434.48,
+        1472.5379545189505,
+        1567.44
+      ],
+      "text": "A grey out doors did not lessen the old time enthusiasm of the football game at three in the afternoon. A regular Thanksgiving crowd with good lungs, a band up to form and a trained \"corps\" for field stunts between halves, helped count up against the Arkansas visitors. A 40 to 7 score tells the whole tale."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        664.9487860058309,
+        1627.44,
+        1110.5757481049563,
+        1661.2800000000002
+      ],
+      "text": "THE DINNER-IN-HALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        299.2811475218659,
+        1693.2,
+        1470.5877271137028,
+        2085.12
+      ],
+      "text": "A fitting climax to the Reunion was the dinner-in-hall given by the Board of Trustees. The guests, according to the formal plan, included the faculty, the graduates, the seniors, and the former students who had seen war service in some branch exclusive of the S. A. T. C. The company assembled in the commons before seven forty-five and there was time for another unannounced hour of college fellowship. The doors of the banquet hall were opened some minutes later to admit a crowd that well filled the room. The decorations carried a distinctly Rice-military scheme. A combination program and menu done in blue and grey with a space for autographs was a feature of each cover. The dinner itself was an elaborate Thanksgiving feast. Any formal trend was broken by \"les friandes.\" Even Dr. Lovett's immaculate evening dress was set off with a red, white and blue sunbonnet."
+    }
+  ],
+  "raw_text": "<x_0.2432><y_0.1711><x_0.8467><y_0.518><class_Picture>\n\n<x_0.417><y_0.5297>TOUCHDOWN, RICE! ARKANSAS GAME<x_0.6709><y_0.5367><class_Caption>\n\n<x_0.415><y_0.5703>THE ARKANSAS GME<x_0.6738><y_0.5844><class_Section-header>\n\n<x_0.2422><y_0.5977>A grey out doors did not lessen the old time enthusiasm of the football game at three in the afternoon. A regular Thanksgiving crowd with good lungs, a band up to form and a trained \"corps\" for field stunts between halves, helped count up against the Arkansas visitors. A 40 to 7 score tells the whole tale.<x_0.8428><y_0.6531><class_Text>\n\n<x_0.4287><y_0.6781>THE DINNER-IN-HALL<x_0.6572><y_0.6922><class_Section-header>\n\n<x_0.2412><y_0.7055>A fitting climax to the Reunion was the dinner-in-hall given by the Board of Trustees. The guests, according to the formal plan, included the faculty, the graduates, the seniors, and the former students who had seen war service in some branch exclusive of the S. A. T. C. The company assembled in the commons before seven forty-five and there was time for another unannounced hour of college fellowship. The doors of the banquet hall were opened some minutes later to admit a crowd that well filled the room. The decorations carried a distinctly Rice-military scheme. A combination program and menu done in blue and grey with a space for autographs was a feature of each cover. The dinner itself was an elaborate Thanksgiving feast. Any formal trend was broken by \"les friandes.\" Even Dr. Lovett's immaculate evening dress was set off with a red, white and blue sunbonnet.<x_0.8418><y_0.8688><class_Text>",
+  "elapsed_sec": 1.5419115126132965,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 126,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

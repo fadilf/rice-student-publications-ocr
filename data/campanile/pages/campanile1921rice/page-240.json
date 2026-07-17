@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        238.27085859872616,
+        883.1999999999999,
+        274.3489222929936,
+        1567.44
+      ],
+      "text": "THE FRESHMAN BACKFIELD"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        310.62200254777076,
+        337.44,
+        1375.217406369427,
+        2111.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1405.6399898089173,
+        427.44,
+        1424.7516127388535,
+        2047.4399999999998
+      ],
+      "text": "Bashara, Ransom, McCaine, Pitzer, Tadlock, Chambers, Swartz, Lowman, Carson, Campbell, Welldon, Oakes."
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.368>THE FRESHMAN BACKFIELD<x_0.2158><y_0.6531><class_Caption>\n\n<x_0.2344><y_0.1406><x_0.7803><y_0.8797><class_Picture>\n\n<x_0.7959><y_0.1781>Bashara, Ransom, McCaine, Pitzer, Tadlock, Chambers, Swartz, Lowman, Carson, Campbell, Welldon, Oakes.<x_0.8057><y_0.8531><class_Caption>",
+  "elapsed_sec": 2.09482678771019,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 240,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

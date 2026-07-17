@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        111.9741204210526,
+        140.64,
+        866.5259553684209,
+        200.64
+      ],
+      "text": "_Tailors for College Men_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        260.6600522105263,
+        247.44,
+        1398.2440185263158,
+        361.91999999999996
+      ],
+      "text": "Barringer-Norton Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        449.34679242105267,
+        390.0,
+        1207.6060193684211,
+        459.35999999999996
+      ],
+      "text": "**Tailors and Shirtmakers**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        451.1029254736843,
+        504.48,
+        1287.6076362105264,
+        538.08
+      ],
+      "text": "410 MAIN STREET"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        110.02286147368423,
+        607.4399999999999,
+        1550.6373423157893,
+        725.52
+      ],
+      "text": "We cover the tailoring field thoroughly -- from the cheapest that's good to the finest that's made."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        230.2204126315789,
+        892.5600000000001,
+        1407.8051873684212,
+        1149.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        92.85178273684211,
+        1306.8,
+        1146.7267402105263,
+        1488.7199999999998
+      ],
+      "text": "THE Owl Supply"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1181.0688976842105,
+        1304.8799999999999,
+        1567.8084210526315,
+        1419.3600000000001
+      ],
+      "text": "Ask for what you want. If we haven't it, we will get it. We aim to"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1182.825030736842,
+        1436.16,
+        1569.75968,
+        1492.56
+      ],
+      "text": "Supply The Owls"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.14762442105263,
+        1670.64,
+        1419.1224892631578,
+        2253.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        666.5219132631579,
+        2274.48,
+        999.9920673684211,
+        2287.44
+      ],
+      "text": "A CASE FOR THE HALL COMMITTEE"
+    }
+  ],
+  "raw_text": "<x_0.1289><y_0.0586>_Tailors for College Men_<x_0.5156><y_0.0836><class_Text>\n\n<x_0.2051><y_0.1031>Barringer-Norton Co.<x_0.7881><y_0.1508><class_Section-header>\n\n<x_0.3018><y_0.1625>**Tailors and Shirtmakers**<x_0.6904><y_0.1914><class_Text>\n\n<x_0.3027><y_0.2102>410 MAIN STREET<x_0.7314><y_0.2242><class_Text>\n\n<x_0.1279><y_0.2531>We cover the tailoring field thoroughly -- from the cheapest that's good to the finest that's made.<x_0.8662><y_0.3023><class_Text>\n\n<x_0.1895><y_0.3719><x_0.793><y_0.4789><class_Picture>\n\n<x_0.1191><y_0.5445>THE Owl Supply<x_0.6592><y_0.6203><class_Caption>\n\n<x_0.6768><y_0.5437>Ask for what you want. If we haven't it, we will get it. We aim to<x_0.875><y_0.5914><class_Text>\n\n<x_0.6777><y_0.5984>Supply The Owls<x_0.876><y_0.6219><class_Text>\n\n<x_0.1992><y_0.6961><x_0.7988><y_0.9391><class_Picture>\n\n<x_0.4131><y_0.9477>A CASE FOR THE HALL COMMITTEE<x_0.584><y_0.9531><class_Page-footer>",
+  "elapsed_sec": 10.40293139219284,
+  "image_size": [
+    1671,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 222,
+  "render_size": [
+    1671,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

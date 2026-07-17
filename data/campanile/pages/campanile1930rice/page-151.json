@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        102.86102068965515,
+        296.15999999999997,
+        1408.0108137931034,
+        1995.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        100.910124137931,
+        2021.28,
+        1404.1090206896552,
+        2047.4399999999998
+      ],
+      "text": "Inside the works: Redbugs get a break; Literati at ease- Anne seems undecided; Buster: Liz just slays Malcolm."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        99.15431724137932,
+        2083.2,
+        1406.0599172413795,
+        2158.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0996><y_0.1234><x_0.7686><y_0.8313><class_Picture>\n\n<x_0.0986><y_0.8422>Inside the works: Redbugs get a break; Literati at ease- Anne seems undecided; Buster: Liz just slays Malcolm.<x_0.7666><y_0.8531><class_Caption>\n\n<x_0.0977><y_0.868><x_0.7676><y_0.8992><class_Picture>",
+  "elapsed_sec": 0.8399570882320404,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 151,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

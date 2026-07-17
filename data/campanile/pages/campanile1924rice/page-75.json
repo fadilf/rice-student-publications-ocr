@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        215.343749109052,
+        292.56,
+        876.3490691375623,
+        494.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        946.975965787598,
+        277.44,
+        1404.2948766928012,
+        905.5200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.2947683535281,
+        892.5600000000001,
+        668.7606215253029,
+        1520.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        948.9269850320742,
+        1481.28,
+        1406.0507940128296,
+        2088.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        340.98938845331435,
+        616.8000000000001,
+        727.8765046329294,
+        680.6400000000001
+      ],
+      "text": "# DEWITT ARTHUR SANDERS \nHouston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        215.343749109052,
+        701.2800000000001,
+        825.0372630078404,
+        729.36
+      ],
+      "text": "Candidate for B.A. degree; Architectural Society."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        845.913168923735,
+        1136.16,
+        1335.6189992872419,
+        1201.92
+      ],
+      "text": "# MARGARET CHARLOTTE SCHALER \nHouston, TX"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        771.5793357091948,
+        1222.56,
+        1408.0018132573057,
+        1276.8000000000002
+      ],
+      "text": "Candidate for B. A. degree; Hohenthal Scholar '22-\n'23; Honors in Chemistry."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        392.496296507484,
+        1730.6399999999999,
+        676.3695965787598,
+        1777.44
+      ],
+      "text": "**ALICE GRAY SEARS** \nHouston,"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        217.2947683535281,
+        1814.8799999999999,
+        853.5221439771915,
+        1845.1200000000001
+      ],
+      "text": "Candidate for B.a. degree; E.B.L.S.; Cranmer Club."
+    }
+  ],
+  "raw_text": "<x_0.1885><y_0.1219><x_0.5273><y_0.2062><class_Picture>\n\n<x_0.5635><y_0.1156><x_0.7979><y_0.3773><class_Picture>\n\n<x_0.1895><y_0.3719><x_0.4209><y_0.6336><class_Picture>\n\n<x_0.5645><y_0.6172><x_0.7988><y_0.8703><class_Picture>\n\n<x_0.2529><y_0.257># DEWITT ARTHUR SANDERS \nHouston, Texas<x_0.4512><y_0.2836><class_Caption>\n\n<x_0.1885><y_0.2922>Candidate for B.A. degree; Architectural Society.<x_0.501><y_0.3039><class_Caption>\n\n<x_0.5117><y_0.4734># MARGARET CHARLOTTE SCHALER \nHouston, TX<x_0.7627><y_0.5008><class_Caption>\n\n<x_0.4736><y_0.5094>Candidate for B. A. degree; Hohenthal Scholar '22-\n'23; Honors in Chemistry.<x_0.7998><y_0.532><class_Caption>\n\n<x_0.2793><y_0.7211>**ALICE GRAY SEARS** \nHouston,<x_0.4248><y_0.7406><class_Caption>\n\n<x_0.1895><y_0.7562>Candidate for B.a. degree; E.B.L.S.; Cranmer Club.<x_0.5156><y_0.7688><class_Caption>",
+  "elapsed_sec": 1.3997585773468018,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 75,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

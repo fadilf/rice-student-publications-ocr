@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.646843697479,
+        283.2,
+        1370.3092033613445,
+        791.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.99303529411765,
+        870.0,
+        682.7031529411765,
+        930.0
+      ],
+      "text": "Laurence Wood Jackson Brownwood, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        421.7054521008404,
+        991.92,
+        617.9413915966386,
+        1051.92
+      ],
+      "text": "Molly Jackson Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        393.2258823529412,
+        1117.44,
+        646.4209613445378,
+        1177.44
+      ],
+      "text": "RoSA LENORE JANES Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        404.5396840336134,
+        1239.36,
+        633.1565042016807,
+        1299.36
+      ],
+      "text": "Esther F. Jensen Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.81570420168066,
+        1363.1999999999998,
+        659.8804840336135,
+        1423.1999999999998
+      ],
+      "text": "Hariet Marie JoeKel Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        349.33613445378154,
+        1486.8000000000002,
+        690.3107092436975,
+        1546.8
+      ],
+      "text": "Clarence Alfred Johnson El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        938.0439529411763,
+        868.08,
+        1134.0848268907564,
+        928.0799999999999
+      ],
+      "text": "Thelma Jones Palestine, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        909.3693176470589,
+        990.0,
+        1158.8581512605042,
+        1050.0
+      ],
+      "text": "Gertrude Kellogg Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        875.0377815126051,
+        1115.52,
+        1193.189687394958,
+        1175.52
+      ],
+      "text": "James Madison Kendall Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        829.3924436974789,
+        1237.4399999999998,
+        1237.0794352941175,
+        1301.28
+      ],
+      "text": "Kathryn Elizabeth Kincannon Bruceville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        905.6630722689075,
+        1361.2800000000002,
+        1157.102561344538,
+        1421.28
+      ],
+      "text": "Julia Martha Kirk Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        899.8111058823529,
+        1485.1200000000001,
+        1164.710117647059,
+        1545.1200000000001
+      ],
+      "text": "Edward Arnim Lane Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        204.5974991596639,
+        1604.8799999999999,
+        1362.7016470588235,
+        2124.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.118><x_0.7734><y_0.3297><class_Picture>\n\n<x_0.2529><y_0.3625>Laurence Wood Jackson Brownwood, Texas<x_0.4209><y_0.3875><class_Caption>\n\n<x_0.2871><y_0.4133>Molly Jackson Houston, Texas<x_0.3877><y_0.4383><class_Caption>\n\n<x_0.2725><y_0.4656>RoSA LENORE JANES Houston, Texas<x_0.4023><y_0.4906><class_Caption>\n\n<x_0.2783><y_0.5164>Esther F. Jensen Houston, Texas<x_0.3955><y_0.5414><class_Caption>\n\n<x_0.2646><y_0.568>Hariet Marie JoeKel Houston, Texas<x_0.4092><y_0.593><class_Caption>\n\n<x_0.25><y_0.6195>Clarence Alfred Johnson El Campo, Texas<x_0.4248><y_0.6445><class_Caption>\n\n<x_0.5518><y_0.3617>Thelma Jones Palestine, Texas<x_0.6523><y_0.3867><class_Caption>\n\n<x_0.5371><y_0.4125>Gertrude Kellogg Houston, Texas<x_0.665><y_0.4375><class_Caption>\n\n<x_0.5195><y_0.4648>James Madison Kendall Dallas, Texas<x_0.6826><y_0.4898><class_Caption>\n\n<x_0.4961><y_0.5156>Kathryn Elizabeth Kincannon Bruceville, Texas<x_0.7051><y_0.5422><class_Caption>\n\n<x_0.5352><y_0.5672>Julia Martha Kirk Houston, Texas<x_0.6641><y_0.5922><class_Caption>\n\n<x_0.5322><y_0.6188>Edward Arnim Lane Houston, Texas<x_0.668><y_0.6438><class_Caption>\n\n<x_0.1758><y_0.6687><x_0.7695><y_0.8852><class_Picture>",
+  "elapsed_sec": 1.1682294309139252,
+  "image_size": [
+    1674,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 83,
+  "render_size": [
+    1674,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

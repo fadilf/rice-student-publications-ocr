@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        203.98269646719538,
+        1970.64,
+        779.2532902667627,
+        2167.44
+      ],
+      "text": "Miss\nMajorie North"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.8211>Miss\nMajorie North<x_0.4824><y_0.9031><class_Caption>",
+  "elapsed_sec": 0.6903537809848785,
+  "image_size": [
+    1626,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 188,
+  "render_size": [
+    1626,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

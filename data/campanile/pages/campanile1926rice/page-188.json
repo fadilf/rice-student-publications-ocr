@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        287.83311460674156,
+        86.16,
+        1396.379164044944,
+        157.44000000000003
+      ],
+      "text": "The 1926 Campeile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.35884943820224,
+        210.0,
+        1421.1478741573032,
+        729.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        699.3447550561798,
+        751.9200000000001,
+        977.2613842696632,
+        770.64
+      ],
+      "text": "\"THE MARRIAGE GOWN\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.8521258426966,
+        845.52,
+        817.3374292134831,
+        1395.1200000000001
+      ],
+      "text": "The spring production, was given at Autry House on April 22 and 23. The customary bill of three one- act plays included two comedies and a tragedy. In Such a Charming Young Man, by Zoe Atkins, leading roles were taken by Frank Good- rich, Marjorie Lockman, and Ger- trude Kellog. The rest of the cast included Mary Margaret Brown, J. B. Earthman, Bert Hitson, Donald McRoberts, Edwin Wolf, and Molly Tidden. The play was directed by Agnes Tidden."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        857.3184179775283,
+        847.44,
+        1426.8037213483146,
+        1113.84
+      ],
+      "text": "The tragedy, Judith K. Sollenberger’s _The Marriage Gown_, direct- ed by Philip Gove and Patterson Lillard, was fortunate in a well cho- sen cast made up of Florence Brown, Martha Scott, Fred Shelton, and Beatrice Harrison."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        855.3681258426968,
+        1121.28,
+        1424.8534292134832,
+        1396.8
+      ],
+      "text": "Mrs. M. Gordon Jones for the first time directed a Dramatic Club production when she had under her direction Maxine Jeanes, Chauncey Stewart, and Celeste Jones in Sup- pressed Desires, by George C. Cook and Susan Glaspell."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        255.45826516853933,
+        1453.2,
+        1419.1975820224718,
+        1987.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        705.000602247191,
+        2004.48,
+        975.5061213483147,
+        2023.1999999999998
+      ],
+      "text": "\"SUPPRESSED DESIRES\""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.0359>The 1926 Campeile<x_0.7881><y_0.0656><class_Title>\n\n<x_0.2051><y_0.0875><x_0.8008><y_0.3039><class_Picture>\n\n<x_0.4307><y_0.3133>\"THE MARRIAGE GOWN\"<x_0.5732><y_0.3211><class_Caption>\n\n<x_0.1992><y_0.3523>The spring production, was given at Autry House on April 22 and 23. The customary bill of three one- act plays included two comedies and a tragedy. In Such a Charming Young Man, by Zoe Atkins, leading roles were taken by Frank Good- rich, Marjorie Lockman, and Ger- trude Kellog. The rest of the cast included Mary Margaret Brown, J. B. Earthman, Bert Hitson, Donald McRoberts, Edwin Wolf, and Molly Tidden. The play was directed by Agnes Tidden.<x_0.4912><y_0.5813><class_Text>\n\n<x_0.5117><y_0.3531>The tragedy, Judith K. Sollenberger’s _The Marriage Gown_, direct- ed by Philip Gove and Patterson Lillard, was fortunate in a well cho- sen cast made up of Florence Brown, Martha Scott, Fred Shelton, and Beatrice Harrison.<x_0.8037><y_0.4641><class_Text>\n\n<x_0.5107><y_0.4672>Mrs. M. Gordon Jones for the first time directed a Dramatic Club production when she had under her direction Maxine Jeanes, Chauncey Stewart, and Celeste Jones in Sup- pressed Desires, by George C. Cook and Susan Glaspell.<x_0.8027><y_0.582><class_Text>\n\n<x_0.2031><y_0.6055><x_0.7998><y_0.8281><class_Picture>\n\n<x_0.4336><y_0.8352>\"SUPPRESSED DESIRES\"<x_0.5723><y_0.843><class_Caption>",
+  "elapsed_sec": 1.7982785403728485,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 188,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

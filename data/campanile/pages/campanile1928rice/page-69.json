@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        199.96285714285713,
+        264.48,
+        1413.5910857142858,
+        1205.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        247.7588571428571,
+        1239.36,
+        581.1603428571428,
+        1346.1599999999999
+      ],
+      "text": "HENRY BARNES WOODS<br> _Pembroke, Maine_<br> Candidate for B.A. Degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        617.2512,
+        1241.28,
+        979.3302857142857,
+        1400.64
+      ],
+      "text": "MARGARET RUTH WOODWARD<br> _Houston_<br> Candidatefor B.A. Degree;<br> Y.W.C.A.'26-'28; Tennis Club<br> '26-'18."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1011.7145142857142,
+        1243.2,
+        1375.5493714285712,
+        1447.4399999999998
+      ],
+      "text": "WILL ELLIIS WORLEY<br> _Hauston_<br> Candidate for B.S. in M.E.; Engineering Society '25-'28, President, Spring '28; Student A.S.M.E. '26-’28, Chairman '27-'28."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        407.72914285714285,
+        1704.48,
+        716.3547428571429,
+        1766.16
+      ],
+      "text": "ARTHUR G. WRIGHT, Jr.<br> _Dallas_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        381.0023999999999,
+        1775.52,
+        744.8372571428572,
+        1927.44
+      ],
+      "text": "Candidate for B.A. Degree; Economics Club '27-’28, Presi- dent '28; Chairman Senior In- vitation Committee; Co-op Manager '28."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        889.7859428571428,
+        1706.1599999999999,
+        1224.9432000000002,
+        1811.2800000000002
+      ],
+      "text": "JOHN HARRIS WRIGHT<br> _Huston_<br>Candidate for B. A. Degree."
+    }
+  ],
+  "raw_text": "<x_0.165><y_0.1102><x_0.7871><y_0.5023><class_Picture>\n\n<x_0.1895><y_0.5164>HENRY BARNES WOODS<br> _Pembroke, Maine_<br> Candidate for B.A. Degree.<x_0.3604><y_0.5609><class_Caption>\n\n<x_0.3789><y_0.5172>MARGARET RUTH WOODWARD<br> _Houston_<br> Candidatefor B.A. Degree;<br> Y.W.C.A.'26-'28; Tennis Club<br> '26-'18.<x_0.5645><y_0.5836><class_Caption>\n\n<x_0.5811><y_0.518>WILL ELLIIS WORLEY<br> _Hauston_<br> Candidate for B.S. in M.E.; Engineering Society '25-'28, President, Spring '28; Student A.S.M.E. '26-’28, Chairman '27-'28.<x_0.7676><y_0.6031><class_Caption>\n\n<x_0.2715><y_0.7102>ARTHUR G. WRIGHT, Jr.<br> _Dallas_<x_0.4297><y_0.7359><class_Caption>\n\n<x_0.2578><y_0.7398>Candidate for B.A. Degree; Economics Club '27-’28, Presi- dent '28; Chairman Senior In- vitation Committee; Co-op Manager '28.<x_0.4443><y_0.8031><class_Caption>\n\n<x_0.5186><y_0.7109>JOHN HARRIS WRIGHT<br> _Huston_<br>Candidate for B. A. Degree.<x_0.6904><y_0.7547><class_Caption>",
+  "elapsed_sec": 2.1706854701042175,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 69,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

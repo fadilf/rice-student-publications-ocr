@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.87793819241983,
+        371.28000000000003,
+        815.5063416909622,
+        2109.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1051.6788804664723,
+        571.9200000000001,
+        1291.5568513119533,
+        592.5600000000001
+      ],
+      "text": "ALFRED LEWIN CARR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1051.6788804664723,
+        598.08,
+        1184.879412244898,
+        618.7199999999999
+      ],
+      "text": "Marlin, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        895.4656653061227,
+        794.88,
+        1171.617865889213,
+        813.84
+      ],
+      "text": "CLARENCE LEON CARSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        952.6073282798835,
+        821.28,
+        1118.1816349854228,
+        840.0
+      ],
+      "text": "Texarkana, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1028.666197084548,
+        1035.1200000000001,
+        1367.810742857143,
+        1055.52
+      ],
+      "text": "MARGARET BEATRICE COGHLAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1110.5757481049563,
+        1061.28,
+        1257.2328489795918,
+        1081.9199999999998
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        895.4656653061227,
+        1260.0,
+        1196.3857539358603,
+        1278.72
+      ],
+      "text": "DICK KENDALL CASDN, JR."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        952.6073282798835,
+        1286.16,
+        1135.3436361516035,
+        1304.8799999999999
+      ],
+      "text": "Nacogdoches, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1049.7286530612246,
+        1479.36,
+        1321.9803988338192,
+        1501.92
+      ],
+      "text": "JESSE IONS CORNELISON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1104.9200886297378,
+        1507.44,
+        1287.6563965014577,
+        1528.0800000000002
+      ],
+      "text": "San Angelo, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1547><x_0.5059><y_0.8789><class_Picture>\n\n<x_0.627><y_0.2383>ALFRED LEWIN CARR<x_0.75><y_0.2469><class_Section-header>\n\n<x_0.627><y_0.2492>Marlin, Texas<x_0.6953><y_0.2578><class_Text>\n\n<x_0.5469><y_0.3312>CLARENCE LEON CARSON<x_0.6885><y_0.3391><class_Section-header>\n\n<x_0.5762><y_0.3422>Texarkana, Texas<x_0.6611><y_0.35><class_Text>\n\n<x_0.6152><y_0.4313>MARGARET BEATRICE COGHLAN<x_0.7891><y_0.4398><class_Section-header>\n\n<x_0.6572><y_0.4422>Houston, Texas<x_0.7324><y_0.4508><class_Text>\n\n<x_0.5469><y_0.525>DICK KENDALL CASDN, JR.<x_0.7012><y_0.5328><class_Section-header>\n\n<x_0.5762><y_0.5359>Nacogdoches, Texas<x_0.6699><y_0.5437><class_Text>\n\n<x_0.626><y_0.6164>JESSE IONS CORNELISON<x_0.7656><y_0.6258><class_Section-header>\n\n<x_0.6543><y_0.6281>San Angelo, Texas<x_0.748><y_0.6367><class_Text>",
+  "elapsed_sec": 0.9261249005794525,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 74,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

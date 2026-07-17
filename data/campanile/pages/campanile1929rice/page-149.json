@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 149,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1712,
+        2400
+      ],
+      "text": "Friday is \"Freshman Day\" at Rice and although the first-year men are supposed to come to classes in shirt sleeves and suspenders some had rather come dressed in pajamas or underwear, creating a colorful parade of costumes. At the dorms freshman introduction day upon which the freshmen are presented to the old students is quite an interesting event.\n"
+    }
+  ],
+  "raw_text": "Friday is \"Freshman Day\" at Rice and although the first-year men are supposed to come to classes in shirt sleeves and suspenders some had rather come dressed in pajamas or underwear, creating a colorful parade of costumes. At the dorms freshman introduction day upon which the freshmen are presented to the old students is quite an interesting event.\n",
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

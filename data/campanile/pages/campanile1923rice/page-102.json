@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.8734577777778,
+        236.16,
+        1451.6049777777778,
+        761.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        453.4943288888889,
+        849.36,
+        733.5972977777778,
+        913.2
+      ],
+      "text": "JOHN ALLAN JAMESON Muskogee, Oklahoma"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        423.06531555555557,
+        974.88,
+        771.6335644444445,
+        1036.8
+      ],
+      "text": "William Hernoon Jenkins Caldwell, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        436.32924444444444,
+        1100.64,
+        760.1251555555555,
+        1160.6399999999999
+      ],
+      "text": "Theodor William Kalb Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        447.8376533333333,
+        1226.16,
+        750.5673244444445,
+        1286.16
+      ],
+      "text": "Edward Arthur Kelly League City, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        425.0158933333334,
+        1350.0,
+        773.5841422222221,
+        1410.0
+      ],
+      "text": "Margaret Leslie Kimbell Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        443.9364977777778,
+        1475.52,
+        752.5179022222222,
+        1535.52
+      ],
+      "text": "Bernard Robert Klein Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        946.7954488888887,
+        851.2800000000001,
+        1291.6576,
+        911.28
+      ],
+      "text": "Clarence Graebe Krause San Antonio, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        971.5677866666666,
+        976.8,
+        1266.8852622222223,
+        1035.1200000000001
+      ],
+      "text": "Karl K. Kreamer Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        945.0399288888888,
+        1102.56,
+        1293.6081777777779,
+        1162.56
+      ],
+      "text": "Trammell Calhoun Lacey Garrison, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        962.0099555555556,
+        1224.48,
+        1276.443093333333,
+        1288.08
+      ],
+      "text": "Joseph Dickenson Lacy Carthage, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        967.8616888888888,
+        1348.08,
+        1270.7864177777778,
+        1411.92
+      ],
+      "text": "Emmett Carlyle Laird Mart, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.8122666666666,
+        1473.84,
+        1272.5419377777778,
+        1537.4399999999998
+      ],
+      "text": "Charles William Lane Shreveport, Louisiana"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.7251911111111,
+        1593.8400000000001,
+        1459.2122311111114,
+        2126.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.0984><x_0.8115><y_0.3172><class_Picture>\n\n<x_0.2998><y_0.3539>JOHN ALLAN JAMESON Muskogee, Oklahoma<x_0.4434><y_0.3805><class_Caption>\n\n<x_0.2842><y_0.4062>William Hernoon Jenkins Caldwell, Texas<x_0.4629><y_0.432><class_Caption>\n\n<x_0.291><y_0.4586>Theodor William Kalb Houston, Texas<x_0.457><y_0.4836><class_Caption>\n\n<x_0.2969><y_0.5109>Edward Arthur Kelly League City, Texas<x_0.4521><y_0.5359><class_Caption>\n\n<x_0.2852><y_0.5625>Margaret Leslie Kimbell Houston, Texas<x_0.4639><y_0.5875><class_Caption>\n\n<x_0.2949><y_0.6148>Bernard Robert Klein Lake Charles, Louisiana<x_0.4531><y_0.6398><class_Caption>\n\n<x_0.5527><y_0.3547>Clarence Graebe Krause San Antonio, Texas<x_0.7295><y_0.3797><class_Caption>\n\n<x_0.5654><y_0.407>Karl K. Kreamer Lake Charles, Louisiana<x_0.7168><y_0.4313><class_Caption>\n\n<x_0.5518><y_0.4594>Trammell Calhoun Lacey Garrison, Texas<x_0.7305><y_0.4844><class_Caption>\n\n<x_0.5605><y_0.5102>Joseph Dickenson Lacy Carthage, Texas<x_0.7217><y_0.5367><class_Caption>\n\n<x_0.5635><y_0.5617>Emmett Carlyle Laird Mart, Texas<x_0.7188><y_0.5883><class_Caption>\n\n<x_0.5645><y_0.6141>Charles William Lane Shreveport, Louisiana<x_0.7197><y_0.6406><class_Caption>\n\n<x_0.2061><y_0.6641><x_0.8154><y_0.8859><class_Picture>",
+  "elapsed_sec": 1.2418855726718903,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 102,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

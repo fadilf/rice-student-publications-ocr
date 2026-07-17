@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        378.50036264485345,
+        268.08,
+        1035.783765507839,
+        2017.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1154.0128370824812,
+        446.16,
+        1498.7500804362644,
+        519.36
+      ],
+      "text": "# OFFICERS OF THE SOPHOMORE CLASS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1140.746208588957,
+        543.84,
+        1529.3803844580777,
+        581.28
+      ],
+      "text": "**Charles Ward, President**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1165.328490797546,
+        603.84,
+        1496.994203135651,
+        635.52
+      ],
+      "text": "ROWENA McLaughlin"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1232.051828220859,
+        644.88,
+        1435.9286925698705,
+        674.88
+      ],
+      "text": "_Vice-President_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1176.8392419904567,
+        703.1999999999999,
+        1487.4344267211998,
+        733.1999999999999
+      ],
+      "text": "HOWARD M. Banner"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1195.9587948193594,
+        744.4799999999999,
+        1472.2168234492162,
+        778.0799999999999
+      ],
+      "text": "_Secretary-Treasurer_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1108.3600272665303,
+        997.44,
+        1559.815591002045,
+        1031.28
+      ],
+      "text": "THE SOPHOMORE DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1197.9097695978187,
+        1061.28,
+        1455.0482453987731,
+        1128.72
+      ],
+      "text": "Wm Murphy<br> _General Chairman_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1262.682132242672,
+        1158.72,
+        1407.4444608043627,
+        1188.72
+      ],
+      "text": "_Committee_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1205.5185712338102,
+        1216.8,
+        1453.0972706203136,
+        1248.72
+      ],
+      "text": "Harry Norvell"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1214.8832501704157,
+        1276.8000000000002,
+        1441.781616905249,
+        1306.8
+      ],
+      "text": "VIRGINIA REED"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1243.5625794137695,
+        1670.64,
+        1428.319890933879,
+        1702.5600000000002
+      ],
+      "text": "The Pictures"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1125.3335078391276,
+        1728.72,
+        1544.5979877300615,
+        1839.36
+      ],
+      "text": "_Top row:_ Ward, McLaughlin _Second row:_ Banner, Murphy _Third row:_ Reed, Norvell."
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1117><x_0.5898><y_0.8406><class_Picture>\n\n<x_0.6504><y_0.1859># OFFICERS OF THE SOPHOMORE CLASS<x_0.8271><y_0.2164><class_Section-header>\n\n<x_0.6436><y_0.2266>**Charles Ward, President**<x_0.8428><y_0.2422><class_Text>\n\n<x_0.6562><y_0.2516>ROWENA McLaughlin<x_0.8262><y_0.2648><class_Text>\n\n<x_0.6904><y_0.2687>_Vice-President_<x_0.7949><y_0.2812><class_Text>\n\n<x_0.6621><y_0.293>HOWARD M. Banner<x_0.8213><y_0.3055><class_Text>\n\n<x_0.6719><y_0.3102>_Secretary-Treasurer_<x_0.8135><y_0.3242><class_Text>\n\n<x_0.627><y_0.4156>THE SOPHOMORE DANCE<x_0.8584><y_0.4297><class_Section-header>\n\n<x_0.6729><y_0.4422>Wm Murphy<br> _General Chairman_<x_0.8047><y_0.4703><class_Text>\n\n<x_0.7061><y_0.4828>_Committee_<x_0.7803><y_0.4953><class_Text>\n\n<x_0.6768><y_0.507>Harry Norvell<x_0.8037><y_0.5203><class_Text>\n\n<x_0.6816><y_0.532>VIRGINIA REED<x_0.7979><y_0.5445><class_Text>\n\n<x_0.6963><y_0.6961>The Pictures<x_0.791><y_0.7094><class_Section-header>\n\n<x_0.6357><y_0.7203>_Top row:_ Ward, McLaughlin _Second row:_ Banner, Murphy _Third row:_ Reed, Norvell.<x_0.8506><y_0.7664><class_Text>",
+  "elapsed_sec": 1.4656360149383545,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 108,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        105.73685734168404,
+        279.36,
+        1279.3692581767573,
+        742.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        526.8006513569937,
+        774.48,
+        867.8662268615171,
+        806.16
+      ],
+      "text": "_Boone Throwing Javelin_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        113.34644398051493,
+        881.2800000000001,
+        1285.2227863604733,
+        1348.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        279.0012915796799,
+        1381.9199999999998,
+        1130.8847599164928,
+        1415.52
+      ],
+      "text": "_Bracey Qualifies for Olympic Team in Tryouts at Cambridge_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        115.29762004175365,
+        1488.7199999999998,
+        1286.978844815588,
+        1968.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        429.63208350730696,
+        2006.1599999999999,
+        965.0347947112039,
+        2040.0
+      ],
+      "text": "_Start of 100-yard Dash in Texas Meet_"
+    }
+  ],
+  "raw_text": "<x_0.1221><y_0.1164><x_0.7236><y_0.3094><class_Picture>\n\n<x_0.3379><y_0.3227>_Boone Throwing Javelin_<x_0.5127><y_0.3359><class_Caption>\n\n<x_0.126><y_0.3672><x_0.7266><y_0.5617><class_Picture>\n\n<x_0.2109><y_0.5758>_Bracey Qualifies for Olympic Team in Tryouts at Cambridge_<x_0.6475><y_0.5898><class_Caption>\n\n<x_0.127><y_0.6203><x_0.7275><y_0.8203><class_Picture>\n\n<x_0.2881><y_0.8359>_Start of 100-yard Dash in Texas Meet_<x_0.5625><y_0.85><class_Caption>",
+  "elapsed_sec": 1.539575457572937,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 273,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

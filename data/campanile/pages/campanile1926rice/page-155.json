@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        651.562597752809,
+        150.0,
+        984.8675235955055,
+        183.84
+      ],
+      "text": "THANKSGIVING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        154.62816179775282,
+        230.64000000000001,
+        1481.9969887640448,
+        810.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        484.0325033707865,
+        836.16,
+        1156.2982022471908,
+        864.48
+      ],
+      "text": "The co-eds do their stuff before the Baylor game"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.3834247191011,
+        1029.36,
+        636.3503191011235,
+        1689.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        958.3435505617978,
+        1027.44,
+        1491.553420224719,
+        1488.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        209.82142921348316,
+        1717.44,
+        600.2699146067416,
+        1826.16
+      ],
+      "text": "**Glenn has a bouyant feeling between halves at the Thanksgiving game--his last grid game as cheer leader**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        152.67786966292135,
+        1903.2,
+        731.719604494382,
+        2204.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        960.2938426966292,
+        1741.92,
+        1489.6031280898876,
+        2182.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        192.65885842696625,
+        2229.3599999999997,
+        699.3447550561798,
+        2287.44
+      ],
+      "text": "The Annual Shoerace affords the spec- tators an unusual sort of pleasure"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1017.4374022471911,
+        1520.64,
+        1449.622139325843,
+        1574.88
+      ],
+      "text": "# Slimes perform fittingly for the last game of the season"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1007.8809707865167,
+        2218.08,
+        1445.916584269663,
+        2295.12
+      ],
+      "text": "# The Freshmen don’t find things so pleasant--Trying to find \"Theirs\""
+    }
+  ],
+  "raw_text": "<x_0.4062><y_0.0625>THANKSGIVING<x_0.5771><y_0.0766><class_Title>\n\n<x_0.1514><y_0.0961><x_0.832><y_0.3375><class_Picture>\n\n<x_0.3203><y_0.3484>The co-eds do their stuff before the Baylor game<x_0.665><y_0.3602><class_Caption>\n\n<x_0.1523><y_0.4289><x_0.3984><y_0.7039><class_Picture>\n\n<x_0.5635><y_0.4281><x_0.8369><y_0.6203><class_Picture>\n\n<x_0.1797><y_0.7156>**Glenn has a bouyant feeling between halves at the Thanksgiving game--his last grid game as cheer leader**<x_0.3799><y_0.7609><class_Caption>\n\n<x_0.1504><y_0.793><x_0.4473><y_0.9187><class_Picture>\n\n<x_0.5645><y_0.7258><x_0.8359><y_0.9094><class_Picture>\n\n<x_0.1709><y_0.9289>The Annual Shoerace affords the spec- tators an unusual sort of pleasure<x_0.4307><y_0.9531><class_Caption>\n\n<x_0.5938><y_0.6336># Slimes perform fittingly for the last game of the season<x_0.8154><y_0.6562><class_Caption>\n\n<x_0.5889><y_0.9242># The Freshmen don’t find things so pleasant--Trying to find \"Theirs\"<x_0.8135><y_0.9563><class_Caption>",
+  "elapsed_sec": 1.1860633790493011,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 155,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

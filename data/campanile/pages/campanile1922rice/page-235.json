@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.91331868131869,
+        305.52,
+        1318.6325567765568,
+        1501.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        149.12703296703296,
+        1659.3600000000001,
+        1324.4839853479853,
+        2054.88
+      ],
+      "text": "F OR AN IMITATION of a whirlwind on the court, the brawny Owl leader is undoubtedly entitled to the India rubber stickpin. With a knack for anticipating passes and getting in the middle of plays, full of energy and fight, he has gained a reputation as one of the fastest and headiest guards in the conference. He was a recognized all-State man in former years, and he placed with the top-notchers again, despite several handicaps, in 1922. McKean has grown up with Rice basketball; from the year he donned his first squad trunks to his final, hard-fought season as captain of the OWL cagers, he has demonstrated his ambition, his ability, his loyalty and his pluck, time and time again. His departure is Rice's loss, and no one gainsays that."
+    }
+  ],
+  "raw_text": "<x_0.1582><y_0.1273><x_0.7656><y_0.6258><class_Picture>\n\n<x_0.166><y_0.6914>F OR AN IMITATION of a whirlwind on the court, the brawny Owl leader is undoubtedly entitled to the India rubber stickpin. With a knack for anticipating passes and getting in the middle of plays, full of energy and fight, he has gained a reputation as one of the fastest and headiest guards in the conference. He was a recognized all-State man in former years, and he placed with the top-notchers again, despite several handicaps, in 1922. McKean has grown up with Rice basketball; from the year he donned his first squad trunks to his final, hard-fought season as captain of the OWL cagers, he has demonstrated his ambition, his ability, his loyalty and his pluck, time and time again. His departure is Rice's loss, and no one gainsays that.<x_0.7686><y_0.8562><class_Text>",
+  "elapsed_sec": 1.73072350025177,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 235,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

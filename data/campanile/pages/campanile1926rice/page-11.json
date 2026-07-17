@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        355.1801180327869,
+        442.56,
+        1246.524904918033,
+        1565.52
+      ],
+      "text": "To Dr. Griffith Conrad Evans, this Campanile is dedicated. Casting his lot with this university in the beginning, he has held steadfast faith in her high destiny, which he has striven to make secure. By notable research he has brought honor to Rice in her youth. This keen insight and powerful intellect employed vigorously in original fields of thinking have won renown for himself and have inspired others to honorable achievement in science ~ ~ ~"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.96723934426228,
+        251.28,
+        1431.230268852459,
+        1995.1200000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2422><y_0.1844>To Dr. Griffith Conrad Evans, this Campanile is dedicated. Casting his lot with this university in the beginning, he has held steadfast faith in her high destiny, which he has striven to make secure. By notable research he has brought honor to Rice in her youth. This keen insight and powerful intellect employed vigorously in original fields of thinking have won renown for himself and have inspired others to honorable achievement in science ~ ~ ~<x_0.6992><y_0.6523><class_Text>\n\n<x_0.1416><y_0.1047><x_0.7939><y_0.8313><class_Picture>",
+  "elapsed_sec": 1.160937875509262,
+  "image_size": [
+    1716,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 11,
+  "render_size": [
+    1716,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

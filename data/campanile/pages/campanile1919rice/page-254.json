@@ -1,0 +1,128 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        481.18130386740336,
+        433.2,
+        1209.2086541436463,
+        566.16
+      ],
+      "text": "PILLOT'S"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        747.923032044199,
+        682.56,
+        940.5156331491714,
+        811.92
+      ],
+      "text": "FOR THE BEST IN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        479.2300110497238,
+        870.0,
+        622.2597745856353,
+        916.8000000000001
+      ],
+      "text": "Books"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        576.5995226519337,
+        952.56,
+        824.2185812154696,
+        1010.64
+      ],
+      "text": "Stationery"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        671.8226121546962,
+        1036.8,
+        908.1241723756907,
+        1093.2
+      ],
+      "text": "Engraving"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        749.8743248618783,
+        1119.36,
+        1170.963314917127,
+        1166.16
+      ],
+      "text": "Loose Leaf Goods"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        828.1211668508287,
+        1201.92,
+        1207.2573613259667,
+        1260.0
+      ],
+      "text": "School Supplies"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        488.79134585635364,
+        1453.2,
+        1207.2573613259667,
+        1543.2
+      ],
+      "text": "STUDENTS ARE ALWAYS WELCOME AT THIS STORE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        481.18130386740336,
+        1745.52,
+        1212.9161104972375,
+        1807.44
+      ],
+      "text": "409 MAIN STREET"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        485.0838895027624,
+        1839.36,
+        1210.964817679558,
+        1888.08
+      ],
+      "text": "Houston :: Texas"
+    }
+  ],
+  "raw_text": "<x_0.3115><y_0.1805>PILLOT'S<x_0.6846><y_0.2359><class_Section-header>\n\n<x_0.4482><y_0.2844>FOR THE BEST IN<x_0.5469><y_0.3383><class_Text>\n\n<x_0.3105><y_0.3625>Books<x_0.3838><y_0.382><class_Caption>\n\n<x_0.3604><y_0.3969>Stationery<x_0.4873><y_0.4211><class_Caption>\n\n<x_0.4092><y_0.432>Engraving<x_0.5303><y_0.4555><class_Caption>\n\n<x_0.4492><y_0.4664>Loose Leaf Goods<x_0.665><y_0.4859><class_Caption>\n\n<x_0.4893><y_0.5008>School Supplies<x_0.6836><y_0.525><class_Caption>\n\n<x_0.3154><y_0.6055>STUDENTS ARE ALWAYS WELCOME AT THIS STORE<x_0.6836><y_0.643><class_Caption>\n\n<x_0.3115><y_0.7273>409 MAIN STREET<x_0.6865><y_0.7531><class_Caption>\n\n<x_0.3135><y_0.7664>Houston :: Texas<x_0.6855><y_0.7867><class_Caption>",
+  "elapsed_sec": 2.0068129003047943,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 254,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        241.97617324840763,
+        496.79999999999995,
+        640.0049732484076,
+        538.08
+      ],
+      "text": "TAYLOR, ELEANOR KENDRICK Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.92633885350315,
+        703.1999999999999,
+        569.6039949044587,
+        740.64
+      ],
+      "text": "THIBODEAUX, JANICE E. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.92633885350315,
+        802.56,
+        641.9551388535032,
+        841.92
+      ],
+      "text": "TODD, WALLACE WAINWRIGHT Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        243.92633885350315,
+        1040.6399999999999,
+        643.9053044585988,
+        1080.0
+      ],
+      "text": "TREVINO-GARCIA, SALVADOR Monterey, Nuevo-Leon, Mex."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        371.4671694267516,
+        1140.0,
+        641.9551388535032,
+        1179.36
+      ],
+      "text": "TRYON, JOSEPH A. Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        245.87650445859867,
+        1391.28,
+        474.43591337579625,
+        1430.6399999999999
+      ],
+      "text": "UDOFF, ABRAM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        318.22764840764336,
+        1490.6399999999999,
+        641.9551388535032,
+        1530.0
+      ],
+      "text": "UHL, ALFRED WALLACE Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.43894012738855,
+        1670.64,
+        556.3428687898089,
+        1708.08
+      ],
+      "text": "WERLIN, RUBEN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.6316535031847,
+        1828.0800000000002,
+        514.4143082802548,
+        1867.44
+      ],
+      "text": "WATT, JAMES SILAS El Campo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        247.6316535031847,
+        1927.44,
+        645.6604535031846,
+        1966.8
+      ],
+      "text": "WELCH, ROBERTA MARGARET Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        687.589014012739,
+        313.2,
+        1449.518715923567,
+        2085.12
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.207>TAYLOR, ELEANOR KENDRICK Houston, Texas<x_0.4033><y_0.2242><class_Text>\n\n<x_0.2002><y_0.293>THIBODEAUX, JANICE E. Houston, Texas<x_0.3672><y_0.3086><class_Text>\n\n<x_0.2002><y_0.3344>TODD, WALLACE WAINWRIGHT Houston, Texas<x_0.4043><y_0.3508><class_Text>\n\n<x_0.2002><y_0.4336>TREVINO-GARCIA, SALVADOR Monterey, Nuevo-Leon, Mex.<x_0.4053><y_0.45><class_Text>\n\n<x_0.2656><y_0.475>TRYON, JOSEPH A. Port Arthur, Texas<x_0.4043><y_0.4914><class_Text>\n\n<x_0.2012><y_0.5797>UDOFF, ABRAM Houston, Texas<x_0.3184><y_0.5961><class_Text>\n\n<x_0.2383><y_0.6211>UHL, ALFRED WALLACE Dallas, Texas<x_0.4043><y_0.6375><class_Text>\n\n<x_0.2461><y_0.6961>WERLIN, RUBEN Houston, Texas<x_0.3604><y_0.7117><class_Text>\n\n<x_0.2021><y_0.7617>WATT, JAMES SILAS El Campo, Texas<x_0.3389><y_0.7781><class_Text>\n\n<x_0.2021><y_0.8031>WELCH, ROBERTA MARGARET Houston, Texas<x_0.4062><y_0.8195><class_Text>\n\n<x_0.4277><y_0.1305><x_0.8184><y_0.8688><class_Picture>",
+  "elapsed_sec": 1.108871042728424,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 107,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

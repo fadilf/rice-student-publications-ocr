@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        687.9867087420042,
+        249.36,
+        884.1771576403696,
+        318.72
+      ],
+      "text": "Try the"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        257.5768471926084,
+        489.36,
+        1306.9812264392324,
+        564.48
+      ],
+      "text": "Houston Ice Cream Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        676.4805094527363,
+        761.28,
+        870.7207550817342,
+        830.6400000000001
+      ],
+      "text": "for the"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        406.182336318408,
+        916.8000000000001,
+        1154.475330774698,
+        995.52
+      ],
+      "text": "BEST ICE CREAM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        417.49351528073913,
+        1111.92,
+        1150.7699445628998,
+        1220.64
+      ],
+      "text": "Sullivan's Purity"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        537.4310163468372,
+        1434.48,
+        1023.2266507462687,
+        1479.36
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        528.0700406538735,
+        1530.0,
+        1036.4880329779674,
+        1574.88
+      ],
+      "text": "Phones: Preston 787-3780"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        579.3603866382374,
+        1826.16,
+        1002.1644554371001,
+        1897.4399999999998
+      ],
+      "text": "Compliments of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        362.3027627576403,
+        1981.9199999999998,
+        1200.305107604833,
+        2041.92
+      ],
+      "text": "DAMON-WELLS CO."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1318.2924054015637,
+        2281.92,
+        1402.151145984364,
+        2315.52
+      ],
+      "text": "[105]"
+    }
+  ],
+  "raw_text": "<x_0.4297><y_0.1039>Try the<x_0.5303><y_0.1328><class_Caption>\n\n<x_0.209><y_0.2039>Houston Ice Cream Co.<x_0.7471><y_0.2352><class_Caption>\n\n<x_0.4238><y_0.3172>for the<x_0.5234><y_0.3461><class_Caption>\n\n<x_0.2852><y_0.382>BEST ICE CREAM<x_0.6689><y_0.4148><class_Caption>\n\n<x_0.291><y_0.4633>Sullivan's Purity<x_0.667><y_0.5086><class_Caption>\n\n<x_0.3525><y_0.5977>HOUSTON, TEXAS<x_0.6016><y_0.6164><class_Caption>\n\n<x_0.3477><y_0.6375>Phones: Preston 787-3780<x_0.6084><y_0.6562><class_Caption>\n\n<x_0.374><y_0.7609>Compliments of<x_0.5908><y_0.7906><class_Caption>\n\n<x_0.2627><y_0.8258>DAMON-WELLS CO.<x_0.6924><y_0.8508><class_Caption>\n\n<x_0.7529><y_0.9508>[105]<x_0.7959><y_0.9648><class_Page-footer>",
+  "elapsed_sec": 1.748653531074524,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 441,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

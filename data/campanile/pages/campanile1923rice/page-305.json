@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        722.6598302018093,
+        504.48,
+        952.9569670146136,
+        575.52
+      ],
+      "text": "L'Envoi"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        364.63650828114135,
+        624.48,
+        1303.3752183716074,
+        815.52
+      ],
+      "text": "Well, here it is. If you don't like it because it's late, please remember that it takes a year to get out a year book; that this Campanile had four editors before it got started; that it was six months late in getting under way; and that owing to this delay valuable material was lost, which made things worse."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.6864901878914,
+        821.28,
+        1305.3252364648572,
+        1160.6399999999999
+      ],
+      "text": "We wish to thank Miss Bessie Smith, who stayed in Houston for a month after school was out to get up the snap shot pages; Jack Glenn, who spent time in helping with these and with the drawing of cartoons; George Williams, who, unsolicited and as a bolt from the blue, turned in copy of the sort that makes tears of gratitude come into an editor's eyes; to Ralph Anderson (Andy) of the Houston Post, for his write-up of the year in sports; and to Ed Rider of the Houston Press for his review of the basketball season."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.6864901878914,
+        1173.84,
+        1301.6202020876826,
+        1396.8
+      ],
+      "text": "We are sure that the art work done by Miss Ruth Young is without equal in any of the Campaniles. Not only have her color plates been consistently good, but she has carried out her motif in all of the subdivision plates. On one point, if for no other reason, she deserves the blessings of the gods-she finished her work on time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        362.6864901878914,
+        1408.08,
+        1303.3752183716074,
+        1595.52
+      ],
+      "text": "On another side of Campanile work should be mentioned a man who, although he is of very great service to Business Managers, rarely is mentioned-Mr. Beraud. In the suggesting of possible advertisers, and in the actual soliciting of advertising, he has been of inestimable service to the Business Manager."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        360.7364720946416,
+        1601.28,
+        1299.6701839944328,
+        1869.3600000000001
+      ],
+      "text": "We offer no apologies, nor are we going into a tirade against certain staff members whose actions were as the proverbial pancake's, for we feel that in view of the circumstances encountered, the book could not have been brought out any sooner. Some feelings will be hurt, no doubt, and a great many will be disappointed; if you feel that something has been left out, why that's what we run the blank fly leaves for."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        395.05679053583856,
+        1876.8000000000002,
+        1006.387462769659,
+        1908.72
+      ],
+      "text": "We conclude in the style of Ben Jonson;"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        461.7474093249827,
+        1914.48,
+        981.6222329853863,
+        1948.08
+      ],
+      "text": "\"Like it or not, by God it's good!\""
+    }
+  ],
+  "raw_text": "<x_0.4385><y_0.2102>L'Envoi<x_0.5566><y_0.2398><class_Title>\n\n<x_0.2549><y_0.2602>Well, here it is. If you don't like it because it's late, please remember that it takes a year to get out a year book; that this Campanile had four editors before it got started; that it was six months late in getting under way; and that owing to this delay valuable material was lost, which made things worse.<x_0.7363><y_0.3398><class_Text>\n\n<x_0.2539><y_0.3422>We wish to thank Miss Bessie Smith, who stayed in Houston for a month after school was out to get up the snap shot pages; Jack Glenn, who spent time in helping with these and with the drawing of cartoons; George Williams, who, unsolicited and as a bolt from the blue, turned in copy of the sort that makes tears of gratitude come into an editor's eyes; to Ralph Anderson (Andy) of the Houston Post, for his write-up of the year in sports; and to Ed Rider of the Houston Press for his review of the basketball season.<x_0.7373><y_0.4836><class_Text>\n\n<x_0.2539><y_0.4891>We are sure that the art work done by Miss Ruth Young is without equal in any of the Campaniles. Not only have her color plates been consistently good, but she has carried out her motif in all of the subdivision plates. On one point, if for no other reason, she deserves the blessings of the gods-she finished her work on time.<x_0.7354><y_0.582><class_Text>\n\n<x_0.2539><y_0.5867>On another side of Campanile work should be mentioned a man who, although he is of very great service to Business Managers, rarely is mentioned-Mr. Beraud. In the suggesting of possible advertisers, and in the actual soliciting of advertising, he has been of inestimable service to the Business Manager.<x_0.7363><y_0.6648><class_Text>\n\n<x_0.2529><y_0.6672>We offer no apologies, nor are we going into a tirade against certain staff members whose actions were as the proverbial pancake's, for we feel that in view of the circumstances encountered, the book could not have been brought out any sooner. Some feelings will be hurt, no doubt, and a great many will be disappointed; if you feel that something has been left out, why that's what we run the blank fly leaves for.<x_0.7344><y_0.7789><class_Text>\n\n<x_0.2705><y_0.782>We conclude in the style of Ben Jonson;<x_0.584><y_0.7953><class_Text>\n\n<x_0.3047><y_0.7977>\"Like it or not, by God it's good!\"<x_0.5713><y_0.8117><class_Text>",
+  "elapsed_sec": 1.443875789642334,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 305,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        463.6452363636364,
+        805.376,
+        1187.7272727272727,
+        858.374
+      ],
+      "text": "# SOPHOMORE CLASS OFFICERS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        719.099490909091,
+        915.002,
+        926.5700363636364,
+        951.0600000000001
+      ],
+      "text": "**First Term**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        239.06574545454546,
+        975.5020000000001,
+        776.7192727272726,
+        1011.56
+      ],
+      "text": "_President, Malcolm McCorquodale_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        528.9345454545454,
+        1024.628,
+        1011.131490909091,
+        1058.75
+      ],
+      "text": "_Vice-President, Ruby Laughlin_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        838.2721454545456,
+        1073.754,
+        1408.5703272727271,
+        1113.684
+      ],
+      "text": "_Secretary and Treasurer, Jack Meyer_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        698.0574545454546,
+        1185.316,
+        947.6120727272727,
+        1221.374
+      ],
+      "text": "**Second Term**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.1326545454545,
+        1245.816,
+        644.1741090909092,
+        1279.938
+      ],
+      "text": "_President, PARKS WILLIAMS_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        594.2238545454545,
+        1296.8780000000002,
+        1049.4791272727273,
+        1329.064
+      ],
+      "text": "_Vice-President, Louise Moore_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        801.6944000000001,
+        1346.246,
+        1406.6037818181817,
+        1383.9979999999998
+      ],
+      "text": "_Secretary andTreasurer, Paul Bushong_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        713.3965090909091,
+        1455.872,
+        930.3064727272726,
+        1489.7520000000002
+      ],
+      "text": "**Third Term**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.16610909090906,
+        1516.372,
+        601.8933818181818,
+        1548.316
+      ],
+      "text": "_President, E. R. Duggan_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        592.4539636363636,
+        1565.498,
+        1047.5125818181818,
+        1601.3139999999999
+      ],
+      "text": "_Vice-President, Louise Mooke_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        786.3553454545454,
+        1614.624,
+        1400.9008,
+        1652.376
+      ],
+      "text": "_Secretary and treasurer, Hill Gresham_"
+    }
+  ],
+  "raw_text": "<x_0.3193><y_0.3328># SOPHOMORE CLASS OFFICERS<x_0.6875><y_0.3547><class_Section-header>\n\n<x_0.4492><y_0.3781>**First Term**<x_0.5547><y_0.393><class_Section-header>\n\n<x_0.2051><y_0.4031>_President, Malcolm McCorquodale_<x_0.4785><y_0.418><class_Text>\n\n<x_0.3525><y_0.4234>_Vice-President, Ruby Laughlin_<x_0.5977><y_0.4375><class_Text>\n\n<x_0.5098><y_0.4437>_Secretary and Treasurer, Jack Meyer_<x_0.7998><y_0.4602><class_Text>\n\n<x_0.4385><y_0.4898>**Second Term**<x_0.5654><y_0.5047><class_Section-header>\n\n<x_0.2031><y_0.5148>_President, PARKS WILLIAMS_<x_0.4111><y_0.5289><class_Text>\n\n<x_0.3857><y_0.5359>_Vice-President, Louise Moore_<x_0.6172><y_0.5492><class_Text>\n\n<x_0.4912><y_0.5563>_Secretary andTreasurer, Paul Bushong_<x_0.7988><y_0.5719><class_Text>\n\n<x_0.4463><y_0.6016>**Third Term**<x_0.5566><y_0.6156><class_Section-header>\n\n<x_0.2021><y_0.6266>_President, E. R. Duggan_<x_0.3896><y_0.6398><class_Text>\n\n<x_0.3848><y_0.6469>_Vice-President, Louise Mooke_<x_0.6162><y_0.6617><class_Text>\n\n<x_0.4834><y_0.6672>_Secretary and treasurer, Hill Gresham_<x_0.7959><y_0.6828><class_Text>",
+  "elapsed_sec": 2.869776964187622,
+  "image_size": [
+    1638,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.68",
+  "page": 88,
+  "render_size": [
+    1638,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.67",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

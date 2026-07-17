@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        241.8776108339273,
+        219.35999999999999,
+        1432.7797576621526,
+        331.92
+      ],
+      "text": "# Freshmen %"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.61067997148965,
+        371.28000000000003,
+        1028.9187740555951,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1129.7864689950106,
+        543.84,
+        1385.174888096935,
+        603.84
+      ],
+      "text": "THOMPSON, FRANCES Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1145.0044191019244,
+        643.2,
+        1371.71285531005,
+        703.1999999999999
+      ],
+      "text": "TRAWEEK, LUCILE Matador, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1099.3505687811833,
+        774.48,
+        1419.512826799715,
+        836.16
+      ],
+      "text": "THOMPSON, MARGARET C. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1112.6174996436207,
+        946.8000000000001,
+        1408.0018132573057,
+        1006.8
+      ],
+      "text": "TRUYENS, EMERENCE S. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1131.7374882394868,
+        1046.16,
+        1394.7348823948682,
+        1108.08
+      ],
+      "text": "TUCKER, PATSY JANE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1131.7374882394868,
+        1179.36,
+        1396.4907997148969,
+        1241.28
+      ],
+      "text": "TRYON, ALICE ADELE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1108.910563079116,
+        1351.92,
+        1423.2197633642193,
+        1411.92
+      ],
+      "text": "TULLY, EDWARD Aubrey Cuero, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1101.3015880256594,
+        1449.36,
+        1434.7307769066288,
+        1511.2800000000002
+      ],
+      "text": "WALDIE, NORMAN EDWARD Floresville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.9595438346398,
+        1582.56,
+        1427.1218018531717,
+        1644.48
+      ],
+      "text": "VAN CLEAVE, THOMAS W. Gibsland, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.9595438346398,
+        1754.8799999999999,
+        1430.8287384176763,
+        1816.8
+      ],
+      "text": "WALLIS, ROBERT CLINTON Denison, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1146.9554383464008,
+        1854.48,
+        1396.4907997148969,
+        1918.0800000000002
+      ],
+      "text": "WARD, IRENE Alice Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2021><y_0.0914># Freshmen %<x_0.8125><y_0.1383><class_Title>\n\n<x_0.1953><y_0.1547><x_0.6055><y_0.8617><class_Picture>\n\n<x_0.6572><y_0.2266>THOMPSON, FRANCES Houston, Texas<x_0.7881><y_0.2516><class_Text>\n\n<x_0.665><y_0.268>TRAWEEK, LUCILE Matador, Texas<x_0.7812><y_0.293><class_Text>\n\n<x_0.6416><y_0.3227>THOMPSON, MARGARET C. Houston, Texas<x_0.8057><y_0.3484><class_Text>\n\n<x_0.6484><y_0.3945>TRUYENS, EMERENCE S. Houston, Texas<x_0.7998><y_0.4195><class_Text>\n\n<x_0.6582><y_0.4359>TUCKER, PATSY JANE Houston, Texas<x_0.793><y_0.4617><class_Text>\n\n<x_0.6582><y_0.4914>TRYON, ALICE ADELE Houston, Texas<x_0.7939><y_0.5172><class_Text>\n\n<x_0.6465><y_0.5633>TULLY, EDWARD Aubrey Cuero, Texas<x_0.8076><y_0.5883><class_Text>\n\n<x_0.6426><y_0.6039>WALDIE, NORMAN EDWARD Floresville, Texas<x_0.8135><y_0.6297><class_Text>\n\n<x_0.6455><y_0.6594>VAN CLEAVE, THOMAS W. Gibsland, Louisiana<x_0.8096><y_0.6852><class_Text>\n\n<x_0.6455><y_0.7312>WALLIS, ROBERT CLINTON Denison, Texas<x_0.8115><y_0.757><class_Text>\n\n<x_0.666><y_0.7727>WARD, IRENE Alice Houston, Texas<x_0.7939><y_0.7992><class_Text>",
+  "elapsed_sec": 1.8197056651115417,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 124,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

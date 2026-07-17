@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.55661466275663,
+        324.47999999999996,
+        1411.0401290322582,
+        943.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        631.9360539589443,
+        1102.56,
+        1001.3960234604106,
+        1149.36
+      ],
+      "text": "DUGGAN, EARNEST RUSSELL<br> Belton, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.79006451612906,
+        1213.1999999999998,
+        629.9853677419355,
+        1260.0
+      ],
+      "text": "DAVISON, MRS. HUGH LOYD<br> Hubbard, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.79006451612906,
+        1325.52,
+        610.8686428152492,
+        1370.64
+      ],
+      "text": "DUTTON, JAMES RICHARD<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1035.7281008797654,
+        1214.8799999999999,
+        1369.100375366569,
+        1261.92
+      ],
+      "text": "DUTTON, CLINTON LEROY<br> Grandfield, Oklahoma"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1090.9325208211144,
+        1327.44,
+        1371.0510615835778,
+        1374.48
+      ],
+      "text": "EATON, MARION LOIS<br> Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.8009970674487,
+        1550.64,
+        1414.7464328445749,
+        2030.6399999999999
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.1352><x_0.8135><y_0.393><class_Picture>\n\n<x_0.4141><y_0.4594>DUGGAN, EARNEST RUSSELL<br> Belton, Texas<x_0.6035><y_0.4789><class_Title>\n\n<x_0.2305><y_0.5055>DAVISON, MRS. HUGH LOYD<br> Hubbard, Texas<x_0.4131><y_0.525><class_Text>\n\n<x_0.2305><y_0.5523>DUTTON, JAMES RICHARD<br> Houston, Texas<x_0.4033><y_0.5711><class_Text>\n\n<x_0.6211><y_0.5062>DUTTON, CLINTON LEROY<br> Grandfield, Oklahoma<x_0.792><y_0.5258><class_Text>\n\n<x_0.6494><y_0.5531>EATON, MARION LOIS<br> Houston, Texas<x_0.793><y_0.5727><class_Text>\n\n<x_0.21><y_0.6461><x_0.8154><y_0.8461><class_Picture>",
+  "elapsed_sec": 0.9570624828338623,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 79,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

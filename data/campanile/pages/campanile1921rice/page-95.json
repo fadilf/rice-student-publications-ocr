@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        277.4963683284457,
+        485.52000000000004,
+        593.7026041055718,
+        532.56
+      ],
+      "text": "AITKEN, MELVIN NICOL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.5073008797654,
+        688.08,
+        631.9360539589443,
+        735.12
+      ],
+      "text": "ALEXANDER, HERBERT LLOYD Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        376.59122815249265,
+        793.2,
+        629.9853677419355,
+        840.0
+      ],
+      "text": "ARNOLD, E. OREN Henderson, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.55661466275663,
+        1055.52,
+        466.1277255131965,
+        1100.64
+      ],
+      "text": "BARNES, PAYTON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        262.2810158357771,
+        1160.6399999999999,
+        628.0346815249268,
+        1207.44
+      ],
+      "text": "BARING, ARNALDO WILLIAM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.5073008797654,
+        1402.5600000000002,
+        591.946986510264,
+        1447.4399999999998
+      ],
+      "text": "BARRICK, DALE LARIMORE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        311.8284457478006,
+        1507.44,
+        633.6916715542521,
+        1554.48
+      ],
+      "text": "BATES, MARGARET FAY Alvin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        239.45798709677422,
+        1828.0800000000002,
+        542.3995565982405,
+        1876.8000000000002
+      ],
+      "text": "BATJER, ARCH DUNBAR Abilene, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        405.26631554252197,
+        1935.1200000000001,
+        631.9360539589443,
+        1981.9199999999998
+      ],
+      "text": "BEARD, BERNICE Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        664.3174451612904,
+        341.28,
+        1411.0401290322582,
+        2101.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.2023>AITKEN, MELVIN NICOL Houston, Texas<x_0.3945><y_0.2219><class_Text>\n\n<x_0.2119><y_0.2867>ALEXANDER, HERBERT LLOYD Houston, Texas<x_0.4141><y_0.3063><class_Text>\n\n<x_0.2832><y_0.3305>ARNOLD, E. OREN Henderson, Texas<x_0.4131><y_0.35><class_Text>\n\n<x_0.2109><y_0.4398>BARNES, PAYTON Houston, Texas<x_0.3291><y_0.4586><class_Text>\n\n<x_0.2246><y_0.4836>BARING, ARNALDO WILLIAM Houston, Texas<x_0.4121><y_0.5031><class_Text>\n\n<x_0.2119><y_0.5844>BARRICK, DALE LARIMORE Houston, Texas<x_0.3936><y_0.6031><class_Text>\n\n<x_0.25><y_0.6281>BATES, MARGARET FAY Alvin, Texas<x_0.415><y_0.6477><class_Text>\n\n<x_0.2129><y_0.7617>BATJER, ARCH DUNBAR Abilene, Texas<x_0.3682><y_0.782><class_Text>\n\n<x_0.2979><y_0.8063>BEARD, BERNICE Houston, Texas<x_0.4141><y_0.8258><class_Text>\n\n<x_0.4307><y_0.1422><x_0.8135><y_0.8758><class_Picture>",
+  "elapsed_sec": 1.1203775703907013,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 95,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

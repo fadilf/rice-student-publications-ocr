@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.34248602150532,
+        358.08,
+        1336.080275268817,
+        1233.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        494.3396129032259,
+        1306.8,
+        1126.6202494623656,
+        1336.8000000000002
+      ],
+      "text": "DEDICATED TO \"HIS HONOR\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        418.08368172043015,
+        1385.52,
+        1166.6009806451614,
+        1541.28
+      ],
+      "text": "Ride a cock-horse to Banbury Cross To see Bradley manage a cavalry horse, With glue on his fingers and nitrated nose, He'll be a leader wherever he goes."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        423.9345204301075,
+        1612.5600000000002,
+        677.0808086021506,
+        2025.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        894.341952688172,
+        1608.72,
+        1162.8954494623654,
+        2026.8000000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1492><x_0.7656><y_0.5141><class_Picture>\n\n<x_0.334><y_0.5445>DEDICATED TO \"HIS HONOR\"<x_0.6582><y_0.557><class_Section-header>\n\n<x_0.2949><y_0.5773>Ride a cock-horse to Banbury Cross To see Bradley manage a cavalry horse, With glue on his fingers and nitrated nose, He'll be a leader wherever he goes.<x_0.6787><y_0.6422><class_Text>\n\n<x_0.2979><y_0.6719><x_0.4277><y_0.8438><class_Picture>\n\n<x_0.5391><y_0.6703><x_0.6768><y_0.8445><class_Picture>",
+  "elapsed_sec": 3.603026568889618,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 175,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

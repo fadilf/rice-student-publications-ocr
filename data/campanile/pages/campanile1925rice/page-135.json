@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        428.99971457000714,
+        101.28,
+        922.2061213930348,
+        148.07999999999998
+      ],
+      "text": "# COMPANIES"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        495.6966663823739,
+        320.64,
+        821.185592039801,
+        360.0
+      ],
+      "text": "THE MAY FETE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        461.3730888415067,
+        401.28,
+        857.4593728500355,
+        988.08
+      ],
+      "text": "Amid a setting of for- est beauty, Her Majesty, Marie Longino-Davis was crowned Queen of the May in one of the most beautiful, and certainly the most unusual May Fetes in the history of Rice. Unusual in the fact that no boys took part in the festival. Beautiful in the majesty of the setting, the brilliance of the varied costumes, and the charm of the maidens in the court of Her Majesty."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        463.3232921108742,
+        993.84,
+        859.4095761194029,
+        1108.08
+      ],
+      "text": "The Queen received her retiinue in a picturesque Court set among the moss"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        70.94239431414354,
+        1113.84,
+        1249.8402706467662,
+        1304.8799999999999
+      ],
+      "text": "covered trees of the Campus. Her Majesty’s costume was of white satin touched with old lace while the court train bore a beautiful flower design. The entire court was dressed in the modern style and all types of gowns were displayed. When the Queen had ascended the throne, the herald announced the Duchesses of the different classes. They were Miss Pearl Hooker of the House of Fresh-"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        63.3366015636105,
+        322.56,
+        409.88772253020613,
+        1029.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        145.24513887704336,
+        1036.8,
+        329.92938848614074,
+        1063.2
+      ],
+      "text": "_Miss Romero_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        903.0941293532339,
+        328.08,
+        1253.5456568585644,
+        1027.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        964.1354916844351,
+        1035.1200000000001,
+        1186.8487050461977,
+        1061.28
+      ],
+      "text": "_Miss Denniston_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        74.64778052594173,
+        1350.0,
+        1243.989660838664,
+        1966.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        413.78812906894103,
+        1991.28,
+        908.9447391613363,
+        2026.8000000000002
+      ],
+      "text": "_Senior and Junior Maids of Honor_"
+    }
+  ],
+  "raw_text": "<x_0.2969><y_0.0422># COMPANIES<x_0.5498><y_0.0617><class_Title>\n\n<x_0.3311><y_0.1336>THE MAY FETE<x_0.498><y_0.15><class_Section-header>\n\n<x_0.3135><y_0.1672>Amid a setting of for- est beauty, Her Majesty, Marie Longino-Davis was crowned Queen of the May in one of the most beautiful, and certainly the most unusual May Fetes in the history of Rice. Unusual in the fact that no boys took part in the festival. Beautiful in the majesty of the setting, the brilliance of the varied costumes, and the charm of the maidens in the court of Her Majesty.<x_0.5166><y_0.4117><class_Text>\n\n<x_0.3145><y_0.4141>The Queen received her retiinue in a picturesque Court set among the moss<x_0.5176><y_0.4617><class_Text>\n\n<x_0.1133><y_0.4641>covered trees of the Campus. Her Majesty’s costume was of white satin touched with old lace while the court train bore a beautiful flower design. The entire court was dressed in the modern style and all types of gowns were displayed. When the Queen had ascended the throne, the herald announced the Duchesses of the different classes. They were Miss Pearl Hooker of the House of Fresh-<x_0.7178><y_0.5437><class_Text>\n\n<x_0.1094><y_0.1344><x_0.2871><y_0.4289><class_Picture>\n\n<x_0.1514><y_0.432>_Miss Romero_<x_0.2461><y_0.443><class_Caption>\n\n<x_0.54><y_0.1367><x_0.7197><y_0.4281><class_Picture>\n\n<x_0.5713><y_0.4313>_Miss Denniston_<x_0.6855><y_0.4422><class_Caption>\n\n<x_0.1152><y_0.5625><x_0.7148><y_0.8195><class_Picture>\n\n<x_0.2891><y_0.8297>_Senior and Junior Maids of Honor_<x_0.543><y_0.8445><class_Caption>",
+  "elapsed_sec": 2.689867317676544,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 135,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

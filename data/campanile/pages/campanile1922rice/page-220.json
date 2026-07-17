@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.5891282051282,
+        360.0,
+        1465.3083663003665,
+        796.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        691.9445567765569,
+        868.08,
+        1059.6093186813187,
+        898.0799999999999
+      ],
+      "text": "THE TEXAS GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        286.2455091575092,
+        933.84,
+        1463.3578901098901,
+        1087.44
+      ],
+      "text": "Naturally the morale of the team was at a low state before the Texas game. However, the coaches made an inspiring talk to the Rice student body, and team and school alike were determined to fight the Longhorns as they had never fought before. Two hundred pep-filled students made the trip to Austin."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.19598534798536,
+        1102.56,
+        1463.3578901098901,
+        1374.48
+      ],
+      "text": "There was nothing to it, however--nothing but Texas. Never have the Owls played a team in better form than were the Longhorns. Backs who would not \"stay tackled;\" linemen who would not quit charging; interference which would not break up, carried them to an over-whelming 56-0 victory. And yet the Rice men fought hard and gamely--tried for a touchdown in the last minute of play. Texas had forged another link in the chain with which she has bound the Rice morale since 1916."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        288.19598534798536,
+        1391.28,
+        1463.3578901098901,
+        1501.92
+      ],
+      "text": "Texas stars were too numerous to mention--Elam, Tynes, McCallum, McCul- lough and Swenson were perhaps outstanding. Chambers and Kennedy led the Rice fight, and there were no quitters in the line."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.52436630036635,
+        1516.8,
+        1173.9072234432235,
+        1545.1200000000001
+      ],
+      "text": "The Owls will never understand how A. & M. held them."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.53960439560444,
+        1614.48,
+        1467.2588424908424,
+        2075.52
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2334><y_0.15><x_0.8408><y_0.332><class_Picture>\n\n<x_0.4443><y_0.3617>THE TEXAS GAME<x_0.6328><y_0.3742><class_Section-header>\n\n<x_0.2363><y_0.3891>Naturally the morale of the team was at a low state before the Texas game. However, the coaches made an inspiring talk to the Rice student body, and team and school alike were determined to fight the Longhorns as they had never fought before. Two hundred pep-filled students made the trip to Austin.<x_0.8398><y_0.4531><class_Text>\n\n<x_0.2373><y_0.4594>There was nothing to it, however--nothing but Texas. Never have the Owls played a team in better form than were the Longhorns. Backs who would not \"stay tackled;\" linemen who would not quit charging; interference which would not break up, carried them to an over-whelming 56-0 victory. And yet the Rice men fought hard and gamely--tried for a touchdown in the last minute of play. Texas had forged another link in the chain with which she has bound the Rice morale since 1916.<x_0.8398><y_0.5727><class_Text>\n\n<x_0.2373><y_0.5797>Texas stars were too numerous to mention--Elam, Tynes, McCallum, McCul- lough and Swenson were perhaps outstanding. Chambers and Kennedy led the Rice fight, and there were no quitters in the line.<x_0.8398><y_0.6258><class_Text>\n\n<x_0.2549><y_0.632>The Owls will never understand how A. & M. held them.<x_0.6914><y_0.6438><class_Text>\n\n<x_0.2344><y_0.6727><x_0.8418><y_0.8648><class_Picture>",
+  "elapsed_sec": 1.0663313269615173,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 220,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

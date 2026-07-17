@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        297.5867322720695,
+        399.35999999999996,
+        1253.7534008683067,
+        1008.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        310.8505701881332,
+        1346.1599999999999,
+        579.4432879884225,
+        1370.64
+      ],
+      "text": "ALBERT TOMFOHRDE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        427.10420839363246,
+        1378.0800000000002,
+        467.09077858176556,
+        1395.1200000000001
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        360.39490593342987,
+        1400.64,
+        535.7506454413893,
+        1423.1999999999998
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.94352532561504,
+        1436.16,
+        648.1031548480462,
+        1593.8400000000001
+      ],
+      "text": "Hall Committee '15-'16; Class Treasurer '15-’16; Owl Literary Society, VicePresident '14; Goethe-Verien; Football '13-'15; Basketball '15, '16, '17, Captain '16-'17; Glee Club; Thresher Staff '15-/16; Campanile Athletic Editor '16."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        253.69903328509403,
+        1728.72,
+        625.2815513748192,
+        1753.2
+      ],
+      "text": "GEORGE HAMILTON TRAYLOR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        431.0053371924747,
+        1760.64,
+        469.04134298118663,
+        1777.44
+      ],
+      "text": "B.A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        322.3589001447178,
+        1781.28,
+        581.3938523878437,
+        1805.52
+      ],
+      "text": "MOUNT PLEASANT, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        255.64959768451516,
+        1818.72,
+        646.1525904486251,
+        1921.9199999999998
+      ],
+      "text": "Honor Council '13-’14; Hall Committee '14-’15; Class President '17; Owl Literary society, President '16-’17; Young Men's Christian Association."
+    }
+  ],
+  "raw_text": "<x_0.2373><y_0.1664><x_0.7275><y_0.4203><class_Picture>\n\n<x_0.2441><y_0.5609>ALBERT TOMFOHRDE<x_0.3818><y_0.5711><class_Section-header>\n\n<x_0.3037><y_0.5742>B.A.<x_0.3242><y_0.5813><class_Text>\n\n<x_0.2695><y_0.5836>HOUSTON, TEXAS<x_0.3594><y_0.593><class_Text>\n\n<x_0.2139><y_0.5984>Hall Committee '15-'16; Class Treasurer '15-’16; Owl Literary Society, VicePresident '14; Goethe-Verien; Football '13-'15; Basketball '15, '16, '17, Captain '16-'17; Glee Club; Thresher Staff '15-/16; Campanile Athletic Editor '16.<x_0.417><y_0.6641><class_Text>\n\n<x_0.2148><y_0.7203>GEORGE HAMILTON TRAYLOR<x_0.4053><y_0.7305><class_Section-header>\n\n<x_0.3057><y_0.7336>B.A.<x_0.3252><y_0.7406><class_Text>\n\n<x_0.25><y_0.7422>MOUNT PLEASANT, TEXAS<x_0.3828><y_0.7523><class_Text>\n\n<x_0.2158><y_0.7578>Honor Council '13-’14; Hall Committee '14-’15; Class President '17; Owl Literary society, President '16-’17; Young Men's Christian Association.<x_0.416><y_0.8008><class_Text>",
+  "elapsed_sec": 1.3163343369960785,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 57,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

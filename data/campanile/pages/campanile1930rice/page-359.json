@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1930rice",
+  "page": 359,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1768,
+        2400
+      ],
+      "text": "Drugs—Toilet Articles                              Periodicals—Gifts\n\nTHE GABLES INC.\n\nCurb service from breakfast till midnight\n\nWhitman's and Miss Saylor's Candy\n\nFast delivery service\n\n3100 Main Street                              Phones Hadley 2401-2402\n\n\nCompliments\nof\n\nPUBLIC NATIONAL BANK\nand\nTRUST COMPANY\n"
+    }
+  ],
+  "raw_text": "Drugs—Toilet Articles                              Periodicals—Gifts\n\nTHE GABLES INC.\n\nCurb service from breakfast till midnight\n\nWhitman's and Miss Saylor's Candy\n\nFast delivery service\n\n3100 Main Street                              Phones Hadley 2401-2402\n\n\nCompliments\nof\n\nPUBLIC NATIONAL BANK\nand\nTRUST COMPANY\n",
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

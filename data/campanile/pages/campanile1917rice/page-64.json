@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.3738681948425,
+        1054.878,
+        992.1747851002865,
+        1100.374
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.25409742120337,
+        1155.066,
+        1007.51553008596,
+        1196.69
+      ],
+      "text": "_President, Kenneth Wallace Cunningham_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        456.2320916905444,
+        1202.498,
+        1076.5488825214902,
+        1242.186
+      ],
+      "text": "_Vice-President, Elsbeti Thompson Rowe_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        554.1768481375358,
+        1249.6879999999999,
+        1168.790028653295,
+        1289.3760000000002
+      ],
+      "text": "_Secretary, Florence Betsey McAllister_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.0883667621778,
+        1296.8780000000002,
+        1218.745787965616,
+        1336.566
+      ],
+      "text": "_Treasurer, John William McFarland_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        744.3627507163325,
+        1342.374,
+        1389.6574212034384,
+        1383.9979999999998
+      ],
+      "text": "_Sergeant-at-Arms, Cramer Clark Cabaniss_"
+    }
+  ],
+  "raw_text": "<x_0.4707><y_0.4359>OFFICERS<x_0.585><y_0.4547><class_Caption>\n\n<x_0.2637><y_0.4773>_President, Kenneth Wallace Cunningham_<x_0.5928><y_0.4945><class_Caption>\n\n<x_0.3125><y_0.4969>_Vice-President, Elsbeti Thompson Rowe_<x_0.6279><y_0.5133><class_Caption>\n\n<x_0.3623><y_0.5164>_Secretary, Florence Betsey McAllister_<x_0.6748><y_0.5328><class_Caption>\n\n<x_0.4131><y_0.5359>_Treasurer, John William McFarland_<x_0.7002><y_0.5523><class_Caption>\n\n<x_0.459><y_0.5547>_Sergeant-at-Arms, Cramer Clark Cabaniss_<x_0.7871><y_0.5719><class_Caption>",
+  "elapsed_sec": 2.0044548511505127,
+  "image_size": [
+    1650,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.57",
+  "page": 64,
+  "render_size": [
+    1650,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.57",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

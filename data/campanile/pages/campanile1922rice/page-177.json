@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        629.9000626086957,
+        301.92,
+        799.4401994202899,
+        341.28
+      ],
+      "text": "HOOTS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        123.03553391304348,
+        390.0,
+        1304.3537484057972,
+        1351.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        622.2912417391303,
+        1396.8,
+        801.3911791304347,
+        1423.1999999999998
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        323.206052173913,
+        1470.0,
+        984.1979779710144,
+        1503.8400000000001
+      ],
+      "text": "Pauline Jordon.....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        323.206052173913,
+        1516.8,
+        988.0999373913043,
+        1550.64
+      ],
+      "text": "Mary Killingsworth.....Secretary"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        321.2550724637681,
+        1563.84,
+        993.7577785507247,
+        1591.92
+      ],
+      "text": "Addie May Earthman.....Treasurer"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        624.2422214492753,
+        1657.44,
+        801.3911791304347,
+        1683.84
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.2109681159421,
+        1730.6399999999999,
+        643.1667246376811,
+        1993.2
+      ],
+      "text": "Frances Best<br> **Mayme Collins**<br> **Dixie Dorothy Dawson**<br> `Addie May Earthman`<br> `Pauline Jordan`<br> **Mary Killingsworth**<tbc>"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        795.7333379710145,
+        1732.56,
+        1117.6449901449275,
+        1995.1200000000001
+      ],
+      "text": "Ruby King<br> Margaret Lee<br> Clarice McIntyre<br> Frances Schwartz<br> Elizabeth Simpson<br> Christine Welborne"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        597.5137994202898,
+        2011.92,
+        877.6744857971015,
+        2040.0
+      ],
+      "text": "Margaret Wilson"
+    }
+  ],
+  "raw_text": "<x_0.4082><y_0.1258>HOOTS<x_0.4951><y_0.1422><class_Caption>\n\n<x_0.1484><y_0.1625><x_0.7539><y_0.5633><class_Picture>\n\n<x_0.4043><y_0.582>OFFICERS<x_0.4961><y_0.593><class_Caption>\n\n<x_0.251><y_0.6125>Pauline Jordon.....President<x_0.5898><y_0.6266><class_List-item>\n\n<x_0.251><y_0.632>Mary Killingsworth.....Secretary<x_0.5918><y_0.6461><class_List-item>\n\n<x_0.25><y_0.6516>Addie May Earthman.....Treasurer<x_0.5947><y_0.6633><class_List-item>\n\n<x_0.4053><y_0.6906>MEMBERS<x_0.4961><y_0.7016><class_Section-header>\n\n<x_0.2305><y_0.7211>Frances Best<br> **Mayme Collins**<br> **Dixie Dorothy Dawson**<br> `Addie May Earthman`<br> `Pauline Jordan`<br> **Mary Killingsworth**<tbc><x_0.415><y_0.8305><class_Text>\n\n<x_0.4932><y_0.7219>Ruby King<br> Margaret Lee<br> Clarice McIntyre<br> Frances Schwartz<br> Elizabeth Simpson<br> Christine Welborne<x_0.6582><y_0.8313><class_Text>\n\n<x_0.3916><y_0.8383>Margaret Wilson<x_0.5352><y_0.85><class_Text>",
+  "elapsed_sec": 1.379858136177063,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 177,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

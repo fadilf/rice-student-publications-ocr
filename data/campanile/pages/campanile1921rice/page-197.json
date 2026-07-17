@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.39213248407648,
+        384.48,
+        1378.9227210191082,
+        1325.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        238.27085859872616,
+        1363.1999999999998,
+        1340.8944917197455,
+        1391.28
+      ],
+      "text": "Hyndman,<br> Ehrenfeld,<br> Wilson,<br> Peterson, Schram"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        348.65023184713374,
+        1477.44,
+        1232.2702675159235,
+        1514.8799999999999
+      ],
+      "text": "THE SENIOR CHEMICAL ENGINEERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.24925350318466,
+        1582.56,
+        506.80866242038223,
+        1604.8799999999999
+      ],
+      "text": "Louis Ehrenfeld"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        474.43591337579625,
+        1687.4399999999998,
+        685.8338649681529,
+        1710.0
+      ],
+      "text": "OLAN HYNDMAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        691.48934522293,
+        1792.56,
+        898.9869656050956,
+        1814.8799999999999
+      ],
+      "text": "M. R. PETERSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.5577579617834,
+        1897.4399999999998,
+        1047.5895847133756,
+        1921.9199999999998
+      ],
+      "text": "Charles P. WILSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        988.4995668789809,
+        2004.48,
+        1257.0373707006368,
+        2026.8000000000002
+      ],
+      "text": "Charles B. SCHRAM"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1602><x_0.7822><y_0.5523><class_Picture>\n\n<x_0.1973><y_0.568>Hyndman,<br> Ehrenfeld,<br> Wilson,<br> Peterson, Schram<x_0.7627><y_0.5797><class_Caption>\n\n<x_0.2539><y_0.6156>THE SENIOR CHEMICAL ENGINEERS<x_0.707><y_0.6312><class_Title>\n\n<x_0.2178><y_0.6594>Louis Ehrenfeld<x_0.335><y_0.6687><class_Text>\n\n<x_0.3184><y_0.7031>OLAN HYNDMAN<x_0.4268><y_0.7125><class_Text>\n\n<x_0.4297><y_0.7469>M. R. PETERSON<x_0.5361><y_0.7562><class_Text>\n\n<x_0.4805><y_0.7906>Charles P. WILSON<x_0.6123><y_0.8008><class_Text>\n\n<x_0.582><y_0.8352>Charles B. SCHRAM<x_0.7197><y_0.8445><class_Text>",
+  "elapsed_sec": 1.3559629619121552,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 197,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

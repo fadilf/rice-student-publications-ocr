@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.29908789808917,
+        369.36,
+        742.9737171974522,
+        1031.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        278.24925350318466,
+        1134.48,
+        910.4929426751594,
+        1346.1599999999999
+      ],
+      "text": "BOETCHER-\"Freddic\" was a little late in im- pressing Arbuckle with his abilities, but once given a chance he came and stayed. He is an excellent interference runner and in backing up the line frequently gives the man he tackles something to remember him by. He is very hard to stop once he gets started. He returns next year for his third letter."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        285.85489936305737,
+        1451.28,
+        719.9617630573249,
+        2070.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.5577579617834,
+        425.52000000000004,
+        1380.8728866242036,
+        796.8000000000001
+      ],
+      "text": "KENNEDY-\"That fighting full back from Texas,\" as the New Orleans papers referred to him, made about three-fourths of the tackles in the Tulane game, and his smashing, crashing tackles are the kind that jar one's ancestors. We refer you to Dotson of Baylor. He totes his 180 pounds like a sprinter and when shifted to halfback has no superior on the Rice eleven. He could always be counted on to advance the ball, and you seek in vain for a single instance in which he was thrown for a loss. He comes back next year for his third and last \"R,\" and should prove the backbone of the eleven in the backfield."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        960.0271490445859,
+        898.0799999999999,
+        1373.2672407643313,
+        1597.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        792.3129070063694,
+        1711.92,
+        1382.8230522292993,
+        1961.2800000000002
+      ],
+      "text": "Powell-When Powell received the kickoff and ran 90 yards for touchdown in the Normal game he executed one of the most brilliant feats of the entire season, and one which has occurred only about three times in the history of the Rice field. He was probably the shiftiest man on the Rice squad, and his light weight was his only handicap. He will be missed from the lineup in 1021, as he receives his sheepskin this year."
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1539><x_0.4561><y_0.4297><class_Picture>\n\n<x_0.2178><y_0.4727>BOETCHER-\"Freddic\" was a little late in im- pressing Arbuckle with his abilities, but once given a chance he came and stayed. He is an excellent interference runner and in backing up the line frequently gives the man he tackles something to remember him by. He is very hard to stop once he gets started. He returns next year for his third letter.<x_0.542><y_0.5609><class_Text>\n\n<x_0.2217><y_0.6047><x_0.4443><y_0.8625><class_Picture>\n\n<x_0.4805><y_0.1773>KENNEDY-\"That fighting full back from Texas,\" as the New Orleans papers referred to him, made about three-fourths of the tackles in the Tulane game, and his smashing, crashing tackles are the kind that jar one's ancestors. We refer you to Dotson of Baylor. He totes his 180 pounds like a sprinter and when shifted to halfback has no superior on the Rice eleven. He could always be counted on to advance the ball, and you seek in vain for a single instance in which he was thrown for a loss. He comes back next year for his third and last \"R,\" and should prove the backbone of the eleven in the backfield.<x_0.7832><y_0.332><class_Text>\n\n<x_0.5674><y_0.3742><x_0.7793><y_0.6656><class_Picture>\n\n<x_0.4814><y_0.7133>Powell-When Powell received the kickoff and ran 90 yards for touchdown in the Normal game he executed one of the most brilliant feats of the entire season, and one which has occurred only about three times in the history of the Rice field. He was probably the shiftiest man on the Rice squad, and his light weight was his only handicap. He will be missed from the lineup in 1021, as he receives his sheepskin this year.<x_0.7842><y_0.8172><class_Text>",
+  "elapsed_sec": 1.4039899706840515,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 230,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

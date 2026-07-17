@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        374.97591205073996,
+        358.08,
+        1060.6410080338267,
+        1216.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        573.1089431994362,
+        1252.5600000000002,
+        874.0137336152219,
+        1269.3600000000001
+      ],
+      "text": "**THOMAS MILLS REAGAN**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        592.2202001409443,
+        1276.8000000000002,
+        834.036104298802,
+        1297.4399999999998
+      ],
+      "text": "Capt. U. S. A. Retired"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        590.2700718816068,
+        1304.8799999999999,
+        852.9523484143765,
+        1321.9199999999998
+      ],
+      "text": "Commandant of Cadets"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        493.1536845665961,
+        1425.12,
+        946.3634920366455,
+        1978.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        571.1588149400986,
+        2011.92,
+        849.2471047216351,
+        2028.72
+      ],
+      "text": "LUTHER JORALEMON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        590.2700718816068,
+        2038.08,
+        845.3468482029599,
+        2056.8
+      ],
+      "text": "Qm. Sgt. U. S.A. Retired"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        575.0590714587737,
+        2064.48,
+        864.4581051444678,
+        2081.2799999999997
+      ],
+      "text": "Assistant to Commandant"
+    }
+  ],
+  "raw_text": "<x_0.2656><y_0.1492><x_0.6172><y_0.507><class_Picture>\n\n<x_0.3672><y_0.5219>**THOMAS MILLS REAGAN**<x_0.5215><y_0.5289><class_Caption>\n\n<x_0.377><y_0.532>Capt. U. S. A. Retired<x_0.501><y_0.5406><class_Caption>\n\n<x_0.376><y_0.5437>Commandant of Cadets<x_0.5107><y_0.5508><class_Caption>\n\n<x_0.3262><y_0.5938><x_0.5586><y_0.8242><class_Picture>\n\n<x_0.3662><y_0.8383>LUTHER JORALEMON<x_0.5088><y_0.8453><class_Caption>\n\n<x_0.376><y_0.8492>Qm. Sgt. U. S.A. Retired<x_0.5068><y_0.857><class_Caption>\n\n<x_0.3682><y_0.8602>Assistant to Commandant<x_0.5166><y_0.8672><class_Caption>",
+  "elapsed_sec": 9.11194583773613,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 167,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

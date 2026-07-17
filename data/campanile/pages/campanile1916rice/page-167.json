@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        45.062687378640774,
+        138.72,
+        1535.296660194175,
+        307.44
+      ],
+      "text": "# THE CAMPANLEENI"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        20.28074230235783,
+        352.56,
+        643.536904299584,
+        926.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        285.27193453536756,
+        937.44,
+        519.6271789181693,
+        960.0
+      ],
+      "text": "WHO GOES THERE?"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        90.91904244105407,
+        999.36,
+        609.1934213592233,
+        1171.92
+      ],
+      "text": "There is no use to feel alarmed<br> About a foreign foe,<br> The Institute militia yearns<br> To hear a bugle blow."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        92.87037669902912,
+        1211.2800000000002,
+        660.7086457697643,
+        1381.9199999999998
+      ],
+      "text": "They went out on a practice hike, And farmers called \"By gum, Mandy, quick, run out and look. For here the boy scouts come.\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        94.62657753120666,
+        1421.28,
+        666.3675151178918,
+        1595.52
+      ],
+      "text": "Captain Gwin made his salute, His saber flashing round But hell, alas, it went and slipped, And fell upon the ground."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        90.91904244105407,
+        1633.2,
+        649.1957736477115,
+        1805.52
+      ],
+      "text": "All hail our conquering heroes, They'll leave no foe alive. Their flintlocks cost the Institute A dollar ninety-five."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        822.669389181692,
+        354.48,
+        1358.1155095700417,
+        526.8
+      ],
+      "text": "The Honor Council has decreed No one’s allowed to kiss A co-ed on the campus grounds, And we approve of this."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        824.6207234396671,
+        545.52,
+        1512.466049375867,
+        720.0
+      ],
+      "text": "For if such things must need be done, Be sure and make no slips; Don’t kiss her on the cloister, But kiss her on the lips."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        817.0105198335644,
+        740.64,
+        1522.0275872399443,
+        1758.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        921.7971694868238,
+        1766.16,
+        1342.8951023578363,
+        1788.7199999999998
+      ],
+      "text": "RESULTS OF PHYSICAL TRAINING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        29.842280166435515,
+        1820.64,
+        1523.9789214979194,
+        2358.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0898><y_0.0578># THE CAMPANLEENI<x_0.8535><y_0.1281><class_Title>\n\n<x_0.0771><y_0.1469><x_0.3965><y_0.3859><class_Picture>\n\n<x_0.2129><y_0.3906>WHO GOES THERE?<x_0.333><y_0.4><class_Caption>\n\n<x_0.1133><y_0.4164>There is no use to feel alarmed<br> About a foreign foe,<br> The Institute militia yearns<br> To hear a bugle blow.<x_0.3789><y_0.4883><class_Text>\n\n<x_0.1143><y_0.5047>They went out on a practice hike, And farmers called \"By gum, Mandy, quick, run out and look. For here the boy scouts come.\"<x_0.4053><y_0.5758><class_Text>\n\n<x_0.1152><y_0.5922>Captain Gwin made his salute, His saber flashing round But hell, alas, it went and slipped, And fell upon the ground.<x_0.4082><y_0.6648><class_Text>\n\n<x_0.1133><y_0.6805>All hail our conquering heroes, They'll leave no foe alive. Their flintlocks cost the Institute A dollar ninety-five.<x_0.3994><y_0.7523><class_Text>\n\n<x_0.4883><y_0.1477>The Honor Council has decreed No one’s allowed to kiss A co-ed on the campus grounds, And we approve of this.<x_0.7627><y_0.2195><class_Text>\n\n<x_0.4893><y_0.2273>For if such things must need be done, Be sure and make no slips; Don’t kiss her on the cloister, But kiss her on the lips.<x_0.8418><y_0.3><class_Text>\n\n<x_0.4854><y_0.3086><x_0.8467><y_0.7328><class_Picture>\n\n<x_0.5391><y_0.7359>RESULTS OF PHYSICAL TRAINING<x_0.7549><y_0.7453><class_Caption>\n\n<x_0.082><y_0.7586><x_0.8477><y_0.9828><class_Picture>",
+  "elapsed_sec": 1.9266417622566223,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 167,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

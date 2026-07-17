@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        379.70940493150687,
+        277.44,
+        960.7800284931507,
+        1083.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        549.2696372602741,
+        1134.48,
+        796.8783079452054,
+        1164.48
+      ],
+      "text": "## JUNIOR PROM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        91.9057884931507,
+        1181.28,
+        1259.9006684931505,
+        1451.28
+      ],
+      "text": "In the most modern and futuristic of settings, the Junior Prom was held this year, March first, at River Oaks Country Club. Modernistic wall plaques and soft lights changed the ballroom into a fantastic land. The grand march was led by the president, Mr. Evan Thomas, and the vice-president, Miss Edythe Wester- field. An outstauding feature of the evening was the music by the Metropolitan Theatre orchestra. At midnight a southern fried-chicken supper was served. Branch Masterson was general for the Prom."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        93.8569994520548,
+        1479.36,
+        1261.8518794520546,
+        2049.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2559><y_0.1156><x_0.5537><y_0.4516><class_Picture>\n\n<x_0.3428><y_0.4727>## JUNIOR PROM<x_0.4697><y_0.4852><class_Section-header>\n\n<x_0.1084><y_0.4922>In the most modern and futuristic of settings, the Junior Prom was held this year, March first, at River Oaks Country Club. Modernistic wall plaques and soft lights changed the ballroom into a fantastic land. The grand march was led by the president, Mr. Evan Thomas, and the vice-president, Miss Edythe Wester- field. An outstauding feature of the evening was the music by the Metropolitan Theatre orchestra. At midnight a southern fried-chicken supper was served. Branch Masterson was general for the Prom.<x_0.707><y_0.6047><class_Text>\n\n<x_0.1094><y_0.6164><x_0.708><y_0.8539><class_Picture>",
+  "elapsed_sec": 2.007714033126831,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 185,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

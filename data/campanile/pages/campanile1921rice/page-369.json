@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        382.9731464968153,
+        219.35999999999999,
+        1255.282221656051,
+        292.56
+      ],
+      "text": "YOUR OWN HOME"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        788.6075923566879,
+        354.48,
+        1007.6111898089172,
+        399.35999999999996
+      ],
+      "text": "IS --"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        181.13100636942676,
+        455.52,
+        1451.2738649681528,
+        570.0
+      ],
+      "text": "\"_An Investment In Happiness_\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        87.71807388535031,
+        680.6400000000001,
+        1510.3638828025478,
+        1760.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        577.2096407643312,
+        1813.1999999999998,
+        1028.4779617834395,
+        1852.5600000000002
+      ],
+      "text": "Lynch Davidson, President"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        135.3021146496815,
+        1914.48,
+        1470.3854878980892,
+        2011.92
+      ],
+      "text": "Southland Lumber Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        482.04155923566873,
+        2049.36,
+        1123.8410598726114,
+        2111.28
+      ],
+      "text": "\"_The Place to Buy Lumber_\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        133.54696560509555,
+        2186.1600000000003,
+        356.2558777070063,
+        2223.84
+      ],
+      "text": "2600 Canal"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        674.3278878980892,
+        2190.0,
+        921.998919745223,
+        2225.52
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1238.1207643312102,
+        2191.92,
+        1468.4353222929935,
+        2227.44
+      ],
+      "text": "Preston 153"
+    }
+  ],
+  "raw_text": "<x_0.2715><y_0.0914>YOUR OWN HOME<x_0.7188><y_0.1219><class_Text>\n\n<x_0.4795><y_0.1477>IS --<x_0.5918><y_0.1664><class_Caption>\n\n<x_0.168><y_0.1898>\"_An Investment In Happiness_\"<x_0.8193><y_0.2375><class_Caption>\n\n<x_0.1201><y_0.2836><x_0.8496><y_0.7336><class_Picture>\n\n<x_0.3711><y_0.7555>Lynch Davidson, President<x_0.6025><y_0.7719><class_Caption>\n\n<x_0.1445><y_0.7977>Southland Lumber Company<x_0.8291><y_0.8383><class_Caption>\n\n<x_0.3223><y_0.8539>\"_The Place to Buy Lumber_\"<x_0.6514><y_0.8797><class_Caption>\n\n<x_0.1436><y_0.9109>2600 Canal<x_0.2578><y_0.9266><class_Caption>\n\n<x_0.4209><y_0.9125>HOUSTON<x_0.5479><y_0.9273><class_Caption>\n\n<x_0.71><y_0.9133>Preston 153<x_0.8281><y_0.9281><class_Caption>",
+  "elapsed_sec": 1.3696274757385254,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 369,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

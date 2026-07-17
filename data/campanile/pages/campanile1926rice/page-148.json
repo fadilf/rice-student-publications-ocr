@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        684.1324764044944,
+        125.52,
+        1025.0435415730337,
+        159.36
+      ],
+      "text": "\"THEY'RE OFF\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.7582741573034,
+        196.8,
+        1514.371838202247,
+        785.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.08341573033712,
+        804.48,
+        1481.9969887640448,
+        862.56
+      ],
+      "text": "Trembling eagerly and garbed in clothes they didn’t bring from home, the Slimes go forth to explore new worlds--their first class"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        185.0527191011236,
+        974.88,
+        689.7883235955056,
+        1445.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1007.8809707865167,
+        971.28,
+        1520.2227146067414,
+        1449.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        226.98399999999998,
+        1479.36,
+        659.3637662921349,
+        1556.1599999999999
+      ],
+      "text": "Friday arrives, and Sophomore co-eds become authorities on Slimess fashion"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.798804494382,
+        1473.84,
+        1459.178570786517,
+        1554.48
+      ],
+      "text": "With blasted pride, the Slime learns that \"there ain't no justice\"--room cleaning"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        190.70856629213483,
+        1646.1599999999999,
+        1516.3221303370785,
+        2169.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        406.0208179775281,
+        2201.28,
+        1308.8110471910113,
+        2229.3599999999997
+      ],
+      "text": "The first assignments send students hurriedly to a crowded co-op"
+    }
+  ],
+  "raw_text": "<x_0.4229><y_0.0523>\"THEY'RE OFF\"<x_0.5977><y_0.0664><class_Title>\n\n<x_0.1689><y_0.082><x_0.8486><y_0.3273><class_Picture>\n\n<x_0.1865><y_0.3352>Trembling eagerly and garbed in clothes they didn’t bring from home, the Slimes go forth to explore new worlds--their first class<x_0.832><y_0.3594><class_Text>\n\n<x_0.167><y_0.4062><x_0.4258><y_0.6023><class_Picture>\n\n<x_0.5889><y_0.4047><x_0.8516><y_0.6039><class_Picture>\n\n<x_0.1885><y_0.6164>Friday arrives, and Sophomore co-eds become authorities on Slimess fashion<x_0.4102><y_0.6484><class_Caption>\n\n<x_0.5986><y_0.6141>With blasted pride, the Slime learns that \"there ain't no justice\"--room cleaning<x_0.8203><y_0.6477><class_Caption>\n\n<x_0.1699><y_0.6859><x_0.8496><y_0.9039><class_Picture>\n\n<x_0.2803><y_0.9172>The first assignments send students hurriedly to a crowded co-op<x_0.7432><y_0.9289><class_Text>",
+  "elapsed_sec": 1.2685482800006866,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 148,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

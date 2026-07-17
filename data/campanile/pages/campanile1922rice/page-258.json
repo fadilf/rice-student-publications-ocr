@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.91750915750913,
+        330.0,
+        812.0938901098903,
+        1192.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.91750915750913,
+        1715.52,
+        829.0630329670328,
+        2107.44
+      ],
+      "text": "McGEE-He is short of stature and not a fairy on form but he was the Owls’ best bet as a hurdler and he brought home firsts in the Texas meet and the S. M. U. meet. He won the high jump from Baylor and was a consistent performer in the broad jump. His services will not be available in 1922, unfortunately."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        859.6855091575092,
+        335.52000000000004,
+        1372.0756043956046,
+        723.8399999999999
+      ],
+      "text": "COLEMAX-Leslie came through with the goods when the goods were most needed. Second in the quarter and first in the half was his usual arrangement of points; in the latter event especially he made good as a successor to Harlan. He took his first there in the A. & M. meet and duplicated for the conference affair."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        863.3914139194139,
+        1263.84,
+        1366.2241758241757,
+        1981.9199999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.251><y_0.1375><x_0.5059><y_0.4969><class_Picture>\n\n<x_0.251><y_0.7148>McGEE-He is short of stature and not a fairy on form but he was the Owls’ best bet as a hurdler and he brought home firsts in the Texas meet and the S. M. U. meet. He won the high jump from Baylor and was a consistent performer in the broad jump. His services will not be available in 1922, unfortunately.<x_0.5146><y_0.8781><class_Text>\n\n<x_0.5303><y_0.1398>COLEMAX-Leslie came through with the goods when the goods were most needed. Second in the quarter and first in the half was his usual arrangement of points; in the latter event especially he made good as a successor to Harlan. He took his first there in the A. & M. meet and duplicated for the conference affair.<x_0.793><y_0.3016><class_Text>\n\n<x_0.5322><y_0.5266><x_0.79><y_0.8258><class_Picture>",
+  "elapsed_sec": 1.5782878696918488,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 258,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.05068567355667,
+        277.44,
+        672.6626600142552,
+        901.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        752.6544490377761,
+        286.8,
+        1409.9528325017818,
+        489.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        903.0780327868853,
+        609.36,
+        1280.4051546685673,
+        635.52
+      ],
+      "text": "BEN HICKMAN MITCHELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        994.5808353528154,
+        643.2,
+        1192.8043905915895,
+        674.88
+      ],
+      "text": "Dallas, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        775.4813741981468,
+        695.52,
+        1411.903851746258,
+        776.1600000000001
+      ],
+      "text": "Candidate for B.A. degree; Dramatic Club '21-'24; Thresher '20-'21; Assistant News Editor '21-\"22; Sports Editor '22-'23; Campanile '21-’22."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        952.6339215965787,
+        886.8,
+        1408.0018132573057,
+        1509.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.2334711332858,
+        1151.28,
+        731.583441197434,
+        1181.28
+      ],
+      "text": "JEFF ERVIN MONTGOMERY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        405.76322736992165,
+        1186.8,
+        661.151646471846,
+        1214.8799999999999
+      ],
+      "text": "Welsh, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        213.3927298645759,
+        1237.4399999999998,
+        537.2619244476122,
+        1263.84
+      ],
+      "text": "Candidate for B.S. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        217.2947683535281,
+        1481.28,
+        668.7606215253029,
+        2066.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        910.6870078403421,
+        1695.1200000000001,
+        1274.5520969351392,
+        1760.64
+      ],
+      "text": "Harold Moore<br> Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        773.5303549536707,
+        1781.28,
+        1406.0507940128296,
+        1830.0
+      ],
+      "text": "Candidate for B. A. degree; Tennis '22-\"24; Captain '23-\"24."
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1156><x_0.4229><y_0.3758><class_Picture>\n\n<x_0.4639><y_0.1195><x_0.8008><y_0.2039><class_Picture>\n\n<x_0.541><y_0.2539>BEN HICKMAN MITCHELL<x_0.7344><y_0.2648><class_Caption>\n\n<x_0.5879><y_0.268>Dallas, Texas<x_0.6895><y_0.2812><class_Caption>\n\n<x_0.4756><y_0.2898>Candidate for B.A. degree; Dramatic Club '21-'24; Thresher '20-'21; Assistant News Editor '21-\"22; Sports Editor '22-'23; Campanile '21-’22.<x_0.8018><y_0.3234><class_Caption>\n\n<x_0.5664><y_0.3695><x_0.7998><y_0.6289><class_Picture>\n\n<x_0.252><y_0.4797>JEFF ERVIN MONTGOMERY<x_0.4531><y_0.4922><class_Caption>\n\n<x_0.2861><y_0.4945>Welsh, Louisiana<x_0.417><y_0.5062><class_Caption>\n\n<x_0.1875><y_0.5156>Candidate for B.S. degree.<x_0.3535><y_0.5266><class_Caption>\n\n<x_0.1895><y_0.6172><x_0.4209><y_0.8609><class_Picture>\n\n<x_0.5449><y_0.7063>Harold Moore<br> Lake Charles, Louisiana<x_0.7314><y_0.7336><class_Caption>\n\n<x_0.4746><y_0.7422>Candidate for B. A. degree; Tennis '22-\"24; Captain '23-\"24.<x_0.7988><y_0.7625><class_Caption>",
+  "elapsed_sec": 1.3241906762123108,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 72,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.61067997148965,
+        241.92000000000002,
+        1428.8777191732001,
+        1085.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        642.03165787598,
+        1125.12,
+        1028.9187740555951,
+        1179.36
+      ],
+      "text": "The Junior Prom"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        1198.08,
+        723.9744661439772,
+        1627.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.6993243050606,
+        1194.48,
+        1430.8287384176763,
+        1428.72
+      ],
+      "text": "True to tradition, the Junior Prom proved to be the outstanding social event of the year. This gala affair, given annually by the Junior Class in honor of the out-going Seniors, was held in the Commons, on the evening of March seventh."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        788.7483050605845,
+        1434.48,
+        1432.7797576621526,
+        1668.72
+      ],
+      "text": "The decorations transformed the massive hall into the garden of a modern English estate. Opposite the entrance, which was guarded by a small, iron gate, the red brick mansion could be seen--its French doors opening onto a roomy porch holding nu-"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1674.48,
+        1432.7797576621526,
+        2006.1599999999999
+      ],
+      "text": "merous pieces of white wicker furniture, and shrubs in snow-white urns. Along the sides of the garden, a high oak wall, upheld by red brick pillars, shut off the view from the outside world. Masses of vines fell over the top of the wall, almost touching the ground, and mixed with the colorful blossoms that filled the narrow flower beds around the base of the panel. A marble fountain in the form of a lion’s head, added charm to the scene. A stream of water issued from its mouth and fell into a shallow pool at the base of the fountain, which was surrounded by a flower bed, reflecting vari-colored lights."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.17067426942262,
+        2011.92,
+        1432.7797576621526,
+        2086.8
+      ],
+      "text": "At nine-thirty Miss Allie May Autry led the grand march with William Lindsay Hale, President of the Junior Class. Excellent music was furnished by"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1008><x_0.8105><y_0.4523><class_Picture>\n\n<x_0.4072><y_0.4688>The Junior Prom<x_0.6055><y_0.4914><class_Section-header>\n\n<x_0.1992><y_0.4992><x_0.4492><y_0.6781><class_Picture>\n\n<x_0.4834><y_0.4977>True to tradition, the Junior Prom proved to be the outstanding social event of the year. This gala affair, given annually by the Junior Class in honor of the out-going Seniors, was held in the Commons, on the evening of March seventh.<x_0.8115><y_0.5953><class_Text>\n\n<x_0.4824><y_0.5977>The decorations transformed the massive hall into the garden of a modern English estate. Opposite the entrance, which was guarded by a small, iron gate, the red brick mansion could be seen--its French doors opening onto a roomy porch holding nu-<x_0.8125><y_0.6953><class_Text>\n\n<x_0.1982><y_0.6977>merous pieces of white wicker furniture, and shrubs in snow-white urns. Along the sides of the garden, a high oak wall, upheld by red brick pillars, shut off the view from the outside world. Masses of vines fell over the top of the wall, almost touching the ground, and mixed with the colorful blossoms that filled the narrow flower beds around the base of the panel. A marble fountain in the form of a lion’s head, added charm to the scene. A stream of water issued from its mouth and fell into a shallow pool at the base of the fountain, which was surrounded by a flower bed, reflecting vari-colored lights.<x_0.8125><y_0.8359><class_Text>\n\n<x_0.2002><y_0.8383>At nine-thirty Miss Allie May Autry led the grand march with William Lindsay Hale, President of the Junior Class. Excellent music was furnished by<x_0.8125><y_0.8695><class_Text>",
+  "elapsed_sec": 2.0177846252918243,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 162,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

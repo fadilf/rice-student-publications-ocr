@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        753.6632689748814,
+        281.28,
+        1031.6715785471827,
+        401.28
+      ],
+      "text": "# Sophomore Ball"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        302.0216993890021,
+        260.64,
+        652.6048097759674,
+        410.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1130.779102240326,
+        258.72,
+        1479.411277121521,
+        412.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        300.07076388323156,
+        474.47999999999996,
+        1485.2640836388325,
+        628.0799999999999
+      ],
+      "text": "The Sophomore Ball offered a welcome outlet for pent-up spirits after more than a week of nervous tension due to final examinations. The night of February the tenth found a lively crowd at the River Oaks Country Club eager to erase the memories of the preceding week by a good time."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        633.84,
+        1481.3622126272912,
+        746.16
+      ],
+      "text": "Music furnished by the Virginians gave the dancers able assistance in forgetting their troubles and accompanied the grand march led by the Sophomore president, Mr. Danny Allnoch, and the vice president, Miss Elizabeth Masterson."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        303.97263489477257,
+        751.9200000000001,
+        1481.3622126272912,
+        825.12
+      ],
+      "text": "A breakfast, consisting of scrambled eggs with country sausages, rolls, marmalade, and coffee, was served at twelve o'clock. Dancing continued until two:thirty."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.0216993890021,
+        832.56,
+        1483.3131481330618,
+        1021.9200000000001
+      ],
+      "text": "Arranged along the walls of the dance hall were the silhouettes of men and women. These figures of more than human size were made out of gold paper, but their painted costumes arrayed them for many different occasions. Sport dresses and afternoon flocks were in evidence, while the majority were dressed in a mode that was reflected in the many dancers and fitted in most suitably with the scene which they decorated."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        302.0216993890021,
+        1027.44,
+        1483.3131481330618,
+        1141.92
+      ],
+      "text": "The chairman of the committee on decorations was Mr. C. R. McElreath; Mr. Henry Beissner was chairman of the committee on refreshments, and Miss Anne Heyck had charge of the arrangements for securing music."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        1466.16,
+        1471.8026286490156,
+        2058.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4434><y_0.1172># Sophomore Ball<x_0.5859><y_0.1672><class_Section-header>\n\n<x_0.2119><y_0.1086><x_0.3916><y_0.1711><class_Picture>\n\n<x_0.6367><y_0.1078><x_0.8154><y_0.1719><class_Picture>\n\n<x_0.2109><y_0.1977>The Sophomore Ball offered a welcome outlet for pent-up spirits after more than a week of nervous tension due to final examinations. The night of February the tenth found a lively crowd at the River Oaks Country Club eager to erase the memories of the preceding week by a good time.<x_0.8184><y_0.2617><class_Text>\n\n<x_0.2129><y_0.2641>Music furnished by the Virginians gave the dancers able assistance in forgetting their troubles and accompanied the grand march led by the Sophomore president, Mr. Danny Allnoch, and the vice president, Miss Elizabeth Masterson.<x_0.8164><y_0.3109><class_Text>\n\n<x_0.2129><y_0.3133>A breakfast, consisting of scrambled eggs with country sausages, rolls, marmalade, and coffee, was served at twelve o'clock. Dancing continued until two:thirty.<x_0.8164><y_0.3438><class_Text>\n\n<x_0.2119><y_0.3469>Arranged along the walls of the dance hall were the silhouettes of men and women. These figures of more than human size were made out of gold paper, but their painted costumes arrayed them for many different occasions. Sport dresses and afternoon flocks were in evidence, while the majority were dressed in a mode that was reflected in the many dancers and fitted in most suitably with the scene which they decorated.<x_0.8174><y_0.4258><class_Text>\n\n<x_0.2119><y_0.4281>The chairman of the committee on decorations was Mr. C. R. McElreath; Mr. Henry Beissner was chairman of the committee on refreshments, and Miss Anne Heyck had charge of the arrangements for securing music.<x_0.8174><y_0.4758><class_Text>\n\n<x_0.2139><y_0.6109><x_0.8115><y_0.8578><class_Picture>",
+  "elapsed_sec": 1.2787851095199585,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 160,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        130.5034347705146,
+        189.35999999999999,
+        1479.4084873435327,
+        249.36
+      ],
+      "text": "TAKE A WEEKLY IRIP HOME , OVER THE TELEPHONE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        366.766671488178,
+        254.88,
+        1147.7425068150208,
+        965.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1071.6544289290682,
+        695.52,
+        1380.2988884561892,
+        817.44
+      ],
+      "text": "\"This voice was ever soft, gentle and you - SHAKESPEARE"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        246.58652795549378,
+        990.0,
+        1387.9076962447846,
+        1078.08
+      ],
+      "text": "_The Sweetest Voice in the World_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        357.2068873435326,
+        1132.56,
+        1245.0962269819192,
+        1400.64
+      ],
+      "text": "It can't be heard on the campus. It can't be heard in the classroom. It can't he heard at a musical show. It can't even be heard on the Victrola."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        353.30493463143256,
+        1443.8400000000001,
+        1267.9226503477053,
+        1612.5600000000002
+      ],
+      "text": "In fact, there is only one way for a College Man to hear Mother’s voice, and that is -- over the Long Distance Telephone."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        351.35395827538247,
+        1635.1200000000001,
+        1271.6295054242003,
+        1914.48
+      ],
+      "text": "So, if you want your pulse to tingle pleasantly; if you want to brighten your spirit as well as your intellect -- let Mother greet you over the Long Distance Tele phone once every week of your college life."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        353.30493463143256,
+        1972.56,
+        1269.8736267037552,
+        2017.44
+      ],
+      "text": "SOUTHWESTERN BELL TELEPHONE COMPANY"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        757.352137969402,
+        2043.8400000000001,
+        867.777399721836,
+        2158.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1348><y_0.0789>TAKE A WEEKLY IRIP HOME , OVER THE TELEPHONE<x_0.8262><y_0.1039><class_Page-header>\n\n<x_0.2559><y_0.1062><x_0.6562><y_0.4023><class_Picture>\n\n<x_0.6172><y_0.2898>\"This voice was ever soft, gentle and you - SHAKESPEARE<x_0.7754><y_0.3406><class_Caption>\n\n<x_0.1943><y_0.4125>_The Sweetest Voice in the World_<x_0.7793><y_0.4492><class_Title>\n\n<x_0.251><y_0.4719>It can't be heard on the campus. It can't be heard in the classroom. It can't he heard at a musical show. It can't even be heard on the Victrola.<x_0.7061><y_0.5836><class_Text>\n\n<x_0.249><y_0.6016>In fact, there is only one way for a College Man to hear Mother’s voice, and that is -- over the Long Distance Telephone.<x_0.7178><y_0.6719><class_Text>\n\n<x_0.248><y_0.6813>So, if you want your pulse to tingle pleasantly; if you want to brighten your spirit as well as your intellect -- let Mother greet you over the Long Distance Tele phone once every week of your college life.<x_0.7197><y_0.7977><class_Text>\n\n<x_0.249><y_0.8219>SOUTHWESTERN BELL TELEPHONE COMPANY<x_0.7188><y_0.8406><class_Text>\n\n<x_0.4561><y_0.8516><x_0.5127><y_0.8992><class_Picture>",
+  "elapsed_sec": 2.05116468667984,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 415,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

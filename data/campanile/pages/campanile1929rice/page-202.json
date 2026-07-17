@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        427.6809074460682,
+        249.36,
+        1616.7275991649267,
+        1271.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        593.530872651357,
+        1295.52,
+        1384.147412665275,
+        1410.0
+      ],
+      "text": "FIRST ROW: Gieseke, Campbell, Matthews, Fonville, Jones. SECOND ROW: Goss, Smith, Dionne, Becker, Dunn. THIRD ROW: Foster, Greenwood, Hancock, Ludeau, Montgomery. FOURTH ROW: Robinson, Segrest, Stokes, Romero, Walker."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        650.7003312456507,
+        1441.92,
+        1405.2201141266528,
+        1483.2
+      ],
+      "text": "ELIZABETH BALDWIN LITERARY SOCIETY"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        439.1928462073765,
+        1503.8400000000001,
+        1003.0827279053583,
+        1820.64
+      ],
+      "text": "FRANCES SARA GIESEKE....President MARY SANFORD CAMPBELL .....Vice President CLARA MAY MATTHEWS Secretary BEVERLY FONVILLE.....Treasurer RITA HANCOCK Chairman of Programs Bonnie Boone Russell.....Critic Jessie Jones.....Reporter"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1064.1545386221294,
+        1501.92,
+        1618.6787752261655,
+        1818.72
+      ],
+      "text": "MARY LOUISE GOSS .....Councilman-at-large KATRINA SMITH Chairman of Tribunal VIRGINIA REED .....Lord Keeper of the Scraps KATHERYN LOGUE Dorothy DIONNE .....Sergeants-at-arms"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        940.2548587334724,
+        1837.4399999999998,
+        1123.2751732776617,
+        1871.28
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        440.9489046624913,
+        1876.8000000000002,
+        1620.4348336812805,
+        2043.8400000000001
+      ],
+      "text": "Ella Becker, Bonnie Boone Russell, Mary Sanford Campbell, Dorothy Dionne, Beverly Fouville, Lynn Foster, Frances Sara Gieseke, Mary Louise Goss, Ella Greenwood, Rita Hancock, Jessie Jones, Katheryn Logue, Bernice Ludeau, Clara May Matthews, Margaret McCarthy, Virginia Reed, Noele Romero, Katrina Smith, Dorothy Stokes, Catherine Walker, Marian Mellinger, Evelyn Hancock, Dorothy Dunn, Cathryn Montgomery, Cleo Segrest, Margaret Carter, Marjorie Dunn, Adele Wharton, Marian Cooke, Jessie Robinson."
+    }
+  ],
+  "raw_text": "<x_0.2871><y_0.1039><x_0.8965><y_0.5297><class_Picture>\n\n<x_0.3721><y_0.5398>FIRST ROW: Gieseke, Campbell, Matthews, Fonville, Jones. SECOND ROW: Goss, Smith, Dionne, Becker, Dunn. THIRD ROW: Foster, Greenwood, Hancock, Ludeau, Montgomery. FOURTH ROW: Robinson, Segrest, Stokes, Romero, Walker.<x_0.7773><y_0.5875><class_Caption>\n\n<x_0.4014><y_0.6008>ELIZABETH BALDWIN LITERARY SOCIETY<x_0.7881><y_0.618><class_Section-header>\n\n<x_0.293><y_0.6266>FRANCES SARA GIESEKE....President MARY SANFORD CAMPBELL .....Vice President CLARA MAY MATTHEWS Secretary BEVERLY FONVILLE.....Treasurer RITA HANCOCK Chairman of Programs Bonnie Boone Russell.....Critic Jessie Jones.....Reporter<x_0.582><y_0.7586><class_List-item>\n\n<x_0.6133><y_0.6258>MARY LOUISE GOSS .....Councilman-at-large KATRINA SMITH Chairman of Tribunal VIRGINIA REED .....Lord Keeper of the Scraps KATHERYN LOGUE Dorothy DIONNE .....Sergeants-at-arms<x_0.8975><y_0.7578><class_List-item>\n\n<x_0.5498><y_0.7656>MEMBERS<x_0.6436><y_0.7797><class_Section-header>\n\n<x_0.2939><y_0.782>Ella Becker, Bonnie Boone Russell, Mary Sanford Campbell, Dorothy Dionne, Beverly Fouville, Lynn Foster, Frances Sara Gieseke, Mary Louise Goss, Ella Greenwood, Rita Hancock, Jessie Jones, Katheryn Logue, Bernice Ludeau, Clara May Matthews, Margaret McCarthy, Virginia Reed, Noele Romero, Katrina Smith, Dorothy Stokes, Catherine Walker, Marian Mellinger, Evelyn Hancock, Dorothy Dunn, Cathryn Montgomery, Cleo Segrest, Margaret Carter, Marjorie Dunn, Adele Wharton, Marian Cooke, Jessie Robinson.<x_0.8984><y_0.8516><class_Text>",
+  "elapsed_sec": 2.4873673915863037,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 202,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

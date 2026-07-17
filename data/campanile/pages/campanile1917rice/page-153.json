@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        449.0664528034067,
+        735.438,
+        1211.4128772178851,
+        795.9380000000001
+      ],
+      "text": "THE TRACK TEAM OF 1916"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        235.91620156139103,
+        847.0,
+        1484.1429496096523,
+        1620.19
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.19838183108595,
+        1644.874,
+        1412.9617771469127,
+        1716.748
+      ],
+      "text": "TOP FOW: ROE (ASSISTANT COACH), SPILLER, SANFORD, EASTERWOOD, FENDLEY, WATERS (CAPTAIN), GEORGE, BRICK, ARBUCKLE (COACH) BOTTOM ROW: COLSTON, KINGSLAND, FARTHING, LAMAR, LILLARD, WHITE"
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.3039>THE TRACK TEAM OF 1916<x_0.6924><y_0.3289><class_Section-header>\n\n<x_0.1963><y_0.35><x_0.8311><y_0.6695><class_Picture>\n\n<x_0.2295><y_0.6797>TOP FOW: ROE (ASSISTANT COACH), SPILLER, SANFORD, EASTERWOOD, FENDLEY, WATERS (CAPTAIN), GEORGE, BRICK, ARBUCKLE (COACH) BOTTOM ROW: COLSTON, KINGSLAND, FARTHING, LAMAR, LILLARD, WHITE<x_0.7949><y_0.7094><class_Text>",
+  "elapsed_sec": 2.187377452850342,
+  "image_size": [
+    1665,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.71",
+  "page": 153,
+  "render_size": [
+    1665,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.71",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

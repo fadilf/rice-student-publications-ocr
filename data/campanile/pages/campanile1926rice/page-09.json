@@ -1,0 +1,79 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        229.4074754098361,
+        356.92799999999994,
+        1371.467960655738,
+        672.4079999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        497.647912568306,
+        792.0,
+        1285.6310207650272,
+        1163.184
+      ],
+      "text": "Rice, the beautiful! What a vision of loveliness unfolds itself as we strive to reflect something of her personality! Magnificent, splendid, she towers from a brief and brilliant past into a glorious future- a future rich in prospect, bright in promise."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        503.87109071038253,
+        1159.224,
+        1283.4850972677593,
+        1214.9279999999999
+      ],
+      "text": "Here we have worked and played."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        506.0170142076503,
+        1216.7759999999998,
+        1252.1546142076502,
+        1313.9279999999999
+      ],
+      "text": "Here we have raised our ideals. Here we have learned to learn."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        495.5019890710383,
+        1317.888,
+        1172.3262601092897,
+        1685.1119999999999
+      ],
+      "text": "Prospective today, retrospective tomorrow, this Campanile aims to add to the record of cherished campus and classroom experiences something of the strength and the spirit, the hope and the will, of our youthful Alma Mater."
+    }
+  ],
+  "raw_text": "<x_0.167><y_0.1352><x_0.6992><y_0.2547><class_Picture>\n\n<x_0.292><y_0.3>Rice, the beautiful! What a vision of loveliness unfolds itself as we strive to reflect something of her personality! Magnificent, splendid, she towers from a brief and brilliant past into a glorious future- a future rich in prospect, bright in promise.<x_0.6592><y_0.4406><class_Text>\n\n<x_0.2949><y_0.4391>Here we have worked and played.<x_0.6582><y_0.4602><class_Text>\n\n<x_0.2959><y_0.4609>Here we have raised our ideals. Here we have learned to learn.<x_0.6436><y_0.4977><class_Text>\n\n<x_0.291><y_0.4992>Prospective today, retrospective tomorrow, this Campanile aims to add to the record of cherished campus and classroom experiences something of the strength and the spirit, the hope and the will, of our youthful Alma Mater.<x_0.6064><y_0.6383><class_Text>",
+  "elapsed_sec": 3.384918212890625,
+  "image_size": [
+    1888,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.64",
+  "page": 9,
+  "render_size": [
+    1888,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.64",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        503.6727983298538,
+        474.47999999999996,
+        1109.153416283925,
+        549.36
+      ],
+      "text": "William Marsh Rice"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.26620793319415,
+        596.16,
+        1272.9549361169102,
+        866.16
+      ],
+      "text": "William Marsh Rice was born in Massachusetts in 1816; while still a young man, he came to Texas to make his fortune; he made it; he died at the hands of his valet in 1900. As the years pass on, people try to put into the character of this man something of romantic idealism, something of sentimental phi- lanthropism, something of mystic humanism; the image of what he might have been displaces the memory of what he was."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        334.21622602644396,
+        888.72,
+        1274.90495421016,
+        1627.44
+      ],
+      "text": "Endowed with New England shrewdness, thrifty, farsighted, astute, determined, quick to see and to seize opportunities, he was the highest type of the pre-war business man, the embodi- ment of the wholly American spirit of expansion which, at the end of the nineteenth century, was developing the resources, building the cities, populating the then barren acres of the Middle West. If in life he was an idealist, he was an idealist of the present, skillfully dealing with the tangible, material facts of his day; if he was a philanthropist, he was a philan- thropist for the sake of the material betterment of his city and its people as a whole; if he was a humanist, he was a humanist strong in the belief that the highest joy, the highest worth, and the highest destiny of man lie in material accomplishment, in material creation. And he himself was a creator, a creator of businesses, and cities, and fortunes, a creator of a university, the greatest, in things that matter, between the Mississippi River and the Rocky Mountains, and through this university, a creator, we hope, of men and women. He was a creator in life, a creator in death, a creator after death."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        334.21622602644396,
+        1651.92,
+        1271.0049180236604,
+        1882.56
+      ],
+      "text": "His character lacked nothing: it was complete. Calmly, wisely, greatly, he planned, worked, and achieved. His was the doctrine of creation, of accomplishment; and with this fact in mind, the greatest praise that we can give him (how much, by the way, would such a man value our praise?) is that he fought a good fight and kept faith with himself."
+    }
+  ],
+  "raw_text": "<x_0.3262><y_0.1977>William Marsh Rice<x_0.6367><y_0.2289><class_Title>\n\n<x_0.2383><y_0.2484>William Marsh Rice was born in Massachusetts in 1816; while still a young man, he came to Texas to make his fortune; he made it; he died at the hands of his valet in 1900. As the years pass on, people try to put into the character of this man something of romantic idealism, something of sentimental phi- lanthropism, something of mystic humanism; the image of what he might have been displaces the memory of what he was.<x_0.7207><y_0.3609><class_Text>\n\n<x_0.2393><y_0.3703>Endowed with New England shrewdness, thrifty, farsighted, astute, determined, quick to see and to seize opportunities, he was the highest type of the pre-war business man, the embodi- ment of the wholly American spirit of expansion which, at the end of the nineteenth century, was developing the resources, building the cities, populating the then barren acres of the Middle West. If in life he was an idealist, he was an idealist of the present, skillfully dealing with the tangible, material facts of his day; if he was a philanthropist, he was a philan- thropist for the sake of the material betterment of his city and its people as a whole; if he was a humanist, he was a humanist strong in the belief that the highest joy, the highest worth, and the highest destiny of man lie in material accomplishment, in material creation. And he himself was a creator, a creator of businesses, and cities, and fortunes, a creator of a university, the greatest, in things that matter, between the Mississippi River and the Rocky Mountains, and through this university, a creator, we hope, of men and women. He was a creator in life, a creator in death, a creator after death.<x_0.7217><y_0.6781><class_Text>\n\n<x_0.2393><y_0.6883>His character lacked nothing: it was complete. Calmly, wisely, greatly, he planned, worked, and achieved. His was the doctrine of creation, of accomplishment; and with this fact in mind, the greatest praise that we can give him (how much, by the way, would such a man value our praise?) is that he fought a good fight and kept faith with himself.<x_0.7197><y_0.7844><class_Text>",
+  "elapsed_sec": 2.1350516080856323,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 115,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

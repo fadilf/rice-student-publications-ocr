@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        436.32924444444444,
+        483.84000000000003,
+        1358.3673600000002,
+        1891.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        756.4190577777777,
+        1925.52,
+        1040.2281244444443,
+        1959.3600000000001
+      ],
+      "text": "_Miss IIa Brown_"
+    }
+  ],
+  "raw_text": "<x_0.291><y_0.2016><x_0.7637><y_0.7883><class_Picture>\n\n<x_0.4551><y_0.8023>_Miss IIa Brown_<x_0.6006><y_0.8164><class_Caption>",
+  "elapsed_sec": 2.0074011087417603,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 142,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

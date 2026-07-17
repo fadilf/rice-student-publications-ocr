@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        639.6342357836338,
+        315.12,
+        927.4560388349514,
+        601.9200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        287.2232687933426,
+        849.36,
+        1287.672342857143,
+        1057.44
+      ],
+      "text": "TEOLIN PILOT COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        104.18811539528431,
+        1156.8,
+        1474.4150313453536,
+        1233.84
+      ],
+      "text": "_Booksellers, Stationers and Office Outfitters_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        325.27428682385573,
+        1331.28,
+        1241.8159877947294,
+        1366.8
+      ],
+      "text": "409 Main Street 1010 Preston Avenue"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        510.06564105409154,
+        1428.72,
+        1064.6348371705963,
+        1479.36
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        632.0240321775312,
+        1773.84,
+        938.9689109570043,
+        2002.5600000000002
+      ],
+      "text": "_Booksellers to Rice Institute and to all Houston’s Public and Private Schools_"
+    }
+  ],
+  "raw_text": "<x_0.3945><y_0.1313><x_0.542><y_0.2508><class_Picture>\n\n<x_0.2139><y_0.3539>TEOLIN PILOT COMPANY<x_0.7266><y_0.4406><class_Title>\n\n<x_0.1201><y_0.482>_Booksellers, Stationers and Office Outfitters_<x_0.8223><y_0.5141><class_Caption>\n\n<x_0.2334><y_0.5547>409 Main Street 1010 Preston Avenue<x_0.7031><y_0.5695><class_Text>\n\n<x_0.3281><y_0.5953>HOUSTON, TEXAS<x_0.6123><y_0.6164><class_Text>\n\n<x_0.3906><y_0.7391>_Booksellers to Rice Institute and to all Houston’s Public and Private Schools_<x_0.5479><y_0.8344><class_Caption>",
+  "elapsed_sec": 1.6676287353038788,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 191,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

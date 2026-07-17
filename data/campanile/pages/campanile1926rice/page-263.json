@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        205.92084494382019,
+        63.839999999999996,
+        1310.5663101123596,
+        136.8
+      ],
+      "text": "620 Rice Institute 220"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        171.79073258426968,
+        281.28,
+        1337.2853123595505,
+        699.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        489.6883505617978,
+        735.12,
+        1019.1926651685393,
+        750.0
+      ],
+      "text": "HERTING SMASHES THROUGH ARKANSAS LINE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        173.54599550561798,
+        813.84,
+        1339.235604494382,
+        1318.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        430.7895280898876,
+        1346.1599999999999,
+        1074.3859325842695,
+        1361.2800000000002
+      ],
+      "text": "ARKANSAS GOES FOR A NICE GAIN AROUND RIGHT END"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        175.49628764044942,
+        1423.1999999999998,
+        1342.941159550562,
+        1929.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        522.0631999999999,
+        1966.8,
+        994.4239550561798,
+        1981.9199999999998
+      ],
+      "text": "MURRAY PLUNGES SOUTHWESTERN LINE"
+    }
+  ],
+  "raw_text": "<x_0.1777><y_0.0266>620 Rice Institute 220<x_0.7441><y_0.057><class_Title>\n\n<x_0.1602><y_0.1172><x_0.7578><y_0.2914><class_Picture>\n\n<x_0.3232><y_0.3063>HERTING SMASHES THROUGH ARKANSAS LINE<x_0.5947><y_0.3125><class_Caption>\n\n<x_0.1611><y_0.3391><x_0.7588><y_0.5492><class_Picture>\n\n<x_0.293><y_0.5609>ARKANSAS GOES FOR A NICE GAIN AROUND RIGHT END<x_0.623><y_0.5672><class_Caption>\n\n<x_0.1621><y_0.593><x_0.7607><y_0.8039><class_Picture>\n\n<x_0.3398><y_0.8195>MURRAY PLUNGES SOUTHWESTERN LINE<x_0.582><y_0.8258><class_Caption>",
+  "elapsed_sec": 1.7346858978271484,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 263,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

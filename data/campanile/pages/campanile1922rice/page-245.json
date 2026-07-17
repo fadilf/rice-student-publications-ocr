@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        160.63484249084252,
+        298.08,
+        1345.3540805860807,
+        1460.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        168.24169963369965,
+        1687.4399999999998,
+        1343.4036043956046,
+        2040.0
+      ],
+      "text": "E DDIE DYER made the 1921 baseball team. With Eddie in the box the Owls had morale; without him they were never dependable. He was called upon to pitch seven of the twelve games played; he won three of these and should have won two more. The bright spot of the season was the Baylor game in which he twirled a no-hit brand of ball. Dyer is really a remarkable player for Texas college baseball. His marvelous portside pitching arm, his ability in the field and at the bat, and his knowledge of “inside” stuff gives him the palm among state hurlers. He refused an offer from the St. Louis Cardinals to return to Rice in 1922 and was back with the team that year."
+    }
+  ],
+  "raw_text": "<x_0.1719><y_0.1242><x_0.7793><y_0.6086><class_Picture>\n\n<x_0.1758><y_0.7031>E DDIE DYER made the 1921 baseball team. With Eddie in the box the Owls had morale; without him they were never dependable. He was called upon to pitch seven of the twelve games played; he won three of these and should have won two more. The bright spot of the season was the Baylor game in which he twirled a no-hit brand of ball. Dyer is really a remarkable player for Texas college baseball. His marvelous portside pitching arm, his ability in the field and at the bat, and his knowledge of “inside” stuff gives him the palm among state hurlers. He refused an offer from the St. Louis Cardinals to return to Rice in 1922 and was back with the team that year.<x_0.7783><y_0.85><class_Text>",
+  "elapsed_sec": 1.6767111122608185,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 245,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

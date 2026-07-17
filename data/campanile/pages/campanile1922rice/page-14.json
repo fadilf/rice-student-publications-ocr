@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        377.31766624203823,
+        586.8,
+        1321.782868789809,
+        686.16
+      ],
+      "text": "# ORDER OF BOOKS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        523.970119745223,
+        828.72,
+        1110.384917197452,
+        888.72
+      ],
+      "text": "I. UNIVERSITY"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        499.20301656050964,
+        965.52,
+        965.6826292993632,
+        1027.44
+      ],
+      "text": "II. CAMPUS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        474.43591337579625,
+        1104.48,
+        1159.919123566879,
+        1164.48
+      ],
+      "text": "III. VANITY FAIR"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        464.88010191082805,
+        1243.2,
+        927.6543999999999,
+        1301.28
+      ],
+      "text": "IV. SPORTS"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        483.79670828025473,
+        1378.0800000000002,
+        1017.1670012738854,
+        1440.0
+      ],
+      "text": "V. The RACK"
+    }
+  ],
+  "raw_text": "<x_0.2686><y_0.2445># ORDER OF BOOKS<x_0.7529><y_0.2859><class_Title>\n\n<x_0.3438><y_0.3453>I. UNIVERSITY<x_0.6445><y_0.3703><class_List-item>\n\n<x_0.3311><y_0.4023>II. CAMPUS<x_0.5703><y_0.4281><class_List-item>\n\n<x_0.3184><y_0.4602>III. VANITY FAIR<x_0.6699><y_0.4852><class_List-item>\n\n<x_0.3135><y_0.518>IV. SPORTS<x_0.5508><y_0.5422><class_List-item>\n\n<x_0.3232><y_0.5742>V. The RACK<x_0.5967><y_0.6><class_List-item>",
+  "elapsed_sec": 0.9432874321937561,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.60",
+  "page": 14,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

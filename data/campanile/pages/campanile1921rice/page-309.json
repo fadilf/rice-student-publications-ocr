@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        194.39213248407648,
+        457.44,
+        1403.6898242038217,
+        1426.8000000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        401.889752866242,
+        1498.08,
+        1190.3417070063695,
+        1614.48
+      ],
+      "text": "An' now friens, our show am almos' ovah You- all kin read de ads an go home. Many uv yu will hev miles t'go, it's gettin late an' we'll be showin' again."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        401.889752866242,
+        1636.8000000000002,
+        1190.3417070063695,
+        1745.52
+      ],
+      "text": "Ef yn liked our efferts, stop in frunt uv yer neighbor's house, git out an' go ter his doah. Wake him wid er"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        403.8399184713376,
+        1775.52,
+        1192.291872611465,
+        1845.1200000000001
+      ],
+      "text": "Knock! Knock! Knock! an' tell i myer liked our efferts."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        468.58541656050954,
+        1874.88,
+        940.9155261146498,
+        1910.64
+      ],
+      "text": "But if yer didn't like 'em--don't"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        468.58541656050954,
+        1948.08,
+        950.4713375796179,
+        1978.0800000000002
+      ],
+      "text": "KNOCK! KNOCK! KNOCR!"
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1906><x_0.7949><y_0.5945><class_Picture>\n\n<x_0.2812><y_0.6242>An' now friens, our show am almos' ovah You- all kin read de ads an go home. Many uv yu will hev miles t'go, it's gettin late an' we'll be showin' again.<x_0.6855><y_0.6727><class_Text>\n\n<x_0.2812><y_0.682>Ef yn liked our efferts, stop in frunt uv yer neighbor's house, git out an' go ter his doah. Wake him wid er<x_0.6855><y_0.7273><class_Text>\n\n<x_0.2822><y_0.7398>Knock! Knock! Knock! an' tell i myer liked our efferts.<x_0.6865><y_0.7688><class_Text>\n\n<x_0.3154><y_0.7812>But if yer didn't like 'em--don't<x_0.5576><y_0.7961><class_Text>\n\n<x_0.3154><y_0.8117>KNOCK! KNOCK! KNOCR!<x_0.5625><y_0.8242><class_Text>",
+  "elapsed_sec": 7.0351725816726685,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 309,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        210.39007710508005,
+        384.48,
+        1385.2759782881003,
+        1085.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        408.3169135699373,
+        1177.44,
+        1193.0041942936675,
+        1327.44
+      ],
+      "text": "W. M. DARLING.....Editor in Chief<br> BUFORD GOODWIN Editor in Chief (Third Term)<br> J. C. RITTER.....Business Manager<br> R. S. BICKFORD.....Managing Editor"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        558.8583103688238,
+        1411.92,
+        1027.252656367432,
+        1440.0
+      ],
+      "text": "## EDITORIAL DEPARTMENT"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        406.5618972860125,
+        1471.9199999999998,
+        1194.9542123869173,
+        1818.72
+      ],
+      "text": "SYBILMARIE DENNISTON.....Associate Editor<br> BUFORD GOODWIN.....News Editor<br> Hyman Plenn.....Assistant News Editor<br> Ben Mitchell.....Sports Editor<br> MARY MACKenzie.....Society Editor<br> Hazel Cannan.....Hoots Editor<br> J. H. Hughes.....Exchange Editor<br> Sarah Lane.....Ex-Studes Editor<br> Jack Glenn.....Cartoon Editor"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        576.0184695894225,
+        1901.28,
+        1015.942551426583,
+        1929.36
+      ],
+      "text": "## BUSINESS DEPARTMENT"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        410.2669316631871,
+        1961.2800000000002,
+        1191.0541762004177,
+        2034.48
+      ],
+      "text": "R. V. LogSDon.....Assistant Business Manager<br> R, H. Hannan.....Circulation Manager"
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.1602><x_0.7783><y_0.4523><class_Picture>\n\n<x_0.2773><y_0.4906>W. M. DARLING.....Editor in Chief<br> BUFORD GOODWIN Editor in Chief (Third Term)<br> J. C. RITTER.....Business Manager<br> R. S. BICKFORD.....Managing Editor<x_0.6797><y_0.5531><class_List-item>\n\n<x_0.3545><y_0.5883>## EDITORIAL DEPARTMENT<x_0.5947><y_0.6><class_Section-header>\n\n<x_0.2764><y_0.6133>SYBILMARIE DENNISTON.....Associate Editor<br> BUFORD GOODWIN.....News Editor<br> Hyman Plenn.....Assistant News Editor<br> Ben Mitchell.....Sports Editor<br> MARY MACKenzie.....Society Editor<br> Hazel Cannan.....Hoots Editor<br> J. H. Hughes.....Exchange Editor<br> Sarah Lane.....Ex-Studes Editor<br> Jack Glenn.....Cartoon Editor<x_0.6807><y_0.7578><class_List-item>\n\n<x_0.3633><y_0.7922>## BUSINESS DEPARTMENT<x_0.5889><y_0.8039><class_Section-header>\n\n<x_0.2783><y_0.8172>R. V. LogSDon.....Assistant Business Manager<br> R, H. Hannan.....Circulation Manager<x_0.6787><y_0.8477><class_List-item>",
+  "elapsed_sec": 1.9660909175872803,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 187,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

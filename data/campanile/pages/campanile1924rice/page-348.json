@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        340.98938845331435,
+        405.12,
+        1352.7879686386314,
+        886.8
+      ],
+      "text": "CARTER INVESTMENT COMPANY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        645.9336963649323,
+        1016.16,
+        1051.7456992159657,
+        1070.64
+      ],
+      "text": "1201 Capitol Ave."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        602.0357633642195,
+        1179.36,
+        1091.7415937277265,
+        1224.48
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        685.9295908766928,
+        1355.52,
+        998.28777191732,
+        1376.16
+      ],
+      "text": "PHONE PRESTON 796"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        586.8178132573057,
+        1642.56,
+        1101.3015880256594,
+        1918.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        207.73477405559512,
+        2325.12,
+        297.28655737704923,
+        2358.72
+      ],
+      "text": "[ 3ob ]"
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1688>CARTER INVESTMENT COMPANY<x_0.7715><y_0.3695><class_Title>\n\n<x_0.4092><y_0.4234>1201 Capitol Ave.<x_0.6172><y_0.4461><class_Text>\n\n<x_0.3867><y_0.4914>HOUSTON, TEXAS<x_0.6377><y_0.5102><class_Text>\n\n<x_0.4297><y_0.5648>PHONE PRESTON 796<x_0.5898><y_0.5734><class_Text>\n\n<x_0.3789><y_0.6844><x_0.6426><y_0.7992><class_Picture>\n\n<x_0.1846><y_0.9688>[ 3ob ]<x_0.2305><y_0.9828><class_Page-footer>",
+  "elapsed_sec": 1.5859940946102142,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 348,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

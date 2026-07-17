@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.00242758620692,
+        307.44,
+        1389.2278068965516,
+        1646.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        327.9400827586207,
+        1728.72,
+        1307.290151724138,
+        1906.8
+      ],
+      "text": "Adminisbrabion"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1281><x_0.7764><y_0.6859><class_Picture>\n\n<x_0.2324><y_0.7203>Adminisbrabion<x_0.7344><y_0.7945><class_Caption>",
+  "elapsed_sec": 1.910459041595459,
+  "image_size": [
+    1700,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 29,
+  "render_size": [
+    1700,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

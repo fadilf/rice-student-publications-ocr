@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        242.13948454810497,
+        395.52,
+        843.9796618075801,
+        2143.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1078.2019731778425,
+        600.0,
+        1343.0428548104956,
+        622.5600000000001
+      ],
+      "text": "HENRY DAVIS TIMMONS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1137.2938635568512,
+        628.0799999999999,
+        1282.000737026239,
+        650.64
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        920.2335533527696,
+        841.92,
+        1116.4264303206996,
+        862.56
+      ],
+      "text": "KATHRYN WAUGH"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        979.1304209912537,
+        868.08,
+        1124.0323172011663,
+        890.64
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1076.2517457725946,
+        1066.8,
+        1211.597527696793,
+        1087.44
+      ],
+      "text": "ROY TIPTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1135.3436361516035,
+        1094.8799999999999,
+        1278.2953049562682,
+        1115.52
+      ],
+      "text": "Bartlett, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        918.2833259475218,
+        1308.72,
+        1217.2531871720116,
+        1329.36
+      ],
+      "text": "REGINALD BANKS UPSHAW"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        977.3752163265306,
+        1335.1200000000001,
+        1104.9200886297378,
+        1357.44
+      ],
+      "text": "Dafias, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1074.496541107872,
+        1535.52,
+        1377.1718344023325,
+        1556.1599999999999
+      ],
+      "text": "DAVID ROBERTSON WATSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1133.3934087463558,
+        1561.92,
+        1287.6563965014577,
+        1582.56
+      ],
+      "text": "Brenham, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1648><x_0.5205><y_0.893><class_Picture>\n\n<x_0.6406><y_0.25>HENRY DAVIS TIMMONS<x_0.7764><y_0.2594><class_Section-header>\n\n<x_0.6709><y_0.2617>Houston, Texas<x_0.7451><y_0.2711><class_Text>\n\n<x_0.5596><y_0.3508>KATHRYN WAUGH<x_0.6602><y_0.3594><class_Section-header>\n\n<x_0.5898><y_0.3617>Houston, Texas<x_0.6641><y_0.3711><class_Text>\n\n<x_0.6396><y_0.4445>ROY TIPTON<x_0.709><y_0.4531><class_Section-header>\n\n<x_0.6699><y_0.4562>Bartlett, Texas<x_0.7432><y_0.4648><class_Text>\n\n<x_0.5586><y_0.5453>REGINALD BANKS UPSHAW<x_0.7119><y_0.5539><class_Section-header>\n\n<x_0.5889><y_0.5563>Dafias, Texas<x_0.6543><y_0.5656><class_Text>\n\n<x_0.6387><y_0.6398>DAVID ROBERTSON WATSON<x_0.7939><y_0.6484><class_Section-header>\n\n<x_0.6689><y_0.6508>Brenham, Texas<x_0.748><y_0.6594><class_Text>",
+  "elapsed_sec": 1.0024262070655823,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 85,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

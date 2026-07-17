@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        547.35320361865,
+        601.9200000000001,
+        1008.3374808629088,
+        676.8
+      ],
+      "text": "## Builders of Rice"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        311.206012526096,
+        723.8399999999999,
+        1255.7947768963115,
+        1338.7199999999998
+      ],
+      "text": "Besides Dr. Lovett, there are now at the Institute seven members of the faculty who came here ten years ago when the Rice Institute consisted, so far as material things are concerned, of three buildings situated by the side of a muddy road far out on the prairie south of Houston. These men are Messrs. Axson, Daniell, Evans, Guerard, McCants, Watkin, and Wilson. As we, the students of Rice Institute, understand the matter, these men, in the beginning, entered their professions and later came to the Rice Institute because they realized that there are things in life beyond fortune hunting, because they possessed a love of learning for its own sake, because they hoped in universities to be able to add their part to the store of human knowledge and wisdom, and finally, because they believed that there is in the world no greater work than that of helping to bring about the intellectual and cultural, and therefore, the spiritual and moral betterment of the human race."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.10604871259574,
+        1368.72,
+        1257.7447949895613,
+        1792.56
+      ],
+      "text": "These men were all young men when they came here; some of them are now old. All of them have spent the best part of their lives in service to humanity in general, and to us students of Rice in particular. We who have been here only a year or so know them at least by tradition, and admire them; we who have been here several years know them personally, and revere them. As their students, we respect them; as men and women, we honor them; and (trusting that we take no undue liberties) as their friends we wish them long life, continued service at the Institute, and as great success in their high calling in the future as they have had in the past."
+    }
+  ],
+  "raw_text": "<x_0.3486><y_0.2508>## Builders of Rice<x_0.585><y_0.282><class_Section-header>\n\n<x_0.2275><y_0.3016>Besides Dr. Lovett, there are now at the Institute seven members of the faculty who came here ten years ago when the Rice Institute consisted, so far as material things are concerned, of three buildings situated by the side of a muddy road far out on the prairie south of Houston. These men are Messrs. Axson, Daniell, Evans, Guerard, McCants, Watkin, and Wilson. As we, the students of Rice Institute, understand the matter, these men, in the beginning, entered their professions and later came to the Rice Institute because they realized that there are things in life beyond fortune hunting, because they possessed a love of learning for its own sake, because they hoped in universities to be able to add their part to the store of human knowledge and wisdom, and finally, because they believed that there is in the world no greater work than that of helping to bring about the intellectual and cultural, and therefore, the spiritual and moral betterment of the human race.<x_0.7119><y_0.5578><class_Text>\n\n<x_0.2295><y_0.5703>These men were all young men when they came here; some of them are now old. All of them have spent the best part of their lives in service to humanity in general, and to us students of Rice in particular. We who have been here only a year or so know them at least by tradition, and admire them; we who have been here several years know them personally, and revere them. As their students, we respect them; as men and women, we honor them; and (trusting that we take no undue liberties) as their friends we wish them long life, continued service at the Institute, and as great success in their high calling in the future as they have had in the past.<x_0.7129><y_0.7469><class_Text>",
+  "elapsed_sec": 2.1350516080856323,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 117,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

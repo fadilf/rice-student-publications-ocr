@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        121.40930400582668,
+        315.12,
+        1313.4558799708668,
+        1012.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        125.3093418790969,
+        1068.72,
+        1304.0957890750183,
+        1363.1999999999998
+      ],
+      "text": "The civil engineers gave a thorough demonstration of their work-instruments, models, designs and drawings, tests with building materials. An 18-foot by 10-foot \"landscape\" model showed nearly every type of engineering construction. The wide variety of the chemical exhibit included countless types of modern instruments and apparatus, imported chemical processes, and \"freak\" features which enlivened interest all the way through. The electrical engineers demonstrated their well-equipped laboratory, gave a number of attractive electri- cal experiments, and opened their radio and wireless telephone room for inspection. The mechanical engineering laboratories were whole shows in themselves, containing every vari- ety of shop machines in operation; gasoline, steam, and oil engines: steam, water and air pumps; a 30 H. P. turbo-generator unit, a Hall-Scott airplane motor, and several types of oil burners."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        127.06435892206842,
+        1366.8,
+        1302.1457701383833,
+        1477.44
+      ],
+      "text": "Francis H. Berleth acted as general chairman of this successful show. The Board of Trustees, who aided financially; the engineering departments, which furnished the appa- ratus; and the engineering students, who did the work, all are to be given credit for the completion of a notable undertaking."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        248.94054246176256,
+        1533.84,
+        1187.874660451566,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1494><y_0.1313><x_0.7607><y_0.4219><class_Picture>\n\n<x_0.1514><y_0.4453>The civil engineers gave a thorough demonstration of their work-instruments, models, designs and drawings, tests with building materials. An 18-foot by 10-foot \"landscape\" model showed nearly every type of engineering construction. The wide variety of the chemical exhibit included countless types of modern instruments and apparatus, imported chemical processes, and \"freak\" features which enlivened interest all the way through. The electrical engineers demonstrated their well-equipped laboratory, gave a number of attractive electri- cal experiments, and opened their radio and wireless telephone room for inspection. The mechanical engineering laboratories were whole shows in themselves, containing every vari- ety of shop machines in operation; gasoline, steam, and oil engines: steam, water and air pumps; a 30 H. P. turbo-generator unit, a Hall-Scott airplane motor, and several types of oil burners.<x_0.7559><y_0.568><class_Text>\n\n<x_0.1523><y_0.5695>Francis H. Berleth acted as general chairman of this successful show. The Board of Trustees, who aided financially; the engineering departments, which furnished the appa- ratus; and the engineering students, who did the work, all are to be given credit for the completion of a notable undertaking.<x_0.7549><y_0.6156><class_Text>\n\n<x_0.2148><y_0.6391><x_0.6963><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.808471143245697,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 133,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

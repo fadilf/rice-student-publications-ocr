@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        207.07659589442812,
+        393.84,
+        1386.2664140762463,
+        976.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.73358592375365,
+        1031.28,
+        622.3776914956012,
+        1051.92
+      ],
+      "text": "ROBERT KENNERLY MADDREY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        313.7791319648094,
+        1066.8,
+        485.24445043988266,
+        1087.44
+      ],
+      "text": "Bonham, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        237.5073008797654,
+        1100.64,
+        589.9963002932551,
+        1222.56
+      ],
+      "text": "Candidate for B. A. degree; Y. M. C.A., Secretary '18-'19, President '19-'21: Architectural Society '19-\"21, Secretary '21: Life Service Band '19-’21."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        563.2718991202346,
+        1230.0,
+        1014.8557583577714,
+        1250.64
+      ],
+      "text": "MILDRED ELIZABETH McPHILLIPS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        658.4653865102639,
+        1265.52,
+        835.7827636363636,
+        1286.16
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        593.7026041055718,
+        1299.36,
+        944.2409173020529,
+        1381.9199999999998
+      ],
+      "text": "Candidate for B.A. degree; E. B. L. S. '17-'20: Tennis Club '19-20; Y. W. C.A. '18- '20."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        871.8704586510264,
+        1406.1599999999999,
+        1351.9343366568914,
+        1425.12
+      ],
+      "text": "JAMES LEWIS CALDWELL McFADDIN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1005.2973958944282,
+        1441.92,
+        1197.6350568914954,
+        1462.5600000000002
+      ],
+      "text": "Beanmont, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        923.3685747800587,
+        1468.0800000000002,
+        1275.6625055718473,
+        1571.28
+      ],
+      "text": "Candidate for B. a. degree; Les Hiboux, Treasurer '18-\"19; Business Manager Thresher '20; Glee Club '20; Editor Campanile '21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.027282111437,
+        1621.9199999999998,
+        1374.7573653958946,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1963><y_0.1641><x_0.8008><y_0.407><class_Picture>\n\n<x_0.1992><y_0.4297>ROBERT KENNERLY MADDREY<x_0.4092><y_0.4383><class_Caption>\n\n<x_0.251><y_0.4445>Bonham, Texas<x_0.3389><y_0.4531><class_Caption>\n\n<x_0.2119><y_0.4586>Candidate for B. A. degree; Y. M. C.A., Secretary '18-'19, President '19-'21: Architectural Society '19-\"21, Secretary '21: Life Service Band '19-’21.<x_0.3926><y_0.5094><class_Caption>\n\n<x_0.3789><y_0.5125>MILDRED ELIZABETH McPHILLIPS<x_0.6104><y_0.5211><class_Caption>\n\n<x_0.4277><y_0.5273>Houston, Texas<x_0.5186><y_0.5359><class_Caption>\n\n<x_0.3945><y_0.5414>Candidate for B.A. degree; E. B. L. S. '17-'20: Tennis Club '19-20; Y. W. C.A. '18- '20.<x_0.5742><y_0.5758><class_Caption>\n\n<x_0.5371><y_0.5859>JAMES LEWIS CALDWELL McFADDIN<x_0.7832><y_0.5938><class_Caption>\n\n<x_0.6055><y_0.6008>Beanmont, Texas<x_0.7041><y_0.6094><class_Caption>\n\n<x_0.5635><y_0.6117>Candidate for B. a. degree; Les Hiboux, Treasurer '18-\"19; Business Manager Thresher '20; Glee Club '20; Editor Campanile '21.<x_0.7441><y_0.6547><class_Caption>\n\n<x_0.1973><y_0.6758><x_0.7949><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 61,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

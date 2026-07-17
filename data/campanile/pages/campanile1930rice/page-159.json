@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        261.07873103448276,
+        346.79999999999995,
+        800.1114482758621,
+        427.44
+      ],
+      "text": "# ENGINEERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        140.90350344827584,
+        279.36,
+        1440.3956965517239,
+        1964.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        140.90350344827584,
+        1985.52,
+        1442.1515034482761,
+        2010.0
+      ],
+      "text": "Mayor Monteith cuts the ribbons; Chemists demonstrate dry ice; Miss Smith represents Eco; C. E.’s build bridges."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        135.24590344827584,
+        2058.72,
+        1438.4447999999998,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.1445># ENGINEERS<x_0.457><y_0.1781><class_Title>\n\n<x_0.1191><y_0.1164><x_0.7852><y_0.8187><class_Picture>\n\n<x_0.1191><y_0.8273>Mayor Monteith cuts the ribbons; Chemists demonstrate dry ice; Miss Smith represents Eco; C. E.’s build bridges.<x_0.7861><y_0.8375><class_Caption>\n\n<x_0.1162><y_0.8578><x_0.7842><y_0.8891><class_Picture>",
+  "elapsed_sec": 0.835116058588028,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 159,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

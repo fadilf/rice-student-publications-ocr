@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        296.14132739916556,
+        296.15999999999997,
+        1464.1908717663423,
+        459.35999999999996
+      ],
+      "text": "TEXACO"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        650.633731293463,
+        573.84,
+        909.7233913769124,
+        624.48
+      ],
+      "text": "Gasoline"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.3896100139082,
+        658.08,
+        987.7624456189153,
+        708.72
+      ],
+      "text": "Motor Oils"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.3896100139082,
+        742.5600000000001,
+        881.0440389429764,
+        793.2
+      ],
+      "text": "Greases"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.3896100139082,
+        826.8,
+        1151.644459527121,
+        896.16
+      ],
+      "text": "Lubricating Oils"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.3405863699583,
+        911.28,
+        934.5007910987484,
+        961.92
+      ],
+      "text": "Fuel Oils"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.3896100139082,
+        997.44,
+        907.7724150208624,
+        1063.2
+      ],
+      "text": "Asphalts"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.3896100139082,
+        1080.0,
+        890.6038230876217,
+        1149.36
+      ],
+      "text": "Roofing"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        418.07734965229486,
+        1291.92,
+        1347.912680945758,
+        1447.4399999999998
+      ],
+      "text": "_High Grade and Uniform Quality of Petroleum Products_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        410.46854186369956,
+        1588.08,
+        1361.1793201668984,
+        1740.0
+      ],
+      "text": "\"Texaco\" stands for excellent and uniform quality. It also means expert service in the choice of a petroleum product to suit your particular work and conditions. Get in touch with our local representatives."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        488.7026937413075,
+        1895.52,
+        1283.1402659248956,
+        1970.64
+      ],
+      "text": "**The Texas Company**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        654.3405863699583,
+        1991.28,
+        1123.16020472879,
+        2023.1999999999998
+      ],
+      "text": "General Offices: Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        711.5041936022253,
+        2083.2,
+        1062.0946447844226,
+        2126.16
+      ],
+      "text": "Agents Everywhere"
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1234>TEXACO<x_0.8184><y_0.1914><class_Caption>\n\n<x_0.4014><y_0.2391>Gasoline<x_0.5342><y_0.2602><class_Caption>\n\n<x_0.4023><y_0.2742>Motor Oils<x_0.5742><y_0.2953><class_Caption>\n\n<x_0.4023><y_0.3094>Greases<x_0.5195><y_0.3305><class_Caption>\n\n<x_0.4023><y_0.3445>Lubricating Oils<x_0.6582><y_0.3734><class_Caption>\n\n<x_0.4033><y_0.3797>Fuel Oils<x_0.5469><y_0.4008><class_Caption>\n\n<x_0.4023><y_0.4156>Asphalts<x_0.5332><y_0.443><class_Caption>\n\n<x_0.4023><y_0.45>Roofing<x_0.5244><y_0.4789><class_Caption>\n\n<x_0.2822><y_0.5383>_High Grade and Uniform Quality of Petroleum Products_<x_0.7588><y_0.6031><class_Caption>\n\n<x_0.2783><y_0.6617>\"Texaco\" stands for excellent and uniform quality. It also means expert service in the choice of a petroleum product to suit your particular work and conditions. Get in touch with our local representatives.<x_0.7656><y_0.725><class_Caption>\n\n<x_0.3184><y_0.7898>**The Texas Company**<x_0.7256><y_0.8211><class_Caption>\n\n<x_0.4033><y_0.8297>General Offices: Houston, Texas<x_0.6436><y_0.843><class_Caption>\n\n<x_0.4326><y_0.868>Agents Everywhere<x_0.6123><y_0.8859><class_Caption>",
+  "elapsed_sec": 1.573165774345398,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 404,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

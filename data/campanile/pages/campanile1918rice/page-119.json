@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        542.8867261146496,
+        376.8,
+        1365.6615949044585,
+        1430.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        878.1201936305732,
+        1436.16,
+        1369.3669095541402,
+        1449.36
+      ],
+      "text": "REPRODUCTION FROM PAINTING BY JAMES HENRY CHILLMAN -JR"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        198.29246369426752,
+        1978.0800000000002,
+        1493.202425477707,
+        2188.08
+      ],
+      "text": "ACTIVITIES"
+    }
+  ],
+  "raw_text": "<x_0.3535><y_0.157><x_0.7754><y_0.5961><class_Picture>\n\n<x_0.5254><y_0.5984>REPRODUCTION FROM PAINTING BY JAMES HENRY CHILLMAN -JR<x_0.7773><y_0.6039><class_Caption>\n\n<x_0.1768><y_0.8242>ACTIVITIES<x_0.8408><y_0.9117><class_Caption>",
+  "elapsed_sec": 0.865591287612915,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 119,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

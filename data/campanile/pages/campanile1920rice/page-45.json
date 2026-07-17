@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        135.46204548104959,
+        380.64,
+        1421.0519510204083,
+        952.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        139.36250029154522,
+        1066.8,
+        565.8772338192421,
+        1089.3600000000001
+      ],
+      "text": "# GEORGIA WHITSETTE COMFORT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        268.8576,
+        1108.08,
+        434.43190670553935,
+        1130.64
+      ],
+      "text": "**Dallas, Texas.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        148.91861457725943,
+        1147.44,
+        545.0098005830904,
+        1291.92
+      ],
+      "text": "Candidate for B.A. degree; Wom- an's Council '18-'20, President '19- '20; Y.W.C.A. '16-'20, Secretary '19-'20; E.B.L.S. '18-’20; Les Hiboux '16-’20, President \"18-'19; Y.W. Gym Class '19-’20; Assistant Librarian '17-'18."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        626.9193516034986,
+        1250.64,
+        937.3955545189506,
+        1273.1999999999998
+      ],
+      "text": "EMIL H. DELLA VALLE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        682.1107871720117,
+        1290.0,
+        883.9593236151604,
+        1314.48
+      ],
+      "text": "**Bridgeport, Conn.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        581.089007580175,
+        1331.28,
+        975.4249889212826,
+        1395.1200000000001
+      ],
+      "text": "Candidate for B.S. degree in C.E.; Basketball '16-17-'20; Captain Elect '17, Captain '20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1055.3843125364433,
+        1438.08,
+        1373.4664023323617,
+        1460.64
+      ],
+      "text": "BERTHA ANITA DOWNS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1120.1318623906707,
+        1475.52,
+        1306.7686250728864,
+        1496.1599999999999
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1013.4544233236153,
+        1514.8799999999999,
+        1407.790404664723,
+        1599.36
+      ],
+      "text": "Candidate for B. A. degree; Y.W. C. A. '16 '17, '19-20; E. B.L.S. ’19-20, Tennis Club '16- '17; Choral Club '16 -17; Tatlers ’17-20."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.51181807580176,
+        1910.64,
+        1423.0021784256562,
+        2270.6400000000003
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1572><y_0.1586><x_0.8164><y_0.3969><class_Picture>\n\n<x_0.1592><y_0.4445># GEORGIA WHITSETTE COMFORT<x_0.3779><y_0.4539><class_Section-header>\n\n<x_0.2256><y_0.4617>**Dallas, Texas.**<x_0.3105><y_0.4711><class_Text>\n\n<x_0.1641><y_0.4781>Candidate for B.A. degree; Wom- an's Council '18-'20, President '19- '20; Y.W.C.A. '16-'20, Secretary '19-'20; E.B.L.S. '18-’20; Les Hiboux '16-’20, President \"18-'19; Y.W. Gym Class '19-’20; Assistant Librarian '17-'18.<x_0.3672><y_0.5383><class_Text>\n\n<x_0.4092><y_0.5211>EMIL H. DELLA VALLE<x_0.5684><y_0.5305><class_Section-header>\n\n<x_0.4375><y_0.5375>**Bridgeport, Conn.**<x_0.541><y_0.5477><class_Section-header>\n\n<x_0.3857><y_0.5547>Candidate for B.S. degree in C.E.; Basketball '16-17-'20; Captain Elect '17, Captain '20.<x_0.5879><y_0.5813><class_Text>\n\n<x_0.6289><y_0.5992>BERTHA ANITA DOWNS<x_0.792><y_0.6086><class_Section-header>\n\n<x_0.6621><y_0.6148>Houston, Texas.<x_0.7578><y_0.6234><class_Section-header>\n\n<x_0.6074><y_0.6312>Candidate for B. A. degree; Y.W. C. A. '16 '17, '19-20; E. B.L.S. ’19-20, Tennis Club '16- '17; Choral Club '16 -17; Tatlers ’17-20.<x_0.8096><y_0.6664><class_Text>\n\n<x_0.1562><y_0.7961><x_0.8174><y_0.9461><class_Picture>",
+  "elapsed_sec": 1.3358919024467468,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 45,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

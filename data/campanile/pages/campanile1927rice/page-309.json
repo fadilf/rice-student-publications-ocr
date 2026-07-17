@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        557.4415956873315,
+        99.36,
+        1620.7645067385445,
+        125.52
+      ],
+      "text": "_THE SATURDAY EVENING BOAST_ 1295"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        799.5670512129379,
+        935.52,
+        1018.670102425876,
+        988.08
+      ],
+      "text": "## DOGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        748.0592991913746,
+        1104.48,
+        1064.3247008086255,
+        1410.0
+      ],
+      "text": "We feel genuine affection for dogs but how many of us have thought how human they really are. Huh?"
+    }
+  ],
+  "raw_text": "<x_0.3398><y_0.0414>_THE SATURDAY EVENING BOAST_ 1295<x_0.8848><y_0.0523><class_Page-header>\n\n<x_0.4639><y_0.3898>## DOGS<x_0.5762><y_0.4117><class_Section-header>\n\n<x_0.4375><y_0.4602>We feel genuine affection for dogs but how many of us have thought how human they really are. Huh?<x_0.5996><y_0.5875><class_Text>",
+  "elapsed_sec": 2.9293007254600525,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.59",
+  "page": 309,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

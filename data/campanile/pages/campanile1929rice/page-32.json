@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        390.0111138377641,
+        300.0,
+        1592.2017723244717,
+        926.1600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        519.555839127471,
+        944.88,
+        624.323184730743,
+        967.44
+      ],
+      "text": "LOVETT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        776.6943149284253,
+        946.8000000000001,
+        925.3585930470348,
+        969.3599999999999
+      ],
+      "text": "CALDWELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1075.9738459441037,
+        948.7199999999999,
+        1188.3499931833676,
+        971.28
+      ],
+      "text": "MCCANN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1365.4985030674848,
+        950.64,
+        1487.4344267211998,
+        973.2
+      ],
+      "text": "MCCANTS"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        656.7093660531698,
+        1138.08,
+        1317.8947184730744,
+        1168.0800000000002
+      ],
+      "text": "OFFICERS OF THE ADMINISTRATION"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        824.2980995228356,
+        1318.0800000000002,
+        1152.0618623040218,
+        1344.48
+      ],
+      "text": "EDGAR ODELL LEVETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        923.4076182685753,
+        1370.64,
+        1056.8542931152012,
+        1396.8
+      ],
+      "text": "President"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        761.4767116564417,
+        1548.72,
+        1222.4920518064077,
+        1574.88
+      ],
+      "text": "ROBERT Granville Caldwell"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        955.793799591002,
+        1601.28,
+        1028.1749638718472,
+        1627.44
+      ],
+      "text": "Dean"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        801.4716946148603,
+        1779.36,
+        1174.8882672119973,
+        1803.8400000000001
+      ],
+      "text": "Samuel Glenn McCANN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        925.3585930470348,
+        1830.0,
+        1052.9523435582823,
+        1863.84
+      ],
+      "text": "Registrar"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        812.982445807771,
+        2008.08,
+        1176.8392419904567,
+        2034.48
+      ],
+      "text": "JOHN Thomas McCANTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        946.2340231765509,
+        2060.64,
+        1043.5876646216768,
+        2086.8
+      ],
+      "text": "Bursar"
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.125><x_0.875><y_0.3859><class_Picture>\n\n<x_0.3252><y_0.3937>LOVETT<x_0.3789><y_0.4031><class_Caption>\n\n<x_0.457><y_0.3945>CALDWELL<x_0.5332><y_0.4039><class_Caption>\n\n<x_0.6104><y_0.3953>MCCANN<x_0.668><y_0.4047><class_Caption>\n\n<x_0.7588><y_0.3961>MCCANTS<x_0.8213><y_0.4055><class_Caption>\n\n<x_0.3955><y_0.4742>OFFICERS OF THE ADMINISTRATION<x_0.7344><y_0.4867><class_Section-header>\n\n<x_0.4814><y_0.5492>EDGAR ODELL LEVETT<x_0.6494><y_0.5602><class_Text>\n\n<x_0.5322><y_0.5711>President<x_0.6006><y_0.582><class_Text>\n\n<x_0.4492><y_0.6453>ROBERT Granville Caldwell<x_0.6855><y_0.6562><class_Text>\n\n<x_0.5488><y_0.6672>Dean<x_0.5859><y_0.6781><class_Text>\n\n<x_0.4697><y_0.7414>Samuel Glenn McCANN<x_0.6611><y_0.7516><class_Text>\n\n<x_0.5332><y_0.7625>Registrar<x_0.5986><y_0.7766><class_Text>\n\n<x_0.4756><y_0.8367>JOHN Thomas McCANTS<x_0.6621><y_0.8477><class_Text>\n\n<x_0.5439><y_0.8586>Bursar<x_0.5938><y_0.8695><class_Text>",
+  "elapsed_sec": 2.117022603750229,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 32,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

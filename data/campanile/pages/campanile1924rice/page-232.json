@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.0465801853172,
+        262.56,
+        1457.5577020669994,
+        611.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        638.3247213114754,
+        663.84,
+        1080.2305801853172,
+        710.64
+      ],
+      "text": "Rice 0, Arkansas 23"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.89963791874555,
+        746.16,
+        1461.2646386315039,
+        939.36
+      ],
+      "text": "_Dust! That is the one word that will recall to the minds of every member of the football squad that Arkansas game at Little Rock. The contest was staged in the league Ball Park; they hadn't had rain there for nearly three months, and the combination of alkali dust, lime, and gravel, was hard-on the complexions, anyway. We offer no alibis, they beat us, we played like a bunch of dubs."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        264.89963791874555,
+        944.88,
+        1465.1666771204561,
+        1417.44
+      ],
+      "text": "The first score was made after only slightly more than eight minutes of play. Arkansas kicked off to us, our return punt was a fizzle, giving them the ball on our 25-yard line, and they didn't lose any time in pushing the ball over for a touchdown. The try for point failed, and we came back full of determination and grit. They opened their ruthless, slashing game immediately; try as we might, we could not stop them, there seemed to be something lacking. They scored in every quarter, and before the game was over had piled up a total of 23 points, three touchdowns, two extra points, and a phenomenal dropkick from the 45- yard line, made by Williams, a substitute half back. The terrific, plunging attack of the natives left its mark, every Rice man who started the game had to come out on account of injuries before it was over, except two, Willis and Hale; how they stood the punishment we have been trying to figure out ever since."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        266.655555238774,
+        1425.12,
+        1467.1176963649323,
+        1595.52
+      ],
+      "text": "This was Arkansas' first game as a member of the Southwest Conference and, incidentally, their first victory over Rice during our athletic relations. The state went wild over the outcome, and predicted all kinds of things for Arkansas U., they had a right to, it was an achievement."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        262.9486186742694,
+        1631.28,
+        1465.1666771204561,
+        2096.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.1094><x_0.8252><y_0.2547><class_Picture>\n\n<x_0.4053><y_0.2766>Rice 0, Arkansas 23<x_0.6318><y_0.2961><class_Title>\n\n<x_0.2139><y_0.3109>_Dust! That is the one word that will recall to the minds of every member of the football squad that Arkansas game at Little Rock. The contest was staged in the league Ball Park; they hadn't had rain there for nearly three months, and the combination of alkali dust, lime, and gravel, was hard-on the complexions, anyway. We offer no alibis, they beat us, we played like a bunch of dubs.<x_0.8271><y_0.3914><class_Text>\n\n<x_0.2139><y_0.3937>The first score was made after only slightly more than eight minutes of play. Arkansas kicked off to us, our return punt was a fizzle, giving them the ball on our 25-yard line, and they didn't lose any time in pushing the ball over for a touchdown. The try for point failed, and we came back full of determination and grit. They opened their ruthless, slashing game immediately; try as we might, we could not stop them, there seemed to be something lacking. They scored in every quarter, and before the game was over had piled up a total of 23 points, three touchdowns, two extra points, and a phenomenal dropkick from the 45- yard line, made by Williams, a substitute half back. The terrific, plunging attack of the natives left its mark, every Rice man who started the game had to come out on account of injuries before it was over, except two, Willis and Hale; how they stood the punishment we have been trying to figure out ever since.<x_0.8291><y_0.5906><class_Text>\n\n<x_0.2148><y_0.5938>This was Arkansas' first game as a member of the Southwest Conference and, incidentally, their first victory over Rice during our athletic relations. The state went wild over the outcome, and predicted all kinds of things for Arkansas U., they had a right to, it was an achievement.<x_0.8301><y_0.6648><class_Text>\n\n<x_0.2129><y_0.6797><x_0.8291><y_0.8734><class_Picture>",
+  "elapsed_sec": 2.2783001363277435,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 232,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        200.12579900213825,
+        558.72,
+        1000.2387911617961,
+        999.36
+      ],
+      "text": "ASHCRAFT--Ashcraft came to Rice only this year, with an enviable record for a successful basketball and track season at Sam Houston Normal College. He took charge of the basketball and track squads early in the fall, inaugurating a new wrinkle at Rice in fall track practice. His record in basketball was not as successful as might have been hoped and his outcome in track is yet to be seen. But it appears that his appointment as basketball and track coach has only been temporary, another selection being made for next year. Ashcraft will remain as physical director."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        224.90374340698497,
+        1273.1999999999998,
+        499.217049180328,
+        1985.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        605.9378018531717,
+        1361.2800000000002,
+        1408.0018132573057,
+        1850.64
+      ],
+      "text": "COUNTRYMAN--This was Countryman’s second season as Rice baseball coach and, while the team didn’t do much, it was not because \"Bob\" didn’t put his whole soul into the making of a creditable nine. When Melton was pitching that memorable double header against Texas A. and M., Countryman showed his knowledge of baseball, as well as consideration for his men, by keeping \"Dutchy\" Wilford warm to relieve \"Peg\" if he should weaken, while, at the same time he allowed Melton to stay in till he should do so. \"Peg\" didn’t weaken. Countryman made a very popular coach."
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.2328>ASHCRAFT--Ashcraft came to Rice only this year, with an enviable record for a successful basketball and track season at Sam Houston Normal College. He took charge of the basketball and track squads early in the fall, inaugurating a new wrinkle at Rice in fall track practice. His record in basketball was not as successful as might have been hoped and his outcome in track is yet to be seen. But it appears that his appointment as basketball and track coach has only been temporary, another selection being made for next year. Ashcraft will remain as physical director.<x_0.5908><y_0.4164><class_Text>\n\n<x_0.1934><y_0.5305><x_0.334><y_0.8273><class_Picture>\n\n<x_0.3887><y_0.5672>COUNTRYMAN--This was Countryman’s second season as Rice baseball coach and, while the team didn’t do much, it was not because \"Bob\" didn’t put his whole soul into the making of a creditable nine. When Melton was pitching that memorable double header against Texas A. and M., Countryman showed his knowledge of baseball, as well as consideration for his men, by keeping \"Dutchy\" Wilford warm to relieve \"Peg\" if he should weaken, while, at the same time he allowed Melton to stay in till he should do so. \"Peg\" didn’t weaken. Countryman made a very popular coach.<x_0.7998><y_0.7711><class_Text>",
+  "elapsed_sec": 2.594492793083191,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 213,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

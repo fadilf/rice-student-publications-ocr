@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        218.3488948787062,
+        240.0,
+        1378.639051212938,
+        423.84000000000003
+      ],
+      "text": "TEXACO"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        370.72599460916445,
+        450.0,
+        1228.2130026954178,
+        553.2
+      ],
+      "text": "Stands for Excellent and Uniform Quality of Petroleum Products"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        330.7294447439353,
+        630.0,
+        1268.209552560647,
+        705.12
+      ],
+      "text": "New and Better Texaco Gasoline"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        471.7904474393531,
+        729.36,
+        1131.050652291105,
+        825.12
+      ],
+      "text": "Low End Point—High Volatility The Dry Gas—More Miles Per Gallon"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        549.8324959568733,
+        905.5200000000001,
+        1062.3736495956873,
+        960.0
+      ],
+      "text": "Texaco Motor Oil"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        330.7294447439353,
+        1005.12,
+        1270.1606037735849,
+        1087.44
+      ],
+      "text": "Clean, Clear, Golden Motor Oil. The Lubricating Film that Gives the Perfect Seal"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        481.35059838274935,
+        1181.28,
+        1127.1485498652291,
+        1250.64
+      ],
+      "text": "Texaco Home Lubricant"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        544.1744474393532,
+        1280.6399999999999,
+        1060.6177035040432,
+        1321.9199999999998
+      ],
+      "text": "Every Home has Use for a Can"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        599.3891967654987,
+        1402.5600000000002,
+        1011.0610026954179,
+        1475.52
+      ],
+      "text": "Texaco Roofing"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        540.467450134771,
+        1501.92,
+        1066.2757520215634,
+        1543.2
+      ],
+      "text": "Ready to Lay—Prepared to Stay"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        332.6804959568733,
+        1646.1599999999999,
+        1270.1606037735849,
+        1865.52
+      ],
+      "text": "TEXACO means expert service in the choice of lubricants to suit your particular work and conditions in shop or on rolling stock. Each Texaco Lubricant is designed to meet a certain set of mechanical conditions and each one is the right lubricant for the purpose."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        405.06449595687326,
+        1972.56,
+        1197.776603773585,
+        2047.4399999999998
+      ],
+      "text": "The Texas Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        639.3857466307278,
+        2060.64,
+        963.4553530997306,
+        2103.84
+      ],
+      "text": "Agents Everywhere"
+    }
+  ],
+  "raw_text": "<x_0.166><y_0.1>TEXACO<x_0.7607><y_0.1766><class_Title>\n\n<x_0.2441><y_0.1875>Stands for Excellent and Uniform Quality of Petroleum Products<x_0.6836><y_0.2305><class_Text>\n\n<x_0.2236><y_0.2625>New and Better Texaco Gasoline<x_0.7041><y_0.2938><class_Section-header>\n\n<x_0.2959><y_0.3039>Low End Point—High Volatility The Dry Gas—More Miles Per Gallon<x_0.6338><y_0.3438><class_Text>\n\n<x_0.3359><y_0.3773>Texaco Motor Oil<x_0.5986><y_0.4><class_Section-header>\n\n<x_0.2236><y_0.4188>Clean, Clear, Golden Motor Oil. The Lubricating Film that Gives the Perfect Seal<x_0.7051><y_0.4531><class_Text>\n\n<x_0.3008><y_0.4922>Texaco Home Lubricant<x_0.6318><y_0.5211><class_Section-header>\n\n<x_0.333><y_0.5336>Every Home has Use for a Can<x_0.5977><y_0.5508><class_Text>\n\n<x_0.3613><y_0.5844>Texaco Roofing<x_0.5723><y_0.6148><class_Section-header>\n\n<x_0.3311><y_0.6258>Ready to Lay—Prepared to Stay<x_0.6006><y_0.643><class_Text>\n\n<x_0.2246><y_0.6859>TEXACO means expert service in the choice of lubricants to suit your particular work and conditions in shop or on rolling stock. Each Texaco Lubricant is designed to meet a certain set of mechanical conditions and each one is the right lubricant for the purpose.<x_0.7051><y_0.7773><class_Text>\n\n<x_0.2617><y_0.8219>The Texas Company<x_0.668><y_0.8531><class_Text>\n\n<x_0.3818><y_0.8586>Agents Everywhere<x_0.5479><y_0.8766><class_Text>",
+  "elapsed_sec": 1.1915079355239868,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 399,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

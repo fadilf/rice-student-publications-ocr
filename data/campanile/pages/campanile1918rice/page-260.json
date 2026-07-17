@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        430.16454178999294,
+        459.35999999999996,
+        1272.0349113460184,
+        517.44
+      ],
+      "text": "GREAT SOUTHERN LIFE"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        578.7643151515151,
+        566.16,
+        1127.3353945031713,
+        630.0
+      ],
+      "text": "INSURANCE CO."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        550.2924425651868,
+        759.36,
+        1153.8571388301618,
+        841.92
+      ],
+      "text": "ASK ABOUT OUR MONTHLY INCOME POLICY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        432.11467004933047,
+        963.84,
+        1273.985039605356,
+        1010.64
+      ],
+      "text": "O. S. CARLTON, President"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        378.87616856941514,
+        1230.0,
+        1332.8789130373502,
+        1657.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        323.6875388301621,
+        1730.6399999999999,
+        1083.4575086680763,
+        2092.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1123.4351379844961,
+        1708.08,
+        1393.917927554616,
+        1860.0
+      ],
+      "text": "Crystal Palace"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1161.4626390415785,
+        1914.48,
+        1353.940298238196,
+        1951.92
+      ],
+      "text": "_Bathing and_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1163.4127673009161,
+        1980.0,
+        1351.9901699788581,
+        2015.52
+      ],
+      "text": "_Amusements_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1123.4351379844961,
+        2068.08,
+        1391.9677992952784,
+        2100.0
+      ],
+      "text": "Galveston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        102.73800704721634,
+        101.28,
+        1616.6225747709655,
+        2340.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2939><y_0.1914>GREAT SOUTHERN LIFE<x_0.7256><y_0.2156><class_Title>\n\n<x_0.3701><y_0.2359>INSURANCE CO.<x_0.6514><y_0.2625><class_Title>\n\n<x_0.3555><y_0.3164>ASK ABOUT OUR MONTHLY INCOME POLICY<x_0.665><y_0.3508><class_Text>\n\n<x_0.2949><y_0.4016>O. S. CARLTON, President<x_0.7266><y_0.4211><class_Text>\n\n<x_0.2676><y_0.5125><x_0.7568><y_0.6906><class_Picture>\n\n<x_0.2393><y_0.7211><x_0.6289><y_0.8719><class_Picture>\n\n<x_0.6494><y_0.7117>Crystal Palace<x_0.7881><y_0.775><class_Caption>\n\n<x_0.6689><y_0.7977>_Bathing and_<x_0.7676><y_0.8133><class_Caption>\n\n<x_0.6699><y_0.825>_Amusements_<x_0.7666><y_0.8398><class_Caption>\n\n<x_0.6494><y_0.8617>Galveston, Texas<x_0.7871><y_0.875><class_Caption>\n\n<x_0.126><y_0.0422><x_0.9023><y_0.975><class_Picture>",
+  "elapsed_sec": 6.532073378562927,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 260,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

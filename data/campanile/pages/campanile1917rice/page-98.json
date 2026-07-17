@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        295.6361678726484,
+        391.92,
+        1379.5648046309698,
+        440.64000000000004
+      ],
+      "text": "THE RICE INSTITUTE GLEE CLUB"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.69903328509403,
+        502.56,
+        1427.1585759768452,
+        1237.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        289.979531114327,
+        1278.72,
+        1389.122570188133,
+        1335.1200000000001
+      ],
+      "text": "TOP ROW: WOODRUFF, ROE, BAKER, MIDDLETON (E. B.), LILLARD, RILEY, MORGAN, DODGE MIDDLE ROW: HATHORN (E H.), BUSE, CAIN, HATHORN [J. B.), MIDDLETON E.), BRYAN, BURNETT, COEMAN BOITOM ROW: MONTGOMERY, MAVER, MADERO, TOMFOHRDE, SIMONS, VANSTON, KING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        823.2638379160637,
+        1460.64,
+        855.6432069464544,
+        1492.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        705.2546917510854,
+        1650.0,
+        968.1907727930534,
+        1687.4399999999998
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        255.64959768451516,
+        1741.92,
+        796.7361620839363,
+        1771.9199999999998
+      ],
+      "text": "_President, Albert Hall Tomfohrde_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        369.95267149059333,
+        1788.7199999999998,
+        920.4019450072358,
+        1816.8
+      ],
+      "text": "_Vice-President, Edwin H. Hawthorn_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        486.2063096960927,
+        1833.84,
+        867.151536903039,
+        1863.84
+      ],
+      "text": "_Secretary, Shirley Simons_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        602.4599479015919,
+        1878.72,
+        1139.4503270622288,
+        1908.72
+      ],
+      "text": "_Treasurer, John George Drummond_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        720.4690940665702,
+        1925.52,
+        1187.2391548480464,
+        1953.8400000000001
+      ],
+      "text": "_Director, Herbert Nelson Roe_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        834.7721678726484,
+        1970.64,
+        1402.3864081041968,
+        2002.5600000000002
+      ],
+      "text": "_Accompanist, Clarence Leon Carson_"
+    }
+  ],
+  "raw_text": "<x_0.2363><y_0.1633>THE RICE INSTITUTE GLEE CLUB<x_0.792><y_0.1836><class_Title>\n\n<x_0.2148><y_0.2094><x_0.8164><y_0.5156><class_Picture>\n\n<x_0.2334><y_0.5328>TOP ROW: WOODRUFF, ROE, BAKER, MIDDLETON (E. B.), LILLARD, RILEY, MORGAN, DODGE MIDDLE ROW: HATHORN (E H.), BUSE, CAIN, HATHORN [J. B.), MIDDLETON E.), BRYAN, BURNETT, COEMAN BOITOM ROW: MONTGOMERY, MAVER, MADERO, TOMFOHRDE, SIMONS, VANSTON, KING<x_0.7969><y_0.5563><class_Caption>\n\n<x_0.5068><y_0.6086><x_0.5234><y_0.6219><class_Picture>\n\n<x_0.4463><y_0.6875>OFFICERS<x_0.5811><y_0.7031><class_Section-header>\n\n<x_0.2158><y_0.7258>_President, Albert Hall Tomfohrde_<x_0.4932><y_0.7383><class_Text>\n\n<x_0.2744><y_0.7453>_Vice-President, Edwin H. Hawthorn_<x_0.5566><y_0.757><class_Text>\n\n<x_0.334><y_0.7641>_Secretary, Shirley Simons_<x_0.5293><y_0.7766><class_Text>\n\n<x_0.3936><y_0.7828>_Treasurer, John George Drummond_<x_0.6689><y_0.7953><class_Text>\n\n<x_0.4541><y_0.8023>_Director, Herbert Nelson Roe_<x_0.6934><y_0.8141><class_Text>\n\n<x_0.5127><y_0.8211>_Accompanist, Clarence Leon Carson_<x_0.8037><y_0.8344><class_Text>",
+  "elapsed_sec": 2.176657348871231,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 98,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

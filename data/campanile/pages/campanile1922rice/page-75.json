@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        329.08632075746544,
+        526.8,
+        599.358945375091,
+        588.72
+      ],
+      "text": "HARRISON, ELIZABETH Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.8659495994174,
+        628.0799999999999,
+        639.3343335761107,
+        690.0
+      ],
+      "text": "HORNBUCKLE, JOHN SPENCE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        279.55583976693373,
+        924.48,
+        648.8894263656227,
+        984.48
+      ],
+      "text": "JAMERSON, STEWART MARQUIS Edna, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        346.05148550619083,
+        1023.8399999999999,
+        584.1487976693372,
+        1085.52
+      ],
+      "text": "JOHNSON, FRED W. El Campo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        319.5312279679534,
+        1340.6399999999999,
+        601.3089643117262,
+        1400.64
+      ],
+      "text": "JOHNSON, TRESMER De Ridder, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        351.90154231609614,
+        1440.0,
+        570.8886689002185,
+        1500.0
+      ],
+      "text": "JORDAN, PAULINE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        294.7659874726875,
+        1736.16,
+        624.1241858703568,
+        1798.08
+      ],
+      "text": "KENNEDY, ALSO RANKIN Sabinal, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        256.7406182083029,
+        1837.4399999999998,
+        658.4445191551348,
+        1897.4399999999998
+      ],
+      "text": "KILLINGWORTH, MARY LOUISON Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        822.2461098324836,
+        421.92,
+        1290.640658412236,
+        1989.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2559><y_0.2195>HARRISON, ELIZABETH Houston, Texas<x_0.3945><y_0.2453><class_Text>\n\n<x_0.2363><y_0.2617>HORNBUCKLE, JOHN SPENCE Houston, Texas<x_0.415><y_0.2875><class_Text>\n\n<x_0.2305><y_0.3852>JAMERSON, STEWART MARQUIS Edna, Texas<x_0.4199><y_0.4102><class_Text>\n\n<x_0.2646><y_0.4266>JOHNSON, FRED W. El Campo, Texas<x_0.3867><y_0.4523><class_Text>\n\n<x_0.251><y_0.5586>JOHNSON, TRESMER De Ridder, Louisiana<x_0.3955><y_0.5836><class_Text>\n\n<x_0.2676><y_0.6>JORDAN, PAULINE Houston, Texas<x_0.3799><y_0.625><class_Text>\n\n<x_0.2383><y_0.7234>KENNEDY, ALSO RANKIN Sabinal, Texas<x_0.4072><y_0.7492><class_Text>\n\n<x_0.2188><y_0.7656>KILLINGWORTH, MARY LOUISON Houston, Texas<x_0.4248><y_0.7906><class_Text>\n\n<x_0.5088><y_0.1758><x_0.749><y_0.8289><class_Picture>",
+  "elapsed_sec": 1.071872740983963,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 75,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

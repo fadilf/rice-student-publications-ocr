@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.85577205479456,
+        262.56,
+        1572.4846641095892,
+        1012.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        718.8298695890412,
+        1074.48,
+        1204.6813983561644,
+        1102.56
+      ],
+      "text": "SATURDAY NIGHT DANCES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        385.36791671232874,
+        1153.2,
+        1557.265218630137,
+        1338.7199999999998
+      ],
+      "text": "Extreme difficulty was experienced with the Saturday night dances this year. Due to the excessive crowds (unfortunately not Rice in personnel) at Autry House the dances were moved to the University Club, but this too presented difficulties, and the final change was made to River Oaks Country Club, which proved to be a favorable move. Lee's Owls continued to furnish excellent music for the dances."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        800.7807298630138,
+        1428.72,
+        1141.8524054794518,
+        1456.8
+      ],
+      "text": "P.A.L.S. ACTIVITIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.46549479452045,
+        1507.44,
+        1555.314007671233,
+        1696.8
+      ],
+      "text": "Due to inability to secure a night date for the annual P.A.L. S. dance, the affair this year was a unique function in the form of an afternoon tea dance, on March second. The mirrored floor of McMillan's gave the setting, and the Royal Terrace Orchestra furnished the music. A portable orthophonic Victoria was raffled off, Mr. Henry Lee Borden being the lucky winner."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.46549479452045,
+        1702.5600000000002,
+        1553.3627967123286,
+        1852.5600000000002
+      ],
+      "text": "On the afternoon of April fifteenth the active club members entertained at the home of Miss Mary Tallichet with a tea in honor of the Alumnae members. Mrs. J. A. Baker, Jr., presided at the tea table, and the officers of the club formed the receiving line."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        379.70940493150687,
+        1858.08,
+        1553.3627967123286,
+        2041.92
+      ],
+      "text": "A distinctive pink and green dinner was the P.A.L .S. compliment to their new pledges, Miss Julienne Sakowitz, Eleanor Barnes, Derby Quinn, Helen Nina Scott, Pauline McDonald, Rowena McLaughlin, Bonner Sewell, Mildred Howze, and Evelyn Higginbotham. The dinner was held at Miss Cooper's Cupboard on March twelfth."
+    }
+  ],
+  "raw_text": "<x_0.2529><y_0.1094><x_0.8672><y_0.4219><class_Picture>\n\n<x_0.4297><y_0.4477>SATURDAY NIGHT DANCES<x_0.6787><y_0.4594><class_Section-header>\n\n<x_0.2588><y_0.4805>Extreme difficulty was experienced with the Saturday night dances this year. Due to the excessive crowds (unfortunately not Rice in personnel) at Autry House the dances were moved to the University Club, but this too presented difficulties, and the final change was made to River Oaks Country Club, which proved to be a favorable move. Lee's Owls continued to furnish excellent music for the dances.<x_0.8594><y_0.5578><class_Text>\n\n<x_0.4717><y_0.5953>P.A.L.S. ACTIVITIES<x_0.6465><y_0.607><class_Section-header>\n\n<x_0.2568><y_0.6281>Due to inability to secure a night date for the annual P.A.L. S. dance, the affair this year was a unique function in the form of an afternoon tea dance, on March second. The mirrored floor of McMillan's gave the setting, and the Royal Terrace Orchestra furnished the music. A portable orthophonic Victoria was raffled off, Mr. Henry Lee Borden being the lucky winner.<x_0.8584><y_0.707><class_Text>\n\n<x_0.2568><y_0.7094>On the afternoon of April fifteenth the active club members entertained at the home of Miss Mary Tallichet with a tea in honor of the Alumnae members. Mrs. J. A. Baker, Jr., presided at the tea table, and the officers of the club formed the receiving line.<x_0.8574><y_0.7719><class_Text>\n\n<x_0.2559><y_0.7742>A distinctive pink and green dinner was the P.A.L .S. compliment to their new pledges, Miss Julienne Sakowitz, Eleanor Barnes, Derby Quinn, Helen Nina Scott, Pauline McDonald, Rowena McLaughlin, Bonner Sewell, Mildred Howze, and Evelyn Higginbotham. The dinner was held at Miss Cooper's Cupboard on March twelfth.<x_0.8574><y_0.8508><class_Text>",
+  "elapsed_sec": 2.1256279945373535,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 178,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

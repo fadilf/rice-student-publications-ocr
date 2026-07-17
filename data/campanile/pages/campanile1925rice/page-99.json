@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        427.0495113006396,
+        112.55999999999999,
+        922.2061213930348,
+        161.28
+      ],
+      "text": "# Campanie"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        124.18294356787491,
+        324.47999999999996,
+        592.8167891968728,
+        380.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        168.0625171286425,
+        431.28,
+        548.9372156361052,
+        502.56
+      ],
+      "text": "SEAMAN, Dorothy Ethel Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        185.22430589907606,
+        549.36,
+        533.7256301350391,
+        620.64
+      ],
+      "text": "SIGLER, INNIS BURFORD Weimar, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        179.3736960909737,
+        785.52,
+        537.4310163468372,
+        855.12
+      ],
+      "text": "SIMPSON, IRENE PUNKIN Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        206.09148088130775,
+        903.84,
+        512.6634348258706,
+        973.2
+      ],
+      "text": "SMITH, FLOSSIE MAY Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.54788343994312,
+        1140.0,
+        499.40205259417206,
+        1209.3600000000001
+      ],
+      "text": "SMITH, FLEDA Ray Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        152.8509316275764,
+        1258.08,
+        566.0990044065387,
+        1329.36
+      ],
+      "text": "STREETMAN, FLORA McIver Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        190.87989538024166,
+        1498.08,
+        529.8252235963042,
+        1569.3600000000001
+      ],
+      "text": "TANNER, HAZEL EDITH Hubbard, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        202.3860946695096,
+        1618.0800000000002,
+        503.30245913290696,
+        1687.4399999999998
+      ],
+      "text": "TOBIN, JACK MELBA Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        183.27410262970855,
+        1863.84,
+        535.6758334044066,
+        1935.1200000000001
+      ],
+      "text": "TRAMMELL, MARY Jane Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        101.36556531627572,
+        1983.84,
+        619.3395536602701,
+        2054.88
+      ],
+      "text": "TURRENTINE, ROBERT EMMETT, Jr. Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        729.9160790334043,
+        266.15999999999997,
+        1255.4958601279318,
+        2098.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1343.0599869225302,
+        114.48,
+        1527.9392568585645,
+        2242.56
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2959><y_0.0469># Campanie<x_0.5498><y_0.0672><class_Title>\n\n<x_0.1406><y_0.1352><x_0.3809><y_0.1586><class_Picture>\n\n<x_0.1631><y_0.1797>SEAMAN, Dorothy Ethel Houston, Texas<x_0.3584><y_0.2094><class_Caption>\n\n<x_0.1719><y_0.2289>SIGLER, INNIS BURFORD Weimar, Texas<x_0.3506><y_0.2586><class_Caption>\n\n<x_0.1689><y_0.3273>SIMPSON, IRENE PUNKIN Houston, Texas<x_0.3525><y_0.3563><class_Caption>\n\n<x_0.1826><y_0.3766>SMITH, FLOSSIE MAY Houston, Texas<x_0.3398><y_0.4055><class_Caption>\n\n<x_0.1895><y_0.475>SMITH, FLEDA Ray Houston, Texas<x_0.333><y_0.5039><class_Caption>\n\n<x_0.1553><y_0.5242>STREETMAN, FLORA McIver Houston, Texas<x_0.3672><y_0.5539><class_Caption>\n\n<x_0.1748><y_0.6242>TANNER, HAZEL EDITH Hubbard, Texas<x_0.3486><y_0.6539><class_Caption>\n\n<x_0.1807><y_0.6742>TOBIN, JACK MELBA Houston, Texas<x_0.335><y_0.7031><class_Caption>\n\n<x_0.1709><y_0.7766>TRAMMELL, MARY Jane Houston, Texas<x_0.3516><y_0.8063><class_Caption>\n\n<x_0.1289><y_0.8266>TURRENTINE, ROBERT EMMETT, Jr. Houston, Texas<x_0.3945><y_0.8562><class_Caption>\n\n<x_0.4512><y_0.1109><x_0.7207><y_0.8742><class_Picture>\n\n<x_0.7656><y_0.0477><x_0.8604><y_0.9344><class_Picture>",
+  "elapsed_sec": 2.1132116615772247,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 99,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

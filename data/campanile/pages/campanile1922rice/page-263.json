@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.91331868131869,
+        301.92,
+        1312.976175824176,
+        892.5600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        511.13541391941396,
+        1003.1999999999999,
+        947.2618901098903,
+        1033.2
+      ],
+      "text": "OWLS SMITE S. M. U."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        139.56969963369966,
+        1068.72,
+        1314.926652014652,
+        1340.6399999999999
+      ],
+      "text": "With Dowell out of the quarter, Lindsey the dashes and Alexander the high jump Rice nevertheless dealt a mighty blow to the Mustangs on a Dallas field, winning 74-43. Coleman took the quarter and Goss the 100 and 220, while both places in Alex's event went to S. M. U.. Goss with 141⁄4 points garnered high point honors. McGee in the high hurdles, Hargis in the mile, McCorquodale in the vault, Lindsey in the shot put and Dyer in the broad jump were others who paved the path for the overwhelming victory."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        135.86379487179494,
+        1423.1999999999998,
+        1316.6820805860807,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1582><y_0.1258><x_0.7627><y_0.3719><class_Picture>\n\n<x_0.3516><y_0.418>OWLS SMITE S. M. U.<x_0.5752><y_0.4305><class_Section-header>\n\n<x_0.1611><y_0.4453>With Dowell out of the quarter, Lindsey the dashes and Alexander the high jump Rice nevertheless dealt a mighty blow to the Mustangs on a Dallas field, winning 74-43. Coleman took the quarter and Goss the 100 and 220, while both places in Alex's event went to S. M. U.. Goss with 141⁄4 points garnered high point honors. McGee in the high hurdles, Hargis in the mile, McCorquodale in the vault, Lindsey in the shot put and Dyer in the broad jump were others who paved the path for the overwhelming victory.<x_0.7637><y_0.5586><class_Text>\n\n<x_0.1592><y_0.593><x_0.7646><y_0.8484><class_Picture>",
+  "elapsed_sec": 1.5782878696918488,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 263,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

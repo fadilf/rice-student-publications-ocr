@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        98.12727070285317,
+        283.2,
+        1271.7596715379261,
+        823.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        248.56294502435628,
+        864.48,
+        376.16985942936674,
+        885.12
+      ],
+      "text": "ALLNOCH"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        641.1395685455811,
+        862.56,
+        734.4057842727905,
+        883.1999999999999
+      ],
+      "text": "PAYNE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        985.9123785664581,
+        860.64,
+        1174.5911036882394,
+        881.2800000000001
+      ],
+      "text": "SCHOENFIELD"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        418.12014474599863,
+        928.0799999999999,
+        925.0356854558107,
+        956.16
+      ],
+      "text": "THE SAINT EDWARDS GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        101.83450521920666,
+        965.52,
+        1273.710847599165,
+        1276.8000000000002
+      ],
+      "text": "The praise the Owls received after the Sam Houston game seemed to cause a let- down, and while the game with Saint Edwards the following Saturday was not considered a set-up, the Rice team encountered a much more determined and smoothly running football machine than they had expected. The only time during the game that the Owls displayed anything like the drive they had shown against Sam Houston was on the first play, when Ward circled the Saints’ right end behind a perfect formation of interference for a gain of 45 yards. Led by the powerful Jansing, the Saints plastered a 31 to 0 defeat on the Owls."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        502.0207153792623,
+        1306.8,
+        862.207816283925,
+        1335.1200000000001
+      ],
+      "text": "THE TRINITY GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        103.78568128044537,
+        1346.1599999999999,
+        1275.6620236604035,
+        1537.4399999999998
+      ],
+      "text": "Barry Holton brought his Trinity Tigers to Houston to give the Owls their second test against the Notre Dame style of football, but they did not fare as well as the Saint Edwards team had the week before. The Owls seemed to be playing an on-and-off schedule and the irresistible running attack so effective against Sam Houston in the opening game of the season was used again to good advantage."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        107.4929157967989,
+        1588.08,
+        1264.1500848990954,
+        2092.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        372.46262491301326,
+        2126.16,
+        999.3754933890049,
+        2161.92
+      ],
+      "text": "Murray finds an opening in the S.M.U. line"
+    }
+  ],
+  "raw_text": "<x_0.1182><y_0.118><x_0.7197><y_0.343><class_Picture>\n\n<x_0.1953><y_0.3602>ALLNOCH<x_0.2607><y_0.3688><class_Caption>\n\n<x_0.3965><y_0.3594>PAYNE<x_0.4443><y_0.368><class_Caption>\n\n<x_0.5732><y_0.3586>SCHOENFIELD<x_0.6699><y_0.3672><class_Caption>\n\n<x_0.2822><y_0.3867>THE SAINT EDWARDS GAME<x_0.542><y_0.3984><class_Section-header>\n\n<x_0.1201><y_0.4023>The praise the Owls received after the Sam Houston game seemed to cause a let- down, and while the game with Saint Edwards the following Saturday was not considered a set-up, the Rice team encountered a much more determined and smoothly running football machine than they had expected. The only time during the game that the Owls displayed anything like the drive they had shown against Sam Houston was on the first play, when Ward circled the Saints’ right end behind a perfect formation of interference for a gain of 45 yards. Led by the powerful Jansing, the Saints plastered a 31 to 0 defeat on the Owls.<x_0.7207><y_0.532><class_Text>\n\n<x_0.3252><y_0.5445>THE TRINITY GAME<x_0.5098><y_0.5563><class_Section-header>\n\n<x_0.1211><y_0.5609>Barry Holton brought his Trinity Tigers to Houston to give the Owls their second test against the Notre Dame style of football, but they did not fare as well as the Saint Edwards team had the week before. The Owls seemed to be playing an on-and-off schedule and the irresistible running attack so effective against Sam Houston in the opening game of the season was used again to good advantage.<x_0.7217><y_0.6406><class_Text>\n\n<x_0.123><y_0.6617><x_0.7158><y_0.8719><class_Picture>\n\n<x_0.2588><y_0.8859>Murray finds an opening in the S.M.U. line<x_0.5801><y_0.9008><class_Caption>",
+  "elapsed_sec": 1.7037435173988342,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 283,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

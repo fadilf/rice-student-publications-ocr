@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        1001.2800000000001,
+        1438.4377134711335,
+        1304.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        638.3247213114754,
+        1353.8400000000001,
+        1034.576729864576,
+        1396.8
+      ],
+      "text": "Spring Training Squad"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.4172><x_0.8154><y_0.5437><class_Picture>\n\n<x_0.4053><y_0.5641>Spring Training Squad<x_0.6084><y_0.582><class_Section-header>",
+  "elapsed_sec": 2.5196217000484467,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.58",
+  "page": 282,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

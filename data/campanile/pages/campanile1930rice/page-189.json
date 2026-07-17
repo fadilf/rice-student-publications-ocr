@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        156.31558620689657,
+        301.92,
+        903.1187862068966,
+        1316.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        161.97318620689651,
+        1374.48,
+        914.4339862068964,
+        1726.8000000000002
+      ],
+      "text": "There have been numerous affairs planned in the past to stimulate interest within the group. Last June a Pre-Law Ball was sponsored at the close of exams. The success of this venture gave the club a sound financial basis and paved the way for many activities in 1929-30. Three banquets and a picnic are to be included among these, and also a second annual Pre-Law Dance, which again took place on the Rice Roof at the termination of final exams."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        428.66074482758626,
+        1833.84,
+        644.039724137931,
+        1860.0
+      ],
+      "text": "_THE PICTURES_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        160.0222896551724,
+        1891.92,
+        908.7763862068966,
+        2000.64
+      ],
+      "text": "Top: Holden, Illig, Miller; Nagel, Ridley, Rosenberg; Schuhmacher, Scott, B. Sewell.<br> Bottom: R. Sewell, Trost; Tryon, Wright."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        965.9376551724139,
+        300.0,
+        1455.6126896551725,
+        331.92
+      ],
+      "text": "## HISTORY AND PURPOSE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        962.0358620689656,
+        352.56,
+        1461.2702896551723,
+        1256.1599999999999
+      ],
+      "text": "The Pre-Law Association was organized in 1922 with about fifteen charter members for a two- fold purpose: to organize those students at Rice who planned to study law, and to organize those students most vitally interested in seeing a school of law established at Rice, in order that they might stimulate interest among outside agencies in eventually securing the establishment of such a school. With these purposes still in mind, the Association has endeavored to establish contacts with Houston attorneys by inviting them to speak to the Association on topics of interest to students contemplating the study of law. At the same time it is believed that those men who have visited the meetings of the Association will be more interested in seeing a law school at Rice."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        963.9867586206898,
+        1335.1200000000001,
+        1459.3193931034482,
+        1998.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.127><y_0.1258><x_0.5098><y_0.5484><class_Picture>\n\n<x_0.1299><y_0.5727>There have been numerous affairs planned in the past to stimulate interest within the group. Last June a Pre-Law Ball was sponsored at the close of exams. The success of this venture gave the club a sound financial basis and paved the way for many activities in 1929-30. Three banquets and a picnic are to be included among these, and also a second annual Pre-Law Dance, which again took place on the Rice Roof at the termination of final exams.<x_0.5156><y_0.7195><class_Text>\n\n<x_0.2666><y_0.7641>_THE PICTURES_<x_0.377><y_0.775><class_Section-header>\n\n<x_0.1289><y_0.7883>Top: Holden, Illig, Miller; Nagel, Ridley, Rosenberg; Schuhmacher, Scott, B. Sewell.<br> Bottom: R. Sewell, Trost; Tryon, Wright.<x_0.5127><y_0.8336><class_Text>\n\n<x_0.542><y_0.125>## HISTORY AND PURPOSE<x_0.793><y_0.1383><class_Section-header>\n\n<x_0.54><y_0.1469>The Pre-Law Association was organized in 1922 with about fifteen charter members for a two- fold purpose: to organize those students at Rice who planned to study law, and to organize those students most vitally interested in seeing a school of law established at Rice, in order that they might stimulate interest among outside agencies in eventually securing the establishment of such a school. With these purposes still in mind, the Association has endeavored to establish contacts with Houston attorneys by inviting them to speak to the Association on topics of interest to students contemplating the study of law. At the same time it is believed that those men who have visited the meetings of the Association will be more interested in seeing a law school at Rice.<x_0.7959><y_0.5234><class_Text>\n\n<x_0.541><y_0.5563><x_0.7949><y_0.8328><class_Picture>",
+  "elapsed_sec": 51.899002850055695,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 189,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

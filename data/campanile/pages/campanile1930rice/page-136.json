@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        377.15707586206895,
+        301.92,
+        1087.8686896551726,
+        1132.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        373.4503724137931,
+        2068.08,
+        1668.8456827586208,
+        2148.72
+      ],
+      "text": "THE INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.1258><x_0.6045><y_0.4719><class_Picture>\n\n<x_0.2383><y_0.8617>THE INSTITUTE<x_0.9023><y_0.8953><class_Caption>",
+  "elapsed_sec": 2.0465645492076874,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 136,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

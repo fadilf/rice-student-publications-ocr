@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        321.1408673455533,
+        275.52,
+        667.8221067209776,
+        684.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        463.94934636795654,
+        691.92,
+        572.6164540393755,
+        708.72
+      ],
+      "text": "GOODRICH"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1207.0606805159537,
+        277.44,
+        1445.2699057705363,
+        682.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1256.6144423625256,
+        693.84,
+        1328.9941496266122,
+        706.8
+      ],
+      "text": "GREER"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        795.4132887983707,
+        810.0,
+        1010.796568635438,
+        841.92
+      ],
+      "text": "_Conference Meet_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.5322188730482,
+        868.08,
+        1492.8727321113372,
+        941.28
+      ],
+      "text": "The Owls scored twenty-eight points to take third place in the annual Southwestern Conference track meet held at the Texas Christian University stadium, May 15."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        311.58128336727765,
+        946.8000000000001,
+        1494.6285740665312,
+        1053.84
+      ],
+      "text": "The Texas Longhorns won the meet by amassing a total of sixty-three and one-third points. A. and M. was second with thirty-four points, and Baylor, S. M. U., T. C. U. and Arkansas finished after Rice in the order named."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.5322188730482,
+        1064.8799999999999,
+        1494.6285740665312,
+        1177.44
+      ],
+      "text": "When the last race had been run, the record showed that five marks of long standing in the Southwestern Conference had been broken. Texas University athletes made three of the new records, while men from Baylor and A. and M. made one each."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        313.5322188730482,
+        1183.2,
+        1494.6285740665312,
+        1258.08
+      ],
+      "text": "By finishing ahead of Baylor, the Owls secured a measure of revenge for the defeat sustained at the hands of the Bears earlier in the season. However, Taylor of the Bruins"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        315.4831543788187,
+        1496.1599999999999,
+        1490.921796605567,
+        2041.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        764.9786949083503,
+        2066.16,
+        1052.7416820095045,
+        2081.2799999999997
+      ],
+      "text": "STANCLIFF SETS A RECORD"
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.1148><x_0.3994><y_0.2852><class_Picture>\n\n<x_0.2949><y_0.2883>GOODRICH<x_0.3506><y_0.2953><class_Caption>\n\n<x_0.6758><y_0.1156><x_0.7979><y_0.2844><class_Picture>\n\n<x_0.7012><y_0.2891>GREER<x_0.7383><y_0.2945><class_Caption>\n\n<x_0.4648><y_0.3375>_Conference Meet_<x_0.5752><y_0.3508><class_Section-header>\n\n<x_0.2178><y_0.3617>The Owls scored twenty-eight points to take third place in the annual Southwestern Conference track meet held at the Texas Christian University stadium, May 15.<x_0.8223><y_0.3922><class_Text>\n\n<x_0.2168><y_0.3945>The Texas Longhorns won the meet by amassing a total of sixty-three and one-third points. A. and M. was second with thirty-four points, and Baylor, S. M. U., T. C. U. and Arkansas finished after Rice in the order named.<x_0.8232><y_0.4391><class_Text>\n\n<x_0.2178><y_0.4437>When the last race had been run, the record showed that five marks of long standing in the Southwestern Conference had been broken. Texas University athletes made three of the new records, while men from Baylor and A. and M. made one each.<x_0.8232><y_0.4906><class_Text>\n\n<x_0.2178><y_0.493>By finishing ahead of Baylor, the Owls secured a measure of revenge for the defeat sustained at the hands of the Bears earlier in the season. However, Taylor of the Bruins<x_0.8232><y_0.5242><class_Text>\n\n<x_0.2188><y_0.6234><x_0.8213><y_0.8508><class_Picture>\n\n<x_0.4492><y_0.8609>STANCLIFF SETS A RECORD<x_0.5967><y_0.8672><class_Caption>",
+  "elapsed_sec": 1.2373585104942322,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 266,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

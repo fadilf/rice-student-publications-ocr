@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        783.1419733333333,
+        335.52000000000004,
+        990.6834488888891,
+        408.72
+      ],
+      "text": "# Coaches"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        325.9265422222222,
+        476.15999999999997,
+        666.8875377777778,
+        956.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        403.9496533333333,
+        1040.6399999999999,
+        604.0789333333333,
+        1063.2
+      ],
+      "text": "P. H. ARBUCKLE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        285.9396977777778,
+        1546.8,
+        876.379591111111,
+        1860.0
+      ],
+      "text": "His excellent college record and his year’s coaching here have made Yerges a valuable assistant to Coach Arbuckle. His work has been the moulding of the backfield of the Varsity squad and the Freshman team. He has had charge of Freshman basketball and has assisted with the regulars."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        882.0362666666666,
+        571.9200000000001,
+        1548.7437511111111,
+        885.12
+      ],
+      "text": "Phillip H. Arbuckle, Director of Athletics, undertook the major responsibility for all Rice teams this year. While his methods have not met with popular approval at all times, his results have, on the whole, justified them. He has turned out clean, hard fighting teams, not always winners, but always men."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1093.478897777778,
+        1483.2,
+        1489.8363022222222,
+        1957.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1164.0898133333335,
+        2030.6399999999999,
+        1407.9120355555556,
+        2054.88
+      ],
+      "text": "H. F. YERGES"
+    }
+  ],
+  "raw_text": "<x_0.4688><y_0.1398># Coaches<x_0.5752><y_0.1703><class_Section-header>\n\n<x_0.2344><y_0.1984><x_0.4092><y_0.3984><class_Picture>\n\n<x_0.2744><y_0.4336>P. H. ARBUCKLE<x_0.377><y_0.443><class_Caption>\n\n<x_0.2139><y_0.6445>His excellent college record and his year’s coaching here have made Yerges a valuable assistant to Coach Arbuckle. His work has been the moulding of the backfield of the Varsity squad and the Freshman team. He has had charge of Freshman basketball and has assisted with the regulars.<x_0.5166><y_0.775><class_Text>\n\n<x_0.5195><y_0.2383>Phillip H. Arbuckle, Director of Athletics, undertook the major responsibility for all Rice teams this year. While his methods have not met with popular approval at all times, his results have, on the whole, justified them. He has turned out clean, hard fighting teams, not always winners, but always men.<x_0.8613><y_0.3688><class_Text>\n\n<x_0.6279><y_0.618><x_0.8311><y_0.8156><class_Picture>\n\n<x_0.6641><y_0.8461>H. F. YERGES<x_0.7891><y_0.8562><class_Caption>",
+  "elapsed_sec": 1.8132421374320984,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 218,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

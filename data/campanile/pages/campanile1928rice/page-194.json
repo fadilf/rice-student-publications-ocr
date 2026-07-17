@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.4089142857143,
+        279.36,
+        1468.800342857143,
+        1126.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        762.0047999999999,
+        1158.72,
+        962.1627428571428,
+        1186.8
+      ],
+      "text": "COSTOCK (_Capt.)_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        756.3473142857142,
+        1211.2800000000002,
+        988.6944000000001,
+        1243.2
+      ],
+      "text": "_The Loyola Game_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.84971428571424,
+        1263.84,
+        1480.3104,
+        1535.52
+      ],
+      "text": "Rice opened the season at New Orleans against Loyola, the Catholic eleven, one of the strongest in the south, who beat the Owls by two touchdowns in a slow and hot game. Bush Jones, guard, playing his first varsity game, led the Rice defense, and helped stop Bucky Moore, brilliant Loyola halfback, for the first time in his football career. The teamwork of the Blue and Gray eleven was promising, considering that Coach Heisman had drilled his team for only ten days. It was in this game that Rice's poor offense was the counting factor against the Owls."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        723.9630857142856,
+        1561.92,
+        1047.8053714285716,
+        1590.0
+      ],
+      "text": "_The Sam Houston Game_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        314.28308571428573,
+        1606.8,
+        1478.359542857143,
+        1642.56
+      ],
+      "text": "Sam Houston came to Rice Field with determination to carry off a victory against"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        642.0270857142857,
+        1653.8400000000001,
+        1127.7905142857142,
+        2045.52
+      ],
+      "text": "the Owls, and up to the third quarter, led the Owls 13 to 7. A last quarter rally, with Allnoch and Appling in the starring roles, produced the winning touchdowns for the Rice team, the Owls winning by a bare touchdown. This was the first time that the Bearkats had held the Owls to such a close score since 1923."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.75142857142856,
+        1680.0,
+        603.9853714285714,
+        2064.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        321.89142857142855,
+        2086.8,
+        573.3569142857142,
+        2114.88
+      ],
+      "text": "KNIPPEL (_Capt.-Elect_)"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1164.0764571428572,
+        1683.84,
+        1484.0170285714285,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1190.8032,
+        2083.2,
+        1432.7094857142858,
+        2113.2
+      ],
+      "text": "MURRAY (_Capt .- Elect_)"
+    }
+  ],
+  "raw_text": "<x_0.2129><y_0.1164><x_0.8154><y_0.4695><class_Picture>\n\n<x_0.4531><y_0.4828>COSTOCK (_Capt.)_<x_0.5557><y_0.4945><class_Caption>\n\n<x_0.4502><y_0.5047>_The Loyola Game_<x_0.5693><y_0.518><class_Section-header>\n\n<x_0.208><y_0.5266>Rice opened the season at New Orleans against Loyola, the Catholic eleven, one of the strongest in the south, who beat the Owls by two touchdowns in a slow and hot game. Bush Jones, guard, playing his first varsity game, led the Rice defense, and helped stop Bucky Moore, brilliant Loyola halfback, for the first time in his football career. The teamwork of the Blue and Gray eleven was promising, considering that Coach Heisman had drilled his team for only ten days. It was in this game that Rice's poor offense was the counting factor against the Owls.<x_0.8213><y_0.6398><class_Text>\n\n<x_0.4336><y_0.6508>_The Sam Houston Game_<x_0.5996><y_0.6625><class_Section-header>\n\n<x_0.2236><y_0.6695>Sam Houston came to Rice Field with determination to carry off a victory against<x_0.8203><y_0.6844><class_Text>\n\n<x_0.3916><y_0.6891>the Owls, and up to the third quarter, led the Owls 13 to 7. A last quarter rally, with Allnoch and Appling in the starring roles, produced the winning touchdowns for the Rice team, the Owls winning by a bare touchdown. This was the first time that the Bearkats had held the Owls to such a close score since 1923.<x_0.6406><y_0.8523><class_Text>\n\n<x_0.21><y_0.7><x_0.3721><y_0.8602><class_Picture>\n\n<x_0.2275><y_0.8695>KNIPPEL (_Capt.-Elect_)<x_0.3564><y_0.8812><class_Caption>\n\n<x_0.6592><y_0.7016><x_0.8232><y_0.8594><class_Picture>\n\n<x_0.6729><y_0.868>MURRAY (_Capt .- Elect_)<x_0.7969><y_0.8805><class_Caption>",
+  "elapsed_sec": 1.7897862195968628,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 194,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

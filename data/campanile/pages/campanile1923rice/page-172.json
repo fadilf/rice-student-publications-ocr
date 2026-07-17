@@ -1,0 +1,129 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        859.4030933333335,
+        550.7040000000001,
+        1058.3249333333333,
+        594.0
+      ],
+      "text": "FIRMIN ROZ"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.19866666666667,
+        614.592,
+        1695.4327466666666,
+        833.184
+      ],
+      "text": "Firmin Roz, journalist and educator, spoke on _The Social Equilibrium in France and the Peace Crisis_ in the physics building Monday night, March 11. He explained the conditions in which France is placed as a result of the war, i. e., one of great insecurity, but stated that there has been little trouble in France because of it, as one would expect."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1075.27728,
+        963.072,
+        1324.6269866666664,
+        1008.48
+      ],
+      "text": "ENRICO PIAZZA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        781.7227199999999,
+        1037.52,
+        1697.5786133333334,
+        1254.0
+      ],
+      "text": "Some of us may have wondered who the rather small, black bearded man was who was seen on the campus for about a week during early spring. He was Enrico Piazza, a famous naturalist, who stopped over as the guest of Mr. Beraud."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        783.8685866666667,
+        1260.0720000000001,
+        1697.5786133333334,
+        1522.224
+      ],
+      "text": "He is backed by an English organization in making an independent survey of the _Lepidoptera_ of the south, working along the Gulf coast and across to the Pacific. Rice is the only university in this section at which he stopped. He found some interesting specimens while in Texas."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        310.27581333333336,
+        907.632,
+        700.1797866666668,
+        1515.8880000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.5480800000001,
+        1540.704,
+        610.0533866666667,
+        1575.816
+      ],
+      "text": "ENRICO PIAZA"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        844.5966133333334,
+        1658.184,
+        1081.5002933333335,
+        1703.5919999999999
+      ],
+      "text": "JOHN POWELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        308.1299466666667,
+        1722.072,
+        1699.7244799999999,
+        1899.48
+      ],
+      "text": "The Rice Institute Lectureship in Music was inaugurated by John Powell, celebrated American composer-pianist, with a concert at the City Auditorium. The following afternoon he delivered a lecture on _Music and the Individual_ at the Palace Theatre."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        310.27581333333336,
+        1901.592,
+        1701.8703466666666,
+        2039.928
+      ],
+      "text": "On Monday, April 2, Dr. Lovett gave a reception at the Country Club for Mr. Powell, to which the Trustees and Faculty, representatives of the student organizations, and many friends of the Institute and of music were invited."
+    }
+  ],
+  "raw_text": "<x_0.4678><y_0.2086>FIRMIN ROZ<x_0.5605><y_0.225><class_Section-header>\n\n<x_0.21><y_0.2328>Firmin Roz, journalist and educator, spoke on _The Social Equilibrium in France and the Peace Crisis_ in the physics building Monday night, March 11. He explained the conditions in which France is placed as a result of the war, i. e., one of great insecurity, but stated that there has been little trouble in France because of it, as one would expect.<x_0.8574><y_0.3156><class_Text>\n\n<x_0.5684><y_0.3648>ENRICO PIAZZA<x_0.6846><y_0.382><class_Section-header>\n\n<x_0.4316><y_0.393>Some of us may have wondered who the rather small, black bearded man was who was seen on the campus for about a week during early spring. He was Enrico Piazza, a famous naturalist, who stopped over as the guest of Mr. Beraud.<x_0.8584><y_0.475><class_Text>\n\n<x_0.4326><y_0.4773>He is backed by an English organization in making an independent survey of the _Lepidoptera_ of the south, working along the Gulf coast and across to the Pacific. Rice is the only university in this section at which he stopped. He found some interesting specimens while in Texas.<x_0.8584><y_0.5766><class_Text>\n\n<x_0.2119><y_0.3438><x_0.3936><y_0.5742><class_Picture>\n\n<x_0.2549><y_0.5836>ENRICO PIAZA<x_0.3516><y_0.5969><class_Caption>\n\n<x_0.4609><y_0.6281>JOHN POWELL<x_0.5713><y_0.6453><class_Section-header>\n\n<x_0.2109><y_0.6523>The Rice Institute Lectureship in Music was inaugurated by John Powell, celebrated American composer-pianist, with a concert at the City Auditorium. The following afternoon he delivered a lecture on _Music and the Individual_ at the Palace Theatre.<x_0.8594><y_0.7195><class_Text>\n\n<x_0.2119><y_0.7203>On Monday, April 2, Dr. Lovett gave a reception at the Country Club for Mr. Powell, to which the Trustees and Faculty, representatives of the student organizations, and many friends of the Institute and of music were invited.<x_0.8604><y_0.7727><class_Text>",
+  "elapsed_sec": 4.809411525726318,
+  "image_size": [
+    1857,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 172,
+  "render_size": [
+    1857,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.77",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

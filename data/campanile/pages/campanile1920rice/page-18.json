@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        158.27970612244897,
+        2004.48,
+        443.9880209912537,
+        2025.12
+      ],
+      "text": "A CLOISTER GROUP"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        137.4122728862974,
+        275.52,
+        1461.0316128279883,
+        1980.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1689><y_0.8352>A CLOISTER GROUP<x_0.3154><y_0.8438><class_Caption>\n\n<x_0.1582><y_0.1148><x_0.8369><y_0.825><class_Picture>",
+  "elapsed_sec": 0.7738880813121796,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 18,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

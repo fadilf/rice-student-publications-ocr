@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        195.56754721407628,
+        326.15999999999997,
+        948.1422897360706,
+        2077.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1009.0036997067449,
+        468.72,
+        1348.0329642228737,
+        517.44
+      ],
+      "text": "GOSS, HENRY FRANK, JR.<br> Abilene, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        982.4743671554253,
+        678.72,
+        1313.89595542522,
+        725.52
+      ],
+      "text": "GRANT, WILLIAM DEWITT<br> Fort Worth, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1062.4525020527858,
+        785.52,
+        1374.7573653958946,
+        832.56
+      ],
+      "text": "GUFFEY, FRED HUDSON<br> Belton, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.1806709677421,
+        1029.36,
+        1376.7080516129033,
+        1076.16
+      ],
+      "text": "HAIR, WILLIAM WILBERN, JR. Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1085.2755307917887,
+        1134.48,
+        1378.658737829912,
+        1181.28
+      ],
+      "text": "HARRISON, ELIZABETH Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.1313571847508,
+        1363.1999999999998,
+        1233.917820527859,
+        1410.0
+      ],
+      "text": "JOHNSON, FRED W.<br> El Campo, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1028.120424633431,
+        1462.5600000000002,
+        1380.6094240469208,
+        1509.3600000000001
+      ],
+      "text": "HELLMAN, BERTHA LOUISE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        990.0820434017595,
+        1807.44,
+        1361.4926991202346,
+        1854.48
+      ],
+      "text": "HORNBUCKLE, JOHN SPENCE Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1030.07111085044,
+        1904.8799999999999,
+        1372.8066791788856,
+        1953.8400000000001
+      ],
+      "text": "HATHAWAY, MARGARET E Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.1359><x_0.5762><y_0.8656><class_Picture>\n\n<x_0.6074><y_0.1953>GOSS, HENRY FRANK, JR.<br> Abilene, Texas<x_0.7812><y_0.2156><class_Caption>\n\n<x_0.5938><y_0.2828>GRANT, WILLIAM DEWITT<br> Fort Worth, Texas<x_0.7637><y_0.3023><class_Caption>\n\n<x_0.6348><y_0.3273>GUFFEY, FRED HUDSON<br> Belton, Texas<x_0.7949><y_0.3469><class_Caption>\n\n<x_0.5957><y_0.4289>HAIR, WILLIAM WILBERN, JR. Temple, Texas<x_0.7959><y_0.4484><class_Caption>\n\n<x_0.6465><y_0.4727>HARRISON, ELIZABETH Houston, Texas<x_0.7969><y_0.4922><class_Caption>\n\n<x_0.5967><y_0.568>JOHNSON, FRED W.<br> El Campo, Texas<x_0.7227><y_0.5875><class_Caption>\n\n<x_0.6172><y_0.6094>HELLMAN, BERTHA LOUISE Houston, Texas<x_0.7979><y_0.6289><class_Caption>\n\n<x_0.5977><y_0.7531>HORNBUCKLE, JOHN SPENCE Houston, Texas<x_0.7881><y_0.7727><class_Caption>\n\n<x_0.6182><y_0.7937>HATHAWAY, MARGARET E Houston, Texas<x_0.7939><y_0.8141><class_Caption>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 100,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

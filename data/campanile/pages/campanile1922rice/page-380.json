@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.719032967033,
+        176.16000000000003,
+        1337.7472234432234,
+        855.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        316.8679853479853,
+        1094.8799999999999,
+        364.4596043956043,
+        1130.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.91750915750913,
+        1451.28,
+        364.4596043956043,
+        1485.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        206.27598534798534,
+        1213.1999999999998,
+        482.4634139194139,
+        1400.64
+      ],
+      "text": "SAVINGS DEPARTMENT"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        219.53922344322342,
+        1550.64,
+        459.6428424908425,
+        1678.0800000000002
+      ],
+      "text": "SAFETY BOXES"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        867.2923663003663,
+        1074.48,
+        1229.1056996336997,
+        1151.28
+      ],
+      "text": "_Obligation_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        693.895032967033,
+        1211.2800000000002,
+        1398.6020805860805,
+        1299.36
+      ],
+      "text": "It is a solemn duty to save in one form or another."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        691.9445567765569,
+        1350.0,
+        1396.846652014652,
+        1438.08
+      ],
+      "text": "You admire the man who keeps up his life insurance."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        690.1891282051283,
+        1488.7199999999998,
+        1394.8961758241758,
+        1586.16
+      ],
+      "text": "And think well of the man who buys his own home."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        688.2386520146521,
+        1627.44,
+        1396.846652014652,
+        1768.0800000000002
+      ],
+      "text": "Then, you can well appreciate the man who maintains a savings account."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        368.1655091575091,
+        1957.44,
+        1206.285128205128,
+        2113.2
+      ],
+      "text": "**South Texas Commercial National Bank**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        486.3643663003662,
+        2139.36,
+        1086.3308424908423,
+        2221.92
+      ],
+      "text": "213 Main Street<br> \"Houston's Bank of Service\""
+    }
+  ],
+  "raw_text": "<x_0.2227><y_0.0734><x_0.7754><y_0.3563><class_Picture>\n\n<x_0.252><y_0.4562><x_0.2764><y_0.4711><class_Picture>\n\n<x_0.251><y_0.6047><x_0.2764><y_0.6188><class_Picture>\n\n<x_0.1953><y_0.5055>SAVINGS DEPARTMENT<x_0.3369><y_0.5836><class_Caption>\n\n<x_0.2021><y_0.6461>SAFETY BOXES<x_0.3252><y_0.6992><class_Caption>\n\n<x_0.5342><y_0.4477>_Obligation_<x_0.7197><y_0.4797><class_Title>\n\n<x_0.4453><y_0.5047>It is a solemn duty to save in one form or another.<x_0.8066><y_0.5414><class_Text>\n\n<x_0.4443><y_0.5625>You admire the man who keeps up his life insurance.<x_0.8057><y_0.5992><class_Text>\n\n<x_0.4434><y_0.6203>And think well of the man who buys his own home.<x_0.8047><y_0.6609><class_Text>\n\n<x_0.4424><y_0.6781>Then, you can well appreciate the man who maintains a savings account.<x_0.8057><y_0.7367><class_Text>\n\n<x_0.2783><y_0.8156>**South Texas Commercial National Bank**<x_0.708><y_0.8805><class_Section-header>\n\n<x_0.3389><y_0.8914>213 Main Street<br> \"Houston's Bank of Service\"<x_0.6465><y_0.9258><class_Text>",
+  "elapsed_sec": 1.2127408385276794,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 380,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

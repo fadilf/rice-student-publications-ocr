@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        143.06793236151606,
+        240.0,
+        1476.2433865889213,
+        350.64000000000004
+      ],
+      "text": "Southwestern Paper Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        377.29024373177845,
+        530.64,
+        1240.070847813411,
+        583.1999999999999
+      ],
+      "text": "FINE PAPERS, STATIONERY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        499.37447930029157,
+        643.2,
+        1116.4264303206996,
+        708.72
+      ],
+      "text": "WRAPPING PAPERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        579.3338029154519,
+        903.84,
+        1038.2223113702623,
+        948.7199999999999
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        257.3512583090379,
+        1046.16,
+        1363.9102880466473,
+        1089.3600000000001
+      ],
+      "text": "BUTLER BRANDS OF PAPER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.02725597667637,
+        1470.0,
+        693.6171288629738,
+        1794.48
+      ],
+      "text": "W HEN YOU are talking about life insurance, you will no- doubt think of the Union Central because it is so well and favorably known. This company is fifty-three years old with assets of $137,000,- 000.00. For further information see—"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        255.59605364431482,
+        1865.52,
+        662.9985586005831,
+        2015.52
+      ],
+      "text": "E. D. SHEPHERD GENERAL AGENT 203 SCANLAN BUILDING Phone Preston 6054"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        916.3330985422741,
+        1348.08,
+        1268.7391906705539,
+        1406.1599999999999
+      ],
+      "text": "_Compliments of_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        874.4032093294461,
+        1657.44,
+        1461.0316128279883,
+        1886.16
+      ],
+      "text": "BRAZOS HOTEL"
+    }
+  ],
+  "raw_text": "<x_0.1611><y_0.1>Southwestern Paper Company<x_0.8447><y_0.1461><class_Title>\n\n<x_0.2812><y_0.2211>FINE PAPERS, STATIONERY<x_0.7236><y_0.243><class_Text>\n\n<x_0.3438><y_0.268>WRAPPING PAPERS<x_0.6602><y_0.2953><class_Text>\n\n<x_0.3848><y_0.3766>HOUSTON, TEXAS<x_0.6201><y_0.3953><class_Text>\n\n<x_0.2197><y_0.4359>BUTLER BRANDS OF PAPER<x_0.7871><y_0.4539><class_Text>\n\n<x_0.2021><y_0.6125>W HEN YOU are talking about life insurance, you will no- doubt think of the Union Central because it is so well and favorably known. This company is fifty-three years old with assets of $137,000,- 000.00. For further information see—<x_0.4434><y_0.7477><class_Text>\n\n<x_0.2188><y_0.7773>E. D. SHEPHERD GENERAL AGENT 203 SCANLAN BUILDING Phone Preston 6054<x_0.4277><y_0.8398><class_Text>\n\n<x_0.5576><y_0.5617>_Compliments of_<x_0.7383><y_0.5859><class_Caption>\n\n<x_0.5361><y_0.6906>BRAZOS HOTEL<x_0.8369><y_0.7859><class_Caption>",
+  "elapsed_sec": 1.2726895809173584,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 291,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

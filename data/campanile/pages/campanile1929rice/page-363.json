@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        328.56116353514267,
+        326.15999999999997,
+        1210.882978427279,
+        436.8
+      ],
+      "text": "# Be Old College Inn"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        709.625848295059,
+        545.52,
+        823.9647654836465,
+        575.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        364.8530382741824,
+        755.5200000000001,
+        1165.0303409881697,
+        930.0
+      ],
+      "text": "It is more than an eating place\nIt is part of your college days"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        275.29405706332636,
+        1411.92,
+        1264.1500848990954,
+        1498.08
+      ],
+      "text": "MORNING GLORY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        549.6294112734864,
+        1586.16,
+        978.302791927627,
+        1620.0
+      ],
+      "text": "BUTTER AND EGGS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        326.80510508002783,
+        1904.8799999999999,
+        1203.273391788448,
+        1931.28
+      ],
+      "text": "\"ARISTOCRATS OF THE DINING TABLE\""
+    }
+  ],
+  "raw_text": "<x_0.2363><y_0.1359># Be Old College Inn<x_0.6885><y_0.182><class_Title>\n\n<x_0.4316><y_0.2273><x_0.4902><y_0.2398><class_Picture>\n\n<x_0.2549><y_0.3148>It is more than an eating place\nIt is part of your college days<x_0.665><y_0.3875><class_Caption>\n\n<x_0.209><y_0.5883>MORNING GLORY<x_0.7158><y_0.6242><class_Section-header>\n\n<x_0.3496><y_0.6609>BUTTER AND EGGS<x_0.5693><y_0.675><class_Text>\n\n<x_0.2354><y_0.7937>\"ARISTOCRATS OF THE DINING TABLE\"<x_0.6846><y_0.8047><class_Text>",
+  "elapsed_sec": 2.070344924926758,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 363,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

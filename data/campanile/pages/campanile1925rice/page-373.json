@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        211.74707036247338,
+        616.8000000000001,
+        1171.6371195451316,
+        1711.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        819.4304090973702,
+        976.8,
+        1365.8773651741294,
+        1113.84
+      ],
+      "text": "Offer Dependable Train Service"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1019.3262442075338,
+        1155.1200000000001,
+        1167.9317333333333,
+        1177.44
+      ],
+      "text": "BETWEEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        859.4095761194029,
+        1222.56,
+        1335.4541941719972,
+        1254.48
+      ],
+      "text": "GULF COAST CITIES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        851.80378336887,
+        1327.44,
+        1341.1097836531628,
+        1357.44
+      ],
+      "text": "THROUGH SLEEPERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1021.2764474769012,
+        1391.28,
+        1169.8819366027008,
+        1413.84
+      ],
+      "text": "BETWEEN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        790.7624210376688,
+        1438.08,
+        1400.2009427149965,
+        1522.56
+      ],
+      "text": "NEW ORLEANS HOUSTON MEXICO"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        937.417706894101,
+        1593.8400000000001,
+        1253.5456568585644,
+        1616.16
+      ],
+      "text": "CITY TICKET OFFICE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        966.0856949538025,
+        1635.1200000000001,
+        1228.7780753375976,
+        1664.8799999999999
+      ],
+      "text": "905 Texas Avenue"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1371.7279749822317,
+        2298.72,
+        1436.474723525231,
+        2332.56
+      ],
+      "text": "[37]"
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.257><x_0.6777><y_0.7133><class_Picture>\n\n<x_0.4971><y_0.407>Offer Dependable Train Service<x_0.7773><y_0.4641><class_Title>\n\n<x_0.5996><y_0.4813>BETWEEN<x_0.6758><y_0.4906><class_Text>\n\n<x_0.5176><y_0.5094>GULF COAST CITIES<x_0.7617><y_0.5227><class_Text>\n\n<x_0.5137><y_0.5531>THROUGH SLEEPERS<x_0.7646><y_0.5656><class_Text>\n\n<x_0.6006><y_0.5797>BETWEEN<x_0.6768><y_0.5891><class_Text>\n\n<x_0.4824><y_0.5992>NEW ORLEANS HOUSTON MEXICO<x_0.7949><y_0.6344><class_Text>\n\n<x_0.5576><y_0.6641>CITY TICKET OFFICE<x_0.7197><y_0.6734><class_Text>\n\n<x_0.5723><y_0.6813>905 Texas Avenue<x_0.707><y_0.6937><class_Text>\n\n<x_0.7803><y_0.9578>[37]<x_0.8135><y_0.9719><class_Page-footer>",
+  "elapsed_sec": 2.706139624118805,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 373,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

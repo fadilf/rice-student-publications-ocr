@@ -1,0 +1,130 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        304.9189714285714,
+        258.72,
+        1508.7929142857145,
+        1201.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        323.8422857142857,
+        1241.28,
+        683.9705142857143,
+        1303.2
+      ],
+      "text": "William Monroe Rust, Jr. _Houston_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        321.89142857142855,
+        1314.48,
+        685.9213714285715,
+        1458.72
+      ],
+      "text": "Candidate for B.A. Degree with Honors in Mathematics; Engineering Society ’25; Mathematics Assistant ’26-’28; Physics Assistant ’26-'28."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        767.8573714285716,
+        1243.2,
+        1021.0786285714285,
+        1306.8
+      ],
+      "text": "William Joe Savage _Forest Hill, Louisiana_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        716.3547428571429,
+        1316.16,
+        1078.2387428571428,
+        1462.5600000000002
+      ],
+      "text": "Candidate for B.S. Degree in C.E.; Band ’25-’27; Engineering Society ’23-’28, President ’27; Student Chapter A.S.C.E. ’26-’128, Vice President ’28."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1166.027314285714,
+        1245.1200000000001,
+        1411.6402285714287,
+        1304.8799999999999
+      ],
+      "text": "Inga MaE Schuppan _Houston_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1112.5738285714285,
+        1318.0800000000002,
+        1470.7512000000002,
+        1402.5600000000002
+      ],
+      "text": "Candidate for B.a. Degree; Y.W. C.A. ’26-‘27; Spanish Club, Vice President ’27-’28."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        348.6181714285715,
+        1721.28,
+        682.0196571428571,
+        1824.48
+      ],
+      "text": "Della Shapiro _Houston_ Candidate for B.A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        714.4038857142857,
+        1723.1999999999998,
+        1076.4829714285713,
+        1880.6399999999999
+      ],
+      "text": "Marie Elizabeth Sherwood _Houston_ Candidate for B.A . Degree; Cranmer Club ’26-’38; Y.W.- C.A. ’17-’28"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1129.7413714285715,
+        1704.48,
+        1468.800342857143,
+        1848.72
+      ],
+      "text": "Norton Forbes Shofstall _Houston_ candidate for B.S. Degree in E.E."
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1078><x_0.8359><y_0.5008><class_Picture>\n\n<x_0.2285><y_0.5172>William Monroe Rust, Jr. _Houston_<x_0.4131><y_0.543><class_Caption>\n\n<x_0.2275><y_0.5477>Candidate for B.A. Degree with Honors in Mathematics; Engineering Society ’25; Mathematics Assistant ’26-’28; Physics Assistant ’26-'28.<x_0.4141><y_0.6078><class_Caption>\n\n<x_0.4561><y_0.518>William Joe Savage _Forest Hill, Louisiana_<x_0.5859><y_0.5445><class_Caption>\n\n<x_0.4297><y_0.5484>Candidate for B.S. Degree in C.E.; Band ’25-’27; Engineering Society ’23-’28, President ’27; Student Chapter A.S.C.E. ’26-’128, Vice President ’28.<x_0.6152><y_0.6094><class_Caption>\n\n<x_0.6602><y_0.5188>Inga MaE Schuppan _Houston_<x_0.7861><y_0.5437><class_Caption>\n\n<x_0.6328><y_0.5492>Candidate for B.a. Degree; Y.W. C.A. ’26-‘27; Spanish Club, Vice President ’27-’28.<x_0.8164><y_0.5844><class_Caption>\n\n<x_0.2412><y_0.7172>Della Shapiro _Houston_ Candidate for B.A. degree.<x_0.4121><y_0.7602><class_Caption>\n\n<x_0.4287><y_0.718>Marie Elizabeth Sherwood _Houston_ Candidate for B.A . Degree; Cranmer Club ’26-’38; Y.W.- C.A. ’17-’28<x_0.6143><y_0.7836><class_Caption>\n\n<x_0.6416><y_0.7102>Norton Forbes Shofstall _Houston_ candidate for B.S. Degree in E.E.<x_0.8154><y_0.7703><class_Caption>",
+  "elapsed_sec": 6.700941801071167,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 64,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.78",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

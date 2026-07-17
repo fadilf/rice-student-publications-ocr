@@ -1,0 +1,80 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        509.3278508002783,
+        541.92,
+        1061.572974808629,
+        626.1600000000001
+      ],
+      "text": "_The May Elections_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        307.5009781489213,
+        644.88,
+        831.0808361864995,
+        922.5600000000001
+      ],
+      "text": "Miss Sallyport enjoyed unusual popularity on the morning of May 1, 1922, when she witnessed the election of officers for the Student Association for the year 1922-23. Interest in the voting ran high, a heavier vote than usual being cast."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        305.5509600556715,
+        926.1600000000001,
+        829.3258199025748,
+        1436.16
+      ],
+      "text": "This election was one of the most hotly contested in years and saw the operation of a well organized and highly efficient steam roller. Not since the days of Pap Jungman and Yam Thomas had so much politics been in evidence at one time, with the attendant campaign posters, newspaper articles, wild talk, and hard feelings. It is to the credit of every one concerned that this was all laid by when the affair was over."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.8459256784969,
+        1443.8400000000001,
+        1252.0897425191372,
+        1835.52
+      ],
+      "text": "J. H. Hughes of Sherman, was elected President of the Association, with Miss Geane King of Houston, Vice President, and Rankin Kennedy, of Sabinal, Treasurer. E. E. Dunlay was elected Councilman-at-Large of the Student Council. J. S. Hornbuckle, of Houston, Miss Tannie Lee Oliphint, of Houston, and H. E. Durham, of Texarkana, were elected Editor, Associate Editor, and Business Manager, respectively, of the Campanile. The Thresher staff chosen was W. M. Darling, of Temple, Editor, and J. C. Ritter, of Ferris, Business Manager."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        878.8562794711203,
+        654.48,
+        1246.2396882393875,
+        1453.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3291><y_0.2258>_The May Elections_<x_0.6123><y_0.2609><class_Section-header>\n\n<x_0.2256><y_0.2687>Miss Sallyport enjoyed unusual popularity on the morning of May 1, 1922, when she witnessed the election of officers for the Student Association for the year 1922-23. Interest in the voting ran high, a heavier vote than usual being cast.<x_0.4941><y_0.3844><class_Text>\n\n<x_0.2246><y_0.3859>This election was one of the most hotly contested in years and saw the operation of a well organized and highly efficient steam roller. Not since the days of Pap Jungman and Yam Thomas had so much politics been in evidence at one time, with the attendant campaign posters, newspaper articles, wild talk, and hard feelings. It is to the credit of every one concerned that this was all laid by when the affair was over.<x_0.4932><y_0.5984><class_Text>\n\n<x_0.2227><y_0.6016>J. H. Hughes of Sherman, was elected President of the Association, with Miss Geane King of Houston, Vice President, and Rankin Kennedy, of Sabinal, Treasurer. E. E. Dunlay was elected Councilman-at-Large of the Student Council. J. S. Hornbuckle, of Houston, Miss Tannie Lee Oliphint, of Houston, and H. E. Durham, of Texarkana, were elected Editor, Associate Editor, and Business Manager, respectively, of the Campanile. The Thresher staff chosen was W. M. Darling, of Temple, Editor, and J. C. Ritter, of Ferris, Business Manager.<x_0.71><y_0.7648><class_Text>\n\n<x_0.5186><y_0.2727><x_0.707><y_0.6055><class_Picture>",
+  "elapsed_sec": 5.157908916473389,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 141,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "retry_arm": "contrast_1.15",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

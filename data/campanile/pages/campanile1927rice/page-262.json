@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        345.9177482688391,
+        292.56,
+        597.3933349626612,
+        705.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        469.8021528852682,
+        708.72,
+        585.8828154786152,
+        755.5200000000001
+      ],
+      "text": "STANCLIFF _Captain_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1174.6751511201628,
+        286.8,
+        1405.0806343516633,
+        680.6400000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1220.3270419551934,
+        690.0,
+        1344.2114465716224,
+        753.84
+      ],
+      "text": "SMILEY _Captain-Elect_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        841.2602731839783,
+        830.6400000000001,
+        930.808212898846,
+        864.48
+      ],
+      "text": "### Baylor"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        296.3639864222675,
+        888.72,
+        1477.6554351663272,
+        963.84
+      ],
+      "text": "In the first dual meet of the season, the Owls were defeated 62 to 55 by the Baylor track team at Waco, April 10."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        296.3639864222675,
+        967.44,
+        1479.411277121521,
+        1083.84
+      ],
+      "text": "Coach Hjertberg's squad was handicapped by the loss of some of the most promising track men in the Institute through the February examinations, and by the failure of the Rice hurdlers to score. The Bears' crack hurdler, Stovall, finished first in two events."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        296.3639864222675,
+        1085.52,
+        1475.7044996605568,
+        1200.0
+      ],
+      "text": "Cabaniss was high point man for Rice with ten points. He won the 220 yard run and the pole vault. Walker, Stovall, and Young of Baylor divided honors with Cabaniss as the best scorers of the day."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        324.84764480651734,
+        1205.52,
+        1041.231162525458,
+        1241.28
+      ],
+      "text": "Although defeated, the Rice team showed promise."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        292.46211541072637,
+        1496.1599999999999,
+        1468.0958511880513,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        730.6422300067887,
+        2073.84,
+        1027.9648010862186,
+        2090.64
+      ],
+      "text": "THE START OF A LONG RUN"
+    }
+  ],
+  "raw_text": "<x_0.2344><y_0.1219><x_0.3633><y_0.2938><class_Picture>\n\n<x_0.2979><y_0.2953>STANCLIFF _Captain_<x_0.3574><y_0.3148><class_Caption>\n\n<x_0.6592><y_0.1195><x_0.7773><y_0.2836><class_Picture>\n\n<x_0.6826><y_0.2875>SMILEY _Captain-Elect_<x_0.7461><y_0.3141><class_Caption>\n\n<x_0.4883><y_0.3461>### Baylor<x_0.5342><y_0.3602><class_Section-header>\n\n<x_0.209><y_0.3703>In the first dual meet of the season, the Owls were defeated 62 to 55 by the Baylor track team at Waco, April 10.<x_0.8145><y_0.4016><class_Text>\n\n<x_0.209><y_0.4031>Coach Hjertberg's squad was handicapped by the loss of some of the most promising track men in the Institute through the February examinations, and by the failure of the Rice hurdlers to score. The Bears' crack hurdler, Stovall, finished first in two events.<x_0.8154><y_0.4516><class_Text>\n\n<x_0.209><y_0.4523>Cabaniss was high point man for Rice with ten points. He won the 220 yard run and the pole vault. Walker, Stovall, and Young of Baylor divided honors with Cabaniss as the best scorers of the day.<x_0.8135><y_0.5><class_Text>\n\n<x_0.2236><y_0.5023>Although defeated, the Rice team showed promise.<x_0.5908><y_0.5172><class_Text>\n\n<x_0.207><y_0.6234><x_0.8096><y_0.8539><class_Picture>\n\n<x_0.4316><y_0.8641>THE START OF A LONG RUN<x_0.584><y_0.8711><class_Page-footer>",
+  "elapsed_sec": 1.1902114152908325,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 262,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

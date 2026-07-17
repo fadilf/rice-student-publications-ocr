@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        225.03370786516854,
+        91.92,
+        1324.0233258426967,
+        161.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        581.1570516853932,
+        206.16,
+        967.8999820224719,
+        236.16
+      ],
+      "text": "CLASSES—Continued"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        190.70856629213483,
+        290.64,
+        1352.497591011236,
+        986.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        670.6754606741572,
+        1021.9200000000001,
+        857.3184179775283,
+        1040.6399999999999
+      ],
+      "text": "SOPHMORES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        188.7582741573034,
+        1196.16,
+        1356.3981752808988,
+        1935.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        706.9508943820225,
+        1976.16,
+        855.3681258426968,
+        1996.8
+      ],
+      "text": "FRESHMEN"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.0383><x_0.751><y_0.0672><class_Picture>\n\n<x_0.3701><y_0.0859>CLASSES—Continued<x_0.5684><y_0.0984><class_Caption>\n\n<x_0.1699><y_0.1211><x_0.7656><y_0.4109><class_Picture>\n\n<x_0.416><y_0.4258>SOPHMORES<x_0.5117><y_0.4336><class_Caption>\n\n<x_0.1689><y_0.4984><x_0.7676><y_0.8063><class_Picture>\n\n<x_0.4346><y_0.8234>FRESHMEN<x_0.5107><y_0.832><class_Caption>",
+  "elapsed_sec": 3.0420165359973907,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 313,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

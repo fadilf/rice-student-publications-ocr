@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        40.117037463976935,
+        80.64,
+        1542.9961613832854,
+        251.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        45.77355850144092,
+        468.72,
+        1544.9466858789626,
+        806.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        44.0180864553314,
+        877.4399999999999,
+        1550.6032069164266,
+        1143.8400000000001
+      ],
+      "text": "immaculate, with portfolio and walking-stick, hastily conferring with the manager of ceremonies by the office door; Professor Raphael Altamira y Crevea of Madrid, in his academic robes and bobbing fringed headdress of brilliant red and yellow; a glimpse of the procession, long gowns blowing wide in the sweep of wind across the campus; Professor Hugo de Vries of Holland, seated, his grey bared head in relief from the dull gleam of purple velvet and cut out sharply against the dark oak panelling of the platform."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        45.77355850144092,
+        1183.2,
+        1552.5537314121038,
+        1490.6399999999999
+      ],
+      "text": "The Academic Procession, which preceded the exercises, formed in the cloisters of the men’s dormitory and, preceded by music, slowly crossed the campus to Administration Court. In this line of black-robed men were members of the faculty and of the trustees, visiting representatives from colleges all over the country, and men from abroad who occupy some of the very highest places in the world’s scientific empire today. These took their places on or before the platform which had been erected on the right-hand side of the west entrance to the sally port, and the formal dedication of the institute began."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        51.62513198847261,
+        1561.92,
+        1548.847734870317,
+        2019.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        53.57565648414986,
+        2100.0,
+        1550.6032069164266,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1035><y_0.0336><x_0.874><y_0.1047><class_Picture>\n\n<x_0.1064><y_0.1953><x_0.875><y_0.3359><class_Picture>\n\n<x_0.1055><y_0.3656>immaculate, with portfolio and walking-stick, hastily conferring with the manager of ceremonies by the office door; Professor Raphael Altamira y Crevea of Madrid, in his academic robes and bobbing fringed headdress of brilliant red and yellow; a glimpse of the procession, long gowns blowing wide in the sweep of wind across the campus; Professor Hugo de Vries of Holland, seated, his grey bared head in relief from the dull gleam of purple velvet and cut out sharply against the dark oak panelling of the platform.<x_0.8779><y_0.4766><class_Text>\n\n<x_0.1064><y_0.493>The Academic Procession, which preceded the exercises, formed in the cloisters of the men’s dormitory and, preceded by music, slowly crossed the campus to Administration Court. In this line of black-robed men were members of the faculty and of the trustees, visiting representatives from colleges all over the country, and men from abroad who occupy some of the very highest places in the world’s scientific empire today. These took their places on or before the platform which had been erected on the right-hand side of the west entrance to the sally port, and the formal dedication of the institute began.<x_0.8789><y_0.6211><class_Text>\n\n<x_0.1094><y_0.6508><x_0.877><y_0.8414><class_Picture>\n\n<x_0.1104><y_0.875><x_0.8779><y_0.9602><class_Picture>",
+  "elapsed_sec": 3.1681436896324158,
+  "image_size": [
+    1627,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 44,
+  "render_size": [
+    1627,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

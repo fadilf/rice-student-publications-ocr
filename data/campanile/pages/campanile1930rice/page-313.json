@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        956.3782620689656,
+        331.92,
+        1432.5921103448277,
+        380.64
+      ],
+      "text": "_To All Rice Students_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        950.7206620689657,
+        436.8,
+        1430.8363034482759,
+        1216.8
+      ],
+      "text": "Your school days are happy ones that have been almost free from the realities that you must face after you are graduated from college ... Gay leisure hours between classes ... loitering in shadowed cloisters ... mingling with happy groups in the sallyport ... vibrant with enthusiasm at athletic events ... discussing everything from marriage to metaphysics ... drifting in kaleidoscopic colors at the"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        241.95994482758616,
+        1228.0800000000002,
+        1426.9345103448277,
+        1378.0800000000002
+      ],
+      "text": "proms ... rustle of silk and measured movement punctuated by soft, rhythmic notes ... Quickly these things slip into the glorious past ... 'though they lose none of their vividness in your memory."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        240.00904827586203,
+        1421.28,
+        1428.8854068965516,
+        1839.36
+      ],
+      "text": "In later years you'll find most of your freedom and happiness will depend upon your financial independence ... You have a wealth of knowledge now, and in the following years you can, by careful and consistent management, acquire material wealth. Perhaps you are not fully acquainted with all the various services that the Second National Bank can render you. We would enjoy having you visit our bank and become acquainted with our offices and personnel as well as the financial facilities we can offer you."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        409.5419586206896,
+        1904.8799999999999,
+        1253.694896551724,
+        1950.0
+      ],
+      "text": "THE SECOND NATIONAL BANK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        724.0264827586207,
+        1983.84,
+        943.1121655172415,
+        2010.0
+      ],
+      "text": "MAIN AT RUSK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        739.243475862069,
+        2051.28,
+        929.6509793103448,
+        2100.0
+      ],
+      "text": "HOUSTON"
+    }
+  ],
+  "raw_text": "<x_0.5371><y_0.1383>_To All Rice Students_<x_0.7812><y_0.1586><class_Text>\n\n<x_0.5342><y_0.182>Your school days are happy ones that have been almost free from the realities that you must face after you are graduated from college ... Gay leisure hours between classes ... loitering in shadowed cloisters ... mingling with happy groups in the sallyport ... vibrant with enthusiasm at athletic events ... discussing everything from marriage to metaphysics ... drifting in kaleidoscopic colors at the<x_0.7803><y_0.507><class_Text>\n\n<x_0.1709><y_0.5117>proms ... rustle of silk and measured movement punctuated by soft, rhythmic notes ... Quickly these things slip into the glorious past ... 'though they lose none of their vividness in your memory.<x_0.7783><y_0.5742><class_Text>\n\n<x_0.1699><y_0.5922>In later years you'll find most of your freedom and happiness will depend upon your financial independence ... You have a wealth of knowledge now, and in the following years you can, by careful and consistent management, acquire material wealth. Perhaps you are not fully acquainted with all the various services that the Second National Bank can render you. We would enjoy having you visit our bank and become acquainted with our offices and personnel as well as the financial facilities we can offer you.<x_0.7793><y_0.7664><class_Text>\n\n<x_0.2568><y_0.7937>THE SECOND NATIONAL BANK<x_0.6895><y_0.8125><class_Text>\n\n<x_0.418><y_0.8266>MAIN AT RUSK<x_0.5303><y_0.8375><class_Text>\n\n<x_0.4258><y_0.8547>HOUSTON<x_0.5234><y_0.875><class_Text>",
+  "elapsed_sec": 1.475827932357788,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 313,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

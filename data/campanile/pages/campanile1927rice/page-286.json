@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        319.18993183978273,
+        298.08,
+        1490.921796605567,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        835.6025602172438,
+        796.8000000000001,
+        976.4601037338765,
+        811.92
+      ],
+      "text": "SENIOR GOLF"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        315.4831543788187,
+        999.36,
+        1494.6285740665312,
+        1143.8400000000001
+      ],
+      "text": "Under the sponsorship of Coach Ashcraft, an intramural golf tournament was held on the Hermann Park course last fall. The tournament was won with comparative ease by the Sophomores with the Seniors second and the Freshmen third. The Juniors entered no team in the event."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.2389963340122,
+        1156.8,
+        1492.8727321113372,
+        1267.44
+      ],
+      "text": "The members of the winning Sophomore team were Dan Smith, Donald Sturgis, Robert Talley, and Malcom Baker. The Seniors were Byrnes, Jim Greenwood, Branard, and Fondren; and the Freshmen, Illig, Davidson, Joe Greenwood, and Charles Barnard."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.2389963340122,
+        1274.88,
+        1492.8727321113372,
+        1385.52
+      ],
+      "text": "The principal matches of the tourney were close; and in the finals, Dan Smith, Donald Sturgis, Sophomores, and Byrnes, Senior, were tied with an 82. while Jim Greenwood had an 84."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.2389963340122,
+        1588.08,
+        1488.9708610997964,
+        2054.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        808.8747437881874,
+        2086.8,
+        1001.2369846571622,
+        2100.0
+      ],
+      "text": "SOPHOMORE GOLF"
+    }
+  ],
+  "raw_text": "<x_0.2207><y_0.1242><x_0.8213><y_0.3195><class_Picture>\n\n<x_0.4854><y_0.332>SENIOR GOLF<x_0.5576><y_0.3383><class_Caption>\n\n<x_0.2188><y_0.4164>Under the sponsorship of Coach Ashcraft, an intramural golf tournament was held on the Hermann Park course last fall. The tournament was won with comparative ease by the Sophomores with the Seniors second and the Freshmen third. The Juniors entered no team in the event.<x_0.8232><y_0.4766><class_Text>\n\n<x_0.2197><y_0.482>The members of the winning Sophomore team were Dan Smith, Donald Sturgis, Robert Talley, and Malcom Baker. The Seniors were Byrnes, Jim Greenwood, Branard, and Fondren; and the Freshmen, Illig, Davidson, Joe Greenwood, and Charles Barnard.<x_0.8223><y_0.5281><class_Text>\n\n<x_0.2197><y_0.5312>The principal matches of the tourney were close; and in the finals, Dan Smith, Donald Sturgis, Sophomores, and Byrnes, Senior, were tied with an 82. while Jim Greenwood had an 84.<x_0.8223><y_0.5773><class_Text>\n\n<x_0.2197><y_0.6617><x_0.8203><y_0.8562><class_Picture>\n\n<x_0.4717><y_0.8695>SOPHOMORE GOLF<x_0.5703><y_0.875><class_Caption>",
+  "elapsed_sec": 1.3845356702804565,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 286,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

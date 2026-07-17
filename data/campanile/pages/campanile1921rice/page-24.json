@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        127.11654857142855,
+        292.56,
+        1306.1609828571427,
+        1230.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        492.82511999999997,
+        1500.0,
+        1043.435945142857,
+        1590.0
+      ],
+      "text": "_The Dormitories_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        607.1212388571428,
+        1633.2,
+        1424.357993142857,
+        1760.64
+      ],
+      "text": "_Palaces in architecture, and strong- holds of fellowship and school spirit._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        26.278505142857128,
+        1861.92,
+        344.3962011428572,
+        2304.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1445><y_0.1219><x_0.749><y_0.5125><class_Picture>\n\n<x_0.332><y_0.625>_The Dormitories_<x_0.6143><y_0.6625><class_Caption>\n\n<x_0.3906><y_0.6805>_Palaces in architecture, and strong- holds of fellowship and school spirit._<x_0.8096><y_0.7336><class_Caption>\n\n<x_0.0928><y_0.7758><x_0.2559><y_0.9602><class_Picture>",
+  "elapsed_sec": 0.8542744517326355,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 24,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

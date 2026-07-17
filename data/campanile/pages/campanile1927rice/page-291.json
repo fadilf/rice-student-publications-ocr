@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        24.23187234042553,
+        39.36000000000001,
+        1755.7379404255319,
+        369.36
+      ],
+      "text": "THE SATURDAY EVENLY ROAST"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1761.5896,
+        2204.88,
+        1725.3093106382978,
+        2304.48
+      ],
+      "text": "<class_Picture>\n\n<x_0.0566><y_0.9211>Al Brassiere-Octapus Roy Cohing-A. A. Stagnant-Ben Ames Williams - Will Doger-Ed, Britten Austin-Isaac F. Morcussin-Fuller Corn-Mary Mite"
+    }
+  ],
+  "raw_text": "<x_0.0605><y_0.0164>THE SATURDAY EVENLY ROAST<x_0.9482><y_0.1539><class_Title>\n\n<x_0.0469><x_0.9512><y_0.9187><class_Picture>\n\n<x_0.0566><y_0.9211>Al Brassiere-Octapus Roy Cohing-A. A. Stagnant-Ben Ames Williams - Will Doger-Ed, Britten Austin-Isaac F. Morcussin-Fuller Corn-Mary Mite<x_0.9326><y_0.9602><class_Caption>",
+  "elapsed_sec": 2.5952649414539337,
+  "image_size": [
+    1763,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 291,
+  "render_size": [
+    1763,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

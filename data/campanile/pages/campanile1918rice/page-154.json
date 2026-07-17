@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.83715405214946,
+        337.44,
+        1372.8565423537702,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        569.2086866807612,
+        866.16,
+        1115.8296377730794,
+        896.16
+      ],
+      "text": "# THE SENIOR \"AMERICAN\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.3927825229035,
+        939.36,
+        1361.5457984496122,
+        1314.48
+      ],
+      "text": "In gay summer attire, the Commons was the scene on Saturday morning of one of the most charming events of the week: the Seniors and their guests to the number of some thirty-five couples gathered to enjoy the Senior \"American.\" Palms and a few ferns formed a pleasing decoration, while the residential court made a suitable promenading place during the intermissions. The excellent music was interrupted only long enough to serve a delightful course of ice cream and cake, and the dancers resumed their enjoyment of the morning hours. Just as the summer heat was beginning to be felt, the gay affair came to an end, and its memory became a monument to the hospitality of the class of '17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        599.8257003523609,
+        1372.56,
+        1089.112880620155,
+        1402.5600000000002
+      ],
+      "text": "## TENNIS TOURNAMENTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        327.3927825229035,
+        1445.52,
+        1359.5956701902746,
+        1704.48
+      ],
+      "text": "The same afternoon at two o'clock the tennis tournaments were held on the men's courts. The temporary grandstand which had been erected for the occasion was dotted with gay summer hues, and fairly sprouted sunshades, which bobbed sociably back and forth as the fair owners moved about to watch the players skimming over the courts. In spite of the heat, the games were fast and full of vim, well meriting the hearty interest and vigorous applause of the spectators."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        576.8141868921775,
+        1762.5600000000002,
+        1184.4741525017619,
+        1792.56
+      ],
+      "text": "NO CLASS NIGHT EXERCISES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        325.4426542635658,
+        1833.84,
+        1359.5956701902746,
+        2054.88
+      ],
+      "text": "A note of sadness was sounded when it became impossible to have the Class Night exercises that had been planned, the reason being that so many men of the class had answered the call of their nation, and were absent in training camps. Together with the sorrow at the absence of these men was felt a great pride in the fact that so many men of Rice had promptly answered the call to the colors."
+    }
+  ],
+  "raw_text": "<x_0.2363><y_0.1406><x_0.7773><y_0.3352><class_Picture>\n\n<x_0.3652><y_0.3609># THE SENIOR \"AMERICAN\"<x_0.6455><y_0.3734><class_Section-header>\n\n<x_0.2412><y_0.3914>In gay summer attire, the Commons was the scene on Saturday morning of one of the most charming events of the week: the Seniors and their guests to the number of some thirty-five couples gathered to enjoy the Senior \"American.\" Palms and a few ferns formed a pleasing decoration, while the residential court made a suitable promenading place during the intermissions. The excellent music was interrupted only long enough to serve a delightful course of ice cream and cake, and the dancers resumed their enjoyment of the morning hours. Just as the summer heat was beginning to be felt, the gay affair came to an end, and its memory became a monument to the hospitality of the class of '17.<x_0.7715><y_0.5477><class_Text>\n\n<x_0.3809><y_0.5719>## TENNIS TOURNAMENTS<x_0.6318><y_0.5844><class_Section-header>\n\n<x_0.2412><y_0.6023>The same afternoon at two o'clock the tennis tournaments were held on the men's courts. The temporary grandstand which had been erected for the occasion was dotted with gay summer hues, and fairly sprouted sunshades, which bobbed sociably back and forth as the fair owners moved about to watch the players skimming over the courts. In spite of the heat, the games were fast and full of vim, well meriting the hearty interest and vigorous applause of the spectators.<x_0.7705><y_0.7102><class_Text>\n\n<x_0.3691><y_0.7344>NO CLASS NIGHT EXERCISES<x_0.6807><y_0.7469><class_Section-header>\n\n<x_0.2402><y_0.7641>A note of sadness was sounded when it became impossible to have the Class Night exercises that had been planned, the reason being that so many men of the class had answered the call of their nation, and were absent in training camps. Together with the sorrow at the absence of these men was felt a great pride in the fact that so many men of Rice had promptly answered the call to the colors.<x_0.7705><y_0.8562><class_Text>",
+  "elapsed_sec": 2.087897837162018,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 154,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

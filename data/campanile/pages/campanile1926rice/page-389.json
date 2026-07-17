@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        349.5980795549374,
+        453.84,
+        1245.0962269819192,
+        742.5600000000001
+      ],
+      "text": "GREAT SOUTHERN LIFE INSURANCE COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        661.9493941585534,
+        800.64,
+        932.5498147426982,
+        836.16
+      ],
+      "text": "HOUSTON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        427.63713379694025,
+        935.52,
+        1168.8130514603617,
+        1183.2
+      ],
+      "text": "OFFERS most attractive low cost policies to those desiring to buy insurance and remunerative agency contracts to those looking for an occupation."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        549.5731560500697,
+        1230.0,
+        1060.1436684283726,
+        1344.48
+      ],
+      "text": "Experience not necessary. We teach you."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        431.5390865090404,
+        1503.8400000000001,
+        1166.8620751043118,
+        1621.9199999999998
+      ],
+      "text": "The only investment required is hon- or and energy."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        402.85973407510426,
+        1685.52,
+        1201.1992589707927,
+        1803.8400000000001
+      ],
+      "text": "Assets over $18,000,000 Insurance in force over $150,000, 000"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        768.6678008344923,
+        1944.48,
+        1250.7540584144642,
+        1983.84
+      ],
+      "text": "E. P. GREENWOOD, President"
+    }
+  ],
+  "raw_text": "<x_0.2471><y_0.1891>GREAT SOUTHERN LIFE INSURANCE COMPANY<x_0.7061><y_0.3094><class_Title>\n\n<x_0.4072><y_0.3336>HOUSTON<x_0.5459><y_0.3484><class_Caption>\n\n<x_0.2871><y_0.3898>OFFERS most attractive low cost policies to those desiring to buy insurance and remunerative agency contracts to those looking for an occupation.<x_0.667><y_0.493><class_Text>\n\n<x_0.3496><y_0.5125>Experience not necessary. We teach you.<x_0.6113><y_0.5602><class_Text>\n\n<x_0.2891><y_0.6266>The only investment required is hon- or and energy.<x_0.666><y_0.6758><class_Text>\n\n<x_0.2744><y_0.7023>Assets over $18,000,000 Insurance in force over $150,000, 000<x_0.6836><y_0.7516><class_Text>\n\n<x_0.4619><y_0.8102>E. P. GREENWOOD, President<x_0.709><y_0.8266><class_Text>",
+  "elapsed_sec": 1.7051471173763275,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 389,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

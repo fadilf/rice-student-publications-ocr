@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        427.63713379694025,
+        316.8,
+        1323.135281223922,
+        405.12
+      ],
+      "text": "Clothes Do Help You Win"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        490.45857246175245,
+        483.84000000000003,
+        1256.4118898470097,
+        521.28
+      ],
+      "text": "HAVE THEM DRY CLEANED"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        658.2425390820584,
+        637.44,
+        1088.8230208623088,
+        701.2800000000001
+      ],
+      "text": "More Often"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        423.9302787204451,
+        881.2800000000001,
+        1321.184304867872,
+        916.8000000000001
+      ],
+      "text": "SOUTH END CLEANERS & DYERS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        652.3896100139082,
+        958.08,
+        1098.3828050069542,
+        999.36
+      ],
+      "text": "312 TUAM AVENUE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.58154325452017,
+        1233.84,
+        1458.3379426981921,
+        2002.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        385.6911421418637,
+        2040.0,
+        1294.4559287899863,
+        2075.52
+      ],
+      "text": "FREE--Send for 64 page beautifully illustrated cook book"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        383.74016578581364,
+        2083.2,
+        1357.4724650904034,
+        2135.52
+      ],
+      "text": "Write Corn Products Refining Co., Dept. 15"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        736.2815933240612,
+        2145.12,
+        1010.588868984701,
+        2176.8
+      ],
+      "text": "ARGO, ILLINOIS"
+    }
+  ],
+  "raw_text": "<x_0.2871><y_0.132>Clothes Do Help You Win<x_0.7461><y_0.1688><class_Caption>\n\n<x_0.3193><y_0.2016>HAVE THEM DRY CLEANED<x_0.7119><y_0.2172><class_Caption>\n\n<x_0.4053><y_0.2656>More Often<x_0.626><y_0.2922><class_Caption>\n\n<x_0.2852><y_0.3672>SOUTH END CLEANERS & DYERS<x_0.7451><y_0.382><class_Caption>\n\n<x_0.4023><y_0.3992>312 TUAM AVENUE<x_0.6309><y_0.4164><class_Caption>\n\n<x_0.2148><y_0.5141><x_0.8154><y_0.8344><class_Picture>\n\n<x_0.2656><y_0.85>FREE--Send for 64 page beautifully illustrated cook book<x_0.7314><y_0.8648><class_Caption>\n\n<x_0.2646><y_0.868>Write Corn Products Refining Co., Dept. 15<x_0.7637><y_0.8898><class_Caption>\n\n<x_0.4453><y_0.8938>ARGO, ILLINOIS<x_0.5859><y_0.907><class_Caption>",
+  "elapsed_sec": 2.3848063945770264,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 418,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

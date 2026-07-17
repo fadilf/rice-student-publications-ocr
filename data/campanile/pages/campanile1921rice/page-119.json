@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        230.66521273885348,
+        489.36,
+        537.2312458598726,
+        540.0
+      ],
+      "text": "HIPP, WILLIAM S., JR. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.83632101910828,
+        654.48,
+        556.3428687898089,
+        703.1999999999999
+      ],
+      "text": "HOLT, ELIZABETH VICTORIA Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        198.29246369426752,
+        761.28,
+        577.2096407643312,
+        808.08
+      ],
+      "text": "HOOKS, JESSE BENJAMIN, JR Kountze, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.55358980891722,
+        905.5200000000001,
+        554.3927031847134,
+        954.48
+      ],
+      "text": "JAMES, GILLIAN JANETTE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.88615541401273,
+        1070.64,
+        500.9581656050955,
+        1119.36
+      ],
+      "text": "JAMES, ROBERT JUISON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.087796178344,
+        1177.44,
+        580.9149554140128,
+        1226.16
+      ],
+      "text": "JASCHKE, LILLIE ELLEN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        223.05956687898086,
+        1303.2,
+        544.836891719745,
+        1351.92
+      ],
+      "text": "JOHN, EDWARD BROOKS Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.83632101910828,
+        1468.0800000000002,
+        533.3309146496816,
+        1516.8
+      ],
+      "text": "JOHNSON, LON PORTIVENT Kingsville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        291.51037961783436,
+        1574.88,
+        582.8651210191083,
+        1621.9199999999998
+      ],
+      "text": "JONES, ESMA MIRIAM Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        182.88615541401273,
+        1798.08,
+        502.9083312101912,
+        1846.8
+      ],
+      "text": "JUDD, RAYMOND EARLE Denison, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        331.48877452229306,
+        1903.2,
+        579.1598063694267,
+        1951.92
+      ],
+      "text": "KEILIN, IDA GWEN Wharton, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        622.8435159235668,
+        294.48,
+        1376.9725554140127,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1934><y_0.2039>HIPP, WILLIAM S., JR. Houston, Texas<x_0.3506><y_0.225><class_Text>\n\n<x_0.1699><y_0.2727>HOLT, ELIZABETH VICTORIA Houston, Texas<x_0.3604><y_0.293><class_Text>\n\n<x_0.1768><y_0.3172>HOOKS, JESSE BENJAMIN, JR Kountze, Texas<x_0.3711><y_0.3367><class_Text>\n\n<x_0.1836><y_0.3773>JAMES, GILLIAN JANETTE Houston, Texas<x_0.3594><y_0.3977><class_Text>\n\n<x_0.1689><y_0.4461>JAMES, ROBERT JUISON Houston, Texas<x_0.332><y_0.4664><class_Text>\n\n<x_0.209><y_0.4906>JASCHKE, LILLIE ELLEN Houston, Texas<x_0.373><y_0.5109><class_Text>\n\n<x_0.1895><y_0.543>JOHN, EDWARD BROOKS Houston, Texas<x_0.3545><y_0.5633><class_Text>\n\n<x_0.1699><y_0.6117>JOHNSON, LON PORTIVENT Kingsville, Texas<x_0.3486><y_0.632><class_Text>\n\n<x_0.2246><y_0.6562>JONES, ESMA MIRIAM Houston, Texas<x_0.374><y_0.6758><class_Text>\n\n<x_0.1689><y_0.7492>JUDD, RAYMOND EARLE Denison, Texas<x_0.333><y_0.7695><class_Text>\n\n<x_0.2451><y_0.793>KEILIN, IDA GWEN Wharton, Texas<x_0.3721><y_0.8133><class_Text>\n\n<x_0.3945><y_0.1227><x_0.7812><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.1039117872714996,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 119,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

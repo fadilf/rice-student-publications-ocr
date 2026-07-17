@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        135.94842550805888,
+        90.0,
+        1625.8174138752627,
+        258.72
+      ],
+      "text": "THE CAMPANLEER"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        130.29094211632793,
+        665.52,
+        1631.4748972669938,
+        1670.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        705.5984773651016,
+        1700.64,
+        1090.5024336370009,
+        1717.44
+      ],
+      "text": "THE LECTURE AMPHITHEATRE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        124.63345872459703,
+        1848.72,
+        1627.768270217239,
+        2306.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1406><y_0.0375>THE CAMPANLEER<x_0.9043><y_0.1078><class_Caption>\n\n<x_0.1377><y_0.2773><x_0.9072><y_0.6961><class_Picture>\n\n<x_0.4326><y_0.7086>THE LECTURE AMPHITHEATRE<x_0.6299><y_0.7156><class_Caption>\n\n<x_0.1348><y_0.7703><x_0.9053><y_0.9609><class_Picture>",
+  "elapsed_sec": 0.8490042686462402,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 30,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

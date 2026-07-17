@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        186.00918475073317,
+        361.91999999999996,
+        1355.835709090909,
+        939.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        184.2535671554252,
+        1014.48,
+        536.5474979472141,
+        1033.2
+      ],
+      "text": "# GEORGE BLANTON POWELL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        264.2317020527859,
+        1055.52,
+        456.56936304985334,
+        1076.16
+      ],
+      "text": "Smithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        186.00918475073317,
+        1094.8799999999999,
+        534.7918803519061,
+        1177.44
+      ],
+      "text": "Candidate for B. A. degree; Football '19-'20; Baseball '18-'20; Track '20; \"R\" Association; Y. M. C.A.; Alpha Rho."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        681.4834838709677,
+        1226.16,
+        849.0474299120234,
+        1245.1200000000001
+      ],
+      "text": "# MINNIE RICE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        679.5327976539589,
+        1267.44,
+        850.9981161290323,
+        1288.08
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        589.9963002932551,
+        1308.72,
+        938.5839272727274,
+        1346.1599999999999
+      ],
+      "text": "Candidate for B. **A. degree; Tattlers.**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        999.4453372434019,
+        1402.5600000000002,
+        1348.0329642228737,
+        1462.5600000000002
+      ],
+      "text": "# WILLIAM SHAW RAGLAND Mercedes, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        997.689719648094,
+        1483.2,
+        1346.277346627566,
+        1520.64
+      ],
+      "text": "Candidate for B. a. degree; Business Club '20-'21."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        180.35219472140764,
+        1591.92,
+        1344.3266604105572,
+        2040.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1855><y_0.1508><x_0.7852><y_0.3914><class_Picture>\n\n<x_0.1846><y_0.4227># GEORGE BLANTON POWELL<x_0.3652><y_0.4305><class_Caption>\n\n<x_0.2256><y_0.4398>Smithville, Texas<x_0.3242><y_0.4484><class_Caption>\n\n<x_0.1855><y_0.4562>Candidate for B. A. degree; Football '19-'20; Baseball '18-'20; Track '20; \"R\" Association; Y. M. C.A.; Alpha Rho.<x_0.3643><y_0.4906><class_Caption>\n\n<x_0.4395><y_0.5109># MINNIE RICE<x_0.5254><y_0.5188><class_Caption>\n\n<x_0.4385><y_0.5281>Houston, Texas<x_0.5264><y_0.5367><class_Caption>\n\n<x_0.3926><y_0.5453>Candidate for B. **A. degree; Tattlers.**<x_0.5713><y_0.5609><class_Caption>\n\n<x_0.6025><y_0.5844># WILLIAM SHAW RAGLAND Mercedes, Texas<x_0.7812><y_0.6094><class_Caption>\n\n<x_0.6016><y_0.618>Candidate for B. a. degree; Business Club '20-'21.<x_0.7803><y_0.6336><class_Caption>\n\n<x_0.1826><y_0.6633><x_0.7793><y_0.85><class_Picture>",
+  "elapsed_sec": 1.2354159653186798,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 64,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

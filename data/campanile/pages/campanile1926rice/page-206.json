@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        287.83311460674156,
+        91.92,
+        1400.0847191011235,
+        165.12
+      ],
+      "text": "The 1925 Composite"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        268.9152808988764,
+        185.51999999999998,
+        1442.016,
+        1936.8000000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.0383>The 1925 Composite<x_0.79><y_0.0688><class_Title>\n\n<x_0.21><y_0.0773><x_0.8115><y_0.807><class_Picture>",
+  "elapsed_sec": 2.9347324669361115,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 206,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

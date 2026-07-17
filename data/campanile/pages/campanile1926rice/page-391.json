@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        206.59151265646733,
+        294.48,
+        1372.6900806675937,
+        457.44
+      ],
+      "text": "LUMBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        208.54248901251742,
+        624.48,
+        1374.641057023644,
+        763.2
+      ],
+      "text": "YELLOW PINE AND HARDWOOD FOR EVERY PURPOSE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        248.5375043115438,
+        1014.48,
+        1326.8421363004172,
+        1230.0
+      ],
+      "text": "LARGEST AND MOST COMPLETE STOCK OF HARDWOOD FLOORING IN TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.83563393602228,
+        1571.28,
+        1368.7881279554936,
+        1698.72
+      ],
+      "text": "Farrar Lumber Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        469.5831254520167,
+        1860.0,
+        1107.7474915159946,
+        1899.36
+      ],
+      "text": "DEPENDABLE SERVICE"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        202.88465757997218,
+        2041.92,
+        1372.6900806675937,
+        2081.2799999999997
+      ],
+      "text": "2401 Texas Avenue  Phones Preston 486, 487, 488"
+    }
+  ],
+  "raw_text": "<x_0.1738><y_0.1227>LUMBER<x_0.7715><y_0.1906><class_Caption>\n\n<x_0.1748><y_0.2602>YELLOW PINE AND HARDWOOD FOR EVERY PURPOSE<x_0.7725><y_0.318><class_Caption>\n\n<x_0.1953><y_0.4227>LARGEST AND MOST COMPLETE STOCK OF HARDWOOD FLOORING IN TEXAS<x_0.748><y_0.5125><class_Caption>\n\n<x_0.1729><y_0.6547>Farrar Lumber Co.<x_0.7695><y_0.7078><class_Caption>\n\n<x_0.3086><y_0.775>DEPENDABLE SERVICE<x_0.6357><y_0.7914><class_Caption>\n\n<x_0.1719><y_0.8508>2401 Texas Avenue  Phones Preston 486, 487, 488<x_0.7715><y_0.8672><class_Page-footer>",
+  "elapsed_sec": 1.7051471173763275,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 391,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

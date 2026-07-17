@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        212.69084636118595,
+        284.88,
+        1378.639051212938,
+        330.0
+      ],
+      "text": "COMFORT WITHOUT EXTRAVAGANCE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        334.6315471698113,
+        380.64,
+        1272.1116549865228,
+        1224.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        454.6211967654987,
+        1271.28,
+        1155.8290026954176,
+        1447.4399999999998
+      ],
+      "text": "The Rice Hotel Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        551.7835471698113,
+        1485.1200000000001,
+        1066.2757520215634,
+        1618.0800000000002
+      ],
+      "text": "_The University Student’s Headquarters_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        797.6159999999999,
+        1681.9199999999998,
+        818.4922479784367,
+        1700.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        553.7345983827493,
+        1758.72,
+        1005.2078490566039,
+        1953.8400000000001
+      ],
+      "text": "Francis I Dining Room Roof Garden-200 foot elevation Cafeteria—Seating 700 Lunch Room and Coffee Shop Beauty Parlor"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        235.5181455525607,
+        2030.6399999999999,
+        1397.7593530997303,
+        2073.84
+      ],
+      "text": "1000 ROOMS OF SOLID COMFORT"
+    }
+  ],
+  "raw_text": "<x_0.1631><y_0.1187>COMFORT WITHOUT EXTRAVAGANCE<x_0.7607><y_0.1375><class_Caption>\n\n<x_0.2256><y_0.1586><x_0.7061><y_0.5102><class_Picture>\n\n<x_0.2871><y_0.5297>The Rice Hotel Houston, Texas<x_0.6465><y_0.6031><class_Title>\n\n<x_0.3369><y_0.6188>_The University Student’s Headquarters_<x_0.6006><y_0.6742><class_Text>\n\n<x_0.4629><y_0.7008><x_0.4736><y_0.7086><class_Picture>\n\n<x_0.3379><y_0.7328>Francis I Dining Room Roof Garden-200 foot elevation Cafeteria—Seating 700 Lunch Room and Coffee Shop Beauty Parlor<x_0.5693><y_0.8141><class_Text>\n\n<x_0.1748><y_0.8461>1000 ROOMS OF SOLID COMFORT<x_0.7705><y_0.8641><class_Text>",
+  "elapsed_sec": 1.376419186592102,
+  "image_size": [
+    1740,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 325,
+  "render_size": [
+    1740,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

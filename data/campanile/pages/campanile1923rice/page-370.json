@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        363.9628088888889,
+        234.48,
+        1405.9614577777777,
+        292.56
+      ],
+      "text": "SHOTWELL’S: The Rice Store"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        407.8508088888888,
+        330.0,
+        1339.251697777778,
+        1580.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        401.9990755555555,
+        1638.7199999999998,
+        1348.809528888889,
+        1865.52
+      ],
+      "text": "OWLS may come and OWLS may go, but the good- will of \"Shotwell's\" goes on for ever. And may this bit of printers ink reflect the true sentiment of this store-- both to him who comes and to him who goes. We pledge a ser- vice that will always touch the heart of College Men, and this is the reason we are known as \"The Rice Store.\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        487.82449777777776,
+        1923.84,
+        1266.8852622222223,
+        1978.0800000000002
+      ],
+      "text": "Catering Especially to College Men"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        287.6952177777777,
+        2025.12,
+        508.69568,
+        2120.6400000000003
+      ],
+      "text": "604 MAIN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        622.9995377777777,
+        2021.28,
+        1194.5188266666667,
+        2176.8
+      ],
+      "text": "HOTWELL'S RELIABILITY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1238.2117688888889,
+        2081.2799999999997,
+        1465.0639644444445,
+        2124.48
+      ],
+      "text": "920 TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.2539><y_0.0977>SHOTWELL’S: The Rice Store<x_0.7881><y_0.1219><class_Title>\n\n<x_0.2764><y_0.1375><x_0.7539><y_0.6586><class_Picture>\n\n<x_0.2734><y_0.6828>OWLS may come and OWLS may go, but the good- will of \"Shotwell's\" goes on for ever. And may this bit of printers ink reflect the true sentiment of this store-- both to him who comes and to him who goes. We pledge a ser- vice that will always touch the heart of College Men, and this is the reason we are known as \"The Rice Store.\"<x_0.7588><y_0.7773><class_Text>\n\n<x_0.3174><y_0.8016>Catering Especially to College Men<x_0.7168><y_0.8242><class_Caption>\n\n<x_0.2148><y_0.8438>604 MAIN<x_0.3281><y_0.8836><class_Caption>\n\n<x_0.3867><y_0.8422>HOTWELL'S RELIABILITY<x_0.6797><y_0.907><class_Caption>\n\n<x_0.7021><y_0.8672>920 TEXAS<x_0.8184><y_0.8852><class_Caption>",
+  "elapsed_sec": 1.4397392868995667,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 370,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        548.0734473415878,
+        330.0,
+        770.7656099053169,
+        405.12
+      ],
+      "text": "C455 74"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        304.3210802621996,
+        468.72,
+        1016.4679959213402,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1153.5543271667882,
+        485.52000000000004,
+        1357.3313060451565,
+        547.4399999999999
+      ],
+      "text": "DIPPEL, ALFRED Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1069.7035128914786,
+        584.88,
+        1450.737213109978,
+        648.7199999999999
+      ],
+      "text": "DIGBY-ROBERTS, FREDERICK W. Abilene, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1134.444141587764,
+        688.08,
+        1384.0465654770576,
+        751.9200000000001
+      ],
+      "text": "DOHERTY, RAYMOND Mercedes, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1117.4789768390385,
+        907.4399999999999,
+        1406.8617870356882,
+        969.3599999999999
+      ],
+      "text": "DUGGAN, BENJ. HARDy San Antonio, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1098.3687912600144,
+        1008.72,
+        1424.0219536780774,
+        1070.64
+      ],
+      "text": "DUNKERLY, ALLEN KETON Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1096.4187723233795,
+        1111.92,
+        1427.7269896576838,
+        1171.92
+      ],
+      "text": "DU PERIER, ANNA MARIE Beaumont, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1094.4687533867443,
+        1329.36,
+        1433.5770464675893,
+        1393.2
+      ],
+      "text": "EDDLEMAN, RICHARD NEAT Louisville, Kentucky"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1134.444141587764,
+        1430.6399999999999,
+        1391.6516393299344,
+        1492.56
+      ],
+      "text": "EDWARDS, IVAN REO Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1104.0238461762565,
+        1531.9199999999998,
+        1422.0719347414422,
+        1591.92
+      ],
+      "text": "EMBREE, ELISHA DAVANT Belton, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1100.3188101966496,
+        1764.48,
+        1431.627027530954,
+        1828.0800000000002
+      ],
+      "text": "FELD, JEANETTE VIVIENNE Houston, Texas"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        1161.1594010196648,
+        1867.44,
+        1364.9363798980337,
+        1931.28
+      ],
+      "text": "FORD, ANNA JO Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3682><y_0.1375>C455 74<x_0.4824><y_0.1688><class_Caption>\n\n<x_0.2432><y_0.1953><x_0.6084><y_0.8539><class_Picture>\n\n<x_0.6787><y_0.2023>DIPPEL, ALFRED Houston, Texas<x_0.7832><y_0.2281><class_List-item>\n\n<x_0.6357><y_0.2437>DIGBY-ROBERTS, FREDERICK W. Abilene, Texas<x_0.8311><y_0.2703><class_List-item>\n\n<x_0.6689><y_0.2867>DOHERTY, RAYMOND Mercedes, Texas<x_0.7969><y_0.3133><class_List-item>\n\n<x_0.6602><y_0.3781>DUGGAN, BENJ. HARDy San Antonio, Texas<x_0.8086><y_0.4039><class_List-item>\n\n<x_0.6504><y_0.4203>DUNKERLY, ALLEN KETON Houston, Texas<x_0.8174><y_0.4461><class_List-item>\n\n<x_0.6494><y_0.4633>DU PERIER, ANNA MARIE Beaumont, Texas<x_0.8193><y_0.4883><class_List-item>\n\n<x_0.6484><y_0.5539>EDDLEMAN, RICHARD NEAT Louisville, Kentucky<x_0.8223><y_0.5805><class_List-item>\n\n<x_0.6689><y_0.5961>EDWARDS, IVAN REO Houston, Texas<x_0.8008><y_0.6219><class_List-item>\n\n<x_0.6533><y_0.6383>EMBREE, ELISHA DAVANT Belton, Texas<x_0.8164><y_0.6633><class_List-item>\n\n<x_0.6514><y_0.7352>FELD, JEANETTE VIVIENNE Houston, Texas<x_0.8213><y_0.7617><class_List-item>\n\n<x_0.6826><y_0.7781>FORD, ANNA JO Houston, Texas<x_0.7871><y_0.8047><class_List-item>",
+  "elapsed_sec": 0.9965973198413849,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 86,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

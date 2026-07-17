@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        562.8974084899095,
+        2107.44,
+        940.2548587334724,
+        2135.52
+      ],
+      "text": "MARY TALLICHET"
+    }
+  ],
+  "raw_text": "<x_0.3564><y_0.8781>MARY TALLICHET<x_0.5498><y_0.8898><class_Caption>",
+  "elapsed_sec": 0.9252178072929382,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 225,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

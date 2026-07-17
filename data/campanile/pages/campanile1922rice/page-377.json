@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        587.2039853479853,
+        264.48,
+        1034.838271062271,
+        738.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        303.4096996336997,
+        796.8000000000001,
+        1311.0256996336998,
+        866.16
+      ],
+      "text": "Anything from the most informal to the more formal luncheon or dinner served"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        547.2192234432234,
+        950.64,
+        1086.3308424908423,
+        1008.72
+      ],
+      "text": "The Dancing Pavilion"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        480.5129377289377,
+        1042.56,
+        1131.9719853479853,
+        1110.0
+      ],
+      "text": "For Club and Fraternity dances that are distinctive and different"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        301.45922344322344,
+        1312.5600000000002,
+        1314.926652014652,
+        1372.56
+      ],
+      "text": "\"_Its Flavor Tells the Whole Story_\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.68855677655677,
+        1503.8400000000001,
+        1280.598271062271,
+        1978.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        398.5929377289377,
+        2098.08,
+        1223.4493186813188,
+        2146.7999999999997
+      ],
+      "text": "W. D. CLEVELAND & SONS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        667.1735091575091,
+        2176.8,
+        952.9182710622708,
+        2208.72
+      ],
+      "text": "HOUSTON"
+    }
+  ],
+  "raw_text": "<x_0.3906><y_0.1102><x_0.6201><y_0.3078><class_Picture>\n\n<x_0.2451><y_0.332>Anything from the most informal to the more formal luncheon or dinner served<x_0.7617><y_0.3609><class_Caption>\n\n<x_0.3701><y_0.3961>The Dancing Pavilion<x_0.6465><y_0.4203><class_Title>\n\n<x_0.3359><y_0.4344>For Club and Fraternity dances that are distinctive and different<x_0.6699><y_0.4625><class_Text>\n\n<x_0.2441><y_0.5469>\"_Its Flavor Tells the Whole Story_\"<x_0.7637><y_0.5719><class_Caption>\n\n<x_0.2637><y_0.6266><x_0.7461><y_0.8242><class_Picture>\n\n<x_0.2939><y_0.8742>W. D. CLEVELAND & SONS<x_0.7168><y_0.8945><class_Caption>\n\n<x_0.4316><y_0.907>HOUSTON<x_0.5781><y_0.9203><class_Caption>",
+  "elapsed_sec": 1.2127408385276794,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 377,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

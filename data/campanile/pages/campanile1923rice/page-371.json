@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        406.5618972860125,
+        301.92,
+        1219.7194421711902,
+        412.56
+      ],
+      "text": "# Diamond Jewelry"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.5502363256785,
+        444.48,
+        1398.731103131524,
+        690.0
+      ],
+      "text": "HAT very fine sense of good taste, which expresses itself in the ability to distinguish the unusual from the ordinary, is very pronounced in _Sweeney's_ showing of fine Diamond Rings, featuring many important stones, as well as Jewelry of all kinds."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        225.6002182324287,
+        720.0,
+        1394.8310669450243,
+        866.16
+      ],
+      "text": "It is characteristic of this store that its jewel offerings are always exclusive and smart, even in the inexpensive pieces as well as the more costly."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        227.5502363256785,
+        890.64,
+        1392.8810488517745,
+        1027.44
+      ],
+      "text": "Whether it be an engagement ring, in white gold or platinum mounting, or a large brilliant solitaire for a man, the same careful attention to detail will be found."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        425.4770727905359,
+        1059.3600000000001,
+        974.0171624217119,
+        1509.3600000000001
+      ],
+      "text": "Please remember that _Sweeney prices are no higher than other prices - -- yet, you have the satisfaction of knowing that our diamonds are purchased by experts and that we have no desire to sell you a gem unless it is satisfactory both to you and to us."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        638.8090521920669,
+        1588.08,
+        758.7351649269311,
+        1664.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1082.4381684064022,
+        1080.0,
+        1356.805714126653,
+        1790.6399999999999
+      ],
+      "text": "_A Watch from Sweeney's_ There is a great satisfaction in buying a watch from _Sweeney’s_, where experts can help you make a selection and explain the merits of the various time- pieces. We carry all standard American makes in both ladies’ and gentlemen’s watches, from the most inexpensive to the finest move- ments set in jewel- studded cases. Above all we are here to serve you. So bring us your watch problems, feeling that it will be a pleasure for us to discuss them with you."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        86.56392818371607,
+        1822.56,
+        1528.2123045233125,
+        2190.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2764><y_0.1258># Diamond Jewelry<x_0.6934><y_0.1719><class_Title>\n\n<x_0.1846><y_0.1852>HAT very fine sense of good taste, which expresses itself in the ability to distinguish the unusual from the ordinary, is very pronounced in _Sweeney's_ showing of fine Diamond Rings, featuring many important stones, as well as Jewelry of all kinds.<x_0.7852><y_0.2875><class_Text>\n\n<x_0.1836><y_0.3>It is characteristic of this store that its jewel offerings are always exclusive and smart, even in the inexpensive pieces as well as the more costly.<x_0.7832><y_0.3609><class_Text>\n\n<x_0.1846><y_0.3711>Whether it be an engagement ring, in white gold or platinum mounting, or a large brilliant solitaire for a man, the same careful attention to detail will be found.<x_0.7822><y_0.4281><class_Text>\n\n<x_0.2861><y_0.4414>Please remember that _Sweeney prices are no higher than other prices - -- yet, you have the satisfaction of knowing that our diamonds are purchased by experts and that we have no desire to sell you a gem unless it is satisfactory both to you and to us.<x_0.5674><y_0.6289><class_Text>\n\n<x_0.3955><y_0.6617><x_0.457><y_0.6937><class_Picture>\n\n<x_0.623><y_0.45>_A Watch from Sweeney's_ There is a great satisfaction in buying a watch from _Sweeney’s_, where experts can help you make a selection and explain the merits of the various time- pieces. We carry all standard American makes in both ladies’ and gentlemen’s watches, from the most inexpensive to the finest move- ments set in jewel- studded cases. Above all we are here to serve you. So bring us your watch problems, feeling that it will be a pleasure for us to discuss them with you.<x_0.7637><y_0.7461><class_Caption>\n\n<x_0.1123><y_0.7594><x_0.8516><y_0.9125><class_Picture>",
+  "elapsed_sec": 1.4397392868995667,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 371,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

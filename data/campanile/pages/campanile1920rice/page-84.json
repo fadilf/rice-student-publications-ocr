@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.11914635568513,
+        380.64,
+        883.9593236151604,
+        2116.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1114.4762029154517,
+        583.1999999999999,
+        1352.403946355685,
+        628.0799999999999
+      ],
+      "text": "JAMES BLAIR STUART Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        956.312760349854,
+        823.2,
+        1261.1333037900874,
+        868.08
+      ],
+      "text": "CHARLES LOWERY SUTTLES Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1112.525975510204,
+        1046.16,
+        1312.424284548105,
+        1091.28
+      ],
+      "text": "FERNLEY TATUM Palacios, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        954.3625329446063,
+        1288.08,
+        1190.5350717201168,
+        1333.2
+      ],
+      "text": "ROY ALFRED TAYLOR Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1110.5757481049563,
+        1511.2800000000002,
+        1379.1220618075804,
+        1556.1599999999999
+      ],
+      "text": "TRAC Y YERKES THOMAS Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1586><x_0.541><y_0.882><class_Picture>\n\n<x_0.6592><y_0.243>JAMES BLAIR STUART Houston, Texas<x_0.7812><y_0.2617><class_Caption>\n\n<x_0.5781><y_0.343>CHARLES LOWERY SUTTLES Houston, Texas<x_0.7344><y_0.3617><class_Caption>\n\n<x_0.6582><y_0.4359>FERNLEY TATUM Palacios, Texas<x_0.7607><y_0.4547><class_Caption>\n\n<x_0.5771><y_0.5367>ROY ALFRED TAYLOR Houston, Texas<x_0.6982><y_0.5555><class_Caption>\n\n<x_0.6572><y_0.6297>TRAC Y YERKES THOMAS Houston, Texas<x_0.7949><y_0.6484><class_Caption>",
+  "elapsed_sec": 1.0024262070655823,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 84,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

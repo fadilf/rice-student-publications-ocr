@@ -1,0 +1,89 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        528.1347798481712,
+        913.7040000000001,
+        1343.085038509317,
+        981.816
+      ],
+      "text": "# RICE RACQUET CLUB"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        821.5940991028294,
+        1023.0,
+        1047.6950658385092,
+        1062.072
+      ],
+      "text": "OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        509.4717968253968,
+        1078.704,
+        1305.5445554175294,
+        1157.112
+      ],
+      "text": "PARKER JOHNSON, _President_<br> LUSIUS LAMAR, _Vice-President and Treasurer_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        815.1585877156659,
+        1210.704,
+        1049.840236300897,
+        1245.816
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        381.6196372670808,
+        1266.4080000000001,
+        846.6925935127675,
+        1563.408
+      ],
+      "text": "MILLER H. ALEXANDER<br> JAMES L. AUTRY, JR.<br> E. VAN BROWN<br> CHARLES L. BYBEE<br> STEWART P. COLEMAN<br> WALTER GRAY<br> PARKMAN JOHNSON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        974.5447530710835,
+        1268.52,
+        1452.0596979986199,
+        1557.072
+      ],
+      "text": "J. PAUL KING<br> LUCIUS M. LAMAR<br> H. MALCOLM LOVETT<br> PHILIP MCCALEB<br> JOHN N. MEYER<br> ROBERT O. WILFORD<br> ROBB M.WINSBOROUGH"
+    }
+  ],
+  "raw_text": "<x_0.3105><y_0.3461># RICE RACQUET CLUB<x_0.6904><y_0.3719><class_Title>\n\n<x_0.4473><y_0.3875>OFFICERS<x_0.5527><y_0.4023><class_Section-header>\n\n<x_0.3018><y_0.4086>PARKER JOHNSON, _President_<br> LUSIUS LAMAR, _Vice-President and Treasurer_<x_0.6729><y_0.4383><class_Text>\n\n<x_0.4443><y_0.4586>MEMBERS<x_0.5537><y_0.4719><class_Section-header>\n\n<x_0.2422><y_0.4797>MILLER H. ALEXANDER<br> JAMES L. AUTRY, JR.<br> E. VAN BROWN<br> CHARLES L. BYBEE<br> STEWART P. COLEMAN<br> WALTER GRAY<br> PARKMAN JOHNSON<x_0.459><y_0.5922><class_Text>\n\n<x_0.5186><y_0.4805>J. PAUL KING<br> LUCIUS M. LAMAR<br> H. MALCOLM LOVETT<br> PHILIP MCCALEB<br> JOHN N. MEYER<br> ROBERT O. WILFORD<br> ROBB M.WINSBOROUGH<x_0.7412><y_0.5898><class_Text>",
+  "elapsed_sec": 3.0897414684295654,
+  "image_size": [
+    1868,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.59",
+  "page": 186,
+  "render_size": [
+    1868,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.59",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

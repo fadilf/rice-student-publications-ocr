@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        485.11014689265534,
+        247.44,
+        1089.0575367231638,
+        284.88
+      ],
+      "text": "New York Office, 256 Church St."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        252.77767231638424,
+        371.28000000000003,
+        1325.2914802259888,
+        616.8000000000001
+      ],
+      "text": "Hogan-Allnoch Dry Goods Company"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        437.5122259887006,
+        705.12,
+        1136.6554576271187,
+        733.1999999999999
+      ],
+      "text": "IMPORTERS AND WHOLESALERS OF"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        182.35615819209042,
+        794.88,
+        1382.448,
+        993.84
+      ],
+      "text": "DRY GOODS, NOTIONS AND MEN'S FURNISHINGS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        612.8832542372882,
+        1087.44,
+        938.6559096045197,
+        1132.56
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        165.18969491525428,
+        1338.7199999999998,
+        715.6869604519774,
+        2047.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        235.61120903954802,
+        2075.52,
+        641.3639774011299,
+        2109.36
+      ],
+      "text": "A NATIVE OF JERUSALEM"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        797.6178079096046,
+        1263.84,
+        1416.7809265536723,
+        1295.52
+      ],
+      "text": "Houston Nashville St. Louis"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        795.6670734463278,
+        1400.64,
+        1411.1237966101696,
+        1479.36
+      ],
+      "text": "Werthan Bag Co."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        969.0873672316385,
+        1543.2,
+        1241.4098983050847,
+        1571.28
+      ],
+      "text": "Manufacturers of"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.2045649717513,
+        1640.6399999999999,
+        1224.2434350282485,
+        1749.36
+      ],
+      "text": "BETTER UILT AGS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        854.7743276836159,
+        1828.0800000000002,
+        1350.0658079096045,
+        1873.1999999999998
+      ],
+      "text": "Burlap and Cotton Bags"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        900.4215141242938,
+        1912.5600000000002,
+        1306.1742824858754,
+        1959.3600000000001
+      ],
+      "text": "Bagging and Twines"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        856.7250621468927,
+        2090.64,
+        1346.1643389830508,
+        2173.2
+      ],
+      "text": "BUY AND SELL SECOND HAND BAGS"
+    }
+  ],
+  "raw_text": "<x_0.3232><y_0.1031>New York Office, 256 Church St.<x_0.6328><y_0.1187><class_Caption>\n\n<x_0.2041><y_0.1547>Hogan-Allnoch Dry Goods Company<x_0.7539><y_0.257><class_Title>\n\n<x_0.2988><y_0.2938>IMPORTERS AND WHOLESALERS OF<x_0.6572><y_0.3055><class_Caption>\n\n<x_0.168><y_0.3312>DRY GOODS, NOTIONS AND MEN'S FURNISHINGS<x_0.7832><y_0.4141><class_Title>\n\n<x_0.3887><y_0.4531>Houston, Texas<x_0.5557><y_0.4719><class_Caption>\n\n<x_0.1592><y_0.5578><x_0.4414><y_0.8531><class_Picture>\n\n<x_0.1953><y_0.8648>A NATIVE OF JERUSALEM<x_0.4033><y_0.8789><class_Caption>\n\n<x_0.4834><y_0.5266>Houston Nashville St. Louis<x_0.8008><y_0.5398><class_Caption>\n\n<x_0.4824><y_0.5836>Werthan Bag Co.<x_0.7979><y_0.6164><class_Title>\n\n<x_0.5713><y_0.643>Manufacturers of<x_0.7109><y_0.6547><class_Caption>\n\n<x_0.5811><y_0.6836>BETTER UILT AGS<x_0.7021><y_0.7289><class_Caption>\n\n<x_0.5127><y_0.7617>Burlap and Cotton Bags<x_0.7666><y_0.7805><class_Caption>\n\n<x_0.5361><y_0.7969>Bagging and Twines<x_0.7441><y_0.8164><class_Caption>\n\n<x_0.5137><y_0.8711>BUY AND SELL SECOND HAND BAGS<x_0.7646><y_0.9055><class_Caption>",
+  "elapsed_sec": 1.2495824694633484,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 257,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

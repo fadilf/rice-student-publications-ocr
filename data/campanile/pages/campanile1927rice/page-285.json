@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        198.97094736842104,
+        318.72,
+        1360.9564784688996,
+        791.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        667.5103540669855,
+        817.44,
+        892.4170717703349,
+        834.48
+      ],
+      "text": "SENIOR BASKETBALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        197.0203253588517,
+        916.8000000000001,
+        1370.5145263157895,
+        1072.56
+      ],
+      "text": "With the passage of the football season, and the attendant interest in indoor sports, classes began their usual winter basketball campaign. Each Monday night in the Field House, the representatives of each class collected to play a scheduled game in the intramural championship race."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.26476555023928,
+        1074.48,
+        1368.5639043062201,
+        1230.0
+      ],
+      "text": "The Seniors under Wilbanks played good ball. Little Bloxsom, and Bob Ables used their training to keep in trim for the forthcoming baseball season, and they found their random shots at the basket to be good nerve steadiers. Dodson was a consistent player."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.26476555023928,
+        1231.9199999999998,
+        1366.6132822966508,
+        1308.72
+      ],
+      "text": "Battlestin led the Slimes in their games against the upper class teams; this group proved to be a fast one, and they promised to win many games."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        197.0203253588517,
+        1610.64,
+        1359.00585645933,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        680.9696459330144,
+        2096.16,
+        890.4664497607655,
+        2111.28
+      ],
+      "text": "SLIME BASKETBALL"
+    }
+  ],
+  "raw_text": "<x_0.1621><y_0.1328><x_0.7578><y_0.3297><class_Picture>\n\n<x_0.4023><y_0.3406>SENIOR BASKETBALL<x_0.5176><y_0.3477><class_Caption>\n\n<x_0.1611><y_0.382>With the passage of the football season, and the attendant interest in indoor sports, classes began their usual winter basketball campaign. Each Monday night in the Field House, the representatives of each class collected to play a scheduled game in the intramural championship race.<x_0.7627><y_0.4469><class_Text>\n\n<x_0.1602><y_0.4477>The Seniors under Wilbanks played good ball. Little Bloxsom, and Bob Ables used their training to keep in trim for the forthcoming baseball season, and they found their random shots at the basket to be good nerve steadiers. Dodson was a consistent player.<x_0.7617><y_0.5125><class_Text>\n\n<x_0.1602><y_0.5133>Battlestin led the Slimes in their games against the upper class teams; this group proved to be a fast one, and they promised to win many games.<x_0.7607><y_0.5453><class_Text>\n\n<x_0.1611><y_0.6711><x_0.7568><y_0.8617><class_Picture>\n\n<x_0.4092><y_0.8734>SLIME BASKETBALL<x_0.5166><y_0.8797><class_Caption>",
+  "elapsed_sec": 1.3845356702804565,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 285,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

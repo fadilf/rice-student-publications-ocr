@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        358.98145581071674,
+        258.72,
+        1246.2396882393875,
+        313.2
+      ],
+      "text": "**W. C. MUNN COMPANY**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        377.89663131524003,
+        331.92,
+        1225.3744946416143,
+        401.28
+      ],
+      "text": "HOUSTON’S LARGEST AND MOST PROGRESSIVE DEPARTMENT STORE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        113.27917606123867,
+        410.64,
+        1491.9419679888654,
+        1914.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        189.3298816979819,
+        1938.7199999999998,
+        1415.6962605427975,
+        2038.08
+      ],
+      "text": "Six Big Floors Brim Full of Seasonable Merchandise for the Home and Each Member of the Family"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        499.77276214335416,
+        2068.08,
+        1097.843311343076,
+        2156.16
+      ],
+      "text": "Make this Store Your Home and Headquarters When in Town"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        366.5865263743911,
+        2182.56,
+        1244.4846719554628,
+        2233.2
+      ],
+      "text": "**W. C.MUNN COMPANY<br> 5**"
+    }
+  ],
+  "raw_text": "<x_0.252><y_0.1078>**W. C. MUNN COMPANY**<x_0.707><y_0.1305><class_Caption>\n\n<x_0.2617><y_0.1383>HOUSTON’S LARGEST AND MOST PROGRESSIVE DEPARTMENT STORE<x_0.6963><y_0.1672><class_Caption>\n\n<x_0.126><y_0.1711><x_0.833><y_0.7977><class_Picture>\n\n<x_0.165><y_0.8078>Six Big Floors Brim Full of Seasonable Merchandise for the Home and Each Member of the Family<x_0.7939><y_0.8492><class_Caption>\n\n<x_0.3242><y_0.8617>Make this Store Your Home and Headquarters When in Town<x_0.6309><y_0.8984><class_Caption>\n\n<x_0.2559><y_0.9094>**W. C.MUNN COMPANY<br> 5**<x_0.7061><y_0.9305><class_Page-footer>",
+  "elapsed_sec": 1.4014519155025482,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 345,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

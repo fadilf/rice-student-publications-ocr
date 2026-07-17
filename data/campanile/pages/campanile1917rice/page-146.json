@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        572.3507956989247,
+        624.48,
+        705.7499182795699,
+        654.48
+      ],
+      "text": "FOUTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        570.4005161290323,
+        682.56,
+        1429.4986666666666,
+        808.08
+      ],
+      "text": "\"Ty\", with an enviable reputation also, had seen service before in Intercollegiate baseball. For Rice he proved to be a most efficient outfielder, playing in the left corner all season. His peg to the home plate was always accurate and cut off many runs."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        574.3010752688172,
+        1528.0800000000002,
+        734.2239999999999,
+        1558.08
+      ],
+      "text": "GRIPON"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        572.3507956989247,
+        1584.48,
+        1431.448946236559,
+        1708.08
+      ],
+      "text": "\"Butter,\" not satisfied with football prominence, came out for a position on the baseball team. He made it at second base and from the first was one of the hardest workers. His pep, along with his playing ability, made him one of the strong men of the team."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        265.7668473118279,
+        369.36,
+        511.50207311827967,
+        1104.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        267.71712688172045,
+        1333.2,
+        498.0451440860214,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.374><y_0.2602>FOUTS<x_0.4424><y_0.2727><class_Section-header>\n\n<x_0.373><y_0.2844>\"Ty\", with an enviable reputation also, had seen service before in Intercollegiate baseball. For Rice he proved to be a most efficient outfielder, playing in the left corner all season. His peg to the home plate was always accurate and cut off many runs.<x_0.8135><y_0.3367><class_Text>\n\n<x_0.375><y_0.6367>GRIPON<x_0.457><y_0.6492><class_Section-header>\n\n<x_0.374><y_0.6602>\"Butter,\" not satisfied with football prominence, came out for a position on the baseball team. He made it at second base and from the first was one of the hardest workers. His pep, along with his playing ability, made him one of the strong men of the team.<x_0.8145><y_0.7117><class_Text>\n\n<x_0.2168><y_0.1539><x_0.3428><y_0.4602><class_Picture>\n\n<x_0.2178><y_0.5555><x_0.3359><y_0.8484><class_Picture>",
+  "elapsed_sec": 1.8496984541416168,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 146,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

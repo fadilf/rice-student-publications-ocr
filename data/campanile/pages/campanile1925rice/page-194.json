@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        684.0863022032694,
+        133.2,
+        1175.5375260838664,
+        181.92000000000002
+      ],
+      "text": "# Campanile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        333.6347746979389,
+        354.48,
+        1514.482854299929,
+        1061.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.19077071783937,
+        1117.44,
+        1520.1384437810948,
+        1546.8
+      ],
+      "text": "N making their plans for this volume of the _Campanile_, the editors were animated by a desire to select a motif that might truly reflect that intangible, yet intensely real thing, the spirit of Rice. On the advice of Edward B. Arrants, art editor, the sixteenth century Italian was chosen as our art theme. Just as our architecture is of that period, so do our ideals and the whole atmos- phere of the university represent the spirit of the medieval centers of learning. To transcribe that spirit into concrete reality thru the medium of the artist’s tools has been consistently carried out. The borders, the cover, the color plates, lettering, and even the layout for Vanity Fair has been built on the early Florentine, or northern Italian period of art."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        341.43558777540864,
+        1552.5600000000002,
+        1516.4330575692966,
+        1741.92
+      ],
+      "text": "Where an old idea has been proved to be the best suited for our purpose we have not hesitated to use it at the risk of being called imitators. Where a new idea has broken from annual precedent, we have not hesitatedto attempt it if it filled our needs. Our sport sub-divisions, though in some ways a bit disappointing, are entirely original and our borders are a daring new idea."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.19077071783937,
+        1747.4399999999998,
+        1516.4330575692966,
+        2015.52
+      ],
+      "text": "This year the _Campanille_ contains over four hundred pages, and there are nearly one thousand books printed. With the idea in mind that an annual should be a picture book, we have nearly five hundred separate pieces of engraving copy in the volume. Some of these pictures are panels that involve the use of from twelve to thirty individual pictures. Approximately $10,000 has been spent this year; printing takes about $5000 of this, engraving $3700 and photography, office expenses, and a salary to the editor and business manager takes up the remainder."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        68.99219104477612,
+        136.8,
+        249.97105444207534,
+        2251.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4277><y_0.0555># Campanile<x_0.6797><y_0.0758><class_Title>\n\n<x_0.248><y_0.1477><x_0.8535><y_0.4422><class_Picture>\n\n<x_0.2529><y_0.4656>N making their plans for this volume of the _Campanile_, the editors were animated by a desire to select a motif that might truly reflect that intangible, yet intensely real thing, the spirit of Rice. On the advice of Edward B. Arrants, art editor, the sixteenth century Italian was chosen as our art theme. Just as our architecture is of that period, so do our ideals and the whole atmos- phere of the university represent the spirit of the medieval centers of learning. To transcribe that spirit into concrete reality thru the medium of the artist’s tools has been consistently carried out. The borders, the cover, the color plates, lettering, and even the layout for Vanity Fair has been built on the early Florentine, or northern Italian period of art.<x_0.8564><y_0.6445><class_Text>\n\n<x_0.252><y_0.6469>Where an old idea has been proved to be the best suited for our purpose we have not hesitated to use it at the risk of being called imitators. Where a new idea has broken from annual precedent, we have not hesitatedto attempt it if it filled our needs. Our sport sub-divisions, though in some ways a bit disappointing, are entirely original and our borders are a daring new idea.<x_0.8545><y_0.7258><class_Text>\n\n<x_0.2529><y_0.7281>This year the _Campanille_ contains over four hundred pages, and there are nearly one thousand books printed. With the idea in mind that an annual should be a picture book, we have nearly five hundred separate pieces of engraving copy in the volume. Some of these pictures are panels that involve the use of from twelve to thirty individual pictures. Approximately $10,000 has been spent this year; printing takes about $5000 of this, engraving $3700 and photography, office expenses, and a salary to the editor and business manager takes up the remainder.<x_0.8545><y_0.8398><class_Text>\n\n<x_0.1123><y_0.057><x_0.2051><y_0.9383><class_Picture>",
+  "elapsed_sec": 3.6424781680107117,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 194,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

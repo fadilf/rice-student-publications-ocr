@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        259.0738285714285,
+        290.64,
+        1461.192,
+        1153.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        708.7464,
+        1190.6399999999999,
+        943.0443428571429,
+        1205.52
+      ],
+      "text": "COACH DAUGHERITY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1040.1970285714285,
+        939.36,
+        1164.0764571428572,
+        961.92
+      ],
+      "text": "COURT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.0246857142857,
+        1276.8000000000002,
+        1459.2411428571427,
+        1470.0
+      ],
+      "text": "The basketball coach, a former star in basketball and football at Illinois University, is one of the most recent additions to the Rice coaching staff. A wiser choice could scarcely have been made, as the past successful season indicates. His popularity among the men could not be improved upon. He has been mainly responsible for Rice moving up into the winning column of Conference basketball."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.0246857142857,
+        1475.52,
+        1457.4853714285712,
+        1631.28
+      ],
+      "text": "His basketball theory was new to the Southwestern Conference, but it produced results. Starting the season with a new group of players unfamiliar with him, he produced a team by steady and hard work. Though the team did not reach its winning stride until the middle of the season, it easily rated among the best in the Conference,"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        760.0539428571429,
+        1715.52,
+        969.7710857142857,
+        1741.92
+      ],
+      "text": "THE SEASON"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        257.1229714285714,
+        1792.56,
+        1455.5345142857143,
+        2026.8000000000002
+      ],
+      "text": "\\begin{tabular}{ccccccc}\nRice & 23 & A.\\&M. & 27 & Rice & 20 & S.M.U. & 33\\\\\n\" & 33 & \" & 30 & \" 26 & \" 43 & \\\\\n\" &  27 & Texas & 37 & \" 31 & Baylor & 35\\\\\n\" &   34 & \" - & 36 & \"37 & ' 27 & \\\\\n11 & Arkansas & 21 & \" 1 & 21 T.C.U. &  20 & \\\\\n23 & \"- & 27- & \" = & 15 & \" + & 21\\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1953><y_0.1211><x_0.8115><y_0.4805><class_Picture>\n\n<x_0.4258><y_0.4961>COACH DAUGHERITY<x_0.5459><y_0.5023><class_Caption>\n\n<x_0.5957><y_0.3914>COURT<x_0.6592><y_0.4008><class_Caption>\n\n<x_0.1963><y_0.532>The basketball coach, a former star in basketball and football at Illinois University, is one of the most recent additions to the Rice coaching staff. A wiser choice could scarcely have been made, as the past successful season indicates. His popularity among the men could not be improved upon. He has been mainly responsible for Rice moving up into the winning column of Conference basketball.<x_0.8105><y_0.6125><class_Text>\n\n<x_0.1963><y_0.6148>His basketball theory was new to the Southwestern Conference, but it produced results. Starting the season with a new group of players unfamiliar with him, he produced a team by steady and hard work. Though the team did not reach its winning stride until the middle of the season, it easily rated among the best in the Conference,<x_0.8096><y_0.6797><class_Text>\n\n<x_0.4521><y_0.7148>THE SEASON<x_0.5596><y_0.7258><class_Section-header>\n\n<x_0.1943><y_0.7469>\\begin{tabular}{ccccccc}\nRice & 23 & A.\\&M. & 27 & Rice & 20 & S.M.U. & 33\\\\\n\" & 33 & \" & 30 & \" 26 & \" 43 & \\\\\n\" &  27 & Texas & 37 & \" 31 & Baylor & 35\\\\\n\" &   34 & \" - & 36 & \"37 & ' 27 & \\\\\n11 & Arkansas & 21 & \" 1 & 21 T.C.U. &  20 & \\\\\n23 & \"- & 27- & \" = & 15 & \" + & 21\\\\\n\\end{tabular}<x_0.8086><y_0.8445><class_Table>",
+  "elapsed_sec": 1.8240129947662354,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 204,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

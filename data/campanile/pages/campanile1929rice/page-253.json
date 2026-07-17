@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        0.9587028531663173,
+        286.8,
+        1530.8758524704247,
+        1867.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        620.0668670842032,
+        1933.2,
+        919.3772748782186,
+        2054.88
+      ],
+      "text": "**TENNIS 1928**"
+    }
+  ],
+  "raw_text": "<x_0.0684><y_0.1195><x_0.8525><y_0.7781><class_Picture>\n\n<x_0.3857><y_0.8055>**TENNIS 1928**<x_0.5391><y_0.8562><class_Caption>",
+  "elapsed_sec": 2.0445621609687805,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 253,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

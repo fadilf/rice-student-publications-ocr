@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        657.7569665753424,
+        284.88,
+        1368.5831189041098,
+        1387.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        661.6593884931507,
+        1432.56,
+        1357.0709742465754,
+        1494.48
+      ],
+      "text": "MISS MARY ELIZABETH TISDALE AND J. R. YANCEY LEADERS OF THE GRAND MARCH"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        829.2684098630137,
+        1623.84,
+        1189.4619528767123,
+        1650.0
+      ],
+      "text": "ENGINEERS’ DANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        616.0010520547945,
+        1710.0,
+        1399.0220098630139,
+        2047.4399999999998
+      ],
+      "text": "The first dance of the social season at Rice had as hosts the Engineers, on November ninth, at River Oaks Country Club. The glory of these men was reflected in a great sunburst at the far end of the hall brilliantly illuminating the shield of the organization. Streamers in the school colors festooned the ceiling. A salad and sandwich supper was served at midnight. Clarence McElreath was general chairman for the dance."
+    }
+  ],
+  "raw_text": "<x_0.3984><y_0.1187><x_0.7627><y_0.5781><class_Picture>\n\n<x_0.4004><y_0.5969>MISS MARY ELIZABETH TISDALE AND J. R. YANCEY LEADERS OF THE GRAND MARCH<x_0.7568><y_0.6227><class_Caption>\n\n<x_0.4863><y_0.6766>ENGINEERS’ DANCE<x_0.6709><y_0.6875><class_Section-header>\n\n<x_0.377><y_0.7125>The first dance of the social season at Rice had as hosts the Engineers, on November ninth, at River Oaks Country Club. The glory of these men was reflected in a great sunburst at the far end of the hall brilliantly illuminating the shield of the organization. Streamers in the school colors festooned the ceiling. A salad and sandwich supper was served at midnight. Clarence McElreath was general chairman for the dance.<x_0.7783><y_0.8531><class_Text>",
+  "elapsed_sec": 2.1256279945373535,
+  "image_size": [
+    1712,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 182,
+  "render_size": [
+    1712,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        461.7474093249827,
+        545.52,
+        1179.7440712595685,
+        616.8000000000001
+      ],
+      "text": "1922 Slime Football Squad"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        743.5250237995824,
+        810.0,
+        894.0664205984689,
+        836.16
+      ],
+      "text": "RECORD"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        560.8083284620739,
+        886.8,
+        878.8562794711203,
+        920.64
+      ],
+      "text": "Slimes, 13; Heights, 0"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        560.8083284620739,
+        946.8000000000001,
+        1052.017886151705,
+        978.72
+      ],
+      "text": "Port Arthur Pirates, 32; Slimes, 0"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        560.8083284620739,
+        1005.12,
+        1084.388186499652,
+        1036.8
+      ],
+      "text": "Sam Houston Normal, 31; Slimes, o"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        560.8083284620739,
+        1063.2,
+        918.8316503827419,
+        1094.8799999999999
+      ],
+      "text": "Slimes, 6; Brownsville, 6"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        233.205288796103,
+        1342.56,
+        1406.3361736951983,
+        1981.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        235.1553068893528,
+        2011.92,
+        1400.486119415449,
+        2062.56
+      ],
+      "text": "_Top Row:_ Hilty, Coach, Winston, Hendricks, Muensch, Westerfield, Luckie, Miller, Kale, Taylor, Coach."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        233.205288796103,
+        2064.48,
+        1402.4361375086987,
+        2114.88
+      ],
+      "text": "_Middle Row:_ Woods, Bodet, Smith, Heyck, Winters, Hines, Dangaliesen, Cox, Wimberly, Hopkins, Harris."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        233.205288796103,
+        2116.8,
+        1200.6092648573415,
+        2143.2
+      ],
+      "text": "_Bottom Row:_ McKinney, Dutton, Vaughn, Bell, Calvin (C), Stampp, O'Leary."
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.2273>1922 Slime Football Squad<x_0.6729><y_0.257><class_Title>\n\n<x_0.4492><y_0.3375>RECORD<x_0.5264><y_0.3484><class_Section-header>\n\n<x_0.3555><y_0.3695>Slimes, 13; Heights, 0<x_0.5186><y_0.3836><class_List-item>\n\n<x_0.3555><y_0.3945>Port Arthur Pirates, 32; Slimes, 0<x_0.6074><y_0.4078><class_List-item>\n\n<x_0.3555><y_0.4188>Sam Houston Normal, 31; Slimes, o<x_0.624><y_0.432><class_List-item>\n\n<x_0.3555><y_0.443>Slimes, 6; Brownsville, 6<x_0.5391><y_0.4562><class_List-item>\n\n<x_0.1875><y_0.5594><x_0.7891><y_0.8258><class_Picture>\n\n<x_0.1885><y_0.8383>_Top Row:_ Hilty, Coach, Winston, Hendricks, Muensch, Westerfield, Luckie, Miller, Kale, Taylor, Coach.<x_0.7861><y_0.8594><class_Caption>\n\n<x_0.1875><y_0.8602>_Middle Row:_ Woods, Bodet, Smith, Heyck, Winters, Hines, Dangaliesen, Cox, Wimberly, Hopkins, Harris.<x_0.7871><y_0.8812><class_Caption>\n\n<x_0.1875><y_0.882>_Bottom Row:_ McKinney, Dutton, Vaughn, Bell, Calvin (C), Stampp, O'Leary.<x_0.6836><y_0.893><class_Caption>",
+  "elapsed_sec": 1.5269304513931274,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 241,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

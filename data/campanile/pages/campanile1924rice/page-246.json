@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        234.26863578047042,
+        254.88,
+        1423.2197633642193,
+        723.8399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        802.56,
+        1430.8287384176763,
+        1033.2
+      ],
+      "text": "The game with La Porte High was the first of the season. La Porte came to Houston with a nice looking squad, some heavy men in the line and a few speedy backs, but they withered before the savage attack of the Slimes, and were pounded for four touchdowns. The most sensational play of the game was when \"Grandpa\" cut loose for an 80-yard gain and touchdown in the last three minutes of play."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        232.51271846044193,
+        1040.6399999999999,
+        1432.7797576621526,
+        1273.1999999999998
+      ],
+      "text": "The second game was with the Heights Maroons. This bunch, under the tutelage of Jim Dain, put up a real fight, and the ball see-sawed from one end of the field to the other during the whole first quarter, with neither side accomplishing much, but in the second quarter things began to happen. The Freshmen scored first, then Heights put over the only touchdown scored against the Slimes the whole year."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1280.6399999999999,
+        1432.7797576621526,
+        1451.28
+      ],
+      "text": "The next was the terrible 62-0 drubbing handed the Sam Houston Sub Normals on Armistice Day. They had a very light squad and were completely overpowered by the heavier Freshmen, but they fought gamely and their defeat, though such a decided one, was not a dishonorable one at all."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.26863578047042,
+        1458.72,
+        1432.7797576621526,
+        1531.9199999999998
+      ],
+      "text": "The final game was with the Houston Independents. The Slimes made six touchdowns, three of which were made by Hochuli. The final score was 39-0."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.17067426942262,
+        1606.8,
+        1427.1218018531717,
+        2066.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1982><y_0.1062><x_0.8076><y_0.3016><class_Picture>\n\n<x_0.1973><y_0.3344>The game with La Porte High was the first of the season. La Porte came to Houston with a nice looking squad, some heavy men in the line and a few speedy backs, but they withered before the savage attack of the Slimes, and were pounded for four touchdowns. The most sensational play of the game was when \"Grandpa\" cut loose for an 80-yard gain and touchdown in the last three minutes of play.<x_0.8115><y_0.4305><class_Text>\n\n<x_0.1973><y_0.4336>The second game was with the Heights Maroons. This bunch, under the tutelage of Jim Dain, put up a real fight, and the ball see-sawed from one end of the field to the other during the whole first quarter, with neither side accomplishing much, but in the second quarter things began to happen. The Freshmen scored first, then Heights put over the only touchdown scored against the Slimes the whole year.<x_0.8125><y_0.5305><class_Text>\n\n<x_0.1982><y_0.5336>The next was the terrible 62-0 drubbing handed the Sam Houston Sub Normals on Armistice Day. They had a very light squad and were completely overpowered by the heavier Freshmen, but they fought gamely and their defeat, though such a decided one, was not a dishonorable one at all.<x_0.8125><y_0.6047><class_Text>\n\n<x_0.1982><y_0.6078>The final game was with the Houston Independents. The Slimes made six touchdowns, three of which were made by Hochuli. The final score was 39-0.<x_0.8125><y_0.6383><class_Text>\n\n<x_0.2002><y_0.6695><x_0.8096><y_0.8609><class_Picture>",
+  "elapsed_sec": 1.715425193309784,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 246,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

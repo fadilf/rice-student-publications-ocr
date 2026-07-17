@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        455.3880275862069,
+        420.0,
+        1204.142124137931,
+        650.64
+      ],
+      "text": "_Compliments of_ **SOUTH TEXAS COTTON OIL COMPANY**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        710.5652965517241,
+        727.4399999999999,
+        958.3291586206898,
+        868.08
+      ],
+      "text": "Manufacturers of PLATO"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        655.354924137931,
+        913.2,
+        1017.4413241379311,
+        1297.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        729.6840827586207,
+        1321.9199999999998,
+        939.210372413793,
+        1351.92
+      ],
+      "text": "SALAD OIL"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        807.7199448275862,
+        1426.8000000000002,
+        861.1745103448276,
+        1451.28
+      ],
+      "text": "and"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        685.7889103448275,
+        1520.64,
+        983.1055448275861,
+        1563.84
+      ],
+      "text": "PANCRUST"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        653.4040275862069,
+        1606.8,
+        1019.1971310344827,
+        1948.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        702.9567999999999,
+        1976.16,
+        969.6443586206897,
+        2006.1599999999999
+      ],
+      "text": "SHORTENING"
+    }
+  ],
+  "raw_text": "<x_0.2803><y_0.175>_Compliments of_ **SOUTH TEXAS COTTON OIL COMPANY**<x_0.6641><y_0.2711><class_Title>\n\n<x_0.4111><y_0.3031>Manufacturers of PLATO<x_0.5381><y_0.3617><class_Caption>\n\n<x_0.3828><y_0.3805><x_0.5684><y_0.5406><class_Picture>\n\n<x_0.4209><y_0.5508>SALAD OIL<x_0.5283><y_0.5633><class_Caption>\n\n<x_0.4609><y_0.5945>and<x_0.4883><y_0.6047><class_Caption>\n\n<x_0.3984><y_0.6336>PANCRUST<x_0.5508><y_0.6516><class_Caption>\n\n<x_0.3818><y_0.6695><x_0.5693><y_0.8117><class_Picture>\n\n<x_0.4072><y_0.8234>SHORTENING<x_0.5439><y_0.8359><class_Caption>",
+  "elapsed_sec": 3.6757183969020844,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 309,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

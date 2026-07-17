@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        380.0722115518441,
+        254.88,
+        1574.777313848295,
+        1280.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        549.6294112734864,
+        1314.48,
+        1195.6638051496172,
+        1419.3600000000001
+      ],
+      "text": "FIRST ROW: Amerman, Bethany, Berry, Black, Rland. SECOND ROW: Bush, Davis, Gorski, Gready, Harvey. THIRD ROW: Harvey, Luce, McFerran, Mitchell. FOURTH ROW: Pyle, Schaefer, South, Walker, White."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        808.7455922059846,
+        1481.28,
+        1140.2504050104385,
+        1509.3600000000001
+      ],
+      "text": "GIRLS’ GLEE CLUB"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        559.1901739735559,
+        1533.84,
+        1399.5617035490604,
+        1563.84
+      ],
+      "text": "ALENE VANDAVEER .....President"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        561.1413500347948,
+        1573.1999999999998,
+        1397.6105274878219,
+        1606.8
+      ],
+      "text": "IDA SOUTH .....Secretary-Treasurer"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        557.2389979123172,
+        1612.5600000000002,
+        1395.659351426583,
+        1648.08
+      ],
+      "text": "JEANETTE GORSKI .....Reporter"
+    },
+    {
+      "cls": "List-item",
+      "bbox": [
+        555.2878218510785,
+        1651.92,
+        1393.7081753653442,
+        1681.9199999999998
+      ],
+      "text": "Mrs. J. K. SWINFORL .....Director"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        393.34020876826725,
+        1710.0,
+        1563.2653750869868,
+        1822.56
+      ],
+      "text": "FIRST SOPRANOS: Mary Hallie Berry, Frances Black, Lenore Bland. Anne Cornelius, Lucille Davis, Frances Harvey, Willavie McFerran, Catherine Mitchell Margaret Scott, Alene Vandeveer, Dorothy Walker, Genevieve White."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        391.5841503131524,
+        1833.84,
+        1559.5581405706332,
+        1906.8
+      ],
+      "text": "SECOND SOPRANOS: Jane Amerman, Vesta Fields, Jeanette Gorski, Margaret Greyy, Mildred Harvey, Addie Lucille Luce, Evelyn Marrs, Eleanor Trotter."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        393.34020876826725,
+        1920.0,
+        1561.5093166318718,
+        1987.4399999999998
+      ],
+      "text": "ALTOS: Dorothy Bethany, Maurine Bush, Genevieve Pyle, Bernice Schaefer, Ida South."
+    }
+  ],
+  "raw_text": "<x_0.2627><y_0.1062><x_0.875><y_0.5336><class_Picture>\n\n<x_0.3496><y_0.5477>FIRST ROW: Amerman, Bethany, Berry, Black, Rland. SECOND ROW: Bush, Davis, Gorski, Gready, Harvey. THIRD ROW: Harvey, Luce, McFerran, Mitchell. FOURTH ROW: Pyle, Schaefer, South, Walker, White.<x_0.6807><y_0.5914><class_Caption>\n\n<x_0.4824><y_0.6172>GIRLS’ GLEE CLUB<x_0.6523><y_0.6289><class_Section-header>\n\n<x_0.3545><y_0.6391>ALENE VANDAVEER .....President<x_0.7852><y_0.6516><class_List-item>\n\n<x_0.3555><y_0.6555>IDA SOUTH .....Secretary-Treasurer<x_0.7842><y_0.6695><class_List-item>\n\n<x_0.3535><y_0.6719>JEANETTE GORSKI .....Reporter<x_0.7832><y_0.6867><class_List-item>\n\n<x_0.3525><y_0.6883>Mrs. J. K. SWINFORL .....Director<x_0.7822><y_0.7008><class_List-item>\n\n<x_0.2695><y_0.7125>FIRST SOPRANOS: Mary Hallie Berry, Frances Black, Lenore Bland. Anne Cornelius, Lucille Davis, Frances Harvey, Willavie McFerran, Catherine Mitchell Margaret Scott, Alene Vandeveer, Dorothy Walker, Genevieve White.<x_0.8691><y_0.7594><class_Text>\n\n<x_0.2686><y_0.7641>SECOND SOPRANOS: Jane Amerman, Vesta Fields, Jeanette Gorski, Margaret Greyy, Mildred Harvey, Addie Lucille Luce, Evelyn Marrs, Eleanor Trotter.<x_0.8672><y_0.7945><class_Text>\n\n<x_0.2695><y_0.8>ALTOS: Dorothy Bethany, Maurine Bush, Genevieve Pyle, Bernice Schaefer, Ida South.<x_0.8682><y_0.8281><class_Text>",
+  "elapsed_sec": 2.5743700861930847,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 210,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

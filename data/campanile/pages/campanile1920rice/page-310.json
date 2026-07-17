@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        485.9179102040816,
+        178.08,
+        1047.7784256559767,
+        1126.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        280.1689189504373,
+        1145.52,
+        1249.6269620991256,
+        1252.5600000000002
+      ],
+      "text": "EVERY CAN GUARANTEED\nHOUSTON PACKING COMPANY"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        145.01815976676383,
+        1357.44,
+        958.262987755102,
+        1470.0
+      ],
+      "text": "_Put It Up To Us_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        413.5644734693878,
+        1531.9199999999998,
+        1118.1816349854228,
+        1816.8
+      ],
+      "text": "YOUR message is the projectile-printing is the high-power gun that sends it smashing into its objective. \\(\\unknown\\)But your printing must be right or the message will fall wide of the mark. \\(\\includegraphics{}\\text{\\textbf{Our printing gets results--a single trial job sent to us will lead to the final solution of your printing problem.}}\\unknown\\text{One price to all--no guess work--we print the Campanile.}\\)"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        143.06793236151606,
+        1886.16,
+        1386.7279486880466,
+        1998.72
+      ],
+      "text": "Hercules Printing & Book Co."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        600.2012361516036,
+        2040.0,
+        929.7896676384839,
+        2077.44
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        143.06793236151606,
+        2100.0,
+        289.72503323615166,
+        2126.16
+      ],
+      "text": "PRESTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        150.67381924198253,
+        2139.36,
+        287.9698285714286,
+        2186.1600000000003
+      ],
+      "text": "1472"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        602.1514635568514,
+        2137.44,
+        927.8394402332362,
+        2184.48
+      ],
+      "text": "\"Servicefones\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1245.9215300291546,
+        2096.16,
+        1390.6284034985422,
+        2124.48
+      ],
+      "text": "PRESTON"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1247.6767346938775,
+        2154.48,
+        1384.9727440233237,
+        2182.56
+      ],
+      "text": "3445"
+    }
+  ],
+  "raw_text": "<x_0.3369><y_0.0742><x_0.625><y_0.4695><class_Picture>\n\n<x_0.2314><y_0.4773>EVERY CAN GUARANTEED\nHOUSTON PACKING COMPANY<x_0.7285><y_0.5219><class_Caption>\n\n<x_0.1621><y_0.5656>_Put It Up To Us_<x_0.5791><y_0.6125><class_Section-header>\n\n<x_0.2998><y_0.6383>YOUR message is the projectile-printing is the high-power gun that sends it smashing into its objective. \\(\\unknown\\)But your printing must be right or the message will fall wide of the mark. \\(\\includegraphics{}\\text{\\textbf{Our printing gets results--a single trial job sent to us will lead to the final solution of your printing problem.}}\\unknown\\text{One price to all--no guess work--we print the Campanile.}\\)<x_0.6611><y_0.757><class_Text>\n\n<x_0.1611><y_0.7859>Hercules Printing & Book Co.<x_0.7988><y_0.8328><class_Text>\n\n<x_0.3955><y_0.85>HOUSTON, TEXAS<x_0.5645><y_0.8656><class_Text>\n\n<x_0.1611><y_0.875>PRESTON<x_0.2363><y_0.8859><class_Caption>\n\n<x_0.165><y_0.8914>1472<x_0.2354><y_0.9109><class_Caption>\n\n<x_0.3965><y_0.8906>\"Servicefones\"<x_0.5635><y_0.9102><class_Caption>\n\n<x_0.7266><y_0.8734>PRESTON<x_0.8008><y_0.8852><class_Caption>\n\n<x_0.7275><y_0.8977>3445<x_0.7979><y_0.9094><class_Caption>",
+  "elapsed_sec": 1.109137773513794,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 310,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

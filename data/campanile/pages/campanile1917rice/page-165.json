@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        199.06728602150537,
+        391.92,
+        795.2677505376345,
+        943.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        646.656447311828,
+        1458.72,
+        913.259664516129,
+        1918.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        195.36175483870966,
+        388.08000000000004,
+        1368.4549161290322,
+        1089.3600000000001
+      ],
+      "text": "In the late afternoon, the Administration Building quad- range, tastefully decorated with canopied seats and refreshment booths, was the scene of a delightful garden party at which Dr. and Mrs. Lovett honored the graduates. Many joyous guests strolled about the cloisters or among the hedges while an orchestra filled the air with the most pleasing of music. The refreshments consisted of an elegant salad course, a de- licious ice and punch, served with dainty cakes. A typically beautiful sunset made an end of what some two hundred guests had considered a magnifieently enjoyable afternoon."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        197.11700645161292,
+        1125.12,
+        1370.4051956989247,
+        1886.16
+      ],
+      "text": "Shasta daisies and foliage plants in great abundance served to make beautifully attractive the ball room and parlors of the Rice Hotel, where some four hundred guests gathered to participate in the pleasures of a most elaborate final ball. After a grand march led by Dr. and Mrs. Levett, nearly two hundred couples enjoyed the softly appealing music that gladdened the hearts of all, until night had given place to the \"wee small\" hours of the morn. Fol by C. H. Wooten and during which pretty fav form of grey and blue ladies, and canes carrying the banquet room was the ing buffet supper, served Long before it seemed it hour of three saw the last will never be forgotten every way, enjoyable"
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.1633><x_0.4883><y_0.393><class_Picture>\n\n<x_0.4121><y_0.6078><x_0.5488><y_0.7992><class_Picture>\n\n<x_0.1807><y_0.1617>In the late afternoon, the Administration Building quad- range, tastefully decorated with canopied seats and refreshment booths, was the scene of a delightful garden party at which Dr. and Mrs. Lovett honored the graduates. Many joyous guests strolled about the cloisters or among the hedges while an orchestra filled the air with the most pleasing of music. The refreshments consisted of an elegant salad course, a de- licious ice and punch, served with dainty cakes. A typically beautiful sunset made an end of what some two hundred guests had considered a magnifieently enjoyable afternoon.<x_0.7822><y_0.4539><class_Text>\n\n<x_0.1816><y_0.4688>Shasta daisies and foliage plants in great abundance served to make beautifully attractive the ball room and parlors of the Rice Hotel, where some four hundred guests gathered to participate in the pleasures of a most elaborate final ball. After a grand march led by Dr. and Mrs. Levett, nearly two hundred couples enjoyed the softly appealing music that gladdened the hearts of all, until night had given place to the \"wee small\" hours of the morn. Fol by C. H. Wooten and during which pretty fav form of grey and blue ladies, and canes carrying the banquet room was the ing buffet supper, served Long before it seemed it hour of three saw the last will never be forgotten every way, enjoyable<x_0.7832><y_0.7859><class_Text>",
+  "elapsed_sec": 2.495329350233078,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.80",
+  "page": 165,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        410.9871160961398,
+        330.0,
+        626.074204806992,
+        401.28
+      ],
+      "text": "455 23"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        283.2608757465404,
+        466.8,
+        765.1105549890749,
+        2049.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        995.6027932993446,
+        575.52,
+        1256.3203251274583,
+        633.84
+      ],
+      "text": "FISCHL, GLADYS<br>\nArdmore, Oklahoma"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        947.8273293517844,
+        674.88,
+        1307.800825054625,
+        736.8
+      ],
+      "text": "FITZGERALD, WILLIAM JAMES<br>\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        925.0121077931537,
+        973.2,
+        1338.2211204661326,
+        1035.1200000000001
+      ],
+      "text": "FLAXMAN, THEODORE ALEXANDER<br>\nShreveport, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        946.0723123088128,
+        1074.48,
+        1315.405898907502,
+        1134.48
+      ],
+      "text": "FRANCISCO, GEORGE CARL, Jr.<br>\nDallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        976.4926077203204,
+        1393.2,
+        1284.9856034959942,
+        1451.28
+      ],
+      "text": "FRIEDENTHAL, GENEVIEVE<br>\nHouston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1003.2078671522214,
+        1494.48,
+        1260.2203630007284,
+        1552.5600000000002
+      ],
+      "text": "GARD, EMILY BURNS<br>\nHoustom, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        978.4426266569554,
+        1790.6399999999999,
+        1290.640658412236,
+        1852.5600000000002
+      ],
+      "text": "GOODWIN, JAMES BUFORD<br>\nHooston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1003.2078671522214,
+        1891.92,
+        1264.1204008739985,
+        1953.8400000000001
+      ],
+      "text": "GOSS, HENRY FRANK<br>\nAbilene, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2979><y_0.1375>455 23<x_0.4082><y_0.1672><class_Page-header>\n\n<x_0.2324><y_0.1945><x_0.4795><y_0.8539><class_Picture>\n\n<x_0.5977><y_0.2398>FISCHL, GLADYS<br>\nArdmore, Oklahoma<x_0.7314><y_0.2641><class_Text>\n\n<x_0.5732><y_0.2812>FITZGERALD, WILLIAM JAMES<br>\nHouston, Texas<x_0.7578><y_0.307><class_Text>\n\n<x_0.5615><y_0.4055>FLAXMAN, THEODORE ALEXANDER<br>\nShreveport, Louisiana<x_0.7734><y_0.4313><class_Text>\n\n<x_0.5723><y_0.4477>FRANCISCO, GEORGE CARL, Jr.<br>\nDallas, Texas<x_0.7617><y_0.4727><class_Text>\n\n<x_0.5879><y_0.5805>FRIEDENTHAL, GENEVIEVE<br>\nHouston, Texas<x_0.7461><y_0.6047><class_Text>\n\n<x_0.6016><y_0.6227>GARD, EMILY BURNS<br>\nHoustom, Texas<x_0.7334><y_0.6469><class_Text>\n\n<x_0.5889><y_0.7461>GOODWIN, JAMES BUFORD<br>\nHooston, Texas<x_0.749><y_0.7719><class_Text>\n\n<x_0.6016><y_0.7883>GOSS, HENRY FRANK<br>\nAbilene, Texas<x_0.7354><y_0.8141><class_Text>",
+  "elapsed_sec": 1.071872740983963,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 74,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

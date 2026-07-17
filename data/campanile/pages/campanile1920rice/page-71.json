@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        270.80782740524774,
+        382.55999999999995,
+        870.6977772594753,
+        2135.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1108.6255206997084,
+        588.72,
+        1383.0225166180758,
+        637.44
+      ],
+      "text": "PIERRE NUMA ALMERAS Galveston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        950.6571008746357,
+        830.6400000000001,
+        1266.788963265306,
+        881.2800000000001
+      ],
+      "text": "HELEN HUNTINGTON BATJER Rogers, Arkansas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1104.9200886297378,
+        1074.48,
+        1423.0021784256562,
+        1125.12
+      ],
+      "text": "CHARLES HAROLD ATKINSON Del Rio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        948.7068734693878,
+        1297.4399999999998,
+        1272.444622740525,
+        1346.1599999999999
+      ],
+      "text": "JAMES LOCKHART AUTRY, JR. Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1106.8703160349855,
+        1501.92,
+        1341.0926274052476,
+        1552.5600000000002
+      ],
+      "text": "PATRICIA BEAUMONT Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2266><y_0.1594><x_0.5342><y_0.8898><class_Picture>\n\n<x_0.6562><y_0.2453>PIERRE NUMA ALMERAS Galveston, Texas<x_0.7969><y_0.2656><class_Text>\n\n<x_0.5752><y_0.3461>HELEN HUNTINGTON BATJER Rogers, Arkansas<x_0.7373><y_0.3672><class_Text>\n\n<x_0.6543><y_0.4477>CHARLES HAROLD ATKINSON Del Rio, Texas<x_0.8174><y_0.4688><class_Text>\n\n<x_0.5742><y_0.5406>JAMES LOCKHART AUTRY, JR. Houston, Texas<x_0.7402><y_0.5609><class_Text>\n\n<x_0.6553><y_0.6258>PATRICIA BEAUMONT Houston, Texas<x_0.7754><y_0.6469><class_Text>",
+  "elapsed_sec": 1.1409987807273865,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 71,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

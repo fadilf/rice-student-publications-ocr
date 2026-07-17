@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        718.2066140127389,
+        451.92,
+        1384.773217834395,
+        693.84
+      ],
+      "text": "Brown-Describing Van as the hardest fighter on the basketball squad tells only a part of the story of why he has four \"R's\" in this sport to his credit, topped by a captaincy in '19. For the past four years he has been reckoned among the best guards of the state. In his Freshman year he won a regular berth on the '18 machine which brought to Rice a State championship. Brown's record is one which should stand unsurpassed for years."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.56021401273887,
+        1117.44,
+        958.0769834394904,
+        1276.8000000000002
+      ],
+      "text": "Todd-Todd was a little late in arriving, but once under way he showed ability of first rank. Quick as a flash and a skillful dribbler, he was a hard nut for the opposing guards. With his accurate eye and elusive sidestep he should prove a valuable asset to the team of '22."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        718.2066140127389,
+        1719.3600000000001,
+        1384.773217834395,
+        1882.56
+      ],
+      "text": "KENNEDY-Rankin's specialty is beating Texas, and he did it again this year, and thereby hangs his letter. Coach said that a man that fought as he fought couldn't be slighted, so Rankin has two stripes on his basketball sweater. If he gives the best he has next year he cannot be beat."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.80506496815286,
+        337.44,
+        636.2996585987261,
+        1094.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1028.4779617834395,
+        830.6400000000001,
+        1378.9227210191082,
+        1554.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        301.06619108280256,
+        1314.48,
+        641.9551388535032,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4434><y_0.1883>Brown-Describing Van as the hardest fighter on the basketball squad tells only a part of the story of why he has four \"R's\" in this sport to his credit, topped by a captaincy in '19. For the past four years he has been reckoned among the best guards of the state. In his Freshman year he won a regular berth on the '18 machine which brought to Rice a State championship. Brown's record is one which should stand unsurpassed for years.<x_0.7852><y_0.2891><class_Text>\n\n<x_0.2236><y_0.4656>Todd-Todd was a little late in arriving, but once under way he showed ability of first rank. Quick as a flash and a skillful dribbler, he was a hard nut for the opposing guards. With his accurate eye and elusive sidestep he should prove a valuable asset to the team of '22.<x_0.5664><y_0.532><class_Text>\n\n<x_0.4434><y_0.7164>KENNEDY-Rankin's specialty is beating Texas, and he did it again this year, and thereby hangs his letter. Coach said that a man that fought as he fought couldn't be slighted, so Rankin has two stripes on his basketball sweater. If he gives the best he has next year he cannot be beat.<x_0.7852><y_0.7844><class_Text>\n\n<x_0.2227><y_0.1406><x_0.4014><y_0.4562><class_Picture>\n\n<x_0.6025><y_0.3461><x_0.7822><y_0.6477><class_Picture>\n\n<x_0.2295><y_0.5477><x_0.4043><y_0.8484><class_Picture>",
+  "elapsed_sec": 2.1618679761886597,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 246,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

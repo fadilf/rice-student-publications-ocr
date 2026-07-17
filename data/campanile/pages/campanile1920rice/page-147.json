@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        200.20959533527696,
+        513.84,
+        868.7475498542275,
+        710.64
+      ],
+      "text": "**POTTS-At guard filled a large hole, and his bulk proved the undoing of many plays. Jim returned to Rice after having spent two years chasing Boches out of France. Although he was somewhat heavier, he played the game with the agiity and fierceness which marked his play in 1916.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        594.5455766763848,
+        1048.08,
+        1377.1718344023325,
+        1308.72
+      ],
+      "text": "**BROWN-At half back arrived rather late, but he came to stay. His speed and weight made him a good man to advance the ball, and he was never called on in vain. Time after time Van circled end or made a cross buck for first down, and again and again he carried the ball over the line for touchdowns. He has had two years of experience, and the influence of an old man in the backfield next year will be very valuable.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        202.1598227405248,
+        1601.28,
+        716.4347895043732,
+        1993.2
+      ],
+      "text": "**ALEXANDER-Took a little while to train his powerful frame into the swing of the season, and to tune it to the ter- rific pace that he set when he arrived. According to Coach he was built to stand punishment and he showed that it could be a game of give and take. Big Alex put over the stuff at tackle and made things very unpleasant for the opposing players. His two years of experience have lined him up as a good all-state candidate for the team in 1920.**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        733.5967906705539,
+        1653.8400000000001,
+        1373.4664023323617,
+        1931.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        914.3828711370261,
+        382.55999999999995,
+        1367.810742857143,
+        1012.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.1598227405248,
+        791.28,
+        569.7776886297376,
+        1486.8000000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1904><y_0.2141>**POTTS-At guard filled a large hole, and his bulk proved the undoing of many plays. Jim returned to Rice after having spent two years chasing Boches out of France. Although he was somewhat heavier, he played the game with the agiity and fierceness which marked his play in 1916.**<x_0.5332><y_0.2961><class_Text>\n\n<x_0.3926><y_0.4367>**BROWN-At half back arrived rather late, but he came to stay. His speed and weight made him a good man to advance the ball, and he was never called on in vain. Time after time Van circled end or made a cross buck for first down, and again and again he carried the ball over the line for touchdowns. He has had two years of experience, and the influence of an old man in the backfield next year will be very valuable.**<x_0.7939><y_0.5453><class_Text>\n\n<x_0.1914><y_0.6672>**ALEXANDER-Took a little while to train his powerful frame into the swing of the season, and to tune it to the ter- rific pace that he set when he arrived. According to Coach he was built to stand punishment and he showed that it could be a game of give and take. Big Alex put over the stuff at tackle and made things very unpleasant for the opposing players. His two years of experience have lined him up as a good all-state candidate for the team in 1920.**<x_0.4551><y_0.8305><class_Text>\n\n<x_0.4639><y_0.6891><x_0.792><y_0.8047><class_Picture>\n\n<x_0.5566><y_0.1594><x_0.7891><y_0.4219><class_Picture>\n\n<x_0.1914><y_0.3297><x_0.3799><y_0.6195><class_Picture>",
+  "elapsed_sec": 1.20114004611969,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 147,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

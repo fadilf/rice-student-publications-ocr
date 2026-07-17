@@ -1,0 +1,120 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        517.8379616287095,
+        563.112,
+        1307.4752088336784,
+        608.52
+      ],
+      "text": "# SOPHOMORE CLASS HISTORY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        343.86463712905453,
+        680.592,
+        982.9109178743961,
+        847.704
+      ],
+      "text": "First Term<br> President: F. C. Koch<br> Vice-President: Minnie Rice<br> Secretary and Treasurer: S. C. Timpson"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        811.082763837129,
+        860.112,
+        1016.3755770876467,
+        891.0000000000001
+      ],
+      "text": "Second Term"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        599.5689562456868,
+        901.2959999999999,
+        1198.5005493443755,
+        1070.52
+      ],
+      "text": "President: F. C. Koch<br> Vice-president: Marie Louise Hogg<br> Secretary: Malcolm Lovett<br> Treasurer: Bryan McAdams"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1177.692395859213,
+        1082.928,
+        1372.4738738440303,
+        1113.816
+      ],
+      "text": "Third Term"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        961.8882473429952,
+        1126.224,
+        1483.5937037957212,
+        1289.112
+      ],
+      "text": "President: E. V. Brown<br> Vice-Pesident: Fernley Tatum<br> Secretary: Joseph Gillman<br> Treasurerr: R. O. Wilford"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        348.1549780538302,
+        1357.224,
+        1489.8146981366458,
+        1608.816
+      ],
+      "text": "The class of '21 takes particular pride in having set one precedent that perhaps will mean as much to the University as anything in Rice's student history. Even though they arrived at their decision late in the year, members of the present Sophomore class were the first to resolve to abolish indiscriminate hazing. The incoming Sophomore class decided shortly afterward to adopt the same policy."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        350.0856314699793,
+        1617.0000000000002,
+        1491.9598685990336,
+        1866.4799999999998
+      ],
+      "text": "Class '21 has an enviable athletic record behind it. The first year seven \"R\" sweaters went to as many freshmen \"finds\" in football. Four members of the basket ball squad were men of the class of '2I. The Freshman class was equally as well represented on the track and baseball teams that year. The men of '21 have maintained with honor the class reputation in athletics during the past year also."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        352.2308019323671,
+        1874.928,
+        1493.890522015183,
+        1992.4080000000001
+      ],
+      "text": "The present Sophomore class furnished two of Rice's scholarship students this year and showed more honor roll material in the commencement announcements of 1919."
+    }
+  ],
+  "raw_text": "<x_0.3057><y_0.2133># SOPHOMORE CLASS HISTORY<x_0.6738><y_0.2305><class_Section-header>\n\n<x_0.2246><y_0.2578>First Term<br> President: F. C. Koch<br> Vice-President: Minnie Rice<br> Secretary and Treasurer: S. C. Timpson<x_0.5225><y_0.3211><class_Text>\n\n<x_0.4424><y_0.3258>Second Term<x_0.5381><y_0.3375><class_Text>\n\n<x_0.3438><y_0.3414>President: F. C. Koch<br> Vice-president: Marie Louise Hogg<br> Secretary: Malcolm Lovett<br> Treasurer: Bryan McAdams<x_0.623><y_0.4055><class_Text>\n\n<x_0.6133><y_0.4102>Third Term<x_0.7041><y_0.4219><class_Text>\n\n<x_0.5127><y_0.4266>President: E. V. Brown<br> Vice-Pesident: Fernley Tatum<br> Secretary: Joseph Gillman<br> Treasurerr: R. O. Wilford<x_0.7559><y_0.4883><class_Text>\n\n<x_0.2266><y_0.5141>The class of '21 takes particular pride in having set one precedent that perhaps will mean as much to the University as anything in Rice's student history. Even though they arrived at their decision late in the year, members of the present Sophomore class were the first to resolve to abolish indiscriminate hazing. The incoming Sophomore class decided shortly afterward to adopt the same policy.<x_0.7588><y_0.6094><class_Text>\n\n<x_0.2275><y_0.6125>Class '21 has an enviable athletic record behind it. The first year seven \"R\" sweaters went to as many freshmen \"finds\" in football. Four members of the basket ball squad were men of the class of '2I. The Freshman class was equally as well represented on the track and baseball teams that year. The men of '21 have maintained with honor the class reputation in athletics during the past year also.<x_0.7598><y_0.707><class_Text>\n\n<x_0.2285><y_0.7102>The present Sophomore class furnished two of Rice's scholarship students this year and showed more honor roll material in the commencement announcements of 1919.<x_0.7607><y_0.7547><class_Text>",
+  "elapsed_sec": 10.822455406188965,
+  "image_size": [
+    1868,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.75",
+  "page": 80,
+  "render_size": [
+    1868,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.75",
+  "retry_arm": "rerender_2640px_sample",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

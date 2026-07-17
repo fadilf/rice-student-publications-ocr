@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        616.5256328445748,
+        330.0,
+        1357.5913266862171,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.2919483870968,
+        438.71999999999997,
+        542.3995565982405,
+        483.84000000000003
+      ],
+      "text": "BROWN, CHARLES EWING Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        186.00918475073317,
+        656.16,
+        496.55843049853365,
+        701.2800000000001
+      ],
+      "text": "BURCH, BENARD OWEN Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        351.81751319648095,
+        781.92,
+        578.4872516129032,
+        826.8
+      ],
+      "text": "BYERS, EVELYNE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.2535671554252,
+        1020.0,
+        553.7135366568915,
+        1064.8799999999999
+      ],
+      "text": "CASHION, MARTIN HENRY L. Texarkana, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.2207695014663,
+        1145.52,
+        580.437937829912,
+        1192.56
+      ],
+      "text": "CECIL, LAMAR RYAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        184.2535671554252,
+        1378.0800000000002,
+        532.8411941348974,
+        1423.1999999999998
+      ],
+      "text": "COLEMAN, WALTER LESLIE Corpus Christi, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        237.5073008797654,
+        1503.8400000000001,
+        582.3886240469208,
+        1550.64
+      ],
+      "text": "COOK, ALFRED ADOLPHUS New Waverly, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        187.95987096774195,
+        1845.1200000000001,
+        544.1551741935483,
+        1891.92
+      ],
+      "text": "COPELAND, HARRY ELBERT Leesville, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        290.95610322580643,
+        1972.56,
+        580.437937829912,
+        2019.3600000000001
+      ],
+      "text": "CROFTON, WALTER M. Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.4062><y_0.1375><x_0.7861><y_0.8695><class_Picture>\n\n<x_0.2041><y_0.1828>BROWN, CHARLES EWING Houston, Texas<x_0.3682><y_0.2016><class_Text>\n\n<x_0.1855><y_0.2734>BURCH, BENARD OWEN Port Arthur, Texas<x_0.3447><y_0.2922><class_Text>\n\n<x_0.2705><y_0.3258>BYERS, EVELYNE Houston, Texas<x_0.3867><y_0.3445><class_Text>\n\n<x_0.1846><y_0.425>CASHION, MARTIN HENRY L. Texarkana, Texas<x_0.374><y_0.4437><class_Text>\n\n<x_0.2461><y_0.4773>CECIL, LAMAR RYAN Houston, Texas<x_0.3877><y_0.4969><class_Text>\n\n<x_0.1846><y_0.5742>COLEMAN, WALTER LESLIE Corpus Christi, Texas<x_0.3633><y_0.593><class_Text>\n\n<x_0.2119><y_0.6266>COOK, ALFRED ADOLPHUS New Waverly, Texas<x_0.3887><y_0.6461><class_Text>\n\n<x_0.1865><y_0.7688>COPELAND, HARRY ELBERT Leesville, Louisiana<x_0.3691><y_0.7883><class_Text>\n\n<x_0.2393><y_0.8219>CROFTON, WALTER M. Houston, Texas<x_0.3877><y_0.8414><class_Text>",
+  "elapsed_sec": 1.0440358221530914,
+  "image_size": [
+    1599,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 97,
+  "render_size": [
+    1599,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        310.2316538407329,
+        1035.1200000000001,
+        338.8985392529951,
+        1336.8000000000002
+      ],
+      "text": "\"D\" COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        386.48166878083157,
+        1269.3600000000001,
+        403.6427974630021,
+        1440.0
+      ],
+      "text": "F. H. Whitaker"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        386.48166878083157,
+        930.0,
+        405.39791289640596,
+        1006.8
+      ],
+      "text": "_Caplain_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        416.90366962649756,
+        470.64,
+        437.96505482734324,
+        1920.0
+      ],
+      "text": "V. E. MEIARG, _First Lieutenant_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        451.2259269908387,
+        802.56,
+        470.33718393234665,
+        1606.8
+      ],
+      "text": "_Sorgants:_ E. H. LUNN, D. F. DUTTON, O. J. LOITMAN, J. L. KNAP, L. SCHLOM"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        483.59805609584214,
+        571.9200000000001,
+        504.46442847075406,
+        1803.8400000000001
+      ],
+      "text": "_Corporals:_ J. W. AYCOCK, F. H. Berleth, H. D. TIMMONS, J. T. OVERCASII, J. L. AUTRY, P. E. NASH, G. O. SUMAN, Jr."
+    },
+    {
+      "cls": "Footnote",
+      "bbox": [
+        1245.3181541930937,
+        341.28,
+        1287.2459117688513,
+        2017.44
+      ],
+      "text": "LEFT TO RIGHT-SFANDING: MEHARG, DUTTON, LUNN, SMITH, PAYNE, LANE, DOW, KILBURN, BYBEE, PERRY, SITTLES, GASTON, DARGAN, JACOBS, WHITAKER, HOUSE, SCHKAM, RADOFF, JARRELL, START, DURIAM, GILLMAN, HEATH, WILSON, W., RANDLETT, TALIAFERRO, AYCOCK, KINGSLAND."
+    },
+    {
+      "cls": "Footnote",
+      "bbox": [
+        1294.8514119802676,
+        358.08,
+        1340.484413248767,
+        2019.3600000000001
+      ],
+      "text": "KNEELING: LOTMAN, KNAPP, SCHINEIDER, MCWHORTER, GAINES, BERLETH, TIMMONS, COTTINGHAM, EHRENFELDT, GRAY, JONES, PETERSON, FULLER, OVERCASII, WILSON C P., LEHMANN, GIEZENDANNER, AUTRY, HINSLEY, MCFADDEN, MCADAMS, NASH, GERLACH, SCHLOM."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        563.5533147286823,
+        324.47999999999996,
+        1214.8961533474278,
+        2040.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.50976631430586,
+        63.839999999999996,
+        1593.8060741367158,
+        2323.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.4313>\"D\" COMPANY<x_0.2471><y_0.557><class_Title>\n\n<x_0.2715><y_0.5289>F. H. Whitaker<x_0.2803><y_0.6><class_Caption>\n\n<x_0.2715><y_0.3875>_Caplain_<x_0.2812><y_0.4195><class_Caption>\n\n<x_0.2871><y_0.1961>V. E. MEIARG, _First Lieutenant_<x_0.2979><y_0.8><class_Text>\n\n<x_0.3047><y_0.3344>_Sorgants:_ E. H. LUNN, D. F. DUTTON, O. J. LOITMAN, J. L. KNAP, L. SCHLOM<x_0.3145><y_0.6695><class_Text>\n\n<x_0.3213><y_0.2383>_Corporals:_ J. W. AYCOCK, F. H. Berleth, H. D. TIMMONS, J. T. OVERCASII, J. L. AUTRY, P. E. NASH, G. O. SUMAN, Jr.<x_0.332><y_0.7516><class_Text>\n\n<x_0.7119><y_0.1422>LEFT TO RIGHT-SFANDING: MEHARG, DUTTON, LUNN, SMITH, PAYNE, LANE, DOW, KILBURN, BYBEE, PERRY, SITTLES, GASTON, DARGAN, JACOBS, WHITAKER, HOUSE, SCHKAM, RADOFF, JARRELL, START, DURIAM, GILLMAN, HEATH, WILSON, W., RANDLETT, TALIAFERRO, AYCOCK, KINGSLAND.<x_0.7334><y_0.8406><class_Footnote>\n\n<x_0.7373><y_0.1492>KNEELING: LOTMAN, KNAPP, SCHINEIDER, MCWHORTER, GAINES, BERLETH, TIMMONS, COTTINGHAM, EHRENFELDT, GRAY, JONES, PETERSON, FULLER, OVERCASII, WILSON C P., LEHMANN, GIEZENDANNER, AUTRY, HINSLEY, MCFADDEN, MCADAMS, NASH, GERLACH, SCHLOM.<x_0.7607><y_0.8414><class_Footnote>\n\n<x_0.3623><y_0.1352><x_0.6963><y_0.85><class_Picture>\n\n<x_0.1787><y_0.0266><x_0.8906><y_0.968><class_Picture>",
+  "elapsed_sec": 1.7974955141544342,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 173,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

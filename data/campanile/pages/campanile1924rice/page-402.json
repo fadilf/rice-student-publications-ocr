@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        472.48808553100497,
+        526.8,
+        1251.7251717747683,
+        1111.92
+      ],
+      "text": "Rein on Your Printing is Like Sterling on Silver"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        703.0985602280826,
+        1363.1999999999998,
+        939.3669907341412,
+        1524.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        430.54117177476843,
+        1725.12,
+        1295.6231047754811,
+        1811.2800000000002
+      ],
+      "text": "Rein Printing Company"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        666.8096022808269,
+        1828.0800000000002,
+        1057.4036550249464,
+        1888.08
+      ],
+      "text": "Caroline at McKinney"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        785.0413684960798,
+        1906.8,
+        933.5139330007128,
+        1940.6399999999999
+      ],
+      "text": "Houston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        811.5752302209551,
+        1953.8400000000001,
+        912.6380270848183,
+        1987.4399999999998
+      ],
+      "text": "Texas"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        224.90374340698497,
+        2306.16,
+        297.28655737704923,
+        2340.0
+      ],
+      "text": "[ 82 ]"
+    }
+  ],
+  "raw_text": "<x_0.3203><y_0.2195>Rein on Your Printing is Like Sterling on Silver<x_0.7197><y_0.4633><class_Title>\n\n<x_0.4385><y_0.568><x_0.5596><y_0.6352><class_Picture>\n\n<x_0.2988><y_0.7188>Rein Printing Company<x_0.7422><y_0.7547><class_Title>\n\n<x_0.4199><y_0.7617>Caroline at McKinney<x_0.6201><y_0.7867><class_Text>\n\n<x_0.4805><y_0.7945>Houston<x_0.5566><y_0.8086><class_Text>\n\n<x_0.4941><y_0.8141>Texas<x_0.5459><y_0.8281><class_Text>\n\n<x_0.1934><y_0.9609>[ 82 ]<x_0.2305><y_0.975><class_Page-footer>",
+  "elapsed_sec": 1.6797770659128826,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 402,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

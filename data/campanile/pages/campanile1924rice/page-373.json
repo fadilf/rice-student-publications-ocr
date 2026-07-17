@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        81.89403278688523,
+        241.92000000000002,
+        1520.3805217391305,
+        658.08
+      ],
+      "text": "# 181007"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        400.1052715609408,
+        969.3599999999999,
+        1131.7374882394868,
+        1372.56
+      ],
+      "text": "Cab"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        514.4349992872416,
+        1719.3600000000001,
+        1025.0167355666429,
+        2111.28
+      ],
+      "text": "CO"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1368.0059187455452,
+        2317.44,
+        1440.3887327156096,
+        2353.2000000000003
+      ],
+      "text": "[55]"
+    }
+  ],
+  "raw_text": "<x_0.1201><y_0.1008># 181007<x_0.8574><y_0.2742><class_Title>\n\n<x_0.2832><y_0.4039>Cab<x_0.6582><y_0.5719><class_Caption>\n\n<x_0.3418><y_0.7164>CO<x_0.6035><y_0.8797><class_Caption>\n\n<x_0.7793><y_0.9656>[55]<x_0.8164><y_0.9805><class_Page-footer>",
+  "elapsed_sec": 1.7237319350242615,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 373,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

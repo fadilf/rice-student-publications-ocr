@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        697.8946004175366,
+        363.84000000000003,
+        884.5113319415449,
+        431.28
+      ],
+      "text": "_Sammy_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        204.73502463465553,
+        480.0,
+        1379.6209258176755,
+        673.2
+      ],
+      "text": "Did you ever hear of Sammy? He is no more. He died to vindicate the honor of infant Rice. In his three short weeks of life he made some history, glorious at the time, interesting now. He caused a memorable trip to the Texas Agricultural and Mechanical College, and several days of privations of an unpleasant sort to some seventeen students in 1917."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.78500654140572,
+        723.8399999999999,
+        1375.7208896311759,
+        1657.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        518.8829394572026,
+        1683.84,
+        1059.6229567153791,
+        1717.44
+      ],
+      "text": "_The Owl Protective Association_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        206.4900409185804,
+        1792.56,
+        1377.6709077244257,
+        2058.72
+      ],
+      "text": "Sammy was a huge stuffed Owl constructed by Architecture students and exteriorly decorated by John Clark Tidden. He served as a mascot at basketball games and because of the loss of a game with A. & M. in '17, and a subsequent dance at some other place, Sammy was mistreated to the extent of being left alone at the Auditorium, whence all but he had fled. Hilarious A. & M students later told the watchman they were Rice men, and in ten minutes Sammy was on the sleeper headed for College Station."
+    }
+  ],
+  "raw_text": "<x_0.4258><y_0.1516>_Sammy_<x_0.5215><y_0.1797><class_Section-header>\n\n<x_0.1729><y_0.2>Did you ever hear of Sammy? He is no more. He died to vindicate the honor of infant Rice. In his three short weeks of life he made some history, glorious at the time, interesting now. He caused a memorable trip to the Texas Agricultural and Mechanical College, and several days of privations of an unpleasant sort to some seventeen students in 1917.<x_0.7754><y_0.2805><class_Text>\n\n<x_0.1719><y_0.3016><x_0.7734><y_0.6906><class_Picture>\n\n<x_0.334><y_0.7016>_The Owl Protective Association_<x_0.6113><y_0.7156><class_Caption>\n\n<x_0.1738><y_0.7469>Sammy was a huge stuffed Owl constructed by Architecture students and exteriorly decorated by John Clark Tidden. He served as a mascot at basketball games and because of the loss of a game with A. & M. in '17, and a subsequent dance at some other place, Sammy was mistreated to the extent of being left alone at the Auditorium, whence all but he had fled. Hilarious A. & M students later told the watchman they were Rice men, and in ten minutes Sammy was on the sleeper headed for College Station.<x_0.7744><y_0.8578><class_Text>",
+  "elapsed_sec": 1.9554500579833984,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 129,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

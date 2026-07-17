@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        281.14668947725727,
+        241.92000000000002,
+        631.7297998642227,
+        391.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        776.4892143923964,
+        264.48,
+        965.1446778004073,
+        380.64
+      ],
+      "text": "Other\nSocials"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1107.9531568228106,
+        243.84,
+        1454.634396198235,
+        393.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        282.90253143245076,
+        455.52,
+        1462.24304467074,
+        761.28
+      ],
+      "text": "The Y.M.C.A.-Y.W.C.A. annual reception was held on the campus in front of the\nCommons on the twenty-fourth of September. The members of the cabinet stood in\nthe receiving line to welcome all new students and to greet their old friends after a\nthree month's separation. Members of the faculty and their wives called during the\nafternoon. Two tables decorated with coral vine held bowls of punch to refresh the\nguests after many lengthy introductions and greetings. The punch was served by Miss\nMargie Thiel and Miss Gene Rhodes during the hours of the reception from four until\nsix."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.14668947725727,
+        791.28,
+        1464.1939801765104,
+        1025.52
+      ],
+      "text": "The Woman's Council tea was given this year to take the place of the annual stunt\nparty. It was very informal and had no receiving line, Miss Margaret Thompson,\npresident of the Council, welcoming the guests at the door of the Autry House. As the\ntea was given on the fifth of November, a Thanksgiving theme was carried out in the\ndecorations. Sprays of autumn leaves added color to the room, and diminutive turkeys\ngraced the refreshment table. Mrs. Sara Stratford and Mrs. E. O. Lovett poured tea."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        281.14668947725727,
+        1048.08,
+        1460.4872027155466,
+        1280.6399999999999
+      ],
+      "text": "The Elizabeth Baldwin, Pallas Athene, and Owen Wister Literary Societies held\ntheir joint reception on the afternoon of October the first at the Autry House. The\nreceiving line was composed of the officers of the three societies, who met the guests.\nThis affair offered an admirable opportunity for the girls to become acquainted with\nnew students and prospective pledges. A salad course was served and tea was presided\nover by Mrs. Stratford and Mrs. Blake."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        284.8534669382213,
+        1441.92,
+        1458.536267209776,
+        2028.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2012><y_0.1008><x_0.3809><y_0.1633><class_Picture>\n\n<x_0.4551><y_0.1102>Other\nSocials<x_0.5518><y_0.1586><class_Caption>\n\n<x_0.625><y_0.1016><x_0.8027><y_0.1641><class_Picture>\n\n<x_0.2021><y_0.1898>The Y.M.C.A.-Y.W.C.A. annual reception was held on the campus in front of the\nCommons on the twenty-fourth of September. The members of the cabinet stood in\nthe receiving line to welcome all new students and to greet their old friends after a\nthree month's separation. Members of the faculty and their wives called during the\nafternoon. Two tables decorated with coral vine held bowls of punch to refresh the\nguests after many lengthy introductions and greetings. The punch was served by Miss\nMargie Thiel and Miss Gene Rhodes during the hours of the reception from four until\nsix.<x_0.8066><y_0.3172><class_Text>\n\n<x_0.2012><y_0.3297>The Woman's Council tea was given this year to take the place of the annual stunt\nparty. It was very informal and had no receiving line, Miss Margaret Thompson,\npresident of the Council, welcoming the guests at the door of the Autry House. As the\ntea was given on the fifth of November, a Thanksgiving theme was carried out in the\ndecorations. Sprays of autumn leaves added color to the room, and diminutive turkeys\ngraced the refreshment table. Mrs. Sara Stratford and Mrs. E. O. Lovett poured tea.<x_0.8076><y_0.4273><class_Text>\n\n<x_0.2012><y_0.4367>The Elizabeth Baldwin, Pallas Athene, and Owen Wister Literary Societies held\ntheir joint reception on the afternoon of October the first at the Autry House. The\nreceiving line was composed of the officers of the three societies, who met the guests.\nThis affair offered an admirable opportunity for the girls to become acquainted with\nnew students and prospective pledges. A salad course was served and tea was presided\nover by Mrs. Stratford and Mrs. Blake.<x_0.8057><y_0.5336><class_Text>\n\n<x_0.2031><y_0.6008><x_0.8047><y_0.8453><class_Picture>",
+  "elapsed_sec": 1.3570809960365295,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 170,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

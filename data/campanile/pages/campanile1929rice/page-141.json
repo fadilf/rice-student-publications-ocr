@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        94.63353237900475,
+        277.44,
+        1268.3399591002044,
+        885.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        475.65890661213365,
+        935.52,
+        877.7548084526246,
+        965.52
+      ],
+      "text": "COMMENCEMENT 1923"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        90.92668029993182,
+        1008.72,
+        1270.290933878664,
+        1130.64
+      ],
+      "text": "Degrees were conferred upon nearly two hundred students at the thirteenth annual commencement exercises of the Rice Institute. This is the largest graduating class ever to leave Rice."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.9757055214724,
+        1145.52,
+        1266.3889843217448,
+        1314.48
+      ],
+      "text": "Reverend Samuel Atkins Eliot, D.D., LL.D., of the Arlington Street Church, Boston, Massachusetts, delivered the baccalaureate sermon which began the commencement exercises on Sunday morning, June 3. The sermon was given in the Academic Court of Rice Institute."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.9757055214724,
+        1329.36,
+        1272.0468111792775,
+        1546.8
+      ],
+      "text": "The commencement address and the awarding of degrees took place in the Academic Court on the morning of June 4. Dr. John Huston Finley, L.H.D., LL..D., Associate Editor of the New York Times and president of the University of the State of New York, delivered the commencement address. The degrees were awarded to the members of the graduating class by Dr. Edgar Odell Lovett."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        88.9757055214724,
+        1558.08,
+        1273.9977859577368,
+        1820.64
+      ],
+      "text": "The degrees awarded comprised one hundred and forty-five of Bachelor of Arts, three of Doctor of Philosophy, eight of Master of Arts, one of Master of Science, three of Bachelor of Science in Civil Engineering, seven of Bachelor of Science in Chemistry, twelve of Bachelor of Science in Electrical Engineering, nine of Bachelor of Science in Mechanical Engineering, four of Bachelor of Science in Architecture, and one of Bachelor of Science in Chemical Engineering."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        92.68255760054534,
+        1831.9199999999998,
+        1275.9487607361962,
+        1957.44
+      ],
+      "text": "Following the awarding of degrees Dr. Lovett announced the names of those students whose grades had merited the scholarships given each year by the Rice Institute. These are about twenty-five in number."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        90.92668029993182,
+        1968.72,
+        1270.290933878664,
+        2049.36
+      ],
+      "text": "Rice commencement exercises adequately express the solemn and serious nature of a college education."
+    }
+  ],
+  "raw_text": "<x_0.1074><y_0.1156><x_0.709><y_0.3688><class_Picture>\n\n<x_0.3027><y_0.3898>COMMENCEMENT 1923<x_0.5088><y_0.4023><class_Section-header>\n\n<x_0.1055><y_0.4203>Degrees were conferred upon nearly two hundred students at the thirteenth annual commencement exercises of the Rice Institute. This is the largest graduating class ever to leave Rice.<x_0.71><y_0.4711><class_Text>\n\n<x_0.1045><y_0.4773>Reverend Samuel Atkins Eliot, D.D., LL.D., of the Arlington Street Church, Boston, Massachusetts, delivered the baccalaureate sermon which began the commencement exercises on Sunday morning, June 3. The sermon was given in the Academic Court of Rice Institute.<x_0.708><y_0.5477><class_Text>\n\n<x_0.1045><y_0.5539>The commencement address and the awarding of degrees took place in the Academic Court on the morning of June 4. Dr. John Huston Finley, L.H.D., LL..D., Associate Editor of the New York Times and president of the University of the State of New York, delivered the commencement address. The degrees were awarded to the members of the graduating class by Dr. Edgar Odell Lovett.<x_0.7109><y_0.6445><class_Text>\n\n<x_0.1045><y_0.6492>The degrees awarded comprised one hundred and forty-five of Bachelor of Arts, three of Doctor of Philosophy, eight of Master of Arts, one of Master of Science, three of Bachelor of Science in Civil Engineering, seven of Bachelor of Science in Chemistry, twelve of Bachelor of Science in Electrical Engineering, nine of Bachelor of Science in Mechanical Engineering, four of Bachelor of Science in Architecture, and one of Bachelor of Science in Chemical Engineering.<x_0.7119><y_0.7586><class_Text>\n\n<x_0.1064><y_0.7633>Following the awarding of degrees Dr. Lovett announced the names of those students whose grades had merited the scholarships given each year by the Rice Institute. These are about twenty-five in number.<x_0.7129><y_0.8156><class_Text>\n\n<x_0.1055><y_0.8203>Rice commencement exercises adequately express the solemn and serious nature of a college education.<x_0.71><y_0.8539><class_Text>",
+  "elapsed_sec": 1.8868255615234375,
+  "image_size": [
+    1720,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 141,
+  "render_size": [
+    1720,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

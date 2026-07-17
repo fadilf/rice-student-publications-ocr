@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        229.6596596685083,
+        213.84,
+        1495.0730519337014,
+        315.12
+      ],
+      "text": "715 Main _Everett-Buelow Co._ 715 Main"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        633.5772729281767,
+        288.72,
+        1085.3015602209944,
+        344.88
+      ],
+      "text": "Women’s Clothiers"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        296.3938740331492,
+        481.92,
+        1428.3388375690608,
+        530.64
+      ],
+      "text": "SPECIALISTS IN LADIES’ READY-TO-WEAR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        231.61095248618784,
+        738.72,
+        1266.3815337016574,
+        798.7199999999999
+      ],
+      "text": "There is no vocation more noble than farming."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        384.00692154696134,
+        855.12,
+        1346.3845392265196,
+        913.2
+      ],
+      "text": "Start right by getting your implements from"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.5622453038674,
+        954.48,
+        1496.8292154696132,
+        1046.16
+      ],
+      "text": "**South Texas Implement & Vehicle Co.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        647.0411933701658,
+        1066.8,
+        1087.252853038674,
+        1110.0
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.00241325966846,
+        1346.1599999999999,
+        810.9497900552486,
+        1972.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        406.8370475138121,
+        2017.44,
+        665.9687337016574,
+        2043.8400000000001
+      ],
+      "text": "HULA MAIDENS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1047.251350276243,
+        1336.8000000000002,
+        1352.04328839779,
+        1445.52
+      ],
+      "text": "H OUSTON'S ARDWARE HOUSE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        887.0502099447514,
+        1603.2,
+        1500.7318011049722,
+        1664.8799999999999
+      ],
+      "text": "BERING-CORTES"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        885.2940464088398,
+        1743.8400000000001,
+        1498.7805082872928,
+        1805.52
+      ],
+      "text": "HARDWARE CO."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1163.3532729281767,
+        1921.9199999999998,
+        1222.4774453038674,
+        1980.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        917.6855071823205,
+        2092.56,
+        1466.3890475138123,
+        2126.16
+      ],
+      "text": "PRAIIRIE, CORNER MILAM ST."
+    }
+  ],
+  "raw_text": "<x_0.1826><y_0.0891>715 Main _Everett-Buelow Co._ 715 Main<x_0.8311><y_0.1313><class_Page-header>\n\n<x_0.3896><y_0.1203>Women’s Clothiers<x_0.6211><y_0.1437><class_Title>\n\n<x_0.2168><y_0.2008>SPECIALISTS IN LADIES’ READY-TO-WEAR<x_0.7969><y_0.2211><class_Section-header>\n\n<x_0.1836><y_0.3078>There is no vocation more noble than farming.<x_0.7139><y_0.3328><class_Text>\n\n<x_0.2617><y_0.3563>Start right by getting your implements from<x_0.7549><y_0.3805><class_Text>\n\n<x_0.1846><y_0.3977>**South Texas Implement & Vehicle Co.**<x_0.832><y_0.4359><class_Text>\n\n<x_0.3965><y_0.4445>HOUSTON, TEXAS<x_0.6221><y_0.4625><class_Text>\n\n<x_0.2002><y_0.5609><x_0.4805><y_0.8219><class_Picture>\n\n<x_0.2734><y_0.8406>HULA MAIDENS<x_0.4062><y_0.8516><class_Caption>\n\n<x_0.6016><y_0.557>H OUSTON'S ARDWARE HOUSE<x_0.7578><y_0.6023><class_Caption>\n\n<x_0.5195><y_0.668>BERING-CORTES<x_0.834><y_0.6937><class_Caption>\n\n<x_0.5186><y_0.7266>HARDWARE CO.<x_0.833><y_0.7523><class_Caption>\n\n<x_0.6611><y_0.8008><x_0.6914><y_0.825><class_Picture>\n\n<x_0.5352><y_0.8719>PRAIIRIE, CORNER MILAM ST.<x_0.8164><y_0.8859><class_Caption>",
+  "elapsed_sec": 2.4445533752441406,
+  "image_size": [
+    1698,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 246,
+  "render_size": [
+    1698,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

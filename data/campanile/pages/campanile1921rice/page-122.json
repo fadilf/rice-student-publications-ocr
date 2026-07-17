@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        213.50375541401274,
+        315.12,
+        963.7324636942675,
+        2071.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1032.3782929936308,
+        519.36,
+        1340.8944917197455,
+        568.08
+      ],
+      "text": "**LOYD, LUCILLE ELOISE**<br> Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        988.4995668789809,
+        682.56,
+        1220.9593070063695,
+        729.36
+      ],
+      "text": "McASHAN, SARA<br> Houston, TX"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1001.95570955414,
+        787.44,
+        1384.773217834395,
+        836.16
+      ],
+      "text": "McCARTHY, WILLIAM HENRY<br> Houston, texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.701207643312,
+        933.84,
+        1306.5715770700635,
+        980.6400000000001
+      ],
+      "text": "McFARLAND, CLAY<br> Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        990.4497324840763,
+        1059.3600000000001,
+        1316.1273885350317,
+        1104.48
+      ],
+      "text": "McKAUGHAN, BEULAH G.<br> West Columbia, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.7228127388535,
+        1164.48,
+        1382.8230522292993,
+        1213.1999999999998
+      ],
+      "text": "McKELLER, MARION SLOAN<br> Elizabeth, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1026.7228127388535,
+        1290.0,
+        1344.599806369427,
+        1338.7199999999998
+      ],
+      "text": "McKENNA, HELEN JULIA<br> Houston, taxas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        986.7444178343949,
+        1456.8,
+        1298.9659312101912,
+        1503.8400000000001
+      ],
+      "text": "McMICHEN, CHARLES S.<br> Hubbard, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1064.7510420382164,
+        1563.84,
+        1380.8728866242036,
+        1610.64
+      ],
+      "text": "McNULTY, RUBY PEARL<br> Houston,Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        984.7942522292993,
+        1805.52,
+        1354.1556178343947,
+        1852.5600000000002
+      ],
+      "text": "MARETT, FRED JAMES, JR.<br> Houston, taxes"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1099.073956687898,
+        1912.5600000000002,
+        1378.9227210191082,
+        1959.3600000000001
+      ],
+      "text": "MARONEY, GEORGIA<br> Nacogdocbes, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1846><y_0.1313><x_0.5693><y_0.8633><class_Picture>\n\n<x_0.6045><y_0.2164>**LOYD, LUCILLE ELOISE**<br> Houston, Texas<x_0.7627><y_0.2367><class_Caption>\n\n<x_0.582><y_0.2844>McASHAN, SARA<br> Houston, TX<x_0.7012><y_0.3039><class_Caption>\n\n<x_0.5889><y_0.3281>McCARTHY, WILLIAM HENRY<br> Houston, texas<x_0.7852><y_0.3484><class_Caption>\n\n<x_0.6221><y_0.3891>McFARLAND, CLAY<br> Houston, Texas<x_0.7451><y_0.4086><class_Caption>\n\n<x_0.583><y_0.4414>McKAUGHAN, BEULAH G.<br> West Columbia, Texas<x_0.75><y_0.4602><class_Caption>\n\n<x_0.6016><y_0.4852>McKELLER, MARION SLOAN<br> Elizabeth, Louisiana<x_0.7842><y_0.5055><class_Caption>\n\n<x_0.6016><y_0.5375>McKENNA, HELEN JULIA<br> Houston, taxas<x_0.7646><y_0.5578><class_Caption>\n\n<x_0.5811><y_0.607>McMICHEN, CHARLES S.<br> Hubbard, Texas<x_0.7412><y_0.6266><class_Caption>\n\n<x_0.6211><y_0.6516>McNULTY, RUBY PEARL<br> Houston,Texas<x_0.7832><y_0.6711><class_Caption>\n\n<x_0.5801><y_0.7523>MARETT, FRED JAMES, JR.<br> Houston, taxes<x_0.7695><y_0.7719><class_Caption>\n\n<x_0.6387><y_0.7969>MARONEY, GEORGIA<br> Nacogdocbes, Texas<x_0.7822><y_0.8164><class_Caption>",
+  "elapsed_sec": 1.1153846085071564,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 122,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

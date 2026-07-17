@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.9073725947522,
+        358.08,
+        857.2412081632654,
+        2098.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1091.6585422740525,
+        553.2,
+        1377.1718344023325,
+        571.9200000000001
+      ],
+      "text": "GEORGE CONKLIN GAINES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1150.5554099125366,
+        579.36,
+        1276.3450775510205,
+        598.08
+      ],
+      "text": "Jasper, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        937.3955545189506,
+        794.88,
+        1154.4558647230322,
+        813.84
+      ],
+      "text": "KATHLEEN GEMMER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        994.5372174927113,
+        823.2,
+        1139.244090962099,
+        840.0
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1093.4137469387754,
+        1018.08,
+        1263.0835311953354,
+        1035.1200000000001
+      ],
+      "text": "INEZ COODMAN"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1152.5056373177842,
+        1046.16,
+        1293.5070787172012,
+        1063.2
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        937.3955545189506,
+        1261.92,
+        1287.6563965014577,
+        1278.72
+      ],
+      "text": "JOSEPH LEVINESS GILLMAN, JR."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        996.2924221574344,
+        1288.08,
+        1196.3857539358603,
+        1306.8
+      ],
+      "text": "Corpus Christi, Texas"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1095.3639743440233,
+        1483.2,
+        1379.1220618075804,
+        1501.92
+      ],
+      "text": "NORMA RUTH GREENHILL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1152.5056373177842,
+        1511.2800000000002,
+        1295.457306122449,
+        1528.0800000000002
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1492><x_0.5273><y_0.8742><class_Picture>\n\n<x_0.6475><y_0.2305>GEORGE CONKLIN GAINES<x_0.7939><y_0.2383><class_Section-header>\n\n<x_0.6777><y_0.2414>Jasper, Texas<x_0.7422><y_0.2492><class_Text>\n\n<x_0.5684><y_0.3312>KATHLEEN GEMMER<x_0.6797><y_0.3391><class_Section-header>\n\n<x_0.5977><y_0.343>Houston, Texas<x_0.6719><y_0.35><class_Text>\n\n<x_0.6484><y_0.4242>INEZ COODMAN<x_0.7354><y_0.4313><class_Section-header>\n\n<x_0.6787><y_0.4359>Houston, Texas<x_0.751><y_0.443><class_Text>\n\n<x_0.5684><y_0.5258>JOSEPH LEVINESS GILLMAN, JR.<x_0.748><y_0.5328><class_Section-header>\n\n<x_0.5986><y_0.5367>Corpus Christi, Texas<x_0.7012><y_0.5445><class_Text>\n\n<x_0.6494><y_0.618>NORMA RUTH GREENHILL<x_0.7949><y_0.6258><class_Section-header>\n\n<x_0.6787><y_0.6297>Houston, Texas<x_0.752><y_0.6367><class_Text>",
+  "elapsed_sec": 0.9261249005794525,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 76,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

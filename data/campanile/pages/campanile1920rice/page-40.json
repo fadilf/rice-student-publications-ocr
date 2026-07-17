@@ -1,0 +1,110 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        530.9010909090908,
+        699.6220000000001,
+        1120.4714181818183,
+        748.748
+      ],
+      "text": "SENIOR CLASS OFFICERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        310.0580363636364,
+        784.564,
+        742.1080727272727,
+        818.6859999999999
+      ],
+      "text": "President, E. H. McFarland"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        502.1895272727272,
+        831.996,
+        1047.5125818181818,
+        865.876
+      ],
+      "text": "Vice-President, MARY CLARKE Wier"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        761.3802181818182,
+        882.816,
+        1166.6852363636362,
+        915.002
+      ],
+      "text": "Secretary, ADELAIDE LOVETT"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1009.1649454545455,
+        932.184,
+        1339.3479272727272,
+        966.064
+      ],
+      "text": "Treasurer, J. F. KLOTZ"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        811.3304727272728,
+        1083.434,
+        842.0085818181819,
+        1113.684
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        673.0823272727273,
+        1234.684,
+        976.5202909090909,
+        1278.002
+      ],
+      "text": "COMMITTEES"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        431.00058181818184,
+        1315.754,
+        1210.7358545454547,
+        1499.19
+      ],
+      "text": "\\begin{tabular}{ccccc}\nFinal Ball & - & - - & & ALBERT L. THOMAS\\\\\nSenior American & - . & - 1 & C. R. SHAW & \\\\\nSenior Banquet & - .. & - 2 & T. M. KEILLER & \\\\\nCommencement & - ... & - 3 & J. F. JUNGMAN & \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.3535><y_0.2891>SENIOR CLASS OFFICERS<x_0.6533><y_0.3094><class_Section-header>\n\n<x_0.2412><y_0.3242>President, E. H. McFarland<x_0.4609><y_0.3383><class_Text>\n\n<x_0.3389><y_0.3438>Vice-President, MARY CLARKE Wier<x_0.6162><y_0.3578><class_Text>\n\n<x_0.4707><y_0.3648>Secretary, ADELAIDE LOVETT<x_0.6768><y_0.3781><class_Text>\n\n<x_0.5967><y_0.3852>Treasurer, J. F. KLOTZ<x_0.7646><y_0.3992><class_Text>\n\n<x_0.4961><y_0.4477><x_0.5117><y_0.4602><class_Picture>\n\n<x_0.4258><y_0.5102>COMMITTEES<x_0.5801><y_0.5281><class_Section-header>\n\n<x_0.3027><y_0.5437>\\begin{tabular}{ccccc}\nFinal Ball & - & - - & & ALBERT L. THOMAS\\\\\nSenior American & - . & - 1 & C. R. SHAW & \\\\\nSenior Banquet & - .. & - 2 & T. M. KEILLER & \\\\\nCommencement & - ... & - 3 & J. F. JUNGMAN & \\\\\n\\end{tabular}<x_0.6992><y_0.6195><class_Table>",
+  "elapsed_sec": 3.0372753143310547,
+  "image_size": [
+    1638,
+    2420
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.62",
+  "page": 40,
+  "render_size": [
+    1638,
+    2420
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.62",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

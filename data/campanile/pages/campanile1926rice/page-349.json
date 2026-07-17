@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        372.42450292072317,
+        301.92,
+        1187.932619749652,
+        455.52
+      ],
+      "text": "Sakowitz Bros"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        269.6080489568846,
+        489.36,
+        1283.1402659248956,
+        1796.1599999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        311.35894297635605,
+        1863.84,
+        1252.7050347705147,
+        2038.08
+      ],
+      "text": "SAKowitz Bros. clothes are tailored with that desirable confidence swing which stamps the college man \"Well Dressed\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        198.98270486787203,
+        2116.8,
+        1372.6900806675937,
+        2156.16
+      ],
+      "text": "CLOTHES - HATS - SHOES - FURNISHINGS"
+    }
+  ],
+  "raw_text": "<x_0.2588><y_0.1258>Sakowitz Bros<x_0.6768><y_0.1898><class_Caption>\n\n<x_0.2061><y_0.2039><x_0.7256><y_0.7484><class_Picture>\n\n<x_0.2275><y_0.7766>SAKowitz Bros. clothes are tailored with that desirable confidence swing which stamps the college man \"Well Dressed\"<x_0.71><y_0.8492><class_Caption>\n\n<x_0.1699><y_0.882>CLOTHES - HATS - SHOES - FURNISHINGS<x_0.7715><y_0.8984><class_Caption>",
+  "elapsed_sec": 1.7030484974384308,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 349,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

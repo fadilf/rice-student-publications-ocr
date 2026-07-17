@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        997.2199121255348,
+        268.08,
+        1283.074223109843,
+        2101.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        339.85255805991443,
+        538.08,
+        787.6584582025678,
+        616.8000000000001
+      ],
+      "text": "LOUIS RANDOLPH ABERNATHY Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        172.24241940085597,
+        635.52,
+        951.5612713266762,
+        691.92
+      ],
+      "text": "Candidate for B. A. degree; Y. M. C. A. Cabinet, '20-'21-\n'22; Chairman Hall Committee, '22."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        355.07210499286737,
+        926.1600000000001,
+        768.7315857346648,
+        1005.12
+      ],
+      "text": "MARTHA VIRGINIA ATTWELL Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        170.29119543509273,
+        1023.8399999999999,
+        953.5124952924393,
+        1186.8
+      ],
+      "text": "Candidate for B.A. degree; Class Vice President, '18-'19; Secretary Woman's Council, '19; Class Vice President,'21; Students' Council,'21; Vice President Students' Association,'22; E. B. L. S.,'18-'22; Y. W. C. A.,'20-' 22; Y.W. Cabinet,'22; Thresher Staff,'21; Society Editor Campanile,'22; Tattlers,'18-’22, President,'22."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.9257768901569,
+        1383.84,
+        759.1705883024252,
+        1460.64
+      ],
+      "text": "CHESTER ARTHUR BARRETT Gainesville, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        172.24241940085597,
+        1481.28,
+        951.5612713266762,
+        1537.4399999999998
+      ],
+      "text": "Candidate for B..A. degree; Football,'20-’21; Temple Society; Alpha Rho."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        353.3160034236804,
+        1811.2800000000002,
+        766.7803617689017,
+        1890.0
+      ],
+      "text": "FRANCIS HANCOCK BERLETH Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        170.29119543509273,
+        1908.72,
+        951.5612713266762,
+        1993.2
+      ],
+      "text": "Candidate for B.S. degree (M.E.): Engineering Society,'18-‘22, President, '22; Samurai; Y. M.C.A.; in charge En- gineering Show,'22."
+    }
+  ],
+  "raw_text": "<x_0.5898><y_0.1117><x_0.7363><y_0.8758><class_Picture>\n\n<x_0.2529><y_0.2242>LOUIS RANDOLPH ABERNATHY Houston, Texas<x_0.4824><y_0.257><class_Caption>\n\n<x_0.167><y_0.2648>Candidate for B. A. degree; Y. M. C. A. Cabinet, '20-'21-\n'22; Chairman Hall Committee, '22.<x_0.5664><y_0.2883><class_Text>\n\n<x_0.2607><y_0.3859>MARTHA VIRGINIA ATTWELL Houston, Texas<x_0.4727><y_0.4188><class_Caption>\n\n<x_0.166><y_0.4266>Candidate for B.A. degree; Class Vice President, '18-'19; Secretary Woman's Council, '19; Class Vice President,'21; Students' Council,'21; Vice President Students' Association,'22; E. B. L. S.,'18-'22; Y. W. C. A.,'20-' 22; Y.W. Cabinet,'22; Thresher Staff,'21; Society Editor Campanile,'22; Tattlers,'18-’22, President,'22.<x_0.5674><y_0.4945><class_Text>\n\n<x_0.2637><y_0.5766>CHESTER ARTHUR BARRETT Gainesville, Texas<x_0.4678><y_0.6086><class_Caption>\n\n<x_0.167><y_0.6172>Candidate for B..A. degree; Football,'20-’21; Temple Society; Alpha Rho.<x_0.5664><y_0.6406><class_Text>\n\n<x_0.2598><y_0.7547>FRANCIS HANCOCK BERLETH Houston, Texas<x_0.4717><y_0.7875><class_Caption>\n\n<x_0.166><y_0.7953>Candidate for B.S. degree (M.E.): Engineering Society,'18-‘22, President, '22; Samurai; Y. M.C.A.; in charge En- gineering Show,'22.<x_0.5664><y_0.8305><class_Text>",
+  "elapsed_sec": 1.4139283895492554,
+  "image_size": [
+    1644,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 45,
+  "render_size": [
+    1644,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

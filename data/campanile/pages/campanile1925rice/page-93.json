@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        415.54331201137165,
+        103.19999999999999,
+        912.6501253731344,
+        153.84
+      ],
+      "text": "# CHAMPANLE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        131.78873631840796,
+        296.15999999999997,
+        600.4225819474058,
+        350.64000000000004
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        190.87989538024166,
+        395.52,
+        541.3314228855721,
+        466.8
+      ],
+      "text": "**HEYCK, JOSEPH GIRAUD Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        188.9296921108742,
+        515.52,
+        543.2816261549397,
+        584.88
+      ],
+      "text": "**HICKET, DEBORAH MAY Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        206.09148088130775,
+        751.9200000000001,
+        524.1696341151386,
+        821.28
+      ],
+      "text": "**HICKET, RUTH MARY Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        194.78030191897653,
+        870.0,
+        533.7256301350391,
+        941.28
+      ],
+      "text": "**HICKET, THOMAS EARL Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        185.22430589907606,
+        1113.84,
+        541.3314228855721,
+        1183.2
+      ],
+      "text": "**HILL, MARTHA FRANCES Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        192.8300986496091,
+        1231.9199999999998,
+        535.6758334044066,
+        1303.2
+      ],
+      "text": "**HILLYER, RAY HAUTON Rosenberg, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        164.1621105899076,
+        1475.52,
+        562.1985978678039,
+        1546.8
+      ],
+      "text": "**HITSON, WESLEY HERBERT Carlsbad, New Mexico**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        204.14127761194032,
+        1593.8400000000001,
+        522.2194308457711,
+        1664.8799999999999
+      ],
+      "text": "**HODGES, MOSE DEAN Hull, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        177.618513148543,
+        1843.2,
+        546.9870123667378,
+        1914.48
+      ],
+      "text": "**HoENCKE, WILL POWARS Houston, Texas**"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        187.1745091684435,
+        1961.2800000000002,
+        539.3812196162046,
+        2034.48
+      ],
+      "text": "**HOLLINS, FRED GASSIE Lake Charles, Louisiana**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        729.9160790334043,
+        240.0,
+        1265.0518561478323,
+        2075.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1331.748807960199,
+        101.28,
+        1514.482854299929,
+        2233.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.29><y_0.043># CHAMPANLE<x_0.5449><y_0.0641><class_Title>\n\n<x_0.1445><y_0.1234><x_0.3848><y_0.1461><class_Picture>\n\n<x_0.1748><y_0.1648>**HEYCK, JOSEPH GIRAUD Houston, Texas**<x_0.3545><y_0.1945><class_Caption>\n\n<x_0.1738><y_0.2148>**HICKET, DEBORAH MAY Houston, Texas**<x_0.3555><y_0.2437><class_Caption>\n\n<x_0.1826><y_0.3133>**HICKET, RUTH MARY Houston, Texas**<x_0.3457><y_0.3422><class_Caption>\n\n<x_0.1768><y_0.3625>**HICKET, THOMAS EARL Houston, Texas**<x_0.3506><y_0.3922><class_Caption>\n\n<x_0.1719><y_0.4641>**HILL, MARTHA FRANCES Houston, Texas**<x_0.3545><y_0.493><class_Caption>\n\n<x_0.1758><y_0.5133>**HILLYER, RAY HAUTON Rosenberg, Texas**<x_0.3516><y_0.543><class_Caption>\n\n<x_0.1611><y_0.6148>**HITSON, WESLEY HERBERT Carlsbad, New Mexico**<x_0.3652><y_0.6445><class_Caption>\n\n<x_0.1816><y_0.6641>**HODGES, MOSE DEAN Hull, Texas**<x_0.3447><y_0.6937><class_Caption>\n\n<x_0.168><y_0.768>**HoENCKE, WILL POWARS Houston, Texas**<x_0.3574><y_0.7977><class_Caption>\n\n<x_0.1729><y_0.8172>**HOLLINS, FRED GASSIE Lake Charles, Louisiana**<x_0.3535><y_0.8477><class_Caption>\n\n<x_0.4512><y_0.1><x_0.7256><y_0.8648><class_Picture>\n\n<x_0.7598><y_0.0422><x_0.8535><y_0.9305><class_Picture>",
+  "elapsed_sec": 1.6597495377063751,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 93,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        136.6737325714286,
+        275.52,
+        1319.6190582857146,
+        1230.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        511.939488,
+        1490.6399999999999,
+        1031.9283154285715,
+        1586.16
+      ],
+      "text": "_The East Hall_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        620.5793142857143,
+        1644.48,
+        1443.2773165714284,
+        1760.64
+      ],
+      "text": "_First in war, first in peace and first in the spirit of Rice._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        39.541535999999994,
+        1858.08,
+        355.70878628571427,
+        2280.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1494><y_0.1148><x_0.7559><y_0.5125><class_Picture>\n\n<x_0.3418><y_0.6211>_The East Hall_<x_0.6084><y_0.6609><class_Section-header>\n\n<x_0.3975><y_0.6852>_First in war, first in peace and first in the spirit of Rice._<x_0.8193><y_0.7336><class_Text>\n\n<x_0.0996><y_0.7742><x_0.2617><y_0.95><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 26,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        362.6864901878914,
+        296.15999999999997,
+        1193.0041942936675,
+        401.28
+      ],
+      "text": "INTERIORS-"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        286.4407827418232,
+        446.16,
+        1310.980288935282,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        267.52560723729994,
+        855.12,
+        1364.410784690327,
+        1535.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        564.5133628392484,
+        1224.48,
+        1046.3628336812803,
+        1528.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1052.017886151705,
+        856.8,
+        1339.6455549060545,
+        1348.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        814.1156787752261,
+        1648.08,
+        1356.805714126653,
+        2032.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        263.62557105080026,
+        1646.1599999999999,
+        793.0554833681282,
+        2036.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        433.08214335421013,
+        2038.08,
+        667.4743181628393,
+        2068.08
+      ],
+      "text": "JTRICTLY --"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        934.0417915100907,
+        2034.48,
+        1189.104158107168,
+        2070.0
+      ],
+      "text": "PRIVATE!"
+    }
+  ],
+  "raw_text": "<x_0.2539><y_0.1234>INTERIORS-<x_0.6797><y_0.1672><class_Title>\n\n<x_0.2148><y_0.1859><x_0.7402><y_0.3383><class_Picture>\n\n<x_0.2051><y_0.3563><x_0.7676><y_0.6398><class_Picture>\n\n<x_0.3574><y_0.5102><x_0.6045><y_0.6367><class_Picture>\n\n<x_0.6074><y_0.357><x_0.7549><y_0.5617><class_Picture>\n\n<x_0.4854><y_0.6867><x_0.7637><y_0.8469><class_Picture>\n\n<x_0.2031><y_0.6859><x_0.4746><y_0.8484><class_Picture>\n\n<x_0.29><y_0.8492>JTRICTLY --<x_0.4102><y_0.8617><class_Caption>\n\n<x_0.5469><y_0.8477>PRIVATE!<x_0.6777><y_0.8625><class_Caption>",
+  "elapsed_sec": 2.0549637973308563,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 285,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

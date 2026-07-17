@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        104.81191724137929,
+        288.72,
+        1398.4514206896554,
+        1972.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        97.20342068965515,
+        1998.72,
+        1406.0599172413795,
+        2026.8000000000002
+      ],
+      "text": "These are the people who buy the bids from the fellows behind the desks. Backbone of the school—God bless 'ent!"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        102.86102068965515,
+        2073.84,
+        1408.0108137931034,
+        2148.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1006><y_0.1203><x_0.7637><y_0.8219><class_Picture>\n\n<x_0.0967><y_0.8328>These are the people who buy the bids from the fellows behind the desks. Backbone of the school—God bless 'ent!<x_0.7676><y_0.8445><class_Caption>\n\n<x_0.0996><y_0.8641><x_0.7686><y_0.8953><class_Picture>",
+  "elapsed_sec": 0.8399570882320404,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 149,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        279.809652995067,
+        309.35999999999996,
+        1388.2625556025368,
+        903.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.83715405214946,
+        931.92,
+        1357.645541930937,
+        1055.52
+      ],
+      "text": "**BELL.--Leroy was the only veteran backfield man on the Owl squad at the first of the season, and it was around him that Arbuckle built the speedy machine that worked behind the line. Bell was utility man on the squad of 1916, playing well anywhere in the backfield. This year he began at right half, and became indispensable in that position. Without exception, he was the most consistent ground gainer in the State during the season of 1917. Bell came to us from the Central State Normal at Edmond, Oklahoma.**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        317.83715405214946,
+        1380.0,
+        1355.8904264975336,
+        1479.36
+      ],
+      "text": "**JARVIS.--Dudley Jarvis was one of the bulwarks of the Rice line. In 1916 he made his letter, playing most of the time at guard; this year, as a Sophomore, Jarvis played regularly at right tackle. \"Dud's\" unfailing good nature and his pepper made him one of the most valuable linemen on the team. Dudley was from Terrell, where he early won a reputation in High School athletics.**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        287.4151532064834,
+        1552.5600000000002,
+        1391.9677992952784,
+        2116.8
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2168><y_0.1289><x_0.7852><y_0.3766><class_Picture>\n\n<x_0.2363><y_0.3883>**BELL.--Leroy was the only veteran backfield man on the Owl squad at the first of the season, and it was around him that Arbuckle built the speedy machine that worked behind the line. Bell was utility man on the squad of 1916, playing well anywhere in the backfield. This year he began at right half, and became indispensable in that position. Without exception, he was the most consistent ground gainer in the State during the season of 1917. Bell came to us from the Central State Normal at Edmond, Oklahoma.**<x_0.7695><y_0.4398><class_Text>\n\n<x_0.2363><y_0.575>**JARVIS.--Dudley Jarvis was one of the bulwarks of the Rice line. In 1916 he made his letter, playing most of the time at guard; this year, as a Sophomore, Jarvis played regularly at right tackle. \"Dud's\" unfailing good nature and his pepper made him one of the most valuable linemen on the team. Dudley was from Terrell, where he early won a reputation in High School athletics.**<x_0.7686><y_0.6164><class_Text>\n\n<x_0.2207><y_0.6469><x_0.7871><y_0.882><class_Picture>",
+  "elapsed_sec": 3.123220443725586,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 182,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

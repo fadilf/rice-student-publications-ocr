@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        419.16416000000004,
+        286.8,
+        1388.7963733333333,
+        532.56
+      ],
+      "text": "The Dice\nDramatic Club"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        400.24355555555564,
+        1708.08,
+        1404.01088,
+        2060.64
+      ],
+      "text": "Season of\nnineteem twenty\ntwo — twenty three"
+    }
+  ],
+  "raw_text": "<x_0.2822><y_0.1195>The Dice\nDramatic Club<x_0.7793><y_0.2219><class_Title>\n\n<x_0.2725><y_0.7117>Season of\nnineteem twenty\ntwo — twenty three<x_0.7871><y_0.8586><class_Text>",
+  "elapsed_sec": 1.4275184869766235,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 198,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        254.26019784946237,
+        560.64,
+        469.5710623655914,
+        1280.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        561.0391741935484,
+        759.36,
+        692.2929892473119,
+        789.36
+      ],
+      "text": "POTTS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        559.088894623656,
+        817.44,
+        1419.9422967741934,
+        974.88
+      ],
+      "text": "\"Freshman Jim\" did not arrive in time to get in shape for the Texas game, but was present in every other contest. Playing his first football as a lineman, he played very creditably. He did most of the punting and was easily the best in the State, never being out-kicked by an opponent- He will be of great value to Rice in his next three years."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        960.8464860215056,
+        1434.48,
+        1103.8019784946234,
+        1464.48
+      ],
+      "text": "VANCE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        242.94857634408604,
+        1490.6399999999999,
+        1101.851698924731,
+        1681.9199999999998
+      ],
+      "text": "\"Griff.\" playing his first year of college football, made All-State, holding down the position of left halfback with brilliance the entire season. On cross-bucks he was a consistent gainer, often breaking through a whole team with his quick changing pace. He played safety on defense and was a big gainer against every team on running back punts. With added knowledge and development he bids to have a brilliant future"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1115.1136000000001,
+        1171.92,
+        1412.336206451613,
+        1876.8000000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.2336><x_0.3213><y_0.5336><class_Picture>\n\n<x_0.3682><y_0.3164>POTTS<x_0.4355><y_0.3289><class_Section-header>\n\n<x_0.3672><y_0.3406>\"Freshman Jim\" did not arrive in time to get in shape for the Texas game, but was present in every other contest. Playing his first football as a lineman, he played very creditably. He did most of the punting and was easily the best in the State, never being out-kicked by an opponent- He will be of great value to Rice in his next three years.<x_0.8086><y_0.4062><class_Text>\n\n<x_0.5732><y_0.5977>VANCE<x_0.6465><y_0.6102><class_Section-header>\n\n<x_0.2051><y_0.6211>\"Griff.\" playing his first year of college football, made All-State, holding down the position of left halfback with brilliance the entire season. On cross-bucks he was a consistent gainer, often breaking through a whole team with his quick changing pace. He played safety on defense and was a big gainer against every team on running back punts. With added knowledge and development he bids to have a brilliant future<x_0.6455><y_0.7008><class_Text>\n\n<x_0.6523><y_0.4883><x_0.8047><y_0.782><class_Picture>",
+  "elapsed_sec": 1.9713528156280518,
+  "image_size": [
+    1635,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.78",
+  "page": 122,
+  "render_size": [
+    1635,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

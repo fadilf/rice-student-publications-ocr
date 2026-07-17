@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.85236630036627,
+        275.52,
+        791.0287472527473,
+        1080.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        408.15027106227114,
+        1498.08,
+        711.0592234432235,
+        1582.56
+      ],
+      "text": "SWARTZ, \"DAGO\" San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        301.45922344322344,
+        1601.28,
+        817.7502710622712,
+        2040.0
+      ],
+      "text": "A brilliant half-back with too much speed for his own interference and a hard-tackling defensive knack. Too light for use against the line, he shone on end sprints and at returning punts, and in the opening game of the season, gained in track meet style. Swartz was of great value to the 1921 team and there is rejoicing that he will return next year."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1008.1167472527474,
+        286.8,
+        1299.7129377289377,
+        369.36
+      ],
+      "text": "CHAMBERS, \"ROY\" Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        890.1129377289378,
+        388.08000000000004,
+        1408.159413919414,
+        1021.9200000000001
+      ],
+      "text": "Chambers proved in every game that he was a sterling back--speedy, shifty, hard to tackle and a hard tackler. A born half-back, he was obliged through the need of the team to play quarter, and if he displayed no brilliance at that position, he performed to the satisfaction of his teammates and his fellows in the stands all the way. He was one of those who fought hardest in the catastrophic Texas game, and by his defensive work and nerve held down gain after gain. He will be back next year for his second letter."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        924.4413186813186,
+        1258.08,
+        1389.2397948717949,
+        2038.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2402><y_0.1148><x_0.4951><y_0.45><class_Picture>\n\n<x_0.2988><y_0.6242>SWARTZ, \"DAGO\" San Antonio, Texas<x_0.4541><y_0.6594><class_Caption>\n\n<x_0.2441><y_0.6672>A brilliant half-back with too much speed for his own interference and a hard-tackling defensive knack. Too light for use against the line, he shone on end sprints and at returning punts, and in the opening game of the season, gained in track meet style. Swartz was of great value to the 1921 team and there is rejoicing that he will return next year.<x_0.5088><y_0.85><class_Text>\n\n<x_0.6064><y_0.1195>CHAMBERS, \"ROY\" Port Arthur, Texas<x_0.7559><y_0.1539><class_Section-header>\n\n<x_0.5459><y_0.1617>Chambers proved in every game that he was a sterling back--speedy, shifty, hard to tackle and a hard tackler. A born half-back, he was obliged through the need of the team to play quarter, and if he displayed no brilliance at that position, he performed to the satisfaction of his teammates and his fellows in the stands all the way. He was one of those who fought hardest in the catastrophic Texas game, and by his defensive work and nerve held down gain after gain. He will be back next year for his second letter.<x_0.8115><y_0.4258><class_Text>\n\n<x_0.5635><y_0.5242><x_0.8018><y_0.8492><class_Picture>",
+  "elapsed_sec": 1.8922700583934784,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 210,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

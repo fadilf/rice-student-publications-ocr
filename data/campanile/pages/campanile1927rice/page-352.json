@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        745.4028632138114,
+        354.48,
+        1131.9270810092962,
+        401.28
+      ],
+      "text": "ESTABLISHED 1895"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        572.0325152722443,
+        568.08,
+        1309.1977742363879,
+        746.16
+      ],
+      "text": "HOUSTON DRUG COMPANY"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        722.5858432934928,
+        999.36,
+        1158.6444462151394,
+        1053.84
+      ],
+      "text": "Wholesale Druggists"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        707.3744966799469,
+        1293.8400000000001,
+        1171.905620185923,
+        1413.84
+      ],
+      "text": "Importers and Jobbers<br> Druggists' Sundries"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        739.7473625498008,
+        1636.8000000000002,
+        1139.532754316069,
+        1741.92
+      ],
+      "text": "Manufacturers of Pharmaceuticals"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        691.9681328021247,
+        1996.8,
+        1177.7561381142098,
+        2043.8400000000001
+      ],
+      "text": "HOUSTON, TEXAS"
+    }
+  ],
+  "raw_text": "<x_0.4297><y_0.1477>ESTABLISHED 1895<x_0.6279><y_0.1672><class_Caption>\n\n<x_0.3408><y_0.2367>HOUSTON DRUG COMPANY<x_0.7188><y_0.3109><class_Caption>\n\n<x_0.418><y_0.4164>Wholesale Druggists<x_0.6416><y_0.4391><class_Caption>\n\n<x_0.4102><y_0.5391>Importers and Jobbers<br> Druggists' Sundries<x_0.6484><y_0.5891><class_Caption>\n\n<x_0.4268><y_0.682>Manufacturers of Pharmaceuticals<x_0.6318><y_0.7258><class_Caption>\n\n<x_0.4023><y_0.832>HOUSTON, TEXAS<x_0.6514><y_0.8516><class_Caption>",
+  "elapsed_sec": 1.5322132110595703,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 352,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

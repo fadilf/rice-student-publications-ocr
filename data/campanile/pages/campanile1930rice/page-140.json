@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        335.4078896551724,
+        307.44,
+        1623.194703448276,
+        1978.0800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        333.45699310344827,
+        2002.5600000000002,
+        1615.5862068965516,
+        2028.72
+      ],
+      "text": "May Fete, 1929—Like all Rice May Fetes, this was one of unsurpassable beauty. Cleo made an inimitable jester"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        348.67398620689653,
+        2083.2,
+        1632.7540965517242,
+        2156.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1281><x_0.8789><y_0.8242><class_Picture>\n\n<x_0.2178><y_0.8344>May Fete, 1929—Like all Rice May Fetes, this was one of unsurpassable beauty. Cleo made an inimitable jester<x_0.875><y_0.8453><class_Caption>\n\n<x_0.2256><y_0.868><x_0.8838><y_0.8984><class_Picture>",
+  "elapsed_sec": 0.8583885431289673,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 140,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        127.58605714285714,
+        121.92,
+        1028.6869714285715,
+        142.56
+      ],
+      "text": "6 JUDGIN' LIFE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        125.83028571428572,
+        187.44,
+        1634.6232,
+        2120.6400000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        535.3152,
+        2145.12,
+        1223.1874285714284,
+        2178.7200000000003
+      ],
+      "text": "\"It May Hurt Now, But It's Saving Your Soul\""
+    }
+  ],
+  "raw_text": "<x_0.1279><y_0.0508>6 JUDGIN' LIFE<x_0.5898><y_0.0594><class_Page-header>\n\n<x_0.127><y_0.0781><x_0.9004><y_0.8836><class_Picture>\n\n<x_0.3369><y_0.8938>\"It May Hurt Now, But It's Saving Your Soul\"<x_0.6895><y_0.9078><class_Caption>",
+  "elapsed_sec": 5.674541682004929,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 250,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

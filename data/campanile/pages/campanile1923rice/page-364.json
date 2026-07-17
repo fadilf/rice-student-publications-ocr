@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.4675555555556,
+        196.8,
+        1009.7991111111111,
+        258.72
+      ],
+      "text": "_Where Rice Students_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        571.6993422222223,
+        294.48,
+        1476.3773155555557,
+        382.55999999999995
+      ],
+      "text": "_Get Real Laundry Service!_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        295.49752888888884,
+        401.28,
+        1487.8857244444446,
+        1235.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        522.1546666666667,
+        1261.92,
+        1268.83584,
+        1299.36
+      ],
+      "text": "We Pay Return Charges on all Parcel Post"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        523.9101866666666,
+        1306.8,
+        1266.8852622222223,
+        1344.48
+      ],
+      "text": "Packages amounting to one dollar and over"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        409.6063288888888,
+        1366.8,
+        1373.5818666666664,
+        1421.28
+      ],
+      "text": "\"_We Treat Your Clothes White_\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        554.5342577777778,
+        1488.7199999999998,
+        1236.456248888889,
+        1565.52
+      ],
+      "text": "BURKHART'S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        386.7845688888889,
+        1604.8799999999999,
+        1402.0603022222224,
+        1657.44
+      ],
+      "text": "LAUNDRY & DYE WORKS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        693.6104533333333,
+        1687.4399999999998,
+        1095.4294755555557,
+        1726.8000000000002
+      ],
+      "text": "HOUSTON, TEXAS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.17731555555554,
+        1852.5600000000002,
+        1400.3047822222222,
+        1929.36
+      ],
+      "text": "\"_A Million Dollars in 1923_\""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        445.8870755555555,
+        1996.8,
+        1364.0240355555554,
+        2208.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2275><y_0.082>_Where Rice Students_<x_0.585><y_0.1078><class_Caption>\n\n<x_0.3604><y_0.1227>_Get Real Laundry Service!_<x_0.8242><y_0.1594><class_Caption>\n\n<x_0.2188><y_0.1672><x_0.8301><y_0.5148><class_Picture>\n\n<x_0.335><y_0.5258>We Pay Return Charges on all Parcel Post<x_0.7178><y_0.5414><class_Caption>\n\n<x_0.3359><y_0.5445>Packages amounting to one dollar and over<x_0.7168><y_0.5602><class_Caption>\n\n<x_0.2773><y_0.5695>\"_We Treat Your Clothes White_\"<x_0.7715><y_0.5922><class_Caption>\n\n<x_0.3516><y_0.6203>BURKHART'S<x_0.7012><y_0.6523><class_Caption>\n\n<x_0.2656><y_0.6687>LAUNDRY & DYE WORKS<x_0.7861><y_0.6906><class_Caption>\n\n<x_0.4229><y_0.7031>HOUSTON, TEXAS<x_0.6289><y_0.7195><class_Caption>\n\n<x_0.2617><y_0.7719>\"_A Million Dollars in 1923_\"<x_0.7852><y_0.8039><class_Caption>\n\n<x_0.2959><y_0.832><x_0.7666><y_0.9203><class_Picture>",
+  "elapsed_sec": 1.3414472043514252,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 364,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

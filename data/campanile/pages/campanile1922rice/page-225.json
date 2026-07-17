@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        151.07750915750918,
+        277.44,
+        1332.0908424908425,
+        735.12
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        463.3487472527473,
+        821.28,
+        1017.6740805860805,
+        851.2800000000001
+      ],
+      "text": "THE THANKSGIVING GAME"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        156.7338901098901,
+        886.8,
+        1330.140366300366,
+        1158.72
+      ],
+      "text": "Rice’s alumni returned to their old haunts for some turkey and a football game. They got good turkey and a good game, though the score was not in Rice’s favor. Oklahoma U., working an unbeatable aerial attack, defeated the Owls 27-0, completely outclassing the Rice eleven. After making a few downs through the Rice line they opened up with long, short and lateral passes for gain after gain, with our safety men striving only to prevent touchdowns on each play."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        158.68436630036626,
+        1173.84,
+        1330.140366300366,
+        1445.52
+      ],
+      "text": "Kennedy launched a series of 15-yard passes in the second quarter which had the Sooners guessing for a time, but the Owls were unable to produce a touchdown and Oklahoma worked up a defense which Rice was unable to penetrate. Haskell, Ham, Hill and Hendricks were an alliterative and hard- hitting quartet of Oklahoma, and Morrison at full smashed the line for gains when he tried. Nine men played their last game for Rice on this Thanksgiving Day."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        153.02798534798538,
+        1627.44,
+        1328.1898901098898,
+        2028.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.167><y_0.1156><x_0.7725><y_0.3063><class_Picture>\n\n<x_0.3271><y_0.3422>THE THANKSGIVING GAME<x_0.6113><y_0.3547><class_Section-header>\n\n<x_0.1699><y_0.3695>Rice’s alumni returned to their old haunts for some turkey and a football game. They got good turkey and a good game, though the score was not in Rice’s favor. Oklahoma U., working an unbeatable aerial attack, defeated the Owls 27-0, completely outclassing the Rice eleven. After making a few downs through the Rice line they opened up with long, short and lateral passes for gain after gain, with our safety men striving only to prevent touchdowns on each play.<x_0.7715><y_0.4828><class_Text>\n\n<x_0.1709><y_0.4891>Kennedy launched a series of 15-yard passes in the second quarter which had the Sooners guessing for a time, but the Owls were unable to produce a touchdown and Oklahoma worked up a defense which Rice was unable to penetrate. Haskell, Ham, Hill and Hendricks were an alliterative and hard- hitting quartet of Oklahoma, and Morrison at full smashed the line for gains when he tried. Nine men played their last game for Rice on this Thanksgiving Day.<x_0.7715><y_0.6023><class_Text>\n\n<x_0.168><y_0.6781><x_0.7705><y_0.8453><class_Picture>",
+  "elapsed_sec": 1.5903139412403107,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 225,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

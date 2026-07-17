@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        322.21695392953933,
+        301.92,
+        1588.775739837398,
+        1938.7199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        324.1673062330624,
+        1959.3600000000001,
+        1583.1197181571815,
+        1987.4399999999998
+      ],
+      "text": "THE CAMPANILE—Snow, sunlight, and shadow lend a novel charm to the familiar landmark"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        339.380054200542,
+        2040.0,
+        1586.8253875338753,
+        2113.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2217><y_0.1258><x_0.8711><y_0.8078><class_Picture>\n\n<x_0.2227><y_0.8164>THE CAMPANILE—Snow, sunlight, and shadow lend a novel charm to the familiar landmark<x_0.8682><y_0.8281><class_Caption>\n\n<x_0.2305><y_0.85><x_0.8701><y_0.8805><class_Picture>",
+  "elapsed_sec": 1.1477496027946472,
+  "image_size": [
+    1730,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 6,
+  "render_size": [
+    1730,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

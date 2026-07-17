@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        756.4883146067416,
+        125.52,
+        927.9189932584271,
+        155.51999999999998
+      ],
+      "text": "# EXEUNT"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        177.44657977528087,
+        211.92000000000002,
+        1497.2092674157307,
+        789.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.7717213483146,
+        811.92,
+        1463.0791550561798,
+        864.48
+      ],
+      "text": "An event both anticipated and recollected with mingled pleasure and sadness-packing to go home"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        169.84044044943826,
+        956.16,
+        689.7883235955056,
+        1447.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        215.4772764044944,
+        1490.6399999999999,
+        651.562597752809,
+        1541.28
+      ],
+      "text": "Freshmen are made to realize that they are still Slimes"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        988.7681078651685,
+        963.84,
+        1506.7656988764045,
+        1451.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1021.1429573033708,
+        1485.1200000000001,
+        1455.473015730337,
+        1535.52
+      ],
+      "text": "And then, the gang piles on the train and waves a goodbye"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        173.54599550561798,
+        1614.48,
+        1499.159559550562,
+        2158.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        316.50240898876405,
+        2180.64,
+        1356.3981752808988,
+        2210.64
+      ],
+      "text": "**Commencement exercises bring to a close another year in the history of Rice**"
+    }
+  ],
+  "raw_text": "<x_0.46><y_0.0523># EXEUNT<x_0.5479><y_0.0648><class_Title>\n\n<x_0.1631><y_0.0883><x_0.8398><y_0.3289><class_Picture>\n\n<x_0.1807><y_0.3383>An event both anticipated and recollected with mingled pleasure and sadness-packing to go home<x_0.8223><y_0.3602><class_Caption>\n\n<x_0.1592><y_0.3984><x_0.4258><y_0.6031><class_Picture>\n\n<x_0.1826><y_0.6211>Freshmen are made to realize that they are still Slimes<x_0.4062><y_0.6422><class_Caption>\n\n<x_0.5791><y_0.4016><x_0.8447><y_0.6047><class_Picture>\n\n<x_0.5957><y_0.6188>And then, the gang piles on the train and waves a goodbye<x_0.8184><y_0.6398><class_Caption>\n\n<x_0.1611><y_0.6727><x_0.8408><y_0.8992><class_Picture>\n\n<x_0.2344><y_0.9086>**Commencement exercises bring to a close another year in the history of Rice**<x_0.7676><y_0.9211><class_Caption>",
+  "elapsed_sec": 2.156390428543091,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 170,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

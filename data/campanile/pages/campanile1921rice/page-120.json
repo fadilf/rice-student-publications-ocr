@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        249.58181910828023,
+        333.84000000000003,
+        1001.95570955414,
+        2086.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1062.800876433121,
+        530.64,
+        1411.2954700636942,
+        579.36
+      ],
+      "text": "KELLOG, GERTRUDE AGNES Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1039.9839388535033,
+        695.52,
+        1266.5931821656052,
+        742.5600000000001
+      ],
+      "text": "KELLY, OSCAR Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1079.962333757962,
+        798.7199999999999,
+        1436.0625732484077,
+        847.44
+      ],
+      "text": "KEMBLE, BEN WHITACKER Waxahachie, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1133.2018547770701,
+        944.88,
+        1342.8446573248407,
+        991.92
+      ],
+      "text": "KENNEDY, JACK Palestine, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1041.9341044585988,
+        1110.0,
+        1306.5715770700635,
+        1155.1200000000001
+      ],
+      "text": "KENNERLY, LUDDYE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1146.6579974522292,
+        1213.1999999999998,
+        1438.0127388535032,
+        1260.0
+      ],
+      "text": "KING. ALLEN DUPREE Karnes City, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1108.6297681528663,
+        1338.7199999999998,
+        1369.3669095541402,
+        1385.52
+      ],
+      "text": "KING, JOSEPH JOHN Laredo, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1041.9341044585988,
+        1485.1200000000001,
+        1329.3885146496816,
+        1530.0
+      ],
+      "text": "KINSER, KOE HARLAN Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1135.1520203821656,
+        1590.0,
+        1436.0625732484077,
+        1636.8000000000002
+      ],
+      "text": "KLOTZ, HARRY LESLIE Mexia, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1043.8842700636944,
+        1811.2800000000002,
+        1325.6832000000002,
+        1858.08
+      ],
+      "text": "KUYKENDALL, CLYDE Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1072.3566878980891,
+        1916.16,
+        1439.9629044585988,
+        1957.44
+      ],
+      "text": "LACK, RICHARD BASIL Beaumont, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2031><y_0.1391><x_0.5889><y_0.8695><class_Picture>\n\n<x_0.6201><y_0.2211>KELLOG, GERTRUDE AGNES Houston, Texas<x_0.7988><y_0.2414><class_Text>\n\n<x_0.6084><y_0.2898>KELLY, OSCAR Houston, Texas<x_0.7246><y_0.3094><class_Text>\n\n<x_0.6289><y_0.3328>KEMBLE, BEN WHITACKER Waxahachie, Texas<x_0.8115><y_0.3531><class_Text>\n\n<x_0.6562><y_0.3937>KENNEDY, JACK Palestine, Texas<x_0.7637><y_0.4133><class_Text>\n\n<x_0.6094><y_0.4625>KENNERLY, LUDDYE Houston, Texas<x_0.7451><y_0.4813><class_Text>\n\n<x_0.6631><y_0.5055>KING. ALLEN DUPREE Karnes City, Texas<x_0.8125><y_0.525><class_Text>\n\n<x_0.6436><y_0.5578>KING, JOSEPH JOHN Laredo, Texas<x_0.7773><y_0.5773><class_Text>\n\n<x_0.6094><y_0.6188>KINSER, KOE HARLAN Dallas, Texas<x_0.7568><y_0.6375><class_Text>\n\n<x_0.6572><y_0.6625>KLOTZ, HARRY LESLIE Mexia, Texas<x_0.8115><y_0.682><class_Text>\n\n<x_0.6104><y_0.7547>KUYKENDALL, CLYDE Houston, Texas<x_0.7549><y_0.7742><class_Text>\n\n<x_0.625><y_0.7984>LACK, RICHARD BASIL Beaumont, Texas<x_0.8135><y_0.8156><class_Text>",
+  "elapsed_sec": 1.1039117872714996,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 120,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

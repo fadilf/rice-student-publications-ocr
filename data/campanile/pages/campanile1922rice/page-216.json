@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.86760439560442,
+        330.0,
+        1438.5868424908426,
+        804.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        636.7460805860806,
+        922.5600000000001,
+        1061.5597948717948,
+        958.08
+      ],
+      "text": "BAYLOR 17, RICE 14"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.4744615384615,
+        993.84,
+        1436.831413919414,
+        1147.44
+      ],
+      "text": "The bitterest pill Rice had to swallow was the defeat handed her by the Bears, simply because she had been in the habit of beating Baylor and was so sure of victory that she discounted the possibility of a surprise. Baylor proved later that she had a good, if lucky little team, and the Owl loss was no disgrace."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.719032967033,
+        1173.84,
+        1434.8809377289379,
+        1488.7199999999998
+      ],
+      "text": "Rice at all times displayed her superiority. On straight football she made two touchdowns, and came within two yards of winning in the last quarter. On the other hand Bradshaw's beautiful broken field run of fifty yards and the famous guard-to-tackle fake with which the Bears scored against Boston College accounted for Baylor's touchdowns. Bradshaw also booted a field goal in the second half. The Owl line was superb and Dyer, Kennedy and Boettcher terrified the Bears with their attack. Rice fought the better fight, perhaps; Baylor won the game, which is of more importance."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        255.81808058608058,
+        1597.4399999999998,
+        1432.9304615384615,
+        2068.08
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2197><y_0.1375><x_0.8271><y_0.3352><class_Picture>\n\n<x_0.416><y_0.3844>BAYLOR 17, RICE 14<x_0.6338><y_0.3992><class_Section-header>\n\n<x_0.2236><y_0.4141>The bitterest pill Rice had to swallow was the defeat handed her by the Bears, simply because she had been in the habit of beating Baylor and was so sure of victory that she discounted the possibility of a surprise. Baylor proved later that she had a good, if lucky little team, and the Owl loss was no disgrace.<x_0.8262><y_0.4781><class_Text>\n\n<x_0.2227><y_0.4891>Rice at all times displayed her superiority. On straight football she made two touchdowns, and came within two yards of winning in the last quarter. On the other hand Bradshaw's beautiful broken field run of fifty yards and the famous guard-to-tackle fake with which the Bears scored against Boston College accounted for Baylor's touchdowns. Bradshaw also booted a field goal in the second half. The Owl line was superb and Dyer, Kennedy and Boettcher terrified the Bears with their attack. Rice fought the better fight, perhaps; Baylor won the game, which is of more importance.<x_0.8252><y_0.6203><class_Text>\n\n<x_0.2207><y_0.6656><x_0.8242><y_0.8617><class_Picture>",
+  "elapsed_sec": 1.8922700583934784,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 216,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

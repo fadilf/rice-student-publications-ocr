@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.64582623906705,
+        667.44,
+        1424.952405830904,
+        1680.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        724.0406763848397,
+        1702.5600000000002,
+        962.1634425655976,
+        1725.12
+      ],
+      "text": "THE GLEE CLUB"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.69559883381925,
+        1743.8400000000001,
+        661.24335393586,
+        1764.48
+      ],
+      "text": "Bottom Row: McKee and Millis."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        249.7453714285714,
+        1762.5600000000002,
+        1360.2048559766763,
+        1785.1200000000001
+      ],
+      "text": "Second Row: Randall, McFaddin, Fitzgerald, West, Draper, Barnett, Humason, Moler."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.69559883381925,
+        1783.2,
+        1064.9404268221574,
+        1805.52
+      ],
+      "text": "Third Row: Ehrenfeld, Schram, Rowe, Mayer, Carson, McGee."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        251.69559883381925,
+        1803.8400000000001,
+        1074.496541107872,
+        1828.0800000000002
+      ],
+      "text": "Top Row: Janes, Bushong, Thomas, Shaw, Robertson, Moore."
+    }
+  ],
+  "raw_text": "<x_0.2178><y_0.2781><x_0.8184><y_0.7><class_Picture>\n\n<x_0.459><y_0.7094>THE GLEE CLUB<x_0.5811><y_0.7188><class_Section-header>\n\n<x_0.2168><y_0.7266>Bottom Row: McKee and Millis.<x_0.4268><y_0.7352><class_Text>\n\n<x_0.2158><y_0.7344>Second Row: Randall, McFaddin, Fitzgerald, West, Draper, Barnett, Humason, Moler.<x_0.7852><y_0.7438><class_Text>\n\n<x_0.2168><y_0.743>Third Row: Ehrenfeld, Schram, Rowe, Mayer, Carson, McGee.<x_0.6338><y_0.7523><class_Text>\n\n<x_0.2168><y_0.7516>Top Row: Janes, Bushong, Thomas, Shaw, Robertson, Moore.<x_0.6387><y_0.7617><class_Text>",
+  "elapsed_sec": 1.8924293518066406,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.76",
+  "page": 202,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "retry_arm": "median_3",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

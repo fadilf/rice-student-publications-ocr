@@ -1,0 +1,100 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        280.42176555716355,
+        393.84,
+        1238.538998552822,
+        997.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        248.0423965267728,
+        1378.0800000000002,
+        619.4298581765556,
+        1398.72
+      ],
+      "text": "VOELIAN WINTON WHITFIELD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        347.1310680173661,
+        1408.08,
+        518.5856787264834,
+        1453.2
+      ],
+      "text": "B.S. IN C.E.\nHOUSTON, TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.4846309696092,
+        1470.0,
+        627.0370593342981,
+        1518.72
+      ],
+      "text": "Hall Committee '16-'17; Engineering\nSociety, President '17."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        236.72912301013022,
+        1736.16,
+        625.2815513748192,
+        1756.8
+      ],
+      "text": "ZILLAH LONGFELLOW WILLNER"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        349.0816324167872,
+        1766.16,
+        520.5362431259044,
+        1811.2800000000002
+      ],
+      "text": "B.A.\nHOUSTON TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        240.43519536903034,
+        1828.0800000000002,
+        628.9876237337193,
+        1888.08
+      ],
+      "text": "Elizabeth Baldwin Literary Society;\nMenorah Society, Vice-President '15-\n'16, '16-17."
+    }
+  ],
+  "raw_text": "<x_0.2285><y_0.1641><x_0.7197><y_0.4156><class_Picture>\n\n<x_0.2119><y_0.5742>VOELIAN WINTON WHITFIELD<x_0.4023><y_0.5828><class_Section-header>\n\n<x_0.2627><y_0.5867>B.S. IN C.E.\nHOUSTON, TEXAS<x_0.3506><y_0.6055><class_Text>\n\n<x_0.207><y_0.6125>Hall Committee '16-'17; Engineering\nSociety, President '17.<x_0.4062><y_0.6328><class_Text>\n\n<x_0.2061><y_0.7234>ZILLAH LONGFELLOW WILLNER<x_0.4053><y_0.732><class_Section-header>\n\n<x_0.2637><y_0.7359>B.A.\nHOUSTON TEXAS<x_0.3516><y_0.7547><class_Text>\n\n<x_0.208><y_0.7617>Elizabeth Baldwin Literary Society;\nMenorah Society, Vice-President '15-\n'16, '16-17.<x_0.4072><y_0.7867><class_Text>",
+  "elapsed_sec": 2.773334264755249,
+  "image_size": [
+    1620,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 61,
+  "render_size": [
+    1620,
+    2400
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.79",
+  "retry_arm": "gamma_0.85_bright",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

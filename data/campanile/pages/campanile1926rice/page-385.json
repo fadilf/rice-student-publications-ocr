@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        353.30493463143256,
+        333.84000000000003,
+        1245.0962269819192,
+        705.12
+      ],
+      "text": "_The Advice of Polonius is Good_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        723.0149541029207,
+        802.56,
+        879.2881602225312,
+        879.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        467.63214909596655,
+        1038.72,
+        1140.1336990264258,
+        1261.92
+      ],
+      "text": "\"...let thy raiment be as costly as thy purse can afford ...\""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        896.2616545201669,
+        1303.2,
+        1134.4758675938804,
+        1342.56
+      ],
+      "text": "--_Shakespeare_"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        728.6727855354659,
+        1518.72,
+        884.9459916550765,
+        1595.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        225.711080945758,
+        1657.44,
+        1391.6145513212796,
+        1751.28
+      ],
+      "text": "SHOTWELL'S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        646.731778581363,
+        1779.36,
+        970.5938536856746,
+        1809.3600000000001
+      ],
+      "text": "INCORPORATED"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        448.70767844228095,
+        1858.08,
+        1164.9110987482613,
+        1981.9199999999998
+      ],
+      "text": "_Men’s and Young Men’s Clothing Shoes - - - -- - - \\- Furnishings_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        568.6927243393602,
+        2010.0,
+        1054.4858369958276,
+        2073.84
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.249><y_0.1391>_The Advice of Polonius is Good_<x_0.7061><y_0.2938><class_Title>\n\n<x_0.4385><y_0.3344><x_0.5186><y_0.3664><class_Picture>\n\n<x_0.3076><y_0.4328>\"...let thy raiment be as costly as thy purse can afford ...\"<x_0.6523><y_0.5258><class_Text>\n\n<x_0.5273><y_0.543>--_Shakespeare_<x_0.6494><y_0.5594><class_Text>\n\n<x_0.4414><y_0.6328><x_0.5215><y_0.6648><class_Picture>\n\n<x_0.1836><y_0.6906>SHOTWELL'S<x_0.7812><y_0.7297><class_Caption>\n\n<x_0.3994><y_0.7414>INCORPORATED<x_0.5654><y_0.7539><class_Caption>\n\n<x_0.2979><y_0.7742>_Men’s and Young Men’s Clothing Shoes - - - -- - - \\- Furnishings_<x_0.665><y_0.8258><class_Caption>\n\n<x_0.3594><y_0.8375>Houston, Texas<x_0.6084><y_0.8641><class_Caption>",
+  "elapsed_sec": 1.7051471173763275,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 385,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

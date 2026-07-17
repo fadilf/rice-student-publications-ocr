@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        210.17693772893773,
+        253.2,
+        571.9902710622711,
+        605.5200000000001
+      ],
+      "text": "Mr. Clinton Dutton, a well known beau of the boulevard is not only a very smart young man, but is considered to be very well dressed. He is here seen entering the south door of the mess hall. It will be noted that trousers are to be worn again with coats this season, and will frequently be of the same color."
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        208.22646153846154,
+        646.8000000000001,
+        627.1887472527474,
+        995.52
+      ],
+      "text": "for the WELL DRESSED MAN"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1050.0519853479855,
+        271.92,
+        1267.335032967033,
+        301.92
+      ],
+      "text": "VANITY FAIR"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        952.9182710622708,
+        810.0,
+        1381.6329377289378,
+        1008.72
+      ],
+      "text": "Some suggestions for Spring and Summer Wardrobes in various Colour combinations"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        206.27598534798534,
+        1290.0,
+        533.9559853479853,
+        1897.4399999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        636.7460805860806,
+        1380.0,
+        983.5407472527473,
+        1895.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1137.823413919414,
+        1318.0800000000002,
+        1351.0104615384616,
+        1899.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        191.06227106227107,
+        1929.36,
+        549.1696996336997,
+        2113.2
+      ],
+      "text": "Triple breasted, buttonless sacque suit--made of crimson dimity with yellow stripe--pale white shirt, blue collar, orange and green tie, purple boots, pink clocked socks. The coat is so arranged that it may be reversed as a macinaw, Tuxedo or Sou- wester."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        634.7956043956043,
+        1931.28,
+        992.903032967033,
+        2111.28
+      ],
+      "text": "\"Do not make a mistake when buying your straw hat by choosing any 'nifty' or 'snappy' shape some salesman may force on you,\" advises Mr. Dutton. The conservative style and tilt of Mr. Dutton's Katies have always been a source of close imi tation."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1048.2965567765568,
+        1933.2,
+        1406.2089377289376,
+        2114.88
+      ],
+      "text": "Single breasted three button jacket with ditto trousers, worn with small Goof cap to great ef fect by Mr. Dutton, A zippy sport model, suitable alike for the boulevard, the cloisters, and the parlor, which even the close quarters of automobile pick-ups will hardly wrinkle."
+    }
+  ],
+  "raw_text": "<x_0.1973><y_0.1055>Mr. Clinton Dutton, a well known beau of the boulevard is not only a very smart young man, but is considered to be very well dressed. He is here seen entering the south door of the mess hall. It will be noted that trousers are to be worn again with coats this season, and will frequently be of the same color.<x_0.3828><y_0.2523><class_Text>\n\n<x_0.1963><y_0.2695>for the WELL DRESSED MAN<x_0.4111><y_0.4148><class_Title>\n\n<x_0.6279><y_0.1133>VANITY FAIR<x_0.7393><y_0.1258><class_Section-header>\n\n<x_0.5781><y_0.3375>Some suggestions for Spring and Summer Wardrobes in various Colour combinations<x_0.7979><y_0.4203><class_Text>\n\n<x_0.1953><y_0.5375><x_0.3633><y_0.7906><class_Picture>\n\n<x_0.416><y_0.575><x_0.5938><y_0.7898><class_Picture>\n\n<x_0.6729><y_0.5492><x_0.7822><y_0.7914><class_Picture>\n\n<x_0.1875><y_0.8039>Triple breasted, buttonless sacque suit--made of crimson dimity with yellow stripe--pale white shirt, blue collar, orange and green tie, purple boots, pink clocked socks. The coat is so arranged that it may be reversed as a macinaw, Tuxedo or Sou- wester.<x_0.3711><y_0.8805><class_Caption>\n\n<x_0.415><y_0.8047>\"Do not make a mistake when buying your straw hat by choosing any 'nifty' or 'snappy' shape some salesman may force on you,\" advises Mr. Dutton. The conservative style and tilt of Mr. Dutton's Katies have always been a source of close imi tation.<x_0.5986><y_0.8797><class_Caption>\n\n<x_0.627><y_0.8055>Single breasted three button jacket with ditto trousers, worn with small Goof cap to great ef fect by Mr. Dutton, A zippy sport model, suitable alike for the boulevard, the cloisters, and the parlor, which even the close quarters of automobile pick-ups will hardly wrinkle.<x_0.8105><y_0.8812><class_Caption>",
+  "elapsed_sec": 2.259151965379715,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 290,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

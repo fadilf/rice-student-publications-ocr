@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        305.9235704005431,
+        283.2,
+        700.2076361167684,
+        714.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1123.1704537678208,
+        284.88,
+        1462.24304467074,
+        691.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        452.63392043448744,
+        706.8,
+        532.6222761710793,
+        746.16
+      ],
+      "text": "MORRIS _Captain_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1216.6202644942293,
+        705.12,
+        1349.8691595383573,
+        744.4799999999999
+      ],
+      "text": "GRANT _Captain-Elect_"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        761.2719174473863,
+        810.0,
+        1029.9157365919891,
+        841.92
+      ],
+      "text": "Arkansas, A. & M."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        296.3639864222675,
+        866.16,
+        1477.6554351663272,
+        1100.64
+      ],
+      "text": "Opening the conference season with two games played against the future champions, the Arkansas Razorbacks, gave the Rice supporters little to hope for as far as score was concerned. For the first period of the opening game, Rice fought on even terms with the Hogs, but, during the second half, superior teamwork left the Owls with the little end of the score. One disagreeable feature of the game must not be overlooked, both Grant and Herting left the floor for personal fouls."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        298.314921928038,
+        1104.48,
+        1475.7044996605568,
+        1299.36
+      ],
+      "text": "Displaying the best teamwork of the whole season, Rice fought A. & M, for two whole periods only to lose by one point at the final gun. Clark of the Aggies was largely responsible for the victory of his team, since he, himself, was given credit for nine field goals. The second game was far less gratifying to the Rice team; the Aggies had scored twelve points before Rice entered the game, figuratively speaking."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        307.67941235573653,
+        1466.16,
+        1469.8516931432453,
+        2053.2000000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        793.6574468431771,
+        2079.3599999999997,
+        999.2860491513918,
+        2094.48
+      ],
+      "text": "MORRIS DRIBBLING"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.118><x_0.416><y_0.2977><class_Picture>\n\n<x_0.6328><y_0.1187><x_0.8066><y_0.2883><class_Picture>\n\n<x_0.2891><y_0.2945>MORRIS _Captain_<x_0.3301><y_0.3109><class_Caption>\n\n<x_0.6807><y_0.2938>GRANT _Captain-Elect_<x_0.749><y_0.3102><class_Caption>\n\n<x_0.4473><y_0.3375>Arkansas, A. & M.<x_0.585><y_0.3508><class_Section-header>\n\n<x_0.209><y_0.3609>Opening the conference season with two games played against the future champions, the Arkansas Razorbacks, gave the Rice supporters little to hope for as far as score was concerned. For the first period of the opening game, Rice fought on even terms with the Hogs, but, during the second half, superior teamwork left the Owls with the little end of the score. One disagreeable feature of the game must not be overlooked, both Grant and Herting left the floor for personal fouls.<x_0.8145><y_0.4586><class_Text>\n\n<x_0.21><y_0.4602>Displaying the best teamwork of the whole season, Rice fought A. & M, for two whole periods only to lose by one point at the final gun. Clark of the Aggies was largely responsible for the victory of his team, since he, himself, was given credit for nine field goals. The second game was far less gratifying to the Rice team; the Aggies had scored twelve points before Rice entered the game, figuratively speaking.<x_0.8135><y_0.5414><class_Text>\n\n<x_0.2148><y_0.6109><x_0.8105><y_0.8555><class_Picture>\n\n<x_0.4639><y_0.8664>MORRIS DRIBBLING<x_0.5693><y_0.8727><class_Page-footer>",
+  "elapsed_sec": 1.3924603760242462,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 248,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

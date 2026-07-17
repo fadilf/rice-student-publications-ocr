@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        661.9493941585534,
+        356.16,
+        924.9410069541029,
+        405.12
+      ],
+      "text": "THERE’S"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        305.70111154381084,
+        530.64,
+        1269.8736267037552,
+        581.28
+      ],
+      "text": "A FRIENDLY WELCOME"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        559.1329401947148,
+        746.16,
+        1024.0506058414464,
+        780.0
+      ],
+      "text": "AT THIS BANK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        667.8023232267037,
+        944.88,
+        911.6743677329624,
+        973.2
+      ],
+      "text": "FOR THE"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        437.1969179415855,
+        1143.8400000000001,
+        1151.644459527121,
+        1177.44
+      ],
+      "text": "STUDENTS AND ALUMNI"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        519.1379248956886,
+        1342.56,
+        1071.6544289290682,
+        1370.64
+      ],
+      "text": "OF RICE INSTITUTE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        717.1620250347705,
+        1543.2,
+        873.4352311543809,
+        1584.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        248.5375043115438,
+        1856.1599999999999,
+        1344.0107282336578,
+        1906.8
+      ],
+      "text": "SECOND NATIONAL BANK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        603.0299082058414,
+        1972.56,
+        991.6643983310154,
+        2000.64
+      ],
+      "text": "MAIN AT RUSK"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        585.8613162726008,
+        2054.88,
+        1016.441798052851,
+        2096.16
+      ],
+      "text": "_\"Growing with Houston\"_"
+    }
+  ],
+  "raw_text": "<x_0.4072><y_0.1484>THERE’S<x_0.542><y_0.1688><class_Caption>\n\n<x_0.2246><y_0.2211>A FRIENDLY WELCOME<x_0.7188><y_0.2422><class_Caption>\n\n<x_0.3545><y_0.3109>AT THIS BANK<x_0.5928><y_0.325><class_Caption>\n\n<x_0.4102><y_0.3937>FOR THE<x_0.5352><y_0.4055><class_Caption>\n\n<x_0.292><y_0.4766>STUDENTS AND ALUMNI<x_0.6582><y_0.4906><class_Caption>\n\n<x_0.334><y_0.5594>OF RICE INSTITUTE<x_0.6172><y_0.5711><class_Caption>\n\n<x_0.4355><y_0.643><x_0.5156><y_0.6602><class_Picture>\n\n<x_0.1953><y_0.7734>SECOND NATIONAL BANK<x_0.7568><y_0.7945><class_Caption>\n\n<x_0.377><y_0.8219>MAIN AT RUSK<x_0.5762><y_0.8336><class_Caption>\n\n<x_0.3682><y_0.8562>_\"Growing with Houston\"_<x_0.5889><y_0.8734><class_Caption>",
+  "elapsed_sec": 1.432409405708313,
+  "image_size": [
+    1686,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 397,
+  "render_size": [
+    1686,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

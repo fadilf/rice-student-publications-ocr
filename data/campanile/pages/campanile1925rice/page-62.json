@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        703.1982942430703,
+        129.36,
+        1200.305107604833,
+        181.92000000000002
+      ],
+      "text": "# DAPPANILE"
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        695.5925014925373,
+        273.84,
+        1198.3549043354656,
+        311.28000000000003
+      ],
+      "text": "SENIORS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.95835223880596,
+        388.08000000000004,
+        842.2477873489696,
+        976.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1063.2058177683014,
+        386.15999999999997,
+        1537.3002325515283,
+        978.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        364.2529660270078,
+        1020.0,
+        790.7624210376688,
+        1132.56
+      ],
+      "text": "**EDGAR BARTLETT GODLEY**<br> Cleveland, Ohio<br> Candidate for B.S. in E.E."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1074.5169967306326,
+        1012.56,
+        1457.3418985074627,
+        1111.92
+      ],
+      "text": "SARAH GAGNE Gray Houston, Texas<br> Candidate for **B.A. degree**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        373.80896204690833,
+        1323.84,
+        845.9531735607677,
+        1912.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1072.7618137882018,
+        1321.9199999999998,
+        1544.906025302061,
+        1914.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        371.85875877754086,
+        1955.52,
+        788.8122177683013,
+        2053.2000000000003
+      ],
+      "text": "VIRGIL MONROE GRIFFIN Stockton, California<br> Candidate for A.A. degree."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1078.4174032693675,
+        1951.92,
+        1428.868930774698,
+        2051.28
+      ],
+      "text": "ABE GROSSMAN Houston, Texas<br{Candidate for B.A. degree."
+    }
+  ],
+  "raw_text": "<x_0.4375><y_0.0539># DAPPANILE<x_0.6924><y_0.0758><class_Caption>\n\n<x_0.4336><y_0.1141>SENIORS<x_0.6914><y_0.1297><class_Title>\n\n<x_0.2656><y_0.1617><x_0.5088><y_0.407><class_Picture>\n\n<x_0.6221><y_0.1609><x_0.8652><y_0.4078><class_Picture>\n\n<x_0.2637><y_0.425>**EDGAR BARTLETT GODLEY**<br> Cleveland, Ohio<br> Candidate for B.S. in E.E.<x_0.4824><y_0.4719><class_Caption>\n\n<x_0.6279><y_0.4219>SARAH GAGNE Gray Houston, Texas<br> Candidate for **B.A. degree**<x_0.8242><y_0.4633><class_Caption>\n\n<x_0.2686><y_0.5516><x_0.5107><y_0.7969><class_Picture>\n\n<x_0.627><y_0.5508><x_0.8691><y_0.7977><class_Picture>\n\n<x_0.2676><y_0.8148>VIRGIL MONROE GRIFFIN Stockton, California<br> Candidate for A.A. degree.<x_0.4814><y_0.8555><class_Caption>\n\n<x_0.6299><y_0.8133>ABE GROSSMAN Houston, Texas<br{Candidate for B.A. degree.<x_0.8096><y_0.8547><class_Caption>",
+  "elapsed_sec": 3.429808884859085,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 62,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

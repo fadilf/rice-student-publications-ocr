@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        440.5281758241758,
+        541.92,
+        1156.7430329670328,
+        703.1999999999999
+      ],
+      "text": "Congratulations to the Students of Rice Institute"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        446.37960439560453,
+        931.92,
+        1154.7925567765567,
+        1020.0
+      ],
+      "text": "In any line of endeavor the world honors success."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        448.135032967033,
+        1055.52,
+        1158.693509157509,
+        1366.8
+      ],
+      "text": "You are now on the threshold of new experiences. A new life is just beginning to unfold itself to you as you pass from Dear Old Rice Institute into a broader field of activity."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        450.08550915750914,
+        1395.1200000000001,
+        1156.7430329670328,
+        1646.1599999999999
+      ],
+      "text": "May we counsel you to make every moment an investment in your future success, and at the same time extend to you our sincerest good wishes and congratulations."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        543.5133186813187,
+        1846.8,
+        1050.0519853479855,
+        1944.48
+      ],
+      "text": "THE LUMBERMANS NATIONAL BANK"
+    }
+  ],
+  "raw_text": "<x_0.3154><y_0.2258>Congratulations to the Students of Rice Institute<x_0.6826><y_0.293><class_Title>\n\n<x_0.3184><y_0.3883>In any line of endeavor the world honors success.<x_0.6816><y_0.425><class_Text>\n\n<x_0.3193><y_0.4398>You are now on the threshold of new experiences. A new life is just beginning to unfold itself to you as you pass from Dear Old Rice Institute into a broader field of activity.<x_0.6836><y_0.5695><class_Text>\n\n<x_0.3203><y_0.5813>May we counsel you to make every moment an investment in your future success, and at the same time extend to you our sincerest good wishes and congratulations.<x_0.6826><y_0.6859><class_Text>\n\n<x_0.3682><y_0.7695>THE LUMBERMANS NATIONAL BANK<x_0.6279><y_0.8102><class_Section-header>",
+  "elapsed_sec": 1.2127408385276794,
+  "image_size": [
+    1600,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 384,
+  "render_size": [
+    1600,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

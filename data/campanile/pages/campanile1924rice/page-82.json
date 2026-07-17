@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        222.95272416250887,
+        249.36,
+        676.3695965787598,
+        856.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        756.3613856022808,
+        253.2,
+        1411.903851746258,
+        453.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        931.7580156806843,
+        577.44,
+        1266.9431218816821,
+        603.84
+      ],
+      "text": "MARION LUCILE WOLF"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        983.0698218104062,
+        609.36,
+        1215.63131575196,
+        643.2
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        781.1393300071276,
+        663.84,
+        1368.0059187455452,
+        690.0
+      ],
+      "text": "Candidate for B.A. degree; Y.W.C.A.; E.B.L.S."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        964.1449351389879,
+        851.2800000000001,
+        1415.6107883107627,
+        1473.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        506.82602423378466,
+        1110.0,
+        714.4144718460442,
+        1134.48
+      ],
+      "text": "MAX ZUBER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        504.8750049893086,
+        1141.92,
+        739.1924162508909,
+        1173.84
+      ],
+      "text": "Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        304.8955324305061,
+        1190.6399999999999,
+        632.471663578047,
+        1222.56
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        228.61067997148965,
+        1603.2,
+        550.7239572344976,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1924><y_0.1039><x_0.4248><y_0.357><class_Picture>\n\n<x_0.4658><y_0.1055><x_0.8018><y_0.1891><class_Picture>\n\n<x_0.5557><y_0.2406>MARION LUCILE WOLF<x_0.7275><y_0.2516><class_Caption>\n\n<x_0.582><y_0.2539>Houston, Texas<x_0.7012><y_0.268><class_Caption>\n\n<x_0.4785><y_0.2766>Candidate for B.A. degree; Y.W.C.A.; E.B.L.S.<x_0.7793><y_0.2875><class_Caption>\n\n<x_0.5723><y_0.3547><x_0.8037><y_0.6141><class_Picture>\n\n<x_0.3379><y_0.4625>MAX ZUBER<x_0.4443><y_0.4727><class_Caption>\n\n<x_0.3369><y_0.4758>Houston, Texas<x_0.457><y_0.4891><class_Caption>\n\n<x_0.2344><y_0.4961>Candidate for B. A. degree.<x_0.4023><y_0.5094><class_Caption>\n\n<x_0.1953><y_0.668><x_0.3604><y_0.8484><class_Picture>",
+  "elapsed_sec": 1.470353752374649,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 82,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

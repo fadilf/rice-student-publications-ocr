@@ -1,0 +1,128 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        227.80314434782608,
+        538.08,
+        1268.260623768116,
+        579.36
+      ],
+      "text": "THE TEMPLE SOCIETY OF RICE INSTITUTE"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        635.557903768116,
+        701.2800000000001,
+        814.6578411594204,
+        727.4399999999999
+      ],
+      "text": "MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        256.4825460869565,
+        774.48,
+        643.1667246376811,
+        1226.16
+      ],
+      "text": "Dain, James Warren<br> Cunyus, George Grady<br> Dunley, C. E.<br> Tidwell, Wyatt Rodney<br> Payne, Britton Ford<br> Embree, E.<br> Cain, Arthur Benton<br> Davis, James Ludwell<br> Shult, Walter Rudolph<br> Hyndman, Olan Robert"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        809.0,
+        776.1600000000001,
+        1249.1410226086957,
+        1254.48
+      ],
+      "text": "Sanders, DeWitt Arthur Kennedy, Alson Rankin Barrett, Chester arthur South, Dudley Pritchett Hodges, Dan Littleton Reinhardt, John Casper, Jr. Spencer, Carey-Forbes Masterson, Rev. Harris Orr, Fred L. Williams, Robert Parks Etchison, Roy P."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        525.132452173913,
+        1413.84,
+        927.0342724637682,
+        1441.92
+      ],
+      "text": "ASSOCIATE MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        258.4335257971014,
+        1486.8000000000002,
+        715.548071884058,
+        1565.52
+      ],
+      "text": "Cook, Alfred Adolphus, E. A. Guffy, Fred Hudson, E. A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        810.9509797101449,
+        1488.7199999999998,
+        1285.2341472463768,
+        1567.44
+      ],
+      "text": "Dugan, Ernest Russell, E. A. Henry, Jake, E. A."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        496.45305043478254,
+        1582.56,
+        961.3715153623186,
+        1612.5600000000002
+      ],
+      "text": "Nicholas, Henry Oscar, E. A."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        527.083431884058,
+        1751.28,
+        930.936231884058,
+        1779.36
+      ],
+      "text": "HONORARY MEMBERS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        614.6824208695651,
+        1826.16,
+        841.3862631884058,
+        1856.1599999999999
+      ],
+      "text": "Perkins, G. D."
+    }
+  ],
+  "raw_text": "<x_0.2021><y_0.2242>THE TEMPLE SOCIETY OF RICE INSTITUTE<x_0.7354><y_0.2414><class_Title>\n\n<x_0.4111><y_0.2922>MEMBERS<x_0.5029><y_0.3031><class_Section-header>\n\n<x_0.2168><y_0.3227>Dain, James Warren<br> Cunyus, George Grady<br> Dunley, C. E.<br> Tidwell, Wyatt Rodney<br> Payne, Britton Ford<br> Embree, E.<br> Cain, Arthur Benton<br> Davis, James Ludwell<br> Shult, Walter Rudolph<br> Hyndman, Olan Robert<x_0.415><y_0.5109><class_Text>\n\n<x_0.5><y_0.3234>Sanders, DeWitt Arthur Kennedy, Alson Rankin Barrett, Chester arthur South, Dudley Pritchett Hodges, Dan Littleton Reinhardt, John Casper, Jr. Spencer, Carey-Forbes Masterson, Rev. Harris Orr, Fred L. Williams, Robert Parks Etchison, Roy P.<x_0.7256><y_0.5227><class_Text>\n\n<x_0.3545><y_0.5891>ASSOCIATE MEMBERS<x_0.5605><y_0.6008><class_Section-header>\n\n<x_0.2178><y_0.6195>Cook, Alfred Adolphus, E. A. Guffy, Fred Hudson, E. A.<x_0.4521><y_0.6523><class_Text>\n\n<x_0.501><y_0.6203>Dugan, Ernest Russell, E. A. Henry, Jake, E. A.<x_0.7441><y_0.6531><class_Text>\n\n<x_0.3398><y_0.6594>Nicholas, Henry Oscar, E. A.<x_0.5781><y_0.6719><class_Text>\n\n<x_0.3555><y_0.7297>HONORARY MEMBERS<x_0.5625><y_0.7414><class_Section-header>\n\n<x_0.4004><y_0.7609>Perkins, G. D.<x_0.5166><y_0.7734><class_Text>",
+  "elapsed_sec": 1.1078141629695892,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 167,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

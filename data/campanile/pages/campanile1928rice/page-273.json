@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        221.03211428571433,
+        1027.44,
+        863.0591999999999,
+        1421.28
+      ],
+      "text": "S <u>TRICT</u> adherence to the policies of \"Super Values Every Day\" and \"One Price to All\" has put Foley Bros. Dry Goods Co. in the forefront in Houston."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        222.98297142857143,
+        1466.16,
+        861.1083428571429,
+        1839.36
+      ],
+      "text": "Dry goods, apparel and home furnishings of the right sort priced on our Super Value plan are continually aiding in lowering the cost of living in South Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        283.84971428571424,
+        1938.7199999999998,
+        801.9973714285715,
+        2058.72
+      ],
+      "text": "_Nine floors and basement devoted to your service._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1030.6378285714284,
+        290.64,
+        1398.3744000000002,
+        1545.1200000000001
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1758><y_0.4281>S <u>TRICT</u> adherence to the policies of \"Super Values Every Day\" and \"One Price to All\" has put Foley Bros. Dry Goods Co. in the forefront in Houston.<x_0.5049><y_0.5922><class_Text>\n\n<x_0.1768><y_0.6109>Dry goods, apparel and home furnishings of the right sort priced on our Super Value plan are continually aiding in lowering the cost of living in South Texas.<x_0.5039><y_0.7664><class_Text>\n\n<x_0.208><y_0.8078>_Nine floors and basement devoted to your service._<x_0.4736><y_0.8578><class_Text>\n\n<x_0.5908><y_0.1211><x_0.7793><y_0.6438><class_Picture>",
+  "elapsed_sec": 2.058279514312744,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 273,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

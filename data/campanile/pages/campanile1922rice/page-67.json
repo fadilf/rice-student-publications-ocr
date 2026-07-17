@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        378.42179985433364,
+        581.28,
+        711.6800361252732,
+        658.08
+      ],
+      "text": "HALLY ROSALIE WEAR Brownwood, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        178.54485884923528,
+        680.6400000000001,
+        546.1234284049526,
+        710.64
+      ],
+      "text": "Candidate for B. A. degree."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        348.00150444282593,
+        958.08,
+        738.395295557174,
+        1036.8
+      ],
+      "text": "CHARLES GALLOWAY WEEB Dallas, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        151.82959941733432,
+        1055.52,
+        934.5672005826658,
+        1113.84
+      ],
+      "text": "Candidate for B. S. degree (C. E.); Engineering Society, '17-22; Y. M. C. A., '21-22; Chain Gang."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        353.85156125273124,
+        1346.1599999999999,
+        728.840202767662,
+        1425.12
+      ],
+      "text": "ROBERT PARKS WILLIAMS Leesburg, Florida"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        150.07458237436268,
+        1443.8400000000001,
+        936.5172195193009,
+        1576.8000000000002
+      ],
+      "text": "Candidate for B.A. degree; Idlers, President, '22; \"R\" Association; Football, '18-'19-'20-'21; Baseball, '18'19; Hall Committee, '19-'30; Junior Prom Committee, '20-'31; Class President, '20 and '22; Interclub Council, '21'22, Chairman, '22."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        361.4566351056082,
+        1805.52,
+        727.0851857246905,
+        1884.48
+      ],
+      "text": "KATE HOOPER WOODRUFF Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        153.7796183539694,
+        1903.2,
+        938.467238455936,
+        1983.84
+      ],
+      "text": "Candidate for B. a. degree; Y. W. C. A.., '18+'22; E. B. L. S., '20+'22; Architectural Society, '20'22, Vice President, '21+'22."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        982.1476626365622,
+        292.56,
+        1265.87541791697,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2812><y_0.2422>HALLY ROSALIE WEAR Brownwood, Texas<x_0.4521><y_0.2742><class_Section-header>\n\n<x_0.1787><y_0.2836>Candidate for B. A. degree.<x_0.3672><y_0.2961><class_Text>\n\n<x_0.2656><y_0.3992>CHARLES GALLOWAY WEEB Dallas, Texas<x_0.4658><y_0.432><class_Section-header>\n\n<x_0.165><y_0.4398>Candidate for B. S. degree (C. E.); Engineering Society, '17-22; Y. M. C. A., '21-22; Chain Gang.<x_0.5664><y_0.4641><class_Text>\n\n<x_0.2686><y_0.5609>ROBERT PARKS WILLIAMS Leesburg, Florida<x_0.4609><y_0.5938><class_Section-header>\n\n<x_0.1641><y_0.6016>Candidate for B.A. degree; Idlers, President, '22; \"R\" Association; Football, '18-'19-'20-'21; Baseball, '18'19; Hall Committee, '19-'30; Junior Prom Committee, '20-'31; Class President, '20 and '22; Interclub Council, '21'22, Chairman, '22.<x_0.5674><y_0.657><class_Text>\n\n<x_0.2725><y_0.7523>KATE HOOPER WOODRUFF Houston, Texas<x_0.46><y_0.7852><class_Section-header>\n\n<x_0.166><y_0.793>Candidate for B. a. degree; Y. W. C. A.., '18+'22; E. B. L. S., '20+'22; Architectural Society, '20'22, Vice President, '21+'22.<x_0.5684><y_0.8266><class_Text>\n\n<x_0.5908><y_0.1219><x_0.7363><y_0.8891><class_Picture>",
+  "elapsed_sec": 1.1841646432876587,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 67,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

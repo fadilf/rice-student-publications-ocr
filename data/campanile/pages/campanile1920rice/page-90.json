@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        266.9073725947522,
+        346.79999999999995,
+        885.9095510204082,
+        2096.16
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1099.264429154519,
+        463.2,
+        1348.6985142857145,
+        502.56
+      ],
+      "text": "ARTHUR BENTON CAIN<br> Yoakum, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        943.0512139941691,
+        541.92,
+        1215.3029597667637,
+        581.28
+      ],
+      "text": "PAUL DONNER BUSHONG<br> Port Arthur, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1099.264429154519,
+        757.4399999999999,
+        1321.9803988338192,
+        796.8000000000001
+      ],
+      "text": "HARRISON CARROLL<br> Waco, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        941.1009865889213,
+        836.16,
+        1167.717411078717,
+        875.52
+      ],
+      "text": "DEA BAILEY CALVIN<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1097.314201749271,
+        1051.92,
+        1310.6690798833818,
+        1091.28
+      ],
+      "text": "E. FINLEY CARTER<br> Elgin, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        943.0512139941691,
+        1132.56,
+        1205.9418682215742,
+        1170.0
+      ],
+      "text": "ROBERT BAKER CARSON<br> Houston, TXas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1146.8499778425655,
+        1348.08,
+        1371.516174927114,
+        1387.4399999999998
+      ],
+      "text": "HARVEY H. CONGER<br> China Springs, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        945.001441399417,
+        1426.8000000000002,
+        1209.647300291545,
+        1466.16
+      ],
+      "text": "LENA WILMA CHRISMAN<br> Onalaska, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1099.264429154519,
+        1798.08,
+        1346.7482868804666,
+        1837.4399999999998
+      ],
+      "text": "EVA ELLA COOPERMAN<br> Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2246><y_0.1445><x_0.542><y_0.8734><class_Picture>\n\n<x_0.6514><y_0.193>ARTHUR BENTON CAIN<br> Yoakum, Texas<x_0.7793><y_0.2094><class_Text>\n\n<x_0.5713><y_0.2258>PAUL DONNER BUSHONG<br> Port Arthur, Texas<x_0.7109><y_0.2422><class_Text>\n\n<x_0.6514><y_0.3156>HARRISON CARROLL<br> Waco, Texas<x_0.7656><y_0.332><class_Text>\n\n<x_0.5703><y_0.3484>DEA BAILEY CALVIN<br> Houston, Texas<x_0.6865><y_0.3648><class_Text>\n\n<x_0.6504><y_0.4383>E. FINLEY CARTER<br> Elgin, Texas<x_0.7598><y_0.4547><class_Text>\n\n<x_0.5713><y_0.4719>ROBERT BAKER CARSON<br> Houston, TXas<x_0.7061><y_0.4875><class_Text>\n\n<x_0.6758><y_0.5617>HARVEY H. CONGER<br> China Springs, Texas<x_0.791><y_0.5781><class_Text>\n\n<x_0.5723><y_0.5945>LENA WILMA CHRISMAN<br> Onalaska, Texas<x_0.708><y_0.6109><class_Text>\n\n<x_0.6514><y_0.7492>EVA ELLA COOPERMAN<br> Houston, Texas<x_0.7783><y_0.7656><class_Text>",
+  "elapsed_sec": 1.07179594039917,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 90,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

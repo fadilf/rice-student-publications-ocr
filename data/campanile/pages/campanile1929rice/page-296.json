@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        378.1210354906054,
+        264.48,
+        808.7455922059846,
+        1055.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        538.3125901183021,
+        1093.2,
+        643.0907446068198,
+        1115.52
+      ],
+      "text": "SHPACK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        380.0722115518441,
+        1329.36,
+        1111.7632345163536,
+        1848.72
+      ],
+      "text": "ZUBER-the dependability of this hard-working guard was such as to inspire the confidence of team mates and spectators alike. Zuber’s one year of varsity experience made him a veteran on Rice’s sophomore team, and as such his defensive play was invaluable, not only from the standpoint of individual performance but also for his influence over the tactics of his less seasoned fellows. His absence in the latter half of the first game with T.C.U. was one of the important factors which enabled the Horned Frogs to stage a surprising come-back for a victory: for with his departure from the floor Rice’s defense crumbled."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        865.9150508002784,
+        374.88,
+        1580.4357244258877,
+        926.1600000000001
+      ],
+      "text": "SHIPACK--Playing his first year of varsity basketball, this quiet, heady forward’s services were lost to the squad during the first part of the sea- son because of an attack of pneumonia. The magnitude of the loss was amply demonstrated by his performance when he returned to the line-up in February. Against the bewildering attack of the phenomenal Arkansas team, Shpack was the only member of the Owl five who refused to be daunted. Not until the latter part of the season did he fully recover his strength; in the second game with Baylor he played a truly great offensive part. In spite of his sickness he placed third on the squad in scoring, with a total of 57 points."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1170.8838691718859,
+        1230.0,
+        1569.1189032707025,
+        1995.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1323.2707195546275,
+        2032.56,
+        1414.7808768267223,
+        2054.88
+      ],
+      "text": "ZUBER"
+    }
+  ],
+  "raw_text": "<x_0.2617><y_0.1102><x_0.4824><y_0.4398><class_Picture>\n\n<x_0.3438><y_0.4555>SHPACK<x_0.3975><y_0.4648><class_Caption>\n\n<x_0.2627><y_0.5539>ZUBER-the dependability of this hard-working guard was such as to inspire the confidence of team mates and spectators alike. Zuber’s one year of varsity experience made him a veteran on Rice’s sophomore team, and as such his defensive play was invaluable, not only from the standpoint of individual performance but also for his influence over the tactics of his less seasoned fellows. His absence in the latter half of the first game with T.C.U. was one of the important factors which enabled the Horned Frogs to stage a surprising come-back for a victory: for with his departure from the floor Rice’s defense crumbled.<x_0.6377><y_0.7703><class_Text>\n\n<x_0.5117><y_0.1562>SHIPACK--Playing his first year of varsity basketball, this quiet, heady forward’s services were lost to the squad during the first part of the sea- son because of an attack of pneumonia. The magnitude of the loss was amply demonstrated by his performance when he returned to the line-up in February. Against the bewildering attack of the phenomenal Arkansas team, Shpack was the only member of the Owl five who refused to be daunted. Not until the latter part of the season did he fully recover his strength; in the second game with Baylor he played a truly great offensive part. In spite of his sickness he placed third on the squad in scoring, with a total of 57 points.<x_0.8779><y_0.3859><class_Text>\n\n<x_0.668><y_0.5125><x_0.8721><y_0.8313><class_Picture>\n\n<x_0.7461><y_0.8469>ZUBER<x_0.793><y_0.8562><class_Caption>",
+  "elapsed_sec": 2.041997402906418,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 296,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

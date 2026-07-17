@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        713.0299973439575,
+        371.28000000000003,
+        1181.4614661354583,
+        408.72
+      ],
+      "text": "A Fine Place to Dine"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        482.51959096945546,
+        566.16,
+        1396.7605258964143,
+        1096.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        636.7782470119522,
+        1267.44,
+        1284.4305816733067,
+        1364.8799999999999
+      ],
+      "text": "BLUEBELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        476.86409030544485,
+        1485.1200000000001,
+        1406.3163718459493,
+        1696.8
+      ],
+      "text": "DINING ROOM -CAR SERVICE -BRIDGE<br> LUNCHEONS -CLUB LUNCHES -PICNICS<br> BANQUETS -CATERING -ETC."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        535.9543213811421,
+        1961.2800000000002,
+        1341.5706401062419,
+        2011.92
+      ],
+      "text": "MARTEL-MARKS CO."
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        347.3726268260292,
+        2047.4399999999998,
+        1526.25198937583,
+        2083.2
+      ],
+      "text": "4503 MAIN STREET HADLEY 7187"
+    }
+  ],
+  "raw_text": "<x_0.4131><y_0.1547>A Fine Place to Dine<x_0.6533><y_0.1703><class_Caption>\n\n<x_0.2949><y_0.2359><x_0.7637><y_0.457><class_Picture>\n\n<x_0.374><y_0.5281>BLUEBELL<x_0.7061><y_0.5687><class_Title>\n\n<x_0.292><y_0.6188>DINING ROOM -CAR SERVICE -BRIDGE<br> LUNCHEONS -CLUB LUNCHES -PICNICS<br> BANQUETS -CATERING -ETC.<x_0.7686><y_0.707><class_Text>\n\n<x_0.3223><y_0.8172>MARTEL-MARKS CO.<x_0.7354><y_0.8383><class_Caption>\n\n<x_0.2256><y_0.8531>4503 MAIN STREET HADLEY 7187<x_0.8301><y_0.868><class_Page-footer>",
+  "elapsed_sec": 3.375766485929489,
+  "image_size": [
+    1765,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 320,
+  "render_size": [
+    1765,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

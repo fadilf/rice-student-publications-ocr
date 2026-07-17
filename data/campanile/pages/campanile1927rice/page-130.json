@@ -1,0 +1,58 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        614.5615674134419,
+        483.84000000000003,
+        1256.6144423625256,
+        616.8000000000001
+      ],
+      "text": "\"The thing that one says well goes\nforth with a voice everlasting\" --TABLET TO LETTERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        431.56381697216557,
+        720.0,
+        1340.3095755600814,
+        1698.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        437.2215299389002,
+        1764.48,
+        1424.1998023082147,
+        1904.8799999999999
+      ],
+      "text": "\"Rather\" said Democritus, \"would I discover the cause\nof one fact than to become king of the Persians\" --CORNERSTONE."
+    }
+  ],
+  "raw_text": "<x_0.3721><y_0.2016>\"The thing that one says well goes\nforth with a voice everlasting\" --TABLET TO LETTERS<x_0.7012><y_0.257><class_Caption>\n\n<x_0.2783><y_0.3><x_0.7441><y_0.7078><class_Picture>\n\n<x_0.2812><y_0.7352>\"Rather\" said Democritus, \"would I discover the cause\nof one fact than to become king of the Persians\" --CORNERSTONE.<x_0.7871><y_0.7937><class_Caption>",
+  "elapsed_sec": 1.4109829366207123,
+  "image_size": [
+    1727,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 130,
+  "render_size": [
+    1727,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

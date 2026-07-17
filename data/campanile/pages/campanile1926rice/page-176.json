@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        306.94597752808994,
+        76.8,
+        1440.0657078651684,
+        148.07999999999998
+      ],
+      "text": "The 1925 Composite"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        291.73369887640456,
+        181.92000000000002,
+        1459.178570786517,
+        843.84
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        643.9564584269663,
+        873.8399999999999,
+        1101.104934831461,
+        907.4399999999999
+      ],
+      "text": "ARCH I-ARTS BALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        289.78340674157306,
+        918.7199999999999,
+        859.2687101123596,
+        1329.36
+      ],
+      "text": "The Architectural Society’s ball, held in the Field House on the night of February twenty- second, was an affair of “more than Oriental- splendor.” The Arabian Night’s Entertainment, with its endless possibili- ties of design and costume, was the inspiration for the ball."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        897.299406741573,
+        920.64,
+        1466.7847101123598,
+        1331.28
+      ],
+      "text": "Beautiful hours—of doubtful au- thenticity, but none the less beauti- ful—danced democratically and im- partially with camel drivers, genii, slaves, and Pashas. Harems were de- cidedly au fait and were evident. At twelve o'clock, Mr. Edward Arrants, president of the Architectural Society, with Miss Matilda Hood, led the grand march, which"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        293.683991011236,
+        1361.2800000000002,
+        1457.2282786516853,
+        1998.72
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2295><y_0.032>The 1925 Composite<x_0.8105><y_0.0617><class_Title>\n\n<x_0.2217><y_0.0758><x_0.8203><y_0.3516><class_Picture>\n\n<x_0.4023><y_0.3641>ARCH I-ARTS BALL<x_0.6367><y_0.3781><class_Section-header>\n\n<x_0.2207><y_0.3828>The Architectural Society’s ball, held in the Field House on the night of February twenty- second, was an affair of “more than Oriental- splendor.” The Arabian Night’s Entertainment, with its endless possibili- ties of design and costume, was the inspiration for the ball.<x_0.5127><y_0.5539><class_Text>\n\n<x_0.5322><y_0.3836>Beautiful hours—of doubtful au- thenticity, but none the less beauti- ful—danced democratically and im- partially with camel drivers, genii, slaves, and Pashas. Harems were de- cidedly au fait and were evident. At twelve o'clock, Mr. Edward Arrants, president of the Architectural Society, with Miss Matilda Hood, led the grand march, which<x_0.8242><y_0.5547><class_Text>\n\n<x_0.2227><y_0.5672><x_0.8193><y_0.8328><class_Picture>",
+  "elapsed_sec": 2.156390428543091,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 176,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

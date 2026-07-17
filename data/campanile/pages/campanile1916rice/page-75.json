@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        58.49823955586396,
+        148.07999999999998,
+        1496.5126051353227,
+        397.44
+      ],
+      "text": "SOCIETIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        -0.5982412213740507,
+        517.44,
+        1612.7551877862595,
+        2341.92
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.0967><y_0.0617>SOCIETIES<x_0.834><y_0.1656><class_Title>\n\n<x_0.0664><y_0.2156><x_0.8936><y_0.9758><class_Picture>",
+  "elapsed_sec": 3.588309943675995,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 75,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

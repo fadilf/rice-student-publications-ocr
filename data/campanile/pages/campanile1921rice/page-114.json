@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        264.79311082802553,
+        361.91999999999996,
+        1022.8224815286624,
+        2120.6400000000003
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1117.9905630573248,
+        579.36,
+        1382.8230522292993,
+        618.7199999999999
+      ],
+      "text": "COE, RICHARD OREN<br> Goose Creek, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1053.2450649681527,
+        736.8,
+        1283.754639490446,
+        778.0799999999999
+      ],
+      "text": "COHEN, IKE<br> Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1144.7078318471338,
+        834.48,
+        1447.5685503184714,
+        875.52
+      ],
+      "text": "COOK. JOHN SCURLOOK<br> Texarkana, Arkansas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1060.8507108280253,
+        961.92,
+        1445.618384713376,
+        1003.1999999999999
+      ],
+      "text": "CREEKMORE, PAUL CASWELL<br> Houston,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1055.1952305732484,
+        1119.36,
+        1451.2738649681528,
+        1160.6399999999999
+      ],
+      "text": "CROSSLAND, CULLINAN ALICE<br> Houston,TEXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1119.9407286624203,
+        1218.72,
+        1449.518715923567,
+        1260.0
+      ],
+      "text": "CUNYUS, OMA CHRISTINE Longview, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1079.962333757962,
+        1351.92,
+        1426.5067617834393,
+        1391.28
+      ],
+      "text": "DARNELL BEVERLY SMITH Franklin, Louisiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1057.1453961783438,
+        1509.3600000000001,
+        1308.5217426751592,
+        1550.64
+      ],
+      "text": "DAVIDSON, GLADYS<br> Houston,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1135.1520203821656,
+        1608.72,
+        1453.2240305732485,
+        1648.08
+      ],
+      "text": "DAVIS, MARIE LONGINO<br> Houston,EXAS"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1059.0955617834395,
+        1865.52,
+        1360.0061146496816,
+        1904.8799999999999
+      ],
+      "text": "DAVIS, MYRA WELDON<br> Eagle Lake,Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1163.8194547770702,
+        1963.1999999999998,
+        1447.5685503184714,
+        2004.48
+      ],
+      "text": "DEL BARTO, MARIE A Orange,Texas"
+    }
+  ],
+  "raw_text": "<x_0.2109><y_0.1508><x_0.5996><y_0.8836><class_Picture>\n\n<x_0.6484><y_0.2414>COE, RICHARD OREN<br> Goose Creek, Texas<x_0.7842><y_0.2578><class_Text>\n\n<x_0.6152><y_0.307>COHEN, IKE<br> Houston, Texas<x_0.7334><y_0.3242><class_Text>\n\n<x_0.6621><y_0.3477>COOK. JOHN SCURLOOK<br> Texarkana, Arkansas<x_0.8174><y_0.3648><class_Text>\n\n<x_0.6191><y_0.4008>CREEKMORE, PAUL CASWELL<br> Houston,Texas<x_0.8164><y_0.418><class_Text>\n\n<x_0.6162><y_0.4664>CROSSLAND, CULLINAN ALICE<br> Houston,TEXAS<x_0.8193><y_0.4836><class_Text>\n\n<x_0.6494><y_0.5078>CUNYUS, OMA CHRISTINE Longview, Texas<x_0.8184><y_0.525><class_Text>\n\n<x_0.6289><y_0.5633>DARNELL BEVERLY SMITH Franklin, Louisiana<x_0.8066><y_0.5797><class_Text>\n\n<x_0.6172><y_0.6289>DAVIDSON, GLADYS<br> Houston,Texas<x_0.7461><y_0.6461><class_Text>\n\n<x_0.6572><y_0.6703>DAVIS, MARIE LONGINO<br> Houston,EXAS<x_0.8203><y_0.6867><class_Text>\n\n<x_0.6182><y_0.7773>DAVIS, MYRA WELDON<br> Eagle Lake,Texas<x_0.7725><y_0.7937><class_Text>\n\n<x_0.6719><y_0.818>DEL BARTO, MARIE A Orange,Texas<x_0.8174><y_0.8352><class_Text>",
+  "elapsed_sec": 1.1039117872714996,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 114,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

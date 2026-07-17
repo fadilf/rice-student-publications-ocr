@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        272.0028615811373,
+        133.2,
+        1495.2943079056863,
+        918.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.0515273231623,
+        995.52,
+        1497.2456421636612,
+        1303.2
+      ],
+      "text": "<tbc>TOMFOHRDE: After having been kept off the first squad in 1914 by injuries, “Tommy” reported for practice this season resolved to show that he at least could come back. His return was signalized by the same old fighting spirit. Playing the position of right guard, it usually happened that his hundred and sixty pounds was greatly outweighed. Even then, if his opponents made a gain through him, he took the loss as seriously as the average player takes the loss of a touchdown."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        868.3306108183081,
+        1385.52,
+        900.7227595006934,
+        1415.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        273.75906241331484,
+        1496.1599999999999,
+        1499.1969764216367,
+        1756.8
+      ],
+      "text": "CLARK: \"Jeff\" made good his threat this year and won a regular berth at end. He won his letter in 1913 but this season he developed wonderfully and gave opposing half-backs a world of trouble. He was great at receiving forward passes, and at turning plays in and getting the runner. In the A. & M. game he put up a remarkable fight and was very effective in breaking up end runs."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        870.281945076283,
+        1818.72,
+        902.6740937586685,
+        1850.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        275.71039667128986,
+        1936.8000000000002,
+        1500.9531772538141,
+        2238.72
+      ],
+      "text": "COAN: Coan was one of the big men on the team, weighing close to a hundred and seventy pounds. He was handicapped this year by being switched from tackle to end to fill the hole caused by the dropping out of the 1914 ends. On defense he backed up the line, where he got probably more tackles than any other man on the team. This was characteristic of “Pop,” however; he was a “bear for work” and the harder he had to work, the better he liked it."
+    }
+  ],
+  "raw_text": "<x_0.2061><y_0.0555><x_0.833><y_0.3828><class_Picture>\n\n<x_0.2051><y_0.4148><tbc>TOMFOHRDE: After having been kept off the first squad in 1914 by injuries, “Tommy” reported for practice this season resolved to show that he at least could come back. His return was signalized by the same old fighting spirit. Playing the position of right guard, it usually happened that his hundred and sixty pounds was greatly outweighed. Even then, if his opponents made a gain through him, he took the loss as seriously as the average player takes the loss of a touchdown.<x_0.834><y_0.543><class_Text>\n\n<x_0.5117><y_0.5773><x_0.5283><y_0.5898><class_Picture>\n\n<x_0.207><y_0.6234>CLARK: \"Jeff\" made good his threat this year and won a regular berth at end. He won his letter in 1913 but this season he developed wonderfully and gave opposing half-backs a world of trouble. He was great at receiving forward passes, and at turning plays in and getting the runner. In the A. & M. game he put up a remarkable fight and was very effective in breaking up end runs.<x_0.835><y_0.732><class_Text>\n\n<x_0.5127><y_0.7578><x_0.5293><y_0.7711><class_Picture>\n\n<x_0.208><y_0.807>COAN: Coan was one of the big men on the team, weighing close to a hundred and seventy pounds. He was handicapped this year by being switched from tackle to end to fill the hole caused by the dropping out of the 1914 ends. On defense he backed up the line, where he got probably more tackles than any other man on the team. This was characteristic of “Pop,” however; he was a “bear for work” and the harder he had to work, the better he liked it.<x_0.8359><y_0.9328><class_Text>",
+  "elapsed_sec": 1.434344619512558,
+  "image_size": [
+    1691,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 125,
+  "render_size": [
+    1691,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

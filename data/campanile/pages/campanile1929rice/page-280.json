@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        416.16896868476,
+        286.8,
+        1589.996487125957,
+        918.7199999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        412.4617341684064,
+        952.56,
+        1591.9476631871955,
+        1301.28
+      ],
+      "text": "Football at Rice was given new impetus in the spring of '27 by the announce- ment that the services of Claude Rothgeb had been secured as Assistant Coach to John W. Heisman, and after the '27 season, with the appointment of Rothgeb as head coach, hopes for the '28 season soared. Though the '28season proved to be one of the worst in the history of the school as far as percentage of wins was con- cerned, the team displayed more fight and determination in some of the games than any Rice team has shown in many years, and the Texas and T.C.U. games will long he remembered as two of the best games ever played in this part of the country."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        414.41291022964504,
+        1306.8,
+        1588.0453110647184,
+        1531.9199999999998
+      ],
+      "text": "A long and successful coaching career made Coach Rothgeb’s knowledge of the game highly respected by the other teams of the conference, and his qualities as a gentleman held him high in the esteem of the entire Owl squad. There was much regret among the students as a whole and athletes in particular when Coach Rothgeb resigned because of inability to reach an agreement about personal mat- ters, with the school authorities."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        410.51055810716764,
+        1571.28,
+        1586.2892526096034,
+        2098.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        816.3551788448156,
+        2133.84,
+        1193.7126290883784,
+        2167.44
+      ],
+      "text": "_Sam Houston back fumbles_"
+    }
+  ],
+  "raw_text": "<x_0.2812><y_0.1195><x_0.8828><y_0.3828><class_Picture>\n\n<x_0.2793><y_0.3969>Football at Rice was given new impetus in the spring of '27 by the announce- ment that the services of Claude Rothgeb had been secured as Assistant Coach to John W. Heisman, and after the '27 season, with the appointment of Rothgeb as head coach, hopes for the '28 season soared. Though the '28season proved to be one of the worst in the history of the school as far as percentage of wins was con- cerned, the team displayed more fight and determination in some of the games than any Rice team has shown in many years, and the Texas and T.C.U. games will long he remembered as two of the best games ever played in this part of the country.<x_0.8838><y_0.5422><class_Text>\n\n<x_0.2803><y_0.5445>A long and successful coaching career made Coach Rothgeb’s knowledge of the game highly respected by the other teams of the conference, and his qualities as a gentleman held him high in the esteem of the entire Owl squad. There was much regret among the students as a whole and athletes in particular when Coach Rothgeb resigned because of inability to reach an agreement about personal mat- ters, with the school authorities.<x_0.8818><y_0.6383><class_Text>\n\n<x_0.2783><y_0.6547><x_0.8809><y_0.8742><class_Picture>\n\n<x_0.4863><y_0.8891>_Sam Houston back fumbles_<x_0.6797><y_0.9031><class_Caption>",
+  "elapsed_sec": 1.539575457572937,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 280,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

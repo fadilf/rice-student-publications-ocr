@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        455.5224790334044,
+        120.0,
+        948.9239061833689,
+        166.8
+      ],
+      "text": "COPPANLE"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        89.85936602700781,
+        354.48,
+        1278.313238379531,
+        1304.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        295.6058109452736,
+        1364.8799999999999,
+        1068.861407249467,
+        1391.28
+      ],
+      "text": "Paul Nash.....Chairman"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        537.4310163468372,
+        1445.52,
+        764.2396565742715,
+        1470.0
+      ],
+      "text": "Gordon Beall"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        537.4310163468372,
+        1503.8400000000001,
+        769.8952460554373,
+        1530.0
+      ],
+      "text": "C. L. Hairston"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        537.4310163468372,
+        1563.84,
+        762.2894533049041,
+        1588.08
+      ],
+      "text": "Robert Hoppe"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        537.4310163468372,
+        1621.9199999999998,
+        756.4388434968016,
+        1648.08
+      ],
+      "text": "Harvey Smith"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        537.4310163468372,
+        1681.9199999999998,
+        811.8246163468373,
+        1706.1599999999999
+      ],
+      "text": "Charles Tadlock"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        539.3812196162046,
+        1740.0,
+        701.2480909737029,
+        1766.16
+      ],
+      "text": "Roy Webb"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        537.4310163468372,
+        1800.0,
+        825.0859985785359,
+        1824.48
+      ],
+      "text": "W. D. WITHINGTON"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1365.8773651741294,
+        121.92,
+        1550.7566351101634,
+        2246.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3105><y_0.05>COPPANLE<x_0.5635><y_0.0695><class_Title>\n\n<x_0.123><y_0.1477><x_0.7324><y_0.5437><class_Picture>\n\n<x_0.2285><y_0.5687>Paul Nash.....Chairman<x_0.625><y_0.5797><class_Text>\n\n<x_0.3525><y_0.6023>Gordon Beall<x_0.4688><y_0.6125><class_Text>\n\n<x_0.3525><y_0.6266>C. L. Hairston<x_0.4717><y_0.6375><class_Text>\n\n<x_0.3525><y_0.6516>Robert Hoppe<x_0.4678><y_0.6617><class_Text>\n\n<x_0.3525><y_0.6758>Harvey Smith<x_0.4648><y_0.6867><class_Text>\n\n<x_0.3525><y_0.7008>Charles Tadlock<x_0.4932><y_0.7109><class_Text>\n\n<x_0.3535><y_0.725>Roy Webb<x_0.4365><y_0.7359><class_Text>\n\n<x_0.3525><y_0.75>W. D. WITHINGTON<x_0.5><y_0.7602><class_Text>\n\n<x_0.7773><y_0.0508><x_0.8721><y_0.9359><class_Picture>",
+  "elapsed_sec": 3.096618503332138,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 169,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

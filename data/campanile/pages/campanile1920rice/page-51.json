@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        145.01815976676383,
+        358.08,
+        1421.0519510204083,
+        935.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        143.06793236151606,
+        1042.56,
+        556.3211195335277,
+        1061.28
+      ],
+      "text": "# MILDRED MAURINE HILSWICK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.2517131195336,
+        1081.9199999999998,
+        440.28258892128275,
+        1102.56
+      ],
+      "text": "Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        150.67381924198253,
+        1121.28,
+        545.0098005830904,
+        1183.2
+      ],
+      "text": "Candidate for B.A. degree; Y.W.C. A. '16-'17, '19-'20; Y.W. Gym Class '19-’20."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        609.7573504373178,
+        1220.64,
+        954.3625329446063,
+        1237.4399999999998
+      ],
+      "text": "**THOMAS OWN HEYWOOD**"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        672.5546728862975,
+        1260.0,
+        891.565210495627,
+        1280.6399999999999
+      ],
+      "text": "Mt. Vernon, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        584.9894623906705,
+        1301.28,
+        979.1304209912537,
+        1380.0
+      ],
+      "text": "Candidate for B.Sc. in Chemical Engineering; Baseball Team '16- '17-'18-'20; Captain of Baseball Team 1918."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        1055.3843125364433,
+        1396.8,
+        1371.516174927114,
+        1415.52
+      ],
+      "text": "## OLIVE GRACE HUBBELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1125.7875218658892,
+        1438.08,
+        1303.0631930029156,
+        1456.8
+      ],
+      "text": "Bellaire, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1017.354878134111,
+        1477.44,
+        1411.4958367346937,
+        1558.08
+      ],
+      "text": "Candidate for B. A. degree; Y. W.C. A. ’16-'20; P./ S. ’19-'21; Women's Council ’19-'30; Hiking Club ’17-'19."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        158.27970612244897,
+        1897.4399999999998,
+        1440.164179591837,
+        2250.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1621><y_0.1492><x_0.8164><y_0.3898><class_Picture>\n\n<x_0.1611><y_0.4344># MILDRED MAURINE HILSWICK<x_0.373><y_0.4422><class_Section-header>\n\n<x_0.2217><y_0.4508>Houston, Texas.<x_0.3135><y_0.4594><class_Text>\n\n<x_0.165><y_0.4672>Candidate for B.A. degree; Y.W.C. A. '16-'17, '19-'20; Y.W. Gym Class '19-’20.<x_0.3672><y_0.493><class_Text>\n\n<x_0.4004><y_0.5086>**THOMAS OWN HEYWOOD**<x_0.5771><y_0.5156><class_Section-header>\n\n<x_0.4326><y_0.525>Mt. Vernon, Texas.<x_0.5449><y_0.5336><class_Text>\n\n<x_0.3877><y_0.5422>Candidate for B.Sc. in Chemical Engineering; Baseball Team '16- '17-'18-'20; Captain of Baseball Team 1918.<x_0.5898><y_0.575><class_Text>\n\n<x_0.6289><y_0.582>## OLIVE GRACE HUBBELL<x_0.791><y_0.5898><class_Section-header>\n\n<x_0.665><y_0.5992>Bellaire, Texas.<x_0.7559><y_0.607><class_Text>\n\n<x_0.6094><y_0.6156>Candidate for B. A. degree; Y. W.C. A. ’16-'20; P./ S. ’19-'21; Women's Council ’19-'30; Hiking Club ’17-'19.<x_0.8115><y_0.6492><class_Text>\n\n<x_0.1689><y_0.7906><x_0.8262><y_0.9375><class_Picture>",
+  "elapsed_sec": 1.2494435906410217,
+  "image_size": [
+    1608,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 51,
+  "render_size": [
+    1608,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

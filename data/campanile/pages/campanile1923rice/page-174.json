@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        552.5836800000001,
+        410.64,
+        1242.1129244444444,
+        466.8
+      ],
+      "text": "The '22 Senior American"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        304.86030222222223,
+        532.56,
+        1489.8363022222222,
+        804.48
+      ],
+      "text": "The Senior American of '22 opened the Commencement festivities on Saturday morning, June 10, at the Autry House. Despite the sultry weather, the merry group of graduates and their friends enjoyed dancing throughout the morning hours, interspersed with welcomed intermissions, during which bountiful refreshments were attractively served in buffet style. The dance ended at noon, sending the guests away happy in the thought of another American to add to their store of college memories."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        590.6199466666667,
+        924.48,
+        1217.3405866666667,
+        995.52
+      ],
+      "text": "The Final Ball of 1922"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.81088,
+        1046.16,
+        1491.5918222222222,
+        1276.8000000000002
+      ],
+      "text": "The Final Ball of '22, given in the Ball Room of the Rice Hotel on the evening of June 12, marked the culmination of the brilliant social events of the year. The ball room was converted into an effective garden pavilion which looked out on the one side to the balcony amid the stars and moonlight of the June evening, and on the other to distant moonlight scenes, made possible by many artistically painted panels arranged behind draped portiers."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        308.76145777777776,
+        1290.0,
+        1493.5423999999998,
+        1402.5600000000002
+      ],
+      "text": "Garden benches were attractively placed among palms and ever-greens, forming inviting nooks to spend intermissions between dances, which were listed on programs in blue and gray, portraying a moonlit garden scene."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        310.71203555555553,
+        1413.84,
+        1495.4929777777777,
+        1606.8
+      ],
+      "text": "The Grand March, which was led by R. P. Williams, president of the Senior Class, and Miss Allie May Autry, invited the guests to the dining room where a buffet supper was served. Dancing was resumed after this and continued until the wee sma' hours, when the final strains of the music ended one of the most fascinating Final Balls in the history of Rice."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        674.4947911111111,
+        1680.0,
+        1114.5451377777779,
+        1978.0800000000002
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.3506><y_0.1711>The '22 Senior American<x_0.7041><y_0.1945><class_Section-header>\n\n<x_0.2236><y_0.2219>The Senior American of '22 opened the Commencement festivities on Saturday morning, June 10, at the Autry House. Despite the sultry weather, the merry group of graduates and their friends enjoyed dancing throughout the morning hours, interspersed with welcomed intermissions, during which bountiful refreshments were attractively served in buffet style. The dance ended at noon, sending the guests away happy in the thought of another American to add to their store of college memories.<x_0.8311><y_0.3352><class_Text>\n\n<x_0.3701><y_0.3852>The Final Ball of 1922<x_0.6914><y_0.4148><class_Section-header>\n\n<x_0.2246><y_0.4359>The Final Ball of '22, given in the Ball Room of the Rice Hotel on the evening of June 12, marked the culmination of the brilliant social events of the year. The ball room was converted into an effective garden pavilion which looked out on the one side to the balcony amid the stars and moonlight of the June evening, and on the other to distant moonlight scenes, made possible by many artistically painted panels arranged behind draped portiers.<x_0.832><y_0.532><class_Text>\n\n<x_0.2256><y_0.5375>Garden benches were attractively placed among palms and ever-greens, forming inviting nooks to spend intermissions between dances, which were listed on programs in blue and gray, portraying a moonlit garden scene.<x_0.833><y_0.5844><class_Text>\n\n<x_0.2266><y_0.5891>The Grand March, which was led by R. P. Williams, president of the Senior Class, and Miss Allie May Autry, invited the guests to the dining room where a buffet supper was served. Dancing was resumed after this and continued until the wee sma' hours, when the final strains of the music ended one of the most fascinating Final Balls in the history of Rice.<x_0.834><y_0.6695><class_Text>\n\n<x_0.4131><y_0.7><x_0.6387><y_0.8242><class_Picture>",
+  "elapsed_sec": 1.94316366314888,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 174,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

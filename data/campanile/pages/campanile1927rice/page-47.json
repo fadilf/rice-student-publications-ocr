@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        246.29036474576276,
+        291.3666,
+        598.2754386440678,
+        440.804
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        719.3441301694915,
+        316.071,
+        950.063652881356,
+        429.42060000000004
+      ],
+      "text": "Graduate Students"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1069.1637477966103,
+        298.8748,
+        1417.2116284745762,
+        446.6168
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        223.25778440677962,
+        518.5502,
+        1415.2430318644067,
+        1854.2831999999999
+      ],
+      "text": "\\begin{tabular}{cc}\nEDWARD Bowers ARRANTS ..... Dallas, Texas & \\\\\nSAM LEON BISHKIN ..... Houston, Texas & \\multirow{2}{*}{} \\\\\nERNEST EUGENE BLONDEAU ..... Houston, Texas\nJAMES IRA CAMPBELL ..... Houston, Texas} \\\\\nMARY TOWELL CAROTHERS ..... Houston, Texas\\\\\nMORGAN STEELE CARSON ..... Texarkana, Texas & 1\\\\\nIKE COHEN ..... Houston, Texas Della Margaret Cooper ..... Houston, Texas EDWARD Josephi Durham ..... Portland, Oregon WILLIAM Maurice Ewing . Lockney, Texas IDA Freeman ..... Houston, Texas John Jay Gergen Minneapolis, Minnesota NORMA Ruth Greenhill ..... Houston, Texas Donald Vines Henderson . Beaumont, Texas Joseph Calvin Henderson . Beaumort, Texas Deborah May Hickey . Houston, Texas MERCER Thomas Ingram . Mart, Texas Clarence Alfred Johnson . El Campo, Texas Aline KingsLAND . Houston, Texas JUVANTA HARPER KIRNER . Houston, Texas MARGARET LYTTLETON . Houston, Texas HELEN Louise McCullough Houston, Texas MEREDITH Vernon McDougal Houston, Texas Jacob William Metzler, Jr. Houston, Texas THOMAS VERNER Moore Temple, Texas ROLLAND Winfield Phillips . Houston, Texas Robert Stanley Radcliffe . Doylestown, Pennsylvania King Rhodes Ransom Port Arthur, Texas Mary Stokes Rather . Houston, Texas George Holmes Richter . Dallas, Texas Richard Louis Schwartz . Houston, Texas John Wilson Shacklett . Houston, Texas Cecil Jewel Watson . Houston, Texas Oliver Cooper Winston . Smithville, Texas \\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1816><y_0.1203><x_0.3604><y_0.182><class_Picture>\n\n<x_0.4219><y_0.1305>Graduate Students<x_0.5391><y_0.1773><class_Caption>\n\n<x_0.5996><y_0.1234><x_0.7764><y_0.1844><class_Picture>\n\n<x_0.1699><y_0.2141>\\begin{tabular}{cc}\nEDWARD Bowers ARRANTS ..... Dallas, Texas & \\\\\nSAM LEON BISHKIN ..... Houston, Texas & \\multirow{2}{*}{} \\\\\nERNEST EUGENE BLONDEAU ..... Houston, Texas\nJAMES IRA CAMPBELL ..... Houston, Texas} \\\\\nMARY TOWELL CAROTHERS ..... Houston, Texas\\\\\nMORGAN STEELE CARSON ..... Texarkana, Texas & 1\\\\\nIKE COHEN ..... Houston, Texas Della Margaret Cooper ..... Houston, Texas EDWARD Josephi Durham ..... Portland, Oregon WILLIAM Maurice Ewing . Lockney, Texas IDA Freeman ..... Houston, Texas John Jay Gergen Minneapolis, Minnesota NORMA Ruth Greenhill ..... Houston, Texas Donald Vines Henderson . Beaumont, Texas Joseph Calvin Henderson . Beaumort, Texas Deborah May Hickey . Houston, Texas MERCER Thomas Ingram . Mart, Texas Clarence Alfred Johnson . El Campo, Texas Aline KingsLAND . Houston, Texas JUVANTA HARPER KIRNER . Houston, Texas MARGARET LYTTLETON . Houston, Texas HELEN Louise McCullough Houston, Texas MEREDITH Vernon McDougal Houston, Texas Jacob William Metzler, Jr. Houston, Texas THOMAS VERNER Moore Temple, Texas ROLLAND Winfield Phillips . Houston, Texas Robert Stanley Radcliffe . Doylestown, Pennsylvania King Rhodes Ransom Port Arthur, Texas Mary Stokes Rather . Houston, Texas George Holmes Richter . Dallas, Texas Richard Louis Schwartz . Houston, Texas John Wilson Shacklett . Houston, Texas Cecil Jewel Watson . Houston, Texas Oliver Cooper Winston . Smithville, Texas \\\\\n\\end{tabular}<x_0.7754><y_0.7656><class_Table>",
+  "elapsed_sec": 4.996244192123413,
+  "image_size": [
+    1745,
+    2422
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 47,
+  "render_size": [
+    1745,
+    2422
+  ],
+  "height_px": 2400,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.76",
+  "retry_arm": "rotate_-0.7deg",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

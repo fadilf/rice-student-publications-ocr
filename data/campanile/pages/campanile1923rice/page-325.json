@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        461.7474093249827,
+        466.8,
+        1175.8440350730689,
+        671.28
+      ],
+      "text": "VAN DYCK\nSTUDIO"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        423.72205650661107,
+        826.8,
+        1210.1643535142657,
+        973.2
+      ],
+      "text": "\"Your photograph represents your personality\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        427.4270908837857,
+        1018.08,
+        1191.0541762004177,
+        1061.28
+      ],
+      "text": "That is what we strive to get in our portraits"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        701.5996347947113,
+        1209.3600000000001,
+        924.4867028531663,
+        1490.6399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        606.4387518441197,
+        1970.64,
+        1031.152692553932,
+        2040.0
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.3047><y_0.1945>VAN DYCK\nSTUDIO<x_0.6709><y_0.2797><class_Caption>\n\n<x_0.2852><y_0.3445>\"Your photograph represents your personality\"<x_0.6885><y_0.4055><class_Caption>\n\n<x_0.2871><y_0.4242>That is what we strive to get in our portraits<x_0.6787><y_0.4422><class_Caption>\n\n<x_0.4277><y_0.5039><x_0.542><y_0.6211><class_Picture>\n\n<x_0.3789><y_0.8211>Houston, Texas<x_0.5967><y_0.85><class_Caption>",
+  "elapsed_sec": 2.524130344390869,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 325,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

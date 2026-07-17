@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        250.26860714786264,
+        249.36,
+        1397.1770505956554,
+        346.79999999999995
+      ],
+      "text": "THE RICE INSTITUTE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        442.818128100911,
+        483.84000000000003,
+        1208.5292423265594,
+        526.8
+      ],
+      "text": "EDGAR ODELL LOVETT : PRESIDENT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        530.4115778556412,
+        678.72,
+        1126.5932759635598,
+        721.9200000000001
+      ],
+      "text": "THE BOARD OF TRUSTEES"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        486.5173101611773,
+        763.2,
+        1204.8226152768045,
+        1083.84
+      ],
+      "text": "James Addison Baker Chairman<br> James Everett McAshan Vice-chairman<br> Benjamin Botts Rice Secretary-Treasurer William Marsh Rice, Jr.<br> CESar Maurice Lombardi<br> Edgar Odell Lovett<br> John Thadeus Scott"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        652.3400992291521,
+        1393.2,
+        1014.2239506657323,
+        1432.56
+      ],
+      "text": "THE FACULTY"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        259.8278032235459,
+        1475.52,
+        1404.7853903293626,
+        1580.6399999999999
+      ],
+      "text": "Philip Hechman Arbuckle, B.A. (Chicago), of Georgetown, Texas; Director of Athletics in Southwestern University; Instructor in Physical Education and Director of Athletics."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        261.7786595655221,
+        1610.64,
+        1406.7362466713387,
+        1756.8
+      ],
+      "text": "Stockton Axson, M.A. (Wesleyan), Litt.D. (Pittsburgh), L.H.D. (Weseyan), of Princeton, New Jersey; formerly of the University of Vermont and of Adelphi College; Professor of English Literature in Princeton University; Professor of English Literature."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        263.72951590749824,
+        1783.2,
+        1408.6871030133148,
+        1929.36
+      ],
+      "text": "Thomas Frederic Blanchard, Litt.B. (California), M.A.(Yale), of Berkeley, California; formerly California Alumni Fellow and Assistant in Rhetoric at Yale University; InstructorinEnglishattheUniversityofCalifornia;Assistant Professor of English."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.4852866152768,
+        1955.52,
+        1410.4428737210933,
+        2064.48
+      ],
+      "text": "Thomas Lindsey Blayney, M.A.Centre), Ph.D.(Heidelberg), of Danville, Kentucky; Professor of European Literature and the History of European Art in Central University of Kentucky; Professor of German."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        265.4852866152768,
+        2088.72,
+        1412.3937300630694,
+        2199.36
+      ],
+      "text": "Robert Granville Caldwell, B.A.(Wooster), Ph.D (Princeton), of Wooster, Ohio; formerly Fellow of Princeton University; Professor of Economics in the College of Wooster; Assistant Professor of History."
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1039>THE RICE INSTITUTE<x_0.7871><y_0.1445><class_Title>\n\n<x_0.2979><y_0.2016>EDGAR ODELL LOVETT : PRESIDENT<x_0.6904><y_0.2195><class_Text>\n\n<x_0.3428><y_0.2828>THE BOARD OF TRUSTEES<x_0.6484><y_0.3008><class_Section-header>\n\n<x_0.3203><y_0.318>James Addison Baker Chairman<br> James Everett McAshan Vice-chairman<br> Benjamin Botts Rice Secretary-Treasurer William Marsh Rice, Jr.<br> CESar Maurice Lombardi<br> Edgar Odell Lovett<br> John Thadeus Scott<x_0.6885><y_0.4516><class_Text>\n\n<x_0.4053><y_0.5805>THE FACULTY<x_0.5908><y_0.5969><class_Section-header>\n\n<x_0.2041><y_0.6148>Philip Hechman Arbuckle, B.A. (Chicago), of Georgetown, Texas; Director of Athletics in Southwestern University; Instructor in Physical Education and Director of Athletics.<x_0.791><y_0.6586><class_Text>\n\n<x_0.2051><y_0.6711>Stockton Axson, M.A. (Wesleyan), Litt.D. (Pittsburgh), L.H.D. (Weseyan), of Princeton, New Jersey; formerly of the University of Vermont and of Adelphi College; Professor of English Literature in Princeton University; Professor of English Literature.<x_0.792><y_0.732><class_Text>\n\n<x_0.2061><y_0.743>Thomas Frederic Blanchard, Litt.B. (California), M.A.(Yale), of Berkeley, California; formerly California Alumni Fellow and Assistant in Rhetoric at Yale University; InstructorinEnglishattheUniversityofCalifornia;Assistant Professor of English.<x_0.793><y_0.8039><class_Text>\n\n<x_0.207><y_0.8148>Thomas Lindsey Blayney, M.A.Centre), Ph.D.(Heidelberg), of Danville, Kentucky; Professor of European Literature and the History of European Art in Central University of Kentucky; Professor of German.<x_0.7939><y_0.8602><class_Text>\n\n<x_0.207><y_0.8703>Robert Granville Caldwell, B.A.(Wooster), Ph.D (Princeton), of Wooster, Ohio; formerly Fellow of Princeton University; Professor of Economics in the College of Wooster; Assistant Professor of History.<x_0.7949><y_0.9164><class_Text>",
+  "elapsed_sec": 2.6178738474845886,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 17,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

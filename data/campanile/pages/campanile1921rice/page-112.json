@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        219.15923566878982,
+        333.84000000000003,
+        977.1886063694268,
+        2092.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1039.9839388535033,
+        553.2,
+        1371.3170751592359,
+        596.16
+      ],
+      "text": "BASHARA, ABE MONSOUR Wichita Falls, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1007.6111898089172,
+        710.64,
+        1327.6333656050956,
+        753.84
+      ],
+      "text": "BLAYNEY, LINDSEY, JR Houston, Texas."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1091.4683108280253,
+        810.0,
+        1403.6898242038217,
+        851.2800000000001
+      ],
+      "text": "BOATNER, JAMES POLK Simpson, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1053.2450649681527,
+        948.7199999999999,
+        1360.0061146496816,
+        990.0
+      ],
+      "text": "BOWLING, LEONARD C. Bonham, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1009.5613554140128,
+        1108.08,
+        1276.1489936305734,
+        1147.44
+      ],
+      "text": "BRIDGEWATER, ANN Danbury, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1062.800876433121,
+        1205.52,
+        1405.6399898089173,
+        1246.8
+      ],
+      "text": "BRINSON, FLOYD BRITTON Corpus Christi, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1064.7510420382164,
+        1331.28,
+        1350.4503031847134,
+        1372.56
+      ],
+      "text": "BROWN, ARTHUR LEE Tyler, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1011.5115210191083,
+        1477.44,
+        1312.2270573248406,
+        1518.72
+      ],
+      "text": "BROWN, DE LA MOTTA Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1121.890894267516,
+        1574.88,
+        1407.5901554140128,
+        1618.0800000000002
+      ],
+      "text": "BROWN, HANNA San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1013.2666700636942,
+        1839.36,
+        1293.310450955414,
+        1882.56
+      ],
+      "text": "BROWN, RUBEN ALEC Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1078.0121681528663,
+        1936.8000000000002,
+        1401.7396585987262,
+        1980.0
+      ],
+      "text": "BROWN, SADIE RALSTON Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.1875><y_0.1391><x_0.5762><y_0.8719><class_Picture>\n\n<x_0.6084><y_0.2305>BASHARA, ABE MONSOUR Wichita Falls, Texas<x_0.7783><y_0.2484><class_Text>\n\n<x_0.5918><y_0.2961>BLAYNEY, LINDSEY, JR Houston, Texas.<x_0.7559><y_0.3141><class_Text>\n\n<x_0.6348><y_0.3375>BOATNER, JAMES POLK Simpson, Texas<x_0.7949><y_0.3547><class_Text>\n\n<x_0.6152><y_0.3953>BOWLING, LEONARD C. Bonham, Texas<x_0.7725><y_0.4125><class_Text>\n\n<x_0.5928><y_0.4617>BRIDGEWATER, ANN Danbury, Texas<x_0.7295><y_0.4781><class_Text>\n\n<x_0.6201><y_0.5023>BRINSON, FLOYD BRITTON Corpus Christi, Texas<x_0.7959><y_0.5195><class_Text>\n\n<x_0.6211><y_0.5547>BROWN, ARTHUR LEE Tyler, Texas<x_0.7676><y_0.5719><class_Text>\n\n<x_0.5938><y_0.6156>BROWN, DE LA MOTTA Houston, Texas<x_0.748><y_0.6328><class_Text>\n\n<x_0.6504><y_0.6562>BROWN, HANNA San Antonio, Texas<x_0.7969><y_0.6742><class_Text>\n\n<x_0.5947><y_0.7664>BROWN, RUBEN ALEC Houston, Texas<x_0.7383><y_0.7844><class_Text>\n\n<x_0.6279><y_0.807>BROWN, SADIE RALSTON Houston, Texas<x_0.7939><y_0.825><class_Text>",
+  "elapsed_sec": 1.108871042728424,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 112,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

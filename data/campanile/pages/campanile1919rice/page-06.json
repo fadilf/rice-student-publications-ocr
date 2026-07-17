@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        552.1442207665506,
+        1059.3600000000001,
+        754.0123517770035,
+        1087.44
+      ],
+      "text": "_FOREWORD_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        346.3752563066202,
+        1113.84,
+        963.4871080139372,
+        1734.48
+      ],
+      "text": "The handicaps and difficulties which have hampered the Editorial Board in publishing the Campanile '19 are too well known to be repeated. For none of these, the late start, the hasty organization, the accumulated tasks, do the editors beg your indulgence. They present this year’s annual as their best effort to record the work, the fun, the achievements, of Rice during the past year. If the book affords you pleasure, if it recalls a bit of forgotten information, or if it makes enduring a moment you would perpetuate, the editors will have been abundantly repaid."
+    }
+  ],
+  "raw_text": "<x_0.3516><y_0.4414>_FOREWORD_<x_0.4551><y_0.4531><class_Section-header>\n\n<x_0.2461><y_0.4641>The handicaps and difficulties which have hampered the Editorial Board in publishing the Campanile '19 are too well known to be repeated. For none of these, the late start, the hasty organization, the accumulated tasks, do the editors beg your indulgence. They present this year’s annual as their best effort to record the work, the fun, the achievements, of Rice during the past year. If the book affords you pleasure, if it recalls a bit of forgotten information, or if it makes enduring a moment you would perpetuate, the editors will have been abundantly repaid.<x_0.5625><y_0.7227><class_Text>",
+  "elapsed_sec": 1.361094743013382,
+  "image_size": [
+    1682,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.72",
+  "page": 6,
+  "render_size": [
+    1682,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

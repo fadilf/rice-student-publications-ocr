@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        361.9400827586207,
+        307.44,
+        1651.8728827586206,
+        1985.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        359.98918620689653,
+        2068.08,
+        1655.5795862068965,
+        2148.72
+      ],
+      "text": "# ICE INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2324><y_0.1281><x_0.8936><y_0.8273><class_Picture>\n\n<x_0.2314><y_0.8617># ICE INSTITUTE<x_0.8955><y_0.8953><class_Section-header>",
+  "elapsed_sec": 3.022226780653,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 218,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

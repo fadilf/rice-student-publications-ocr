@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        278.1922285714286,
+        474.47999999999996,
+        356.2265142857143,
+        551.28
+      ],
+      "text": "_Only\n$4.45_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1284.0541714285714,
+        1661.2800000000002,
+        1371.647657142857,
+        1770.0
+      ],
+      "text": "_Cranz\nand\nCoon_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        440.11337142857144,
+        2038.08,
+        1064.9729142857143,
+        2071.92
+      ],
+      "text": "_They Go to Texas and Decorate the Stadium_"
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1977>_Only\n$4.45_<x_0.2451><y_0.2297><class_Caption>\n\n<x_0.7207><y_0.6922>_Cranz\nand\nCoon_<x_0.7656><y_0.7375><class_Caption>\n\n<x_0.2881><y_0.8492>_They Go to Texas and Decorate the Stadium_<x_0.6084><y_0.8633><class_Caption>",
+  "elapsed_sec": 0.8380281031131744,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

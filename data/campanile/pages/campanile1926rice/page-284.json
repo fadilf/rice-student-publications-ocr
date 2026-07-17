@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        343.0263820224719,
+        108.72,
+        1453.5227235955058,
+        181.92000000000002
+      ],
+      "text": "The 1925 Campeonile"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        312.6018247191011,
+        226.8,
+        880.1368359550562,
+        766.8000000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        920.1178247191012,
+        318.72,
+        1489.6031280898876,
+        763.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        320.2079640449439,
+        1479.36,
+        882.0871280898875,
+        2023.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        918.3625617977527,
+        1470.0,
+        1483.9472808988762,
+        2019.3600000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        506.85092134831456,
+        798.7199999999999,
+        678.2816,
+        830.6400000000001
+      ],
+      "text": "_A. and M._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1066.779793258427,
+        796.8000000000001,
+        1331.6294651685396,
+        838.08
+      ],
+      "text": "_Conference Meet_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        308.8962696629214,
+        856.8,
+        878.3815730337078,
+        1203.8400000000001
+      ],
+      "text": "On April 25 the Texas Aggies de- feated the Rice group by a score of 96 to 21. Smiley won the only un- contested first place for Rice. This was in the broad jump. He tied with Webb of the Aggies for first place in the high jump. Eiser won two second places. Luckie took a second, and Crane a second."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        306.94597752808994,
+        1211.2800000000002,
+        878.3815730337078,
+        1447.4399999999998
+      ],
+      "text": "In the 100 yard dash, Poth of A. and M. broke the Conference rec- ord, with Jo Luckie of Rice at his heels. Luckie’s time was 9-9 10, which also broke the record, not, however, giving Jo the place."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        916.4122696629215,
+        855.12,
+        1487.8478651685393,
+        1170.0
+      ],
+      "text": "With the powerful Texas Long- horns and Aggies fighting for the honors of the Conference Meet at College Station on May 9, Rice had small chance for a big showing. How- ever, although entered in but four events, the Owls took fifth place."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        918.3625617977527,
+        1177.44,
+        1487.8478651685393,
+        1445.52
+      ],
+      "text": "Smiley took first place in the broad jump, and tied for third place in the high jump; Madden took second place in the 880 yard run, upsetting the dope; and Luckie took fourth place in the 100 Yard dash."
+    }
+  ],
+  "raw_text": "<x_0.248><y_0.0453>The 1925 Campeonile<x_0.8174><y_0.0758><class_Title>\n\n<x_0.2324><y_0.0945><x_0.5234><y_0.3195><class_Picture>\n\n<x_0.5439><y_0.1328><x_0.8359><y_0.318><class_Picture>\n\n<x_0.2363><y_0.6164><x_0.5244><y_0.843><class_Picture>\n\n<x_0.543><y_0.6125><x_0.833><y_0.8414><class_Picture>\n\n<x_0.332><y_0.3328>_A. and M._<x_0.4199><y_0.3461><class_Caption>\n\n<x_0.6191><y_0.332>_Conference Meet_<x_0.7549><y_0.3492><class_Caption>\n\n<x_0.2305><y_0.357>On April 25 the Texas Aggies de- feated the Rice group by a score of 96 to 21. Smiley won the only un- contested first place for Rice. This was in the broad jump. He tied with Webb of the Aggies for first place in the high jump. Eiser won two second places. Luckie took a second, and Crane a second.<x_0.5225><y_0.5016><class_Text>\n\n<x_0.2295><y_0.5047>In the 100 yard dash, Poth of A. and M. broke the Conference rec- ord, with Jo Luckie of Rice at his heels. Luckie’s time was 9-9 10, which also broke the record, not, however, giving Jo the place.<x_0.5225><y_0.6031><class_Text>\n\n<x_0.542><y_0.3563>With the powerful Texas Long- horns and Aggies fighting for the honors of the Conference Meet at College Station on May 9, Rice had small chance for a big showing. How- ever, although entered in but four events, the Owls took fifth place.<x_0.835><y_0.4875><class_Text>\n\n<x_0.543><y_0.4906>Smiley took first place in the broad jump, and tied for third place in the high jump; Madden took second place in the 880 yard run, upsetting the dope; and Luckie took fourth place in the 100 Yard dash.<x_0.835><y_0.6023><class_Text>",
+  "elapsed_sec": 1.9563479125499725,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 284,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

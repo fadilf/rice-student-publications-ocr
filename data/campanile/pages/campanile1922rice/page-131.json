@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        111.85421121631461,
+        283.2,
+        1294.540696285506,
+        1031.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        553.7285022578296,
+        1061.28,
+        850.7163863073562,
+        1093.2
+      ],
+      "text": "_\"Dust of the Road\"_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        113.80423015294973,
+        1134.48,
+        1292.5906773488712,
+        1228.0800000000002
+      ],
+      "text": "So successful was this performance of the Dramatic Club, that it was decided to repeat the bill. This time the plays were given at South End Junior High School."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        113.80423015294973,
+        1233.84,
+        1292.5906773488712,
+        1366.8
+      ],
+      "text": "Their talent was then enlisted by the Cranmer Club for its presentation of \"Sister Beatrice,\" a charming mystery play, at the Autry House on the two nights of March 30th and April 2nd. Mrs. John C. Tidden was effective in the title role, assisted by Mrs. A. S. Chandler and E. M. Robertson."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        115.75424908958483,
+        1370.64,
+        1292.5906773488712,
+        1436.16
+      ],
+      "text": "An ambitious program has been outlined for the players, and many really worth while productions may be expected from these embryo actors and actresses."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        110.09919417334304,
+        1470.0,
+        1290.640658412236,
+        2058.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        566.9886310269483,
+        2096.16,
+        814.6410359796067,
+        2122.56
+      ],
+      "text": "_\"Sister Beatricej\"_"
+    }
+  ],
+  "raw_text": "<x_0.1445><y_0.118><x_0.751><y_0.4297><class_Picture>\n\n<x_0.3711><y_0.4422>_\"Dust of the Road\"_<x_0.5234><y_0.4555><class_Caption>\n\n<x_0.1455><y_0.4727>So successful was this performance of the Dramatic Club, that it was decided to repeat the bill. This time the plays were given at South End Junior High School.<x_0.75><y_0.5117><class_Text>\n\n<x_0.1455><y_0.5141>Their talent was then enlisted by the Cranmer Club for its presentation of \"Sister Beatrice,\" a charming mystery play, at the Autry House on the two nights of March 30th and April 2nd. Mrs. John C. Tidden was effective in the title role, assisted by Mrs. A. S. Chandler and E. M. Robertson.<x_0.75><y_0.5695><class_Text>\n\n<x_0.1465><y_0.5711>An ambitious program has been outlined for the players, and many really worth while productions may be expected from these embryo actors and actresses.<x_0.75><y_0.5984><class_Text>\n\n<x_0.1436><y_0.6125><x_0.749><y_0.8578><class_Picture>\n\n<x_0.3779><y_0.8734>_\"Sister Beatricej\"_<x_0.5049><y_0.8844><class_Caption>",
+  "elapsed_sec": 1.808471143245697,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 131,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

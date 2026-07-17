@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Page-header",
+      "bbox": [
+        757.0439043062202,
+        210.0,
+        835.2638468899521,
+        254.88
+      ],
+      "text": "'30"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        218.087043062201,
+        307.44,
+        1398.9936076555025,
+        780.0
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        214.1857990430622,
+        907.4399999999999,
+        1383.7787559808612,
+        1400.64
+      ],
+      "text": "\\begin{tabular}{ccccc}\nMARIANN ADKINS & HOPE M. BANOERA & JOSEPHINE BERRYMAN & Bonnie Boone & Houston\\\\\nHouston & Houston & Wichita Falls & Houston & \\\\\nL. C. BADEAUX, Jr. & Wilson I. Battlestin & Dorothy Bethany & Graham B. Boone, Jr. & Dallas\\\\\nHouston \n & Texas City & Houston & Dallas & \\\\\nISBELLE BAILEY & ISABEL Louise Becker & Frances Black & Marjorie Bourne & Houston\\\\\nHauston & Brenham & Houston & Houston &\\\\\nMARY LOUISE BAKER & Richard C. Bellamy & LILLIE BLAKE & Claude O. Bracey & Humble\\\\\nHouston  Houston & & Floresville & & \\\\\nKATHRYN BALL & Mary Hallie Berry & Lenore Bland & LADelle Brandt & Houston\\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        223.74384688995218,
+        1539.36,
+        1391.3861818181817,
+        1987.4399999999998
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4482><y_0.0875>'30<x_0.4883><y_0.1062><class_Page-header>\n\n<x_0.1719><y_0.1281><x_0.7773><y_0.325><class_Picture>\n\n<x_0.1699><y_0.3781>\\begin{tabular}{ccccc}\nMARIANN ADKINS & HOPE M. BANOERA & JOSEPHINE BERRYMAN & Bonnie Boone & Houston\\\\\nHouston & Houston & Wichita Falls & Houston & \\\\\nL. C. BADEAUX, Jr. & Wilson I. Battlestin & Dorothy Bethany & Graham B. Boone, Jr. & Dallas\\\\\nHouston \n & Texas City & Houston & Dallas & \\\\\nISBELLE BAILEY & ISABEL Louise Becker & Frances Black & Marjorie Bourne & Houston\\\\\nHauston & Brenham & Houston & Houston &\\\\\nMARY LOUISE BAKER & Richard C. Bellamy & LILLIE BLAKE & Claude O. Bracey & Humble\\\\\nHouston  Houston & & Floresville & & \\\\\nKATHRYN BALL & Mary Hallie Berry & Lenore Bland & LADelle Brandt & Houston\\\\\n\\end{tabular}<x_0.7695><y_0.5836><class_Table>\n\n<x_0.1748><y_0.6414><x_0.7734><y_0.8281><class_Picture>",
+  "elapsed_sec": 1.0866867899894714,
+  "image_size": [
+    1715,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 119,
+  "render_size": [
+    1715,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

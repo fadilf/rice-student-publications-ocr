@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        253.48215031847135,
+        309.35999999999996,
+        1005.6610242038216,
+        2068.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1043.8842700636944,
+        532.56,
+        1360.0061146496816,
+        573.84
+      ],
+      "text": "DRYDEN, ALLISON<br> Fort Worth, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1041.9341044585988,
+        688.08,
+        1415.1958012738853,
+        731.2800000000001
+      ],
+      "text": "DUGGAN, BENJAMIN HARDY<br> San Antonio, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1076.2570191082802,
+        787.44,
+        1436.0625732484077,
+        830.6400000000001
+      ],
+      "text": "DUNKERLY, ALLEN KENTON Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1078.0121681528663,
+        920.64,
+        1401.7396585987262,
+        961.92
+      ],
+      "text": "du PERIER, ANNA MARIE Beaumont, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1043.8842700636944,
+        1076.16,
+        1439.9629044585988,
+        1121.28
+      ],
+      "text": "DYNES, DONALD LE GRANDE Indianapolis, Indiana"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1070.4065222929937,
+        1175.52,
+        1441.9130700636942,
+        1218.72
+      ],
+      "text": "EDDLEMAN, RICHARD NEAT Louisville, Kentucky"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1081.9124993630573,
+        1303.2,
+        1403.6898242038217,
+        1344.48
+      ],
+      "text": "FELD, JEANETTE VIVIAN Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1045.6394191082802,
+        1460.64,
+        1363.711429299363,
+        1501.92
+      ],
+      "text": "FIELDS, JOHN BELCHER Cristobal, Canal Zone"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1213.3536611464967,
+        1558.08,
+        1443.6682191082803,
+        1601.28
+      ],
+      "text": "FORD, ANNA JO Houston, Texas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1047.5895847133756,
+        1807.44,
+        1336.9941605095544,
+        1850.64
+      ],
+      "text": "FORGY, PERCY O'DELL Dierks, Arkansas"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1209.4533299363059,
+        1904.8799999999999,
+        1445.618384713376,
+        1929.36
+      ],
+      "text": "FOSTER, JUANITA"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        1219.009141401274,
+        1946.1599999999999,
+        1396.0841783439494,
+        1968.72
+      ],
+      "text": "Houston, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2051><y_0.1289><x_0.5908><y_0.8617><class_Picture>\n\n<x_0.6104><y_0.2219>DRYDEN, ALLISON<br> Fort Worth, Texas<x_0.7725><y_0.2391><class_Text>\n\n<x_0.6094><y_0.2867>DUGGAN, BENJAMIN HARDY<br> San Antonio, Texas<x_0.8008><y_0.3047><class_Text>\n\n<x_0.627><y_0.3281>DUNKERLY, ALLEN KENTON Houston, Texas<x_0.8115><y_0.3461><class_Text>\n\n<x_0.6279><y_0.3836>du PERIER, ANNA MARIE Beaumont, Texas<x_0.7939><y_0.4008><class_Text>\n\n<x_0.6104><y_0.4484>DYNES, DONALD LE GRANDE Indianapolis, Indiana<x_0.8135><y_0.4672><class_Text>\n\n<x_0.624><y_0.4898>EDDLEMAN, RICHARD NEAT Louisville, Kentucky<x_0.8145><y_0.5078><class_Text>\n\n<x_0.6299><y_0.543>FELD, JEANETTE VIVIAN Houston, Texas<x_0.7949><y_0.5602><class_Text>\n\n<x_0.6113><y_0.6086>FIELDS, JOHN BELCHER Cristobal, Canal Zone<x_0.7744><y_0.6258><class_Text>\n\n<x_0.6973><y_0.6492>FORD, ANNA JO Houston, Texas<x_0.8154><y_0.6672><class_Text>\n\n<x_0.6123><y_0.7531>FORGY, PERCY O'DELL Dierks, Arkansas<x_0.7607><y_0.7711><class_Text>\n\n<x_0.6953><y_0.7937>FOSTER, JUANITA<x_0.8164><y_0.8039><class_Text>\n\n<x_0.7002><y_0.8109>Houston, Texas<x_0.791><y_0.8203><class_Text>",
+  "elapsed_sec": 1.1039117872714996,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 116,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

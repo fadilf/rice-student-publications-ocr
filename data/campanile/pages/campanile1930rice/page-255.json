@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        478.2135172413793,
+        1456.8,
+        1432.5921103448277,
+        1516.8
+      ],
+      "text": "BASE BALL"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        472.5559172413794,
+        290.64,
+        1434.5430068965518,
+        1361.2800000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        133.29500689655174,
+        1811.2800000000002,
+        272.39393103448276,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        125.68651034482755,
+        2068.08,
+        1428.8854068965516,
+        2146.7999999999997
+      ],
+      "text": "CAMI PANULE 19500"
+    }
+  ],
+  "raw_text": "<x_0.292><y_0.607>BASE BALL<x_0.7812><y_0.632><class_Caption>\n\n<x_0.2891><y_0.1211><x_0.7822><y_0.5672><class_Picture>\n\n<x_0.1152><y_0.7547><x_0.1865><y_0.8305><class_Picture>\n\n<x_0.1113><y_0.8617>CAMI PANULE 19500<x_0.7793><y_0.8945><class_Caption>",
+  "elapsed_sec": 1.716090053319931,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 255,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

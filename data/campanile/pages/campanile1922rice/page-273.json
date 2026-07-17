@@ -1,0 +1,89 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        601.9411457875458,
+        758.9999999999999,
+        998.004841025641,
+        810.48
+      ],
+      "text": "FOREWORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        524.4877362637363,
+        888.888,
+        1083.8257934065932,
+        1093.2240000000002
+      ],
+      "text": "I AM AN ILL ORATOR, AND IN TRUTH USED TO INDITE MORE HON- ESTLY THAN ELOQUENTLY, FOR IT IS MY CUSTOM TO SPEAK AS I THINK. AND TO WRITE AS I SPEAK."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        777.8740981684982,
+        1109.592,
+        1050.3556219780219,
+        1138.632
+      ],
+      "text": "_--John Marston._"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        522.3422124542126,
+        1190.1119999999999,
+        1085.9713172161173,
+        1352.9999999999998
+      ],
+      "text": "TO HIM OR HER WHO HappENS TO DISAPPROVE OF THE MATTER HEREIN PRESENTED, LET A WORD BE SAID."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        522.3422124542126,
+        1381.7759999999998,
+        1088.1168410256412,
+        1678.776
+      ],
+      "text": "EVERY ITEM, PICTURE, AND A MAJOR PORTION OF THE SCANDAL REPRODUCED HERE WAS SUBMITTED TO THE EDITOR BY A CLUB BROTHER OR CLOSE FRIEND OF YOURS. PONDER ON THAT BEFORE YOU RISE IN YOUR WRATH."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        524.4877362637363,
+        1707.816,
+        1085.9713172161173,
+        1827.4080000000001
+      ],
+      "text": "OF such is PUBLICITY, AND IN CERTAIN ISOLATED INSTANCES, a KNOCK IS A BOOST."
+    }
+  ],
+  "raw_text": "<x_0.3701><y_0.2875>FOREWORD<x_0.5547><y_0.307><class_Title>\n\n<x_0.334><y_0.3367>I AM AN ILL ORATOR, AND IN TRUTH USED TO INDITE MORE HON- ESTLY THAN ELOQUENTLY, FOR IT IS MY CUSTOM TO SPEAK AS I THINK. AND TO WRITE AS I SPEAK.<x_0.5947><y_0.4141><class_Text>\n\n<x_0.4521><y_0.4203>_--John Marston._<x_0.5791><y_0.4313><class_Text>\n\n<x_0.333><y_0.4508>TO HIM OR HER WHO HappENS TO DISAPPROVE OF THE MATTER HEREIN PRESENTED, LET A WORD BE SAID.<x_0.5957><y_0.5125><class_Text>\n\n<x_0.333><y_0.5234>EVERY ITEM, PICTURE, AND A MAJOR PORTION OF THE SCANDAL REPRODUCED HERE WAS SUBMITTED TO THE EDITOR BY A CLUB BROTHER OR CLOSE FRIEND OF YOURS. PONDER ON THAT BEFORE YOU RISE IN YOUR WRATH.<x_0.5967><y_0.6359><class_Text>\n\n<x_0.334><y_0.6469>OF such is PUBLICITY, AND IN CERTAIN ISOLATED INSTANCES, a KNOCK IS A BOOST.<x_0.5957><y_0.6922><class_Text>",
+  "elapsed_sec": 1.8587901592254639,
+  "image_size": [
+    1760,
+    2640
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.69",
+  "page": 273,
+  "render_size": [
+    1760,
+    2640
+  ],
+  "height_px": 2640,
+  "retried": true,
+  "retry_from": "truncation: coverage=0.69",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

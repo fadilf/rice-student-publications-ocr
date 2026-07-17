@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        208.44005901183024,
+        241.92000000000002,
+        1377.6709077244257,
+        757.4399999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        391.3517561586639,
+        840.0,
+        682.684459290188,
+        900.0
+      ],
+      "text": "PERCY VERNON MILLER Carthage, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        393.10677244258875,
+        963.84,
+        680.734441196938,
+        1023.8399999999999
+      ],
+      "text": "ROBERT FLOYD MILLER Kempner, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        402.66186109951286,
+        1089.3600000000001,
+        673.1293706332638,
+        1147.44
+      ],
+      "text": "MAY VIvian MISTROT Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        379.84664940848984,
+        1213.1999999999998,
+        695.9445823242868,
+        1271.28
+      ],
+      "text": "CARMEN ELAINE MORENO Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        360.7364720946416,
+        1336.8000000000002,
+        711.1547234516354,
+        1395.1200000000001
+      ],
+      "text": "HArold Edward Mortimer Smithville, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        337.92126040361865,
+        1460.64,
+        732.2149188587337,
+        1520.64
+      ],
+      "text": "Robert Tucker Mutersbaugh Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        863.4511365344468,
+        841.92,
+        1244.4846719554628,
+        898.0799999999999
+      ],
+      "text": "WALTER GRANT MUTERSBAUGH Lake Charles, Louisiana"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        901.6714911621434,
+        965.52,
+        1206.264317327766,
+        1021.9200000000001
+      ],
+      "text": "William Claude Neely Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        884.5113319415449,
+        1087.44,
+        1223.4244765483645,
+        1145.52
+      ],
+      "text": "Helen Elizabeth Neumann Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        897.7714549756436,
+        1211.2800000000002,
+        1212.1143716075155,
+        1269.3600000000001
+      ],
+      "text": "Merle Effilynn Nevill Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        876.9062613778705,
+        1335.1200000000001,
+        1231.0295471120392,
+        1393.2
+      ],
+      "text": "Mary Elizabeth Northup Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        892.1164025052191,
+        1458.72,
+        1213.8693878914407,
+        1516.8
+      ],
+      "text": "Helen Mortimer Oliver Houston, Texas"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        202.78500654140572,
+        1595.52,
+        1385.2759782881003,
+        2126.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1748><y_0.1008><x_0.7744><y_0.3156><class_Picture>\n\n<x_0.2686><y_0.35>PERCY VERNON MILLER Carthage, Texas<x_0.418><y_0.375><class_Caption>\n\n<x_0.2695><y_0.4016>ROBERT FLOYD MILLER Kempner, Texas<x_0.417><y_0.4266><class_Caption>\n\n<x_0.2744><y_0.4539>MAY VIvian MISTROT Houston, Texas<x_0.4131><y_0.4781><class_Caption>\n\n<x_0.2627><y_0.5055>CARMEN ELAINE MORENO Houston, Texas<x_0.4248><y_0.5297><class_Caption>\n\n<x_0.2529><y_0.557>HArold Edward Mortimer Smithville, Texas<x_0.4326><y_0.5813><class_Caption>\n\n<x_0.2412><y_0.6086>Robert Tucker Mutersbaugh Lake Charles, Louisiana<x_0.4434><y_0.6336><class_Caption>\n\n<x_0.5107><y_0.3508>WALTER GRANT MUTERSBAUGH Lake Charles, Louisiana<x_0.7061><y_0.3742><class_Caption>\n\n<x_0.5303><y_0.4023>William Claude Neely Houston, Texas<x_0.6865><y_0.4258><class_Caption>\n\n<x_0.5215><y_0.4531>Helen Elizabeth Neumann Houston, Texas<x_0.6953><y_0.4773><class_Caption>\n\n<x_0.5283><y_0.5047>Merle Effilynn Nevill Houston, Texas<x_0.6895><y_0.5289><class_Caption>\n\n<x_0.5176><y_0.5563>Mary Elizabeth Northup Houston, Texas<x_0.6992><y_0.5805><class_Caption>\n\n<x_0.5254><y_0.6078>Helen Mortimer Oliver Houston, Texas<x_0.6904><y_0.632><class_Caption>\n\n<x_0.1719><y_0.6648><x_0.7783><y_0.8859><class_Picture>",
+  "elapsed_sec": 1.078770250082016,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 105,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

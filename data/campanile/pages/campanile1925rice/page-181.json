@@ -1,0 +1,96 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        440.31089353233835,
+        120.0,
+        939.3679101634684,
+        166.8
+      ],
+      "text": "# Campane"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        95.70997583511016,
+        343.2,
+        1272.6576488983653,
+        1042.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        192.8300986496091,
+        1140.0,
+        1171.6371195451316,
+        1173.84
+      ],
+      "text": "Rice Class of St. Paul's Methodist Church"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        537.4310163468372,
+        1213.1999999999998,
+        825.0859985785359,
+        1239.36
+      ],
+      "text": "Mrs. Hogsett, _Teacher_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        286.04981492537314,
+        1260.0,
+        586.9661793887705,
+        1991.28
+      ],
+      "text": "Genevieve Alpha Gladys Armstrong Herbert Allen Louie Lee Berry Mary Lou Britton Cecile Beasley Frances Berry Mr. W. M. Craig James Ira Campbell P. L. Chastain, Jr. Laura Duff Murray H. Davis, Jr. James Lawrence Davis Catherine Fondren Susie Fondren Walter Fondren Virginia Goodman Ralph Gemmer Kathleen Gibson Charles Hamilton Claude Hooton Mary Louise Howze Nell Harris Alton B. Harris Matilda Hood Marjorie Ifrey Anna Lay Jessamine Lewis"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        771.8454493248047,
+        1261.92,
+        1053.6498217484009,
+        1989.36
+      ],
+      "text": "Harvin C. Moore Louise Mooreland Caroline Monroe Vera McKissick Robert P. Mossmon Lacy Paul Morrison Beth prison Mary Jane Parker Elizabeth Reynolds Ellen Ross James B. Robinet, Jr. Geneva Stephens Charlotte Stephens Lena Stanford Gladys Stewart Lula Frances Snead Burford Stigler W. H. Shaw C. Y. Swartz B. M. Seward Louise Taylor Margaret Thompson Bennie F. Wilkinson J. P. Winter Beverly Williams Maurine Waddell Roy L. Webb C. Williforo"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        590.8665859275053,
+        1993.2,
+        775.5508355366028,
+        2013.84
+      ],
+      "text": "Arthur Zucht"
+    }
+  ],
+  "raw_text": "<x_0.3027><y_0.05># Campane<x_0.5586><y_0.0695><class_Title>\n\n<x_0.126><y_0.143><x_0.7295><y_0.4344><class_Picture>\n\n<x_0.1758><y_0.475>Rice Class of St. Paul's Methodist Church<x_0.6777><y_0.4891><class_Section-header>\n\n<x_0.3525><y_0.5055>Mrs. Hogsett, _Teacher_<x_0.5><y_0.5164><class_Caption>\n\n<x_0.2236><y_0.525>Genevieve Alpha Gladys Armstrong Herbert Allen Louie Lee Berry Mary Lou Britton Cecile Beasley Frances Berry Mr. W. M. Craig James Ira Campbell P. L. Chastain, Jr. Laura Duff Murray H. Davis, Jr. James Lawrence Davis Catherine Fondren Susie Fondren Walter Fondren Virginia Goodman Ralph Gemmer Kathleen Gibson Charles Hamilton Claude Hooton Mary Louise Howze Nell Harris Alton B. Harris Matilda Hood Marjorie Ifrey Anna Lay Jessamine Lewis<x_0.3779><y_0.8297><class_Text>\n\n<x_0.4727><y_0.5258>Harvin C. Moore Louise Mooreland Caroline Monroe Vera McKissick Robert P. Mossmon Lacy Paul Morrison Beth prison Mary Jane Parker Elizabeth Reynolds Ellen Ross James B. Robinet, Jr. Geneva Stephens Charlotte Stephens Lena Stanford Gladys Stewart Lula Frances Snead Burford Stigler W. H. Shaw C. Y. Swartz B. M. Seward Louise Taylor Margaret Thompson Bennie F. Wilkinson J. P. Winter Beverly Williams Maurine Waddell Roy L. Webb C. Williforo<x_0.6172><y_0.8289><class_Text>\n\n<x_0.3799><y_0.8305>Arthur Zucht<x_0.4746><y_0.8391><class_Text>",
+  "elapsed_sec": 4.6795913875103,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 181,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

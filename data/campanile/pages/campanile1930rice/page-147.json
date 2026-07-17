@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.02891034482758,
+        283.2,
+        1408.0108137931034,
+        1970.64
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        114.37131034482758,
+        1996.8,
+        1406.0599172413795,
+        2021.28
+      ],
+      "text": "All these pictures were posed for the Campanile except the one in center. These boys don’t ever drink or gamble."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        104.81191724137929,
+        2062.56,
+        1411.7175172413793,
+        2133.84
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1084><y_0.118><x_0.7686><y_0.8211><class_Picture>\n\n<x_0.1055><y_0.832>All these pictures were posed for the Campanile except the one in center. These boys don’t ever drink or gamble.<x_0.7676><y_0.8422><class_Caption>\n\n<x_0.1006><y_0.8594><x_0.7705><y_0.8891><class_Picture>",
+  "elapsed_sec": 0.8399570882320404,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 147,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

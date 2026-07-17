@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        200.12579900213825,
+        223.2,
+        1408.0018132573057,
+        1664.8799999999999
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        354.4514212401995,
+        1749.36,
+        1270.8451603706346,
+        1860.0
+      ],
+      "text": "The Rossonian"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        371.62039059158946,
+        1951.92,
+        1240.4092601568068,
+        2011.92
+      ],
+      "text": "Largest Apartment House in the South"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        312.5045074839629,
+        2092.56,
+        1297.5741240199573,
+        2146.7999999999997
+      ],
+      "text": "Every Convenience --- Absolutely Fireproof"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        1373.663874554526,
+        2319.36,
+        1444.2907712045617,
+        2353.2000000000003
+      ],
+      "text": "[69]"
+    }
+  ],
+  "raw_text": "<x_0.1807><y_0.093><x_0.7998><y_0.6937><class_Picture>\n\n<x_0.2598><y_0.7289>The Rossonian<x_0.7295><y_0.775><class_Caption>\n\n<x_0.2686><y_0.8133>Largest Apartment House in the South<x_0.7139><y_0.8383><class_Caption>\n\n<x_0.2383><y_0.8719>Every Convenience --- Absolutely Fireproof<x_0.7432><y_0.8945><class_Caption>\n\n<x_0.7822><y_0.9664>[69]<x_0.8184><y_0.9805><class_Page-footer>",
+  "elapsed_sec": 1.825114518404007,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 389,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        207.65325859872613,
+        382.55999999999995,
+        864.8590675159236,
+        568.08
+      ],
+      "text": "4 activities"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        104.87953121019105,
+        1891.92,
+        361.91135796178344,
+        2006.1599999999999
+      ],
+      "text": "MBRISBINE."
+    }
+  ],
+  "raw_text": "<x_0.1816><y_0.1594>4 activities<x_0.5186><y_0.2367><class_Title>\n\n<x_0.1289><y_0.7883>MBRISBINE.<x_0.2607><y_0.8359><class_Caption>",
+  "elapsed_sec": 1.710947424173355,
+  "image_size": [
+    1656,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 133,
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

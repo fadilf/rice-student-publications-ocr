@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Table",
+      "bbox": [
+        295.35977142857143,
+        639.36,
+        508.5884571428571,
+        811.92
+      ],
+      "text": "\\begin{tabular}{cc}\nCLASS OF SERVICE & SYMBOL\\\\\nTelegram & \\\\\nDay Letter & Blue\\\\\nNight Message & Nite\\\\\nNight Letter & N L\\\\\nIf none of these three symbols appears after the check (number of words) this is a telegram. Other- wise character is indicated by the symbol appearing after the check. & \\\\\n\\end{tabular}"
+    },
+    {
+      "cls": "Page-header",
+      "bbox": [
+        560.0910857142858,
+        643.2,
+        1217.3348571428571,
+        825.12
+      ],
+      "text": "WESTERN UNION TELEGRAM NEWCOME CARLTON, PRESIDENT GEORGE W. E. ATKINS, FIRST VICE-PRESIDENT"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        1268.8374857142855,
+        641.28,
+        1482.2612571428572,
+        810.0
+      ],
+      "text": "\\begin{tabular{ccc}\nCLASS OF SERvICE & SYMBol & Telegram\\\\\nDay Letter \\& & Blue & Night Message\\\\\nNight Letter\\& & N L & If none of these three symbols appear after the check ( number of words) this is an telegram. Other- wase is character is indicated by the Symbol appearing after the check.\\\\\n\\end{array}"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        297.1155428571428,
+        823.2,
+        1354.4801142857143,
+        875.52
+      ],
+      "text": "The filling time as shown in the date line on full rate telegrams and day letters, and the time of receipt at destination as shown on all messages, is STANDARD TIME. RECEIVED AT 915 FRANKLIN ST., HOUSTON, TEXAS. ALWAYS OPEN."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        333.4014857142857,
+        894.4799999999999,
+        535.3152,
+        916.8000000000001
+      ],
+      "text": "H S MCCONNELL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        552.4827428571429,
+        944.88,
+        956.3101714285714,
+        967.44
+      ],
+      "text": "RICE INSTITUTE HOUSTON TEX"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        335.35234285714284,
+        1001.2800000000001,
+        1221.2365714285716,
+        1177.44
+      ],
+      "text": "PLEASE FORGIVE DELAY PHOTOGRAPHS SENT TO YOU PARCEL POST ON MONDAY AND ARRANGED IN ORDER OF PRIZE WINNERS FIRST ONE ON TOP ALL GIRLS EXCEPTIONALLY PRETTY WOULD LIKE TO HAVE CHOSEN THEN ALL"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        737.2289142857143,
+        1205.52,
+        923.9259428571429,
+        1226.16
+      ],
+      "text": "NEYSA MOMEIN"
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        293.4089142857143,
+        2049.36,
+        683.9705142857143,
+        2068.08
+      ],
+      "text": "PHOTOGRAPHS BY PRASILOVA"
+    }
+  ],
+  "raw_text": "<x_0.2139><y_0.2664>\\begin{tabular}{cc}\nCLASS OF SERVICE & SYMBOL\\\\\nTelegram & \\\\\nDay Letter & Blue\\\\\nNight Message & Nite\\\\\nNight Letter & N L\\\\\nIf none of these three symbols appears after the check (number of words) this is a telegram. Other- wise character is indicated by the symbol appearing after the check. & \\\\\n\\end{tabular}<x_0.3232><y_0.3383><class_Table>\n\n<x_0.3496><y_0.268>WESTERN UNION TELEGRAM NEWCOME CARLTON, PRESIDENT GEORGE W. E. ATKINS, FIRST VICE-PRESIDENT<x_0.6865><y_0.3438><class_Page-header>\n\n<x_0.7129><y_0.2672>\\begin{tabular{ccc}\nCLASS OF SERvICE & SYMBol & Telegram\\\\\nDay Letter \\& & Blue & Night Message\\\\\nNight Letter\\& & N L & If none of these three symbols appear after the check ( number of words) this is an telegram. Other- wase is character is indicated by the Symbol appearing after the check.\\\\\n\\end{array}<x_0.8223><y_0.3375><class_Table>\n\n<x_0.2148><y_0.343>The filling time as shown in the date line on full rate telegrams and day letters, and the time of receipt at destination as shown on all messages, is STANDARD TIME. RECEIVED AT 915 FRANKLIN ST., HOUSTON, TEXAS. ALWAYS OPEN.<x_0.7568><y_0.3648><class_Text>\n\n<x_0.2334><y_0.3727>H S MCCONNELL<x_0.3369><y_0.382><class_Text>\n\n<x_0.3457><y_0.3937>RICE INSTITUTE HOUSTON TEX<x_0.5527><y_0.4031><class_Text>\n\n<x_0.2344><y_0.4172>PLEASE FORGIVE DELAY PHOTOGRAPHS SENT TO YOU PARCEL POST ON MONDAY AND ARRANGED IN ORDER OF PRIZE WINNERS FIRST ONE ON TOP ALL GIRLS EXCEPTIONALLY PRETTY WOULD LIKE TO HAVE CHOSEN THEN ALL<x_0.6885><y_0.4906><class_Text>\n\n<x_0.4404><y_0.5023>NEYSA MOMEIN<x_0.5361><y_0.5109><class_Text>\n\n<x_0.2129><y_0.8539>PHOTOGRAPHS BY PRASILOVA<x_0.4131><y_0.8617><class_Page-footer>",
+  "elapsed_sec": 1.9492443203926086,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 182,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

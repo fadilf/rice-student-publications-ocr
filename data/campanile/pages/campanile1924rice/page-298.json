@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        223.2,
+        1438.4377134711335,
+        2088.72
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        308.6024689950107,
+        240.0,
+        1383.223868852459,
+        356.16
+      ],
+      "text": "THEY MAKE THE PARK"
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.093><x_0.8154><y_0.8703><class_Picture>\n\n<x_0.2363><y_0.1>THEY MAKE THE PARK<x_0.7871><y_0.1484><class_Caption>",
+  "elapsed_sec": 4.30388206243515,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 298,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

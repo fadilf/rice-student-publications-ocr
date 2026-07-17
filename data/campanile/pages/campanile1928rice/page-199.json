@@ -1,0 +1,138 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        205.81542857142858,
+        241.92000000000002,
+        1407.9335999999998,
+        851.2800000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        569.6502857142856,
+        881.2800000000001,
+        1044.098742857143,
+        905.5200000000001
+      ],
+      "text": "SPUD OUT-HUNTS HUNT"
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        676.3621714285714,
+        1053.84,
+        912.6109714285715,
+        1087.44
+      ],
+      "text": "The Baylor Game"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        201.91371428571426,
+        1113.84,
+        1400.3252571428573,
+        1350.0
+      ],
+      "text": "Rice played brilliant football Thanksgiving Day to win her first Conference game in two years, the visiting Bears from Waco succumbing to a determined Owl attack, 19 to 12. Throughout the entire game, the team played as it had never played in previous games and climaxed an otherwise poor season with a well-deserved and glorious victory. Every member of the Rice eleven fought his all, led by Captain Comstock, who was playing his last game on an Owl football team."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        234.29794285714289,
+        1353.8400000000001,
+        1398.3744000000002,
+        1389.36
+      ],
+      "text": "After a scoreless first period, Rice got going, and a score was chalked up early in the"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        558.1402285714286,
+        1419.3600000000001,
+        1042.1478857142858,
+        1606.8
+      ],
+      "text": "second. Baylor, too, scored soon af- ter, but in the last half Rice took things in her hands and put over the winning tallies in as neat a victory as has ever been scored on Rice Field."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        554.4336000000001,
+        1618.0800000000002,
+        1040.1970285714285,
+        1852.5600000000002
+      ],
+      "text": "Perfect interference characterized the Owl offense. with Spud Braden carrying the ball in such an illusive fashion as to win him the honors of the day, though it was hard to pick a single star from the whole team."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1085.8470857142856,
+        1441.92,
+        1392.7169142857142,
+        1831.9199999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        203.86457142857145,
+        1443.8400000000001,
+        520.0985142857143,
+        1841.28
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        321.89142857142855,
+        1874.88,
+        398.16994285714287,
+        1891.92
+      ],
+      "text": "POWER"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1160.1747428571427,
+        1863.84,
+        1310.7809142857143,
+        1878.72
+      ],
+      "text": "SCHOENFIELD"
+    }
+  ],
+  "raw_text": "<x_0.168><y_0.1008><x_0.7842><y_0.3547><class_Picture>\n\n<x_0.3545><y_0.3672>SPUD OUT-HUNTS HUNT<x_0.5977><y_0.3773><class_Caption>\n\n<x_0.4092><y_0.4391>The Baylor Game<x_0.5303><y_0.4531><class_Section-header>\n\n<x_0.166><y_0.4641>Rice played brilliant football Thanksgiving Day to win her first Conference game in two years, the visiting Bears from Waco succumbing to a determined Owl attack, 19 to 12. Throughout the entire game, the team played as it had never played in previous games and climaxed an otherwise poor season with a well-deserved and glorious victory. Every member of the Rice eleven fought his all, led by Captain Comstock, who was playing his last game on an Owl football team.<x_0.7803><y_0.5625><class_Text>\n\n<x_0.1826><y_0.5641>After a scoreless first period, Rice got going, and a score was chalked up early in the<x_0.7793><y_0.5789><class_Text>\n\n<x_0.3486><y_0.5914>second. Baylor, too, scored soon af- ter, but in the last half Rice took things in her hands and put over the winning tallies in as neat a victory as has ever been scored on Rice Field.<x_0.5967><y_0.6695><class_Text>\n\n<x_0.3467><y_0.6742>Perfect interference characterized the Owl offense. with Spud Braden carrying the ball in such an illusive fashion as to win him the honors of the day, though it was hard to pick a single star from the whole team.<x_0.5957><y_0.7719><class_Text>\n\n<x_0.6191><y_0.6008><x_0.7764><y_0.7633><class_Picture>\n\n<x_0.167><y_0.6016><x_0.3291><y_0.7672><class_Picture>\n\n<x_0.2275><y_0.7812>POWER<x_0.2666><y_0.7883><class_Caption>\n\n<x_0.6572><y_0.7766>SCHOENFIELD<x_0.7344><y_0.7828><class_Caption>",
+  "elapsed_sec": 1.7897862195968628,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.79",
+  "page": 199,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

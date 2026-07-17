@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        121.30044024982647,
+        121.92,
+        1620.3616655100625,
+        292.56
+      ],
+      "text": "# THE SAMPLEAN"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        271.8696916030534,
+        494.88,
+        1479.3492707841779,
+        541.92
+      ],
+      "text": "YOUNG WOMEN'S CHRISTIAN ASSOCIATION"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        128.90691797362942,
+        624.48,
+        1624.0673854267868,
+        1813.1999999999998
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        113.6939625260236,
+        1845.1200000000001,
+        1639.2803408743928,
+        1890.0
+      ],
+      "text": "TOP: ROWE, SWOPE, HARRIS (F. L.), ROBINSON (R.), BENNETT, LEESEMAN, TAYLOR, STOCKWELL, ROBINSON  (N.), HEARD,\nBARBER, FORD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        233.64226509368495,
+        1895.52,
+        1511.7255605829287,
+        1942.56
+      ],
+      "text": "MIDDLE: WALL, KALB, SULLIVAN, JOHN, WAGGAMAN, SCHULTZ, HALL, WAPLES, GOAR, DAUGHERTY\nBOTTOM: ERKEL, BANKHEAD, DUNSETH, MICHAUX, HARRIS [E.), SKINNER, MANTOOTH, INABNIT, RED"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        130.85729687716864,
+        2135.52,
+        1618.4112866065232,
+        2340.0
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1289><y_0.0508># THE SAMPLEAN<x_0.8975><y_0.1219><class_Title>\n\n<x_0.2061><y_0.2062>YOUNG WOMEN'S CHRISTIAN ASSOCIATION<x_0.8252><y_0.2258><class_Caption>\n\n<x_0.1328><y_0.2602><x_0.8994><y_0.7555><class_Picture>\n\n<x_0.125><y_0.7688>TOP: ROWE, SWOPE, HARRIS (F. L.), ROBINSON (R.), BENNETT, LEESEMAN, TAYLOR, STOCKWELL, ROBINSON  (N.), HEARD,\nBARBER, FORD<x_0.9072><y_0.7875><class_Text>\n\n<x_0.1865><y_0.7898>MIDDLE: WALL, KALB, SULLIVAN, JOHN, WAGGAMAN, SCHULTZ, HALL, WAPLES, GOAR, DAUGHERTY\nBOTTOM: ERKEL, BANKHEAD, DUNSETH, MICHAUX, HARRIS [E.), SKINNER, MANTOOTH, INABNIT, RED<x_0.8418><y_0.8094><class_Text>\n\n<x_0.1338><y_0.8898><x_0.8965><y_0.975><class_Picture>",
+  "elapsed_sec": 2.0770175755023956,
+  "image_size": [
+    1689,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 88,
+  "render_size": [
+    1689,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

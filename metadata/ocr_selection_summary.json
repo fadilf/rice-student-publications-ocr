@@ -1,0 +1,24 @@
+﻿{
+    "dedupe_policy":  {
+                          "thresher":  [
+                                           "gemini-flash-v1",
+                                           "claude-opus-v1",
+                                           "nemotron-parse-v1.2"
+                                       ],
+                          "campanile":  [
+                                            "claude-opus-v1",
+                                            "nemotron-parse-v1.2"
+                                        ]
+                      },
+    "page_counts":  {
+                        "thresher":  {
+                                         "nemotron-parse-v1.2":  2013,
+                                         "gemini-flash-v1":  1
+                                     },
+                        "campanile":  {
+                                          "claude-opus-v1":  155,
+                                          "nemotron-parse-v1.2":  5245
+                                      }
+                    },
+    "total_pages":  7414
+}

@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Section-header",
+      "bbox": [
+        643.9564584269663,
+        144.48,
+        920.1178247191012,
+        174.48
+      ],
+      "text": "# PEP RALLIES"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        125.95886741573032,
+        215.52,
+        1443.9662921348315,
+        802.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        156.3834247191011,
+        826.8,
+        1411.5914426966292,
+        875.52
+      ],
+      "text": "With the coming of football, the physics amphitheater rings with the noise of pre-game hullaballoo"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        120.3030202247191,
+        990.0,
+        626.9889168539327,
+        1462.5600000000002
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        165.9398561797753,
+        1496.1599999999999,
+        596.3693303370786,
+        1576.8000000000002
+      ],
+      "text": "Slimes become versed in one of their most important school duties--advertising pep rallies--"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        937.2803955056179,
+        980.6400000000001,
+        1430.7043056179775,
+        1464.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        937.2803955056179,
+        1498.08,
+        1400.0847191011235,
+        1578.72
+      ],
+      "text": "--Parading the cloisters in strange garb and shaking the A. B. with much stranger noises"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        122.25331235955056,
+        1633.2,
+        1449.622139325843,
+        2167.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        160.28400898876404,
+        2188.08,
+        1403.9853033707866,
+        2246.16
+      ],
+      "text": "Friday at 12:30--the gang enters the Amph with the determination to raise the roof with their yells"
+    }
+  ],
+  "raw_text": "<x_0.4023><y_0.0602># PEP RALLIES<x_0.5439><y_0.0727><class_Section-header>\n\n<x_0.1367><y_0.0898><x_0.8125><y_0.3344><class_Picture>\n\n<x_0.1523><y_0.3445>With the coming of football, the physics amphitheater rings with the noise of pre-game hullaballoo<x_0.7959><y_0.3648><class_Text>\n\n<x_0.1338><y_0.4125><x_0.3936><y_0.6094><class_Picture>\n\n<x_0.1572><y_0.6234>Slimes become versed in one of their most important school duties--advertising pep rallies--<x_0.3779><y_0.657><class_Caption>\n\n<x_0.5527><y_0.4086><x_0.8057><y_0.6102><class_Picture>\n\n<x_0.5527><y_0.6242>--Parading the cloisters in strange garb and shaking the A. B. with much stranger noises<x_0.79><y_0.6578><class_Caption>\n\n<x_0.1348><y_0.6805><x_0.8154><y_0.9031><class_Picture>\n\n<x_0.1543><y_0.9117>Friday at 12:30--the gang enters the Amph with the determination to raise the roof with their yells<x_0.792><y_0.9359><class_Text>",
+  "elapsed_sec": 1.2685482800006866,
+  "image_size": [
+    1669,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 149,
+  "render_size": [
+    1669,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

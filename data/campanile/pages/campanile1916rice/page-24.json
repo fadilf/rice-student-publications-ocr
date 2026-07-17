@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        155.06681765942537,
+        101.28,
+        1650.5932894183604,
+        268.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.9953390329363,
+        403.20000000000005,
+        1534.3222514365802,
+        1993.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        556.943224106517,
+        2019.3600000000001,
+        1170.4875436580237,
+        2036.16
+      ],
+      "text": "THE TOWER OF THE ADMINISTRATION BUILDING"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        157.01767400140156,
+        2116.8,
+        1646.6915767344078,
+        2319.36
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1504><y_0.0422><x_0.917><y_0.1117><class_Picture>\n\n<x_0.2129><y_0.168><x_0.8574><y_0.8305><class_Picture>\n\n<x_0.3564><y_0.8414>THE TOWER OF THE ADMINISTRATION BUILDING<x_0.6709><y_0.8484><class_Caption>\n\n<x_0.1514><y_0.882><x_0.915><y_0.9664><class_Picture>",
+  "elapsed_sec": 2.6178738474845886,
+  "image_size": [
+    1673,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 24,
+  "render_size": [
+    1673,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

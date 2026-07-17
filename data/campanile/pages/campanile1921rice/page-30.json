@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        176.65786971428568,
+        324.47999999999996,
+        1350.0460114285713,
+        1284.48
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        544.3168868571429,
+        1569.3600000000001,
+        1091.0268205714287,
+        1644.48
+      ],
+      "text": "_The Dormitories_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        651.0062674285715,
+        1700.64,
+        1473.8993142857144,
+        1818.72
+      ],
+      "text": "_As viewed from the Bayou with the enchantment of sunlight and distance._"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        73.86938057142858,
+        1897.4399999999998,
+        386.13573942857136,
+        2321.2799999999997
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1352><x_0.7715><y_0.5352><class_Picture>\n\n<x_0.3584><y_0.6539>_The Dormitories_<x_0.6387><y_0.6852><class_Caption>\n\n<x_0.4131><y_0.7086>_As viewed from the Bayou with the enchantment of sunlight and distance._<x_0.835><y_0.7578><class_Caption>\n\n<x_0.1172><y_0.7906><x_0.2773><y_0.9672><class_Picture>",
+  "elapsed_sec": 0.8484166264533997,
+  "image_size": [
+    1641,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 30,
+  "render_size": [
+    1641,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

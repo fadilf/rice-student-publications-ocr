@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        209.52205714285714,
+        268.08,
+        1413.5910857142858,
+        886.8
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.47291428571427,
+        913.2,
+        611.5937142857142,
+        995.52
+      ],
+      "text": "_Top:_ Thomas, Koenig, Com- stock, Roberts, Carmichael, Power, Armstrong."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        211.47291428571427,
+        999.36,
+        609.6428571428571,
+        1055.52
+      ],
+      "text": "_Third:_ Hooper, Kalb, Williams, Loughridge, Sikes, Garrison, Ables."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1011.7145142857142,
+        911.28,
+        1409.884457142857,
+        993.84
+      ],
+      "text": "Second: Nami, Covin, Jones, Blackstone, Hyde, Schoenfield, Knippel, DaCamara."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1009.763657142857,
+        997.44,
+        1411.6402285714287,
+        1080.0
+      ],
+      "text": "_First:_ Davis, Cleaves, Braden, Smith, P., Ogg, Payne, Bennett, Smith, Paul, Murray."
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        664.8521142857143,
+        1134.48,
+        935.436,
+        1151.28
+      ],
+      "text": "CAPT. MERLE COSTOCK"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        211.47291428571427,
+        1239.36,
+        1409.884457142857,
+        1395.1200000000001
+      ],
+      "text": "Captain Merle Comstock finished his fourth year of Rice football as the outstanding man on the team. Switched by Coach Heisman from the backfield where he had been playing for the past three years, he took over the stiff job which the graduation of Heavy Underwood had left vacant, and at center, he was the mainstay of the line."
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        748.7389714285715,
+        1479.36,
+        876.3250285714286,
+        1507.44
+      ],
+      "text": "SCORES"
+    },
+    {
+      "cls": "Table",
+      "bbox": [
+        462.93840000000006,
+        1558.08,
+        1160.1747428571427,
+        2073.84
+      ],
+      "text": "\\begin{tabular}{cccc}\nRice & 0 & Loyola & 13\\\\\nRice &  20 & Sam Houston & 13 \\\\\nRice 0 & & St. Edwards & 0\\\\\nRice 13 & & S. M. U. & 34\\\\\nRice 5 & & Texas & 27\\\\\nRice 6 & 12 & Southwestern & 14\\\\\nRice7 & & Centenary & 33\\\\\nRice0 & & A. \\& M. & 14 \\\\\nRice19 & & Baylor & 12\\\\\nTotal Rice scores & & & 71\\\\\nTotal opponents' scores & &  & 160\\\\\n\\end{tabular}"
+    }
+  ],
+  "raw_text": "<x_0.1699><y_0.1117><x_0.7871><y_0.3695><class_Picture>\n\n<x_0.1709><y_0.3805>_Top:_ Thomas, Koenig, Com- stock, Roberts, Carmichael, Power, Armstrong.<x_0.376><y_0.4148><class_Caption>\n\n<x_0.1709><y_0.4164>_Third:_ Hooper, Kalb, Williams, Loughridge, Sikes, Garrison, Ables.<x_0.375><y_0.4398><class_Caption>\n\n<x_0.5811><y_0.3797>Second: Nami, Covin, Jones, Blackstone, Hyde, Schoenfield, Knippel, DaCamara.<x_0.7852><y_0.4141><class_Caption>\n\n<x_0.5801><y_0.4156>_First:_ Davis, Cleaves, Braden, Smith, P., Ogg, Payne, Bennett, Smith, Paul, Murray.<x_0.7861><y_0.45><class_Caption>\n\n<x_0.4033><y_0.4727>CAPT. MERLE COSTOCK<x_0.542><y_0.4797><class_Caption>\n\n<x_0.1709><y_0.5164>Captain Merle Comstock finished his fourth year of Rice football as the outstanding man on the team. Switched by Coach Heisman from the backfield where he had been playing for the past three years, he took over the stiff job which the graduation of Heavy Underwood had left vacant, and at center, he was the mainstay of the line.<x_0.7852><y_0.5813><class_Text>\n\n<x_0.4463><y_0.6164>SCORES<x_0.5117><y_0.6281><class_Section-header>\n\n<x_0.2998><y_0.6492>\\begin{tabular}{cccc}\nRice & 0 & Loyola & 13\\\\\nRice &  20 & Sam Houston & 13 \\\\\nRice 0 & & St. Edwards & 0\\\\\nRice 13 & & S. M. U. & 34\\\\\nRice 5 & & Texas & 27\\\\\nRice 6 & 12 & Southwestern & 14\\\\\nRice7 & & Centenary & 33\\\\\nRice0 & & A. \\& M. & 14 \\\\\nRice19 & & Baylor & 12\\\\\nTotal Rice scores & & & 71\\\\\nTotal opponents' scores & &  & 160\\\\\n\\end{tabular}<x_0.6572><y_0.8641><class_Table>",
+  "elapsed_sec": 1.7897862195968628,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 193,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

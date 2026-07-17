@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1929rice",
+  "page": 154,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1883,
+        2640
+      ],
+      "text": "Rice co-eds must read their \"Threshers\" before they leave for the S.M.U. game at Dallas. Some were able to drive up in a car the day before the game, but most of us were content to leave that night on the \"special\" and wake up the next morning in Dallas. But no matter how one goes, football trips are always a great deal of fun.\n"
+    }
+  ],
+  "raw_text": "Rice co-eds must read their \"Threshers\" before they leave for the S.M.U. game at Dallas. Some were able to drive up in a car the day before the game, but most of us were content to leave that night on the \"special\" and wake up the next morning in Dallas. But no matter how one goes, football trips are always a great deal of fun.\n",
+  "render_size": [
+    1883,
+    2640
+  ],
+  "height_px": 2640,
+  "nemotron_warning": "truncation: coverage=0.78",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

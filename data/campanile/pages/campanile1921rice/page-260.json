@@ -1,0 +1,33 @@
+{
+  "issue_id": "campanile1921rice",
+  "page": 260,
+  "status": "ok_via_claude",
+  "engine": "claude-opus-4-8-p1_terse",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        0,
+        0,
+        1656,
+        2400
+      ],
+      "text": "THE 1920 BASEBALL SQUAD\n\nArbuckle (Coach), McKean, Kennedy, Mathewson, Atkinson, Williams, Dyer, Shrader, Hughes, Dr. Jack.\nMann (Coach), Walker, Powell, Waters, M. Heywood, Thomas, O. Heywood, Ratchford, Nash, Henry.\n"
+    }
+  ],
+  "raw_text": "THE 1920 BASEBALL SQUAD\n\nArbuckle (Coach), McKean, Kennedy, Mathewson, Atkinson, Williams, Dyer, Shrader, Hughes, Dr. Jack.\nMann (Coach), Walker, Powell, Waters, M. Heywood, Thomas, O. Heywood, Ratchford, Nash, Henry.\n",
+  "render_size": [
+    1656,
+    2400
+  ],
+  "height_px": 2400,
+  "nemotron_warning": "truncation: coverage=0.72",
+  "_ocr": {
+    "model": "claude-opus-v1",
+    "engine": "claude-opus-4-8-p1_terse",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

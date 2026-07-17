@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        336.6592542372881,
+        382.55999999999995,
+        1279.644293785311,
+        1153.2
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Title",
+      "bbox": [
+        683.304768361582,
+        1149.36,
+        927.1465762711864,
+        1171.92
+      ],
+      "text": "# FIELD SERVICE."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        309.9341920903954,
+        1271.28,
+        812.8335367231638,
+        1402.5600000000002
+      ],
+      "text": "She-I think those bolsheviki are simply awful. Ex-S. A. T. C.-Well, those Russian rifles would drave anyone crazy."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        250.82693785310732,
+        1458.72,
+        1290.9585536723164,
+        1995.1200000000001
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Page-footer",
+      "bbox": [
+        273.6505310734463,
+        2251.92,
+        334.70851977401134,
+        2272.56
+      ],
+      "text": "C--13"
+    }
+  ],
+  "raw_text": "<x_0.2471><y_0.1594><x_0.7305><y_0.4805><class_Picture>\n\n<x_0.4248><y_0.4789># FIELD SERVICE.<x_0.5498><y_0.4883><class_Title>\n\n<x_0.2334><y_0.5297>She-I think those bolsheviki are simply awful. Ex-S. A. T. C.-Well, those Russian rifles would drave anyone crazy.<x_0.4912><y_0.5844><class_Text>\n\n<x_0.2031><y_0.6078><x_0.7363><y_0.8313><class_Picture>\n\n<x_0.2148><y_0.9383>C--13<x_0.2461><y_0.9469><class_Page-footer>",
+  "elapsed_sec": 3.1275335252285004,
+  "image_size": [
+    1660,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 211,
+  "render_size": [
+    1660,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

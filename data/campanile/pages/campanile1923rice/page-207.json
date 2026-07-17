@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        4.663168267223389,
+        56.160000000000004,
+        1594.7079215031317,
+        1807.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        381.79666750173965,
+        1800.0,
+        598.8336812804454,
+        1882.56
+      ],
+      "text": "MISS"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        48.53857536534446,
+        1918.0800000000002,
+        934.0417915100907,
+        2015.52
+      ],
+      "text": "DOROTHY RATCLIFF"
+    }
+  ],
+  "raw_text": "<x_0.0703><y_0.0234><x_0.8857><y_0.7531><class_Picture>\n\n<x_0.2637><y_0.75>MISS<x_0.375><y_0.7844><class_Caption>\n\n<x_0.0928><y_0.7992>DOROTHY RATCLIFF<x_0.5469><y_0.8398><class_Caption>",
+  "elapsed_sec": 1.953371912240982,
+  "image_size": [
+    1684,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 207,
+  "render_size": [
+    1684,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

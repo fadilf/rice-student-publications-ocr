@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Caption",
+      "bbox": [
+        1287.9558857142856,
+        485.52000000000004,
+        1423.150285714286,
+        517.44
+      ],
+      "text": "_P.A.L.S._"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        350.5690285714286,
+        1618.0800000000002,
+        432.50502857142857,
+        1723.1999999999998
+      ],
+      "text": "_Daley Holds Forth_"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        600.0836571428572,
+        2002.5600000000002,
+        1257.3274285714285,
+        2073.84
+      ],
+      "text": "_Math, Psycho, and Architecture Make a Little Sallyport at the Chem Building_"
+    }
+  ],
+  "raw_text": "<x_0.7227><y_0.2023>_P.A.L.S._<x_0.792><y_0.2156><class_Caption>\n\n<x_0.2422><y_0.6742>_Daley Holds Forth_<x_0.2842><y_0.718><class_Caption>\n\n<x_0.3701><y_0.8344>_Math, Psycho, and Architecture Make a Little Sallyport at the Chem Building_<x_0.707><y_0.8641><class_Caption>",
+  "elapsed_sec": 0.8793210685253143,
+  "image_size": [
+    1707,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 116,
+  "render_size": [
+    1707,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

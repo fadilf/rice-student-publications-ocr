@@ -1,0 +1,86 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        236.21965502494652,
+        249.36,
+        1438.4377134711335,
+        811.92
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        708.7565160370634,
+        843.84,
+        967.8518717034926,
+        881.2800000000001
+      ],
+      "text": "Girl's P. T."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.17067426942262,
+        913.2,
+        1436.681796151105,
+        1027.44
+      ],
+      "text": "The girls have been trained in gym work this year by Franklin Ashcraft. They reported twice a week-on Tuesday and Thursday and were ably chaperoned by Mrs. Stratford."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.17067426942262,
+        1033.2,
+        1436.681796151105,
+        1226.16
+      ],
+      "text": "Mr. Ashcraft gave the girls setting-up exercises, indoor baseball, hurdling, and so forth; to say nothing of tumbling stunts. Mr. Ashcraft was heard to say on one occasion that the girls were much quicker to grasp the tricks of tumbling than were the boys. It was also said \"that he had to teach the girls how to take a fall.\" This perhaps explains why the gym floor was left whole."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        238.17067426942262,
+        1233.84,
+        1436.681796151105,
+        1308.72
+      ],
+      "text": "Coach Heisman has intimated that there is to be something bigger in store for the girls next year."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        238.17067426942262,
+        1340.6399999999999,
+        1427.1218018531717,
+        2077.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.1992><y_0.1039><x_0.8154><y_0.3383><class_Picture>\n\n<x_0.4414><y_0.3516>Girl's P. T.<x_0.5742><y_0.3672><class_Section-header>\n\n<x_0.2002><y_0.3805>The girls have been trained in gym work this year by Franklin Ashcraft. They reported twice a week-on Tuesday and Thursday and were ably chaperoned by Mrs. Stratford.<x_0.8145><y_0.4281><class_Text>\n\n<x_0.2002><y_0.4305>Mr. Ashcraft gave the girls setting-up exercises, indoor baseball, hurdling, and so forth; to say nothing of tumbling stunts. Mr. Ashcraft was heard to say on one occasion that the girls were much quicker to grasp the tricks of tumbling than were the boys. It was also said \"that he had to teach the girls how to take a fall.\" This perhaps explains why the gym floor was left whole.<x_0.8145><y_0.5109><class_Text>\n\n<x_0.2002><y_0.5141>Coach Heisman has intimated that there is to be something bigger in store for the girls next year.<x_0.8145><y_0.5453><class_Text>\n\n<x_0.2002><y_0.5586><x_0.8096><y_0.8656><class_Picture>",
+  "elapsed_sec": 1.8897568583488464,
+  "image_size": [
+    1645,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 280,
+  "render_size": [
+    1645,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

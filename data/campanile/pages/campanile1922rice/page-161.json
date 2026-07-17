@@ -1,0 +1,98 @@
+{
+  "status": "partial",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        321.2550724637681,
+        438.71999999999997,
+        1111.9871489855072,
+        478.08
+      ],
+      "text": "SENIOR MECHANICAL ENGINEERS"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        195.4168811594203,
+        551.28,
+        1252.847884057971,
+        1274.88
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        595.5628197101449,
+        1460.64,
+        854.6529252173913,
+        1488.7199999999998
+      ],
+      "text": "\"THE B. T. U.s\""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        336.4727142028985,
+        1612.5600000000002,
+        519.4746110144928,
+        1646.1599999999999
+      ],
+      "text": "J. B. Stuart"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        492.74618898550716,
+        1687.4399999999998,
+        723.3519907246377,
+        1719.3600000000001
+      ],
+      "text": "J. K. Swinford"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        689.0147478260869,
+        1760.64,
+        910.0607489855071,
+        1785.1200000000001
+      ],
+      "text": "F. H. Berleth"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        885.2833066666667,
+        1831.9199999999998,
+        1140.4714527536232,
+        1858.08
+      ],
+      "text": "L. N. Sharnberg"
+    }
+  ],
+  "raw_text": "<x_0.25><y_0.1828>SENIOR MECHANICAL ENGINEERS<x_0.6553><y_0.1992><class_Title>\n\n<x_0.1855><y_0.2297><x_0.7275><y_0.5312><class_Picture>\n\n<x_0.3906><y_0.6086>\"THE B. T. U.s\"<x_0.5234><y_0.6203><class_Caption>\n\n<x_0.2578><y_0.6719>J. B. Stuart<x_0.3516><y_0.6859><class_Caption>\n\n<x_0.3379><y_0.7031>J. K. Swinford<x_0.4561><y_0.7164><class_Caption>\n\n<x_0.4385><y_0.7336>F. H. Berleth<x_0.5518><y_0.7438><class_Caption>\n\n<x_0.5391><y_0.7633>L. N. Sharnberg<x_0.6699><y_0.7742><class_Caption>",
+  "elapsed_sec": 1.1078141629695892,
+  "image_size": [
+    1618,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "warning": "truncation: coverage=0.77",
+  "page": 161,
+  "render_size": [
+    1618,
+    2400
+  ],
+  "height_px": 2400,
+  "retry": "no improvement (@2640px sampled -> partial)",
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

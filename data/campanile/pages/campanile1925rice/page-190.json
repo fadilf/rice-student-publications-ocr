@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        672.7751232409382,
+        114.48,
+        1164.0313267945983,
+        166.8
+      ],
+      "text": "# Companies"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        314.7178029850746,
+        326.15999999999997,
+        1522.088647050462,
+        2036.16
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.4219><y_0.0477># Companies<x_0.6738><y_0.0695><class_Title>\n\n<x_0.2383><y_0.1359><x_0.8574><y_0.8484><class_Picture>",
+  "elapsed_sec": 6.37999764084816,
+  "image_size": [
+    1649,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 190,
+  "render_size": [
+    1649,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        282.03854222222225,
+        279.36,
+        1451.6049777777778,
+        817.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Section-header",
+      "bbox": [
+        533.4680177777777,
+        931.92,
+        1194.5188266666667,
+        1003.1999999999999
+      ],
+      "text": "## Spring Term Production"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        270.7251911111111,
+        1048.08,
+        1453.5555555555557,
+        1376.16
+      ],
+      "text": "The third term production maintained the high standard of the previous productions. Working up to a climax in which every reason is given to believe that a man-sized ghost with half its head blown off is about to walk on the stage through a prominently situated door, _The Giant Stair_, a melodrama by Wilbur Daniel Steele, earned every morsel of the most generous praise ever accorded a Dramatic Club production. Finely drawn character acting and emotional work, perfectly synchronized off-stage mechanics in the way of realistic wind storms and incessant telephone bells, and painstaking directing by Kenneth T. Rowe, contributed to its success. The cast composed of Eleanor Taylor, Beatrice Harrison, Fred Shelton, and E. M. Robertson scored individual triumphs."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        272.4807111111111,
+        1378.0800000000002,
+        1455.5061333333333,
+        1471.9199999999998
+      ],
+      "text": "For the humorous note of the evening, two short comedies were given. These companion pieces, _Calpurnia's Dinner Party_ and _Lucullus' Dinner Party_ set forth the intimate lives of famous Romans--with all modern conveniences."
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        276.38186666666667,
+        1580.6399999999999,
+        1449.6544000000001,
+        2107.44
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2119><y_0.1164><x_0.8115><y_0.3406><class_Picture>\n\n<x_0.3408><y_0.3883>## Spring Term Production<x_0.6797><y_0.418><class_Section-header>\n\n<x_0.2061><y_0.4367>The third term production maintained the high standard of the previous productions. Working up to a climax in which every reason is given to believe that a man-sized ghost with half its head blown off is about to walk on the stage through a prominently situated door, _The Giant Stair_, a melodrama by Wilbur Daniel Steele, earned every morsel of the most generous praise ever accorded a Dramatic Club production. Finely drawn character acting and emotional work, perfectly synchronized off-stage mechanics in the way of realistic wind storms and incessant telephone bells, and painstaking directing by Kenneth T. Rowe, contributed to its success. The cast composed of Eleanor Taylor, Beatrice Harrison, Fred Shelton, and E. M. Robertson scored individual triumphs.<x_0.8125><y_0.5734><class_Text>\n\n<x_0.207><y_0.5742>For the humorous note of the evening, two short comedies were given. These companion pieces, _Calpurnia's Dinner Party_ and _Lucullus' Dinner Party_ set forth the intimate lives of famous Romans--with all modern conveniences.<x_0.8135><y_0.6133><class_Text>\n\n<x_0.209><y_0.6586><x_0.8105><y_0.8781><class_Picture>",
+  "elapsed_sec": 1.364001840353012,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 164,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

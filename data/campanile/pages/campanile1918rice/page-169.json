@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Text",
+      "bbox": [
+        306.52641014799156,
+        930.0,
+        336.9484109936575,
+        1466.16
+      ],
+      "text": "**COMMISSIONED OFFICERS**"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        382.5814122621565,
+        322.56,
+        1209.240781395349,
+        2045.52
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1234.007410288936,
+        333.84000000000003,
+        1312.0125406624381,
+        2008.08
+      ],
+      "text": "LEFT TO RIGHT: FIRST LIEUTENANT T. D. THOMAS, FIRST LIEUTENANT V. E. MEHARG, FIRST LIEUTENTANT O. H. EISENLOHR, CAPTAIN F. B. WHITAKER, CAPTAIN G. C. WIHEELER, CAPTAIN J. S. ANSLY, _Acting Minor_, CAPTAIN J E. NILAND, CAPTAIN L F. MOLHENNY, SECOND LIEUTENANT L M. KINGSLAND, FIRST LIEUTENSANT T. S. SIMONS, SECOND LIEUTRENANT R. B. LANDRAM"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        30.388248625792837,
+        65.52000000000001,
+        1584.250445665962,
+        2323.2
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.3875>**COMMISSIONED OFFICERS**<x_0.2461><y_0.6109><class_Text>\n\n<x_0.2695><y_0.1344><x_0.6934><y_0.8523><class_Picture>\n\n<x_0.7061><y_0.1391>LEFT TO RIGHT: FIRST LIEUTENANT T. D. THOMAS, FIRST LIEUTENANT V. E. MEHARG, FIRST LIEUTENTANT O. H. EISENLOHR, CAPTAIN F. B. WHITAKER, CAPTAIN G. C. WIHEELER, CAPTAIN J. S. ANSLY, _Acting Minor_, CAPTAIN J E. NILAND, CAPTAIN L F. MOLHENNY, SECOND LIEUTENANT L M. KINGSLAND, FIRST LIEUTENSANT T. S. SIMONS, SECOND LIEUTRENANT R. B. LANDRAM<x_0.7461><y_0.8367><class_Caption>\n\n<x_0.0889><y_0.0273><x_0.8857><y_0.968><class_Picture>",
+  "elapsed_sec": 1.7974955141544342,
+  "image_size": [
+    1663,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 169,
+  "render_size": [
+    1663,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

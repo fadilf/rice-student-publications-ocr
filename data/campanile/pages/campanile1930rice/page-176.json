@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        335.4078896551724,
+        298.08,
+        1053.5329103448275,
+        1132.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        346.72308965517243,
+        2060.64,
+        1630.8032,
+        2135.52
+      ],
+      "text": "1010R INSTITUTE"
+    }
+  ],
+  "raw_text": "<x_0.2188><y_0.1242><x_0.5869><y_0.4719><class_Picture>\n\n<x_0.2246><y_0.8586>1010R INSTITUTE<x_0.8828><y_0.8898><class_Text>",
+  "elapsed_sec": 2.2597897946834564,
+  "image_size": [
+    1768,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 176,
+  "render_size": [
+    1768,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

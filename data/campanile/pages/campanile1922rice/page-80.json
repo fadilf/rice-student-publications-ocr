@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        294.7659874726875,
+        277.44,
+        810.7409981063364,
+        2128.08
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        970.8375528040787,
+        508.08,
+        1309.75084399126,
+        570.0
+      ],
+      "text": "WELLS, Nicholas Weekes Galveston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1033.6281625637291,
+        609.36,
+        1248.715251274581,
+        671.28
+      ],
+      "text": "WERLIN, Reuben Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        989.7527364894391,
+        710.64,
+        1292.5906773488712,
+        772.5600000000001
+      ],
+      "text": "WHITE, ERNEST Gordon Waco, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        991.7027554260743,
+        1110.0,
+        1294.540696285506,
+        1171.92
+      ],
+      "text": "Wilson, Florence Ray Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        999.3078292789513,
+        1211.2800000000002,
+        1283.035584559359,
+        1273.1999999999998
+      ],
+      "text": "Wilson, Roy Thomas Houston, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        1046.8882913328478,
+        1312.5600000000002,
+        1231.7500865258557,
+        1374.48
+      ],
+      "text": "WINN, W. H. Temple, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        953.6773861616898,
+        1651.92,
+        1334.5160844865256,
+        1713.84
+      ],
+      "text": "WINSBOROUGH, ROBB MAURY St. Louis, Missouri"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        976.4926077203204,
+        1753.2,
+        1315.405898907502,
+        1814.8799999999999
+      ],
+      "text": "WINSTON, John McClure Weatherford, Texas"
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        987.9977194464676,
+        1854.48,
+        1302.1457701383833,
+        1916.16
+      ],
+      "text": "Woods, Gorham Witter Appleby, Texas"
+    }
+  ],
+  "raw_text": "<x_0.2383><y_0.1156><x_0.5029><y_0.8867><class_Picture>\n\n<x_0.585><y_0.2117>WELLS, Nicholas Weekes Galveston, Texas<x_0.7588><y_0.2375><class_Caption>\n\n<x_0.6172><y_0.2539>WERLIN, Reuben Houston, Texas<x_0.7275><y_0.2797><class_Caption>\n\n<x_0.5947><y_0.2961>WHITE, ERNEST Gordon Waco, Texas<x_0.75><y_0.3219><class_Caption>\n\n<x_0.5957><y_0.4625>Wilson, Florence Ray Houston, Texas<x_0.751><y_0.4883><class_Caption>\n\n<x_0.5996><y_0.5047>Wilson, Roy Thomas Houston, Texas<x_0.7451><y_0.5305><class_Caption>\n\n<x_0.624><y_0.5469>WINN, W. H. Temple, Texas<x_0.7188><y_0.5727><class_Caption>\n\n<x_0.5762><y_0.6883>WINSBOROUGH, ROBB MAURY St. Louis, Missouri<x_0.7715><y_0.7141><class_Caption>\n\n<x_0.5879><y_0.7305>WINSTON, John McClure Weatherford, Texas<x_0.7617><y_0.7562><class_Caption>\n\n<x_0.5938><y_0.7727>Woods, Gorham Witter Appleby, Texas<x_0.7549><y_0.7984><class_Caption>",
+  "elapsed_sec": 1.071872740983963,
+  "image_size": [
+    1609,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 80,
+  "render_size": [
+    1609,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

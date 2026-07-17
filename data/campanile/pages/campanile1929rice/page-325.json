@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Picture",
+      "bbox": [
+        317.2443423799583,
+        286.8,
+        1096.5440612386917,
+        879.36
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Caption",
+      "bbox": [
+        547.6782352122478,
+        931.92,
+        881.1342240779401,
+        967.44
+      ],
+      "text": "_Typical Freshman Girls_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        280.9524676409186,
+        1051.92,
+        1147.8599916492692,
+        1235.52
+      ],
+      "text": "COMING SOON !!! SUPER-SPECIAL--ALL TALKIE !!! STIRRING UNDERWORLD DRAMA--MURDER RUM-RUNNING--GANG WAR--KIDNAPPING BRING THE LITTLE ONES."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        218.12459846903272,
+        1273.1999999999998,
+        1226.1021517049408,
+        1308.72
+      ],
+      "text": "_This remarkable cinema is an expose of the human side of animal life_"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        132.27285177453024,
+        1338.7199999999998,
+        1206.9806263048017,
+        1483.2
+      ],
+      "text": "ALL STAR CAST: Featuring--SISSIE NORMA SHEarer JOHN TINY Louis Wolheim WILLIAMS ANITA ZAZU PITTS STEWART GEORGE LLOYD HAMILTON WESTERFIELD"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        132.27285177453024,
+        1516.8,
+        1018.3019011830202,
+        1777.44
+      ],
+      "text": "Supported by: MARTHA JOAN CRAWFORD STEWART Wendell George Bancroft Hamrick Sally Rehe Adore ARRANTS Buddy Karl Dane Hendricks Mary Marshall Helen Kane Fercuson John Our Gang Rose Doris Rin-tin-tln Stout"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        435.2904940848991,
+        1809.3600000000001,
+        1033.716192066806,
+        1841.28
+      ],
+      "text": "Admission Free--No questions answered."
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        138.12637995824633,
+        1886.16,
+        456.363195546277,
+        1914.48
+      ],
+      "text": "CROWN THEATRE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        985.9123785664581,
+        1888.08,
+        1306.100370215727,
+        1912.5600000000002
+      ],
+      "text": "CROWN THEATIRE"
+    },
+    {
+      "cls": "Text",
+      "bbox": [
+        397.24256089074464,
+        1946.1599999999999,
+        1043.0818371607515,
+        2011.92
+      ],
+      "text": "Come Early and hear Lucille Willson on the Wurlitzer Grand."
+    }
+  ],
+  "raw_text": "<x_0.2305><y_0.1195><x_0.6299><y_0.3664><class_Picture>\n\n<x_0.3486><y_0.3883>_Typical Freshman Girls_<x_0.5195><y_0.4031><class_Caption>\n\n<x_0.2119><y_0.4383>COMING SOON !!! SUPER-SPECIAL--ALL TALKIE !!! STIRRING UNDERWORLD DRAMA--MURDER RUM-RUNNING--GANG WAR--KIDNAPPING BRING THE LITTLE ONES.<x_0.6562><y_0.5148><class_Text>\n\n<x_0.1797><y_0.5305>_This remarkable cinema is an expose of the human side of animal life_<x_0.6963><y_0.5453><class_Text>\n\n<x_0.1357><y_0.5578>ALL STAR CAST: Featuring--SISSIE NORMA SHEarer JOHN TINY Louis Wolheim WILLIAMS ANITA ZAZU PITTS STEWART GEORGE LLOYD HAMILTON WESTERFIELD<x_0.6865><y_0.618><class_Text>\n\n<x_0.1357><y_0.632>Supported by: MARTHA JOAN CRAWFORD STEWART Wendell George Bancroft Hamrick Sally Rehe Adore ARRANTS Buddy Karl Dane Hendricks Mary Marshall Helen Kane Fercuson John Our Gang Rose Doris Rin-tin-tln Stout<x_0.5898><y_0.7406><class_Text>\n\n<x_0.291><y_0.7539>Admission Free--No questions answered.<x_0.5977><y_0.7672><class_Text>\n\n<x_0.1387><y_0.7859>CROWN THEATRE<x_0.3018><y_0.7977><class_Text>\n\n<x_0.5732><y_0.7867>CROWN THEATIRE<x_0.7373><y_0.7969><class_Text>\n\n<x_0.2715><y_0.8109>Come Early and hear Lucille Willson on the Wurlitzer Grand.<x_0.6025><y_0.8383><class_Text>",
+  "elapsed_sec": 3.0371128022670746,
+  "image_size": [
+    1685,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 325,
+  "render_size": [
+    1685,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}

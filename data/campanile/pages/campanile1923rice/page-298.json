@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "regions": [
+    {
+      "cls": "Title",
+      "bbox": [
+        394.39182222222223,
+        294.48,
+        1423.1265422222223,
+        410.64
+      ],
+      "text": "SHIEEKIN’ AROUND"
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        367.8639644444445,
+        1738.08,
+        727.7455644444444,
+        2077.44
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        845.9505777777778,
+        1747.4399999999998,
+        1049.7859555555556,
+        2062.56
+      ],
+      "text": ""
+    },
+    {
+      "cls": "Picture",
+      "bbox": [
+        1171.6970666666668,
+        1730.6399999999999,
+        1419.2253866666667,
+        2064.48
+      ],
+      "text": ""
+    }
+  ],
+  "raw_text": "<x_0.2695><y_0.1227>SHIEEKIN’ AROUND<x_0.7969><y_0.1711><class_Title>\n\n<x_0.2559><y_0.7242><x_0.4404><y_0.8656><class_Picture>\n\n<x_0.501><y_0.7281><x_0.6055><y_0.8594><class_Picture>\n\n<x_0.668><y_0.7211><x_0.7949><y_0.8602><class_Picture>",
+  "elapsed_sec": 1.894947737455368,
+  "image_size": [
+    1688,
+    2400
+  ],
+  "task_prompt": "</s><s><predict_bbox><predict_classes><output_markdown><predict_no_text_in_pic>",
+  "page": 298,
+  "render_size": [
+    1688,
+    2400
+  ],
+  "height_px": 2400,
+  "_ocr": {
+    "model": "nemotron-parse-v1.2",
+    "engine": "nemotron-parse-v1.2",
+    "dedupe_priority": [
+      "claude-opus-v1",
+      "nemotron-parse-v1.2"
+    ]
+  }
+}
